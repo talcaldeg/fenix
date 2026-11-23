@@ -60,6 +60,14 @@ adb shell am start -W -n "$PKG/.MainActivity"
 sleep 15
 captura 6-con-red
 hitos 4
+# ¿Sigue viva? En la corrida 44979532581 (22-nov-2026) la captura mostró el escritorio: Android sacó el
+# proceso a los 13 s («app died, no saved state») sin cierre en el registro de caídas, en plena ola de
+# actualizaciones de Google Play al volver la red. El motivo lo dice ActivityManager en nivel I, que
+# avisos.txt (solo W) no guarda: queda en procesos.txt. Es aviso y no falla mientras no se sepa si es del emulador.
+adb logcat -d -s ActivityManager:I ActivityTaskManager:I lowmemorykiller:I lmkd:I \
+  | grep -iE "fenix|webview|trichrome|kill|died|low memory" > "$OUT/procesos.txt"
+if adb shell pidof "$PKG" > /dev/null; then echo "La app sigue abierta tras volver la red."
+else echo "AVISO: la app ya no estaba abierta en la captura 6-con-red (motivo en procesos.txt):"; grep -iE "fenix" "$OUT/procesos.txt" | tail -5; fi
 grep -q "LECTOR catálogo de la red: " "$OUT/hitos-4.txt" || falla "con red, el catálogo de Fénix no llegó del sitio"
 grep -q "LECTOR biblioteca 1" "$OUT/hitos-4.txt" || falla "al volver a abrir la app, el libro ya no estaba"
 

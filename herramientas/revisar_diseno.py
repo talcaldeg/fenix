@@ -15,7 +15,9 @@ Revisa, en ventanas de escritorio y de celular:
     en frío (sin la caché del navegador, solo con lo que guardó el lector);
   - el lector por páginas, en 390x844 y 360x740 con pantalla táctil: sin scroll; tocar el borde derecho o
     izquierdo y deslizar pasan la página; el centro muestra y oculta los controles; con letra más grande y
-    con el teléfono girado sigue a la vista la frase que se leía; la última página lleva al capítulo siguiente.
+    con el teléfono girado sigue a la vista la frase que se leía; la última página lleva al capítulo siguiente;
+    buscar en el libro (sin mayúsculas ni tildes) da resultados, abre la página con la marca a la vista y la
+    barra pasa al siguiente.
 
 Uso: python herramientas/revisar_diseno.py [carpeta]   (por defecto, la carpeta del repo)
      --capturas <carpeta>  guarda una captura del inicio por ventana y el RECORRIDO (inicio, Biblioteca,
@@ -713,10 +715,63 @@ def revisar_paginas(nav, base, libro, w, h):
         e3 = est()
         if (e3["i"], e3["pag"]) != (e["i"], e3["paginas"] - 1):
             fallas.append(f"{rot}: volver desde el comienzo de un capítulo no lleva a la última página del anterior")
+        fallas += revisar_busqueda(pg, est, rot)
     except Exception as ex:
         fallas.append(f"{rot}: la prueba de páginas no terminó ({str(ex).splitlines()[0]})")
     fallas += [f"{rot}: error de JavaScript: {x}" for x in errores]
     ctx.close()
+    return fallas
+
+
+# ¿La marca del resultado actual se ve entera dentro de la página?
+MARCA_VISIBLE = """() => { const m = document.querySelector('#texto mark.lx-busq.actual'); if (!m) return 'sin marca';
+  const r = m.getClientRects()[0], c = document.querySelector('#marco').getBoundingClientRect();
+  return r && r.left >= c.left - 1 && r.right <= c.right + 1 && r.top >= c.top - 1 && r.bottom <= c.bottom + 1 ? '' : 'fuera de la página'; }"""
+
+
+def revisar_busqueda(pg, est, rot):
+    """Buscar en el libro como ReadEra (él, 23-nov-2026): lupa, lista de resultados, página con la marca y la
+    barra de anterior/siguiente. Busca una palabra de la página abierta, en mayúsculas y sin tildes."""
+    fallas = []
+    palabra = pg.evaluate("""() => { const t = document.querySelector('#texto .lx-cap').textContent;
+        const w = (t.match(/[A-Za-zÁÉÍÓÚáéíóúÑñ]{7,}/g) || []).find(x => /[áéíóú]/i.test(x)) || (t.match(/[A-Za-zÁÉÍÓÚáéíóúÑñ]{7,}/g) || [])[0];
+        return w || ''; }""")
+    if not palabra:
+        return [f"{rot}: buscar: no hay una palabra larga para probar en la página"]
+    consulta = palabra.upper().translate(str.maketrans("ÁÉÍÓÚ", "AEIOU"))
+    pg.evaluate("document.querySelector('#btnBuscar').click()")
+    pg.wait_for_selector("#dlgBuscar[open]", timeout=5000)
+    pg.fill("#campoBuscar", consulta)
+    pg.press("#campoBuscar", "Enter")
+    try:
+        pg.wait_for_selector("#resultadosBusq .res", timeout=15000)
+    except Exception:
+        return [f"{rot}: buscar «{consulta}» (de «{palabra}», que está en la página) no da resultados"]
+    ancho = pg.evaluate("(() => { const d = document.querySelector('#dlgBuscar'); return d.scrollWidth - d.clientWidth; })()")
+    if ancho > 1:
+        fallas.append(f"{rot}: buscar: la lista de resultados tiene scroll horizontal ({ancho}px)")
+    n = pg.evaluate("document.querySelectorAll('#resultadosBusq .res').length")
+    pg.evaluate("document.querySelector('#resultadosBusq .res').click()")
+    pg.wait_for_timeout(900)
+    if pg.evaluate("document.querySelector('#barraBusq').hidden || !!document.querySelector('#dlgBuscar[open]')"):
+        fallas.append(f"{rot}: buscar: tocar un resultado no cierra la lista ni muestra la barra de resultados")
+    if (r := pg.evaluate(MARCA_VISIBLE)):
+        fallas.append(f"{rot}: buscar: el primer resultado no se ve marcado en su página ({r})")
+    if n > 1:
+        pg.evaluate("document.querySelector('#busqSig').click()")
+        pg.wait_for_timeout(900)
+        b = est()["busqueda"]
+        if not b or b["actual"] != 1:
+            fallas.append(f"{rot}: buscar: «siguiente» no pasa al segundo resultado ({b})")
+        elif (r := pg.evaluate(MARCA_VISIBLE)):
+            fallas.append(f"{rot}: buscar: el segundo resultado no se ve marcado en su página ({r})")
+    alto = pg.evaluate("document.documentElement.scrollHeight - innerHeight")
+    if alto > 1:
+        fallas.append(f"{rot}: buscar: la lectura queda con scroll ({alto}px)")
+    pg.evaluate("document.querySelector('#busqCerrar').click()")
+    pg.wait_for_timeout(500)
+    if pg.evaluate("!document.querySelector('#barraBusq').hidden || !!document.querySelector('#texto mark.lx-busq')"):
+        fallas.append(f"{rot}: buscar: cerrar la búsqueda deja la barra o las marcas")
     return fallas
 
 

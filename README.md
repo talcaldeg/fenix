@@ -216,7 +216,10 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`).
   el teléfono se repagina y se vuelve a la página donde quedó ese texto. En el celular, pantalla completa
   (se apaga en Letra y colores) y la pantalla no se apaga mientras se pasan páginas (diez minutos sin
   tocar, sí). `lector/manifest.webmanifest` lo deja instalable aparte como «Lector Fénix», a pantalla
-  completa; si el navegador no promete guardar los libros (`storage.persist`), la biblioteca sugiere
+  completa. Buscar en el libro, como ReadEra (23-nov-2026): la lupa de la barra abre la lista de resultados de
+  todo el libro, por capítulo, con su frase y el % del libro, sin distinguir mayúsculas ni tildes (la ñ sí) y
+  con las ocho búsquedas recientes; al tocar uno se abre su página con las apariciones del capítulo marcadas y
+  una barra abajo pasa al anterior o al siguiente (o vuelve a la lista) sin cerrar la búsqueda. Si el navegador no promete guardar los libros (`storage.persist`), la biblioteca sugiere
   instalarlo. `sw.js` sirve `lector/` (menos `catalogo.json`) siempre desde lo guardado, sin esperar la red.
   `gen_estaticos.js` arma `lector/catalogo.json` con la huella SHA-256 de cada EPUB: si cambia, el
   lector baja la versión nueva solo, sin duplicar el libro; un EPUB agregado a mano con el mismo
@@ -242,7 +245,7 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`).
   Lo compila GitHub Actions (`.github/workflows/apk.yml`) con cada cambio a `lector/` o `app/` en
   `main`: compila y firma, revisa que la firma sea la de siempre (`HUELLA`), lo prueba en un emulador
   Android 14 (`app/probar_emulador.sh`: abre sin red, «Abrir con», volumen y catálogo con red; capturas
-  en el artefacto «capturas») y lo publica como Release `lector-v<n>`, con `n` = `versionCode`. El sitio
+  en el artefacto «capturas», con `procesos.txt`, que dice por qué Android cerró la app si ya no estaba abierta) y lo publica como Release `lector-v<n>`, con `n` = `versionCode`. El sitio
   enlaza a `releases/latest/download/lector-fenix.apk` (botón «Descargar app para Android» de la
   biblioteca, con los pasos de instalación; no se muestra en iPhone ni dentro de la app), y la app avisa
   «Hay versión nueva» cuando el último Release es mayor que su `versionCode`.

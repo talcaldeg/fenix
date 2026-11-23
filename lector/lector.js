@@ -532,7 +532,8 @@
     if (!lectura) return;
     guardarPosicion(true);
     for (const u of lectura.recursos.values()) URL.revokeObjectURL(u);
-    lectura = null;
+    lectura = null; busq = null;
+    $("#vistaLectura").removeAttribute("data-buscando"); $("#barraBusq").hidden = true;
     $("#texto").innerHTML = "";
     if (pintar) pintarBiblioteca();
   }
@@ -684,6 +685,7 @@
     const BLOQUE = "p, h1, h2, h3, h4, h5, h6, li, blockquote, pre, dt, dd, td, figcaption";
     L.bloques = $$(BLOQUE, prep.div).filter(e => !e.querySelector(BLOQUE) && norm(e.textContent));
     pintarMarcas();
+    pintarBusqueda();
     $("#capAnterior").disabled = i === 0;
     $("#capSiguiente").disabled = i === L.ep.spine.length - 1;
     $("#capActual").textContent = tituloCapitulo();
@@ -996,6 +998,206 @@
     else irPagina(0, false);
     mostrarControles(false);
   }
+
+  // ---------- buscar en el libro ----------
+  // Como ReadEra (él, 23-nov-2026): la lupa abre la lista de resultados de todo el libro, con su frase y el % del
+  // libro, sin distinguir mayúsculas ni tildes (la ñ sí); al tocar uno se abre su página con todas las
+  // apariciones del capítulo marcadas, y una barra abajo pasa a la anterior o la siguiente sin volver a la lista.
+  const MAX_RESULTADOS = 1000;
+  let busq = null; // { q, pq, res: [{ i, n, ini, fin }], actual }
+  const plegado = new Map();
+  // Minúsculas sin tildes y los espacios seguidos como uno, con el mapa de cada carácter al texto original.
+  function plegar(t){
+    const s = [], mapa = [];
+    let previoEsp = false;
+    for (let j = 0; j < t.length; j++) {
+      const ch = t[j];
+      if (/\s/.test(ch)) { if (!previoEsp) { s.push(" "); mapa.push(j); } previoEsp = true; continue; }
+      let p = plegado.get(ch);
+      if (p === undefined) {
+        const m = ch.toLowerCase();
+        p = m === "ñ" ? m : m.normalize("NFD").replace(/[̀-ͯ]/g, "");
+        if (p.length !== 1) p = m.length === 1 ? m : ch;
+        plegado.set(ch, p);
+      }
+      s.push(p); mapa.push(j); previoEsp = false;
+    }
+    return { s: s.join(""), mapa };
+  }
+  // El texto de un capítulo tal como lo muestra mostrarCapitulo (mismo orden de nodos), para contar las
+  // apariciones igual en la lista y en la página.
+  function textoCapitulo(i){
+    const L = lectura;
+    if (!L.textos) L.textos = new Map();
+    if (L.textos.has(i)) return L.textos.get(i);
+    let t = "", h = "";
+    const cortes = []; // dónde empieza otro bloque: en la frase de la lista va un espacio, en la página no hace falta
+    try {
+      const it = L.ep.spine[i], fuente = L.ep.txt(it.href);
+      let doc = new DOMParser().parseFromString(fuente, /html\+xml|xml/.test(it.tipo) ? "application/xhtml+xml" : "text/html");
+      if (!doc.body || doc.querySelector("parsererror")) doc = new DOMParser().parseFromString(fuente, "text/html");
+      $$(PROHIBIDOS, doc.body).forEach(e => e.remove());
+      const w = doc.createTreeWalker(doc.body, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT), partes = [];
+      let largo = 0, bloque = null, salto = false;
+      while (w.nextNode()) {
+        const n = w.currentNode;
+        if (n.nodeType === 1) { if (n.localName === "br") salto = true; continue; }
+        const b = n.parentElement && n.parentElement.closest("p, h1, h2, h3, h4, h5, h6, li, blockquote, pre, dt, dd, td, th, figcaption, div, section");
+        if ((b !== bloque || salto) && largo) cortes.push(largo);
+        bloque = b; salto = false; partes.push(n.data); largo += n.data.length;
+      }
+      t = partes.join("");
+      const e = doc.body.querySelector("h1, h2, h3");
+      h = e ? norm(e.textContent) : "";
+    } catch {}
+    const r = { t, h, cortes, ...plegar(t) };
+    L.textos.set(i, r);
+    return r;
+  }
+  function tituloDe(i){
+    const L = lectura, href = L.ep.spine[i].href;
+    let t = "";
+    const buscar = items => items.forEach(x => { if (!t && x.ruta === href) t = x.titulo; if (x.hijos) buscar(x.hijos); });
+    buscar(L.ep.toc);
+    return t || textoCapitulo(i).h || `Sección ${i + 1}`;
+  }
+  let busqToken = 0;
+  async function buscarEnLibro(q){
+    const L = lectura; if (!L) return;
+    q = norm(q);
+    const pq = plegar(q).s, token = ++busqToken, res = [];
+    if (pq.length >= 2) {
+      for (let i = 0; i < L.ep.spine.length && res.length < MAX_RESULTADOS; i++) {
+        // Cada tanto se suelta el hilo: un libro grande no congela la pantalla y una letra nueva corta esta búsqueda.
+        if (i % 6 === 5) { await espera(0); if (token !== busqToken || lectura !== L) return; }
+        const c = textoCapitulo(i);
+        for (let k = c.s.indexOf(pq), n = 0; k >= 0 && res.length < MAX_RESULTADOS; k = c.s.indexOf(pq, k + pq.length), n++)
+          res.push({ i, n, ini: c.mapa[k], fin: c.mapa[k + pq.length - 1] + 1 });
+      }
+    }
+    if (token !== busqToken || lectura !== L) return;
+    busq = { q, pq, res, actual: busq && busq.pq === pq ? busq.actual : -1 };
+    pintarResultados();
+  }
+  function pintarResultados(){
+    const L = lectura, info = $("#infoBusq"), lista = $("#resultadosBusq");
+    const q = norm($("#campoBuscar").value);
+    pintarRecientes(!q);
+    const corta = !!q && plegar(q).s.length < 2;
+    if (!L || !q || corta || !busq || busq.q !== q) {
+      info.textContent = corta ? "Escribe al menos dos letras." : q ? "Buscando…" : "";
+      lista.innerHTML = "";
+      return;
+    }
+    const res = busq.res;
+    const caps = new Set(res.map(r => r.i)).size;
+    info.textContent = !res.length ? "Sin resultados en este libro."
+      : res.length >= MAX_RESULTADOS ? `Más de ${MAX_RESULTADOS} resultados: escribe algo más largo para acotar.`
+      : `${res.length} ${res.length === 1 ? "resultado" : "resultados"}${caps > 1 ? ` en ${caps} capítulos` : ""}`;
+    const tams = L.ep.spine.map(s => s.tam), total = tams.reduce((a, b) => a + b, 0) || 1;
+    // Tramo del texto con un espacio donde empieza otro bloque (si no, «Cristo» y «VI.» de dos líneas salen pegados).
+    const tramo = (c, a, b) => {
+      let s = "", j = a;
+      for (const k of c.cortes) if (k > a && k < b) { s += c.t.slice(j, k) + " "; j = k; }
+      return (s + c.t.slice(j, b)).replace(/\s+/g, " ");
+    };
+    let html = "", cap = -1, antes = 0;
+    res.forEach((r, k) => {
+      const c = textoCapitulo(r.i);
+      if (r.i !== cap) { html += `<h3>${esc(tituloDe(r.i))}</h3>`; antes = tams.slice(0, r.i).reduce((a, b) => a + b, 0); cap = r.i; }
+      let pre = tramo(c, Math.max(0, r.ini - 70), r.ini) + (c.cortes.includes(r.ini) ? " " : ""),
+        pos = (c.cortes.includes(r.fin) ? " " : "") + tramo(c, r.fin, r.fin + 110);
+      if (r.ini > 70) pre = "…" + pre.replace(/^\S*\s/, "");
+      if (r.fin + 110 < c.t.length) pos = pos.replace(/\s\S*$/, "") + "…";
+      const pct = Math.min(100, Math.round(100 * (antes + tams[r.i] * r.ini / (c.t.length || 1)) / total));
+      html += `<button type="button" class="res" data-k="${k}"${k === busq.actual ? " aria-current=\"true\"" : ""}><span class="frase">${esc(pre.trimStart())}<b>${esc(tramo(c, r.ini, r.fin))}</b>${esc(pos.trimEnd())}</span><span class="pct">${pct} %</span></button>`;
+    });
+    lista.innerHTML = html;
+  }
+  // Búsquedas recientes (las últimas ocho, en este dispositivo), como chips mientras el campo está vacío.
+  function recientes(){ try { return JSON.parse(localStorage.getItem("lector.busquedas")) || []; } catch { return []; } }
+  function guardarReciente(q){
+    q = norm(q); if (!q) return;
+    try { localStorage.setItem("lector.busquedas", JSON.stringify([q, ...recientes().filter(x => x !== q)].slice(0, 8))); } catch {}
+  }
+  function pintarRecientes(si){
+    const r = si ? recientes() : [], caja = $("#busqRecientes");
+    caja.hidden = !r.length;
+    caja.innerHTML = r.length ? `<span>Recientes</span>${r.map(x => `<button type="button">${esc(x)}</button>`).join("")}` : "";
+  }
+  $("#busqRecientes").addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return;
+    $("#campoBuscar").value = b.textContent; pintarResultados(); buscarEnLibro(b.textContent);
+  });
+  function abrirBuscar(){
+    if (!lectura) return;
+    const campo = $("#campoBuscar");
+    campo.value = busq ? busq.q : "";
+    pintarResultados();
+    $("#dlgBuscar").showModal();
+    const a = $("#resultadosBusq .res[aria-current]");
+    if (a) { a.focus({ preventScroll: true }); a.scrollIntoView({ block: "center" }); } else campo.focus();
+  }
+  $("#btnBuscar").onclick = abrirBuscar;
+  let busqT;
+  $("#campoBuscar").addEventListener("input", e => { clearTimeout(busqT); pintarResultados(); busqT = setTimeout(() => buscarEnLibro(e.target.value), 280); });
+  $("#formBuscar").addEventListener("submit", e => {
+    e.preventDefault(); clearTimeout(busqT);
+    const q = $("#campoBuscar").value;
+    guardarReciente(q); $("#campoBuscar").blur(); buscarEnLibro(q);
+  });
+  $("#resultadosBusq").addEventListener("click", e => {
+    const b = e.target.closest(".res"); if (!b || !busq) return;
+    guardarReciente(busq.q);
+    $("#dlgBuscar").close();
+    irResultado(+b.dataset.k);
+  });
+  // Marca en el capítulo abierto todas las apariciones; data-b es su número dentro del capítulo.
+  function pintarBusqueda(){
+    const cap = $("#texto .lx-cap");
+    if (!busq || !busq.pq || !cap || !$("#vistaLectura").hasAttribute("data-buscando")) return;
+    const plano = textoPlano(cap), c = plegar(plano.texto), pq = busq.pq, hallados = [];
+    for (let k = c.s.indexOf(pq); k >= 0; k = c.s.indexOf(pq, k + pq.length)) hallados.push([c.mapa[k], c.mapa[k + pq.length - 1] + 1]);
+    // De atrás para adelante: al partir un nodo, el comienzo queda en el mismo nodo y las posiciones de antes siguen valiendo.
+    for (let n = hallados.length - 1; n >= 0; n--) envolver(rangoEntre(plano, ...hallados[n]), "b" + n, "lx-busq");
+    $$("#texto mark.lx-busq[data-n]").forEach(m => { m.dataset.b = m.dataset.n.slice(1); delete m.dataset.n; });
+  }
+  function quitarBusqueda(){
+    $$("#texto mark.lx-busq").forEach(m => { const p = m.parentNode; m.replaceWith(...m.childNodes); p.normalize(); });
+  }
+  async function irResultado(k){
+    const L = lectura; if (!L || !busq || !busq.res.length) return;
+    k = (k + busq.res.length) % busq.res.length;
+    busq.actual = k;
+    const r = busq.res[k], v = $("#vistaLectura");
+    const recien = !v.hasAttribute("data-buscando");
+    if (recien) { v.setAttribute("data-buscando", ""); $("#barraBusq").hidden = false; }
+    if (r.i !== L.i) await mostrarCapitulo(r.i, 0);
+    else if (recien) { await maquetar(); pintarBusqueda(); } // la barra achica la hoja: se vuelve a paginar
+    if (lectura !== L) return;
+    $$("#texto mark.lx-busq.actual").forEach(m => m.classList.remove("actual"));
+    let marcas = $$(`#texto mark.lx-busq[data-b="${r.n}"]`);
+    if (!marcas.length) marcas = $$("#texto mark.lx-busq").slice(0, 1);
+    marcas.forEach(m => m.classList.add("actual"));
+    irPagina(marcas[0] ? paginaDeElemento(marcas[0]) : 0, false);
+    const total = busq.res.length;
+    $("#busqTxt").textContent = `${k + 1} de ${total}${total >= MAX_RESULTADOS ? "+" : ""}`;
+    $("#barraBusq").title = `«${busq.q}»`;
+    $("#busqAnt").disabled = $("#busqSig").disabled = total < 2;
+    mostrarControles(false);
+    hito(`búsqueda: «${busq.q}» ${k + 1} de ${total}, capítulo ${lectura.i} página ${lectura.pag}`);
+  }
+  function terminarBusqueda(){
+    const v = $("#vistaLectura");
+    if (!v.hasAttribute("data-buscando")) return;
+    v.removeAttribute("data-buscando"); $("#barraBusq").hidden = true;
+    quitarBusqueda();
+    if (lectura) reajustar();
+  }
+  $("#busqAnt").onclick = () => busq && irResultado(busq.actual - 1);
+  $("#busqSig").onclick = () => busq && irResultado(busq.actual + 1);
+  $("#busqLista").onclick = abrirBuscar;
+  $("#busqCerrar").onclick = terminarBusqueda;
 
   // Enlaces del libro: una llamada a nota se muestra flotando, sin perder la página; lo demás navega.
   $("#texto").addEventListener("click", e => {
@@ -1441,7 +1643,8 @@
   $("#btnNube").onclick = () => Nube.boton();
 
   // Para las pruebas de herramientas/revisar_diseno.py: dónde va la lectura, sin tocar nada.
-  window.lectorEstado = () => lectura && { i: lectura.i, pag: lectura.pag, paginas: lectura.paginas, ancla: lectura.ancla };
+  window.lectorEstado = () => lectura && { i: lectura.i, pag: lectura.pag, paginas: lectura.paginas, ancla: lectura.ancla,
+    busqueda: busq && { q: busq.q, resultados: busq.res.length, actual: busq.actual } };
 
   // ---------- instalar ----------
   let pedirInstalar = null;

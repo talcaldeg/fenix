@@ -21,13 +21,14 @@
   --letra:"EB Garamond",Georgia,"Iowan Old Style","Palatino Linotype",serif;
   --bg:#faf6ef; --card:#fffdf8; --line:#e4d8c4; --ink:#2a1f1a; --muted:#6e5d50; --vino:#6b1d24; --oro:#8a5d14;
   --acento:#6b1d24; --acento-ink:#fff8ec; --chip:#efe4d2; --marca:rgba(232,176,74,.38); --nota:rgba(107,29,36,.16); --corr:rgba(196,60,40,.22);
+  --busq:rgba(46,138,160,.22); --busq-actual:rgba(46,138,160,.48);
   --barra:56px}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]):not([data-theme="sepia"]){color-scheme:dark;
   --bg:#16110f; --card:#231b17; --line:#3a2e27; --ink:#f2e9dc; --muted:#bfae9c; --vino:#d26a72; --oro:#e8b04a;
-  --acento:#e8b04a; --acento-ink:#1d1206; --chip:#2e241e; --marca:rgba(232,176,74,.30); --nota:rgba(210,106,114,.26); --corr:rgba(230,90,60,.32)}}
+  --acento:#e8b04a; --acento-ink:#1d1206; --chip:#2e241e; --marca:rgba(232,176,74,.30); --nota:rgba(210,106,114,.26); --corr:rgba(230,90,60,.32); --busq:rgba(110,196,216,.24); --busq-actual:rgba(110,196,216,.5)}}
 :root[data-theme="dark"]{color-scheme:dark;
   --bg:#16110f; --card:#231b17; --line:#3a2e27; --ink:#f2e9dc; --muted:#bfae9c; --vino:#d26a72; --oro:#e8b04a;
-  --acento:#e8b04a; --acento-ink:#1d1206; --chip:#2e241e; --marca:rgba(232,176,74,.30); --nota:rgba(210,106,114,.26); --corr:rgba(230,90,60,.32)}
+  --acento:#e8b04a; --acento-ink:#1d1206; --chip:#2e241e; --marca:rgba(232,176,74,.30); --nota:rgba(210,106,114,.26); --corr:rgba(230,90,60,.32); --busq:rgba(110,196,216,.24); --busq-actual:rgba(110,196,216,.5)}
 :root[data-theme="sepia"]{color-scheme:light;
   --bg:#f1e5cc; --card:#f7eedb; --line:#dccaa6; --ink:#3b2b1c; --muted:#715c45; --vino:#7a1f2b; --oro:#7a5a14;
   --acento:#7a1f2b; --acento-ink:#fbf3e2; --chip:#e8d9b8}
@@ -147,6 +148,28 @@ main.biblio{max-width:1100px; margin:0 auto; padding:18px 16px 60px}
 .fila-ctrl{display:flex; align-items:center; justify-content:space-between; gap:8px}
 #paginaTxt{font-size:15px; color:var(--muted); text-align:center; font-variant-numeric:tabular-nums}
 
+/* Buscar en el libro: resultados marcados en la página y una barra abajo para pasar de uno a otro. */
+#texto mark.lx-busq{background-color:var(--busq) !important; cursor:default}
+#texto mark.lx-busq.actual{background-color:var(--busq-actual) !important; box-shadow:0 0 0 2px var(--busq-actual)}
+#vistaLectura[data-buscando] #hoja{bottom:max(66px, calc(env(safe-area-inset-bottom) + 58px))}
+#vistaLectura[data-buscando] .pie-lectura{display:none}
+.barra-busq{position:absolute; left:50%; transform:translateX(-50%); bottom:max(8px, env(safe-area-inset-bottom)); z-index:15; display:flex; align-items:center; gap:2px;
+  background:var(--card); border:1px solid var(--line); border-radius:999px; padding:3px 6px; box-shadow:0 4px 18px rgba(0,0,0,.22); max-width:calc(100vw - 20px)}
+.barra-busq .icono:disabled{opacity:.4; cursor:default}
+#busqTxt{min-width:5.5em; text-align:center; font-size:15px; color:var(--muted); font-variant-numeric:tabular-nums; white-space:nowrap}
+#dlgBuscar .buscar{max-width:none}
+.recientes{display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin:12px 0 0; font-size:14px; color:var(--muted)}
+.recientes span{width:100%}
+.recientes button{border:1px solid var(--line); background:var(--bg); border-radius:999px; padding:5px 12px; cursor:pointer; font-size:15px}
+.info-busq{font-size:15px; color:var(--muted); margin:12px 0 4px}
+#resultadosBusq h3{font-size:13px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin:16px 0 2px}
+#resultadosBusq .res{display:flex; gap:10px; align-items:baseline; width:100%; text-align:left; border:0; border-bottom:1px solid var(--line); background:none;
+  padding:10px 6px; cursor:pointer; font-size:16px; line-height:1.35; border-radius:0}
+#resultadosBusq .res:hover,#resultadosBusq .res[aria-current]{background:var(--chip)}
+#resultadosBusq .res .frase{flex:1; min-width:0; overflow-wrap:anywhere}
+#resultadosBusq .res b{background:var(--busq-actual); border-radius:2px; font-weight:600; padding:0 1px}
+#resultadosBusq .res .pct{flex:none; font-size:13px; color:var(--muted); font-variant-numeric:tabular-nums}
+
 /* ---------- paneles, diálogos, avisos ---------- */
 dialog{border:1px solid var(--line); border-radius:16px; background:var(--card); color:var(--ink); padding:0; width:min(560px, calc(100vw - 24px)); max-height:min(86vh, 760px)}
 dialog::backdrop{background:rgba(10,6,4,.55)}
@@ -245,6 +268,7 @@ h2{break-after:avoid; page-break-after:avoid}
   <header class="barra">
     <button class="icono" id="btnVolver" type="button" title="Biblioteca" aria-label="Volver a la biblioteca"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
     <div class="titulo-barra" id="tituloLectura"></div>
+    <button class="icono" id="btnBuscar" type="button" title="Buscar en el libro" aria-label="Buscar en el libro"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>
     <button class="icono" id="btnIndice" type="button" title="Índice" aria-label="Índice"><svg viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg></button>
     <button class="icono" id="btnMarcador" type="button" title="Marcador" aria-label="Poner marcador aquí" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
     <button class="icono" id="btnNotas" type="button" title="Marcadores y notas" aria-label="Marcadores y notas"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></button>
@@ -253,6 +277,14 @@ h2{break-after:avoid; page-break-after:avoid}
   <!-- Páginas como en un libro: #texto en columnas del ancho de #marco, y se corre de a una página. -->
   <div id="hoja"><div id="marco"><div id="texto" lang="es"></div></div></div>
   <div class="pie-lectura" id="pieLectura" aria-live="polite"></div>
+  <!-- Mientras se recorren los resultados de una búsqueda, como en ReadEra. -->
+  <div class="barra-busq" id="barraBusq" hidden role="toolbar" aria-label="Resultados de la búsqueda">
+    <button class="icono" id="busqLista" type="button" title="Ver los resultados" aria-label="Ver los resultados"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>
+    <button class="icono" id="busqAnt" type="button" title="Anterior" aria-label="Resultado anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <span id="busqTxt" aria-live="polite"></span>
+    <button class="icono" id="busqSig" type="button" title="Siguiente" aria-label="Resultado siguiente"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    <button class="icono" id="busqCerrar" type="button" title="Terminar la búsqueda" aria-label="Terminar la búsqueda"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
   <div class="controles-pie" id="controlesPie">
     <div class="cap-actual" id="capActual"></div>
     <input type="range" id="deslizador" min="1" max="1" value="1" aria-label="Página del capítulo">
@@ -274,6 +306,9 @@ h2{break-after:avoid; page-break-after:avoid}
 <div id="toast" hidden role="status"></div>
 
 <dialog id="dlgIndice" class="panel"><div class="dlg-cab"><h2>Índice</h2><button class="icono" type="button" data-cerrar aria-label="Cerrar">✕</button></div><div class="dlg-cuerpo indice" id="indice"></div></dialog>
+<dialog id="dlgBuscar" class="panel"><div class="dlg-cab"><h2>Buscar en el libro</h2><button class="icono" type="button" data-cerrar aria-label="Cerrar">✕</button></div>
+  <div class="dlg-cuerpo"><form id="formBuscar" role="search"><input class="buscar" id="campoBuscar" type="search" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="Palabra o frase" aria-label="Buscar en el libro"></form>
+  <div class="recientes" id="busqRecientes" hidden></div><p class="info-busq" id="infoBusq" aria-live="polite"></p><div id="resultadosBusq"></div></div></dialog>
 <dialog id="dlgNotas" class="panel"><div class="dlg-cab"><h2>Marcadores y notas</h2><button class="icono" type="button" data-cerrar aria-label="Cerrar">✕</button></div><div class="dlg-cuerpo" id="listaNotas"></div></dialog>
 <dialog id="dlgAjustes" class="panel"><div class="dlg-cab"><h2>Letra y colores</h2><button class="icono" type="button" data-cerrar aria-label="Cerrar">✕</button></div><div class="dlg-cuerpo" id="ajustes"></div></dialog>
 <dialog id="dlgEscribir">
