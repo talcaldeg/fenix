@@ -14,7 +14,7 @@ José pertenecía a la casa de David. Por eso salió de Nazaret, en Galilea, y s
 
 Mira la secuencia de esos gestos. María da a luz, envuelve al Niño, lo recuesta. Todo está contado con una sencillez que nos deja muy cerca de ella. La Iglesia confiesa que el nacimiento del Hijo mantuvo intacta la virginidad de María.[^virgen] El evangelista nos deja contemplar a esa madre que puede ocuparse del Niño e improvisar una cuna donde solo hay un pesebre. Ella lo había esperado de todo corazón. Ahora lo cuida con sus propias manos.
 
-Se ha comparado ese misterio con el paso de la luz a través del cristal. La comparación permite asomarse a lo que confesamos sin pretender explicarlo. Puedes volver luego a los gestos de María. Qué bien se entiende que el evangelista los cuente en tan pocas palabras. Ella tiene delante a un niño al que puede sostener y cuidar. Este es el Dios al que yo he venido a buscar. Míralo como se mira a alguien que te importa y deja que se te vaya haciendo familiar.
+Se ha comparado ese misterio con el paso de la luz a través del cristal.[^cristal] La comparación permite asomarse a lo que confesamos sin pretender explicarlo. Puedes volver luego a los gestos de María. Qué bien se entiende que el evangelista los cuente en tan pocas palabras. Ella tiene delante a un niño al que puede sostener y cuidar. Este es el Dios al que yo he venido a buscar. Míralo como se mira a alguien que te importa y deja que se te vaya haciendo familiar.
 
 ### Lugar para ellos
 
@@ -50,7 +50,7 @@ El mundo puede pasar la Navidad atareado en comprar y en preparar sus fiestas, y
 
 ### El Niño en tu alma
 
-San Josemaría invitaba a pensar en la Virgen poniendo al Niño en nuestra alma como lo puso sobre la paja. Podemos cuidarlo, darle calor y ofrecerle pequeños regalos. Mira en el nacimiento esos ojos abiertos y esos brazos extendidos. Tú te acercas con pena de haberte distraído y Él te da la bienvenida. Era capaz de hacerse tan pequeño que cualquiera pudiera tomarlo en sus brazos.
+San Josemaría invitaba a pensar en la Virgen poniendo al Niño en nuestra alma como lo puso sobre la paja.[^nino] Podemos cuidarlo, darle calor y ofrecerle pequeños regalos. Mira en el nacimiento esos ojos abiertos y esos brazos extendidos. Tú te acercas con pena de haberte distraído y Él te da la bienvenida. Era capaz de hacerse tan pequeño que cualquiera pudiera tomarlo en sus brazos.
 
 Los niños, cuando crecen un poco, buscan a quien conocen y se apartan a veces de una persona extraña. Un recién nacido se deja tomar con toda sencillez. Así podemos acercarnos a Jesús. Si me avergüenza haber pensado tan poco en Él, le puedo pedir perdón ahí mismo y quedarme junto a su cuna. Ya habrá ocasión de corregir lo que estorba. Ahora puedo mirarlo y dejar que me mire.
 
@@ -59,8 +59,10 @@ Ponte de rodillas delante de Él. Puedes decirle con sencillez que quisieras est
 Señor, quiero que encuentres hogar en mi corazón. Como Tú quieras y cuando Tú quieras, siempre contigo. Quizá te consuele encontrar en el establo a alguien que te mira con cariño. Para eso vine. Quiero estar aquí, delante de Ti.
 
 [^lucas]: Cf. Lc 2, 1-5 e Is 9, 5.
-[^pesebre]: Cf. Lc 2, 6-7.
-[^virgen]: Cf. [*Catecismo de la Iglesia Católica*, n. 499](https://www.vatican.va/archive/catechism_sp/p1s2a3p2_sp.html). **N. del E.** La fe afirma la virginidad de María en el parto. La fórmula dogmática de la Asunción deja abierta la cuestión de su muerte, como explica [san Juan Pablo II en la audiencia del 25 de junio de 1997](https://www.vatican.va/content/john-paul-ii/es/audiences/1997/documents/hf_jp-ii_aud_25061997.html).
+[^pesebre]: Lc 2, 7; cf. 2, 6.
+[^virgen]: Cf. [*Catecismo de la Iglesia Católica*, n. 499](https://www.vatican.va/archive/catechism_sp/p1s2a3p2_sp.html).
+[^cristal]: Cf. *Catecismo Romano*, parte I, cap. IV, trad. de Agustín Zorita, Valencia, 1782, p. 30: «al modo que los rayos del Sol penetran el cuerpo sólido del vidrio, sin quebrarle ni hacerle daño alguno».
 [^posada]: Cf. san Josemaría Escrivá, [*Es Cristo que pasa*, n. 19](https://escriva.org/es/es-cristo-que-pasa/19/).
+[^nino]: Cf. san Josemaría Escrivá, [*Santo Rosario*, tercer misterio gozoso](https://escriva.org/es/santo-rosario/3/). N. del E.: no hemos hallado la fuente de la imagen de la Virgen que pone al Niño en nuestra alma.
 [^animales]: Cf. Is 1, 3 y Joseph Ratzinger, «El buey y el asno en el pesebre», en *El rostro de Dios*, Sígueme, Salamanca, 1983, pp. 19-25.
 [^cantico]: Cf. san Juan de la Cruz, *Cántico espiritual* B, estrofa 35.

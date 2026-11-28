@@ -4,11 +4,11 @@
 
 La colecta de la Sagrada Familia pide que practiquemos las virtudes de casa, que vivamos unidos por el amor y que podamos gozar para siempre de la alegría de la casa de Dios.[^colectafamilia] La liturgia nos invita a mirar el entorno de Jesús. El Hijo de Dios quiso llegar a una familia. Pudo haberse presentado de otra manera. Prefirió crecer junto a María y a José y santificar esa forma tan ordinaria de vivir.
 
-En la familia se aprende a amar. Uno empieza a entender lo que es el amor de donación porque alguien lo ha querido primero, porque ha recibido cuidados que jamás habría podido pagarse. En una familia fundada en el sacramento del matrimonio hay, además, un cauce particular de gracia.[^matrimonio] Agradece el amor que recibiste en casa y piensa en los que ahora esperan recibirlo de ti.
+En la familia se aprende a amar. Uno empieza a entender lo que es el amor de donación porque alguien lo ha querido primero, porque ha recibido cuidados que jamás habría podido pagarse. En una familia fundada en el sacramento del Matrimonio hay, además, un cauce particular de gracia.[^matrimonio] Agradece el amor que recibiste en casa y piensa en los que ahora esperan recibirlo de ti.
 
 La liturgia nos anima a pedir por todas las familias. Hoy puedo llevar a la oración la historia de la mía, con los bienes que hemos recibido y con lo que nos ha costado. No tengo que imaginar una casa sin problemas para acudir a la Sagrada Familia. Puedo presentar la que tengo. Y puedo hacer lo mismo con otras familias a las que quiero, porque quizá la ayuda que se me pide sea empezar por rezar por ellas.
 
-A veces la familia se vuelve un ámbito en el que cada uno defiende su comodidad, y todos esperan el cariño que les cuesta dar. Javier Echevarría insistía en que el bien de la familia merece un esfuerzo prioritario. Puedes hacer mucho por él, también si te parece que no tienes cómo intervenir en la vida de otras familias. Examina el modo en que vives con los tuyos. Las paredes por sí solas no hacen un hogar. Lo que se vive en él depende del amor que hay en los corazones de quienes lo habitan.
+A veces la familia se vuelve un ámbito en el que cada uno defiende su comodidad, y todos esperan el cariño que les cuesta dar. Javier Echevarría insistía en que el bien de la familia merece un esfuerzo prioritario.[^familia] Puedes hacer mucho por él, también si te parece que no tienes cómo intervenir en la vida de otras familias. Examina el modo en que vives con los tuyos. Las paredes por sí solas no hacen un hogar. Lo que se vive en él depende del amor que hay en los corazones de quienes lo habitan.
 
 Hay familias que pasan por dificultades que yo solo conozco de lejos. Me gustaría alentarlas y me pregunto qué puedo hacer. Puedo empezar por cuidar que en el sitio donde vivo no falte el cariño por buscar cada uno su propia satisfacción. El bien que se vive en una casa acaba llegando a otros. Quizá llegue primero a quien viene a visitarla y se sorprende de que allí se pueda hablar, descansar y ser escuchado.
 
@@ -54,6 +54,7 @@ Pide por tu familia, con todas las cosas que han pasado en ella. También si te 
 
 [^colectafamilia]: Cf. *Misal Romano*, fiesta de la Sagrada Familia de Jesús, María y José, oración colecta.
 [^matrimonio]: Cf. [*Catecismo de la Iglesia Católica*, nn. 1641-1642 y 1655-1657](https://www.vatican.va/archive/catechism_sp/p2s2c3a7_sp.html).
+[^familia]: Cf. Javier Echevarría, [carta sobre la familia, 1 de enero de 2006](https://opusdei.org/es/article/carta-del-prelado-del-opus-dei-sobre-la-familia/), donde la llama «una de las tareas más urgentes de la nueva evangelización».
 [^colosenses]: Cf. Col 3, 12.
 [^manso]: Cf. Mt 11, 29.
 [^colosensesperdon]: Cf. Col 3, 13.

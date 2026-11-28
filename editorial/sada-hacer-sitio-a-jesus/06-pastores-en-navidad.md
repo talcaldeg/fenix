@@ -4,7 +4,7 @@
 
 Se cuenta de un niño que, al recibir su dulce preferido, se lo comió con tanta prisa que después lloraba. Apenas había alcanzado a saborearlo. Algo parecido puede sucedernos con la Navidad. Llevamos tiempo preparándola, llega el día y lo pasamos tan deprisa que apenas sabemos lo que hemos recibido. Detente un poco y acércate a los pastores.
 
-Estaban en el campo, guardando sus rebaños por turnos durante la noche. Se les apareció un ángel del Señor y la gloria de Dios los envolvió con su luz. Tuvieron miedo. «Mirad, voy a anunciaros una gran alegría, que lo será para todo el pueblo», les dijo.[^anuncio] Había nacido un Salvador en la ciudad de David, y podrían reconocerlo por una señal. Encontrarían a un niño envuelto en pañales y recostado en un pesebre. Entonces oyeron a los ángeles alabar a Dios y anunciar la paz. Cuando volvieron al cielo, los pastores se pusieron en camino. Querían ver aquello que el Señor les había dado a conocer.
+Estaban en el campo, guardando sus rebaños por turnos durante la noche. Se les apareció un ángel del Señor y la gloria de Dios los envolvió con su luz. Tuvieron miedo. «Miren, voy a anunciarles una gran alegría, que lo será para todo el pueblo», les dijo.[^anuncio] Había nacido un Salvador en la ciudad de David, y podrían reconocerlo por una señal. Encontrarían a un niño envuelto en pañales y recostado en un pesebre. Entonces oyeron a los ángeles alabar a Dios y anunciar la paz. Cuando volvieron al Cielo, los pastores se pusieron en camino. Querían ver aquello que el Señor les había dado a conocer.
 
 ¿Por qué recibieron ellos la noticia antes que otros? Benedicto XVI se fijaba en dos cosas. Estaban despiertos y estaban cerca.[^homi] Las dos nos enseñan a disponer el corazón.
 
@@ -14,7 +14,7 @@ Quien sueña vive en un mundo que es solamente suyo. Puedes contar después lo q
 
 Aunque tengas los ojos abiertos, puedes pasar el día encerrado en el sueño de tus preocupaciones. Haces planes, vas de un compromiso a otro y te ocupas de lo que temes perder. Entretanto, pasan junto a ti personas y acontecimientos que apenas ves. El Evangelio te invita a despertar. Quizá al hacerlo descubras que hay mucho más en tu vida de lo que alcanzan a decirte tus preocupaciones. Puedes empezar a ver, por la fe, el mundo en que ya vives con Dios y con los demás.
 
-Qué fácil es hablar de un sueño con la seguridad de que lo hemos visto todo, y oír al otro preguntar de qué estamos hablando. Él no estuvo ahí. También nos puede pasar durante el día. Cuando me quedo enredado en lo que se me ha metido en la cabeza, los demás no tienen manera de entrar. La fe me vuelve a situar en la realidad que comparto con ellos. El Señor está actuando y hay mucha gente que se da cuenta. Yo puedo unirme a quienes lo buscan, en la tierra y en el cielo.
+Qué fácil es hablar de un sueño con la seguridad de que lo hemos visto todo, y oír al otro preguntar de qué estamos hablando. Él no estuvo ahí. También nos puede pasar durante el día. Cuando me quedo enredado en lo que se me ha metido en la cabeza, los demás no tienen manera de entrar. La fe me vuelve a situar en la realidad que comparto con ellos. El Señor está actuando y hay mucha gente que se da cuenta. Yo puedo unirme a quienes lo buscan, en la tierra y en el Cielo.
 
 ¿Estoy despierto para lo que Tú haces, Señor? A veces conozco perfectamente lo que me pasa por dentro y, sin embargo, apenas me entero de lo que me estás diciendo. Tú puedes abrirme los ojos. Haz que esté atento como los pastores, dispuesto a ponerme en camino en cuanto entienda adónde me llamas.
 
@@ -54,8 +54,8 @@ Quizá me toca cumplir con puntualidad algo establecido para todos. Parece muy p
 
 Tú me enseñas, Jesús, desde tu pequeñez. Quiero estar despierto para escuchar el anuncio y tener la sencillez de ir enseguida a donde Tú estás. María se llamó esclava del Señor, y Dios hizo en ella cosas grandes.[^maria] Pídele que te lleve con José y con los pastores. Al llegar, detente. Deja que la humildad de Dios te enseñe cuánto te ama.
 
-[^anuncio]: Cf. Lc 2, 8-20.
-[^homi]: Benedicto XVI, [homilía de Nochebuena, 24 de diciembre de 2009](https://www.vatican.va/content/benedict-xvi/es/homilies/2009/documents/hf_ben-xvi_hom_20091224_christmas.html). **N. del E.** El predicador menciona 2007. El desarrollo sobre el sueño, la vigilia y la cercanía está en la homilía de 2009.
+[^anuncio]: Lc 2, 10; cf. 2, 8-20.
+[^homi]: Benedicto XVI, [homilía de Nochebuena, 24 de diciembre de 2009](https://www.vatican.va/content/benedict-xvi/es/homilies/2009/documents/hf_ben-xvi_hom_20091224_christmas.html). N. del E.: el predicador menciona 2007. El desarrollo sobre el sueño, la vigilia y la cercanía está en la homilía de 2009.
 [^surco]: San Josemaría Escrivá, [*Surco*, n. 282](https://escriva.org/es/surco/282/).
 [^nicodemo]: Cf. Jn 3, 1-12 y 19, 39-40.
 [^samaritana]: Cf. Jn 4, 16-30.

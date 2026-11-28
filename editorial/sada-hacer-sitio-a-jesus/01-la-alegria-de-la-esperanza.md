@@ -26,13 +26,13 @@ Es el mismo Señor que viene cada Navidad, el que vendrá en su gloria, el que m
 
 ### La gran esperanza
 
-Es bueno tener esperanzas pequeñas. Quisiera que saliera bien un encargo, que mejorara la salud de una persona querida, que diera fruto una conversación. Me ilusiona la próxima comunión. Con estas esperanzas voy andando cada día. Benedicto XVI recuerda que todas ellas necesitan una esperanza mayor. Solo Dios puede prometernos y darnos aquello que nuestras fuerzas jamás alcanzarían.[^gran]
+Es bueno tener esperanzas pequeñas. Quisiera que saliera bien un encargo, que mejorara la salud de una persona querida, que diera fruto una conversación. Me ilusiona la próxima Comunión. Con estas esperanzas voy andando cada día. Benedicto XVI recuerda que todas ellas necesitan una esperanza mayor. Solo Dios puede prometernos y darnos aquello que nuestras fuerzas jamás alcanzarían.[^gran]
 
 Pensemos qué ocurre cuando una de las esperanzas pequeñas se viene abajo. A lo mejor habíamos puesto en aquel proyecto todo nuestro empeño. Tal vez nos preocupa la situación de la Iglesia o nos da pena ver que alguien se aleja de la fe. Dios es más grande que esas dificultades. De las que nosotros vemos con tanta inquietud, Él puede sacar mucha santidad. Creerlo me permite ocuparme de lo que me corresponde, sin comunicar a todo el que se me acerca mi propio abatimiento.
 
 Al principio de *Spe salvi*, Benedicto XVI recoge las palabras de san Pablo sobre la salvación en esperanza.[^spe] La esperanza es una gracia que nos permite afrontar el presente. El presente puede ser fatigoso. Hay achaques, problemas en casa y esfuerzos que dan muy poca respuesta. Puedo aceptar el camino cuando sé que conduce a una meta digna del esfuerzo, y que Dios mismo me la asegura con su promesa. Tengo puesta la confianza en Él, en su bondad y en su poder para llevarme consigo.
 
-San Pablo les recuerda a los efesios cómo era su vida antes de conocer a Cristo. Estaban sin esperanza y sin Dios en el mundo.[^efesios] Podían acudir a sus mitos y a sus dioses, pero seguían sin saber qué esperar de su futuro. San Agustín pasó por doctrinas que le prometían la verdad y que acabaron dejándolo insatisfecho. Su corazón halló descanso cuando encontró a Dios.[^agustin] Nosotros hemos recibido esa noticia. Al final de la vida nos espera Alguien. Los que mueren en el Señor quedan en sus manos. El duelo duele, y la fe nos concede mirar a quienes han muerto con una esperanza que llega más allá del sepulcro.
+San Pablo les recuerda a los efesios cómo era su vida antes de conocer a Cristo. Estaban sin esperanza y sin Dios en el mundo.[^efesios] Podían acudir a sus mitos y a sus dioses, pero seguían sin saber qué esperar de su futuro. San Agustín pasó por doctrinas que le prometían la verdad y que acabaron dejándolo insatisfecho. Su corazón halló descanso cuando encontró a Dios.[^agustin] Nosotros hemos recibido esa noticia. Al final de la vida nos espera Alguien. Los que mueren en el Señor quedan en sus manos.[^apocalipsis] El duelo duele, y la fe nos concede mirar a quienes han muerto con una esperanza que llega más allá del sepulcro.
 
 Ante la sepultura, en la rima de Bécquer se oye el lamento: «¡Dios mío, qué solos se quedan los muertos!».[^becquer] Basta haber estado una vez junto al cadáver de alguien querido para entender la pena de ese verso. ¿Se han quedado solos quienes han muerto en el Señor? Piensa en Dios, en los ángeles y en los santos. Aquel que viene a ti ahora y te acompaña mientras todavía estás en el camino sabe también cómo recibirte al final. Esto cambia hasta el modo en que uno se despide. Puede llorar y dar gracias a la vez.
 
@@ -55,12 +55,13 @@ María creyó en la generosidad de Dios y se abandonó a Él. Su gloria me dice 
 [^adviento]: Benedicto XVI, [homilía de las primeras vísperas del I Domingo de Adviento, 2 de diciembre de 2006](https://www.vatican.va/content/benedict-xvi/es/homilies/2006/documents/hf_ben-xvi_hom_20061202_i-vespri-avvento.html).
 [^pastor]: Cf. Is 40, 9-11.
 [^desierto]: Cf. Is 35, 1-7.
-[^cervantes]: Miguel de Cervantes, [*La gitanilla*](https://es.wikisource.org/wiki/P%C3%A1gina%3ACervantes_-_Novelas_ejemplares%2C_1883.djvu/62), en *Novelas ejemplares*. **N. del E.** El predicador recuerda el pasaje como un diálogo entre don Quijote y Sancho.
+[^cervantes]: Miguel de Cervantes, [*La gitanilla*](https://es.wikisource.org/wiki/P%C3%A1gina%3ACervantes_-_Novelas_ejemplares%2C_1883.djvu/62), en *Novelas ejemplares*. N. del E.: el predicador recuerda el pasaje como un diálogo entre don Quijote y Sancho.
 [^gran]: Cf. Benedicto XVI, [*Spe salvi*, n. 31](https://www.vatican.va/content/benedict-xvi/es/encyclicals/documents/hf_ben-xvi_enc_20071130_spe-salvi.html).
 [^spe]: Cf. Rm 8, 24 y Benedicto XVI, *Spe salvi*, nn. 1-2.
 [^efesios]: Cf. Ef 2, 12 y *Spe salvi*, n. 2.
 [^agustin]: Cf. san Agustín, *Confesiones*, I, 1, 1 y libros V y VII.
 [^montefalco]: Cf. [*Don Pedro Casciaro: los inicios de una realidad (II)*](https://opusdei.org/es-mx/article/don-pedro-casciaro-los-inicios-de-una-realidad-ii/). El episodio se recoge en la forma narrativa del predicador, que condensa las gestiones.
+[^apocalipsis]: Cf. Ap 14, 13.
 [^meta]: Cf. Flp 3, 13-14.
 [^becquer]: Gustavo Adolfo Bécquer, [*Rimas*, LXXIII](https://es.wikisource.org/wiki/Rima_LXXIII).
 [^abandono]: Cf. Nm 20, 7-13 y 2 S 24, 1-17.

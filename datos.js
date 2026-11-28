@@ -1607,7 +1607,7 @@ window.FENIX = {
       delibris: null,
       parecidos: ["sada-trabajar-para-la-eternidad", "escriva-es-cristo-que-pasa", "benson-misterio-de-la-natividad"],
       recomendado: false,
-      imagen: {"src": "img/portadas/sada-hacer-sitio-a-jesus.jpg", "credito": {"es": "El Greco, «Adoración de los pastores», 1612-1614", "en": "El Greco, “The Adoration of the Shepherds,” 1612-1614"}, "url": "https://commons.wikimedia.org/wiki/File:La_adoraci%C3%B3n_de_los_pastores_(El_Greco).jpg"},
+      imagen: {"src": "img/portadas/sada-hacer-sitio-a-jesus.jpg", "credito": {"es": "Pieter Bruegel el Viejo, «El censo de Belén» (detalle), 1566", "en": "Pieter Bruegel the Elder, “The Census at Bethlehem” (detail), 1566"}, "url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Numbering_at_Bethlehem_-_Google_Art_Project.jpg"},
       archivos: {"epub": "libros/sada-hacer-sitio-a-jesus.epub", "pdf": "libros/sada-hacer-sitio-a-jesus.pdf"}
     },
 

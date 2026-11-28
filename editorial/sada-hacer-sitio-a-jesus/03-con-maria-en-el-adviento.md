@@ -24,7 +24,7 @@ Cuánto habría podido inquietarse por decisiones que venían de muy lejos y que
 
 Tenemos muy a mano un ejercicio para aprenderlo. Puedes rezar el Rosario pidiéndole cosas a la Virgen. Lo hacemos al pedir que ruegue por nosotros y también cuando nos ponemos bajo su amparo. Puedes, además, rezarlo con ella. Qué distinto resulta contemplar un misterio junto a alguien que lo ha vivido y que conoce de cerca a la Persona que tú quieres encontrar.
 
-María puede enseñarme a buscar el contenido de cada misterio. Quizá he rezado muchas veces las mismas avemarías y sigo sin detenerme en lo que miro junto a ella. Si contemplo a Jesús en Nazaret, puedo preguntarle cómo era la vida al lado de su Hijo. Cuando medito su bautismo o su partida al desierto, puedo preguntarme cómo lo acompañaba ella. Este modo de rezar hace que yo también guarde algo de lo que he visto y vuelva a ello cuando me haga falta.
+María puede enseñarme a buscar el contenido de cada misterio. Quizá he rezado muchas veces las mismas avemarías y sigo sin detenerme en lo que miro junto a ella. Si contemplo a Jesús en Nazaret, puedo preguntarle cómo era la vida al lado de su Hijo. Cuando medito su Bautismo o su partida al desierto, puedo preguntarme cómo lo acompañaba ella. Este modo de rezar hace que yo también guarde algo de lo que he visto y vuelva a ello cuando me haga falta.
 
 Piensa en una orquesta. Hace falta que cada instrumento entre a su tiempo y que todos estén afinados. Cuando rezo bien el Rosario, mi corazón se va armonizando con el de María. Hará bien buscar un lugar donde pueda estar atento. Y, en cada misterio, preguntarle qué vio ella, qué le pasó por dentro, qué descubrió de su Hijo. Bernadette rezó el Rosario ante la Virgen en Lourdes y los niños de Fátima aprendieron a acudir a él. Tú también puedes pedirle a María que rece contigo.
 
@@ -38,7 +38,7 @@ Entre el día de la Anunciación y el de Navidad, María vivió una espera disti
 
 Al hablar de la fe eucarística de María, san Juan Pablo II se fija en lo que sucedió durante la Visitación. Aquella mujer llevaba consigo al Hijo de Dios. Lo llevaba de modo real, aunque todavía nadie pudiera verlo. El papa relaciona la fe con que María lo recibió al decir que sí con la fe que se nos pide al comulgar.[^eucaristia] Puedo volver sobre eso antes de acercarme a recibir al Señor. María, quisiera guardar tu recogimiento y tu deseo cuando se me concede tener conmigo al mismo Jesús.
 
-Acaso el tiempo de la noche, lo último que leo o aquello que permito que me lleve de un pensamiento a otro, influya en el modo en que llego a la comunión. Vale la pena cuidar esos detalles. Quiero llegar con un corazón que haya hecho sitio a lo que Tú me das. Si me he distraído, puedo volver a ocuparme de ello con la sencillez de quien conoce el camino de regreso.
+Acaso el tiempo de la noche, lo último que leo o aquello que permito que me lleve de un pensamiento a otro, influya en el modo en que llego a la Comunión. Vale la pena cuidar esos detalles. Quiero llegar con un corazón que haya hecho sitio a lo que Tú me das. Si me he distraído, puedo volver a ocuparme de ello con la sencillez de quien conoce el camino de regreso.
 
 Y no solo puedo entrar yo en el corazón de María. También puedo traerla conmigo a las cosas de mi día. Déjale decirte cómo estar ante Jesús. Piensa cuánto aprendería José de ella en el camino hacia Belén, al ver su manera de llevar la espera y atender a lo que iba haciendo Dios. Si le pido que me enseñe, quizá descubra que lo primero que me toca en ese momento es callar un poco, o dar la importancia justa a algo que me ha inquietado.
 
@@ -46,13 +46,13 @@ Y no solo puedo entrar yo en el corazón de María. También puedo traerla conmi
 
 Cuando san Francisco de Asís preparó en Greccio aquella representación del nacimiento, reunió paja, acercó un buey y un asno, y allí se celebró la Eucaristía. Qué hermoso es un nacimiento si nos permite reconocer quién está en el centro.[^greccio] Puedes pasar un rato delante de él pensando en el amor con que María y José esperaban al Niño. A medida que se acerca la Navidad, los días de la liturgia hacen más insistente la súplica para que venga. Hazla tuya.
 
-Hay nacimientos de toda clase. Unos se arman con mucho cuidado y otros con los materiales más sencillos. Los miro de otro modo cuando me acuerdo de lo que quiso celebrar san Francisco. En el centro está Jesús. El cariño que pongo en preparar el nacimiento me puede ayudar a preparar también mi comunión. Así aprenderé a decir con la Virgen, sin apresurarme, que deseo que venga y que quisiera encontrarlo con todo mi corazón.
+Hay nacimientos de toda clase. Unos se arman con mucho cuidado y otros con los materiales más sencillos. Los miro de otro modo cuando me acuerdo de lo que quiso celebrar san Francisco. En el centro está Jesús. El cariño que pongo en preparar el nacimiento me puede ayudar a preparar también mi Comunión. Así aprenderé a decir con la Virgen, sin apresurarme, que deseo que venga y que quisiera encontrarlo con todo mi corazón.
 
 Señora del Adviento, Señora de los brazos vacíos, acompáñanos en el camino. Visítanos como visitaste a Isabel. Nuestros corazones tienen frío y necesitan que nazca en ellos tu Hijo. Trae contigo tu deseo de tenerlo cerca y enséñanos a esperarlo. Así podremos gozar contigo cuando tus brazos estén llenos.[^oracion]
 
 María dio a luz al Niño y lo puso en el pesebre. Procura entrar en lo que san Lucas quiso mostrarnos al hablar de su corazón. Guarda tú también las maravillas de Dios, medítalas y hazlas tuyas. Estarás aprendiendo de la que mejor supo aguardar a Jesús.
 
-[^lucas]: Cf. Lc 2, 19.51.
+[^lucas]: Lc 2, 19; cf. 2, 51.
 [^ambrosio]: Cf. san Ambrosio, *Exposición del Evangelio según san Lucas*, II, 26.
 [^magnificat]: Cf. Lc 1, 46-49 y Jn 1, 14.
 [^eucaristia]: Cf. san Juan Pablo II, [*Ecclesia de Eucharistia*, n. 55](https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_20030417_eccl-de-euch.html).
