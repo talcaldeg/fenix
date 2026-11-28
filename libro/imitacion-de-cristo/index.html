@@ -137,7 +137,7 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
   /* Escritorio: portada grande y descargas fijas a la izquierda, texto a la derecha. Celular: título, portada, descargas y texto. */
   .ficha{display:grid; grid-template-columns:320px minmax(0,1fr); grid-template-areas:"lado cabeza" "lado cuerpo"; column-gap:44px; align-items:start}
   .ficha .lado{grid-area:lado; position:sticky; top:20px} .ficha .cabeza{grid-area:cabeza} .ficha .cuerpo{grid-area:cuerpo; max-width:640px}
-  .ficha .lado .botones{flex-direction:column} .ficha .lado .btn{justify-content:center}
+  .ficha .lado .botones{flex-direction:column} .ficha .lado .btn{justify-content:center; text-align:center}
   @media (max-width:760px){.ficha{grid-template-columns:1fr; grid-template-areas:"cabeza" "lado" "cuerpo"} .ficha .lado{position:static} .ficha img{max-width:150px} .ficha .lado .botones{flex-direction:row}}
   .ficha img{width:100%; height:auto; aspect-ratio:2/3; object-fit:cover; border-radius:10px; background:var(--chip)}
   h1{font-size:clamp(28px,5vw,38px); line-height:1.15; margin:0 0 8px}
@@ -157,8 +157,20 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
   .circ{display:inline-flex; gap:4px; vertical-align:middle; margin-right:8px}
   .circ i{width:12px; height:12px; border-radius:50%; border:1px solid var(--muted); opacity:.45}
   .circ i.on{background:var(--oro); border-color:var(--oro); opacity:1}
-  ul.parecidos{padding-left:20px}
-  ul.parecidos li{margin:4px 0}
+  /* Enlaces (28-nov-2026, él: «están muy feos los subrayados»): en la prosa, subrayado fino, separado de la letra y
+     tenue, que toma el color entero al pasar el mouse; en listas de títulos, sin subrayado en reposo. */
+  a{text-decoration-thickness:1px; text-underline-offset:.22em; text-decoration-color:color-mix(in srgb, currentColor 35%, transparent); transition:text-decoration-color .15s}
+  a:hover{text-decoration-color:currentColor}
+  ul.parecidos{list-style:none; padding:0; margin:0 0 8px; border-top:1px solid var(--line)}
+  ul.parecidos li{margin:0; padding:9px 0; border-bottom:1px solid var(--line); color:var(--muted); font-size:16px; line-height:1.4}
+  ul.parecidos a{font-weight:600; font-size:17px; text-decoration:none}
+  ul.parecidos a:hover{text-decoration:underline}
+  p.ver-seccion{margin:10px 0 0}
+  p.ver-seccion a{font:600 16px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none}
+  p.ver-seccion a:hover{text-decoration:underline}
+  .creditos{margin-top:28px; padding-top:14px; border-top:1px solid var(--line)}
+  .creditos .meta{margin:0 0 6px; font-size:14px}
+  .creditos a{color:inherit}
 
   footer{border-top:1px solid var(--line); padding:40px 0 26px; color:var(--muted); font:14px/1.55 var(--letra); font-size-adjust:.46}
   footer a.auspicio{display:inline-flex; align-items:center; gap:6px; vertical-align:bottom} footer a.auspicio img{border-radius:4px; flex:none}
@@ -358,10 +370,10 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
       <ul class="parecidos"><li><a href="../marmion-vida-del-alma/">Jesucristo, vida del alma</a> · Beato Columba Marmion, O.S.B.</li><li><a href="../escriva-amigos-de-dios/">Amigos de Dios</a> · San Josemaría Escrivá</li><li><a href="../para-mi-vivir-es-cristo/">Para mí, vivir es Cristo</a> · Rodolfo Valdés (ed.)</li></ul>
       <h2>Más en Lectura espiritual</h2>
       <ul class="parecidos mas-cat"><li><a href="../../libro/preparacion-para-la-muerte/">Preparación para la muerte</a> · San Alfonso María de Ligorio (trad. Joaquín Roca y Cornet)</li><li><a href="../../libro/introduccion-a-la-vida-devota/">Introducción a la vida devota</a> · San Francisco de Sales (trad. Francisco de Quevedo)</li><li><a href="../../libro/diferencia-entre-lo-temporal-y-eterno/">Diferencia entre lo temporal y eterno</a> · Juan Eusebio Nieremberg</li><li><a href="../../libro/confesiones/">Confesiones</a> · San Agustín de Hipona</li><li><a href="../../libro/historia-de-un-alma/">Historia de un alma</a> · Santa Teresa del Niño Jesús y de la Santa Faz</li><li><a href="../../libro/de-la-eucaristia-a-la-trinidad/">De la Eucaristía a la Trinidad</a> · Marie-Vincent Bernadot, O.P.</li></ul>
-      <p class="meta"><a href="../../categoria/lectura/">Ver toda la sección (51 libros)</a></p>
+      <p class="ver-seccion"><a href="../../categoria/lectura/">Ver toda la sección (51 libros) →</a></p>
       <div class="botones"><a class="btn" href="../../?abrir=imitacion-de-cristo">Abrir en la biblioteca</a><a class="btn" href="../../#biblioteca">Ver toda la biblioteca</a></div>
-      <p class="meta">Fuente: <a href="https://archive.org/details/imitacion-de-cristo-de-fray-luis-de-granada" rel="noopener">Transcripción de 2009 de la edición de 1817, en Internet Archive (dominio público); sin las notas al pie del transcriptor, con nota y portada de Proyecto Fénix</a></p>
-      <p class="meta">Portada: <a href="https://commons.wikimedia.org/wiki/File:El_Greco_-_Christ_Carrying_the_Cross_-_Google_Art_Project.jpg" rel="noopener">El Greco, «Cristo con la cruz», c. 1590</a> (dominio público, Wikimedia Commons)</p>
+      <div class="creditos"><p class="meta">Fuente: <a href="https://archive.org/details/imitacion-de-cristo-de-fray-luis-de-granada" rel="noopener">Transcripción de 2009 de la edición de 1817, en Internet Archive (dominio público); sin las notas al pie del transcriptor, con nota y portada de Proyecto Fénix</a></p>
+      <p class="meta">Portada: <a href="https://commons.wikimedia.org/wiki/File:El_Greco_-_Christ_Carrying_the_Cross_-_Google_Art_Project.jpg" rel="noopener">El Greco, «Cristo con la cruz», c. 1590</a> (dominio público, Wikimedia Commons)</p></div>
     </div>
   </div>
 </main>
