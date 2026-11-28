@@ -30,7 +30,7 @@
 //   libre (p. ej. una fotografía CC BY-SA de Commons): aviso dice la licencia.
 
 window.FENIX = {
-  actualizado: "26-nov-2026", // poner la fecha al cambiar el catálogo
+  actualizado: "28-nov-2026", // poner la fecha al cambiar el catálogo
   contacto: {
     // Destino de los formularios (FormSubmit). Cambiarlo aquí si se usa otra casilla.
     formularios: "https://formsubmit.co/ajax/talcaldeg@gmail.com",
@@ -1545,7 +1545,40 @@ window.FENIX = {
       },
       fuente: { texto: "Meditaciones del P. Ricardo Sada Fernández en medita.cc; edición de Proyecto Fénix con autorización del autor, gratis y sin fines comerciales", url: "https://medita.cc" },
       delibris: null,
-      parecidos: ["trabajar-bien-trabajar-por-amor", "escriva-surco", "escriva-amigos-de-dios"]
+      parecidos: ["sada-hacer-sitio-a-jesus", "trabajar-bien-trabajar-por-amor", "escriva-surco", "escriva-amigos-de-dios"]
+    },
+
+    {
+      id: "sada-hacer-sitio-a-jesus",
+      titulo: "Hacer sitio a Jesús",
+      autor: "Ricardo Sada Fernández",
+      anio: "2026",
+      idioma: "es",
+      categoria: "lectura",
+      resumen: {"es": "Segundo tomo de las meditaciones de medita.cc en Proyecto Fénix. En once meditaciones, el P. Ricardo Sada Fernández recorre el Adviento y la Navidad hasta la Epifanía. La esperanza y la conversión preparan la espera con María. Después de la Visitación, el lector llega al pesebre y escucha el anuncio a los pastores. Los últimos capítulos pasan por san Esteban, la vida en familia y la gratitud al terminar el año, antes de acompañar a los Magos en su adoración.", "en": "Volume two of Proyecto Fénix’s edition of the medita.cc meditations. In eleven meditations, Fr. Ricardo Sada Fernández follows the season from Advent and Christmas to Epiphany. Hope and conversion prepare the reader to wait with Mary. After the Visitation, the reader reaches the manger and hears the news announced to the shepherds. The closing chapters turn to Saint Stephen, family life, and thanksgiving at the end of the year before joining the Magi in adoration."},
+      porque: {"es": "Para acompañar el tiempo de Navidad con ratos de oración. Puedes leerlo seguido o volver al capítulo del día. Las escenas del Evangelio llevan a preguntas concretas sobre cómo recibir una visita, cuidar a los de casa o dar gracias por el año vivido.", "en": "For times of prayer through Advent and Christmas. You can read it straight through or return to the meditation for the day. The Gospel scenes lead to concrete questions about welcoming a visitor, caring for those at home, and giving thanks for the year just lived."},
+      citas: ["Dios viene, y viene a salvarnos. Antes de anunciárselo a otro, anúnciatelo a ti mismo.", "En la Navidad vemos la humildad de Dios. El Hijo se deja encontrar como un niño que necesita que lo cuiden.", "El mismo amor que mueve las estrellas sostiene también tu camino."],
+      externos: [{"formato": "web", "escuchar": true, "texto": "medita.cc (Adviento)", "url": "https://medita.cc/index.php/meditaciones-sp-1033568393/tiempos-liturgicos/adviento"}, {"formato": "web", "escuchar": true, "texto": "medita.cc (Tiempo de Navidad)", "url": "https://www.medita.cc/index.php/meditaciones-sp-1033568393/tiempos-liturgicos/navidad/tiempo-de-navidad"}],
+      audios: [
+        {"titulo": "En Adviento renovar la alegría de la esperanza", "url": "https://medita.cc/audios/adviento/En_Adviento_esperanza.mp3"},
+        {"titulo": "Constante conversión", "url": "https://medita.cc/audios/adviento/Constante_conversion.mp3"},
+        {"titulo": "Con María en el Adviento", "url": "https://medita.cc/audios/adviento/Con_Maria_en_Adviento_.mp3"},
+        {"titulo": "La alegría de la Visitación", "url": "https://medita.cc/audios/por_temas/m/maria/La_alegria_Visitacion.mp3"},
+        {"titulo": "Posada o establo", "url": "https://medita.cc/audios/navidad/Posada_o_establo.mp3"},
+        {"titulo": "Pastores en Navidad", "url": "https://medita.cc/audios/navidad/pastoresennavidad.mp3"},
+        {"titulo": "Navidad transformante", "url": "https://medita.cc/audios/navidad/Navidad_transformante.mp3"},
+        {"titulo": "San Esteban Protomártir", "url": "https://medita.cc/audios/navidad/San_Esteban_Protomartir.mp3"},
+        {"titulo": "Virtudes familiares", "url": "https://medita.cc/audios/navidad/Virtudes_familiares.mp3"},
+        {"titulo": "Fin de año: acción de gracias", "url": "https://medita.cc/audios/navidad/Accion_gracias_Fin_Ano.mp3"},
+        {"titulo": "Sigue la Estrella", "url": "https://medita.cc/audios/navidad/Sigue_la_Estrella.mp3"}
+      ],
+      editorial: {"es": "Tomo 2 de medita.cc. Edición de once meditaciones orales con autorización del autor. Reúne al comienzo las oraciones para cada rato de meditación y da las referencias al final de cada capítulo. Preparada con ayuda de inteligencia artificial y cotejo de pasajes del audio y sus fuentes.", "en": "Volume two of medita.cc. Eleven spoken meditations edited with the author’s permission. The customary prayers appear at the start and references at the end of each chapter. Prepared with the help of artificial intelligence and by checking passages against the recordings and cited sources."},
+      fuente: {"texto": "Meditaciones de Adviento y Navidad del P. Ricardo Sada Fernández en medita.cc. Edición gratuita de Proyecto Fénix con autorización del autor.", "url": "https://medita.cc"},
+      delibris: null,
+      parecidos: ["sada-trabajar-para-la-eternidad", "escriva-es-cristo-que-pasa", "benson-misterio-de-la-natividad"],
+      recomendado: false,
+      imagen: {"src": "img/portadas/sada-hacer-sitio-a-jesus.jpg", "credito": {"es": "El Greco, «Adoración de los pastores», 1612-1614", "en": "El Greco, “The Adoration of the Shepherds,” 1612-1614"}, "url": "https://commons.wikimedia.org/wiki/File:La_adoraci%C3%B3n_de_los_pastores_(El_Greco).jpg"},
+      archivos: {"epub": "libros/sada-hacer-sitio-a-jesus.epub", "pdf": "libros/sada-hacer-sitio-a-jesus.pdf"}
     },
 
     {
