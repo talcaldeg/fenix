@@ -152,6 +152,16 @@
    "portada": "img/portadas/sada-trabajar-para-la-eternidad.jpg"
   },
   {
+   "id": "sada-hacer-sitio-a-jesus",
+   "idioma": "es",
+   "titulo": "Hacer sitio a Jesús",
+   "autor": "Ricardo Sada Fernández",
+   "epub": "libros/sada-hacer-sitio-a-jesus.epub",
+   "bytes": 488104,
+   "sha": "34eefd470ac1db51eecea00b548c39bd7b6e01fd11af67c61466740eed137e50",
+   "portada": "img/portadas/sada-hacer-sitio-a-jesus.jpg"
+  },
+  {
    "id": "apologia-de-socrates",
    "idioma": "es",
    "titulo": "Apología de Sócrates",
