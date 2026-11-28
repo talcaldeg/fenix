@@ -158,6 +158,19 @@ def revisar(raiz, capturas=None):
                     fallas.append(f"{donde}: scroll horizontal ({ancho}px en {w}px)")
                 for e in errores:
                     fallas.append(f"{donde}: error de JavaScript: {e}")
+                # Rendimiento (28-nov-2026): las listas largas usan content-visibility y lo de fuera de pantalla mide
+                # una altura de reserva; los enlaces a una sección (#encuadernadores, que se comparte, y #otra-humanidad)
+                # deben llegar igual a ella, con su título arriba de la pantalla y no cientos de px corrido.
+                if vista == "editorial":
+                    for sec in ("encuadernadores", "otra-humanidad"):
+                        ps = nav.new_page(viewport={"width": w, "height": h})  # como quien abre el enlace compartido
+                        ps.goto(f"{base}#{sec}")
+                        esperar_red(ps)
+                        ps.wait_for_timeout(300)
+                        top = ps.evaluate(f"document.getElementById('{sec}').getBoundingClientRect().top")
+                        ps.close()
+                        if not (-5 <= top <= h * 0.4):
+                            fallas.append(f"{w}x{h} #{sec}: el salto deja la sección a {round(top)}px del borde de arriba")
                 # Una sola letra (20-nov-2026): todo texto visible va en EB Garamond (var(--letra)); solo el código
                 # (pre, code) va en monoespaciada. Antes convivían 49 reglas en system-ui con la Garamond.
                 if w == VENTANAS[0][0] or w < 760:

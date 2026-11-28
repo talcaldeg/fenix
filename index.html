@@ -1774,6 +1774,26 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
   .obra-acc{margin:0; display:flex; flex-wrap:wrap; gap:4px 18px; font:600 14px/1.33 var(--letra); font-size-adjust:.46}
   .obra-acc a{text-decoration:none}
 
+  /* Rendimiento (28-nov-2026): las listas largas (biblioteca, editorial, encuadernadores, citas) dejan de dibujar lo que
+     está fuera de la pantalla. Cada vista tiene miles de elementos y el celular los diseñaba todos al abrirla (1-2 s).
+     El tamaño de reserva es la mediana medida a cada ancho; «auto» recuerda el real una vez visto, así no salta. */
+  #catalogo .fila:not(.cab), #listaEditorial > .caja.ed, #listaBuscados > .buscado, #listaCitas > .cita{content-visibility:auto}
+  html.saltando :is(#listaEditorial > .caja.ed, #listaBuscados > .buscado, #bloqueEdFenix){content-visibility:visible}
+  #catalogo .fila:not(.cab){contain-intrinsic-height:auto 87px}
+  #listaEditorial > .caja.ed{contain-intrinsic-height:auto 224px}
+  #listaBuscados > .buscado{contain-intrinsic-height:auto 69px}
+  #listaCitas > .cita{contain-intrinsic-height:auto 140px}
+  /* En el inicio, el bloque de la editorial (unas 40 tarjetas, bajo el pliegue) se diseña recién al acercarse. El margen
+     negativo con su relleno deja lugar a las repisas, que salen medio hueco por los lados y que el bloque recortaría. */
+  #bloqueEdFenix{content-visibility:auto; contain-intrinsic-height:auto 6300px; margin-inline:-10px; padding-inline:10px}
+  @media (max-width:700px){
+    #bloqueEdFenix{contain-intrinsic-height:auto 10100px}
+    #catalogo .fila:not(.cab){contain-intrinsic-height:auto 113px}
+    #listaEditorial > .caja.ed{contain-intrinsic-height:auto 410px}
+    #listaBuscados > .buscado{contain-intrinsic-height:auto 130px}
+    #listaCitas > .cita{contain-intrinsic-height:auto 150px}
+  }
+
   .grilla{display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:18px}
   @media (max-width:600px){.grilla{grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px} .portada .t{font-size:15px}}
   /* Portada: 4 tarjetas por fila (2 en pantallas angostas), del mismo ancho siempre.
@@ -3235,8 +3255,7 @@ function iniciar(){
     const c = $("#fCategoria").value, f = $("#fFormato").value;
     const nl = $("#fNoLeidos").checked, fv = $("#fFavoritos").checked;
     return libros().filter(l => {
-      const texto = (l.titulo + " " + l.autor).toLowerCase().normalize("NFD").replace(/\p{Diacritic}/gu, "");
-      if (q && !texto.includes(q)) return false;
+      if (q && !textoBusqueda(l).includes(q)) return false;
       if (c && l.categoria !== c) return false;
       if (f === "comprar" && descargable(l)) return false;
       if (f && f !== "comprar" && !formatos(l).includes(f)) return false;
@@ -3244,6 +3263,13 @@ function iniciar(){
       if (fv && !favoritos[l.id]) return false;
       return true;
     });
+  }
+  // Título y autor normalizados de cada libro, calculados una vez (por idioma, porque libros() trae el título del idioma).
+  const cacheBusqueda = new Map();
+  function textoBusqueda(l){
+    const k = lang + "|" + l.id;
+    if (!cacheBusqueda.has(k)) cacheBusqueda.set(k, (l.titulo + " " + l.autor).toLowerCase().normalize("NFD").replace(/\p{Diacritic}/gu, ""));
+    return cacheBusqueda.get(k);
   }
   function pintarCatalogo(){
     const lista = ordenar(filtrar());
@@ -3332,7 +3358,10 @@ function iniciar(){
     $("#fCategoria").value = a.dataset.cat; pintarCatalogo();
   });
   $$('#v-inicio a[href="#biblioteca"]:not([data-cat])').forEach(a => a.addEventListener("click", () => { $("#fCategoria").value = ""; pintarCatalogo(); }));
-  ["#fBuscar","#fCategoria","#fFormato","#fNoLeidos","#fFavoritos"].forEach(s => $(s).addEventListener("input", pintarCatalogo));
+  // Al escribir, el catálogo se rehace cuando se deja de teclear 150 ms (rehacerlo en cada tecla trababa el celular).
+  let esperaBuscar = 0;
+  $("#fBuscar").addEventListener("input", () => { clearTimeout(esperaBuscar); esperaBuscar = setTimeout(pintarCatalogo, 150); });
+  ["#fCategoria","#fFormato","#fNoLeidos","#fFavoritos"].forEach(s => $(s).addEventListener("input", pintarCatalogo));
   const marcarVista = () => $$("#vistaBib [data-vista]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.vista === vistaBib)));
   $$("#vistaBib [data-vista]").forEach(b => b.addEventListener("click", () => {
     vistaBib = b.dataset.vista; almacen.guardar("vistaBib", vistaBib); marcarVista(); pintarCatalogo();
@@ -3834,7 +3863,16 @@ function iniciar(){
   // libro buscado ya lo trae. Las instrucciones completas viven en editorial/ENCUADERNAR.md.
   const promptEnc = b => t("enc.prompt") + " " + (b ? t("enc.promptLibro").replace("{t}", b.titulo[lang]).replace("{a}", b.autor) : t("enc.promptPregunta"));
   // Un libro buscado deja de mostrarse solo cuando ya está en Fénix en el idioma de la página.
-  const yaEnFenix = b => libros().some(l => corto(l.titulo) === corto(b.titulo[lang]) && cruzan([l.autor], [b.autor]));
+  // Los títulos de Fénix se normalizan una vez por idioma (antes, una vez por cada libro buscado: ~0,3 s en el celular).
+  let cortosFenix = null, cortosLang = null;
+  const yaEnFenix = b => {
+    if (cortosLang !== lang){
+      cortosLang = lang; cortosFenix = new Map();
+      libros().forEach(l => { const k = corto(l.titulo); (cortosFenix.get(k) || cortosFenix.set(k, []).get(k)).push(l.autor); });
+    }
+    const autores = cortosFenix.get(corto(b.titulo[lang]));
+    return !!autores && autores.some(a => cruzan([a], [b.autor]));
+  };
   const buscadosVisibles = () => (D.buscados || []).filter(b => b.titulo[lang] && !yaEnFenix(b));
   const estimada = d => `<span class="moral" role="img" title="${esc(textoDelibris(d))}" aria-label="${esc(t("enc.estimada"))}: ${d.valor} ${esc(t("x.de"))} 6">
       <span class="circ" aria-hidden="true">${[1,2,3,4,5,6].map(n => `<i class="${n <= d.valor ? "on" : ""}"></i>`).join("")}</span>
@@ -4020,11 +4058,9 @@ function iniciar(){
     // Donar es una página aparte (dona/, en inglés dona/en/): con su URL, lo que se comparte por WhatsApp
     // trae su propia imagen y texto en vez de la tarjeta de la portada. replace: Atrás vuelve a donde se estaba.
     if (h === "dona"){ location.replace(RAIZ + (lang === "en" ? "dona/en/" : "dona/")); return; }
-    if (h === "otra-humanidad"){ hashVista = h; mostrar("inicio"); setTimeout(() => $("#otra-humanidad").scrollIntoView(), 0); return; }
+    if (h === "otra-humanidad"){ hashVista = h; mostrar("inicio"); setTimeout(() => llegar(h), 0); return; }
     if (h === "editores" || h === "encuadernadores"){
-      const bajar = () => $("#" + h).scrollIntoView();
-      hashVista = h; mostrar("editorial"); setTimeout(bajar, 0);
-      if (document.readyState !== "complete") window.addEventListener("load", () => setTimeout(bajar, 0), { once: true });
+      hashVista = h; mostrar("editorial"); setTimeout(() => llegar(h), 0);
       $$("nav.menu a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + h));
       $("#menuMas").classList.toggle("on", true);
       return;
@@ -4036,6 +4072,15 @@ function iniciar(){
     hashVista = h;
     mostrar(v);
     if (cambia) window.scrollTo(0, 0);
+  }
+  // Bajar a una sección (#editores, #otra-humanidad): lo que está sobre ella se diseña entero mientras se salta (clase
+  // «saltando», ver content-visibility en el CSS); con los tamaños de reserva, el salto quedaba cientos de px corrido.
+  // Se repite cuando terminan de llegar la letra y las imágenes, que cambian el alto de lo de arriba.
+  function llegar(id, otraVez = true){
+    const r = document.documentElement, el = $("#" + id), ir = () => el.scrollIntoView();
+    r.classList.add("saltando"); ir();
+    requestAnimationFrame(() => requestAnimationFrame(() => { r.classList.remove("saltando"); ir(); }));
+    if (otraVez && document.readyState !== "complete") window.addEventListener("load", () => setTimeout(() => llegar(id, false), 0), { once: true });
   }
   function mostrar(v){
     ultimaVista = v;
@@ -4127,22 +4172,35 @@ document.addEventListener("click", function(e){
 /* Repisas: cada libro dice dónde está en su grilla (--rx) y en qué fila (--ry), para que la veta del tramo de tabla bajo
    él continúe la del vecino. Sin esto, todos los tramos repetían el mismo recorte de madera y se notaba lo falso. */
 (function(){
+  /* Rendimiento (28-nov-2026): primero se leen todas las posiciones y después se escriben. Leer y escribir libro por
+     libro obligaba al navegador a rehacer el diseño de la página en cada libro (2,3 s al cargar en un celular medio).
+     Solo se miden las grillas a la vista (las de vistas cerradas no tienen caja) y no se reescribe un valor igual. */
   var pend = 0;
   function alinearRepisas(){
     pend = 0;
+    var cambios = [];
     document.querySelectorAll(".grilla").forEach(function(g){
+      // Una grilla que el navegador aún no diseña (content-visibility, fuera de pantalla) se deja para cuando aparezca:
+      // medirla lo obligaría a diseñarla ya.
+      if (g.checkVisibility && !g.checkVisibility({contentVisibilityAuto: true})) return;
+      if (!g.getClientRects().length) return;
       var x0 = g.getBoundingClientRect().left, alto = null, fila = -1;
       g.querySelectorAll(":scope > .libro").forEach(function(l){
         var r = l.getBoundingClientRect();
         if (alto === null || Math.abs(r.top - alto) > 4){ alto = r.top; fila++; }
-        l.style.setProperty("--rx", Math.round(r.left - x0) + "px");
-        l.style.setProperty("--ry", (fila * 53 % 200) + "px");
+        var rx = Math.round(r.left - x0) + "px", ry = (fila * 53 % 200) + "px";
+        if (l.__rx !== rx || l.__ry !== ry) cambios.push([l, rx, ry]);
       });
+    });
+    cambios.forEach(function(c){
+      c[0].__rx = c[1]; c[0].__ry = c[2];
+      c[0].style.setProperty("--rx", c[1]); c[0].style.setProperty("--ry", c[2]);
     });
   }
   function pedir(){ if (!pend) pend = requestAnimationFrame(alinearRepisas); }
   new MutationObserver(pedir).observe(document.body, {childList: true, subtree: true});
   addEventListener("resize", pedir); addEventListener("hashchange", pedir); addEventListener("load", pedir);
+  document.addEventListener("contentvisibilityautostatechange", pedir, true);
   pedir();
 })();
 </script>
