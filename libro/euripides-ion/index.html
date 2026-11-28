@@ -345,15 +345,14 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
       <p><span class="circ" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><strong>6 de 6</strong>: Sin inconvenientes. <a href="https://www.delibris.org/es/ion-0" rel="noopener">Ver en delibris.org</a></p>
       <p class="meta">Tomada de delibris.org, un sitio de reseñas (no es un juicio oficial de la Iglesia): de 1 a 6 círculos; 6 es «Sin inconvenientes».</p>
       <h2 id="comentarios">Comentarios</h2>
-      <ul class="comentarios"><li class="meta vacio">Todavía no hay comentarios. Sé el primero en contar qué te dejó este libro.</li></ul>
-      <form class="comentar" method="post" action="https://formsubmit.co/talcaldeg@gmail.com" data-ajax="https://formsubmit.co/ajax/talcaldeg@gmail.com" data-ok="¡Gracias! Tu comentario aparecerá cuando lo hayamos leído." data-enviando="Enviando…" data-fallo="No se pudo enviar. Inténtalo de nuevo en un momento.">
-        <input type="hidden" name="_subject" value="Fénix - comentario: Ion"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_next" value="https://talcaldeg.github.io/fenix/libro/euripides-ion/#comentarios">
-        <input type="hidden" name="libro" value="Ion"><input type="hidden" name="id_fenix" value="euripides-ion"><input type="hidden" name="idioma_pagina" value="es">
+      <ul class="comentarios" aria-live="polite" data-api="https://script.google.com/macros/s/AKfycbzsthnO_lR1DHjpt__Ri3wVb61zcMVIfG5sKV75ND81nYWrf2H7-_TKC4sSIGYB4wi9Ag/exec" data-id="euripides-ion" data-lang="es" data-anonimo="Anónimo" data-vacio="Todavía no hay comentarios. Sé el primero en contar qué te dejó este libro."><li class="meta vacio">Cargando comentarios…</li></ul>
+      <form class="comentar" method="post" action="https://script.google.com/macros/s/AKfycbzsthnO_lR1DHjpt__Ri3wVb61zcMVIfG5sKV75ND81nYWrf2H7-_TKC4sSIGYB4wi9Ag/exec" data-ok="¡Gracias! Tu comentario ya está publicado." data-enviando="Enviando…" data-fallo="No se pudo enviar. Inténtalo de nuevo en un momento.">
+        <input type="hidden" name="id_fenix" value="euripides-ion"><input type="hidden" name="idioma" value="es"><input type="hidden" name="volver" value="https://talcaldeg.github.io/fenix/libro/euripides-ion/#comentarios">
         <input type="text" name="_honey" class="oculto" tabindex="-1" autocomplete="off" aria-hidden="true">
         <label>Tu comentario<textarea name="comentario" required maxlength="2000"></textarea></label>
         <label>Tu nombre (opcional)<input name="nombre" maxlength="60" autocomplete="nickname" placeholder="Si lo dejas en blanco, dice Anónimo"></label>
         <button class="btn prim" type="submit">Enviar comentario</button>
-        <p class="meta">No necesitas iniciar sesión. Leemos cada comentario antes de publicarlo.</p>
+        <p class="meta">No necesitas iniciar sesión. Tu comentario se publica de inmediato; quitamos los que ofendan.</p>
         <p class="estado" role="status"></p>
       </form>
       <h2>Libros parecidos</h2>
@@ -392,12 +391,23 @@ if(navigator.share){try{await navigator.share({title:d.titulo,text:d.texto,url:u
 try{await navigator.clipboard.writeText(u);document.getElementById("avisoCompartir").textContent=d.copiado}catch(e){prompt(d.copia,u)}};})();
 </script>
 <script>
-(function(){var f=document.querySelector("form.comentar");if(!f)return;
+(function(){var u=document.querySelector("ul.comentarios[data-api]"),f=document.querySelector("form.comentar");if(!u||!f)return;
+var D=u.dataset,cargado=false;
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function fecha(s){var d=new Date(s);return isNaN(d)?"":d.toLocaleDateString(D.lang==="en"?"en-GB":"es-CL",{day:"numeric",month:"long",year:"numeric"})}
+function item(c,propio){var fe=fecha(c.fecha);return'<li'+(propio?' class="propio"':'')+'><p>'+esc(c.texto)+'</p><p class="meta">'+esc(c.nombre||D.anonimo)+(fe?" · "+esc(fe):"")+"</p></li>"}
+function vacio(){return'<li class="meta vacio">'+esc(D.vacio)+"</li>"}
+function cargar(){if(cargado)return;cargado=true;
+fetch(D.api+"?id="+encodeURIComponent(D.id)).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
+var cs=(j&&j.comentarios)||[],pr=Array.prototype.map.call(u.querySelectorAll("li.propio"),function(li){return li.outerHTML}).join("");
+u.innerHTML=pr+(cs.length?cs.map(function(c){return item(c)}).join(""):(pr?"":vacio()))}).catch(function(){if(!u.querySelector("li.propio"))u.innerHTML=vacio()})}
+if("IntersectionObserver"in window){var o=new IntersectionObserver(function(es){if(es.some(function(e){return e.isIntersecting})){o.disconnect();cargar()}},{rootMargin:"600px 0px"});o.observe(u)}else cargar();
 f.addEventListener("submit",async function(e){e.preventDefault();if(f._honey.value)return;
-var s=f.querySelector(".estado"),b=f.querySelector("button"),d=Object.fromEntries(new FormData(f));delete d._honey;delete d._next;
+var s=f.querySelector(".estado"),b=f.querySelector("button"),d=Object.fromEntries(new FormData(f));delete d._honey;delete d.volver;
 s.className="estado";s.textContent=f.dataset.enviando;b.disabled=true;
-try{var r=await fetch(f.dataset.ajax,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(d)});var j=await r.json().catch(function(){return{}});
-if(!r.ok||j.success==="false"||j.success===false)throw 0;s.className="estado ok";s.textContent=f.dataset.ok;f.reset()}
+try{var r=await fetch(f.action,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(d)});var j=await r.json();
+if(!j.ok||!j.comentario)throw 0;Array.prototype.forEach.call(u.querySelectorAll("li.vacio"),function(li){li.remove()});
+u.insertAdjacentHTML("afterbegin",item(j.comentario,true));s.className="estado ok";s.textContent=f.dataset.ok;f.reset()}
 catch(x){s.className="estado err";s.textContent=f.dataset.fallo}finally{b.disabled=false}});})();
 </script>
 <!-- AVISO_EPUB:inicio - En el celular el EPUB queda en Descargas sin abrirse: este aviso dice con qué aplicación leerlo. El mismo bloque lo pone herramientas/gen_estaticos.js en cada ficha. -->

@@ -325,15 +325,14 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
       <p>Not rated by Delibris</p>
       <p class="meta">Taken from delibris.org, a review site (not an official judgement of the Church): from 1 to 6 circles; 6 means «No drawbacks».</p>
       <h2 id="comentarios">Comments</h2>
-      <ul class="comentarios"><li class="meta vacio">No comments yet. Be the first to say what this book meant to you.</li></ul>
-      <form class="comentar" method="post" action="https://formsubmit.co/talcaldeg@gmail.com" data-ajax="https://formsubmit.co/ajax/talcaldeg@gmail.com" data-ok="Thank you! Your comment will appear once we have read it." data-enviando="Sending…" data-fallo="It could not be sent. Please try again in a moment.">
-        <input type="hidden" name="_subject" value="Fénix - comentario: The Lord is my Joy"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_next" value="https://talcaldeg.github.io/fenix/libro/the-lord-is-my-joy/#comentarios">
-        <input type="hidden" name="libro" value="The Lord is my Joy"><input type="hidden" name="id_fenix" value="the-lord-is-my-joy"><input type="hidden" name="idioma_pagina" value="en">
+      <ul class="comentarios" aria-live="polite" data-api="https://script.google.com/macros/s/AKfycbzsthnO_lR1DHjpt__Ri3wVb61zcMVIfG5sKV75ND81nYWrf2H7-_TKC4sSIGYB4wi9Ag/exec" data-id="the-lord-is-my-joy" data-lang="en" data-anonimo="Anonymous" data-vacio="No comments yet. Be the first to say what this book meant to you."><li class="meta vacio">Loading comments…</li></ul>
+      <form class="comentar" method="post" action="https://script.google.com/macros/s/AKfycbzsthnO_lR1DHjpt__Ri3wVb61zcMVIfG5sKV75ND81nYWrf2H7-_TKC4sSIGYB4wi9Ag/exec" data-ok="Thank you! Your comment is now published." data-enviando="Sending…" data-fallo="It could not be sent. Please try again in a moment.">
+        <input type="hidden" name="id_fenix" value="the-lord-is-my-joy"><input type="hidden" name="idioma" value="en"><input type="hidden" name="volver" value="https://talcaldeg.github.io/fenix/libro/the-lord-is-my-joy/#comentarios">
         <input type="text" name="_honey" class="oculto" tabindex="-1" autocomplete="off" aria-hidden="true">
         <label>Your comment<textarea name="comentario" required maxlength="2000"></textarea></label>
         <label>Your name (optional)<input name="nombre" maxlength="60" autocomplete="nickname" placeholder="If you leave it blank, it says Anonymous"></label>
         <button class="btn prim" type="submit">Send comment</button>
-        <p class="meta">No sign-in needed. We read every comment before publishing it.</p>
+        <p class="meta">No sign-in needed. Your comment is published right away; we remove any that are offensive.</p>
         <p class="estado" role="status"></p>
       </form>
       <h2>Similar books</h2>
@@ -372,12 +371,23 @@ if(navigator.share){try{await navigator.share({title:d.titulo,text:d.texto,url:u
 try{await navigator.clipboard.writeText(u);document.getElementById("avisoCompartir").textContent=d.copiado}catch(e){prompt(d.copia,u)}};})();
 </script>
 <script>
-(function(){var f=document.querySelector("form.comentar");if(!f)return;
+(function(){var u=document.querySelector("ul.comentarios[data-api]"),f=document.querySelector("form.comentar");if(!u||!f)return;
+var D=u.dataset,cargado=false;
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function fecha(s){var d=new Date(s);return isNaN(d)?"":d.toLocaleDateString(D.lang==="en"?"en-GB":"es-CL",{day:"numeric",month:"long",year:"numeric"})}
+function item(c,propio){var fe=fecha(c.fecha);return'<li'+(propio?' class="propio"':'')+'><p>'+esc(c.texto)+'</p><p class="meta">'+esc(c.nombre||D.anonimo)+(fe?" · "+esc(fe):"")+"</p></li>"}
+function vacio(){return'<li class="meta vacio">'+esc(D.vacio)+"</li>"}
+function cargar(){if(cargado)return;cargado=true;
+fetch(D.api+"?id="+encodeURIComponent(D.id)).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
+var cs=(j&&j.comentarios)||[],pr=Array.prototype.map.call(u.querySelectorAll("li.propio"),function(li){return li.outerHTML}).join("");
+u.innerHTML=pr+(cs.length?cs.map(function(c){return item(c)}).join(""):(pr?"":vacio()))}).catch(function(){if(!u.querySelector("li.propio"))u.innerHTML=vacio()})}
+if("IntersectionObserver"in window){var o=new IntersectionObserver(function(es){if(es.some(function(e){return e.isIntersecting})){o.disconnect();cargar()}},{rootMargin:"600px 0px"});o.observe(u)}else cargar();
 f.addEventListener("submit",async function(e){e.preventDefault();if(f._honey.value)return;
-var s=f.querySelector(".estado"),b=f.querySelector("button"),d=Object.fromEntries(new FormData(f));delete d._honey;delete d._next;
+var s=f.querySelector(".estado"),b=f.querySelector("button"),d=Object.fromEntries(new FormData(f));delete d._honey;delete d.volver;
 s.className="estado";s.textContent=f.dataset.enviando;b.disabled=true;
-try{var r=await fetch(f.dataset.ajax,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(d)});var j=await r.json().catch(function(){return{}});
-if(!r.ok||j.success==="false"||j.success===false)throw 0;s.className="estado ok";s.textContent=f.dataset.ok;f.reset()}
+try{var r=await fetch(f.action,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(d)});var j=await r.json();
+if(!j.ok||!j.comentario)throw 0;Array.prototype.forEach.call(u.querySelectorAll("li.vacio"),function(li){li.remove()});
+u.insertAdjacentHTML("afterbegin",item(j.comentario,true));s.className="estado ok";s.textContent=f.dataset.ok;f.reset()}
 catch(x){s.className="estado err";s.textContent=f.dataset.fallo}finally{b.disabled=false}});})();
 </script>
 <!-- AVISO_EPUB:inicio - En el celular el EPUB queda en Descargas sin abrirse: este aviso dice con qué aplicación leerlo. El mismo bloque lo pone herramientas/gen_estaticos.js en cada ficha. -->

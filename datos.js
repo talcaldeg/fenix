@@ -34,6 +34,8 @@ window.FENIX = {
   contacto: {
     // Destino de los formularios (FormSubmit). Cambiarlo aquí si se usa otra casilla.
     formularios: "https://formsubmit.co/ajax/talcaldeg@gmail.com",
+    // Comentarios de lectores: Apps Script (herramientas/comentarios_gs/; la URL la da desplegar.py en config.json).
+    comentarios: "https://script.google.com/macros/s/AKfycbzsthnO_lR1DHjpt__Ri3wVb61zcMVIfG5sKV75ND81nYWrf2H7-_TKC4sSIGYB4wi9Ag/exec",
     // Enlace de donación (Mercado Pago, PayPal, etc.). Vacío = la sección muestra "en preparación".
     donar: "https://ko-fi.com/proyectofenix"
   },

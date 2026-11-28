@@ -121,7 +121,7 @@ const TX = {
     biblioteca: "Biblioteca gratuita", verTodo: "Ver toda la biblioteca", abrir: "Abrir en la biblioteca",
     descargar: "Descargar", enLinea: "Leer en línea", escuchar: "Escuchar en línea", audios: "Las meditaciones, para escucharlas", comprar: "Comprar",
     ayuda: "¿Cuál elegir? El PDF se abre directo en el navegador, en cualquier celular o computador. El EPUB queda en Descargas y se lee con una aplicación de lectura (Google Play Libros en Android, Libros en iPhone, Kindle o Kobo), que deja agrandar la letra.",
-    comentarios: "Comentarios", sinComentarios: "Todavía no hay comentarios. Sé el primero en contar qué te dejó este libro.", tuNombre: "Tu nombre (opcional)", tuNombrePh: "Si lo dejas en blanco, dice Anónimo", tuComentario: "Tu comentario", publicarCom: "Enviar comentario", comentarioOk: "¡Gracias! Tu comentario aparecerá cuando lo hayamos leído.", anonimo: "Anónimo", comentarioNota: "No necesitas iniciar sesión. Leemos cada comentario antes de publicarlo.", enviando: "Enviando…", fallo: "No se pudo enviar. Inténtalo de nuevo en un momento.",
+    comentarios: "Comentarios", sinComentarios: "Todavía no hay comentarios. Sé el primero en contar qué te dejó este libro.", tuNombre: "Tu nombre (opcional)", tuNombrePh: "Si lo dejas en blanco, dice Anónimo", tuComentario: "Tu comentario", publicarCom: "Enviar comentario", comentarioOk: "¡Gracias! Tu comentario ya está publicado.", cargandoCom: "Cargando comentarios…", anonimo: "Anónimo", comentarioNota: "No necesitas iniciar sesión. Tu comentario se publica de inmediato; quitamos los que ofendan.", enviando: "Enviando…", fallo: "No se pudo enviar. Inténtalo de nuevo en un momento.",
     porque: "Por qué leerlo", resumen: "Resumen", citas: "Citas", masCitas: "Ver {n} citas más", moral: "Valoración moral", sinDelibris: "Sin valoración en Delibris",
     moralNota: "Tomada de delibris.org, un sitio de reseñas (no es un juicio oficial de la Iglesia): de 1 a 6 círculos; 6 es «Sin inconvenientes».",
     verEn: "Ver en delibris.org", parecidos: "Libros parecidos", fuente: "Fuente", portada: "Portada", dominio: "dominio público, Wikimedia Commons",
@@ -149,7 +149,7 @@ const TX = {
     biblioteca: "Free library", verTodo: "See the whole library", abrir: "Open in the library",
     descargar: "Download", enLinea: "Read online", escuchar: "Listen online", audios: "The meditations, to listen to", comprar: "Buy",
     ayuda: "Which one? The PDF opens straight away in the browser, on any phone or computer. The EPUB is saved in Downloads and is read with a reading app (Google Play Books on Android, Books on iPhone, Kindle or Kobo), which lets you enlarge the text.",
-    comentarios: "Comments", sinComentarios: "No comments yet. Be the first to say what this book meant to you.", tuNombre: "Your name (optional)", tuNombrePh: "If you leave it blank, it says Anonymous", tuComentario: "Your comment", publicarCom: "Send comment", comentarioOk: "Thank you! Your comment will appear once we have read it.", anonimo: "Anonymous", comentarioNota: "No sign-in needed. We read every comment before publishing it.", enviando: "Sending…", fallo: "It could not be sent. Please try again in a moment.",
+    comentarios: "Comments", sinComentarios: "No comments yet. Be the first to say what this book meant to you.", tuNombre: "Your name (optional)", tuNombrePh: "If you leave it blank, it says Anonymous", tuComentario: "Your comment", publicarCom: "Send comment", comentarioOk: "Thank you! Your comment is now published.", cargandoCom: "Loading comments…", anonimo: "Anonymous", comentarioNota: "No sign-in needed. Your comment is published right away; we remove any that are offensive.", enviando: "Sending…", fallo: "It could not be sent. Please try again in a moment.",
     porque: "Why read it", resumen: "Summary", citas: "Quotes", masCitas: "See {n} more quotes", moral: "Moral rating", sinDelibris: "Not rated by Delibris",
     moralNota: "Taken from delibris.org, a review site (not an official judgement of the Church): from 1 to 6 circles; 6 means «No drawbacks».",
     verEn: "See on delibris.org", parecidos: "Similar books", fuente: "Source", portada: "Cover", dominio: "public domain, Wikimedia Commons",
@@ -351,20 +351,18 @@ try{await navigator.clipboard.writeText(u);document.getElementById("avisoCompart
 </script>`;
 
 // ---------- comentarios ----------
-// Llegan por FormSubmit al correo («Fénix - comentario: <título>») y herramientas/comentarios.py aprueba los que
-// van en comentarios.json ({ aprobados: { id: [{ fecha, nombre, texto, ref }] }, rechazados: [ref] }). Aquí se imprimen en la página del libro (sin
-// pedir nada al abrirla) y se copian a comentarios/<id>.json, que la ficha de index.html pide solo si el libro
-// tiene alguno (window.COMENTADOS). El formulario funciona también sin JavaScript (POST normal a FormSubmit).
-const COMENTARIOS = fs.existsSync(path.join(RAIZ, "comentarios.json")) ? JSON.parse(leer("comentarios.json").replace(/^﻿/, "")).aprobados || {} : {};
-const comentariosDe = id => (COMENTARIOS[id] || []).filter(c => c && c.texto).sort((a, b) => String(b.fecha).localeCompare(String(a.fecha)));
-const fechaLarga = (f, lang) => new Date(f + "T12:00:00Z").toLocaleDateString(lang === "en" ? "en-GB" : "es-CL", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+// Se publican al tiro (él, 28-nov-2026) en una Google Sheet por Apps Script (herramientas/comentarios_gs/, URL en
+// FENIX.contacto.comentarios) y la revisión de ofensivos es posterior (herramientas/comentarios.py). La página no
+// trae los comentarios impresos: los pide al acercarse a #comentarios (IntersectionObserver), sin frenar la carga.
+// Sin JavaScript el formulario hace un POST normal y el Apps Script responde con un enlace de vuelta al libro.
+const API_COMENTARIOS = (D.contacto || {}).comentarios || "";
 const bloqueComentarios = (l, lang) => {
-  const x = TX[lang], cs = comentariosDe(l.id);
+  const x = TX[lang];
+  if (!API_COMENTARIOS) return "";
   return `<h2 id="comentarios">${esc(x.comentarios)}</h2>
-      <ul class="comentarios">${cs.length ? cs.map(c => `<li><p>${esc(c.texto)}</p><p class="meta">${esc(c.nombre || x.anonimo)} · ${esc(fechaLarga(c.fecha, lang))}</p></li>`).join("") : `<li class="meta vacio">${esc(x.sinComentarios)}</li>`}</ul>
-      <form class="comentar" method="post" action="${esc(D.contacto.formularios.replace("/ajax/", "/"))}" data-ajax="${esc(D.contacto.formularios)}" data-ok="${esc(x.comentarioOk)}" data-enviando="${esc(x.enviando)}" data-fallo="${esc(x.fallo)}">
-        <input type="hidden" name="_subject" value="${esc("Fénix - comentario: " + l.titulo)}"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_next" value="${urlLibro(l)}#comentarios">
-        <input type="hidden" name="libro" value="${esc(l.titulo)}"><input type="hidden" name="id_fenix" value="${esc(l.id)}"><input type="hidden" name="idioma_pagina" value="${lang}">
+      <ul class="comentarios" aria-live="polite" data-api="${esc(API_COMENTARIOS)}" data-id="${esc(l.id)}" data-lang="${lang}" data-anonimo="${esc(x.anonimo)}" data-vacio="${esc(x.sinComentarios)}"><li class="meta vacio">${esc(x.cargandoCom)}</li></ul>
+      <form class="comentar" method="post" action="${esc(API_COMENTARIOS)}" data-ok="${esc(x.comentarioOk)}" data-enviando="${esc(x.enviando)}" data-fallo="${esc(x.fallo)}">
+        <input type="hidden" name="id_fenix" value="${esc(l.id)}"><input type="hidden" name="idioma" value="${lang}"><input type="hidden" name="volver" value="${urlLibro(l)}#comentarios">
         <input type="text" name="_honey" class="oculto" tabindex="-1" autocomplete="off" aria-hidden="true">
         <label>${esc(x.tuComentario)}<textarea name="comentario" required maxlength="2000"></textarea></label>
         <label>${esc(x.tuNombre)}<input name="nombre" maxlength="60" autocomplete="nickname" placeholder="${esc(x.tuNombrePh)}"></label>
@@ -387,14 +385,26 @@ const ESTILO_COMENTARIOS = `
   form.comentar .meta, form.comentar .estado{margin:0}
   .oculto{position:absolute; left:-9999px}
   .estado{font-size:15px; min-height:20px} .estado.ok{color:var(--oro); font-weight:600} .estado.err{color:var(--vino); font-weight:600}`;
-// Con JavaScript, se envía sin salir de la página (endpoint /ajax/); sin él, el POST normal y FormSubmit vuelve a #comentarios.
+// Con JavaScript: la lista se pide al acercarse (600 px antes) y el envío no sale de la página (cuerpo text/plain,
+// sin preflight CORS, que Apps Script no atiende); el comentario propio aparece arriba al tiro.
 const SCRIPT_COMENTAR = `<script>
-(function(){var f=document.querySelector("form.comentar");if(!f)return;
+(function(){var u=document.querySelector("ul.comentarios[data-api]"),f=document.querySelector("form.comentar");if(!u||!f)return;
+var D=u.dataset,cargado=false;
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function fecha(s){var d=new Date(s);return isNaN(d)?"":d.toLocaleDateString(D.lang==="en"?"en-GB":"es-CL",{day:"numeric",month:"long",year:"numeric"})}
+function item(c,propio){var fe=fecha(c.fecha);return'<li'+(propio?' class="propio"':'')+'><p>'+esc(c.texto)+'</p><p class="meta">'+esc(c.nombre||D.anonimo)+(fe?" · "+esc(fe):"")+"</p></li>"}
+function vacio(){return'<li class="meta vacio">'+esc(D.vacio)+"</li>"}
+function cargar(){if(cargado)return;cargado=true;
+fetch(D.api+"?id="+encodeURIComponent(D.id)).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
+var cs=(j&&j.comentarios)||[],pr=Array.prototype.map.call(u.querySelectorAll("li.propio"),function(li){return li.outerHTML}).join("");
+u.innerHTML=pr+(cs.length?cs.map(function(c){return item(c)}).join(""):(pr?"":vacio()))}).catch(function(){if(!u.querySelector("li.propio"))u.innerHTML=vacio()})}
+if("IntersectionObserver"in window){var o=new IntersectionObserver(function(es){if(es.some(function(e){return e.isIntersecting})){o.disconnect();cargar()}},{rootMargin:"600px 0px"});o.observe(u)}else cargar();
 f.addEventListener("submit",async function(e){e.preventDefault();if(f._honey.value)return;
-var s=f.querySelector(".estado"),b=f.querySelector("button"),d=Object.fromEntries(new FormData(f));delete d._honey;delete d._next;
+var s=f.querySelector(".estado"),b=f.querySelector("button"),d=Object.fromEntries(new FormData(f));delete d._honey;delete d.volver;
 s.className="estado";s.textContent=f.dataset.enviando;b.disabled=true;
-try{var r=await fetch(f.dataset.ajax,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(d)});var j=await r.json().catch(function(){return{}});
-if(!r.ok||j.success==="false"||j.success===false)throw 0;s.className="estado ok";s.textContent=f.dataset.ok;f.reset()}
+try{var r=await fetch(f.action,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(d)});var j=await r.json();
+if(!j.ok||!j.comentario)throw 0;Array.prototype.forEach.call(u.querySelectorAll("li.vacio"),function(li){li.remove()});
+u.insertAdjacentHTML("afterbegin",item(j.comentario,true));s.className="estado ok";s.textContent=f.dataset.ok;f.reset()}
 catch(x){s.className="estado err";s.textContent=f.dataset.fallo}finally{b.disabled=false}});})();
 </script>`;
 
@@ -1038,8 +1048,7 @@ if (conJsonld === conSecciones && !INDEX.includes("<!-- JSONLD:inicio")) throw n
 // Nombres con huella de cada EPUB (nombreDescarga), para el botón de descarga de la portada.
 const epubs = [...new Set(JSON.stringify(D).match(/libros\/[^"]+\.epub/g) || [])].filter(u => fs.existsSync(path.join(RAIZ, u))).sort();
 const descargas = `<!-- DESCARGAS:inicio - lo genera herramientas/gen_estaticos.js; no editar a mano -->
-<script>window.DESCARGAS = ${JSON.stringify(Object.fromEntries(epubs.map(u => [u, nombreDescarga(u)])))};
-window.COMENTADOS = ${JSON.stringify(Object.fromEntries(Object.keys(COMENTARIOS).filter(id => comentariosDe(id).length).sort().map(id => [id, comentariosDe(id).length])))};</script>
+<script>window.DESCARGAS = ${JSON.stringify(Object.fromEntries(epubs.map(u => [u, nombreDescarga(u)])))};</script>
 <!-- DESCARGAS:fin -->`;
 const conDescargas = conJsonld.includes("<!-- DESCARGAS:inicio")
   ? conJsonld.replace(/<!-- DESCARGAS:inicio[\s\S]*?<!-- DESCARGAS:fin -->/, descargas)
@@ -1051,19 +1060,8 @@ if (!reBanda.test(conDescargas)) throw new Error("index.html no tiene la banda #
 const indexNuevo = conDescargas.replace(reBanda, `$1 data-hasta="${CAMPANA_HASTA}" data-libros="${CAMPANA_LIBROS.join(",")}">$2${CAMPANA_URL}$3`);
 if (escribirSiCambia("index.html", indexNuevo)) cambiadas.add(SITIO);
 
-// ---------- comentarios/<id>.json ----------
-// Lo que pide la ficha de index.html: solo lo público (sin la referencia al correo). Un libro sin comentarios no
-// tiene archivo; si se quitaron todos, el suyo se borra.
-{
-  const dir = path.join(RAIZ, "comentarios"), vivos = new Set();
-  for (const id of Object.keys(COMENTARIOS)){
-    const cs = comentariosDe(id);
-    if (!cs.length) continue;
-    vivos.add(id + ".json");
-    escribirSiCambia(`comentarios/${id}.json`, JSON.stringify(cs.map(({ fecha, nombre, texto }) => ({ fecha, nombre, texto })), null, 1) + "\n");
-  }
-  if (fs.existsSync(dir)) for (const f of fs.readdirSync(dir)) if (f.endsWith(".json") && !vivos.has(f)) fs.unlinkSync(path.join(dir, f));
-}
+// Los comentarios ya no se imprimen ni se copian a comentarios/<id>.json (viven en la Google Sheet): se borra lo viejo.
+if (fs.existsSync(path.join(RAIZ, "comentarios"))) fs.rmSync(path.join(RAIZ, "comentarios"), { recursive: true, force: true });
 
 // ---------- lector/catalogo.json ----------
 // Lo que el lector (lector/) puede bajar de Fénix: cada EPUB propio, en su idioma, con la huella SHA-256

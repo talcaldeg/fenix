@@ -499,27 +499,50 @@ def revisar(raiz, capturas=None):
             pg.wait_for_timeout(300)
             if not pg.evaluate(revisa_audio):
                 fallas.append(f"audios ({donde}): falta «Escuchar en línea» o la lista de las 11 meditaciones")
-        # Comentarios (él, 28-nov-2026): en la página del libro y en la ficha, formulario sin inicio de sesión que
-        # envía y avisa; sin comentarios aprobados la ficha no pide comentarios/<id>.json (que no la vuelva lenta).
+        # Comentarios (él, 28-nov-2026: se publican al tiro, revisión posterior). En la página del libro y en la ficha:
+        # formulario sin inicio de sesión; la lista llega del Apps Script (interceptado acá, sin red) y en la página
+        # estática solo al acercarse a #comentarios; el comentario enviado aparece arriba al tiro.
+        api = "https://script.google.com/macros/s/**"
         pedidos = []
-        pg.route("https://formsubmit.co/**", lambda r: r.fulfill(status=200, content_type="application/json", body='{"success":"true"}'))
-        pg.on("request", lambda r: pedidos.append(r.url) if "/comentarios/" in r.url else None)
+
+        def falso_apps_script(r):
+            if r.request.method == "POST":
+                d = json.loads(r.request.post_data or "{}")
+                cuerpo = {"ok": True, "comentario": {"fecha": "2026-11-28T15:00:00.000Z", "nombre": d.get("nombre", ""), "texto": d.get("comentario", "")}}
+            else:
+                pedidos.append(r.request.url)
+                cuerpo = {"comentarios": [{"fecha": "2026-11-20T15:00:00.000Z", "nombre": "", "texto": "Comentario ya publicado (guardia)."}]}
+            r.fulfill(status=200, content_type="application/json", body=json.dumps(cuerpo))
+
+        pg.route(api, falso_apps_script)
         for url, donde, sel in (("libro/chesterton-manalive/", "página del libro", "form.comentar"), ("?abrir=chesterton-manalive", "ficha de index.html", "#dlgLibro form.comentar")):
+            pedidos.clear()
             pg.goto(base + url)
             esperar_red(pg)
             pg.wait_for_timeout(300)
             if not pg.evaluate(f"() => {{ const f = document.querySelector('{sel}'); return !!f && !!f.querySelector('textarea[name=comentario]') && !f.querySelector('input[type=password], input[type=email]'); }}"):
                 fallas.append(f"comentarios ({donde}): falta el formulario de comentarios o pide datos de cuenta")
                 continue
+            lista = sel.replace("form.comentar", "ul.comentarios")
+            if donde == "página del libro":
+                if pedidos and pg.evaluate("() => document.querySelector('ul.comentarios').getBoundingClientRect().top > innerHeight + 700"):
+                    fallas.append("comentarios (página del libro): la lista se pide al cargar, no al acercarse")
+                pg.locator(lista).scroll_into_view_if_needed()
+            try:
+                pg.wait_for_function(f"() => (document.querySelector('{lista}') || {{}}).textContent.includes('Comentario ya publicado')", timeout=5000)
+            except Exception:
+                fallas.append(f"comentarios ({donde}): no muestra la lista que entrega el Apps Script")
+            if not any("id=chesterton-manalive" in u for u in pedidos):
+                fallas.append(f"comentarios ({donde}): la lista no se pide al Apps Script con ?id=")
             pg.fill(f"{sel} textarea[name=comentario]", "Prueba de la guardia de diseño.")
             pg.click(f"{sel} button[type=submit]")
             try:
                 pg.wait_for_selector(f"{sel} .estado.ok", timeout=5000)
+                if not pg.evaluate(f"() => (document.querySelector('{lista} li') || {{}}).textContent.includes('Prueba de la guardia')"):
+                    fallas.append(f"comentarios ({donde}): el comentario enviado no aparece arriba al tiro")
             except Exception:
-                fallas.append(f"comentarios ({donde}): enviar no muestra el aviso de recibido")
-        if pedidos and not pg.evaluate("!!(window.COMENTADOS || {})['chesterton-manalive']"):
-            fallas.append(f"comentarios: la ficha pide {pedidos[0]} sin tener comentarios aprobados")
-        pg.unroute("https://formsubmit.co/**")
+                fallas.append(f"comentarios ({donde}): enviar no muestra el aviso de publicado")
+        pg.unroute(api)
         # Exclusiva de Fénix (17-nov-2026): bajo el hero en español, con botón que abre la ficha; oculta en inglés.
         for esquema in ("light", "dark"):
             pg2 = nav.new_page(viewport={"width": 360, "height": 740}, color_scheme=esquema)

@@ -285,13 +285,18 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`).
   «Solicitar una corrección» abre el formulario de errores con ese libro ya elegido.
 - Formularios (salvar un libro, error, contacto): FormSubmit, destino en
   `FENIX.contacto.formularios`. El enlace de donación va en `FENIX.contacto.donar`.
-- Comentarios de lectores (28-nov-2026): la ficha (index.html) y la página del libro traen un formulario
-  sin inicio de sesión (nombre opcional; vacío dice «Anónimo») que llega por FormSubmit con asunto
-  «Fénix - comentario: <título>». Nada se publica solo: `python herramientas/comentarios.py pendientes`,
-  luego `aprobar <n>` o `rechazar <n>`, que escriben `comentarios.json`; `gen_estaticos.js` los imprime en
-  la página estática y en `comentarios/<id>.json`, y la ficha de index.html pide ese archivo solo si el
-  libro está en `window.COMENTADOS` (bloque DESCARGAS): abrir una ficha sin comentarios no pide nada más.
-  `revisar_diseno.py` prueba el formulario en ambas vistas y que no se pidan comentarios de más.
+- Comentarios de lectores (28-nov-2026): se publican al tiro y la revisión de ofensivos es posterior. La
+  ficha (index.html) y la página del libro traen un formulario sin inicio de sesión (nombre opcional; vacío
+  dice «Anónimo») que envía al Apps Script de `herramientas/comentarios_gs/` (URL en
+  `FENIX.contacto.comentarios`); este agrega la fila (fecha, id_fenix, nombre, texto, idioma) a la Google
+  Sheet «Fénix - comentarios» de talcaldeg@gmail.com, con honeypot, largo máximo y un tope de 40 envíos cada
+  10 minutos, y devuelve el comentario, que aparece arriba al tiro. La lista se pide a la misma URL
+  (`?id=<id>`) sin frenar la carga: en la ficha al abrirla y en la página estática al acercarse a
+  `#comentarios`. Revisar: `python herramientas/comentarios.py revisar [--dias N]` y `borrar <fila>`; lo
+  borrado deja de verse en a lo más un minuto, sin regenerar ni publicar el sitio. Cambiar el backend: editar
+  `Codigo.gs` y correr `python herramientas/comentarios_gs/desplegar.py` (versión nueva, misma URL; usa el
+  token de `Drive\drive_cuentas.py personal`). `revisar_diseno.py` intercepta el Apps Script y prueba lista,
+  carga diferida y envío en ambas vistas.
 - Donar es página aparte, `dona/` y `dona/en/` (la arma `gen_estaticos.js`; `#dona` lleva ahí), para
   que al compartirla por WhatsApp salga su imagen (`img/compartir-dona*.jpg`, de
   `imagen_compartir.py --dona`) y no la de la portada. Sus textos van en `DONA_TX`.
