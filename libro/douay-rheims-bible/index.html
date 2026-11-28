@@ -279,6 +279,19 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
   .ficha img{border-radius:2px 5px 5px 2px; box-shadow:0 1px 1px rgba(30,15,5,.25), 0 12px 18px -10px rgba(30,15,5,.55)}
   footer{background:var(--madera-pie); color:var(--en-madera); border-top:3px solid var(--filete)}
   footer a, footer nav a{color:#e9c26a}
+  .comentarios{list-style:none; margin:0; padding:0; display:grid; gap:12px}
+  .comentarios li{border-left:3px solid var(--line); padding:2px 0 2px 12px}
+  .comentarios li.vacio{border:0; padding:0}
+  .comentarios p{margin:0; white-space:pre-line}
+  .comentarios .meta{margin:4px 0 0}
+  form.comentar{display:grid; gap:10px; max-width:620px; margin-top:16px}
+  form.comentar label{display:grid; gap:4px; font-weight:600; font-size:15px}
+  form.comentar input, form.comentar textarea{font:inherit; font-weight:400; padding:10px 12px; border:1px solid var(--line); border-radius:10px; background:var(--card, transparent); color:inherit}
+  form.comentar textarea{min-height:110px; resize:vertical}
+  form.comentar .btn{justify-self:start}
+  form.comentar .meta, form.comentar .estado{margin:0}
+  .oculto{position:absolute; left:-9999px}
+  .estado{font-size:15px; min-height:20px} .estado.ok{color:var(--oro); font-weight:600} .estado.err{color:var(--vino); font-weight:600}
 </style>
 </head>
 <body>
@@ -326,6 +339,18 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
       <h2>Moral rating</h2>
       <p>Not rated by Delibris</p>
       <p class="meta">Taken from delibris.org, a review site (not an official judgement of the Church): from 1 to 6 circles; 6 means «No drawbacks».</p>
+      <h2 id="comentarios">Comments</h2>
+      <ul class="comentarios"><li class="meta vacio">No comments yet. Be the first to say what this book meant to you.</li></ul>
+      <form class="comentar" method="post" action="https://formsubmit.co/talcaldeg@gmail.com" data-ajax="https://formsubmit.co/ajax/talcaldeg@gmail.com" data-ok="Thank you! Your comment will appear once we have read it." data-enviando="Sending…" data-fallo="It could not be sent. Please try again in a moment.">
+        <input type="hidden" name="_subject" value="Fénix - comentario: The Holy Bible (Douay-Rheims, Challoner revision)"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_next" value="https://talcaldeg.github.io/fenix/libro/douay-rheims-bible/#comentarios">
+        <input type="hidden" name="libro" value="The Holy Bible (Douay-Rheims, Challoner revision)"><input type="hidden" name="id_fenix" value="douay-rheims-bible"><input type="hidden" name="idioma_pagina" value="en">
+        <input type="text" name="_honey" class="oculto" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label>Your comment<textarea name="comentario" required maxlength="2000"></textarea></label>
+        <label>Your name (optional)<input name="nombre" maxlength="60" autocomplete="nickname" placeholder="If you leave it blank, it says Anonymous"></label>
+        <button class="btn prim" type="submit">Send comment</button>
+        <p class="meta">No sign-in needed. We read every comment before publishing it.</p>
+        <p class="estado" role="status"></p>
+      </form>
       <h2>Similar books</h2>
       <ul class="parecidos"><li><a href="../imitacion-de-cristo/en/">The Imitation of Christ</a> · Thomas à Kempis</li></ul>
       <h2>More in Spiritual reading</h2>
@@ -360,6 +385,15 @@ document.getElementById("btnTema").onclick=function(){var o=r.dataset.theme?r.da
 b.onclick=async function(){var d=b.dataset,u=d.url;
 if(navigator.share){try{await navigator.share({title:d.titulo,text:d.texto,url:u})}catch(e){}return}
 try{await navigator.clipboard.writeText(u);document.getElementById("avisoCompartir").textContent=d.copiado}catch(e){prompt(d.copia,u)}};})();
+</script>
+<script>
+(function(){var f=document.querySelector("form.comentar");if(!f)return;
+f.addEventListener("submit",async function(e){e.preventDefault();if(f._honey.value)return;
+var s=f.querySelector(".estado"),b=f.querySelector("button"),d=Object.fromEntries(new FormData(f));delete d._honey;delete d._next;
+s.className="estado";s.textContent=f.dataset.enviando;b.disabled=true;
+try{var r=await fetch(f.dataset.ajax,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(d)});var j=await r.json().catch(function(){return{}});
+if(!r.ok||j.success==="false"||j.success===false)throw 0;s.className="estado ok";s.textContent=f.dataset.ok;f.reset()}
+catch(x){s.className="estado err";s.textContent=f.dataset.fallo}finally{b.disabled=false}});})();
 </script>
 <!-- AVISO_EPUB:inicio - En el celular el EPUB queda en Descargas sin abrirse: este aviso dice con qué aplicación leerlo. El mismo bloque lo pone herramientas/gen_estaticos.js en cada ficha. -->
 <style>

@@ -285,6 +285,13 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`).
   «Solicitar una corrección» abre el formulario de errores con ese libro ya elegido.
 - Formularios (salvar un libro, error, contacto): FormSubmit, destino en
   `FENIX.contacto.formularios`. El enlace de donación va en `FENIX.contacto.donar`.
+- Comentarios de lectores (28-nov-2026): la ficha (index.html) y la página del libro traen un formulario
+  sin inicio de sesión (nombre opcional; vacío dice «Anónimo») que llega por FormSubmit con asunto
+  «Fénix - comentario: <título>». Nada se publica solo: `python herramientas/comentarios.py pendientes`,
+  luego `aprobar <n>` o `rechazar <n>`, que escriben `comentarios.json`; `gen_estaticos.js` los imprime en
+  la página estática y en `comentarios/<id>.json`, y la ficha de index.html pide ese archivo solo si el
+  libro está en `window.COMENTADOS` (bloque DESCARGAS): abrir una ficha sin comentarios no pide nada más.
+  `revisar_diseno.py` prueba el formulario en ambas vistas y que no se pidan comentarios de más.
 - Donar es página aparte, `dona/` y `dona/en/` (la arma `gen_estaticos.js`; `#dona` lleva ahí), para
   que al compartirla por WhatsApp salga su imagen (`img/compartir-dona*.jpg`, de
   `imagen_compartir.py --dona`) y no la de la portada. Sus textos van en `DONA_TX`.

@@ -466,6 +466,27 @@ def revisar(raiz, capturas=None):
             pg.wait_for_timeout(300)
             if not pg.evaluate(revisa_audio):
                 fallas.append(f"audios ({donde}): falta «Escuchar en línea» o la lista de las 11 meditaciones")
+        # Comentarios (él, 28-nov-2026): en la página del libro y en la ficha, formulario sin inicio de sesión que
+        # envía y avisa; sin comentarios aprobados la ficha no pide comentarios/<id>.json (que no la vuelva lenta).
+        pedidos = []
+        pg.route("https://formsubmit.co/**", lambda r: r.fulfill(status=200, content_type="application/json", body='{"success":"true"}'))
+        pg.on("request", lambda r: pedidos.append(r.url) if "/comentarios/" in r.url else None)
+        for url, donde, sel in (("libro/chesterton-manalive/", "página del libro", "form.comentar"), ("?abrir=chesterton-manalive", "ficha de index.html", "#dlgLibro form.comentar")):
+            pg.goto(base + url)
+            esperar_red(pg)
+            pg.wait_for_timeout(300)
+            if not pg.evaluate(f"() => {{ const f = document.querySelector('{sel}'); return !!f && !!f.querySelector('textarea[name=comentario]') && !f.querySelector('input[type=password], input[type=email]'); }}"):
+                fallas.append(f"comentarios ({donde}): falta el formulario de comentarios o pide datos de cuenta")
+                continue
+            pg.fill(f"{sel} textarea[name=comentario]", "Prueba de la guardia de diseño.")
+            pg.click(f"{sel} button[type=submit]")
+            try:
+                pg.wait_for_selector(f"{sel} .estado.ok", timeout=5000)
+            except Exception:
+                fallas.append(f"comentarios ({donde}): enviar no muestra el aviso de recibido")
+        if pedidos and not pg.evaluate("!!(window.COMENTADOS || {})['chesterton-manalive']"):
+            fallas.append(f"comentarios: la ficha pide {pedidos[0]} sin tener comentarios aprobados")
+        pg.unroute("https://formsubmit.co/**")
         # Exclusiva de Fénix (17-nov-2026): bajo el hero en español, con botón que abre la ficha; oculta en inglés.
         for esquema in ("light", "dark"):
             pg2 = nav.new_page(viewport={"width": 360, "height": 740}, color_scheme=esquema)

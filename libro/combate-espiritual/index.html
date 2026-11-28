@@ -279,6 +279,19 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
   .ficha img{border-radius:2px 5px 5px 2px; box-shadow:0 1px 1px rgba(30,15,5,.25), 0 12px 18px -10px rgba(30,15,5,.55)}
   footer{background:var(--madera-pie); color:var(--en-madera); border-top:3px solid var(--filete)}
   footer a, footer nav a{color:#e9c26a}
+  .comentarios{list-style:none; margin:0; padding:0; display:grid; gap:12px}
+  .comentarios li{border-left:3px solid var(--line); padding:2px 0 2px 12px}
+  .comentarios li.vacio{border:0; padding:0}
+  .comentarios p{margin:0; white-space:pre-line}
+  .comentarios .meta{margin:4px 0 0}
+  form.comentar{display:grid; gap:10px; max-width:620px; margin-top:16px}
+  form.comentar label{display:grid; gap:4px; font-weight:600; font-size:15px}
+  form.comentar input, form.comentar textarea{font:inherit; font-weight:400; padding:10px 12px; border:1px solid var(--line); border-radius:10px; background:var(--card, transparent); color:inherit}
+  form.comentar textarea{min-height:110px; resize:vertical}
+  form.comentar .btn{justify-self:start}
+  form.comentar .meta, form.comentar .estado{margin:0}
+  .oculto{position:absolute; left:-9999px}
+  .estado{font-size:15px; min-height:20px} .estado.ok{color:var(--oro); font-weight:600} .estado.err{color:var(--vino); font-weight:600}
 </style>
 </head>
 <body>
@@ -326,6 +339,18 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
       <h2>Valoración moral</h2>
       <p><span class="circ" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><strong>6 de 6</strong>: Sin inconvenientes. <a href="https://www.delibris.org/es/combate-espiritual" rel="noopener">Ver en delibris.org</a></p>
       <p class="meta">Tomada de delibris.org, un sitio de reseñas (no es un juicio oficial de la Iglesia): de 1 a 6 círculos; 6 es «Sin inconvenientes».</p>
+      <h2 id="comentarios">Comentarios</h2>
+      <ul class="comentarios"><li class="meta vacio">Todavía no hay comentarios. Sé el primero en contar qué te dejó este libro.</li></ul>
+      <form class="comentar" method="post" action="https://formsubmit.co/talcaldeg@gmail.com" data-ajax="https://formsubmit.co/ajax/talcaldeg@gmail.com" data-ok="¡Gracias! Tu comentario aparecerá cuando lo hayamos leído." data-enviando="Enviando…" data-fallo="No se pudo enviar. Inténtalo de nuevo en un momento.">
+        <input type="hidden" name="_subject" value="Fénix - comentario: El combate espiritual"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_next" value="https://talcaldeg.github.io/fenix/libro/combate-espiritual/#comentarios">
+        <input type="hidden" name="libro" value="El combate espiritual"><input type="hidden" name="id_fenix" value="combate-espiritual"><input type="hidden" name="idioma_pagina" value="es">
+        <input type="text" name="_honey" class="oculto" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label>Tu comentario<textarea name="comentario" required maxlength="2000"></textarea></label>
+        <label>Tu nombre (opcional)<input name="nombre" maxlength="60" autocomplete="nickname" placeholder="Si lo dejas en blanco, dice Anónimo"></label>
+        <button class="btn prim" type="submit">Enviar comentario</button>
+        <p class="meta">No necesitas iniciar sesión. Leemos cada comentario antes de publicarlo.</p>
+        <p class="estado" role="status"></p>
+      </form>
       <h2>Libros parecidos</h2>
       <ul class="parecidos"><li><a href="../introduccion-a-la-vida-devota/">Introducción a la vida devota</a> · San Francisco de Sales (trad. Francisco de Quevedo)</li><li><a href="../imitacion-de-cristo/">Imitación de Cristo o menosprecio del mundo</a> · Tomás de Kempis (trad. fray Luis de Granada)</li><li><a href="../preparacion-para-la-muerte/">Preparación para la muerte</a> · San Alfonso María de Ligorio (trad. Joaquín Roca y Cornet)</li><li><a href="../escriva-camino/">Camino</a> · San Josemaría Escrivá</li></ul>
       <h2>Más en Lectura espiritual</h2>
@@ -360,6 +385,15 @@ document.getElementById("btnTema").onclick=function(){var o=r.dataset.theme?r.da
 b.onclick=async function(){var d=b.dataset,u=d.url;
 if(navigator.share){try{await navigator.share({title:d.titulo,text:d.texto,url:u})}catch(e){}return}
 try{await navigator.clipboard.writeText(u);document.getElementById("avisoCompartir").textContent=d.copiado}catch(e){prompt(d.copia,u)}};})();
+</script>
+<script>
+(function(){var f=document.querySelector("form.comentar");if(!f)return;
+f.addEventListener("submit",async function(e){e.preventDefault();if(f._honey.value)return;
+var s=f.querySelector(".estado"),b=f.querySelector("button"),d=Object.fromEntries(new FormData(f));delete d._honey;delete d._next;
+s.className="estado";s.textContent=f.dataset.enviando;b.disabled=true;
+try{var r=await fetch(f.dataset.ajax,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(d)});var j=await r.json().catch(function(){return{}});
+if(!r.ok||j.success==="false"||j.success===false)throw 0;s.className="estado ok";s.textContent=f.dataset.ok;f.reset()}
+catch(x){s.className="estado err";s.textContent=f.dataset.fallo}finally{b.disabled=false}});})();
 </script>
 <!-- AVISO_EPUB:inicio - En el celular el EPUB queda en Descargas sin abrirse: este aviso dice con qué aplicación leerlo. El mismo bloque lo pone herramientas/gen_estaticos.js en cada ficha. -->
 <style>
