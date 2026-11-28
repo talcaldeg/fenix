@@ -4073,13 +4073,14 @@ function iniciar(){
     mostrar(v);
     if (cambia) window.scrollTo(0, 0);
   }
-  // Bajar a una sección (#editores, #otra-humanidad): lo que está sobre ella se diseña entero mientras se salta (clase
-  // «saltando», ver content-visibility en el CSS); con los tamaños de reserva, el salto quedaba cientos de px corrido.
+  // Bajar a una sección (#editores, #otra-humanidad): lo que está sobre ella se diseña entero desde ahí en adelante
+  // (clase «saltando», ver content-visibility en el CSS); con los tamaños de reserva, el salto quedaba miles de px
+  // corrido. La clase no se quita: al quitarla, lo de arriba volvía a su tamaño de reserva y movía la página.
   // Se repite cuando terminan de llegar la letra y las imágenes, que cambian el alto de lo de arriba.
   function llegar(id, otraVez = true){
-    const r = document.documentElement, el = $("#" + id), ir = () => el.scrollIntoView();
-    r.classList.add("saltando"); ir();
-    requestAnimationFrame(() => requestAnimationFrame(() => { r.classList.remove("saltando"); ir(); }));
+    const el = $("#" + id), ir = () => el.scrollIntoView();
+    document.documentElement.classList.add("saltando"); ir();
+    requestAnimationFrame(() => requestAnimationFrame(ir));
     if (otraVez && document.readyState !== "complete") window.addEventListener("load", () => setTimeout(() => llegar(id, false), 0), { once: true });
   }
   function mostrar(v){
