@@ -826,3 +826,56 @@ castellano llano.
   romanización Hepburn sin macrones (Ichiro, Ozasa, Tomonaga).
 - **Cifras**: años de la era Shōwa se dejan como en el original y, si aparecen, se agrega el año
   occidental entre paréntesis la primera vez: «el 30 de abril de Shōwa 23 (1948)».
+
+## La cadena del rosario (Takashi Nagai, *ロザリオの鎖*, 1948, desde el japonés)
+
+Original: texto de Aozora Bunko (tarjeta 54870; base: Chūō Shuppansha, 1959), partido en
+`fenix_fuentes/nagai-rozario/tramos/rozario_NN_secAA-BB.txt`; la salida va en
+`editorial/nagai-rozario-no-kusari/rozario_NN_secAA-BB.md` (mismo nombre base). Es la colección
+de ensayos breves que Nagai escribió en 1947-1948 desde su cama en el Nyokodō, ya enfermo de
+leucemia: recuerdos de la vida entre las ruinas de Urakami, de sus hijos Makoto y Kayano, de su
+fe y de su oficio de radiólogo. Mismo autor, misma época y misma voz que *Dejar a esta niña*.
+
+**Rige entera la guía de *Dejar a esta niña* (`fenix_fuentes/nagai-kono-ko/GUIA_nagai.md`)**:
+fidelidad, nombres (Makoto, Kayano, Midori, el Nyokodō, Urakami), glosario, habla de los niños,
+poesía, citas bíblicas con `navarra.py`, otras citas, diálogo, tratamiento, puntuación japonesa,
+decisiones fijas y cifras. Lo que sigue es lo propio de este libro y manda sobre aquella si
+chocan.
+
+- **Encabezados**: `## 自序` (gran título, 大見出し) y `### あかぎれ` (subtítulo, 中見出し) se
+  traducen breves y concretos, conservando el nivel `##` o `###`. Fijos: ロザリオの鎖 → La cadena
+  del rosario; 自序 → Prólogo del autor; 死床日記 → Diario desde el lecho; スイート・ホーム →
+  Hogar, dulce hogar; 鐘 → La campana; 幸いなるかな泣く人 → Bienaventurados los que lloran (con
+  Navarra, Mt 5, 4 en nota); 科学者の信仰 → La fe de un científico; ねずみ星を知らず → El ratón no
+  conoce las estrellas; 父の落第記 → Cuando papá suspendió; 娘カヤノの養女話 → Kayano y la
+  propuesta de adopción; 父母の思い出 → Recuerdos de mis padres; 人形問答 → Preguntas sobre una
+  muñeca. Los subtítulos numerados de 夢 (一, 二, 三) van como `### I`, `### II`, `### III`. El
+  subtítulo «──小学生に──» de 基本 va `### A los escolares`.
+- **El prólogo**: la fecha y la firma del final («昭和二十三年三月二十五日／長崎浦上の住人／永井隆»)
+  van en líneas separadas, alineadas como cierre: «25 de marzo de Shōwa 23 (1948)», «Un vecino de
+  Urakami, en Nagasaki», «Takashi Nagai». La línea sobre quién pasó en limpio el manuscrito
+  (吉田イサエさん) se traduce: «Pasó en limpio el manuscrito la señora Isae Yoshida.».
+- **Términos de este libro**: ロザリオ → rosario; 鎖 → cadena (la de la campana en 鐘 también:
+  el título juega con las dos); お告げの祈り → el ángelus; 浦上天主堂の鐘 → las campanas de la
+  catedral de Urakami (la «campana de Ángelus»); 従軍司祭 → capellán militar; 神官 → sacerdote
+  sintoísta (nunca «sacerdote» a secas: el diálogo de 透視室 depende de eso); 透視 → radioscopia;
+  透視室 → la sala de radioscopia; 慰霊祭 → misa por los difuntos si es católico, «ceremonia por
+  los difuntos» si no; 祭詞 → oración fúnebre; 煉獄 → purgatorio; 復員兵 → soldado desmovilizado;
+  銭 → sen (moneda; «cinco sen»); 丸ぼうろ → *marubōro*, galleta redonda de Saga (la primera vez,
+  en cursiva con la glosa en el texto); 水瓜 → sandía; へちま → esponja vegetal (lufa).
+- **Palabras hoy ofensivas**: めくら → ciego (sin peyorativo); lo mismo con cualquier término de
+  discapacidad o de origen que hoy hiera: se traduce con la palabra neutra actual, sin nota.
+- **Nombres nuevos** (Hepburn sin macrones): プルダン神父 → el padre Prudhon (si en otro tramo
+  aparece otra grafía, se unifica con esta); 山田さん → el señor Yamada; 中村君 → Nakamura;
+  熊野先生 → el maestro Kumano (maestro de Nagai; «el profesor Kumano» si es en la universidad);
+  井上, 山下 → Inoue, Yamashita.
+- **Oraciones**: el padrenuestro y el ángelus que se rezan en 鐘 van con el texto litúrgico
+  castellano habitual («Padre nuestro, que estás en el cielo, santificado sea tu nombre, venga a
+  nosotros tu reino...»; «En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.»),
+  partidos como en el original, cada trozo entre comillas.
+- **Sonidos**: «カーン、カーン、カーン……» → «¡Tan, tan, tan...!»
+- **Énfasis** (傍点 del original, perdido en el texto plano): «こま» (en 死床日記) y «今のうちに»
+  van en cursiva.
+- **Ciencia**: Nagai habla de rayos X, radioscopia, evolución, química (azúcar y sacarina). Se
+  traduce exacto, con el término técnico castellano actual; no se corrige lo que hoy la ciencia
+  dice distinto (eso lo ve la auditoría y, si hace falta, una nota del editor).

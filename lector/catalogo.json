@@ -52,6 +52,16 @@
    "portada": "img/portadas/nagai-kono-ko-wo-nokoshite.jpg"
   },
   {
+   "id": "nagai-rozario-no-kusari",
+   "idioma": "es",
+   "titulo": "La cadena del rosario",
+   "autor": "Takashi Nagai",
+   "epub": "libros/nagai-la-cadena-del-rosario.epub",
+   "bytes": 493471,
+   "sha": "a44a82b006e5e95e06cde6a29155547a922b1ffa7e7c3b1fe7325ae38f3dc72d",
+   "portada": "img/portadas/nagai-rozario-no-kusari.jpg"
+  },
+  {
    "id": "one-with-jesus",
    "idioma": "es",
    "titulo": "La vida de identificación con Cristo Jesús",

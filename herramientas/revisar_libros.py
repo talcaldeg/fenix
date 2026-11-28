@@ -230,7 +230,7 @@ def revisar_epub(ruta: Path, creditos: dict) -> list:
             for nombre in nombres:
                 if nombre.endswith((".xhtml", ".html", ".htm")):
                     marcado = z.read(nombre).decode("utf-8", "replace")
-                    marcado = re.sub(r"<br\s*/?>", "\n", marcado)
+                    marcado = re.sub(r"<br\s*/?>|</(?:li|p|h[1-6]|div|section|ol|ul)>", "\n", marcado)
                     t = html.unescape(re.sub(r"<[^>]+>", "", marcado))
                     for m in MAYUSCULA_VIEJA.finditer(t):
                         divinas += 1
