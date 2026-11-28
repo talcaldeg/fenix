@@ -2100,7 +2100,7 @@ window.COMENTADOS = {};</script>
       <a href="#biblioteca" data-i18n="nav.biblioteca">Biblioteca</a>
       <a href="#todos" data-i18n="nav.todos">Todos los libros</a>
       <a href="#editorial" data-i18n="nav.editorial" id="navEditorial">Editorial</a>
-      <a href="#citas" data-i18n="nav.citas">Citas</a>
+      <a href="#citas" data-i18n="nav.citas" id="navCitas">Citas</a>
       <details class="mas" id="menuMas">
         <summary data-i18n="nav.colaborar">Colaborar</summary>
         <div class="sub">
@@ -2756,9 +2756,9 @@ window.COMENTADOS = {};</script>
   <!-- CITAS: las `citas` de cada ficha de datos.js, en el idioma de la página -->
   <section class="vista" id="v-citas">
     <div class="wrap">
-      <p class="eyebrow" data-i18n="cit.eyebrow">De los libros de la biblioteca</p>
+      <p class="eyebrow" data-i18n="cit.eyebrow">De las ediciones Fénix</p>
       <h2 data-i18n="cit.titulo">Citas</h2>
-      <p class="lede" data-i18n="cit.lede">Frases escogidas de cada libro, copiadas tal cual del texto. Toca una para ver su libro.</p>
+      <p class="lede" data-i18n="cit.lede">Frases escogidas de los libros que traducimos y editamos, copiadas tal cual del texto. Toca una para ver su libro.</p>
       <div class="filtros" style="margin-top:18px">
         <input type="search" id="cBuscar" placeholder="Buscar una palabra, un título o un autor" data-i18n-ph="cit.buscar">
         <select id="cCategoria">
@@ -2941,7 +2941,7 @@ function iniciar(){
   const T = {
     en: {
       "nav.inicio":"Home","nav.biblioteca":"Library","nav.oraciones":"Prayers","nav.salvar":"Save a book","nav.error":"Report an error","nav.dona":"Donate","nav.contacto":"Contact","nav.colaborar":"Get involved","nav.menu":"Menu","nav.editorial":"Our editions","nav.todos":"All books","nav.citas":"Quotes",
-      "cit.eyebrow":"From the books in the library","cit.titulo":"Quotes","cit.lede":"Passages chosen from each book, copied exactly from the text. Tap one to see its book.","cit.buscar":"Search a word, a title or an author","cit.vacio":"No quotes match that search.",
+      "cit.eyebrow":"From the Fénix editions","cit.titulo":"Quotes","cit.lede":"Passages chosen from the books we translate and edit, copied exactly from the text. Tap one to see its book.","cit.buscar":"Search a word, a title or an author","cit.vacio":"No quotes match that search.",
       "cit.cuenta":"{n} quotes","cit.cuenta1":"1 quote","bib.cuenta":"{n} books","bib.cuenta1":"1 book","cit.dia":"Quote of the day","cit.verLibro":"See the book →",
       "x.compartir":"Share","x.volverA":"Back to {t}","x.cerrarFicha":"Close","x.copiado":"Link copied. Paste it wherever you like.","x.copiaEnlace":"Copy this link:","x.corregir":"Request a correction",
       "todos.eyebrow":"World catalogue","todos.titulo":"All books in English","todos.lede":"Search for any book published in English. Its page shows the Delibris moral rating, whether it is under copyright and, if it is in Fénix, the button to download it; if it is not, you can ask us to look for it.",
@@ -2975,7 +2975,7 @@ function iniciar(){
       "hero.ver":"Browse the library","hero.buscarPh":"Search for a title or an author","hero.buscarAria":"Search for a book","hero.sinFenix":"Not in Fénix yet.","hero.buscarTodos":"Search all books for “{q}” →",
       "hero.cLibros":"books in the catalogue","hero.cCitas":"hand-picked quotes","hero.cPublicidad":"No ads, no sign-up",
       "hero.imagen":"A phoenix rising from its ashes",
-      "acc.eyebrow":"Explore","acc.editorial":"Books we translate and edit","acc.citas":"A sentence from each book","x.libros":"books","x.libro":"book",
+      "acc.eyebrow":"Explore","acc.editorial":"Books we translate and edit","acc.citas":"Sentences from our editions","x.libros":"books","x.libro":"book",
       "cam.eyebrow":"Pre-order until 14 December","cam.titulo":"The Fénix Collection: four classics, now in print","cam.texto":"Confessions, Story of a Soul, The Little Prince and Plato's Apology in Proyecto Fénix editions, with free shipping anywhere in Chile. Reserving yours helps keep the library free.","cam.boton":"Pre-order on Catapultame",
       "ban.titulo":"Do you know a good book that is being lost?","ban.texto":"Tell us which one: we will look for it, check its rights and, if possible, publish it.",
       "mios.seguir":"Continue reading","mios.favs":"Your favourites","mios.todos":"See all →","sello.eyebrow":"Fénix seal","sello.titulo":"Recommended by Fénix","sello.texto":"The books we most want you to read. They carry this seal throughout the catalogue.","x.sello":"Recommended by Fénix","x.selloCorto":"Recommended","x.masCitas":"See {n} more quotes","x.sinEpub":"Show {n} books without EPUB (online, PDF or to buy)","bib.vLista":"List","bib.vCuadros":"Covers",
@@ -3019,7 +3019,7 @@ function iniciar(){
       "x.sello":"Recomendado por Fénix","x.selloCorto":"Recomendado","x.masCitas":"Ver {n} citas más","x.sinEpub":"Ver {n} libros sin EPUB (en línea, PDF o para comprar)",
       "x.edFenix":"Edición Fénix","x.preparado":"Preparado por","x.queHicimos":"Qué hicimos","x.verLibro":"Ver el libro","x.paginaLibro":"Página de este libro (para compartir)","x.preventa":"Este libro está en preventa impresa","x.preventaTexto":"Forma parte de la Colección Fénix en papel. Resérvalo en Catapultame hasta el {d}; el despacho está incluido y es solo dentro de Chile.","x.preventaBoton":"Reservar en Catapultame",
       "x.ayuda":"¿Cuál elegir? El PDF se abre directo en el navegador, en cualquier celular o computador. El EPUB queda en Descargas y se lee con una aplicación de lectura (Google Play Libros en Android, Libros en iPhone, Kindle o Kobo), que deja agrandar la letra.",
-      "acc.editorial":"Libros que traducimos y editamos","acc.citas":"Una frase de cada libro","x.libros":"libros","x.libro":"libro",
+      "acc.editorial":"Libros que traducimos y editamos","acc.citas":"Frases de nuestras ediciones","x.libros":"libros","x.libro":"libro",
       "l.libro":"Libro","l.datos":"Categoría · formato","l.moral":"Valoración moral (Delibris)","x.moral":"Valoración moral","x.sinDelibris":"Sin valoración en Delibris","x.de":"de","x.portada":"Portada","x.dominioPublico":"dominio público, Wikimedia Commons",
       "x.comentarios":"Comentarios","x.sinComentarios":"Todavía no hay comentarios. Sé el primero en contar qué te dejó este libro.","x.tuNombre":"Tu nombre (opcional)","x.tuNombrePh":"Si lo dejas en blanco, dice Anónimo","x.tuComentario":"Tu comentario","x.publicarCom":"Enviar comentario","x.comentarioOk":"¡Gracias! Tu comentario aparecerá cuando lo hayamos leído.","x.anonimo":"Anónimo","x.comentarioNota":"No necesitas iniciar sesión. Leemos cada comentario antes de publicarlo.",
       "x.fuente":"Fuente","x.enviando":"Enviando…","x.enviado":"¡Gracias! Recibimos tu mensaje.","x.fallo":"No se pudo enviar. Inténtalo de nuevo en un momento.","enc.pesado":"El .zip pesa más de 6 MB: mándalo por correo a talcaldeg@gmail.com o pega un enlace de Drive.","enc.faltaZip":"Adjunta el .zip o pega el enlace.","x.verIn":"Ver en",
@@ -3134,7 +3134,8 @@ function iniciar(){
   const RAIZ_SITIO = new URL(".", document.baseURI).pathname;
   const rutaLibro = l => { const o = D.libros.find(x => x.id === l.id); return RAIZ_SITIO + "libro/" + l.id + "/" + (o && o.idioma !== lang && (o.versiones || {})[lang] ? lang + "/" : ""); };
   // Citas en el idioma de la página: las de un libro en otro idioma no se muestran.
-  const citas = () => libros().filter(l => l.idioma === lang).flatMap(l => (l.citas || []).map(c => ({ c, l })));
+  // Citas (portada y sección Citas): solo de los libros de la Editorial Fénix (él, 28-nov-2026).
+  const citas = () => libros().filter(l => l.idioma === lang && l.editorial).flatMap(l => (l.citas || []).map(c => ({ c, l })));
 
   // Miniaturas y fondos: el cuadro sin marco (img/cuadros/), que a ese tamaño se lee mejor que la portada entera.
   // El sitio usa las copias WebP livianas que deja herramientas/miniaturas.py (mini 96 px, medio 360 px);
@@ -3292,7 +3293,7 @@ function iniciar(){
     const ls = libros();
     $(".hero .fondo").setAttribute("aria-label", lang === "es" ? "Ave fénix que renace de sus cenizas" : t("hero.imagen"));
     $("#cLibros").textContent = ls.length;
-    $("#cCitas").textContent = citas().length;
+    $("#cCitas").textContent = ls.filter(l => l.idioma === lang).reduce((n, l) => n + (l.citas || []).length, 0);  // las de todas las fichas
     // Cada acceso con un cuadro distinto: no se repite una imagen ya usada en otro.
     const usadas = new Set();
     const fondo = l => { if (!l || !l.imagen) return ""; usadas.add(l.imagen.src); return ` style="background-image:url('${esc(webp(cuadro(l.imagen.src), "medio"))}')"`; };
@@ -3304,10 +3305,10 @@ function iniciar(){
     });
     const propias = ls.filter(l => l.editorial);
     // Con 5 categorías, Citas ocupa la celda que deja el acceso ancho de la Editorial (grilla de 4 y de 2 sin hueco).
-    if (propias.length) cats.push(`<a class="acceso poesia" href="#citas"${fondo(conImagen(ls.filter(l => (l.citas || []).length)))}><b>${esc(t("nav.citas"))}</b><span>${esc(t("acc.citas"))}</span></a>`);
+    if (propias.some(l => (l.citas || []).length)) cats.push(`<a class="acceso poesia" href="#citas"${fondo(conImagen(propias.filter(l => (l.citas || []).length)))}><b>${esc(t("nav.citas"))}</b><span>${esc(t("acc.citas"))}</span></a>`);
     cats.push(propias.length
       ? `<a class="acceso oracion ancho" href="#editorial"${fondo(conImagen(propias))}><b>${esc(t("nav.editorial"))}</b><span>${esc(t("acc.editorial"))}</span></a>`
-      : `<a class="acceso oracion ancho" href="#citas"${fondo(conImagen(ls.filter(l => (l.citas || []).length)))}><b>${esc(t("nav.citas"))}</b><span>${esc(t("acc.citas"))}</span></a>`);
+      : "");
     $("#accesos").innerHTML = cats.join("");
   }
   // Un acceso de categoría abre la biblioteca ya filtrada.
@@ -3762,10 +3763,8 @@ function iniciar(){
       for (let k = 0; r.length < xs.length; k++) gs.forEach(a => { if (a[k]) r.push(a[k]); });
       return r;
     };
-    const propias = intercalar(todas.filter(({ l }) => l.editorial)), otras = intercalar(todas.filter(({ l }) => !l.editorial));
-    const deOtras = !propias.length || (otras.length && dia % 10 === 0);
-    const cs = deOtras ? otras : propias, n = deOtras ? Math.floor(dia / 10) : dia - Math.floor(dia / 10);
-    const { c, l } = cs[n % cs.length];
+    const cs = intercalar(todas);
+    const { c, l } = cs[dia % cs.length];
     el.href = rutaLibro(l);
     el.innerHTML = `<p class="eyebrow" style="margin:0">${esc(t("cit.dia"))}</p><p class="txt">${esc(c)}</p>
       <div style="display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; align-items:baseline"><span class="de">${esc(l.autor)}, <i>${esc(l.titulo)}</i></span><span class="ir">${esc(t("cit.verLibro"))}</span></div>`;
@@ -3798,6 +3797,8 @@ function iniciar(){
   }
   function pintarCitas(){
     const sin = s => s.toLowerCase().normalize("NFD").replace(/\p{Diacritic}/gu, "");
+    // Categorías sin citas de la editorial, fuera del filtro.
+    $("#cCategoria").querySelectorAll("option:not([value=''])").forEach(o => o.hidden = o.disabled = !citas().some(({ l }) => l.categoria === o.value));
     const q = sin($("#cBuscar").value.trim()), cat = $("#cCategoria").value;
     const cs = desordenarCitas(citas().filter(({ c, l }) => (!cat || l.categoria === cat) && (!q || sin(c + " " + l.titulo + " " + l.autor).includes(q))));
     $("#cCuenta").textContent = cs.length === 1 ? t("cit.cuenta1") : t("cit.cuenta").replace("{n}", cs.length);
@@ -4031,6 +4032,7 @@ function iniciar(){
   function pintarTodo(){
     pintadas = new Set();
     $("#navEditorial").hidden = !libros().some(l => l.editorial);
+    $("#navCitas").hidden = !citas().length;
     if (ultimaVista) pintarVista(ultimaVista);
   }
   aplicarIdioma();

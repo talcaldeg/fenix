@@ -375,6 +375,27 @@ def revisar(raiz, capturas=None):
                 return { n, ok: marca.slice(0, n).every(Boolean) }; }""")
             if r["n"] and not r["ok"]:
                 fallas.append(f"biblioteca{sufijo}: los libros de la editorial Fénix no van todos al principio")
+            # Citas solo de la editorial (él, 28-nov-2026): la cita del día de la portada y toda la
+            # sección Citas salen de libros con `editorial` (propio o de la versión del idioma).
+            ed_js = """a => { const lang = document.documentElement.lang.slice(0, 2);
+                const m = (a.getAttribute('href') || '').match(/libro\\/([^/]+)\\//); const o = m && window.FENIX.libros.find(x => x.id === m[1]);
+                return !!(o && (((o.versiones || {})[lang] || {}).editorial || (o.idioma === lang && o.editorial))); }"""
+            pg.evaluate("location.hash = '#inicio'")
+            pg.wait_for_function("(() => { const d = document.querySelector('#citaDia'); return d && (d.hidden || d.getAttribute('href')); })()", timeout=5000)
+            dia = pg.evaluate(f"() => {{ const ed = {ed_js}; const d = document.querySelector('#citaDia'); return d.hidden || ed(d); }}")
+            # Un idioma sin citas de la editorial esconde «Citas» del menú en vez de mostrarla vacía.
+            sin_citas = pg.evaluate("document.querySelector('#navCitas').hidden")
+            pg.evaluate("location.hash = '#citas'")
+            if not sin_citas:
+                pg.wait_for_function("document.querySelectorAll('#listaCitas a.cita').length > 0", timeout=5000)
+            pg.wait_for_timeout(300)
+            r = pg.evaluate(f"""() => {{ const ed = {ed_js}; const lista = [...document.querySelectorAll('#listaCitas a.cita')];
+                return {{ n: lista.length, malas: lista.filter(a => !ed(a)).length }}; }}""")
+            r["dia"] = dia
+            if (not r["n"] and not sin_citas) or r["malas"] or not r["dia"]:
+                fallas.append(f"citas{sufijo}: hay citas de libros que no son de la editorial Fénix ({r['malas']} de {r['n']}, cita del día {'bien' if r['dia'] else 'mal'})")
+            pg.evaluate("location.hash = '#biblioteca'")
+            pg.wait_for_selector("#catalogo .fila[data-id]", timeout=5000)
             # Lista o cuadros (él, 23-nov-2026): el botón «Cuadros» pasa las mismas filas, en el mismo
             # orden, a tarjetas con portada; «Lista» las devuelve.
             r = pg.evaluate("""() => { const ids = s => [...document.querySelectorAll('#catalogo ' + s)].map(e => e.dataset.id);
