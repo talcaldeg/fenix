@@ -1944,12 +1944,11 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
   .oculto{position:absolute; left:-9999px}
   .estado{font:14px/1.33 var(--letra); font-size-adjust:.46; min-height:20px}
   .estado.ok{color:var(--ok)} .estado.err{color:var(--vino)}
-  /* Comentarios de la ficha: llegan por FormSubmit, se aprueban con herramientas/comentarios.py y se cargan solo
-     si el libro tiene (window.COMENTADOS), así la ficha no pide nada de más. */
+  /* Comentarios de la ficha: se publican al tiro por Apps Script y la lista se pide al abrir la ficha, sin frenarla. */
   .comentarios{list-style:none; margin:8px 0 0; padding:0; display:grid; gap:10px}
   .comentarios li{border-left:3px solid var(--line); padding:2px 0 2px 12px}
   .comentarios p{margin:0; white-space:pre-line}
-  .comentarios .meta{margin:4px 0 0}
+  .comentarios .meta{margin:4px 0 0}  .comentarios li.vacio{border:0; padding:0}
   form.formulario.comentar{margin-top:12px; gap:10px}
   form.formulario.comentar textarea{min-height:90px}
   form.formulario.comentar .btn{justify-self:start}
@@ -3020,7 +3019,7 @@ function iniciar(){
       "pie.lema":"A free library of great books from every age, with no ads and no sign-up.","pie.biblioteca":"Library","pie.proyecto":"Project",
       "x.leer":"Download","x.hojear":"Look inside: the first pages","x.enLinea":"Read online","exc.etq":"Only at Fénix","exc.eyebrow":"Fénix exclusive","exc.por":"","exc.gancho":"","exc.boton":"Download free","exc.datos":"","x.escuchar":"Listen online","x.audios":"The meditations, to listen to","x.web":"Online","x.comprar":"Buy","x.leido":"Read","x.marcarLeido":"Mark as read","x.quitarLeido":"Mark as not read","x.fav":"Favourite","x.marcarFav":"Add to favourites","x.quitarFav":"Remove from favourites",
       "x.porque":"Why read it","x.resumen":"Summary","x.citas":"Quotes","x.parecidos":"Similar books",
-      "x.comentarios":"Comments","x.sinComentarios":"No comments yet. Be the first to say what this book meant to you.","x.tuNombre":"Your name (optional)","x.tuNombrePh":"If you leave it blank, it says Anonymous","x.tuComentario":"Your comment","x.publicarCom":"Send comment","x.comentarioOk":"Thank you! Your comment will appear once we have read it.","x.anonimo":"Anonymous","x.comentarioNota":"No sign-in needed. We read every comment before publishing it.",
+      "x.comentarios":"Comments","x.sinComentarios":"No comments yet. Be the first to say what this book meant to you.","x.tuNombre":"Your name (optional)","x.tuNombrePh":"If you leave it blank, it says Anonymous","x.tuComentario":"Your comment","x.publicarCom":"Send comment","x.comentarioOk":"Thank you! Your comment is now published.","x.cargandoCom":"Loading comments…","x.anonimo":"Anonymous","x.comentarioNota":"No sign-in needed. Your comment is published right away; we remove any that are offensive.",
       "x.fuente":"Source","x.enviando":"Sending…","x.enviado":"Thank you! We received your message.","x.fallo":"It could not be sent. Please try again in a moment.","x.verIn":"See in"
     },
     es: {
@@ -3035,7 +3034,7 @@ function iniciar(){
       "x.ayuda":"¿Cuál elegir? El PDF se abre directo en el navegador, en cualquier celular o computador. El EPUB queda en Descargas y se lee con una aplicación de lectura (Google Play Libros en Android, Libros en iPhone, Kindle o Kobo), que deja agrandar la letra.",
       "acc.editorial":"Libros que traducimos y editamos","acc.citas":"Frases de nuestras ediciones","x.libros":"libros","x.libro":"libro",
       "l.libro":"Libro","l.datos":"Categoría · formato","l.moral":"Valoración moral (Delibris)","x.moral":"Valoración moral","x.sinDelibris":"Sin valoración en Delibris","x.de":"de","x.portada":"Portada","x.dominioPublico":"dominio público, Wikimedia Commons",
-      "x.comentarios":"Comentarios","x.sinComentarios":"Todavía no hay comentarios. Sé el primero en contar qué te dejó este libro.","x.tuNombre":"Tu nombre (opcional)","x.tuNombrePh":"Si lo dejas en blanco, dice Anónimo","x.tuComentario":"Tu comentario","x.publicarCom":"Enviar comentario","x.comentarioOk":"¡Gracias! Tu comentario aparecerá cuando lo hayamos leído.","x.anonimo":"Anónimo","x.comentarioNota":"No necesitas iniciar sesión. Leemos cada comentario antes de publicarlo.",
+      "x.comentarios":"Comentarios","x.sinComentarios":"Todavía no hay comentarios. Sé el primero en contar qué te dejó este libro.","x.tuNombre":"Tu nombre (opcional)","x.tuNombrePh":"Si lo dejas en blanco, dice Anónimo","x.tuComentario":"Tu comentario","x.publicarCom":"Enviar comentario","x.comentarioOk":"¡Gracias! Tu comentario ya está publicado.","x.cargandoCom":"Cargando comentarios…","x.anonimo":"Anónimo","x.comentarioNota":"No necesitas iniciar sesión. Tu comentario se publica de inmediato; quitamos los que ofendan.",
       "x.fuente":"Fuente","x.enviando":"Enviando…","x.enviado":"¡Gracias! Recibimos tu mensaje.","x.fallo":"No se pudo enviar. Inténtalo de nuevo en un momento.","enc.pesado":"El .zip pesa más de 6 MB: mándalo por correo a talcaldeg@gmail.com o pega un enlace de Drive.","enc.faltaZip":"Adjunta el .zip o pega el enlace.","x.verIn":"Ver en",
       "todos.cuenta":"{n} libros encontrados","todos.cuenta1":"1 libro encontrado","todos.cuentaAprox":"Cerca de {n} libros","todos.masEd1":"y 1 edición más","todos.masEd":"y {n} ediciones más","todos.vacio":"No encontramos libros. Prueba con una sola palabra del título o con el apellido del autor.","todos.error":"El catálogo no respondió. Inténtalo de nuevo en un momento.","todos.buscando":"Buscando…","todos.edicion":"Edición",
       "todos.enFenix":"En Fénix","todos.derechos":"Derechos de autor","todos.calculando":"Revisando…","todos.verOL":"Ver en Open Library","todos.verFicha":"Ver su ficha en Fénix","todos.buscarDelibris":"Buscar en delibris.org","todos.noEncontrada":"No la encontramos en Delibris","todos.indice":"Nuestro índice de Delibris: {n} libros, al {f}.",
@@ -3411,10 +3410,10 @@ function iniciar(){
       ${(l.citas||[]).length ? `<div class="seccion-ficha"><strong>${esc(t("x.citas"))}</strong><div class="citas-ficha">${l.citas.slice(0, 2).map(c => `<blockquote>${esc(c)}</blockquote>`).join("")}${l.citas.length > 2 ? `<details><summary>${esc(t("x.masCitas").replace("{n}", l.citas.length - 2))}</summary>${l.citas.slice(2).map(c => `<blockquote>${esc(c)}</blockquote>`).join("")}</details>` : ""}</div></div>` : ""}
       <div class="seccion-ficha"><strong>${esc(t("l.moral"))}</strong><div style="margin-top:8px">${moral(l)}${l.delibris ? `<a class="meta" style="margin:4px 0 0; display:inline-block" href="${esc(l.delibris.url)}" target="_blank" rel="noopener">${esc(t("x.verIn"))} delibris.org</a>` : ""}</div></div>
       <div class="seccion-ficha"><strong>${esc(t("x.comentarios"))}</strong>
-        <ul class="comentarios" id="listaComentarios"><li class="meta" style="border:0; padding:0">${esc(t("x.sinComentarios"))}</li></ul>
-        <form class="formulario comentar" id="formComentario" data-asunto="Fénix - comentario: ${esc(l.titulo)}" data-ok="x.comentarioOk">
+        <ul class="comentarios" id="listaComentarios" aria-live="polite"><li class="meta vacio">${esc(t("x.cargandoCom"))}</li></ul>
+        <form class="formulario comentar" id="formComentario">
           <input type="text" name="_honey" class="oculto" tabindex="-1" autocomplete="off">
-          <input type="hidden" name="libro" value="${esc(l.titulo)}"><input type="hidden" name="id_fenix" value="${esc(l.id)}">
+          <input type="hidden" name="id_fenix" value="${esc(l.id)}">
           <label>${esc(t("x.tuComentario"))}<textarea name="comentario" required maxlength="2000"></textarea></label>
           <label>${esc(t("x.tuNombre"))}<input name="nombre" maxlength="60" autocomplete="nickname" placeholder="${esc(t("x.tuNombrePh"))}"></label>
           <button class="btn prim" type="submit">${esc(t("x.publicarCom"))}</button>
@@ -3436,16 +3435,11 @@ function iniciar(){
       try{ await navigator.clipboard.writeText(url); $("#avisoFicha").textContent = t("x.copiado"); }
       catch(e){ prompt(t("x.copiaEnlace"), url); }
     };
-    // Comentarios: el formulario va por FormSubmit como los demás; los aprobados (herramientas/comentarios.py)
-    // se piden solo si el libro tiene alguno (window.COMENTADOS, de gen_estaticos.js).
-    $("#formComentario").addEventListener("submit", e => { e.preventDefault(); enviarFormulario(e.target); });
-    if ((window.COMENTADOS || {})[id]){
-      fetch(`${RAIZ_SITIO}comentarios/${encodeURIComponent(id)}.json`).then(r => r.ok ? r.json() : []).then(cs => {
-        const ul = $("#listaComentarios");
-        if (!ul || $("#dlgLibro").dataset.id !== id || !cs.length) return;
-        ul.innerHTML = cs.map(c => `<li><p>${esc(c.texto)}</p><p class="meta">${esc(c.nombre || t("x.anonimo"))} · ${esc(new Date(c.fecha + "T12:00:00").toLocaleDateString(lang === "en" ? "en-GB" : "es-CL", { day:"numeric", month:"long", year:"numeric" }))}</p></li>`).join("");
-      }).catch(() => {});
-    }
+    // Comentarios (28-nov-2026): se publican al tiro en la Google Sheet por Apps Script (D.contacto.comentarios;
+    // herramientas/comentarios_gs/) y la revisión de ofensivos es posterior (herramientas/comentarios.py). La lista se
+    // pide al abrir la ficha, sin esperarla: la ficha se pinta antes y la lista llega después.
+    $("#formComentario").addEventListener("submit", e => { e.preventDefault(); enviarComentario(e.target, id); });
+    cargarComentarios(id);
     // Solicitar una corrección: abre el formulario de errores con este libro ya elegido.
     $("#btnCorregir").onclick = () => {
       $("#selLibroError").value = `${l.titulo} - ${l.autor}`;
@@ -3931,7 +3925,42 @@ function iniciar(){
       const r = await fetch(D.contacto.formularios, { method:"POST", headers:{ "Content-Type":"application/json", "Accept":"application/json" }, body: JSON.stringify(datos) });
       const j = await r.json().catch(() => ({}));
       if (!r.ok || j.success === "false" || j.success === false) throw new Error(j.message || r.status);
-      estado.className = "estado ok"; estado.textContent = t(f.dataset.ok || "x.enviado"); f.reset();
+      estado.className = "estado ok"; estado.textContent = t("x.enviado"); f.reset();
+    }catch(err){
+      estado.className = "estado err"; estado.textContent = t("x.fallo");
+    }finally{ boton.disabled = false; }
+  }
+
+  // ---------- comentarios de la ficha ----------
+  // Apps Script (herramientas/comentarios_gs/Codigo.gs): GET ?id= devuelve la lista; POST con cuerpo text/plain
+  // (sin preflight CORS, que Apps Script no atiende) la guarda y devuelve el comentario ya publicado.
+  // Declaraciones de función (no const): abrirFicha puede correr antes de llegar a esta línea (?abrir= al cargar).
+  function fechaCom(f){ const d = new Date(f); return isNaN(d) ? "" : d.toLocaleDateString(lang === "en" ? "en-GB" : "es-CL", { day:"numeric", month:"long", year:"numeric" }); }
+  function itemCom(c){ return `<li><p>${esc(c.texto)}</p><p class="meta">${esc(c.nombre || t("x.anonimo"))}${fechaCom(c.fecha) ? " · " + esc(fechaCom(c.fecha)) : ""}</p></li>`; }
+  function vacioCom(clave){ return `<li class="meta vacio">${esc(t(clave))}</li>`; }
+  function cargarComentarios(id){
+    const ul = $("#listaComentarios");
+    if (!ul || !D.contacto.comentarios) return;
+    fetch(`${D.contacto.comentarios}?id=${encodeURIComponent(id)}`).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(j => {
+      if ($("#dlgLibro").dataset.id !== id || !ul.isConnected) return;
+      const cs = (j && j.comentarios) || [], propios = $$("li.propio", ul).map(li => li.outerHTML).join("");
+      ul.innerHTML = propios + (cs.length ? cs.map(itemCom).join("") : (propios ? "" : vacioCom("x.sinComentarios")));
+    }).catch(() => { if (ul.isConnected && !$("li.propio", ul)) ul.innerHTML = vacioCom("x.sinComentarios"); });
+  }
+  async function enviarComentario(f, id){
+    const estado = $(".estado", f), boton = $("button[type=submit]", f), ul = $("#listaComentarios");
+    if (f._honey.value) return;
+    const datos = Object.fromEntries(new FormData(f));
+    delete datos._honey;
+    datos.idioma = lang;
+    estado.className = "estado"; estado.textContent = t("x.enviando"); boton.disabled = true;
+    try{
+      const r = await fetch(D.contacto.comentarios, { method:"POST", headers:{ "Content-Type":"text/plain;charset=utf-8" }, body: JSON.stringify(datos) });
+      const j = await r.json();
+      if (!j.ok || !j.comentario) throw new Error(j.error || r.status);
+      $$("li.vacio", ul).forEach(li => li.remove());
+      ul.insertAdjacentHTML("afterbegin", itemCom(j.comentario).replace("<li>", '<li class="propio">'));
+      estado.className = "estado ok"; estado.textContent = t("x.comentarioOk"); f.reset();
     }catch(err){
       estado.className = "estado err"; estado.textContent = t("x.fallo");
     }finally{ boton.disabled = false; }
