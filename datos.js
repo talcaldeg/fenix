@@ -1607,7 +1607,7 @@ window.FENIX = {
       delibris: null,
       parecidos: ["sada-trabajar-para-la-eternidad", "escriva-es-cristo-que-pasa", "benson-misterio-de-la-natividad"],
       recomendado: false,
-      imagen: {"src": "img/portadas/sada-hacer-sitio-a-jesus.jpg", "credito": {"es": "Pieter Bruegel el Viejo, «El censo de Belén» (detalle), 1566", "en": "Pieter Bruegel the Elder, “The Census at Bethlehem” (detail), 1566"}, "url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Numbering_at_Bethlehem_-_Google_Art_Project.jpg"},
+      imagen: {"src": "img/portadas/sada-hacer-sitio-a-jesus.jpg", "credito": {"es": "Pedro Pablo Rubens, «La adoración de los Reyes Magos» (detalle), 1609 y 1628-1629", "en": "Peter Paul Rubens, “The Adoration of the Magi” (detail), 1609 and 1628-1629"}, "url": "https://commons.wikimedia.org/wiki/File:La_adoraci%C3%B3n_de_los_Reyes_Magos_(Rubens,_Prado).jpg"},
       archivos: {"epub": "libros/sada-hacer-sitio-a-jesus.epub", "pdf": "libros/sada-hacer-sitio-a-jesus.pdf"}
     },
 

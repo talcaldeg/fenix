@@ -219,18 +219,39 @@ def leer(carpeta: Path, imagenes: dict = None):
 
 
 ETIQUETAS = {
-    "es": {"nota": "Nota de esta edición", "indice": "Índice", "cuidado": "Edición al cuidado de {}",
+    "es": {"nota": "Nota de esta edición", "indice": "Índice", "cuidado": "Edición al cuidado de {}", "tomo": "tomo",
            "traduccion": "traducción", "edicion": "edición"},
-    "en": {"nota": "Note on this edition", "indice": "Contents", "cuidado": "Edited by {}",
+    "en": {"nota": "Note on this edition", "indice": "Contents", "cuidado": "Edited by {}", "tomo": "volume",
            "traduccion": "translation", "edicion": "editor"},
 }
 
 
+def opf_viejo(salida: Path) -> dict:
+    """Metadatos del EPUB que se va a reemplazar: fuente, derechos y serie (colección y tomo).
+    Rearmar un libro borraba la serie que se le había puesto (tomo 2 de medita.cc, 28-nov-2026)."""
+    if not salida.exists():
+        return {}
+    try:
+        with zipfile.ZipFile(salida) as z:
+            t = z.read("OEBPS/content.opf").decode("utf-8")
+    except (KeyError, zipfile.BadZipFile):
+        return {}
+    v = {}
+    for clave, patron in (("original", r"<dc:source>(.*?)</dc:source>"),
+                          ("derechos", r"<dc:rights>(.*?)</dc:rights>"),
+                          ("serie", r'property="belongs-to-collection"[^>]*>(.*?)</meta>'),
+                          ("tomo", r'property="group-position">(.*?)</meta>')):
+        if (m := re.search(patron, t, re.S)) and m.group(1).strip():
+            v[clave] = html.unescape(m.group(1).strip())
+    return v
+
+
 def armar(carpeta: Path, salida: Path, titulo: str, autor: str, subtitulo: str, original: str,
           idioma: str = "es", editor: str = "Tomás Alcalde", traduccion: bool = True,
-          derechos: str = "Traducción de Proyecto Fénix, CC BY-NC-SA 4.0"):
+          derechos: str = "Traducción de Proyecto Fénix, CC BY-NC-SA 4.0", serie: str = "", tomo: str = ""):
     """idioma: es o en (etiquetas y metadatos). editor: quien queda a cargo de la edición.
-    traduccion: False si se editó una traducción ajena de dominio público (no la firma Fénix)."""
+    traduccion: False si se editó una traducción ajena de dominio público (no la firma Fénix).
+    serie y tomo: colección a la que pertenece el libro («Meditaciones de medita.cc», 2)."""
     et = ETIQUETAS[idioma]
     cuidado = et["cuidado"].format(editor)
     imagenes = {}
@@ -245,7 +266,8 @@ def armar(carpeta: Path, salida: Path, titulo: str, autor: str, subtitulo: str, 
 
     porta = (f'<section class="portadilla" epub:type="titlepage"><p class="t1">{html.escape(titulo)}</p>'
              f'<p class="t2">{html.escape(autor)}</p><p class="t3">{html.escape(subtitulo)}</p>'
-             f'<p class="t4">{html.escape(cuidado)}</p><p>Proyecto Fénix</p></section>')
+             f'<p class="t4">{html.escape(cuidado)}</p>'
+             f'<p>Proyecto Fénix{" · " + et["tomo"] + " " + html.escape(tomo) if tomo else ""}</p></section>')
     archivos["OEBPS/portadilla.xhtml"] = pagina(titulo, porta, "frontmatter").encode("utf-8")
     spine.append("portadilla")
     dedicatoria = carpeta / "dedicatoria.png"
@@ -313,7 +335,12 @@ def armar(carpeta: Path, salida: Path, titulo: str, autor: str, subtitulo: str, 
            + f'    <dc:contributor>{html.escape(editor)} ({et["edicion"]})</dc:contributor>\n    <dc:language>{idioma}</dc:language>\n'
            f'    <dc:publisher>Proyecto Fénix</dc:publisher>\n    <dc:source>{html.escape(original)}</dc:source>\n'
            f'    <dc:rights>{html.escape(derechos)}</dc:rights>\n'
-           '    <meta property="dcterms:modified">2026-10-18T00:00:00Z</meta>\n  </metadata>\n'
+           '    <meta property="dcterms:modified">2026-10-18T00:00:00Z</meta>\n'
+           + (f'    <meta property="belongs-to-collection" id="serie">{html.escape(serie)}</meta>'
+              '<meta refines="#serie" property="collection-type">series</meta>'
+              + (f'<meta refines="#serie" property="group-position">{html.escape(tomo)}</meta>' if tomo else '')
+              + '\n' if serie else '')
+           + '  </metadata>\n'
            f'  <manifest>\n    {chr(10).join(items)}\n  </manifest>\n  <spine toc="ncx">{refs}</spine>\n</package>\n')
     archivos["OEBPS/content.opf"] = opf.encode("utf-8")
 
@@ -341,15 +368,24 @@ if __name__ == "__main__":
     a.add_argument("--titulo", required=True)
     a.add_argument("--autor", required=True)
     a.add_argument("--subtitulo", default="Traducción de Proyecto Fénix")
-    a.add_argument("--original", default="")
+    a.add_argument("--original", default=None, help="por defecto, el del EPUB que se reemplaza")
     a.add_argument("--idioma", choices=list(ETIQUETAS), default="es")
     a.add_argument("--editor", default="Tomás Alcalde")
     a.add_argument("--sin-traduccion", action="store_true", help="edición de una traducción ajena de dominio público")
-    a.add_argument("--derechos", default="Traducción de Proyecto Fénix, CC BY-NC-SA 4.0")
+    a.add_argument("--derechos", default=None, help="por defecto, los del EPUB que se reemplaza")
+    a.add_argument("--serie", default=None, help="colección (p. ej. «Meditaciones de medita.cc»); "
+                   "por defecto, la del EPUB que se reemplaza; «» la quita")
+    a.add_argument("--tomo", default=None, help="número dentro de la serie; por defecto, el del EPUB que se reemplaza")
     o = a.parse_args()
+    viejo = opf_viejo(o.salida)
+    o.original = o.original if o.original is not None else viejo.get("original", "")
+    o.derechos = o.derechos if o.derechos is not None else viejo.get(
+        "derechos", "Traducción de Proyecto Fénix, CC BY-NC-SA 4.0")
+    o.serie = o.serie if o.serie is not None else viejo.get("serie", "")
+    o.tomo = (o.tomo if o.tomo is not None else viejo.get("tomo", "")) if o.serie else ""
     # Una traduccion ajena nunca lleva la portadilla por defecto (Mujercitas, 9-nov-2026)
     if o.sin_traduccion and "Proyecto Fénix" in o.subtitulo:
         a.error("--sin-traduccion exige --subtitulo con el traductor real, p. ej. "
                 "\"Traducción de <nombre>, <editorial>, <año>\" (el del content.opf viejo)")
     armar(o.carpeta, o.salida, o.titulo, o.autor, o.subtitulo, o.original, o.idioma, o.editor,
-          not o.sin_traduccion, o.derechos)
+          not o.sin_traduccion, o.derechos, o.serie, o.tomo)
