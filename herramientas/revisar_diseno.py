@@ -214,6 +214,18 @@ def revisar(raiz, capturas=None):
                         mas: document.querySelectorAll('ul.mas-cat a[href*="libro/"]').length})""")
                     if not r["cat"] or r["mas"] < 3:
                         fallas.append(f"{donde}: la ficha no enlaza su sección o trae menos de 3 libros en «Más en» ({r})")
+                    # Subrayados (28-nov-2026, «están muy feos»): las listas de títulos y «Ver toda la sección» van sin
+                    # subrayado en reposo; el de la prosa, fino (1 px), separado de la letra y tenue.
+                    s = pg.evaluate("""() => { const sub = e => getComputedStyle(e).textDecorationLine.includes('underline');
+                        const lista = [...document.querySelectorAll('ul.parecidos a, p.ver-seccion a')].filter(sub).map(e => e.textContent.trim());
+                        const p = document.querySelector('.cabeza .meta a'); const c = p ? getComputedStyle(p) : null;
+                        const fino = !c || (parseFloat(c.textDecorationThickness) <= 1.5 && parseFloat(c.textUnderlineOffset) >= 2
+                            && c.textDecorationColor !== c.color);
+                        return {lista, fino}; }""")
+                    if s["lista"]:
+                        fallas.append(f"{donde}: títulos subrayados en reposo: {s['lista'][:3]}")
+                    if not s["fino"]:
+                        fallas.append(f"{donde}: el subrayado de los enlaces de la prosa es el grueso por defecto")
                 if vista in LECTURAS:
                     secciones, cita = LECTURAS[vista]
                     texto = pg.locator("#texto-completo")

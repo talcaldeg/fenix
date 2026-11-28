@@ -1582,7 +1582,8 @@ window.COMENTADOS = {};</script>
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 var(--letra)}
-  a{color:var(--vino)}
+  a{color:var(--vino); text-decoration-thickness:1px; text-underline-offset:.22em; text-decoration-color:color-mix(in srgb, currentColor 35%, transparent); transition:text-decoration-color .15s}
+  a:hover{text-decoration-color:currentColor}
   a,button{-webkit-tap-highlight-color:transparent}
   a:active,button:active{opacity:.7}
   button,input,select,textarea{font:inherit; color:inherit}
