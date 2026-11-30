@@ -242,6 +242,16 @@
    "portada": "img/portadas/teresa-castillo-interior.jpg"
   },
   {
+   "id": "juan-de-la-cruz-noche-oscura",
+   "idioma": "es",
+   "titulo": "Noche oscura",
+   "autor": "San Juan de la Cruz",
+   "epub": "libros/juan-de-la-cruz-noche-oscura.epub",
+   "bytes": 502820,
+   "sha": "e814eda21ab7cbb34da8a2ae92d579931d1ad3f29ef07dec159c429b69291793",
+   "portada": "img/portadas/juan-de-la-cruz-noche-oscura.jpg"
+  },
+  {
    "id": "pushkin-la-hija-del-capitan",
    "idioma": "es",
    "titulo": "La hija del capitán",

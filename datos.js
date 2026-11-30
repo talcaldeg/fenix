@@ -2962,6 +2962,29 @@ window.FENIX = {
       parecidos: ["historia-de-un-alma", "imitacion-de-cristo", "marmion-vida-del-alma"]
     },
     {
+      id: "juan-de-la-cruz-noche-oscura",
+      titulo: "Noche oscura",
+      autor: "San Juan de la Cruz",
+      anio: "h. 1584-1585",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "San Juan de la Cruz explica en este libro su poema «En una noche oscura», ocho canciones sobre la salida del alma, de noche y sin ser vista, al encuentro del Amado. Cuenta las dos purificaciones por las que Dios lleva al alma: la noche del sentido, con las imperfecciones de los principiantes y las señales de que Dios los va pasando a la contemplación, y la noche del espíritu, más honda, hasta la unión de amor. Lo escribió hacia 1584-1585 y quedó inconcluso: el comentario se detiene en la tercera canción, tras declararla en general.", "en": "Saint John of the Cross explains in this book his poem “In a dark night”, eight stanzas about the soul going out, at night and unseen, to meet the Beloved. He tells of the two purifications by which God leads the soul: the night of the senses, with the imperfections of beginners and the signs that God is bringing them into contemplation, and the deeper night of the spirit, up to union of love. He wrote it around 1584-1585 and left it unfinished: the commentary stops at the third stanza, after a general commentary on it."},
+      porque: {"es": "Para quien reza desde hace tiempo y ya no halla gusto ni consuelo, y se pregunta si ha dejado de avanzar. El santo dice que esa sequedad puede ser obra de Dios, da tres señales para reconocerla y enseña cómo portarse en ella. Es un libro exigente que se lee despacio, un capítulo por vez.", "en": "For anyone who has prayed for a long time and no longer finds taste or consolation, and wonders whether he has stopped advancing. The saint says that dryness can be God's own work, gives three signs for recognizing it and teaches how to behave in it. It is a demanding book, best read slowly, one chapter at a time."},
+      imagen: {"src": "img/portadas/juan-de-la-cruz-noche-oscura.jpg", "credito": {"es": "Caspar David Friedrich, «Dos hombres contemplando la luna», h. 1819-1820", "en": "Caspar David Friedrich, “Two Men Contemplating the Moon”, c. 1819-1820"}, "url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Two_Men_Contemplating_the_Moon_-_Google_Art_Project.jpg"},
+      citas: [
+        "la contemplación no es otra cosa que una infusión secreta, pacífica y amorosa de Dios",
+        "llamando noche oscura con harta propiedad a este camino estrecho",
+        "esta es la teología mística, que llaman los teólogos sabiduría secreta",
+        "el amor solo que en este tiempo arde, solicitando el corazón por el Amado, es el que mueve y guía al alma entonces",
+        "la purgación del sentido solo es puerta y principio de contemplación para la del espíritu"
+      ],
+      archivos: {"epub": "libros/juan-de-la-cruz-noche-oscura.epub", "pdf": "libros/juan-de-la-cruz-noche-oscura.pdf"},
+      fuente: {"texto": "Edición crítica del P. Gerardo de San Juan de la Cruz, Obras del místico doctor San Juan de la Cruz, tomo II (Toledo, 1912), según la digitalización de Internet Archive (dominio público)", "url": "https://archive.org/details/obrasdelmisticod02john"},
+      editorial: {"es": "Edición digital de Proyecto Fénix de Noche oscura, con el argumento, las ocho canciones, el libro primero (14 capítulos) y el libro segundo (25 capítulos), cada capítulo con su epígrafe; con ortografía y acentuación actualizadas sin cambiar ninguna palabra, notas al pie con el lugar de las citas de la Escritura y el latín traducido con la Biblia de Navarra. Se omiten las notas, variantes e introducción del editor. La obra quedó inconclusa y se edita tal como se conserva. Preparada con ayuda de inteligencia artificial y revisada contra la fuente y contra otras dos lecturas del texto. Edición al cuidado de Tomás Alcalde.", "en": "Proyecto Fénix digital edition of Noche oscura (Dark Night), with the argument, the eight stanzas, the first book (14 chapters) and the second book (25 chapters), each chapter with its heading; spelling and accents updated without changing any word, footnotes giving the place of each quotation from Scripture and the Latin translated with the Navarre Bible. The editor's notes, variants and introduction are omitted. The work was left unfinished and is edited as it survives. Prepared with the help of artificial intelligence and checked against the source and against two other readings of the text. Edited by Tomás Alcalde."},
+      parecidos: ["teresa-castillo-interior", "historia-de-un-alma", "combate-espiritual"]
+    },
+    {
       id: "calderon-el-magico-prodigioso",
       titulo: "El mágico prodigioso",
       autor: "Pedro Calderón de la Barca",
