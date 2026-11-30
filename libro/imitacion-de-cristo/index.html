@@ -64,6 +64,35 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
       "workExample": [
         {
           "@type": "Book",
+          "name": "Imitación de Cristo o menosprecio del mundo",
+          "bookEdition": "Traducción directa del latín",
+          "author": {
+            "@type": "Person",
+            "name": "Tomás de Kempis"
+          },
+          "translator": {
+            "@type": "Organization",
+            "name": "Proyecto Fénix"
+          },
+          "inLanguage": "es",
+          "url": "https://talcaldeg.github.io/fenix/libro/imitacion-de-cristo/#traduccion-fenix",
+          "bookFormat": "https://schema.org/EBook",
+          "isAccessibleForFree": true,
+          "encoding": [
+            {
+              "@type": "MediaObject",
+              "encodingFormat": "application/epub+zip",
+              "contentUrl": "https://talcaldeg.github.io/fenix/libros/kempis-imitacion-de-cristo-fenix.epub"
+            },
+            {
+              "@type": "MediaObject",
+              "encodingFormat": "application/pdf",
+              "contentUrl": "https://talcaldeg.github.io/fenix/libros/kempis-imitacion-de-cristo-fenix.pdf"
+            }
+          ]
+        },
+        {
+          "@type": "Book",
           "bookFormat": "https://schema.org/EBook",
           "inLanguage": "es",
           "encodingFormat": "application/epub+zip",
@@ -310,7 +339,6 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
 </head>
 <body>
 <header><div class="wrap barra"><a class="marca" href="../../"><img src="../../img/favicon.svg" alt="" width="28" height="28">Proyecto Fénix</a><nav class="menu" id="menu" aria-label="Menú principal"><a href="../../#biblioteca" data-i18n="nav.biblioteca">Biblioteca</a>
-      <a href="../../#todos" data-i18n="nav.todos">Todos los libros</a>
       <a href="../../#editorial" data-i18n="nav.editorial">Editorial</a>
       <a href="../../#citas" data-i18n="nav.citas" id="navCitas">Citas</a>
       <details class="mas" id="menuMas">
@@ -329,6 +357,7 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
     <div class="lado"><img src="../../img/portadas/imitacion-de-cristo.jpg" alt="El Greco, «Cristo con la cruz», c. 1590" width="400" height="600">
       <div class="botones"><a class="btn prim" href="../../libros/kempis-imitacion-de-cristo-granada.epub" data-archivo download="kempis-imitacion-de-cristo-granada-9ddd31.epub">Descargar EPUB</a>
         <a class="btn prim" href="../../libros/kempis-imitacion-de-cristo-granada.pdf" data-archivo target="_blank" rel="noopener">Descargar PDF</a>
+        <a class="btn" href="#traduccion-fenix">Traducción directa del latín · Proyecto Fénix</a>
         <a class="btn" href="../../lector/#fenix=imitacion-de-cristo&amp;l=es">Leer aquí</a>
         <a class="btn" href="muestra/">Hojear las primeras páginas</a><button class="btn" type="button" id="btnCompartir" data-titulo="Imitación de Cristo o menosprecio del mundo" data-texto="Imitación de Cristo o menosprecio del mundo - Tomás de Kempis (trad. fray Luis de Granada)" data-url="https://talcaldeg.github.io/fenix/libro/imitacion-de-cristo/" data-copiado="Enlace copiado. Pégalo donde quieras." data-copia="Copia este enlace:">↗ Compartir</button></div>
       <p class="aviso" id="avisoCompartir" role="status"></p>
@@ -341,13 +370,21 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
       <p class="meta">También en inglés: <a href="../../libro/imitacion-de-cristo/en/" hreflang="en" lang="en">The Imitation of Christ</a></p>
     </div>
     <div class="cuerpo">
+      <section id="traduccion-fenix" aria-labelledby="titulo-traduccion-fenix">
+        <h2 id="titulo-traduccion-fenix">Traducción directa del latín · Proyecto Fénix</h2>
+        <p>Traducción íntegra de los 114 capítulos, preparada a partir de la edición latina de Michael Joseph Pohl (1904). Se ofrece por separado de la versión de fray Luis de Granada.</p>
+        <div class="botones"><a class="btn prim" href="../../libros/kempis-imitacion-de-cristo-fenix.epub" data-archivo download="kempis-imitacion-de-cristo-fenix-2c833c.epub">Descargar EPUB · traducción directa del latín</a><a class="btn prim" href="../../libros/kempis-imitacion-de-cristo-fenix.pdf" data-archivo target="_blank" rel="noopener">Descargar PDF · traducción directa del latín</a></div>
+        <p class="ayuda">Para leer esta traducción en Lector Fénix, descarga el EPUB e impórtalo como archivo.</p>
+        <blockquote>Dios puede obrar más de lo que el hombre puede entender.</blockquote>
+        <p class="meta">Libro IV, capítulo 18 · Proyecto Fénix</p>
+      </section>
       <h2>Por qué leerlo</h2>
       <p>Para quien busca un libro de cabecera que no se agote: sus frases cortas caben en cinco minutos y dan para pensar todo el día. Sirve en épocas de cansancio o de dispersión, porque devuelve la atención a lo esencial sin discursos largos. Se abre en cualquier página y siempre dice algo.</p>
       <h2>Resumen</h2>
       <p>El clásico de la devoción moderna, en cuatro libros: consejos para la vida espiritual, la vida interior, el consuelo interior en diálogo con Cristo y el Santísimo Sacramento. Frases cortas, directas, para leer de a poco y volver a ellas toda la vida. Esta es la traducción de fray Luis de Granada, con su prólogo, transcrita en 2009 de una edición de 1817 con la ortografía modernizada; donde a esa edición le faltaban páginas, se usó la traducción del P. Juan Eusebio Nieremberg, como explica la nota inicial de esta edición.</p>
       <h2>Edición Fénix</h2>
       <p>Edición digital de Proyecto Fénix sobre la impresión de 1817, a partir de una transcripción de 2009: sin las notas al pie del transcriptor, con una nota de la edición y portada nueva.</p>
-      <h2>Citas</h2>
+      <h2>Citas · traducción de fray Luis de Granada</h2>
       <blockquote>Vanidad de vanidades y todo vanidad, sino amar y servir a sólo Dios.</blockquote>
       <blockquote>Ciertamente el día del juicio no nos preguntarán qué leímos, mas qué hicimos; ni cuan bien hablamos, mas cuán honestamente vivimos.</blockquote>
       <details class="citas"><summary>Ver 3 citas más</summary><blockquote>Porque el hombre propone, mas Dios dispone; y no es en mano del hombre su camino.</blockquote><blockquote>Estar sin Jesús es grave infierno. Estar con Jesús es dulce paraíso.</blockquote><blockquote>Ponte primero a ti en paz, y después podrás apaciguar a los otros.</blockquote></details>

@@ -21,7 +21,7 @@ Revisa, en ventanas de escritorio y de celular:
 
 Uso: python herramientas/revisar_diseno.py [carpeta]   (por defecto, la carpeta del repo)
      --capturas <carpeta>  guarda una captura del inicio por ventana y el RECORRIDO (inicio, Biblioteca,
-                           Todos, Editorial, Citas, una ficha, una página de libro y su muestra, más el pie)
+                           Editorial, Citas, una ficha, una página de libro y su muestra, más el pie)
                            en claro y oscuro, en computador y celular; mirarlas con lib/hoja_contacto.py
 """
 import argparse
@@ -36,7 +36,7 @@ import threading
 
 # Ventanas reales: notebook con barra de favoritos (1366x600, 1536x650), escritorio y celular.
 VENTANAS = [(1366, 600), (1536, 650), (1280, 720), (1920, 950), (1024, 600), (390, 844), (360, 740)]
-VISTAS = ["inicio", "biblioteca", "todos", "editorial", "oraciones", "citas", "salvar", "contacto"]
+VISTAS = ["inicio", "biblioteca", "editorial", "oraciones", "citas", "salvar", "contacto"]
 LIBRO = "libro/one-with-jesus/"
 DONA = "dona/"  # página aparte (gen_estaticos.js), para que al compartirla salga su propia imagen
 CATEGORIA = "categoria/lectura/"  # sección (gen_estaticos.js): enlaces internos a cada ficha
@@ -78,7 +78,7 @@ def servir(raiz):
 # Recorrido para mirar a ojo (--capturas): cada página que se pide revisar tras un cambio de diseño, en claro y
 # oscuro, en computador y celular (9-nov-2026). Se capturan las primeras pantallas (hasta ALTO_CAPTURA) para que
 # las repisas y el pie entren sin llevar a la hoja de contacto la página entera.
-RECORRIDO = [("inicio", "#inicio"), ("biblioteca", "#biblioteca"), ("todos", "#todos"), ("editorial", "#editorial"),
+RECORRIDO = [("inicio", "#inicio"), ("biblioteca", "#biblioteca"), ("editorial", "#editorial"),
              ("citas", "#citas"), ("ficha", "#biblioteca"), ("libro", LIBRO), ("muestra", LIBRO + "muestra/"),
              ("seccion", CATEGORIA)]
 ALTO_CAPTURA = 2400
