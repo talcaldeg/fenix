@@ -62,7 +62,7 @@ Aparta, Señor, de mí lo que me aparte de Ti.[^ed-jaculatoria] Cambia las cosas
 
 Nuestros modelos son María y José, en quienes esa contemplación se daba sola, como una sola cosa. A esa familia pertenecemos. Piensa en la Virgen dando de comer una papilla al Niño. ¿Qué está haciendo? Trabajando. ¿Y por qué lo hace? Por Cristo, porque se lo da a Él: ¿cómo iba a hacerlo por otra razón? Por eso les salía sola esa contemplación: el cielo estaba bajo su techo.
 
-Esa es nuestra vida: trabajar y rezar, rezar y trabajar. Y eso es lo que nos llena de felicidad, porque nos damos cuenta, como dice san Pablo, de que nuestro trabajo, hecho por amor y para Dios, nunca es vano ante sus ojos.
+Esa es nuestra vida: trabajar y rezar, rezar y trabajar. Y eso es lo que nos llena de felicidad, porque nos damos cuenta, como dice san Pablo, de que nuestro trabajo, hecho por amor y para Dios, nunca es vano ante sus ojos.[^ed-pablo2]
 
 [^1]: Lc 16, 15.
 [^2]: 1 Co 15, 58.
@@ -73,4 +73,5 @@ Esa es nuestra vida: trabajar y rezar, rezar y trabajar. Y eso es lo que nos lle
 [^7]: Palabras de san Josemaría recogidas en Javier Echevarría, *Memoria del Beato Josemaría Escrivá*, Rialp, Madrid 2000, p. 170.
 [^8]: Ana Sastre, *Tiempo de caminar*, Rialp, Madrid 1989, p. 438.
 [^ed-pablo]: Cf. 1 Co 15, 58.
+[^ed-pablo2]: Cf. 1 Co 15, 58.
 [^ed-jaculatoria]: Jaculatoria que rezaba san Josemaría Escrivá. Cf. notas de la tertulia del 18 de octubre de 1972, en *Crónica* (1974), p. 948, citadas por Ana Sastre, *Tiempo de caminar*, Rialp, Madrid 1989, p. 353, n. 26.

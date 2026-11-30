@@ -12,7 +12,7 @@ Conviene que nosotros pensemos un poco en esto. Cuando el Hijo de Dios se encarn
 
 ### Una sola vida
 
-Eso lo recibió san Josemaría de Dios: que Cristo debe estar en todas las actividades de los hombres, y que el trabajo es camino de santificación para la inmensa mayoría. Hacia 1930 vio además que este mensaje no era solo para los varones: también las mujeres estaban llamadas a lo mismo. Lo que quiso recordar Dios, el 2 de octubre de 1928 y de nuevo entonces, es que cualquier trabajo honrado puede unirse al proyecto de Dios de hacerte santo.
+Eso lo recibió san Josemaría de Dios: que Cristo debe estar en todas las actividades de los hombres, y que el trabajo es camino de santificación para la inmensa mayoría. El 14 de febrero de 1930 vio además que este mensaje no era solo para los varones: también las mujeres estaban llamadas a lo mismo. Lo que Dios quiso recordar en 1928, y de nuevo en 1930, es que cualquier trabajo honrado puede unirse al proyecto de Dios de hacerte santo.
 
 Seas abogado, enfermera, periodista, comerciante o lo que sea, ahí tienes que tener tu lugar de encuentro con Dios. Ahí tienes que compartir tu vida con Jesús y santificarte. No hace falta pensar que solo apartándote de las cosas del mundo podrás ser santo. No tienes por qué llevar dos vidas, como dos mundos distintos: se trata de integrarlos. La unidad de vida fue un tema muy frecuente en la predicación de san Josemaría, y la ilustraba con una comparación sencilla, la del horizonte. Cuando miras a lo lejos, parece que el cielo y la tierra se juntan. «Pero no», decía, «donde de verdad se juntan es en vuestros corazones, cuando vivís santamente la vida ordinaria».[^2]
 
