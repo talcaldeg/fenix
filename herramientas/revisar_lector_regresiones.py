@@ -152,8 +152,8 @@ def verificar_catalogo_local(nav, base):
             const fetchOriginal = fetch;
             window.fetch = async (...args) => {
                 if (String(args[0]).startsWith('https://talcaldeg.github.io/')) {
-                    await espera;
-                    return Response.json({ libros: [{ id: 'remoto', titulo: 'Edición de la red',
+                    const titulo = await espera;
+                    return Response.json({ libros: [{ id: 'remoto', titulo,
                         autor: 'Proyecto Fénix', idioma: 'es' }] });
                 }
                 return fetchOriginal(...args);
@@ -164,8 +164,22 @@ def verificar_catalogo_local(nav, base):
         pg.locator("#tabFenix").click()
         pg.locator("#catalogo .fila").first.wait_for()
         assert pg.locator("#catalogo .fila").count() > 10
-        pg.evaluate("soltarCatalogo()")
+        pg.evaluate("soltarCatalogo('Edición de la red')")
         pg.get_by_text("Edición de la red", exact=True).wait_for()
+        pg.wait_for_function("""() => new Promise(resolve => {
+            const abrir = indexedDB.open('fenix-lector');
+            abrir.onsuccess = () => {
+                const db = abrir.result;
+                const t = db.transaction('config');
+                const leer = t.objectStore('config').get('ultimaRevision');
+                t.oncomplete = () => { db.close(); resolve(Boolean(leer.result?.valor)); };
+            };
+        })""")
+        pg.reload()
+        pg.locator("#tabFenix").click()
+        pg.get_by_text("Edición de la red", exact=True).wait_for()
+        pg.evaluate("soltarCatalogo('Edición más reciente')")
+        pg.get_by_text("Edición más reciente", exact=True).wait_for()
 
 
 def verificar_epub_grande(nav, base, raiz):

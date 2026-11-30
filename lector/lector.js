@@ -2460,6 +2460,7 @@
     enviarCola();
     const ultima = await conf.leer("ultimaRevision", 0);
     if (Date.now() - ultima > 60e3) buscarActualizaciones();
+    else if (APP && enLinea()) traerCatalogo(true).then(pintarCatalogo);
     setInterval(() => { buscarActualizaciones(); enviarCola(); }, CADA_ACTUALIZAR);
     setInterval(enviarCola, 5 * 60e3);
     Nube.sincronizar(false);
