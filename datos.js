@@ -442,6 +442,7 @@ window.FENIX = {
         "Ponte primero a ti en paz, y después podrás apaciguar a los otros."
       ],
       archivos: { epub: "libros/kempis-imitacion-de-cristo-granada.epub", pdf: "libros/kempis-imitacion-de-cristo-granada.pdf" },
+      edicionAdicional: {"idioma": "es", "autor": "Tomás de Kempis", "titulo": "Traducción directa del latín", "traductor": "Proyecto Fénix", "descripcion": "Traducción íntegra de los 114 capítulos, preparada a partir de la edición latina de Michael Joseph Pohl (1904). Se ofrece por separado de la versión de fray Luis de Granada.", "archivos": {"epub": "libros/kempis-imitacion-de-cristo-fenix.epub", "pdf": "libros/kempis-imitacion-de-cristo-fenix.pdf"}, "cita": "Dios puede obrar más de lo que el hombre puede entender.", "locus": "Libro IV, capítulo 18"},
       fuente: { texto: "Transcripción de 2009 de la edición de 1817, en Internet Archive (dominio público); sin las notas al pie del transcriptor, con nota y portada de Proyecto Fénix", url: "https://archive.org/details/imitacion-de-cristo-de-fray-luis-de-granada" },
       editorial: { es: "Edición digital de Proyecto Fénix sobre la impresión de 1817, a partir de una transcripción de 2009: sin las notas al pie del transcriptor, con una nota de la edición y portada nueva.", en: "Proyecto Fénix digital edition of the 1817 printing, from a 2009 transcription: without the transcriber's footnotes, with an edition note and a new cover." },
       delibris: { valor: 6, genero: "Pensamiento", url: "https://delibris.org/es/imitacion-de-cristo" },
@@ -566,7 +567,7 @@ window.FENIX = {
       ],
       archivos: { epub: "libros/agustin-confesiones.epub", pdf: "libros/agustin-confesiones.pdf" },
       editorial: { es: "Traducción nueva de Proyecto Fénix desde el latín, de los trece libros, cotejada con la traducción inglesa de Pusey y revisada en sus pasajes doctrinales contra el Catecismo; preparada con ayuda de inteligencia artificial, con nota de la edición y portada nueva.", en: "A new Proyecto Fénix translation from the Latin of all thirteen books, checked against Pusey's English translation and reviewed in its doctrinal passages against the Catechism; prepared with the help of artificial intelligence, with an edition note and a new cover." },
-      fuente: { texto: "Traducción de Proyecto Fénix desde el latín (edición de J. J. O'Donnell en The Latin Library), cotejada con la traducción inglesa de E. B. Pusey; licencia CC BY-NC-SA 4.0", url: "https://www.thelatinlibrary.com/augustine.html" },
+      fuente: { texto: "Traducción de Proyecto Fénix desde el latín (edición de J. J. O'Donnell en The Latin Library), cotejada con la traducción inglesa de E. B. Pusey; licencia CC BY-NC-SA 4.0", url: "https://www.thelatinlibrary.com/august.html" },
       delibris: { valor: 6, genero: "Literatura", url: "https://delibris.org/es/confesiones" },
       parecidos: ["historia-de-un-alma", "imitacion-de-cristo", "marmion-vida-del-alma"],
       versiones: {
