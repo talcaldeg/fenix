@@ -242,6 +242,16 @@
    "portada": "img/portadas/teresa-castillo-interior.jpg"
   },
   {
+   "id": "moro-dialogo-sobre-la-conciencia",
+   "idioma": "es",
+   "titulo": "Diálogo sobre la conciencia",
+   "autor": "Margarita Roper, Tomás Moro y Alicia Alington",
+   "epub": "libros/moro-dialogo-sobre-la-conciencia.epub",
+   "bytes": 431097,
+   "sha": "1dd7c60a3225ca11b1f35cd5070a56f8f28a21543afb1ac2b0cec4305a25daf4",
+   "portada": "img/portadas/moro-dialogo-sobre-la-conciencia.jpg"
+  },
+  {
    "id": "teresa-camino-de-perfeccion",
    "idioma": "es",
    "titulo": "Camino de perfección",

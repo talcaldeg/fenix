@@ -30,7 +30,7 @@
 //   libre (p. ej. una fotografía CC BY-SA de Commons): aviso dice la licencia.
 
 window.FENIX = {
-  actualizado: "28-nov-2026", // poner la fecha al cambiar el catálogo
+  actualizado: "1-dic-2026", // poner la fecha al cambiar el catálogo
   contacto: {
     // Destino de los formularios (FormSubmit). Cambiarlo aquí si se usa otra casilla.
     formularios: "https://formsubmit.co/ajax/talcaldeg@gmail.com",
@@ -47,6 +47,63 @@ window.FENIX = {
   recomendadosFenix: ["one-with-jesus", "apologia-de-socrates", "saint-exupery-el-principito", "imitacion-de-cristo", "historia-de-un-alma", "confesiones"],
 
   libros: [
+    {
+      "id": "ribadeneyra-flos-sanctorum",
+      "titulo": "Flos sanctorum",
+      "autor": "Pedro de Ribadeneyra",
+      "anio": "1790",
+      "idioma": "es",
+      "categoria": "lectura",
+      "recomendado": false,
+      "resumen": {
+        "es": "Vidas de santos ordenadas a lo largo del año, con la vida de Cristo y la de su Madre al comienzo. El impreso de Barcelona de 1790 conserva las ampliaciones de Juan Eusebio Nieremberg, Francisco García y Andrés López Guerrero. Consta de tres tomos, de cuatro meses cada uno."
+      },
+      "porque": {
+        "es": "Para leer una vida en su día o recorrer de principio a fin el santoral tal como se imprimía en el siglo XVIII. El índice de Fénix permite buscar los títulos o entrar por mes y saltar a la página correspondiente."
+      },
+      "editorial": {
+        "es": "Proyecto Fénix preparó el índice de lectura; los tres PDF facsimilares son los de Tolosana. No es una transcripción ni una versión abreviada."
+      },
+      "fuente": {
+        "texto": "Barcelona, imprenta de los consortes Sierra, Olivér y Marti, 1790. Tolosana, ejemplar Res Cap A 862.1 RIB 1–3.",
+        "url": "https://tolosana.univ-toulouse.fr/fr/notice/060713607"
+      },
+      "externos": [
+        {
+          "formato": "web",
+          "texto": "Índice de lectura · Proyecto Fénix",
+          "url": "https://talcaldeg.github.io/fenix/libro/ribadeneyra-flos-sanctorum/indice/"
+        },
+        {
+          "formato": "pdf",
+          "texto": "Tolosana · Tomo I, enero a abril",
+          "url": "https://documents.univ-toulouse.fr/150NDG/T1/PPN060713607.pdf"
+        },
+        {
+          "formato": "pdf",
+          "texto": "Tolosana · Tomo II, mayo a agosto",
+          "url": "https://documents.univ-toulouse.fr/150NDG/T2/PPN060713607.pdf"
+        },
+        {
+          "formato": "pdf",
+          "texto": "Tolosana · Tomo III, septiembre a diciembre",
+          "url": "https://documents.univ-toulouse.fr/150NDG/T3/PPN060713607.pdf"
+        }
+      ],
+      "delibris": null,
+      "parecidos": [
+        "imitacion-de-cristo",
+        "historia-de-un-alma",
+        "combate-espiritual"
+      ],
+      "imagen": {
+        "src": "img/portadas/ribadeneyra-flos-sanctorum.jpg",
+        "credito": {
+          "es": "Portada de la edición facsimilar · Proyecto Fénix"
+        },
+        "url": "https://talcaldeg.github.io/fenix/libro/ribadeneyra-flos-sanctorum/indice/"
+      }
+    },
     {
       "id": "shelley-frankenstein",
       "titulo": "Frankenstein o el moderno Prometeo",
@@ -2960,6 +3017,23 @@ window.FENIX = {
       delibris: {"valor": 6, "genero": "Espiritualidad", "url": "https://www.delibris.org/es/castillo-interior-las-moradas"},
       editorial: {"es": "Edición digital de Proyecto Fénix de Castillo interior (Las Moradas), con el prólogo, las siete moradas con sus 27 capítulos y sumarios, y el epílogo; con ortografía y acentuación actualizadas sin cambiar ninguna palabra, notas al pie con el lugar de las citas de la Escritura y el latín traducido con la Biblia de Navarra. Se omiten las notas y variantes de De la Fuente. Preparada con ayuda de inteligencia artificial y revisada contra la fuente y contra una segunda edición. Edición al cuidado de Tomás Alcalde.", "en": "Proyecto Fénix digital edition of Castillo interior (The Interior Castle, or The Mansions), with the prologue, the seven dwelling places with their 27 chapters and chapter summaries, and the epilogue; spelling and accents updated without changing any word, footnotes giving the place of each quotation from Scripture, and the Latin translated with the Navarre Bible. The notes and variants of De la Fuente are omitted. Prepared with the help of artificial intelligence and checked against the source and against a second edition. Edited by Tomás Alcalde."},
       parecidos: ["historia-de-un-alma", "imitacion-de-cristo", "marmion-vida-del-alma", "teresa-camino-de-perfeccion"]
+    },
+    {
+      id: "moro-dialogo-sobre-la-conciencia",
+      titulo: "Diálogo sobre la conciencia",
+      autor: "Margarita Roper, Tomás Moro y Alicia Alington",
+      anio: "1534",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Tomás Moro está preso en la Torre de Londres. Alicia Alington escribe a su hermanastra Margarita Roper para contarle que el lord canciller espera que Moro preste el juramento. Margarita le muestra la carta a su padre y relata el diálogo que sigue. Las dos cartas de agosto de 1534 muestran cómo Moro pondera la autoridad y la opinión de los demás sin delegar el juicio de su conciencia.", "en": "Thomas More is imprisoned in the Tower of London. Alice Alington writes to her stepsister Margaret Roper to tell her that the Lord Chancellor expects More to take the oath. Margaret shows her father the letter and recounts the dialogue that follows. The two letters from August 1534 show how More weighs authority and the judgment of others without handing over his conscience."},
+      porque: {"es": "Para quien quiera leer a Tomás Moro en conversación con su hija, no solo en una biografía. Entre dos fábulas, un caso de jurado y el miedo a perder la vida, la discusión no pierde su humor ni su afecto.", "en": "Read Thomas More in conversation with his daughter, not just in a biography. Through two fables, a jury case and the fear of losing his life, the discussion retains its humour and affection."},
+      imagen: {"src": "img/portadas/moro-dialogo-sobre-la-conciencia.jpg", "credito": {"es": "Hans Holbein el Joven, Margarita Roper, 1535–1536, The Metropolitan Museum of Art", "en": "Hans Holbein the Younger, Margaret Roper, 1535–36, The Metropolitan Museum of Art"}, "url": "https://commons.wikimedia.org/wiki/File:Margaret_More_(1505%E2%80%931544),_Wife_of_William_Roper_MET_DP331439.jpg"},
+      citas: ["El paso de mi pobre alma vale más que toda buena compañía.", "No puede suceder sino lo que Dios quiera."],
+      archivos: {"epub": "libros/moro-dialogo-sobre-la-conciencia.epub", "pdf": "libros/moro-dialogo-sobre-la-conciencia.pdf"},
+      fuente: {"texto": "The Workes of Sir Thomas More Knyght, ed. William Rastell, Londres, 1557, pp. 1433–1443, con apoyo de la transcripción de las cartas 205–206.", "url": "https://thomasmorestudies.org/wp-content/uploads/2020/08/Dialogue_on_Conscience.pdf"},
+      editorial: {"es": "Traducción de Proyecto Fénix preparada con asistencia de inteligencia artificial. Incluye las dos cartas completas. Rastell dejó constancia de que se desconoce si la segunda fue escrita por Margarita o por Moro en nombre de su hija. Selección de lectura espiritual de Delibris.", "en": "Proyecto Fénix translation prepared with AI assistance. It includes both letters in full. Rastell noted that it was not known whether Margaret wrote the reply or whether More wrote in his daughter's name. Included in DeLibris's spiritual reading list."},
+      parecidos: ["teresa-camino-de-perfeccion", "imitacion-de-cristo"]
     },
     {
       id: "teresa-camino-de-perfeccion",
