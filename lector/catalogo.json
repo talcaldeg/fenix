@@ -242,6 +242,16 @@
    "portada": "img/portadas/teresa-castillo-interior.jpg"
   },
   {
+   "id": "teresa-camino-de-perfeccion",
+   "idioma": "es",
+   "titulo": "Camino de perfección",
+   "autor": "Santa Teresa de Jesús",
+   "epub": "libros/teresa-camino-de-perfeccion.epub",
+   "bytes": 552327,
+   "sha": "77a8bc0def7e71123d9837acb7c3daed1a18f23338d9fbdd5ab60c96251b69a3",
+   "portada": "img/portadas/teresa-camino-de-perfeccion.jpg"
+  },
+  {
    "id": "juan-de-la-cruz-noche-oscura",
    "idioma": "es",
    "titulo": "Noche oscura",
