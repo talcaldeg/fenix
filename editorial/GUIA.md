@@ -879,3 +879,56 @@ chocan.
 - **Ciencia**: Nagai habla de rayos X, radioscopia, evolución, química (azúcar y sacarina). Se
   traduce exacto, con el término técnico castellano actual; no se corrige lo que hoy la ciencia
   dice distinto (eso lo ve la auditoría y, si hace falta, una nota del editor).
+
+## La princesita (Burnett, *A Little Princess*, 1905, desde el inglés)
+
+Original: Project Gutenberg n.º 146 (espejo gutenberg.pglaf.org, 1-dic-2026), partido en tramos en
+`fenix_fuentes/princesita/tramos/NN_cX.txt`; la salida va en
+`editorial/burnett-a-little-princess-es/NN_cX.md` (mismo nombre). Se omite el «Summary» de
+Gutenberg. Novela para niños y grandes, de prosa sencilla y cálida, como *El jardín secreto*:
+frases claras, sin cultismos (error 15), que un niño de diez años pueda leer en voz alta. Las rayas
+largas y los «--» del original pasan a comas, paréntesis, puntos o puntos suspensivos; cursiva
+(`_texto_`) → `*texto*`.
+
+- Encabezados: cada capítulo empieza con `## <romano>. <título>` donde el original pone su número.
+  Un capítulo partido en dos tramos (15a, 15b) lleva el encabezado solo en el primero. Títulos
+  fijos: I. Sara; II. Una lección de francés; III. Ermengarde; IV. Lottie; V. Becky; VI. Las minas
+  de diamantes; VII. Otra vez las minas de diamantes; VIII. En el desván; IX. Melquisedec;
+  X. El caballero de la India; XI. Ram Dass; XII. Al otro lado de la pared; XIII. Una del pueblo;
+  XIV. Lo que Melquisedec oyó y vio; XV. La Magia; XVI. La visita; XVII. «¡Es la niña!»;
+  XVIII. «Traté de no serlo»; XIX. Anne. El cartel «MISS MINCHIN, Select Seminary for Young
+  Ladies» → «SEÑORITA MINCHIN / Internado Selecto para Señoritas».
+- Nombres sin traducir: Sara Crewe, el capitán Crewe, la señorita Minchin, la señorita Amelia,
+  Ermengarde St. John (el señor St. John), Lavinia, Jessie, Lottie, Becky, Emily (la muñeca), Ram
+  Dass, el señor Carrisford, el señor Carmichael (la señora Carmichael), el señor Barrow, Anne,
+  monsieur Dufarge, y los apodos de la familia vecina (Montmorency, Guy Clarence, Veronica Eustacia,
+  etc.). Melchisedec → Melquisedec (la rata; «la señora Melquisedec»). The Large Family → la
+  Familia Numerosa. The Indian Gentleman → el caballero de la India. Missee Sahib → Missee Sahib.
+  «The Little Missus» → «la Señorita Pequeña». Mr./Mrs./Miss → señor, señora, señorita; «Miss
+  Sara» → «la señorita Sara».
+- Glosario: show pupil → alumna modelo; parlour boarder → interna de lujo (la que tiene salita y criada propias); seminary / school → internado o colegio; schoolroom → sala de estudio; attic →
+  desván, siempre; garret → buhardilla; scullery-maid → ayudante de cocina; drudge → criada para
+  todo; princess → princesa; Your Highness → Alteza; the populace → el pueblo; the Bastille → la
+  Bastilla; prisoner → prisionera; diamond mines → minas de diamantes; lascar → lascar; doll →
+  muñeca; bun → bollo; currant buns → bollos de pasas; sixpence → seis peniques; fourpence →
+  cuatro peniques; shilling → chelín; pound → libra; the Magic → la Magia (con mayúscula cuando
+  Sara la nombra así); to pretend / to suppose (el juego de Sara: «Suppose...», «I pretend...») →
+  «imaginar», «hacer como que», «¿y si...?», siempre del lado del juego, nunca «fingir» con
+  sentido de mentira; «I tried not to be» → «Traté de no serlo».
+- Tratamiento: Sara y los niños se tutean entre sí; los mayores tutean a los niños (también la
+  señorita Minchin, incluso cuando la llama «señorita Crewe» con frialdad) y a Becky; los niños
+  tratan de «usted» a los mayores; Becky trata a Sara de «usted» y «señorita» siempre, y Sara a
+  Becky de «tú»; el capitán Crewe y Sara se tutean; Ram Dass trata a Sara de «usted»; los mayores
+  entre sí, «usted». Plural: «ustedes».
+- **El habla de Becky** (cockney: «makin'», «'ere», «ain't») y de la panadera: registro popular
+  sencillo, con giros y sintaxis de gente humilde («la señorita es tan buena», «no hay caso»,
+  «¡qué cosa más linda!»), sin formas fonéticas cortadas ni regionalismos de un país. El inglés
+  chapurreado de Ram Dass, frases cortas y simples, sin deformar palabras.
+- Francés: las frases que Sara dice en francés quedan en francés, en cursiva si el original las
+  destaca; el texto mismo las explica o se entienden por el contexto. No se agrega nota.
+- Diálogo con verbo de decir después: coma tras el cierre de comillas, también tras ? o ! (RAE):
+  «¿Vienes?», preguntó. Sin verbo de decir, punto. El punto final va siempre fuera de la comilla de
+  cierre, también al final del párrafo: «Es mía». / «¿Vienes?».
+- Dios: mayúsculas con la regla de arriba («Dios la bendiga»; «su Dios», en boca de Ram Dass, igual
+  con mayúscula). «Good God!» → «¡Dios mío!».
+- Notas al pie: no se agregan; el revisor las pone después, si hacen falta.

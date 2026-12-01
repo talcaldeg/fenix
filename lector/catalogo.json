@@ -452,6 +452,16 @@
    "portada": "img/portadas/burnett-el-jardin-secreto.jpg"
   },
   {
+   "id": "burnett-la-princesita",
+   "idioma": "es",
+   "titulo": "La princesita",
+   "autor": "Frances Hodgson Burnett",
+   "epub": "libros/burnett-la-princesita.epub",
+   "bytes": 644414,
+   "sha": "7087f96e7f17ee92bfb7c4403037cb82ea8c4c46df3b7e4a4e93d3c6501292e2",
+   "portada": "img/portadas/burnett-la-princesita.jpg"
+  },
+  {
    "id": "burnett-el-pequeno-lord-fauntleroy",
    "idioma": "es",
    "titulo": "El pequeño Lord Fauntleroy",

@@ -1,0 +1,7 @@
+Frances Hodgson Burnett publicó *A Little Princess* en 1905, en Nueva York (Charles Scribner's Sons) y en Londres (Frederick Warne). Es la versión larga de una historia que ya había contado dos veces: en *Sara Crewe*, una novela corta de 1888, y en una obra de teatro estrenada en 1902. Esta es una traducción nueva de Proyecto Fénix, hecha directamente del inglés según el texto de Project Gutenberg (libro n.º 146), que reproduce la novela completa en sus diecinueve capítulos.
+
+Se tradujo cada oración del original, sin resumir ni añadir nada. Los nombres de personas y lugares se dejan en inglés, salvo el de Melquisedec, la rata del desván, que lleva el nombre bíblico, y los diálogos van entre comillas. Becky, la ayudante de cocina, habla el inglés de la gente pobre de Londres; en castellano ese modo de hablar se marca con giros sencillos y populares, sin imitar el dialecto de ningún país. Las frases que Sara dice en francés quedan en francés, como en el original.
+
+La traducción se preparó con ayuda de inteligencia artificial y se revisó contra el original inglés. Si encuentras un error, puedes avisarlo desde el sitio de Proyecto Fénix.
+
+El texto de Frances Hodgson Burnett es de dominio público. La ilustración de la portada es de Harold Piffard para la edición londinense de Frederick Warne (1905). Traducción de Proyecto Fénix, 2026, con licencia CC BY-NC-SA 4.0: se puede copiar y difundir gratis, con crédito y sin fines de lucro.

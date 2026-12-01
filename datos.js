@@ -5258,7 +5258,29 @@ window.FENIX = {
       fuente: {"texto": "Traducción de Proyecto Fénix desde The Secret Garden (1911), Project Gutenberg, libro n.º 113 (dominio público)", "url": "https://www.gutenberg.org/ebooks/113"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-jardin-secreto"},
       editorial: {"es": "Traducción nueva de Proyecto Fénix, hecha directamente del inglés de The Secret Garden (1911), con sus veintisiete capítulos; preparada con ayuda de inteligencia artificial y revisada contra el original, con nota de la edición, notas del editor y la ilustración de Maria Louise Kirk para la primera edición norteamericana. Edición al cuidado de Tomás Alcalde.", "en": "A new Proyecto Fénix translation, made directly from the English of The Secret Garden (1911), with its twenty-seven chapters; prepared with the help of artificial intelligence and checked against the original, with an edition note, editor's notes and Maria Louise Kirk's illustration for the first American edition. Edited by Tomás Alcalde."},
-      parecidos: ["quiroga-cuentos-de-la-selva", "saint-exupery-el-principito", "chesterton-manalive"]
+      parecidos: ["quiroga-cuentos-de-la-selva", "saint-exupery-el-principito", "burnett-la-princesita"]
+    },
+    {
+      id: "burnett-la-princesita",
+      titulo: "La princesita",
+      autor: "Frances Hodgson Burnett",
+      anio: "1905",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Sara Crewe, la hija rica de un capitán inglés, llega al internado de la señorita Minchin, en Londres, y allí la tratan como a una princesa: tiene la mejor habitación, una doncella propia y muñecas de lujo. Pero el día en que cumple once años muere su padre, arruinado, y la señorita Minchin la deja en un desván, a trabajar como criada para todo, mal comida y peor vestida. Sara sigue portándose como una princesa, con la ayuda de Becky, la pinche de cocina, de Ermengarde, la compañera torpe y buena, de la pequeña Lottie y de la rata Melquisedec que vive en su cuarto. Mientras tanto, en la casa de al lado se instala un caballero venido de la India, con su criado Ram Dass. Una novela sobre la dignidad que no depende del dinero ni de lo que los demás piensen de uno.", "en": "Sara Crewe, the rich daughter of an English captain, arrives at Miss Minchin's boarding school in London, where she is treated like a princess: the best room, a maid of her own and lavish dolls. But on her eleventh birthday her father dies, ruined, and Miss Minchin sends her to live in an attic and work as a general drudge, badly fed and worse dressed. Sara goes on behaving like a princess, helped by Becky, the scullery maid, by Ermengarde, her kind and clumsy schoolmate, by little Lottie and by Melchisedec, the rat who lives in her room. Meanwhile a gentleman from India, with his servant Ram Dass, moves into the house next door. A novel about a dignity that does not depend on money or on what others think of us."},
+      porque: {"es": "Para quien ha pasado de tenerlo todo a no tener nada, o ve a alguien pasar por eso, y quiere saber cómo se aguanta con la cabeza en alto. Sara no se venga ni se amarga: decide ser cortés, repartir lo poco que tiene y tratar a la criada como a una igual, y esa fidelidad a sí misma es lo que la sostiene. Sara llama «la Magia» a lo bueno que le llega y se imagina el alma de las cosas y a su mamá mirándola desde el Cielo: son juegos de su imaginación, contados con delicadeza y sin nada contrario a la fe.", "en": "For anyone who has gone from having everything to having nothing, or has seen someone do so, and wants to know how to bear it with head held high. Sara neither takes revenge nor turns bitter: she decides to be courteous, to share the little she has and to treat the scullery maid as an equal, and that faithfulness to herself is what holds her up. Sara calls «the Magic» whatever good comes her way and imagines the soul of things and her mother watching her from Heaven: they are games of her imagination, told with delicacy and with nothing contrary to the faith."},
+      imagen: {"src": "img/portadas/burnett-la-princesita.jpg", "credito": {"es": "Harold Piffard, ilustración para «A Little Princess», 1905", "en": "Harold Piffard, illustration for «A Little Princess», 1905"}, "url": "https://commons.wikimedia.org/wiki/File:Illustration_of_Sara_Crewe_(left)_and_Anne_(right)_in_A_Little_Princess_(Frederick_Warne_%26_Co.,_1905).jpg"},
+      citas: [
+        "Una princesa debe ser cortés",
+        "Imagino que soy una princesa para tratar de portarme como una",
+        "Le pase lo que le pase, lo que sea, usted sería una princesa igual, y nada podría hacerla otra cosa"
+      ],
+      archivos: {"epub": "libros/burnett-la-princesita.epub", "pdf": "libros/burnett-la-princesita.pdf"},
+      fuente: {"texto": "Traducción de Proyecto Fénix desde A Little Princess (1905), Project Gutenberg, libro n.º 146 (dominio público)", "url": "https://www.gutenberg.org/ebooks/146"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-princesita"},
+      editorial: {"es": "Traducción nueva de Proyecto Fénix, hecha directamente del inglés de A Little Princess (1905), con sus diecinueve capítulos; preparada con ayuda de inteligencia artificial y revisada contra el original, con nota de la edición y la ilustración de Harold Piffard para la edición londinense de 1905. Edición al cuidado de Tomás Alcalde.", "en": "A new Proyecto Fénix translation, made directly from the English of A Little Princess (1905), with its nineteen chapters; prepared with the help of artificial intelligence and checked against the original, with an edition note and Harold Piffard's illustration for the 1905 London edition. Edited by Tomás Alcalde."},
+      parecidos: ["burnett-el-jardin-secreto", "burnett-el-pequeno-lord-fauntleroy", "alcott-mujercitas"]
     },
     {
       id: "burnett-el-pequeno-lord-fauntleroy",
