@@ -1,0 +1,7 @@
+## La vida de san Marcos, papa y confesor
+
+*[A 7 de octubre.]*
+
+1. Por la muerte del sumo pontífice Sylvestre fue elegido en su lugar y puesto en la silla de san Pedro san Marcos, natural de Roma, hijo de Prisco, el cual fue dotado de grandes virtudes. Y aunque vivió poco tiempo, con la paz que con el favor del emperador Constantino tuvo la Iglesia, pudo ocuparse en resistir a los herejes arrianos, que se iban multiplicando, y en ordenar todo lo que para el buen gobierno parecía necesario. Edificó san Marcos dos templos, el uno en la vía Ardeatina, tres millas de Roma, y el otro dentro de la misma ciudad, que se llama de su nombre. Dotolos de muchas posesiones y adornolos de vasos de oro y plata. Concedió al obispo de Ostia que usase de palio por el antiguo privilegio que tiene de consagrar al sumo pontífice. Durole el pontificado, según san Jerónimo, ocho meses. El cardenal Baronio dice que se sentó en la silla apostólica a los catorce de febrero y que murió a siete de octubre, que son los ocho meses, menos ocho días. Fue sepultado en el cementerio de Balbina en la misma iglesia que en la vía Ardeatina él había edificado. Murió a siete de octubre, en que la Iglesia celebra su fiesta, que fue el año del Señor de trescientos treinta y seis, imperando Constantino Magno. Escribieron de san Marcos los autores que escriben las vidas de los sumos pontífices, y hacen mención de él los martirologios Romano, de Beda, Usuardo y Adón.
+
+*Apostillas marginales:* Hier., *in Chr.*; Baron., tom. 3, *Ann.*, p. 419.
