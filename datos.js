@@ -69,7 +69,8 @@ window.FENIX = {
         "url": "https://tolosana.univ-toulouse.fr/fr/notice/060713607"
       },
       "archivos": {
-        "epub": "libros/ribadeneyra-flos-sanctorum.epub"
+        "epub": "libros/ribadeneyra-flos-sanctorum.epub",
+        "pdf": "libros/ribadeneyra-flos-sanctorum.pdf"
       },
       "delibris": null,
       "parecidos": [
