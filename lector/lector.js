@@ -629,6 +629,13 @@
     if (!mios) pintarCatalogo();
     else { vistaCatalogo++; $("#catalogo").removeAttribute("aria-busy"); }
   }
+  // El logo lleva al menú principal del lector (pestaña «Mis libros», arriba), no al sitio (él, 2-dic-2026).
+  $(".marca").onclick = e => {
+    e.preventDefault();
+    if (lectura || aperturaEnCurso) volverBiblioteca();
+    pestana("mios");
+    window.scrollTo(0, 0);
+  };
   $("#tabMios").onclick = () => pestana("mios");
   $("#tabFenix").onclick = () => pestana("fenix");
   $("#irCatalogo").onclick = $("#btnExplorar").onclick = () => pestana("fenix", true);
@@ -2438,9 +2445,8 @@
         if (!ok && !instalado() && !visto && !APP) $("#avisoGuardar").hidden = false;
       }).catch(() => {});
     } catch {}
-    // En la app el lector ya viene adentro: sin service worker, y el logo lleva al sitio (se abre en el navegador).
-    if (APP) $(".marca").href = SITIO;
-    else if ("serviceWorker" in navigator) navigator.serviceWorker.register("../sw.js").catch(() => {});
+    // En la app el lector ya viene adentro: sin service worker.
+    if (!APP && "serviceWorker" in navigator) navigator.serviceWorker.register("../sw.js").catch(() => {});
     const locales = await pintarBiblioteca();
     if (APP) { recibirDeAndroid(); buscarVersionApp(); setInterval(buscarVersionApp, CADA_ACTUALIZAR); }
     // Enlace desde la ficha de Fénix: lector/#fenix=<id>&l=<idioma> agrega el libro (si falta) y lo abre.

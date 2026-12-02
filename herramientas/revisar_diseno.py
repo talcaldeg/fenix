@@ -883,6 +883,13 @@ def revisar_lector(nav, base, raiz):
         toque = pg.evaluate("""() => getComputedStyle(document.querySelector('#tabMios')).webkitTapHighlightColor""")
         if toque and toque not in ("transparent", "rgba(0, 0, 0, 0)"):
             fallas.append(f"{w}x{h} lector: los botones muestran el recuadro de toque de Android ({toque})")
+        # El logo lleva al menú principal del lector, no al sitio de Fénix (él, 2-dic-2026).
+        logo = pg.evaluate("""() => { const a = document.querySelector('.marca'); if (!a) return 'no está';
+            document.querySelector('#tabFenix').click(); const antes = location.href; a.click();
+            if (location.href !== antes) return 'lleva a otra página (' + location.href + ')';
+            return document.querySelector('#tabMios').getAttribute('aria-selected') === 'true' ? '' : 'no vuelve a «Mis libros»'; }""")
+        if logo:
+            fallas.append(f"{w}x{h} lector: el logo {logo}")
         fallas += [f"{w}x{h} lector: error de JavaScript: {e}" for e in errores]
         pg.close()
     with open(os.path.join(raiz, "lector", "catalogo.json"), encoding="utf-8") as f:
