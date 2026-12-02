@@ -1489,6 +1489,18 @@
   addEventListener("resize", () => { if (lectura) { aplicarAjustes(); reajustar(); } });
   // Una letra que llega después de paginar cambia el largo de las líneas: se vuelve a paginar.
   try { document.fonts.addEventListener("loadingdone", () => { if (lectura) reajustar(); }); } catch {}
+  // La hoja cambia de tamaño sin que la ventana cambie: en la app, los bordes del teléfono (--sa-t, --sa-b)
+  // llegan después de paginar. Sin volver a paginar, la página quedaba más alta que la caja de notas y la
+  // primera línea de la página siguiente subía bajo el pie (él, 2-dic-2026).
+  try {
+    let tam = "";
+    new ResizeObserver(([e]) => {
+      const r = e.contentRect, t = Math.round(r.width) + "x" + Math.round(r.height);
+      if (t === tam) return;
+      const antes = tam; tam = t;
+      if (antes && lectura) reajustar();
+    }).observe($("#hoja"));
+  } catch {}
 
   // ---------- índice ----------
   function pintarIndice(){

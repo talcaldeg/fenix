@@ -810,6 +810,51 @@ def revisar_notas_largas(nav, base, w, h):
     return fallas
 
 
+def revisar_bordes_tardios(nav, base, w, h):
+    """Nada bajo la caja de notas cuando la hoja cambia de alto después de paginar (él, 2-dic-2026: en la app
+    los bordes del teléfono llegan tarde, la página quedaba más alta que la caja y la primera línea de la
+    página siguiente subía bajo el pie). Se cambian --sa-t y --sa-b como lo hace la app y se recorre cada
+    caja de un capítulo con notas: llega al pie y no hay texto debajo en su página."""
+    rot = f"lector {w}x{h} bordes tardíos"
+    ctx = nav.new_context(viewport={"width": w, "height": h}, is_mobile=True, has_touch=True)
+    pg, errores = ctx.new_page(), []
+    pg.on("pageerror", lambda e: errores.append(str(e)))
+    pg.add_init_script("if (!localStorage.getItem('lector.ajustes')) localStorage.setItem('lector.ajustes', JSON.stringify({pantalla: 'no'}))")
+    fallas = []
+    try:
+        pg.goto(f"{base}lector/#fenix=marmion-vida-del-alma&l=es")
+        pg.wait_for_selector("#vistaLectura:not([hidden]) #texto .lx-cap", timeout=30000)
+        fallas += pg.evaluate("""async () => {
+          const espera = ms => new Promise(r => setTimeout(r, ms));
+          for (let k = 0; k < 15 && !document.querySelector('#texto .lx-pie-nota'); k++) {
+            if (document.querySelector('#capSiguiente').disabled) return ['ningún capítulo con notas'];
+            document.querySelector('#capSiguiente').click(); await espera(700);
+          }
+          const s = document.documentElement.style;
+          s.setProperty('--sa-t', '36px'); s.setProperty('--sa-b', '48px'); await espera(900);
+          for (let k = 0; k < 150 && lectorEstado().piesPendientes; k++) await espera(100);
+          const tx = document.querySelector('#texto'), T = tx.getBoundingClientRect(), f = [];
+          const paso = parseFloat(getComputedStyle(tx).columnGap) + parseFloat(getComputedStyle(tx).width) / (parseInt(getComputedStyle(tx).columnCount) || 1);
+          const col = r => Math.floor((r.left - T.left + 2) / paso);
+          for (const c of tx.querySelectorAll('.lx-pie')) {
+            const rc = c.getBoundingClientRect(), cc = col(rc);
+            if (Math.abs(rc.bottom - T.bottom) > 3) f.push(`una caja de notas no llega al pie (columna ${cc})`);
+            const w = document.createTreeWalker(tx, NodeFilter.SHOW_TEXT);
+            for (let t; (t = w.nextNode());) {
+              if (!t.data.trim() || t.parentElement.closest('.lx-pie, .lx-oculta')) continue;
+              const rg = document.createRange(); rg.selectNodeContents(t);
+              if ([...rg.getClientRects()].some(x => x.height > 1 && col(x) === cc && x.top >= rc.top - 1)) { f.push(`hay texto bajo la caja de notas (columna ${cc}): «${t.data.trim().slice(0, 30)}»`); break; }
+            }
+          }
+          return f;
+        }""")
+    except Exception as ex:
+        fallas.append(f"la prueba no terminó ({str(ex).splitlines()[0]})")
+    fallas = [f"{rot}: {x}" for x in fallas[:5]] + [f"{rot}: error de JavaScript: {x}" for x in errores]
+    ctx.close()
+    return fallas
+
+
 def revisar_seleccion(nav, base, w, h):
     """Seleccionar no mueve la página (él, 26-nov-2026): al arrastrar una selección hacia arriba Android corría
     el contenedor paginado (overflow:hidden se deja desplazar por código) y los tiradores quedaban fuera de lugar
@@ -948,6 +993,7 @@ def revisar_lector(nav, base, raiz):
     for w, h in [(390, 844), (360, 740)]:
         fallas += revisar_paginas(nav, base, libro, w, h)
     fallas += revisar_notas_largas(nav, base, 390, 844)
+    fallas += revisar_bordes_tardios(nav, base, 390, 844)
     fallas += revisar_seleccion(nav, base, 390, 844)
     from revisar_lector_regresiones import verificar
     for w, h in [(360, 740), (768, 1024), (1366, 768)]:
