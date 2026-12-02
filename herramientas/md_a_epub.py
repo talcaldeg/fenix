@@ -92,6 +92,10 @@ def romano(n):
 def enlinea(t):
     t = html.escape(t, quote=False)
     t = t.replace(r"\*", "&#42;")
+    # `[texto](url)` -> enlace (Sada, 2-dic-2026: la nota 11 salía con el markdown en bruto). La URL admite
+    # un nivel de paréntesis; `*` va codificado para que la cursiva no la toque.
+    t = re.sub(r"(?<!\\)\[([^\]]+)\]\((https?://(?:[^\s()]|\([^\s()]*\))+)\)",
+               lambda m: '<a href="%s">%s</a>' % (m.group(2).replace("*", "%2A").replace('"', "&quot;"), m.group(1)), t)
     t = re.sub(r"\\([*_\[\]])", r"\1", t)
     t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
     t = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<em>\1</em>", t)
