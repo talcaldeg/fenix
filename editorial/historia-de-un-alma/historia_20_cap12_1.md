@@ -26,7 +26,7 @@ Quería vivir la vida del Carmelo con toda la perfección que exigía su santa R
 
 «¿En qué piensa usted?», le preguntó la joven hermana. «Medito el Padrenuestro», respondió ella. «¡Es tan dulce llamar al buen Dios *nuestro Padre*!...» Y brillaban lágrimas en sus ojos.
 
-«No veo bien qué tendré de más en el cielo que ahora», decía otra vez; «veré al buen Dios, es cierto; pero, en cuanto a estar con Él, ya lo estoy del todo en la tierra.»
+«No veo bien qué tendré de más en el Cielo que ahora», decía otra vez; «veré al buen Dios, es cierto; pero, en cuanto a estar con Él, ya lo estoy del todo en la tierra.»
 
 Una viva llama de amor la consumía. He aquí lo que ella misma cuenta:
 
@@ -46,7 +46,7 @@ Y que no se crea que esta magnífica floración de bellezas sobrenaturales creci
 
 «No hay en la tierra fecundidad sin sufrimiento: sufrimientos físicos, angustias privadas, pruebas conocidas de Dios o de los hombres. Cuando, al leer la vida de los Santos, brotan en nosotros los pensamientos piadosos, las resoluciones generosas, no debemos limitarnos, como con los libros profanos, a pagar algún tributo de admiración al genio de sus autores; sino pensar más aún en el precio con que, sin duda alguna, pagaron el bien sobrenatural que han producido en cada uno de nosotros[^141].»
 
-Y si hoy «*la pequeña santa*» obra en los corazones transformaciones maravillosas, si el bien que hace sobre la tierra es inmenso, puede creerse con toda verdad que lo ha comprado al mismo precio con que Jesús rescató nuestras almas: el sufrimiento y la cruz.
+Y si hoy «*la pequeña santa*» obra en los corazones transformaciones maravillosas, si el bien que hace sobre la tierra es inmenso, puede creerse con toda verdad que lo ha comprado al mismo precio con que Jesús rescató nuestras almas: el sufrimiento y la Cruz.
 
 No fue el menor de sus sufrimientos la lucha valerosa que emprendió contra sí misma, negando toda satisfacción a las exigencias de su altiva y ardiente naturaleza. Desde niña había adquirido la costumbre de no excusarse ni quejarse nunca; en el Carmelo quiso ser la pequeña sirvienta de sus hermanas.
 

@@ -4,7 +4,7 @@ Al entrar en la enfermería, la mirada de Teresa se volvió primero hacia la Vir
 
 Con frecuencia, después, la angélica niña fue consolada de la misma manera. Una noche exclamó:
 
-«¡Cuánto la amo, a la Virgen María! ¡Si hubiera sido sacerdote, qué bien habría hablado de ella! La muestran inabordable, habría que mostrarla imitable. *¡Es más madre que reina!* He oído decir que su resplandor eclipsa a todos los santos, como el sol al salir hace desaparecer las estrellas. ¡Dios mío, qué extraño es eso! ¡Una madre que hace desaparecer la gloria de sus hijos! Yo pienso todo lo contrario; creo que aumentará mucho el esplendor de los elegidos... ¡La Virgen María! ¡Qué sencilla me parece que era su vida!»
+«¡Cuánto la amo, a la Virgen María! ¡Si hubiera sido sacerdote, qué bien habría hablado de Ella! La muestran inabordable, habría que mostrarla imitable. *¡Es más madre que reina!* He oído decir que su resplandor eclipsa a todos los santos, como el sol al salir hace desaparecer las estrellas. ¡Dios mío, qué extraño es eso! ¡Una madre que hace desaparecer la gloria de sus hijos! Yo pienso todo lo contrario; creo que aumentará mucho el esplendor de los elegidos... ¡La Virgen María! ¡Qué sencilla me parece que era su vida!»
 
 Y, continuando su discurso, nos hizo una pintura tan suave, tan deliciosa del interior de la Sagrada Familia, que quedamos admiradas.
 
@@ -12,7 +12,7 @@ Y, continuando su discurso, nos hizo una pintura tan suave, tan deliciosa del in
 
 Una prueba muy sensible la aguardaba. Desde el 16 de agosto hasta el 30 de septiembre, día bienaventurado de su comunión eterna, a causa de los vómitos que se producían sin cesar, ya no le fue posible recibir la santa Eucaristía. ¡El Pan de los Ángeles! ¿Quién lo había amado más que este serafín de la tierra? ¡Cuántas veces, aun en pleno invierno de este último año, después de sus noches de crueles sufrimientos, la valerosa niña se levantó desde la mañana para acudir a la Mesa santa! Nunca creía comprar demasiado caro la dicha de unirse a su Dios.
 
-Antes de verse privada de este alimento celestial, Nuestro Señor la visitó a menudo en su lecho de dolor. La comunión del 16 de julio, fiesta de Nuestra Señora del Monte Carmelo, fue particularmente conmovedora. Durante la noche, compuso la siguiente estrofa, que debía cantarse antes de la comunión:
+Antes de verse privada de este alimento celestial, Nuestro Señor la visitó a menudo en su lecho de dolor. La Comunión del 16 de julio, fiesta de Nuestra Señora del Monte Carmelo, fue particularmente conmovedora. Durante la noche, compuso la siguiente estrofa, que debía cantarse antes de la Comunión:
 
 Tú que conoces mi pequeñez extrema,
 ¡no temes abajarte hasta mí!
@@ -37,7 +37,7 @@ Divino Jesús, realiza mi sueño:
 
 Algunos días después, la pequeña víctima de Jesús se sintió peor; y, el 30 de julio, recibió la Extremaunción. Toda radiante decía entonces:
 
-«La puerta de mi sombría prisión está entreabierta, estoy en la alegría, sobre todo desde que nuestro Padre Superior me aseguró que mi alma se parece hoy a la de un niño pequeño después del bautismo.»
+«La puerta de mi sombría prisión está entreabierta, estoy en la alegría, sobre todo desde que nuestro Padre Superior me aseguró que mi alma se parece hoy a la de un niño pequeño después del Bautismo.»
 
 Sin duda, pensaba volar muy pronto en medio de la blanca falange de los Santos Inocentes. No sabía que dos meses de martirio la separaban todavía de su liberación.
 
@@ -79,7 +79,7 @@ Pero lo más sorprendente es que parecía tener conciencia de la misión para la
 
 «*Nunca he dado al buen Dios sino amor, decía, Él me devolverá amor.* DESPUÉS DE MI MUERTE, HARÉ CAER UNA LLUVIA DE ROSAS.»
 
-Una Hermana le hablaba de la bienaventuranza del cielo. Ella la interrumpió, diciendo: «No es eso lo que me atrae...»
+Una Hermana le hablaba de la bienaventuranza del Cielo. Ella la interrumpió, diciendo: «No es eso lo que me atrae...»
 
 «¿Qué es entonces?»
 
@@ -99,11 +99,11 @@ Una noche, recibió a la Madre Inés de Jesús con una expresión muy particular
 
 La víspera de la fiesta de Nuestra Señora del Monte Carmelo una novicia le dijo:
 
-«Si usted muriera mañana, después de la comunión, sería una muerte tan hermosa que me consolaría de toda mi pena, me parece.»
+«Si usted muriera mañana, después de la Comunión, sería una muerte tan hermosa que me consolaría de toda mi pena, me parece.»
 
 Y Teresa respondió vivamente:
 
-«¡Morir después de la comunión! ¡Un día de gran fiesta! No, no será así: *las almas pequeñas no podrían imitar eso*. En mi caminito solo hay cosas muy ordinarias; *es preciso que todo lo que yo hago, las almas pequeñas puedan hacerlo*.»
+«¡Morir después de la Comunión! ¡Un día de gran fiesta! No, no será así: *las almas pequeñas no podrían imitar eso*. En mi caminito solo hay cosas muy ordinarias; *es preciso que todo lo que yo hago, las almas pequeñas puedan hacerlo*.»
 
 Escribía también a uno de sus hermanos misioneros:
 
@@ -187,7 +187,7 @@ Transcribimos aquí esa carta que se creería salida de la pluma y del corazón 
 
 «No encuentro nada en la tierra que me haga dichosa; mi corazón es demasiado grande, nada de lo que se llama felicidad en este mundo puede satisfacerlo. Mi pensamiento vuela hacia la eternidad, ¡el tiempo va a acabar! Mi corazón está apacible como un lago tranquilo o un cielo sereno; no echo de menos la vida de este mundo: tengo sed de las aguas de la vida eterna...
 
-«Un poco más y mi alma dejará la tierra, terminará su destierro, concluirá su combate. ¡Subo al cielo! Voy a entrar en esa morada de los elegidos, a ver bellezas que el ojo del hombre jamás ha visto, a oír armonías que el oído jamás ha oído, a gozar de alegrías que el corazón jamás ha gustado... ¡Heme aquí llegada a esta hora que cada una de nosotras ha deseado tanto! Es bien verdad que el Señor escoge *a los pequeños* para confundir a los grandes de este mundo. No me apoyo en mis propias fuerzas, sino en la fuerza de Aquel que, en la cruz, venció a las potencias del infierno.
+«Un poco más y mi alma dejará la tierra, terminará su destierro, concluirá su combate. ¡Subo al Cielo! Voy a entrar en esa morada de los elegidos, a ver bellezas que el ojo del hombre jamás ha visto, a oír armonías que el oído jamás ha oído, a gozar de alegrías que el corazón jamás ha gustado... ¡Heme aquí llegada a esta hora que cada una de nosotras ha deseado tanto! Es bien verdad que el Señor escoge *a los pequeños* para confundir a los grandes de este mundo. No me apoyo en mis propias fuerzas, sino en la fuerza de Aquel que, en la Cruz, venció a las potencias del infierno.
 
 «Soy una flor primaveral que el Dueño del jardín corta para su placer. Todas somos flores plantadas en esta tierra y que Dios corta a su tiempo: un poco antes, un poco después... ¡Yo, pequeña efímera, me voy la primera! Un día nos reencontraremos en el paraíso y gozaremos de la verdadera felicidad.»
 
@@ -290,7 +290,7 @@ Esta mirada se prolongó el espacio de un *Credo*, y su alma bienaventurada, hec
 
 * * * * *
 
-Este ángel nos había dicho algunos días antes de dejar este mundo: «*La muerte de amor que deseo es la de Jesús en la cruz.*» su deseo fue plenamente escuchado: las tinieblas y la angustia acompañaron su agonía. Sin embargo, ¿no podemos aplicarle también la profecía sublime de san Juan de la Cruz acerca de las almas consumadas en la divina caridad?
+Este ángel nos había dicho algunos días antes de dejar este mundo: «*La muerte de amor que deseo es la de Jesús en la Cruz.*» su deseo fue plenamente escuchado: las tinieblas y la angustia acompañaron su agonía. Sin embargo, ¿no podemos aplicarle también la profecía sublime de san Juan de la Cruz acerca de las almas consumadas en la divina caridad?
 
 «Mueren con más subidos ímpetus y encuentros sabrosos de amor, siendo ellas como el cisne, que canta más suavemente cuando se muere. Que por eso dijo David (Sal 115, 15) que era preciosa la muerte de los santos en el acatamiento de Dios, porque aquí vienen en uno a juntarse todas las riquezas del alma, y van allí a entrar los ríos del amor del alma en la mar.»[^ch2]
 

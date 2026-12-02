@@ -665,10 +665,10 @@ window.FENIX = {
       porque: {"es":"Para quien piensa que la santidad es cosa de personas extraordinarias y que a él no le toca. Teresa muestra un camino al alcance de cualquiera: hacer bien lo pequeño y confiar. Es un buen libro para días de poca fuerza, y se lee con facilidad porque ella escribe sin adornos.","en":"For anyone who thinks holiness belongs to extraordinary people and not to them. Thérèse shows a path within anyone's reach: doing small things well and trusting. It is a good book for days of little strength, and it reads easily because she writes without ornament."},
       imagen: { src: "img/portadas/historia-de-un-alma.jpg", credito: { es: "Henri Fantin-Latour, «Rosas y lirios», 1888", en: "Henri Fantin-Latour, «Roses and Lilies», 1888" }, url: "https://commons.wikimedia.org/wiki/File:Henri_Fantin-Latour_-_Roses_and_Lilies_MET_DT9200.jpg" },
       citas: [
-        "Él no llama a los que son dignos, sino a los que Le place.",
-        "El ascensor que debe elevarme hasta el cielo ¡son tus brazos, oh Jesús! Para eso no necesito crecer; al contrario, es preciso que siga siendo pequeña, que lo sea cada vez más.",
+        "Él no llama a los que son dignos, sino a los que le place.",
+        "El ascensor que debe elevarme hasta el Cielo ¡son tus brazos, oh Jesús! Para eso no necesito crecer; al contrario, es preciso que siga siendo pequeña, que lo sea cada vez más.",
         "¡Mi vocación es el amor! Sí, he hallado mi lugar en el seno de la Iglesia, y ese lugar, oh Dios mío, Tú me lo has dado: en el corazón de la Iglesia, mi Madre, ¡yo seré el amor!",
-        "Para mí, la oración es un impulso del corazón, es una simple mirada lanzada hacia el cielo, es un grito de gratitud y de amor tanto en la prueba como en el seno de la alegría.",
+        "Para mí, la oración es un impulso del corazón, es una simple mirada lanzada hacia el Cielo, es un grito de gratitud y de amor tanto en la prueba como en el seno de la alegría.",
         "Quiero pasar mi cielo haciendo el bien sobre la tierra."
       ],
       archivos: { epub: "libros/teresa-historia-de-un-alma.epub", pdf: "libros/teresa-historia-de-un-alma.pdf" },

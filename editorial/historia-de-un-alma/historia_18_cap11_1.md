@@ -2,11 +2,11 @@
 
 *Dos hermanos sacerdotes. Lo que entiende por estas palabras del libro del Cantar de los Cantares: «Atráeme...». Su confianza en Dios. Una visita del Cielo. Encuentra su reposo en el amor. Sublime infancia. Llamado a todas las «almas pequeñas».*
 
-No solo cuando quiere enviarme pruebas me las hace Jesús presentir y desear. Hacía mucho tiempo que guardaba un deseo que me parecía irrealizable: el de tener un hermano sacerdote. Pensaba a menudo que, si mis hermanitos no hubieran volado al cielo, habría tenido la dicha de verlos subir al altar; ¡esa dicha la echaba de menos! Y he aquí que el buen Dios, superando mi sueño (pues yo solo deseaba un hermano sacerdote que cada día pensara en mí en el santo altar), me ha unido con los lazos del alma a *dos* de sus apóstoles. Quiero, Madre querida, contarle en detalle cómo el divino Maestro colmó mis deseos.
+No solo cuando quiere enviarme pruebas me las hace Jesús presentir y desear. Hacía mucho tiempo que guardaba un deseo que me parecía irrealizable: el de tener un hermano sacerdote. Pensaba a menudo que, si mis hermanitos no hubieran volado al Cielo, habría tenido la dicha de verlos subir al altar; ¡esa dicha la echaba de menos! Y he aquí que el buen Dios, superando mi sueño (pues yo solo deseaba un hermano sacerdote que cada día pensara en mí en el santo altar), me ha unido con los lazos del alma a *dos* de sus apóstoles. Quiero, Madre querida, contarle en detalle cómo el divino Maestro colmó mis deseos.
 
 * * * * *
 
-Fue nuestra Madre santa Teresa quien me envió, como ramillete de fiesta, en 1895, a mi primer hermano. Era día de lavado, yo estaba muy ocupada en mi trabajo, cuando la Madre Inés de Jesús[^121], entonces priora, me llevó aparte y me leyó una carta de un joven seminarista, quien, inspirado, decía, por santa Teresa, pedía una hermana que se consagrara especialmente a su salvación y a la salvación de las almas de las que se ocuparía más adelante; prometía tener siempre un recuerdo para la que llegara a ser su hermana, cuando pudiera ofrecer el Santo Sacrificio. Y fui elegida para llegar a ser la hermana de este futuro misionero.
+Fue nuestra Madre santa Teresa quien me envió, como ramillete de fiesta, en 1895, a mi primer hermano. Era día de lavado, yo estaba muy ocupada en mi trabajo, cuando la Madre Inés de Jesús[^121], entonces priora, me llevó aparte y me leyó una carta de un joven seminarista, quien, inspirado, decía, por santa Teresa, pedía una hermana que se consagrara especialmente a su salvación y a la salvación de las almas de las que se ocuparía más adelante; prometía tener siempre un recuerdo para la que llegara a ser su hermana, cuando pudiera ofrecer el santo Sacrificio. Y fui elegida para llegar a ser la hermana de este futuro misionero.
 
 Madre mía, no sabría decirle mi dicha. Mi deseo, colmado así de una manera inesperada, hizo nacer en mi corazón una alegría que llamaré infantil; pues tengo que remontarme a los días de mi niñez para encontrar el recuerdo de esas alegrías tan vivas que el alma es demasiado pequeña para contenerlas. Desde hacía años no había gustado este género de felicidad; sentía que en ese aspecto mi alma era nueva, como si hubieran tocado en ella cuerdas musicales que hasta entonces habían quedado en el olvido.
 
@@ -28,7 +28,7 @@ Desde que tengo solo dos hermanos y mis hermanitas las novicias, si quisiera det
 
 * * * * *
 
-Un día, después de la santa comunión, me hizo comprender esta palabra del Cantar: «*Atráeme, correremos tras el olor de tus perfumes.*»[^122] Oh Jesús, no es necesario, pues, decir: al atraerme, atrae a las almas que amo. Esta sencilla palabra: «*Atráeme*» ¡basta! Sí, cuando un alma se ha dejado cautivar por el olor embriagador de tus perfumes, no podría correr sola; todas las almas que ama son arrastradas tras ella; ¡es una consecuencia natural de su atracción hacia Ti!
+Un día, después de la santa Comunión, me hizo comprender esta palabra del Cantar: «*Atráeme, correremos tras el olor de tus perfumes.*»[^122] Oh Jesús, no es necesario, pues, decir: al atraerme, atrae a las almas que amo. Esta sencilla palabra: «*Atráeme*» ¡basta! Sí, cuando un alma se ha dejado cautivar por el olor embriagador de tus perfumes, no podría correr sola; todas las almas que ama son arrastradas tras ella; ¡es una consecuencia natural de su atracción hacia Ti!
 
 De la misma manera que un torrente arrastra tras sí, a las profundidades de los mares, lo que encuentra a su paso, de la misma manera, oh Jesús mío, el alma que se sumerge en el océano sin orillas de tu amor atrae tras sí todos sus tesoros. Señor, Tú lo sabes, estos tesoros son para mí las almas que te ha placido unir a la mía; estos tesoros, Tú me los has confiado; por eso me atrevo a tomar prestadas tus propias palabras, las de la última tarde que te vio todavía sobre nuestra tierra, caminante y mortal.
 
@@ -50,7 +50,7 @@ Tú lo sabes, oh Dios mío, nunca he deseado más que amarte únicamente, no amb
 
 El amor atrae al amor; el mío se lanza hacia Ti, quisiera colmar el abismo que lo atrae; pero, ¡ay!, ¡ni siquiera es una gota de rocío perdida en el Océano! Para amarte como Tú me amas, tengo que tomar prestado tu propio amor, y solo entonces encuentro el reposo. Oh Jesús mío, me parece que no puedes colmar a un alma con más amor del que has colmado a la mía; por eso me atrevo a pedirte *que ames a los que me has dado como me has amado a mí misma*.
 
-Un día, en el cielo, si descubro que los amas más que a mí, me alegraré, reconociendo ya desde este mundo que esas almas lo merecen más; pero aquí abajo no puedo concebir una inmensidad de amor mayor que la que te ha placido concederme, sin ningún mérito de mi parte.
+Un día, en el Cielo, si descubro que los amas más que a mí, me alegraré, reconociendo ya desde este mundo que esas almas lo merecen más; pero aquí abajo no puedo concebir una inmensidad de amor mayor que la que te ha placido concederme, sin ningún mérito de mi parte.
 
 * * * * *
 
@@ -72,7 +72,7 @@ Un sabio lo dijo: «Denme un punto de apoyo y, con una palanca, levantaré el mu
 
 * * * * *
 
-Madre querida, me queda decirle lo que entiendo por *el olor de los perfumes del Amado*. Puesto que Jesús ha vuelto a subir al cielo, no puedo seguirlo sino por las huellas que dejó. ¡Ah, qué luminosas son esas huellas! ¡Qué divinamente embalsamadas están! No tengo más que echar los ojos al santo Evangelio: enseguida respiro el perfume de la vida de Jesús y sé hacia qué lado correr. No me lanzo hacia el primer puesto, sino hacia el último. Dejo que el fariseo suba, y repito, llena de confianza, la humilde oración del publicano. ¡Ah, sobre todo imito la conducta de Magdalena, su asombrosa, o más bien amorosa, audacia, que encanta el Corazón de Jesús y seduce el mío!
+Madre querida, me queda decirle lo que entiendo por *el olor de los perfumes del Amado*. Puesto que Jesús ha vuelto a subir al Cielo, no puedo seguirlo sino por las huellas que dejó. ¡Ah, qué luminosas son esas huellas! ¡Qué divinamente embalsamadas están! No tengo más que echar los ojos al santo Evangelio: enseguida respiro el perfume de la vida de Jesús y sé hacia qué lado correr. No me lanzo hacia el primer puesto, sino hacia el último. Dejo que el fariseo suba, y repito, llena de confianza, la humilde oración del publicano. ¡Ah, sobre todo imito la conducta de Magdalena, su asombrosa, o más bien amorosa, audacia, que encanta el Corazón de Jesús y seduce el mío!
 
 Si me elevo a Dios por la confianza y el amor, no es porque haya sido preservada del pecado mortal. ¡Ah, lo siento!, aunque tuviera sobre la conciencia todos los crímenes que se pueden cometer, no perdería nada de mi confianza; iría, con el corazón quebrantado de arrepentimiento, a arrojarme en los brazos de mi Salvador. Sé que Él ama con ternura al hijo pródigo, he oído sus palabras a santa Magdalena, a la mujer adúltera, a la Samaritana. No, nadie podría asustarme; pues sé a qué atenerme sobre su amor y su misericordia. Sé que toda esa multitud de ofensas se desvanecería en un abrir y cerrar de ojos, como una gota de agua arrojada en un brasero ardiente.
 
@@ -90,7 +90,7 @@ He ahí un ejemplo muy impresionante de lo que quisiera decir, pero estas cosas 
 
 Sí, más que nunca Jesús está sediento. Solo encuentra ingratos e indiferentes entre los discípulos del mundo; y entre *sus propios discípulos* halla, ¡ay!, muy pocos corazones que se entreguen sin reserva alguna a la ternura de su Amor infinito.
 
-Madre querida, ¡qué felices somos de comprender los íntimos secretos de nuestro Esposo! Ah, si usted quisiera escribir lo que conoce de ellos, tendríamos hermosas páginas que leer. Pero, lo sé, usted prefiere, como la Santísima Virgen, conservar en el fondo de su corazón *todas estas cosas*[^129]... A mí me dice *que es honroso publicar las obras del Altísimo*[^130]. Encuentro que usted tiene razón en guardar silencio; ¡es verdaderamente imposible expresar con palabras terrenales los secretos del cielo!
+Madre querida, ¡qué felices somos de comprender los íntimos secretos de nuestro Esposo! Ah, si usted quisiera escribir lo que conoce de ellos, tendríamos hermosas páginas que leer. Pero, lo sé, usted prefiere, como la Santísima Virgen, conservar en el fondo de su corazón *todas estas cosas*[^129]... A mí me dice *que es honroso publicar las obras del Altísimo*[^130]. Encuentro que usted tiene razón en guardar silencio; ¡es verdaderamente imposible expresar con palabras terrenales los secretos del Cielo!
 
 En cuanto a mí, después de haber trazado todas estas páginas, encuentro que todavía no he empezado. Hay tantos horizontes diversos, tantos matices variados hasta el infinito, que solo la paleta del pintor celestial podrá, después de la noche de esta vida, proporcionarme los colores divinos capaces de pintar las maravillas que Él descubre al ojo de mi alma.
 
@@ -104,7 +104,7 @@ La tormenta rugía con mucha fuerza en ella desde la hermosa fiesta de tu triunf
 
 Pensando en los sueños misteriosos que a veces concedes a tus privilegiados, me decía que este consuelo no estaba hecho para mí; que para mí era la noche, siempre la noche profunda. Y bajo la tormenta, me quedé dormida.
 
-Al día siguiente, 10 de mayo, a las primeras luces de la aurora, me encontré, mientras dormía, en una galería donde me paseaba a solas con nuestra Madre. De repente, sin saber cómo habían entrado, vi a tres carmelitas revestidas de sus mantos y grandes velos, y comprendí que venían del cielo. «¡Ah, qué feliz sería, pensé, de ver el rostro de una de estas carmelitas!» Como si mi oración hubiera sido escuchada, la más alta de las santas se adelantó hacia mí y caí de rodillas. ¡Oh dicha! Levantó su velo, o más bien lo alzó y me cubrió con él.
+Al día siguiente, 10 de mayo, a las primeras luces de la aurora, me encontré, mientras dormía, en una galería donde me paseaba a solas con nuestra Madre. De repente, sin saber cómo habían entrado, vi a tres carmelitas revestidas de sus mantos y grandes velos, y comprendí que venían del Cielo. «¡Ah, qué feliz sería, pensé, de ver el rostro de una de estas carmelitas!» Como si mi oración hubiera sido escuchada, la más alta de las santas se adelantó hacia mí y caí de rodillas. ¡Oh dicha! Levantó su velo, o más bien lo alzó y me cubrió con él.
 
 Sin ninguna vacilación, *reconocí* a la Venerable Madre Ana de Jesús, fundadora del Carmelo en Francia[^131]. Su rostro era hermoso, de una belleza inmaterial; ningún rayo se desprendía de él, y sin embargo, a pesar del espeso velo que nos envolvía a ambas, yo veía ese rostro celestial iluminado por una luz inefablemente suave que parecía producir él mismo.
 
@@ -124,9 +124,9 @@ Y ahora sé, comprendo cuán poco indiferente le era yo por su parte, y este pen
 
 ¡Ser tu esposa, oh Jesús, ser carmelita, ser, por mi unión contigo, madre de almas, todo eso debería bastarme! Sin embargo siento en mí otras vocaciones: siento la vocación de guerrero, de sacerdote, de apóstol, de doctor, de mártir... Quisiera realizar todas las obras más heroicas, siento el valor de un cruzado, quisiera morir en un campo de batalla en defensa de la Iglesia.
 
-¡La vocación de sacerdote! ¡Con cuánto amor, oh Jesús, te llevaría en mis manos cuando mi voz te hiciera bajar del cielo! ¡Con cuánto amor te daría a las almas! Pero ¡ay!, aunque deseo ser sacerdote, admiro y envidio la humildad de san Francisco de Asís, y siento la vocación de imitarlo rehusando la sublime dignidad del sacerdocio. ¿Cómo conciliar entonces estos contrastes?
+¡La vocación de sacerdote! ¡Con cuánto amor, oh Jesús, te llevaría en mis manos cuando mi voz te hiciera bajar del Cielo! ¡Con cuánto amor te daría a las almas! Pero ¡ay!, aunque deseo ser sacerdote, admiro y envidio la humildad de san Francisco de Asís, y siento la vocación de imitarlo rehusando la sublime dignidad del sacerdocio. ¿Cómo conciliar entonces estos contrastes?
 
-Quisiera iluminar a las almas como los profetas, los doctores. Quisiera recorrer la tierra, predicar tu Nombre y plantar sobre el suelo infiel tu cruz gloriosa, ¡oh Amado mío! Pero una sola misión no me bastaría: quisiera anunciar al mismo tiempo el Evangelio en todas las partes del mundo, y hasta en las islas más remotas. Quisiera ser misionera no solo durante algunos años, sino que quisiera haberlo sido desde la creación del mundo, y seguir siéndolo hasta la consumación de los siglos.
+Quisiera iluminar a las almas como los profetas, los doctores. Quisiera recorrer la tierra, predicar tu Nombre y plantar sobre el suelo infiel tu Cruz gloriosa, ¡oh Amado mío! Pero una sola misión no me bastaría: quisiera anunciar al mismo tiempo el Evangelio en todas las partes del mundo, y hasta en las islas más remotas. Quisiera ser misionera no solo durante algunos años, sino que quisiera haberlo sido desde la creación del mundo, y seguir siéndolo hasta la consumación de los siglos.
 
 ¡Ah, por encima de todo, quisiera el martirio! ¡El martirio! He ahí el sueño de mi juventud; ese sueño ha crecido conmigo en mi celdita del Carmelo. Pero esa es otra locura; pues no deseo un solo género de suplicio, para satisfacerme necesitaría todos...
 
