@@ -12,7 +12,7 @@ Si me cuesta creerlo, quizá sea porque conozco demasiado bien mis miserias. Pie
 
 ### El campo volverá a estar verde
 
-Examina un poco el modo en que miras las cosas. Hay quien anda siempre con un bote de pintura negra. Apenas llega una noticia, ya la ha pintado de negro. Alguna vez le añade un poco de blanco y consigue un gris que tampoco alegra a nadie. A fuerza de mirar así, puede acabar pintándose del mismo color a sí mismo. Cualquier cosa que emprenda le parece destinada a fracasar.
+Examina un poco el modo en que miras las cosas. Hay quien anda siempre con un tarro de pintura negra. Apenas llega una noticia, ya la ha pintado de negro. Alguna vez le añade un poco de blanco y consigue un gris que tampoco alegra a nadie. A fuerza de mirar así, puede acabar pintándose del mismo color a sí mismo. Cualquier cosa que emprenda le parece destinada a fracasar.
 
 Mira el campo en la estación seca. Podrías pensar que de aquella tierra ya no saldrá nada. Pasan unos meses, llega el agua y vuelves a encontrarlo verde. Ten a mano ese color. Hace falta para juzgar lo que pasa en nuestro interior y para hablar a los demás. Cuando alguien te cuenta una dificultad, ¿se va con más ánimo? A veces una sola respuesta basta para que se le haga más oscuro el día. También puede bastar una palabra para que vuelva a levantar la cabeza.
 
@@ -26,7 +26,7 @@ Es el mismo Señor que viene cada Navidad, el que vendrá en su gloria, el que m
 
 ### La gran esperanza
 
-Es bueno tener esperanzas pequeñas. Quisiera que saliera bien un encargo, que mejorara la salud de una persona querida, que diera fruto una conversación. Me ilusiona la próxima Comunión. Con estas esperanzas voy andando cada día. Benedicto XVI recuerda que todas ellas necesitan una esperanza mayor. Solo Dios puede prometernos y darnos aquello que nuestras fuerzas jamás alcanzarían.[^gran]
+Es bueno tener esperanzas pequeñas. Quisiera que saliera bien un encargo, que mejorara la salud de una persona querida, que diera fruto una conversación, me ilusiona la próxima Comunión. Con estas esperanzas voy andando cada día. Benedicto XVI recuerda que todas ellas necesitan una esperanza mayor. Solo Dios puede prometernos y darnos aquello que nuestras fuerzas jamás alcanzarían.[^gran]
 
 Pensemos qué ocurre cuando una de las esperanzas pequeñas se viene abajo. A lo mejor habíamos puesto en aquel proyecto todo nuestro empeño. Tal vez nos preocupa la situación de la Iglesia o nos da pena ver que alguien se aleja de la fe. Dios es más grande que esas dificultades. De las que nosotros vemos con tanta inquietud, Él puede sacar mucha santidad. Creerlo me permite ocuparme de lo que me corresponde, sin comunicar a todo el que se me acerca mi propio abatimiento.
 
