@@ -1585,7 +1585,6 @@
   // vecino que solo parezca serlo).
   function deshacerPie(caja){
     const corta = caja.lxCorta, sigue = caja.lxSigue;
-    if (caja.lxGuion) caja.lxGuion.remove();
     if (corta && sigue) { corta.append(...sigue.childNodes); corta.classList.remove("lx-corta", "lx-justo"); sigue.remove(); }
     caja.remove();
   }
@@ -1627,13 +1626,11 @@
     const ubicar = (plano, m) => { const v = primeroVisible(plano, m); if (!v.r) return { k: v.k, c: Infinity, y: 0, y2: 0 }; const t = tl().top; return { k: v.k, c: col(v.r), y: v.r.top - t, y2: v.r.bottom - t }; };
     // Primer carácter que cumple f (en orden de lectura f pasa de falso a verdadero una sola vez).
     const primero = (plano, f) => { let lo = 0, hi = plano.texto.length - 1, res = plano.texto.length; while (lo <= hi) { const m = (lo + hi) >> 1; if (f(ubicar(plano, m))) { res = m; hi = m - 1; } else lo = m + 1; } return res; };
-    // Una nota que no cabe entera empieza al pie de su página y sigue al pie de la siguiente, como en papel
-    // (él, Marmion, 26-nov-2026: con letra grande las notas 25 y 28 pasaban del 55 % y quedaban sin pie).
-    // El trozo que sigue es un elemento x.sigue, sin número; armar(grupo, lim) deja en caja.lxResto lo que
-    // no cupo bajo lim.
+    // Toda nota va entera o cortada en la página de su llamada, nunca en la siguiente (él, 2-dic-2026: la 30
+    // de Marmion seguía en otra página y la 31 y la 32 se iban con ella). Si no caben bajo lim, armar(grupo,
+    // lim) acorta las más largas en un blanco entre palabras y les pone «...».
     const nota = x => {
       const p = document.createElement("div"); p.className = "lx-pie-nota";
-      if (x.sigue) { p.classList.add("lx-pie-sigue"); p.append(...x.sigue.cloneNode(true).childNodes); return p; }
       const num = document.createElement("span"); num.className = "lx-pie-num"; num.textContent = x.a.textContent.trim();
       p.append(num, " ", ...cuerpoNota(x.d).childNodes);
       return p;
@@ -1646,25 +1643,21 @@
       fin.before(caja);
       const alto = () => caja.getBoundingClientRect().height;
       if (alto() > lim) {
-        // Se parte la primera nota que pasa del límite, en un blanco entre palabras; las de después siguen enteras.
-        const ps = [...n.children];
-        let j = ps.length - 1;
-        for (; j > 0; j--) { ps[j].remove(); if (alto() <= lim) { n.append(ps[j]); break; } }
-        const p = ps[j], orig = p.cloneNode(true), plano = textoNota(orig), sacar = ps.slice(j + 1);
-        const blancos = [...plano.texto.matchAll(/\s+/g)].map(m => m.index).filter(i => i > (orig.querySelector(".lx-pie-num")?.textContent.length || 0) + 1);
-        let lo = 0, hi = blancos.length - 1, mejor = -1;
-        const probar = i => { p.replaceChildren(...partirNota(orig, plano, blancos[i])[0].childNodes); return alto() <= lim; };
-        while (lo <= hi) { const m = (lo + hi) >> 1; if (probar(m)) { mejor = m; lo = m + 1; } else hi = m - 1; }
-        const resto = [];
-        if (mejor < 0) { p.remove(); resto.push(orig); }
-        else {
-          const [a, b] = partirNota(orig, plano, blancos[mejor]);
-          p.replaceChildren(...a.childNodes);
-          const s = document.createElement("span"); s.append(b); resto.push(s);
-        }
-        // Lo que no cupo va al pie de la página siguiente: un trozo sin número, o una nota entera con el suyo.
-        caja.lxResto = [...resto, ...sacar].map(e => e.matches?.(".lx-pie-nota") && e.querySelector(".lx-pie-num") ? { sigue: e, entera: true } : { sigue: e });
-        if (!n.children.length) n.remove();
+        // Un tope común de caracteres por nota, el mayor que cabe: las cortas quedan enteras y las largas se
+        // cortan en el último blanco antes del tope (como mínimo, número y primera palabra).
+        const ps = [...n.children], origs = ps.map(p => p.cloneNode(true)), planos = origs.map(textoNota);
+        const blancos = origs.map((o, j) => [...planos[j].texto.matchAll(/\s+/g)].map(m => m.index).filter(i => i > (o.querySelector(".lx-pie-num")?.textContent.length || 0) + 1));
+        const cortar = tope => ps.forEach((p, j) => {
+          const pl = planos[j], bs = blancos[j];
+          if (pl.texto.length <= tope || !bs.length) { p.replaceChildren(...origs[j].cloneNode(true).childNodes); p.classList.remove("lx-pie-cortada"); return; }
+          let k = bs.filter(i => i <= tope).pop() ?? bs[0];
+          while (k > 0 && /[\s,;:.\-–—(«"]/.test(pl.texto[k - 1])) k--;
+          p.replaceChildren(...partirNota(origs[j], pl, k)[0].childNodes, "...");
+          p.classList.add("lx-pie-cortada");
+        });
+        let lo = 0, hi = Math.max(...planos.map(pl => pl.texto.length)), mejor = 0;
+        while (lo <= hi) { const m = (lo + hi) >> 1; cortar(m); if (alto() <= lim) { mejor = m; lo = m + 1; } else hi = m - 1; }
+        cortar(mejor);
       }
       caja.remove();
       return caja;
@@ -1678,16 +1671,15 @@
     for (; pend.length && vuelta < 500; vuelta++) {
       if (performance.now() - t0 > plazo) return false;
       let plano = textoPlano(cap);
-      // El trozo que sigue de una nota partida no tiene llamada: va en la columna que se le asignó.
-      const off = x => x.a ? offsetEn(plano, x.a, 0) : -1;
-      const cols = pend.map(x => { if (x.sigue) return x.col; const rc = [...x.a.getClientRects()].find(r => r.width || r.height); return rc ? col(rc) : Infinity; });
+      const off = x => offsetEn(plano, x.a, 0);
+      const cols = pend.map(x => { const rc = [...x.a.getClientRects()].find(r => r.width || r.height); return rc ? col(rc) : Infinity; });
       const c = Math.min(...cols);
       if (c === Infinity) break;
       if (c > hastaCol) return false;
       let grupo = pend.filter((x, j) => cols[j] === c);
       // Las notas ocupan como máximo el 55 % de la página y no bajan de la línea de su última llamada; lo que no
-      // cabe sigue en la página siguiente (armar). Nunca queda una llamada sin su nota.
-      const limite = g => { const ys = g.filter(x => x.a).map(x => ubicar(plano, off(x)).y2); return Math.min(alto * 0.55, Math.max(alto * 0.2, alto - Math.max(0, ...ys) - 6)); };
+      // cabe se corta con «...» (armar). Nunca queda una llamada sin su nota en su página.
+      const limite = g => { const ys = g.map(x => ubicar(plano, off(x)).y2); return Math.min(alto * 0.55, Math.max(alto * 0.2, alto - Math.max(0, ...ys) - 6)); };
       let caja = armar(grupo, limite(grupo)), h = medir(caja);
       if (!h) { grupo.forEach(x => pend.splice(pend.indexOf(x), 1)); continue; }
       // El corte se mide con el borde de las letras, pero la línea termina más abajo (el interlineado): con
@@ -1704,6 +1696,9 @@
           k = Math.min(primero(plano, u => u.c > c || (u.c === c && u.y2 > alto - h - 2 - extra)), primero(plano, u => u.c > c || (u.c === c && u.y >= y - 2)));
         }
         // Se parte el bloque donde cae el carácter k, o se pone la caja antes de él si empieza ahí.
+        // Corte dentro de una palabra: la palabra entera pasa a la página siguiente. Con un guion a mano el
+        // corte caía donde no hay sílaba («contrar-», él, 2-dic-2026).
+        while (k > 0 && k < plano.texto.length && /[\p{L}­]/u.test(plano.texto[k - 1]) && /[\p{L}­]/u.test(plano.texto[k])) k--;
         if (k >= plano.texto.length) fin.before(caja);
         else {
           const [idx, o] = nodoEn(plano, k), nodo = plano.nodos[idx].n;
@@ -1722,12 +1717,6 @@
               const sigue = blk.cloneNode(false); sigue.removeAttribute("id"); sigue.classList.add("lx-sigue");
               sigue.append(resto.extractContents());
               if (getComputedStyle(blk).textAlign === "justify") blk.classList.add("lx-justo");
-              // Corte dentro de una palabra (la línea terminaba en guion de partición): el guion lo ponía el
-              // navegador al cortar la línea y se pierde al partir el párrafo; se agrega a mano («mod-», él, 25-nov-2026).
-              if (/\p{L}/u.test(plano.texto[k - 1] || "") && /\p{L}/u.test(plano.texto[k] || "")) {
-                const g = document.createElement("span"); g.className = "lx-guion"; g.setAttribute("aria-hidden", "true"); g.textContent = "-";
-                blk.append(g); caja.lxGuion = g;
-              }
               blk.classList.add("lx-corta"); blk.after(caja, sigue);
               caja.lxCorta = blk; caja.lxSigue = sigue;
             }
@@ -1743,7 +1732,6 @@
       // La caja llena hasta el final de la columna: las notas quedan abajo, como en el papel.
       const arriba = caja.getBoundingClientRect().top - tl().top;
       caja.style.height = Math.max(h, alto - arriba - 1) + "px";      grupo.forEach(x => pend.splice(pend.indexOf(x), 1));
-      if (caja.lxResto) pend.unshift(...caja.lxResto.map(r => ({ ...r, col: col(caja.getBoundingClientRect()) + 1 })));
     }
     pend.forEach(x => x.d && mostrar(x.d)); pend.length = 0;
     return true;

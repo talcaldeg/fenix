@@ -16,7 +16,7 @@ Revisa, en ventanas de escritorio y de celular:
   - el lector por páginas, en 390x844 y 360x740 con pantalla táctil: sin scroll; tocar el borde derecho o
     izquierdo y deslizar pasan la página; el centro muestra y oculta los controles; con letra más grande y
     con el teléfono girado sigue a la vista la frase que se leía; la última página lleva al capítulo siguiente;
-  - toda llamada tiene su nota al pie de su página, y una nota larga sigue al pie de la siguiente (Marmion,
+  - toda llamada tiene su nota al pie de su página, y una nota larga se corta ahí con «...» (Marmion,
     letra de 30 px); seleccionar no desplaza la página ni sale de ella al arrastrar hacia arriba.
 
 Uso: python herramientas/revisar_diseno.py [carpeta]   (por defecto, la carpeta del repo)
@@ -711,13 +711,16 @@ PORTADA_Y_NOTAS = """async () => {
   const col = el => Math.floor((el.getBoundingClientRect().left - tx.getBoundingClientRect().left + 2) / paso);
   for (const c of cajas) {
     if (Math.abs(c.getBoundingClientRect().bottom - tx.getBoundingClientRect().bottom) > 3) { fallas.push('una caja de notas no llega al pie de la página'); break; }
-    // Nada de texto bajo la caja en su página, ni palabra partida sin guion al cortar (él, 25-nov-2026).
+    // Nada de texto bajo la caja en su página (él, 25-nov-2026), ni palabra partida al cortar: la palabra pasa
+    // entera a la página siguiente (él, 2-dic-2026: el guion a mano dejaba «contrar-»).
     const s = c.nextElementSibling, rs = s && [...s.getClientRects()].find(x => x.height > 1);
     if (rs && Math.floor((rs.left - tx.getBoundingClientRect().left + 2) / paso) === col(c) && rs.top > c.getBoundingClientRect().top) fallas.push(`hay texto bajo la caja de notas (columna ${col(c)})`);
-    if (c.previousElementSibling && c.previousElementSibling.classList.contains('lx-corta') && s && s.classList.contains('lx-sigue') && /\\p{L}$/u.test(c.previousElementSibling.textContent) && /^\\p{L}/u.test(s.textContent))
-      fallas.push(`palabra partida sin guion al pie (columna ${col(c)})`);
-    // El trozo que sigue de una nota partida va en la página siguiente a su llamada, como en papel.
-    for (const n of c.querySelectorAll('.lx-pie-nota:not(.lx-pie-sigue)')) {
+    if (c.previousElementSibling && c.previousElementSibling.classList.contains('lx-corta') && s && s.classList.contains('lx-sigue') && /[\\p{L}-]$/u.test(c.previousElementSibling.textContent) && /^\\p{L}/u.test(s.textContent))
+      fallas.push(`palabra partida al pie (columna ${col(c)})`);
+    // Toda nota va en la página de su llamada; si no cabe, cortada con «...» (él, 2-dic-2026).
+    if (c.querySelector('.lx-pie-sigue')) fallas.push('una nota sigue en la página siguiente en vez de cortarse con «...»');
+    for (const n of c.querySelectorAll('.lx-pie-cortada')) if (!/\\.\\.\\.$/.test(n.textContent)) fallas.push('una nota cortada no termina en «...»');
+    for (const n of c.querySelectorAll('.lx-pie-nota')) {
       const num = n.querySelector('.lx-pie-num').textContent;
       // Puede haber otro enlace con el mismo número (índice, otra numeración): basta una llamada en esa página.
       const ok = [...tx.querySelectorAll('.lx-cap a[data-ir]')].some(a => !a.closest('.lx-pie') && a.textContent.trim() === num && col(a) === col(c));
@@ -741,7 +744,7 @@ LLAMADAS_SIN_NOTA_JS = """() => {
     if (!d || !cap.contains(d) || d.contains(a) || !(a.compareDocumentPosition(d) & Node.DOCUMENT_POSITION_FOLLOWING)) continue;
     const r = [...a.getClientRects()].find(x => x.width || x.height); if (!r) continue;
     const n = a.textContent.trim();
-    if (![...tx.querySelectorAll('.lx-pie-nota:not(.lx-pie-sigue)')].some(p => p.querySelector('.lx-pie-num').textContent === n && col(p.getBoundingClientRect()) === col(r)))
+    if (![...tx.querySelectorAll('.lx-pie-nota')].some(p => p.querySelector('.lx-pie-num').textContent === n && col(p.getBoundingClientRect()) === col(r)))
       fallas.push(`la llamada ${n} no tiene su nota al pie de su página (columna ${col(r)})`);
   }
   return fallas;
@@ -750,8 +753,9 @@ PORTADA_Y_NOTAS = PORTADA_Y_NOTAS.replace("LLAMADAS_SIN_NOTA()", "(" + LLAMADAS_
 
 
 def revisar_notas_largas(nav, base, w, h):
-    """Una nota más alta que media página empieza al pie de su página y sigue al pie de la siguiente, como en
-    papel (él, Marmion, 26-nov-2026): con letra de 30 px, las notas 25 y 28 de la conferencia de los sacramentos."""
+    """Una nota más alta que media página va cortada con «...» al pie de la página de su llamada, nunca en la
+    siguiente (él, 2-dic-2026; antes seguía en la otra página y se llevaba las notas de después): con letra de
+    30 px, las notas largas de la conferencia de los sacramentos de Marmion."""
     rot = f"lector {w}x{h} notas largas"
     ctx = nav.new_context(viewport={"width": w, "height": h}, is_mobile=True, has_touch=True)
     pg, errores = ctx.new_page(), []
@@ -776,8 +780,12 @@ def revisar_notas_largas(nav, base, w, h):
             document.querySelector('#capSiguiente').click(); await espera(500);
           }
           for (let k = 0; k < 150 && lectorEstado().piesPendientes; k++) await espera(100);
-          const sigue = document.querySelectorAll('#texto .lx-pie-sigue').length;
-          return sigue ? [] : ['ninguna nota larga sigue en la página siguiente'];
+          const f = [];
+          if (document.querySelector('#texto .lx-pie-sigue')) f.push('una nota larga sigue en la página siguiente');
+          const cortadas = [...document.querySelectorAll('#texto .lx-pie-cortada')];
+          if (!cortadas.length) f.push('ninguna nota larga se cortó con «...»');
+          if (cortadas.some(n => !/\\.\\.\\.$/.test(n.textContent))) f.push('una nota cortada no termina en «...»');
+          return f;
         }""")
         fallas += r + pg.evaluate(LLAMADAS_SIN_NOTA_JS)
     except Exception as ex:
