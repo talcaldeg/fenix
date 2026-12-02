@@ -11,7 +11,8 @@
 //   - sitemap.xml: la portada, donar y cada libro; lastmod cambia solo si la página cambió.
 //   - llms.txt: el catálogo en texto plano para los sistemas de IA (llmstxt.org).
 //   - index.html: el bloque JSON-LD entre las marcas JSONLD:inicio y JSONLD:fin, y entre
-//     DESCARGAS:inicio y DESCARGAS:fin el nombre con huella con que se guarda cada EPUB.
+//     DESCARGAS:inicio y DESCARGAS:fin el nombre con huella con que se guarda cada EPUB, y entre
+//     NOVEDADES:inicio y NOVEDADES:fin la fecha de alta de cada libro (de git) para la fila Novedades.
 //   - sw.js: su VERSION, para que la app instalada se renueve al publicar.
 //
 // Uso (desde la carpeta fenix):  node herramientas/gen_estaticos.js
@@ -1082,11 +1083,51 @@ const descargas = `<!-- DESCARGAS:inicio - lo genera herramientas/gen_estaticos.
 const conDescargas = conJsonld.includes("<!-- DESCARGAS:inicio")
   ? conJsonld.replace(/<!-- DESCARGAS:inicio[\s\S]*?<!-- DESCARGAS:fin -->/, descargas)
   : conJsonld.replace("<!-- JSONLD:fin -->", "<!-- JSONLD:fin -->\n" + descargas);
+// Novedades (2-dic-2026, como «Recién agregado» de Netflix): fecha en que cada libro llegó a cada sitio, sacada de
+// git para que nadie tenga que anotarla. ES y EN por separado: la versión en otro idioma de una ficha vieja es
+// novedad en ese sitio desde el día en que se subió su EPUB. Lo que aún no está en git (el libro que se publica
+// ahora) lleva la fecha de hoy. La portada pinta la fila «Novedades» y la cinta «Nuevo» con esto.
+function fechasDeAlta(){
+  const git = args => require("child_process").execFileSync("git", args, { cwd: RAIZ, encoding: "utf8", maxBuffer: 1 << 28, stdio: ["ignore", "pipe", "ignore"] });
+  const idFecha = {}, archFecha = {};
+  let f = null;
+  try {
+    for (const ln of git(["log", "--reverse", "--format=@@@%cs", "-p", "-U0", "--", "datos.js"]).split("\n")) {
+      if (ln.startsWith("@@@")) { f = ln.slice(3); continue; }
+      const m = ln.match(/^\+\s*"?id"?\s*:\s*"([^"]+)"/);
+      if (m && !idFecha[m[1]]) idFecha[m[1]] = f;
+    }
+    // Sigue los renombres: un EPUB rebautizado conserva la fecha del nombre viejo.
+    for (const ln of git(["log", "--reverse", "-M", "--diff-filter=AR", "--format=@@@%cs", "--name-status", "--", "libros"]).split("\n")) {
+      if (ln.startsWith("@@@")) { f = ln.slice(3); continue; }
+      const p = ln.split("\t");
+      if (p[0] === "A" && !archFecha[p[1]]) archFecha[p[1]] = f;
+      if (p[0] && p[0][0] === "R" && !archFecha[p[2]]) archFecha[p[2]] = archFecha[p[1]] || f;
+    }
+  } catch (e) { console.warn("Novedades: sin historial de git, la portada no muestra la fila (" + e.message.split("\n")[0] + ")"); return {}; }
+  const hoy = new Date().toLocaleDateString("sv-SE", { timeZone: "America/Santiago" });
+  const res = { es: {}, en: {} };
+  for (const l of D.libros) for (const lang of ["es", "en"]) {
+    const v = l.idioma === lang ? l : (l.versiones || {})[lang];
+    if (!v) continue;
+    let fecha = [l.id, ...(l.alias || [])].map(i => idFecha[i]).filter(Boolean).sort()[0] || hoy;
+    const epub = Object.values(v.archivos || {}).find(u => /\.epub$/.test(u));
+    if (l.idioma !== lang && epub) fecha = archFecha[epub] || hoy;
+    res[lang][l.id] = fecha;
+  }
+  return res;
+}
+const novedades = `<!-- NOVEDADES:inicio - lo genera herramientas/gen_estaticos.js desde el historial de git; no editar a mano -->
+<script>window.AGREGADOS = ${JSON.stringify(fechasDeAlta())};</script>
+<!-- NOVEDADES:fin -->`;
+const conNovedades = conDescargas.includes("<!-- NOVEDADES:inicio")
+  ? conDescargas.replace(/<!-- NOVEDADES:inicio[\s\S]*?<!-- NOVEDADES:fin -->/, novedades)
+  : conDescargas.replace("<!-- DESCARGAS:fin -->", "<!-- DESCARGAS:fin -->\n" + novedades);
 // Campaña: la banda del inicio (#campana) toma fecha, enlace e ids de las constantes de arriba; la ficha de
 // index.html lee de esa banda si el libro va en la preventa, y deja de avisar cuando la banda se quita.
 const reBanda = /(<div class="caja banda campana" id="campana")[^>]*>([\s\S]*?<a class="btn prim" href=")[^"]*(")/;
-if (!reBanda.test(conDescargas)) throw new Error("index.html no tiene la banda #campana con su botón");
-const indexNuevo = conDescargas.replace(reBanda, `$1 data-hasta="${CAMPANA_HASTA}" data-libros="${CAMPANA_LIBROS.join(",")}">$2${CAMPANA_URL}$3`);
+if (!reBanda.test(conNovedades)) throw new Error("index.html no tiene la banda #campana con su botón");
+const indexNuevo = conNovedades.replace(reBanda, `$1 data-hasta="${CAMPANA_HASTA}" data-libros="${CAMPANA_LIBROS.join(",")}">$2${CAMPANA_URL}$3`);
 if (escribirSiCambia("index.html", indexNuevo)) cambiadas.add(SITIO);
 
 // Los comentarios ya no se imprimen ni se copian a comentarios/<id>.json (viven en la Google Sheet): se borra lo viejo.

@@ -580,6 +580,17 @@ def revisar(raiz, capturas=None):
             # etiqueta de su color.
             if not pg2.evaluate("() => { const m = getComputedStyle(document.querySelector('.hero')).backgroundColor.match(/\\d+/g).map(Number); return m[0] > m[2]; }"):
                 fallas.append(f"hero ({esquema}): el fondo del hero es frío; va en negro cálido como el resto de la paleta")
+            # Él, 2-dic-2026: «Novedades» como en Netflix. Fila de 4 en el inicio con las fechas de git
+            # (window.AGREGADOS); la cinta «Nuevo» es baja, pegada a su portada y no se sale de la pantalla.
+            nov = pg2.evaluate("""() => { const b = document.querySelector('#bloqueNovedades');
+                if (!window.AGREGADOS || !Object.keys(window.AGREGADOS.es || {}).length) return 'sin window.AGREGADOS (gen_estaticos.js)';
+                if (!b || b.hidden || b.offsetHeight === 0) return 'la fila Novedades no aparece en el inicio';
+                if (b.querySelectorAll('#novedades > .libro').length !== 4) return 'la fila Novedades no trae 4 libros';
+                const malas = [...document.querySelectorAll('.cinta-nuevo')].filter(c => { const r = c.getBoundingClientRect(), p = c.closest('.portada').getBoundingClientRect();
+                  return r.height > 30 || r.left < 0 || r.left < p.left - 8 || r.top < p.top || r.bottom > p.bottom; });
+                return malas.length ? 'cinta «Nuevo» desproporcionada o fuera de su portada' : ''; }""")
+            if nov:
+                fallas.append(f"novedades ({esquema}): {nov}")
             pg2.goto(base + "#biblioteca")  # las filas de la biblioteca traen las tres etiquetas
             esperar_red(pg2)
             pg2.wait_for_timeout(300)
