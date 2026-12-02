@@ -59,10 +59,10 @@ window.FENIX = {
         "es": "Vidas de santos ordenadas a lo largo del año, con la vida de Cristo y la de su Madre al comienzo. El impreso de Barcelona de 1790 conserva las ampliaciones de Juan Eusebio Nieremberg, Francisco García y Andrés López Guerrero. Consta de tres tomos, de cuatro meses cada uno."
       },
       "porque": {
-        "es": "Para leer una vida en su día o recorrer de principio a fin el santoral tal como se imprimía en el siglo XVIII. El índice de Fénix permite buscar los títulos o entrar por mes y saltar a la página correspondiente."
+        "es": "Para leer la vida del santo de cada día, según el santoral de su tiempo, o recorrer de principio a fin el santoral que leyeron generaciones de cristianos de lengua española. Ribadeneyra cuenta con viveza mártires, ermitaños, obispos y fundadores, y saca de cada vida algo que imitar."
       },
       "editorial": {
-        "es": "Proyecto Fénix preparó el índice de lectura; los tres PDF facsimilares son los de Tolosana. No es una transcripción ni una versión abreviada."
+        "es": "Edición tipográfica íntegra de Proyecto Fénix, con los tres tomos en un solo volumen, sobre el impreso de Barcelona de 1790, con la ortografía puesta al día y las citas del margen como notas al pie. Se conservan también el índice de lectura y los tres PDF facsimilares de Tolosana."
       },
       "fuente": {
         "texto": "Barcelona, imprenta de los consortes Sierra, Olivér y Marti, 1790. Tolosana, ejemplar Res Cap A 862.1 RIB 1–3.",
@@ -71,25 +71,28 @@ window.FENIX = {
       "externos": [
         {
           "formato": "web",
-          "texto": "Índice de lectura · Proyecto Fénix",
+          "texto": "Índice de lectura del facsímil · Proyecto Fénix",
           "url": "https://talcaldeg.github.io/fenix/libro/ribadeneyra-flos-sanctorum/indice/"
         },
         {
           "formato": "pdf",
-          "texto": "Tolosana · Tomo I, enero a abril",
+          "texto": "Facsímil de 1790 en Tolosana · Tomo I",
           "url": "https://documents.univ-toulouse.fr/150NDG/T1/PPN060713607.pdf"
         },
         {
           "formato": "pdf",
-          "texto": "Tolosana · Tomo II, mayo a agosto",
+          "texto": "Facsímil de 1790 en Tolosana · Tomo II",
           "url": "https://documents.univ-toulouse.fr/150NDG/T2/PPN060713607.pdf"
         },
         {
           "formato": "pdf",
-          "texto": "Tolosana · Tomo III, septiembre a diciembre",
+          "texto": "Facsímil de 1790 en Tolosana · Tomo III",
           "url": "https://documents.univ-toulouse.fr/150NDG/T3/PPN060713607.pdf"
         }
       ],
+      "archivos": {
+        "epub": "libros/ribadeneyra-flos-sanctorum.epub"
+      },
       "delibris": null,
       "parecidos": [
         "imitacion-de-cristo",
@@ -99,9 +102,9 @@ window.FENIX = {
       "imagen": {
         "src": "img/portadas/ribadeneyra-flos-sanctorum.jpg",
         "credito": {
-          "es": "Portada de la edición facsimilar · Proyecto Fénix"
+          "es": "Fra Angelico, «Cristo glorificado en la corte del cielo» (detalle), 1423-1424"
         },
-        "url": "https://talcaldeg.github.io/fenix/libro/ribadeneyra-flos-sanctorum/indice/"
+        "url": "https://commons.wikimedia.org/wiki/File:Beato_angelico,_cristo_glorificato_nella_corte_del_paradiso,_1423-24,_da_s._domenico,_fiesole_08.jpg"
       }
     },
     {
