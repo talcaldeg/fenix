@@ -62,34 +62,12 @@ window.FENIX = {
         "es": "Para leer la vida del santo de cada día, según el santoral de su tiempo, o recorrer de principio a fin el santoral que leyeron generaciones de cristianos de lengua española. Ribadeneyra cuenta con viveza mártires, ermitaños, obispos y fundadores, y saca de cada vida algo que imitar."
       },
       "editorial": {
-        "es": "Edición tipográfica íntegra de Proyecto Fénix, con los tres tomos en un solo volumen, sobre el impreso de Barcelona de 1790, con la ortografía puesta al día y las citas del margen como notas al pie. Se conservan también el índice de lectura y los tres PDF facsimilares de Tolosana."
+        "es": "Edición tipográfica íntegra de Proyecto Fénix, con los tres tomos en un solo volumen, sobre el impreso de Barcelona de 1790, con la ortografía puesta al día y las citas del margen como notas al pie."
       },
       "fuente": {
         "texto": "Barcelona, imprenta de los consortes Sierra, Olivér y Marti, 1790. Tolosana, ejemplar Res Cap A 862.1 RIB 1–3.",
         "url": "https://tolosana.univ-toulouse.fr/fr/notice/060713607"
       },
-      "externos": [
-        {
-          "formato": "web",
-          "texto": "Índice de lectura del facsímil · Proyecto Fénix",
-          "url": "https://talcaldeg.github.io/fenix/libro/ribadeneyra-flos-sanctorum/indice/"
-        },
-        {
-          "formato": "pdf",
-          "texto": "Facsímil de 1790 en Tolosana · Tomo I",
-          "url": "https://documents.univ-toulouse.fr/150NDG/T1/PPN060713607.pdf"
-        },
-        {
-          "formato": "pdf",
-          "texto": "Facsímil de 1790 en Tolosana · Tomo II",
-          "url": "https://documents.univ-toulouse.fr/150NDG/T2/PPN060713607.pdf"
-        },
-        {
-          "formato": "pdf",
-          "texto": "Facsímil de 1790 en Tolosana · Tomo III",
-          "url": "https://documents.univ-toulouse.fr/150NDG/T3/PPN060713607.pdf"
-        }
-      ],
       "archivos": {
         "epub": "libros/ribadeneyra-flos-sanctorum.epub"
       },
