@@ -18,6 +18,7 @@ import glob
 import json
 import os
 import re
+import subprocess
 import sys
 import zipfile
 
@@ -50,37 +51,91 @@ def _campos(cuerpo):
     return {k: _norm(v) for k, v in datos.items()}
 
 
-def _ubicar(datos):
-    """Dónde está el texto marcado: EPUB publicado (archivo y línea del XHTML) y fuente de editorial/."""
+_FICHAS = None
+
+
+def _epubs_de_fichas():
+    """{(id, idioma): ruta del EPUB} de cada ficha y versión, leído de datos.js con node.
+
+    El nombre del EPUB no suele contener el id de la ficha (one-with-jesus →
+    de-jaegher-la-vida-de-identificacion.epub): buscarlo por nombre llevaba a otro libro."""
+    global _FICHAS
+    if _FICHAS is None:
+        js = ("global.window={};require(process.argv[1]);"
+              "console.log(JSON.stringify(window.FENIX.libros))")
+        try:
+            libros = json.loads(subprocess.run(["node", "-e", js, os.path.join(RAIZ, "datos.js")], check=True,
+                                               capture_output=True, encoding="utf-8").stdout)
+        except (OSError, subprocess.CalledProcessError, ValueError):
+            libros = []
+        _FICHAS = {}
+        for l in libros:
+            for idioma, v in [(l.get("idioma"), l)] + list((l.get("versiones") or {}).items()):
+                epub = ((v.get("archivos") or {}).get("epub") or "")
+                if epub:
+                    _FICHAS[(l["id"], idioma)] = os.path.join(RAIZ, epub)
+    return _FICHAS
+
+
+def _patrones(datos):
+    """Del más preciso al más laxo: el marcado con su contexto inmediato y, al final, el marcado solo
+    (si es largo). Un marcado corto («ay», «mí») sin contexto aparece en cualquier libro."""
     texto = datos.get("texto_marcado", "")
-    if not texto:
+    pats = []
+    m = re.search(r"([^\[\]…]*)\[\[(.+?)\]\]([^\[\]…]*)", datos.get("contexto", ""))
+    if m:
+        izq, med, der = m.group(1), m.group(2), m.group(3)
+        for n in (30, 15):
+            pats.append(_norm(izq[-n:] + med + der[:n]))
+    if len(texto) >= 15:
+        pats.append(texto[:80])
+    return [p for p in pats if p]
+
+
+def _carpetas_editorial(fid, epub):
+    """Carpetas de editorial/ del libro: la del id o aquella cuyo nombre lleva el EPUB."""
+    base = os.path.splitext(os.path.basename(epub or ""))[0]
+    out = []
+    for d in glob.glob(os.path.join(RAIZ, "editorial", "*", "")):
+        nombre = os.path.basename(os.path.dirname(d))
+        if nombre == fid or (base and (base == nombre or base.endswith("-" + nombre))):
+            out.append(d)
+    return out
+
+
+def _ubicar(datos):
+    """Dónde está el texto marcado: EPUB publicado de esa ficha (archivo del XHTML) y fuente de editorial/."""
+    pats = _patrones(datos)
+    if not pats:
         return []
-    corto = texto[:80]
+    m = re.match(r"(\S+)(?:\s*\((\w+)\))?", datos.get("id_fenix") or "")
+    fid, idioma = (m.group(1), m.group(2)) if m else ("", None)
+    fichas = _epubs_de_fichas()
+    epub = fichas.get((fid, idioma)) or next((r for (i, _), r in fichas.items() if i == fid), None)
     lugares = []
-    fid = (datos.get("id_fenix") or "").split(" ")[0]
-    for epub in sorted(glob.glob(os.path.join(RAIZ, "libros", "*.epub"))):
-        if fid and fid not in os.path.basename(epub) and not datos.get("libro"):
-            continue
+    if epub and os.path.exists(epub):
         try:
             z = zipfile.ZipFile(epub)
         except zipfile.BadZipFile:
-            continue
+            z = None
         objetivo = datos.get("archivo_xhtml", "")
-        for n in z.namelist():
-            if objetivo and n != objetivo:
-                continue
-            if not n.endswith((".xhtml", ".html")):
+        for n in (z.namelist() if z else []):
+            if (objetivo and n != objetivo) or not n.endswith((".xhtml", ".html")):
                 continue
             plano = _norm(re.sub(r"<[^>]+>", "", z.read(n).decode("utf-8", "replace")))
-            if corto in plano:
+            if any(p in plano for p in pats):
                 lugares.append(f"EPUB: libros/{os.path.basename(epub)} > {n}")
-        if lugares:
+    fuentes = {}
+    for carpeta in _carpetas_editorial(fid, epub):
+        for md in sorted(glob.glob(os.path.join(carpeta, "*.md"))):
+            with open(md, encoding="utf-8") as f:
+                fuentes[md] = [_norm(re.sub(r"\[\^[^\]]+\]|[*_]", "", l)) for l in f]
+    for p in pats:  # el patrón más preciso que aparezca gana; los laxos solo si ninguno calzó
+        hits = [f"Fuente: {os.path.relpath(md, RAIZ)}:{i}"
+                for md, lineas in fuentes.items() for i, l in enumerate(lineas, 1) if p in l]
+        if hits:
+            lugares += hits
             break
-    for md in glob.glob(os.path.join(RAIZ, "editorial", fid or "-", "*.md")) if fid else []:
-        with open(md, encoding="utf-8") as f:
-            for i, linea in enumerate(f, 1):
-                if corto[:50] in _norm(linea):
-                    lugares.append(f"Fuente: {os.path.relpath(md, RAIZ)}:{i}")
     return lugares
 
 
