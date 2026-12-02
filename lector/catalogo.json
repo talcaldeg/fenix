@@ -272,6 +272,16 @@
    "portada": "img/portadas/juan-de-la-cruz-noche-oscura.jpg"
   },
   {
+   "id": "juan-de-la-cruz-cantico-espiritual",
+   "idioma": "es",
+   "titulo": "Cántico espiritual",
+   "autor": "San Juan de la Cruz",
+   "epub": "libros/juan-de-la-cruz-cantico-espiritual.epub",
+   "bytes": 620747,
+   "sha": "08497519308eff6c93e167df53aeb3656fd533ba929fec7fbfc89cd171066cac",
+   "portada": "img/portadas/juan-de-la-cruz-cantico-espiritual.jpg"
+  },
+  {
    "id": "pushkin-la-hija-del-capitan",
    "idioma": "es",
    "titulo": "La hija del capitán",
