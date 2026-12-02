@@ -178,6 +178,12 @@ uno.
     5.»), la traducción se suma en esa misma nota («Jn 15, 5. N. del E.: «Sin mí no pueden hacer
     nada».»); que la llamada exista no quiere decir que el pasaje esté traducido. Al revisar, se
     recorren todas las cursivas latinas del cuerpo, no solo las que no tienen llamada.
+25. **URL en las notas** (P. Sada, *Hacer sitio a Jesús*, nota 4: «Miguel de Cervantes, [La
+    gitanilla](https://es.wikisource.org/...)»; reporte del 2-dic). Ningún libro lleva URL: ni
+    en las notas, ni en la nota de la edición, ni como enlace `[texto](url)` en el fuente, que
+    `md_a_epub.py` no convierte y queda crudo. La nota da autor, obra y lugar («Miguel de
+    Cervantes, *La gitanilla*, en *Novelas ejemplares*»); dónde se verificó va al informe de
+    revisión, no al libro. `revisar_libros.py` rechaza el EPUB o PDF con «](http».
 
 ## Glosario
 
