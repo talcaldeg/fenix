@@ -80,6 +80,7 @@ def servir(raiz):
 # las repisas y el pie entren sin llevar a la hoja de contacto la página entera.
 RECORRIDO = [("inicio", "#inicio"), ("biblioteca", "#biblioteca"), ("editorial", "#editorial"),
              ("citas", "#citas"), ("ficha", "#biblioteca"), ("libro", LIBRO), ("muestra", LIBRO + "muestra/"),
+             ("capitulo", "libro/sada-trabajar-para-la-eternidad/leer/1-dios-primer-obrero/"),
              ("seccion", CATEGORIA)]
 ALTO_CAPTURA = 2400
 
@@ -567,6 +568,18 @@ def revisar(raiz, capturas=None):
             # Él, 20-nov-2026: en la portada tiene que quedar claro que el libro es de medita.cc.
             if not pg2.evaluate("() => { const c = document.querySelector('#exclusivo'); return !!c && !!c.querySelector('a[href^=\"https://medita.cc\"]') && /medita\\.cc/.test(c.querySelector('.eyebrow')?.textContent || ''); }"):
                 fallas.append(f"exclusiva ({esquema}): el bloque no dice que las meditaciones son de medita.cc (antetítulo y enlace)")
+            # Leer en línea (2-dic-2026): la ficha de la exclusiva lista sus capítulos, y cada uno es una página
+            # indexable, con sus notas y sin scroll horizontal, para que Google lleve a Fénix desde una frase del libro.
+            pg2.goto(base + "libro/sada-trabajar-para-la-eternidad/")
+            esperar_red(pg2)
+            cap = pg2.evaluate("() => { const a = document.querySelector('#leer-en-linea + ul a'); return a ? a.href : ''; }")
+            if not cap:
+                fallas.append(f"leer en línea ({esquema}): la ficha de la exclusiva no lista sus capítulos")
+            else:
+                pg2.goto(cap.replace("para-cada-rato-de-oracion", "1-dios-primer-obrero"))
+                esperar_red(pg2)
+                if not pg2.evaluate("() => !!document.querySelector('h1') && !!document.querySelector('.texto .notas p') && !document.querySelector('meta[name=robots][content*=noindex]') && !!document.querySelector('.pasos a') && document.documentElement.scrollWidth <= innerWidth + 1"):
+                    fallas.append(f"leer en línea ({esquema}): el capítulo no se ve entero, no trae sus notas o no es indexable")
             # Él, 20-nov-2026: fondo de papel verjurado (claro) o cuero (oscuro) y resplandor del fénix bajo el hero.
             if not pg2.evaluate("() => { const b = getComputedStyle(document.body).backgroundImage; const r = document.querySelector('#v-inicio > .resplandor'); return b.includes('svg') && b.includes('radial-gradient') && !!r && getComputedStyle(r, '::before').backgroundImage.includes('radial-gradient'); }"):
                 fallas.append(f"fondo ({esquema}): falta la textura de papel o cuero, o el resplandor del fénix bajo el hero")

@@ -66,6 +66,11 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`).
   y Copilot) de las páginas con fecha de hoy; `--todas` manda el sitemap entero. El `robots.txt` y la señal de contenido para IA
   (`Content-Signal: search=yes,ai-input=yes,ai-train=yes`, igual que verumdata.cl) viven en la
   raíz del repo `talcaldeg.github.io`, que también apunta a este sitemap.
+- **Leer en línea** (2-dic-2026): una ficha con `leerEnLinea: true` (y EPUB de `md_a_epub.py`) publica el
+  libro entero, una página liviana por capítulo en `libro/<id>/leer/<slug>/`, con sus notas, indexable y en el
+  sitemap, para que quien busca en Google una frase del libro llegue a Fénix. `gen_estaticos.js` corre
+  `herramientas/lectura_html.py` (deja `leer/<archivo>.json`) y quita «Hojear» de esa ficha. Empezó con los
+  tomos de medita.cc; se suma un libro poniéndole la marca.
 - **Diseño de biblioteca** (9-nov-2026): papel y tinta donde se lee; madera solo en la cabecera, las
   repisas bajo las portadas y el pie. La madera es `img/madera/nogal.webp`, dibujada por
   `herramientas/madera.py` (anillos, poros y tono; empalma por los cuatro lados) y teñida con

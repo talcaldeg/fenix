@@ -76,6 +76,7 @@ const MAX_MENU = 6;
   if (r.stdout.trim()) process.stdout.write(r.stdout);
 }
 const muestraDe = l => {
+  if (l.leerEnLinea === true) return null;  // con el libro entero en la web, «Hojear» sobra
   const e = (l.archivos || {}).epub;
   const f = e && path.join(RAIZ, "muestras", path.basename(e, ".epub") + ".json");
   return f && fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : null;
@@ -87,10 +88,24 @@ const vista = (l, lang) => {
   const v = (l.versiones || {})[lang];
   if (!v || l.idioma === lang) return l;
   const externos = [...(v.externos || []).map(e => ({ idioma: lang, ...e })), ...(l.externos || []).map(e => ({ idioma: l.idioma, ...e }))];
-  return { ...l, archivos: {}, comprar: [], lecturaCompleta: false, ...v, idioma: lang, externos, _ruta: `libro/${l.id}/${lang}/`, _base: "../../../" };
+  return { ...l, archivos: {}, comprar: [], lecturaCompleta: false, leerEnLinea: false, ...v, idioma: lang, externos, _ruta: `libro/${l.id}/${lang}/`, _base: "../../../" };
 };
 // Todas las páginas de libro: la de cada ficha y la de cada versión.
 const PAGINAS = D.libros.flatMap(l => [l, ...Object.keys(l.versiones || {}).map(k => vista(l, k))]);
+
+// Leer en línea: el libro entero, una página por capítulo en libro/<id>/leer/<slug>/, para que quien busca
+// en Google una frase del libro llegue a Fénix (2-dic-2026). Solo fichas con `leerEnLinea: true` y EPUB de
+// md_a_epub.py; el texto sale de herramientas/lectura_html.py (leer/<archivo>.json), que este script corre.
+const CON_LEER = D.libros.filter(l => l.leerEnLinea === true && (l.archivos || {}).epub);
+{
+  const r = require("child_process").spawnSync("python", [path.join(__dirname, "lectura_html.py"), ...CON_LEER.map(l => l.archivos.epub)], { encoding: "utf8", env: { ...process.env, PYTHONIOENCODING: "utf-8" } });
+  if (r.status !== 0){ console.error("herramientas/lectura_html.py falló:\n" + (r.stderr || r.stdout || r.error)); process.exit(1); }
+  if (r.stdout.trim()) process.stdout.write(r.stdout);
+}
+const lecturaDe = l => {
+  if (l.leerEnLinea !== true || !(l.archivos || {}).epub) return null;
+  return JSON.parse(leer(`leer/${path.basename(l.archivos.epub, ".epub")}.json`)).capitulos;
+};
 const INDEX = leer("index.html");
 
 // Lo que ya vive en index.html se toma de ahí, para no tener dos copias: favicon y escala de Delibris.
@@ -138,6 +153,8 @@ const TX = {
     hojear: "Hojear las primeras páginas", primeras: "primeras páginas", volver: "Volver a la ficha del libro",
     finMuestra: "Hasta aquí las primeras páginas. Para seguir leyendo, descarga el libro completo, gratis:",
     dMuestra: (t, a) => `Lee gratis en línea las primeras páginas de «${t}» de ${a}, sin descargar nada.`,
+    leerLinea: "Leer en línea", indice: "Índice", anterior: "Anterior", siguiente: "Siguiente",
+    finLibro: "Fin del libro. Para leerlo sin conexión, descárgalo gratis:",
     tProp: F => `${F} gratis`, tExt: F => `${F} gratis, enlace legal`, tWeb: "Leer en línea gratis", tComprar: "Resumen y dónde comprarlo",
     sProp: F => `Gratis en ${F}`, sExt: F => `Gratis en ${F} (enlace legal)`, sWeb: "Gratis para leer en línea", sComprar: "Protegido por derechos de autor: dónde comprarlo",
     dProp: (t, a, F, ed) => `Descarga gratis «${t}» de ${a} en ${F}${ed ? ", edición Fénix" : ""}.`,
@@ -166,6 +183,8 @@ const TX = {
     hojear: "Look inside: the first pages", primeras: "first pages", volver: "Back to the book page",
     finMuestra: "That is the end of the first pages. To keep reading, download the whole book, free:",
     dMuestra: (t, a) => `Read the first pages of «${t}» by ${a} online, free and without downloading anything.`,
+    leerLinea: "Read online", indice: "Contents", anterior: "Previous", siguiente: "Next",
+    finLibro: "The end. To read it offline, download it free:",
     tProp: F => `Free ${F}`, tExt: F => `Free ${F}, legal link`, tWeb: "Read online free", tComprar: "Summary and where to buy",
     sProp: F => `Free ${F}`, sExt: F => `Free ${F} (legal link)`, sWeb: "Free to read online", sComprar: "Under copyright: where to buy it",
     dProp: (t, a, F, ed) => `Download «${t}» by ${a} free in ${F}${ed ? ", Fénix edition" : ""}.`,
@@ -522,6 +541,7 @@ function paginaLibro(l){
     ...(l.idioma === lang && (l.archivos || {}).epub ? [`<a class="btn" href="${B}lector/#fenix=${encodeURIComponent(l.id)}&amp;l=${l.idioma}">${lang === "en" ? "Read here" : "Leer aquí"}</a>`] : []),
     ...(lectura ? [`<a class="btn" href="#texto-completo">${lang === "en" ? "Read full text" : "Leer el texto completo"}</a>`] : []),
     ...(muestraDe(l) ? [`<a class="btn" href="muestra/">${esc(x.hojear)}</a>`] : []),
+    ...(lecturaDe(l) ? [`<a class="btn" href="#leer-en-linea">${esc(x.leerLinea)}</a>`] : []),
     ...externosEn(l, lang).sort((a, b) => (b.formato === "epub") - (a.formato === "epub")).map(e => `<a class="btn prim" href="${esc(e.url)}" rel="noopener">${e.formato === "web" ? esc(e.escuchar ? x.escuchar : x.enLinea) : esc(x.descargar) + " " + esc(e.formato.toUpperCase())} · ${esc(e.texto)}</a>`),
     ...(l.idioma === lang ? (l.comprar || []) : []).map(c => `<a class="btn" href="${esc(c.url)}" rel="noopener">${esc(x.comprar)} · ${esc(c.texto)}</a>`)
   ];
@@ -629,7 +649,9 @@ ${cabecera(lang, B, otraUrl)}
       ${l.porque ? `<h2>${esc(x.porque)}</h2>
       <p>${esc(l.porque[lang] || l.porque.es)}</p>` : ""}
       <h2>${esc(x.resumen)}</h2>
-      <p>${esc(resumen)}</p>${(l.audios || []).length && l.idioma === lang ? `
+      <p>${esc(resumen)}</p>${lecturaDe(l) ? `
+      <h2 id="leer-en-linea">${esc(x.leerLinea)}</h2>
+      <ul class="parecidos">${lecturaDe(l).map(c => `<li><a href="leer/${c.slug}/">${esc(c.titulo)}</a></li>`).join("")}</ul>` : ""}${(l.audios || []).length && l.idioma === lang ? `
       <h2>${esc(x.audios)}</h2>
       <ol class="audios">${l.audios.map(a => `<li><a href="${esc(a.url)}" rel="noopener">${esc(a.titulo)}</a></li>`).join("")}</ol>` : ""}
       ${l.editorial ? `<h2>${esc(x.edFenix)}</h2>\n      <p>${esc(l.editorial[lang] || l.editorial.es)}</p>` : ""}${l.encuadernador && !l.editorial ? `\n      <h2>${esc(x.preparado)}</h2>\n      <p>${esc(l.encuadernador)}</p>` : ""}
@@ -735,6 +757,82 @@ ${SCRIPT_TEMA}
 // Si se llegó desde la ficha del sitio, Volver regresa ahí (con la biblioteca detrás) en vez de abrir la página suelta.
 document.getElementById("volver").onclick=function(e){try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){e.preventDefault();history.back()}}catch(err){}};
 </script>
+${AVISO_EPUB}
+${MEDICION}
+</body>
+</html>
+`;
+}
+
+// Leer en línea: un capítulo por página, con el mismo molde liviano de «Hojear» (sin imágenes ni JavaScript
+// propio) pero indexable, con sus notas al final y enlaces al anterior, al siguiente y al índice de la ficha.
+function paginaCapitulo(l, caps, i){
+  const lang = l.idioma, x = TX[lang], c = caps[i];
+  const B = (l._base || "../../") + "../../";
+  const inicio = B + (lang === "en" ? "?l=en" : "");
+  const url = urlLibro(l) + "leer/" + c.slug + "/";
+  const titulo = `${c.titulo} - ${l.titulo}, ${autorCorto(l.autor)} | Proyecto Fénix`;
+  const descripcion = recortar(c.descripcion, 158);
+  const imagen = l.imagen ? abs(l.imagen.src) : SITIO + "img/compartir.jpg";
+  const ant = caps[i - 1], sig = caps[i + 1];
+  const descargas = Object.entries(l.archivos || {}).map(([f, u]) => `<a class="btn prim" href="${B}${esc(u)}" data-archivo ${attrArchivo(f, u)}>${esc(x.descargar)} ${f.toUpperCase()}</a>`);
+  const ld = { "@context": "https://schema.org", "@type": "Chapter", name: c.titulo, url, inLanguage: lang, position: i + 1,
+    author: { "@type": "Person", name: l.autor }, isAccessibleForFree: true, isPartOf: { "@type": "Book", "@id": urlLibro(l) + "#libro", name: l.titulo, url: urlLibro(l) } };
+  return `<!doctype html>
+<html lang="${lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(titulo)}</title>
+${FAVICON}
+${pwaEn(B)}
+<meta name="description" content="${esc(descripcion)}">
+<meta name="color-scheme" content="light dark">
+${FUENTES}
+<link rel="canonical" href="${url}">${ant ? `\n<link rel="prev" href="../${ant.slug}/">` : ""}${sig ? `\n<link rel="next" href="../${sig.slug}/">` : ""}
+<meta property="og:type" content="book">
+<meta property="og:site_name" content="Proyecto Fénix">
+<meta property="og:title" content="${esc(c.titulo + " - " + l.titulo)}">
+<meta property="og:description" content="${esc(descripcion)}">
+<meta property="og:url" content="${url}">
+<meta property="og:image" content="${esc(imagen)}">
+<!-- Generada por herramientas/gen_estaticos.js desde leer/ (herramientas/lectura_html.py). No editar a mano. -->
+<script type="application/ld+json">${JSON.stringify(ld)}</script>
+<style>${estilo(B)}
+  .lectura{max-width:680px; margin:0 auto}
+  .lectura .volver{display:inline-block; margin:0 0 18px; font:600 15px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none}
+  .lectura .meta{margin-bottom:28px}
+  .texto{font-size:19px; line-height:1.75; hyphens:auto; -webkit-hyphens:auto; overflow-wrap:break-word}
+  .texto p{margin:0 0 1em}
+  .texto h2,.texto h3{text-align:center; hyphens:manual; -webkit-hyphens:manual; line-height:1.35; margin:2em 0 1em; font-size:21px}
+  .texto blockquote{font-style:normal; border-left-color:var(--line)}
+  .texto .ref{text-decoration:none} .texto sup{line-height:0}
+  .texto .notas{margin-top:2.5em; padding-top:1em; border-top:1px solid var(--line); font-size:16px; line-height:1.55; color:var(--muted)}
+  .texto .notas p{margin:0 0 .6em}
+  .pasos{display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-top:36px}
+  .pasos a{font:600 15px/1.4 var(--letra); font-size-adjust:.46; text-decoration:none; max-width:48%}
+  .pasos .sig{margin-left:auto; text-align:right}
+  .fin{margin-top:40px; padding:20px; border:1px solid var(--line); border-radius:12px; background:var(--card)}
+  .fin p{margin:0; font:16px/1.5 var(--letra); font-size-adjust:.46}
+</style>
+</head>
+<body>
+<header><div class="wrap barra"><a class="marca" href="${inicio}"><img src="${B}img/favicon.svg" alt="" width="28" height="28">Proyecto Fénix</a><button class="pildora" id="btnTema" type="button" aria-label="${esc(x.tema)}" title="${esc(x.tema)}">◐</button></div></header>
+<main class="wrap"><article class="lectura">
+  <a class="volver" href="../../">← ${esc(l.titulo)}</a>
+  <h1>${esc(c.titulo)}</h1>
+  <p class="meta">${esc(l.titulo)} · ${esc(l.autor)}</p>
+  <div class="texto">
+${c.html}
+  </div>
+  <nav class="pasos" aria-label="${esc(x.indice)}">${ant ? `<a href="../${ant.slug}/">← ${esc(ant.titulo)}</a>` : `<a href="../../#leer-en-linea">← ${esc(x.indice)}</a>`}${sig ? `<a class="sig" href="../${sig.slug}/">${esc(sig.titulo)} →</a>` : ""}</nav>${sig ? "" : `
+  <div class="fin">
+    <p>${esc(x.finLibro)}</p>
+    <div class="botones">${descargas.join("")}</div>
+  </div>`}
+</article></main>
+${pieDePagina(lang, B)}
+${SCRIPT_TEMA}
 ${AVISO_EPUB}
 ${MEDICION}
 </body>
@@ -918,6 +1016,20 @@ for (const l of PAGINAS){
   const m = muestraDe(l), dir = (l._ruta || `libro/${l.id}/`) + "muestra/";
   if (m){ conMuestra.add(urlLibro(l) + "muestra/"); if (escribirSiCambia(dir + "index.html", paginaMuestra(l, m))) cambiadas.add(urlLibro(l) + "muestra/"); }
   else if (fs.existsSync(path.join(RAIZ, dir))) { fs.rmSync(path.join(RAIZ, dir), { recursive: true }); console.log("borrada " + dir); }
+}
+// Leer en línea: una página por capítulo; los capítulos que ya no están (o el libro que dejó de tenerla) se borran.
+const conLeer = [];
+for (const l of PAGINAS){
+  const caps = lecturaDe(l), dir = (l._ruta || `libro/${l.id}/`) + "leer/";
+  const vigentes = new Set((caps || []).map(c => c.slug));
+  if (fs.existsSync(path.join(RAIZ, dir)))
+    for (const s of fs.readdirSync(path.join(RAIZ, dir)))
+      if (!vigentes.has(s)) { fs.rmSync(path.join(RAIZ, dir, s), { recursive: true }); console.log("borrada " + dir + s); }
+  (caps || []).forEach((c, i) => {
+    const u = urlLibro(l) + "leer/" + c.slug + "/";
+    conLeer.push(u);
+    if (escribirSiCambia(dir + c.slug + "/index.html", paginaCapitulo(l, caps, i))) cambiadas.add(u);
+  });
 }
 // Secciones: una página por categoría e idioma (ver rutaCat); la de una categoría que quedó vacía se borra.
 function paginaCategoria(cat, lang){
@@ -1176,8 +1288,8 @@ const hoy = new Date().toISOString().slice(0, 10);
 const previo = fs.existsSync(path.join(RAIZ, "sitemap.xml")) ? leer("sitemap.xml") : "";
 const lastmodPrevio = {};
 for (const m of previo.matchAll(/<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)) lastmodPrevio[m[1]] = m[2];
-// Las muestras no van: llevan noindex (ver paginaMuestra). Las secciones sí.
-const urls = [SITIO, SITIO + "dona/", SITIO + "dona/en/", ...CATS.map(c => SITIO + rutaCat(c.cat, c.lang)), ...PAGINAS.map(urlLibro)];
+// Las muestras no van: llevan noindex (ver paginaMuestra). Las secciones y los capítulos de Leer en línea sí.
+const urls = [SITIO, SITIO + "dona/", SITIO + "dona/en/", ...CATS.map(c => SITIO + rutaCat(c.cat, c.lang)), ...PAGINAS.map(urlLibro), ...conLeer];
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(u => `  <url>

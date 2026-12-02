@@ -1587,6 +1587,7 @@ window.FENIX = {
 
     {
       id: "sada-trabajar-para-la-eternidad",
+      leerEnLinea: true,
       titulo: "Trabajar para la eternidad",
       autor: "Ricardo Sada Fernández",
       anio: "2026",
@@ -1638,6 +1639,7 @@ window.FENIX = {
 
     {
       id: "sada-hacer-sitio-a-jesus",
+      leerEnLinea: true,
       titulo: "Hacer sitio a Jesús",
       autor: "Ricardo Sada Fernández",
       anio: "2026",
