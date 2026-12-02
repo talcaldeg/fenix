@@ -2,6 +2,16 @@
  "formato": 1,
  "libros": [
   {
+   "id": "ribadeneyra-flos-sanctorum",
+   "idioma": "es",
+   "titulo": "Flos sanctorum",
+   "autor": "Pedro de Ribadeneyra",
+   "epub": "libros/ribadeneyra-flos-sanctorum.epub",
+   "bytes": 4721051,
+   "sha": "bdd6b43f0c657865ac328505791355aedf56190a67f7bcfae7f6ed3b3f93b279",
+   "portada": "img/portadas/ribadeneyra-flos-sanctorum.jpg"
+  },
+  {
    "id": "shelley-frankenstein",
    "idioma": "es",
    "titulo": "Frankenstein o el moderno Prometeo",
