@@ -1,0 +1,7 @@
+J. M. Barrie publicó la novela *Peter and Wendy* en 1911, en Londres (Hodder & Stoughton) y en Nueva York (Charles Scribner's Sons), siete años después del estreno de su obra de teatro *Peter Pan*. Esta es una traducción nueva de Proyecto Fénix, hecha directamente del inglés según el texto de Project Gutenberg (libro n.º 16), que reproduce la novela completa en sus diecisiete capítulos.
+
+Se tradujo cada oración del original, sin resumir ni añadir nada. Los nombres de los personajes se dejan en inglés (Wendy, Tinker Bell, Tootles, Slightly, Smee, Tiger Lily), salvo el del capitán Garfio, cuyo nombre es también su arma, y los de algunos lugares de la isla, como el País de Nunca Jamás y la Roca de los Abandonados. Los diálogos van entre comillas, las canciones de los piratas y de los niños se tradujeron en verso libre, y las medidas inglesas se pasaron a metros y kilómetros. Se conservan, como las escribió el autor, las ideas y expresiones de su época sobre los pieles rojas, aunque hoy suenen distintas; solo se suavizó la caricatura fonética del habla de Tiger Lily, que se marca con una sintaxis rota.
+
+La traducción se preparó con ayuda de inteligencia artificial y se revisó contra el original inglés. Si encuentras un error, puedes avisarlo desde el sitio de Proyecto Fénix.
+
+El texto de J. M. Barrie es de dominio público. La ilustración de la portada es de F. D. Bedford para la primera edición (1911). Traducción de Proyecto Fénix, 2026, con licencia CC BY-NC-SA 4.0: se puede copiar y difundir gratis, con crédito y sin fines de lucro.

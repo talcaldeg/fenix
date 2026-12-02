@@ -79,6 +79,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Visitas al Santísimo Sacramento y a María Santísima - San Alfonso María de Ligorio (trad. Sor María de Córdoba y Pacheco) (1745)](https://talcaldeg.github.io/fenix/libro/ligorio-visitas-al-santisimo-sacramento-y-a-maria-santisima/) - Treinta y una visitas, una para cada día del mes, para hacer ante Jesús en el Santísimo Sacramento y, enseguida, ante la Virgen María. Descarga gratuita en EPUB y PDF.
 - [Europe and the Faith - Hilaire Belloc (1920)](https://talcaldeg.github.io/fenix/libro/belloc-europe-and-the-faith/) - A historical essay in which Belloc traces Europe from the Roman Empire to the Reformation in support of a bold thesis: European civilisation was born of the union of Rome and the Catholic Church and lives only through it. Descarga gratuita en EPUB y PDF.
 - [Apologia pro Vita Sua: Being a History of His Religious Opinions - San John Henry Newman (1864)](https://talcaldeg.github.io/fenix/libro/newman-apologia-pro-vita-sua/) - The history of Newman's religious opinions, written in 1864 to answer a man who accused him of not loving the truth. Descarga gratuita en EPUB y PDF.
+- [Exclamaciones del alma a Dios - Santa Teresa de Jesús (1569)](https://talcaldeg.github.io/fenix/libro/teresa-exclamaciones-del-alma-a-dios/) - Diecisiete meditaciones breves en las que santa Teresa de Jesús habla directamente con Dios, escritas hacia 1569 en forma de exclamaciones. Descarga gratuita en EPUB y PDF.
 
 ## Novelas
 
@@ -192,6 +193,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [El niño de la bola - Pedro Antonio de Alarcón (1880)](https://talcaldeg.github.io/fenix/libro/alarcon-el-nino-de-la-bola/) - En una ciudad de la sierra andaluza, Manuel Venegas, a quien llaman el Niño de la Bola por su devoción a la imagen del Niño Jesús con el mundo en la mano, queda huérfano y arruinado por el usurero don Elías, a quien el pueblo llama Caifás. Descarga gratuita en EPUB y PDF.
 - [La vida de Lazarillo de Tormes y de sus fortunas y adversidades - Anónimo (1554)](https://talcaldeg.github.io/fenix/libro/lazarillo-de-tormes/) - Lázaro, hijo de un molinero de Tejares, junto al río Tormes, cuenta su vida a «vuestra merced». Descarga gratuita en EPUB y PDF.
 - [Sotileza - José María de Pereda (1885)](https://talcaldeg.github.io/fenix/libro/pereda-sotileza/) - En el Santander marinero de mediados del siglo XIX, la huérfana Silda es recogida por el pescador tío Mechelín y su mujer, tía Sidora, y crece hasta convertirse en Sotileza, la muchacha más admirada del barrio de pescadores. Descarga gratuita en EPUB y PDF.
+- [Peter Pan - J. M. Barrie (1911)](https://talcaldeg.github.io/fenix/libro/barrie-peter-pan/) - Una noche, Peter Pan, el niño que no quiere crecer, entra por la ventana del cuarto de los Darling en busca de su sombra perdida. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 

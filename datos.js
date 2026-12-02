@@ -30,7 +30,7 @@
 //   libre (p. ej. una fotografía CC BY-SA de Commons): aviso dice la licencia.
 
 window.FENIX = {
-  actualizado: "1-dic-2026", // poner la fecha al cambiar el catálogo
+  actualizado: "2-dic-2026", // poner la fecha al cambiar el catálogo
   contacto: {
     // Destino de los formularios (FormSubmit). Cambiarlo aquí si se usa otra casilla.
     formularios: "https://formsubmit.co/ajax/talcaldeg@gmail.com",
@@ -6208,6 +6208,53 @@ window.FENIX = {
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/sotileza"},
       encuadernador: "Juan Ignacio Alcalde G.",
       parecidos: ["pereda-pedro-sanchez", "fernan-caballero-la-gaviota", "coloma-pequeneces"]
+    },
+    {
+      id: "barrie-peter-pan",
+      titulo: "Peter Pan",
+      autor: "J. M. Barrie",
+      anio: "1911",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Una noche, Peter Pan, el niño que no quiere crecer, entra por la ventana del cuarto de los Darling en busca de su sombra perdida. Wendy se la cose y él la convence de ir volando con sus hermanos John y Michael al País de Nunca Jamás, para ser la madre de los Niños Perdidos. En la isla viven el hada Tinker Bell, las sirenas, los pieles rojas de Tiger Lily y los piratas del capitán Garfio, que odia a Peter desde que le cortó la mano y se la echó a un cocodrilo. Entre aventuras y juegos de casa, Wendy empieza a temer que sus padres los estén olvidando.", "en": "One night Peter Pan, the boy who will not grow up, comes in through the Darlings' nursery window looking for his lost shadow. Wendy sews it back on, and he persuades her to fly with her brothers John and Michael to the Neverland, to be mother to the Lost Boys. The island is home to the fairy Tinker Bell, the mermaids, Tiger Lily's redskins and the pirates of Captain Hook, who has hated Peter since the boy cut off his hand and threw it to a crocodile. Between adventures and games of house, Wendy begins to fear that her parents are forgetting them."},
+      porque: {"es": "Es un libro para leer en voz alta en familia, con humor para los niños y una tristeza escondida que entienden los grandes. Barrie celebra la imaginación de la infancia sin idealizarla, y muestra que el amor de una madre y la vuelta a casa valen más que la aventura sin fin. Ayuda a conversar sobre crecer, la lealtad y lo que se pierde y se gana con los años.", "en": "It is a book to read aloud as a family, with humour for children and a hidden sadness that grown-ups understand. Barrie celebrates the imagination of childhood without idealising it, and shows that a mother's love and the return home are worth more than endless adventure. It opens conversations about growing up, loyalty and what is lost and gained with the years."},
+      imagen: {"src": "img/portadas/barrie-peter-pan.jpg", "credito": {"es": "F. D. Bedford, «Peter entró volando», frontispicio de «Peter and Wendy», 1911", "en": "F. D. Bedford, «Peter flew in», frontispiece of «Peter and Wendy», 1911"}, "url": "https://commons.wikimedia.org/wiki/File:Peter_and_Wendy_(1911),_frontispiece.jpg"},
+      citas: [
+        "Todos los niños, menos uno, crecen.",
+        "La segunda a la derecha, y después todo recto hasta la mañana",
+        "cada vez que un niño dice: “No creo en las hadas”, hay un hada en alguna parte que cae muerta",
+        "Nadie se repone nunca de la primera injusticia; nadie, salvo Peter.",
+        "Morir será una aventura tremendamente grande"
+      ],
+      archivos: {"epub": "libros/barrie-peter-pan.epub", "pdf": "libros/barrie-peter-pan.pdf"},
+      fuente: {"texto": "Traducción de Proyecto Fénix desde Peter and Wendy (1911), Project Gutenberg, libro n.º 16 (dominio público)", "url": "https://www.gutenberg.org/ebooks/16"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/peter-pan-0"},
+      editorial: {"es": "Traducción nueva de Proyecto Fénix, hecha directamente del inglés de Peter and Wendy (1911), con sus diecisiete capítulos; preparada con ayuda de inteligencia artificial y revisada contra el original, con nota de la edición y la ilustración de F. D. Bedford para la primera edición. Edición al cuidado de Benjamín Ormazábal.", "en": "New Proyecto Fénix translation, made directly from the English of Peter and Wendy (1911), with its seventeen chapters; prepared with the help of artificial intelligence and checked against the original, with an edition note and F. D. Bedford's illustration for the first edition. Edited by Benjamín Ormazábal."},
+      parecidos: ["burnett-el-jardin-secreto", "stevenson-isla-del-tesoro", "saint-exupery-el-principito"]
+    },
+    {
+      id: "teresa-exclamaciones-del-alma-a-dios",
+      titulo: "Exclamaciones del alma a Dios",
+      autor: "Santa Teresa de Jesús",
+      anio: "1569",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Diecisiete meditaciones breves en las que santa Teresa de Jesús habla directamente con Dios, escritas hacia 1569 en forma de exclamaciones. Entre el deseo de ver a Dios y el cansancio de esta vida, pasa de la ansiedad al agradecimiento y a la confianza. Pide perdón por sus faltas, alaba su misericordia y se ofrece a Él sin condiciones. Son textos íntimos, de gran fuerza, pensados para rezar más que para estudiar.", "en": "Seventeen short meditations in which Saint Teresa of Jesus speaks directly to God, written around 1569 as exclamations. Between the longing to see God and the weariness of this life, she moves from anxiety to gratitude and trust. She asks forgiveness for her faults, praises his mercy and offers herself to Him without conditions. They are intimate texts of great force, meant to be prayed rather than studied."},
+      porque: {"es": "Para quien busca una oración sincera y sin adornos, con las palabras de una de las grandes maestras de la vida espiritual. Cada capítulo cabe en pocos minutos y sirve como lectura de un rato de oración, para quien ya conoce el Libro de la Vida o el Castillo interior y para quien se acerca a ella por primera vez.", "en": "For anyone seeking a sincere, unadorned prayer in the words of one of the great teachers of the spiritual life. Each chapter takes only a few minutes and works as reading for a time of prayer, both for those who already know her Life or Interior Castle and for those meeting her for the first time."},
+      imagen: {"src": "img/portadas/teresa-exclamaciones-del-alma-a-dios.jpg", "credito": {"es": "Seguidor de José de Ribera, «Santa Teresa de Jesús», siglo XVII (Museo del Prado)", "en": "Follower of José de Ribera, «Saint Teresa of Jesus», 17th century (Museo del Prado)"}, "url": "https://commons.wikimedia.org/wiki/File:Santa_Teresa_de_%C3%81vila._(Museo_del_Prado).jpg"},
+      citas: [
+        "Oh vida, vida, ¿cómo puedes sustentarte estando ausente de tu Vida?",
+        "Quered Vos de mí lo que quisiereis querer, que eso quiero, pues está todo mi bien en contentaros.",
+        "Muera ya este yo, y viva en mí otro que es más que yo y para mí mejor que yo, para que yo le pueda servir.",
+        "Más quiero vivir y morir en pretender y esperar la vida eterna, que poseer todas las criaturas y todos sus bienes, que se han de acabar."
+      ],
+      archivos: {"epub": "libros/teresa-exclamaciones-del-alma-a-dios.epub", "pdf": "libros/teresa-exclamaciones-del-alma-a-dios.pdf"},
+      fuente: {"texto": "Wikisource en español, «Exclamaciones o meditaciones del alma a su Dios», según la edición de Vicente de la Fuente, Escritos de Santa Teresa, Biblioteca de Autores Españoles, Madrid, Rivadeneyra, 1877 (dominio público)", "url": "https://es.wikisource.org/wiki/Exclamaciones_o_meditaciones_del_alma_a_su_Dios"},
+      delibris: null,
+      editorial: {"es": "Edición digital de Proyecto Fénix sobre el texto de Vicente de la Fuente (Biblioteca de Autores Españoles, Rivadeneyra, 1877), con la ortografía actual. Edición al cuidado de Juan Ignacio Alcalde G.", "en": "Proyecto Fénix digital edition based on the text of Vicente de la Fuente (Biblioteca de Autores Españoles, Rivadeneyra, 1877), with current spelling. Edited by Juan Ignacio Alcalde G."},
+      parecidos: ["teresa-de-jesus-libro-de-la-vida", "teresa-castillo-interior", "imitacion-de-cristo"]
     }
   ],
 
@@ -6270,7 +6317,6 @@ window.FENIX = {
     { titulo: {"es": "El regreso de Sherlock Holmes"}, autor: "Arthur Conan Doyle", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-regreso-de-sherlock-holmes"} },
     { titulo: {"es": "El valle del terror"}, autor: "Arthur Conan Doyle", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-valle-del-terror"} },
     { titulo: {"es": "El último saludo de Sherlock Holmes"}, autor: "Arthur Conan Doyle", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-ultimo-saludo-de-sherlock-holmes"} },
-    { titulo: {"es": "Peter Pan"}, autor: "J. M. Barrie", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/peter-pan-0"} },
     { titulo: {"es": "Tarzán de los monos"}, autor: "Edgar Rice Burroughs", delibris: {"valor": 5, "genero": "Literatura", "url": "https://www.delibris.org/es/tarzan-de-los-monos"} },
     { titulo: {"es": "El libro de la selva"}, autor: "Rudyard Kipling", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-libro-de-la-selva"} },
     { titulo: {"es": "Sobre el problema de la empatía"}, autor: "Santa Teresa Benedicta de la Cruz (Edith Stein)", delibris: null, estimada: {"valor": 6, "genero": "Pensamiento"} },
@@ -6334,6 +6380,7 @@ window.FENIX = {
 
   // Fichas que herramientas/revisar_duplicados.js confunde pero son obras distintas, con el porqué.
   distintos: [
+    { ids: ["historia-de-un-alma", "teresa-exclamaciones-del-alma-a-dios"], porque: "dos santas distintas: la autobiografía de santa Teresa de Lisieux y las Exclamaciones de santa Teresa de Jesús" },
     { ids: ["quiroga-cuentos-de-la-selva", "quiroga-cuentos-de-amor-de-locura-y-de-muerte"], porque: "dos libros de cuentos distintos: los de la selva para niños (1918) y los de amor, de locura y de muerte (1917)" },
     { ids: ["apologia-de-socrates", "jenofonte-apologia-de-socrates"], porque: "dos obras: la Apología de Platón y la de Jenofonte" },
     { ids: ["escriva-cartas-1", "escriva-cartas-2"], porque: "volúmenes distintos: cartas 1 a 4 y cartas 5 a 8" },

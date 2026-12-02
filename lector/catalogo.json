@@ -572,6 +572,26 @@
    "portada": "img/portadas/benson-misterio-de-la-natividad.jpg"
   },
   {
+   "id": "barrie-peter-pan",
+   "idioma": "es",
+   "titulo": "Peter Pan",
+   "autor": "J. M. Barrie",
+   "epub": "libros/barrie-peter-pan.epub",
+   "bytes": 639724,
+   "sha": "9d561c4b634e67e08e78d71cdd1258827992f3c553415c75fc9fa225a42fc3a9",
+   "portada": "img/portadas/barrie-peter-pan.jpg"
+  },
+  {
+   "id": "teresa-exclamaciones-del-alma-a-dios",
+   "idioma": "es",
+   "titulo": "Exclamaciones del alma a Dios",
+   "autor": "Santa Teresa de Jesús",
+   "epub": "libros/teresa-exclamaciones-del-alma-a-dios.epub",
+   "bytes": 406203,
+   "sha": "dbc3a35423577748209c922512a760e02374cde4531881e0ec80d42d27f1e811",
+   "portada": "img/portadas/teresa-exclamaciones-del-alma-a-dios.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
