@@ -60,9 +60,9 @@ Señor, quiero que encuentres hogar en mi corazón. Como Tú quieras y cuando T�
 
 [^lucas]: Cf. Lc 2, 1-5 e Is 9, 5.
 [^pesebre]: Lc 2, 7; cf. 2, 6.
-[^virgen]: Cf. [*Catecismo de la Iglesia Católica*, n. 499](https://www.vatican.va/archive/catechism_sp/p1s2a3p2_sp.html).
+[^virgen]: Cf. *Catecismo de la Iglesia Católica*, n. 499.
 [^cristal]: Cf. *Catecismo Romano*, parte I, cap. IV, trad. de Agustín Zorita, Valencia, 1782, p. 30: «al modo que los rayos del Sol penetran el cuerpo sólido del vidrio, sin quebrarle ni hacerle daño alguno».
-[^posada]: Cf. san Josemaría Escrivá, [*Es Cristo que pasa*, n. 19](https://escriva.org/es/es-cristo-que-pasa/19/).
-[^nino]: Cf. san Josemaría Escrivá, [*Santo Rosario*, tercer misterio gozoso](https://escriva.org/es/santo-rosario/3/). N. del E.: no hemos hallado la fuente de la imagen de la Virgen que pone al Niño en nuestra alma.
+[^posada]: Cf. san Josemaría Escrivá, *Es Cristo que pasa*, n. 19.
+[^nino]: Cf. san Josemaría Escrivá, *Santo Rosario*, tercer misterio gozoso. N. del E.: no hemos hallado la fuente de la imagen de la Virgen que pone al Niño en nuestra alma.
 [^animales]: Cf. Is 1, 3 y Joseph Ratzinger, «El buey y el asno en el pesebre», en *El rostro de Dios*, Sígueme, Salamanca, 1983, pp. 19-25.
 [^cantico]: Cf. san Juan de la Cruz, *Cántico espiritual* B, estrofa 35.

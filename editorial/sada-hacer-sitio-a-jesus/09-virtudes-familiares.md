@@ -53,12 +53,12 @@ A veces pienso que perderé algo mío cada vez que ceda. Puede parecerme que ya 
 Pide por tu familia, con todas las cosas que han pasado en ella. También si te parece que algo quedó sin remedio, puedes ponerlo en las manos de Jesús, María y José. El Señor te ha dado su amor para que aprendas a amar con él. Si cuidas lo que ocurre en tu corazón y lo haces visible en el trato, habrá un poco más del calor de Nazaret donde tú vives.
 
 [^colectafamilia]: Cf. *Misal Romano*, fiesta de la Sagrada Familia de Jesús, María y José, oración colecta.
-[^matrimonio]: Cf. [*Catecismo de la Iglesia Católica*, nn. 1641-1642 y 1655-1657](https://www.vatican.va/archive/catechism_sp/p2s2c3a7_sp.html).
-[^familia]: Cf. Javier Echevarría, [carta sobre la familia, 1 de enero de 2006](https://opusdei.org/es/article/carta-del-prelado-del-opus-dei-sobre-la-familia/), donde la llama «una de las tareas más urgentes de la nueva evangelización».
+[^matrimonio]: Cf. *Catecismo de la Iglesia Católica*, nn. 1641-1642 y 1655-1657.
+[^familia]: Cf. Javier Echevarría, carta sobre la familia, 1 de enero de 2006, donde la llama «una de las tareas más urgentes de la nueva evangelización».
 [^colosenses]: Cf. Col 3, 12.
 [^manso]: Cf. Mt 11, 29.
 [^colosensesperdon]: Cf. Col 3, 13.
 [^medida]: Cf. Mt 7, 1-2 y Lc 6, 36-38.
 [^colosensesamor]: Cf. Col 3, 14.
-[^agustincrisma]: Cf. Benedicto XVI, [homilía de la misa crismal, 5 de abril de 2012](https://www.vatican.va/content/benedict-xvi/es/homilies/2012/documents/hf_ben-xvi_hom_20120405_messa-crismale.html), donde cita a san Agustín al hablar a los sacerdotes.
-[^abrazo]: Alusión del predicador al abrazo del papa Francisco a Vinicio Riva tras una audiencia general de noviembre de 2013. [Vatican News](https://www.vaticannews.va/en/world/news/2024-01/disfigured-man-carressed-by-pope-passes-away.html).
+[^agustincrisma]: Cf. Benedicto XVI, homilía de la misa crismal, 5 de abril de 2012, donde cita a san Agustín al hablar a los sacerdotes.
+[^abrazo]: Alusión del predicador al abrazo del papa Francisco a Vinicio Riva tras una audiencia general de noviembre de 2013. Vatican News.

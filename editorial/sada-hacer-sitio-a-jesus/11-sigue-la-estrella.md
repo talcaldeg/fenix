@@ -55,12 +55,12 @@ Al comenzar el año pueden ofrecerse muchos caminos. Habrá quien persiga una ga
 En la casa donde está María, los Magos encuentran a Jesús. Al rezar la *Salve*, también nosotros le pedimos que nos lo muestre. Díselo de nuevo, con la confianza de quien quizá tendrá que volver a orientarse muchas veces. Madre mía, muéstrame a Jesús. Si durante el camino dejo de ver la estrella, ayúdame a seguir andando. Tú sabes quién es el que me espera.
 
 [^mateo]: Cf. Mt 2, 1-2.
-[^sinfonia]: Cf. Benedicto XVI, [homilía de la Epifanía del Señor, 6 de enero de 2009](https://www.vatican.va/content/benedict-xvi/es/homilies/2009/documents/hf_ben-xvi_hom_20090106_epifania.html). N. del E.: en el audio la imagen del solo se aplica también a la aparición del astro. En la homilía citada el solo es Jesús, y la estrella es su signo.
+[^sinfonia]: Cf. Benedicto XVI, homilía de la Epifanía del Señor, 6 de enero de 2009. N. del E.: en el audio la imagen del solo se aplica también a la aparición del astro. En la homilía citada el solo es Jesús, y la estrella es su signo.
 [^crisostomo]: Cf. san Juan Crisóstomo, *Homilías sobre san Mateo*, VI, 2, citado por Benedicto XVI en la misma homilía.
-[^dante]: Dante Alighieri, [*Divina Comedia*, *Paraíso*, XXXIII, 145](https://dante.princeton.edu/cgi-bin/dante/DispPoemByTitle.pl?LINE=145&SECT=xxxiii.&TITLE=Par.). N. del E.: «el Amor que mueve el Sol y las demás estrellas» (trad. de Manuel Aranda y Sanjuán).
+[^dante]: Dante Alighieri, *Divina Comedia*, *Paraíso*, XXXIII, 145. N. del E.: «el Amor que mueve el Sol y las demás estrellas» (trad. de Manuel Aranda y Sanjuán).
 [^primado]: Cf. Col 1, 15-18 y Ef 1, 10.
 [^plenitud]: Cf. Ef 1, 22-23.
-[^descenso]: Cf. Ef 4, 9-10 y [*Catecismo de la Iglesia Católica*, nn. 632-635](https://www.vatican.va/archive/catechism_sp/p122a5p1_sp.html).
+[^descenso]: Cf. Ef 4, 9-10 y *Catecismo de la Iglesia Católica*, nn. 632-635.
 [^gozo]: Cf. Mt 2, 3-10.
 [^dones]: Cf. Mt 2, 11.
 [^prefacionavidad]: Cf. *Misal Romano*, prefacio I de Navidad.

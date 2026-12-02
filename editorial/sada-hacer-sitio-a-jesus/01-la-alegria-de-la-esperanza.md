@@ -52,16 +52,16 @@ Para eso hace falta algún acto de abandono. Moisés dio dos golpes a la roca, y
 
 María creyó en la generosidad de Dios y se abandonó a Él. Su gloria me dice algo del futuro que espero, también para mi cuerpo. Ella, que está llena de Dios, puede ayudarme a vivir este Adviento en confianza. Pídele que te enseñe a aguardar al Señor con alegría y a comunicarla a los demás. El que viene puede dar a tu vida mucho más de lo que alcanzas a imaginar.
 
-[^adviento]: Benedicto XVI, [homilía de las primeras vísperas del I Domingo de Adviento, 2 de diciembre de 2006](https://www.vatican.va/content/benedict-xvi/es/homilies/2006/documents/hf_ben-xvi_hom_20061202_i-vespri-avvento.html).
+[^adviento]: Benedicto XVI, homilía de las primeras vísperas del I Domingo de Adviento, 2 de diciembre de 2006.
 [^pastor]: Cf. Is 40, 9-11.
 [^desierto]: Cf. Is 35, 1-7.
-[^cervantes]: Miguel de Cervantes, [*La gitanilla*](https://es.wikisource.org/wiki/P%C3%A1gina%3ACervantes_-_Novelas_ejemplares%2C_1883.djvu/62), en *Novelas ejemplares*. N. del E.: el predicador recuerda el pasaje como un diálogo entre don Quijote y Sancho.
-[^gran]: Cf. Benedicto XVI, [*Spe salvi*, n. 31](https://www.vatican.va/content/benedict-xvi/es/encyclicals/documents/hf_ben-xvi_enc_20071130_spe-salvi.html).
+[^cervantes]: Miguel de Cervantes, *La gitanilla*, en *Novelas ejemplares*. N. del E.: el predicador recuerda el pasaje como un diálogo entre don Quijote y Sancho.
+[^gran]: Cf. Benedicto XVI, *Spe salvi*, n. 31.
 [^spe]: Cf. Rm 8, 24 y Benedicto XVI, *Spe salvi*, nn. 1-2.
 [^efesios]: Cf. Ef 2, 12 y *Spe salvi*, n. 2.
 [^agustin]: Cf. san Agustín, *Confesiones*, I, 1, 1 y libros V y VII.
-[^montefalco]: Cf. [*Don Pedro Casciaro: los inicios de una realidad (II)*](https://opusdei.org/es-mx/article/don-pedro-casciaro-los-inicios-de-una-realidad-ii/). El episodio se recoge en la forma narrativa del predicador, que condensa las gestiones.
+[^montefalco]: Cf. *Don Pedro Casciaro: los inicios de una realidad (II)*. El episodio se recoge en la forma narrativa del predicador, que condensa las gestiones.
 [^apocalipsis]: Cf. Ap 14, 13.
 [^meta]: Cf. Flp 3, 13-14.
-[^becquer]: Gustavo Adolfo Bécquer, [*Rimas*, LXXIII](https://es.wikisource.org/wiki/Rima_LXXIII).
+[^becquer]: Gustavo Adolfo Bécquer, *Rimas*, LXXIII.
 [^abandono]: Cf. Nm 20, 7-13 y 2 S 24, 1-17.

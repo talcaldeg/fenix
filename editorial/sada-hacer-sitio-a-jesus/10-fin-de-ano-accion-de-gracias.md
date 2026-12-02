@@ -53,10 +53,10 @@ Santa Margarita María pedía al final de su vida que la ayudaran a pedir perdó
 [^corazon]: Cf. Pr 23, 26.
 [^leprosos]: Cf. Lc 17, 11-19.
 [^ladron]: Cf. Lc 23, 39-43.
-[^eucaristia]: Cf. [*Catecismo de la Iglesia Católica*, nn. 1328 y 1359-1361](https://www.vatican.va/archive/catechism_sp/p2s2c1a3_sp.html).
+[^eucaristia]: Cf. *Catecismo de la Iglesia Católica*, nn. 1328 y 1359-1361.
 [^prefacio]: Cf. *Misal Romano*, diálogo inicial del prefacio.
-[^ignacio]: Cf. san Ignacio de Loyola, [*Ejercicios espirituales*, n. 43](https://jesuitascam.org/wp-content/uploads/2011/12/IgnacioDeLoyolaEjerciciosEspirituales.pdf).
+[^ignacio]: Cf. san Ignacio de Loyola, *Ejercicios espirituales*, n. 43.
 [^gratitud]: N. del E.: no hemos hallado la fuente de este rasgo de san Josemaría.
 [^pablogracias]: Cf. 2 Co 9, 15 y 1 Ts 5, 18.
 [^margarita]: N. del E.: no hemos hallado la fuente de estas palabras de santa Margarita María Alacoque.
-[^mariamadre]: Cf. *Salve Regina* y [*Catecismo de la Iglesia Católica*, nn. 969-970](https://www.vatican.va/archive/catechism_sp/p123a9p6_sp.html).
+[^mariamadre]: Cf. *Salve Regina* y *Catecismo de la Iglesia Católica*, nn. 969-970.

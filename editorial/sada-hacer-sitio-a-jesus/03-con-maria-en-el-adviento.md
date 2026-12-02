@@ -55,6 +55,6 @@ María dio a luz al Niño y lo puso en el pesebre. Procura entrar en lo que san 
 [^lucas]: Lc 2, 19; cf. 2, 51.
 [^ambrosio]: Cf. san Ambrosio, *Exposición del Evangelio según san Lucas*, II, 26.
 [^magnificat]: Cf. Lc 1, 46-49 y Jn 1, 14.
-[^eucaristia]: Cf. san Juan Pablo II, [*Ecclesia de Eucharistia*, n. 55](https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_20030417_eccl-de-euch.html).
+[^eucaristia]: Cf. san Juan Pablo II, *Ecclesia de Eucharistia*, n. 55.
 [^greccio]: Cf. Tomás de Celano, *Vida primera de san Francisco*, nn. 84-87.
-[^oracion]: Paráfrasis de la oración a Nuestra Señora de los Brazos Vacíos que el predicador recoge al concluir. Véase la [adaptación publicada por el Laicado Dominicano](https://laicosop.dominicos.org/kit_upload/PDF/laicosop/boletin-betica/2013/boletin16.pdf).
+[^oracion]: Paráfrasis de la oración a Nuestra Señora de los Brazos Vacíos que el predicador recoge al concluir. Véase la adaptación publicada por el Laicado Dominicano.

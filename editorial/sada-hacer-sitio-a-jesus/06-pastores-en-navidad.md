@@ -55,9 +55,9 @@ Quizá me toca cumplir con puntualidad algo establecido para todos. Parece muy p
 Tú me enseñas, Jesús, desde tu pequeñez. Quiero estar despierto para escuchar el anuncio y tener la sencillez de ir enseguida a donde Tú estás. María se llamó esclava del Señor, y Dios hizo en ella cosas grandes.[^maria] Pídele que te lleve con José y con los pastores. Al llegar, detente. Deja que la humildad de Dios te enseñe cuánto te ama.
 
 [^anuncio]: Lc 2, 10; cf. 2, 8-20.
-[^homi]: Benedicto XVI, [homilía de Nochebuena, 24 de diciembre de 2009](https://www.vatican.va/content/benedict-xvi/es/homilies/2009/documents/hf_ben-xvi_hom_20091224_christmas.html). N. del E.: el predicador menciona 2007. El desarrollo sobre el sueño, la vigilia y la cercanía está en la homilía de 2009.
-[^surco]: San Josemaría Escrivá, [*Surco*, n. 282](https://escriva.org/es/surco/282/).
+[^homi]: Benedicto XVI, homilía de Nochebuena, 24 de diciembre de 2009. N. del E.: el predicador menciona 2007. El desarrollo sobre el sueño, la vigilia y la cercanía está en la homilía de 2009.
+[^surco]: San Josemaría Escrivá, *Surco*, n. 282.
 [^nicodemo]: Cf. Jn 3, 1-12 y 19, 39-40.
 [^samaritana]: Cf. Jn 4, 16-30.
-[^vida]: Cf. Ga 2, 20 y Benedicto XVI, [homilía de la Vigilia Pascual, 15 de abril de 2006](https://www.vatican.va/content/benedict-xvi/es/homilies/2006/documents/hf_ben-xvi_hom_20060415_veglia-pasquale.html).
+[^vida]: Cf. Ga 2, 20 y Benedicto XVI, homilía de la Vigilia Pascual, 15 de abril de 2006.
 [^maria]: Cf. Lc 1, 38.49.

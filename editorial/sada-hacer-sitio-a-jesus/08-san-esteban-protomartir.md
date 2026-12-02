@@ -52,7 +52,7 @@ Tenemos muy presente la Cruz cuando asistimos a la Misa. Allí puedo unir mi peq
 
 Quizá se note entonces en tu modo de estar con otros que estás dispuesto a servir. Ese será tu testimonio en los días ordinarios. Apréndelo de Esteban. Se parece a su Maestro en el momento decisivo porque había hecho de su vida un servicio. Pídele que nos enseñe a dar la nuestra con alegría, desde esas cosas pequeñas en las que el Señor nos deja seguirlo cada día.
 
-[^liturgia]: Cf. Benedicto XVI, [Ángelus del 26 de diciembre de 2005](https://www.vatican.va/content/benedict-xvi/es/angelus/2005/documents/hf_ben-xvi_ang_20051226_st-stephen.html). N. del E.: el audio se refiere a la liturgia bizantina. La fórmula de los dos nacimientos está documentada en la liturgia ambrosiana.
+[^liturgia]: Cf. Benedicto XVI, Ángelus del 26 de diciembre de 2005. N. del E.: el audio se refiere a la liturgia bizantina. La fórmula de los dos nacimientos está documentada en la liturgia ambrosiana.
 [^siete]: Cf. Hch 6, 1-6.
 [^esteban]: Cf. Hch 7, 54-60.
 [^cruz]: Cf. Lc 23, 34.46.
@@ -61,6 +61,6 @@ Quizá se note entonces en tu modo de estar con otros que estás dispuesto a ser
 [^libertos]: Cf. Hch 6, 9.
 [^servicio]: Cf. Mc 10, 45 y Jn 12, 26.
 [^cada]: Cf. Lc 9, 23.
-[^clavos]: Cf. Javier Echevarría, *Memoria del Beato Josemaría Escrivá*, [testimonio que recoge las palabras del 1 de septiembre de 1971](https://www.unav.edu/documents/3511980/3734562/Echevarri%CC%81a-Memoria.pdf?version=1.0).
+[^clavos]: Cf. Javier Echevarría, *Memoria del Beato Josemaría Escrivá*, testimonio que recoge las palabras del 1 de septiembre de 1971.
 [^clavos2]: Cf. Javier Echevarría, *Memoria del Beato Josemaría Escrivá*, testimonio citado.
-[^cardos]: Cf. Javier Echevarría, [«Llevar la cruz con garbo»](https://opusdei.org/es-es/article/5-llevar-la-cruz-con-garbo/), en *Memoria del Beato Josemaría Escrivá*.
+[^cardos]: Cf. Javier Echevarría, «Llevar la cruz con garbo», en *Memoria del Beato Josemaría Escrivá*.

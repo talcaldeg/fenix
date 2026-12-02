@@ -52,15 +52,15 @@ Las Misioneras de la Caridad han hecho visible, muchas veces en un gesto sencill
 
 Madre del Amor Hermoso, enséñanos a amar como tú amas. Al entrar en casa de Isabel llevabas a Jesús. Cuando acudamos nosotros a ver a quien está solo o enfermo, haz que llevemos algo de su alegría. Quizá esa persona no sepa por qué se siente mejor después de nuestra visita. Será suficiente que haya recibido un poco del amor con que Dios la mira.
 
-[^sales]: Cf. Benedicto XVI, [audiencia general sobre san Francisco de Sales, 2 de marzo de 2011](https://www.vatican.va/content/benedict-xvi/es/audiences/2011/documents/hf_ben-xvi_aud_20110302.html), y san Juan Pablo II, [carta al obispo de Annecy, 23 de noviembre de 2002](https://www.vatican.va/content/john-paul-ii/es/letters/2002/documents/hf_jp-ii_let_20021209_francesco-sales.html).
+[^sales]: Cf. Benedicto XVI, audiencia general sobre san Francisco de Sales, 2 de marzo de 2011, y san Juan Pablo II, carta al obispo de Annecy, 23 de noviembre de 2002.
 [^visita]: Cf. Lc 1, 39-45.
-[^saludo]: Cf. san Juan Pablo II, [homilía de la Misa para los enfermos, 11 de febrero de 1981, nn. 2-3](https://www.vatican.va/content/john-paul-ii/es/homilies/1981/documents/hf_jp-ii_hom_19810211_malati.html).
+[^saludo]: Cf. san Juan Pablo II, homilía de la Misa para los enfermos, 11 de febrero de 1981, nn. 2-3.
 [^aire]: Cf. san Juan Pablo II, homilía citada, n. 3.
 [^pieper]: Cf. Josef Pieper, *El amor*, en *Las virtudes fundamentales*, Rialp, Madrid.
 [^rilke]: N. del E.: no hemos hallado la fuente de este episodio, que circula en antologías de relatos.
 [^mandato]: Cf. Jn 13, 34 y 15, 12.
 [^sol]: Cf. Mt 5, 44-45.
-[^roperia]: Cf. [testimonio de sor María del Sagrado Corazón en el Proceso informativo, sesión 24, 10 de septiembre de 1910](https://archives.carmeldelisieux.fr/naissance-dune-sainte/les-proces-la-sainte-de-therese/le-proces-ordinaire/les-temoignages-du-proces-ordinaire/). Allí Teresa dice de aquella hermana que es «como un pobre reloj al que hay que dar cuerda cada cuarto de hora».
+[^roperia]: Cf. testimonio de sor María del Sagrado Corazón en el Proceso informativo, sesión 24, 10 de septiembre de 1910. Allí Teresa dice de aquella hermana que es «como un pobre reloj al que hay que dar cuerda cada cuarto de hora».
 [^martinez]: N. del E.: no hemos hallado la fuente de estas palabras de Mons. Luis María Martínez.
 [^alvaro]: N. del E.: no hemos hallado la fuente de estas palabras del beato Álvaro del Portillo.
 [^espiritu]: Cf. Rm 5, 5.

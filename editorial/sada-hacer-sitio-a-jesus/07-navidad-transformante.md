@@ -52,11 +52,11 @@ Podemos desear algo semejante. Que al conversar, al comer, al salir a la calle o
 
 Acude a María y a José para que te ayuden a llegar a Belén. Ellos conocen la grandeza del don que te espera allí. Pide que la gracia de la Navidad no pase de prisa por tu vida. Deja que el Señor se quede contigo y vuelva a empezar en ti todo lo que ha querido darte al hacerse hombre.
 
-[^encuentro]: Cf. san Josemaría Escrivá, [*Es Cristo que pasa*, n. 12](https://escriva.org/es/es-cristo-que-pasa/12/), y Javier Echevarría, [carta de diciembre de 2009](https://opusdei.org/es-es/article/carta-del-prelado-diciembre-2009/).
+[^encuentro]: Cf. san Josemaría Escrivá, *Es Cristo que pasa*, n. 12, y Javier Echevarría, carta de diciembre de 2009.
 [^colecta]: Cf. *Misal Romano*, Natividad del Señor, Misa del día, oración colecta.
 [^verbo]: Cf. Jn 1, 1-4.14.
-[^gracia]: N. del E.: la gracia santificante es una participación gratuita en la vida de Dios, infundida por el Espíritu Santo y recibida en el alma. Cf. [*Catecismo de la Iglesia Católica*, n. 460](https://www.vatican.va/archive/catechism_sp/p1s2a3p1_sp.html) y [nn. 1997-2000](https://www.vatican.va/archive/catechism_sp/p3s1c3a2_sp.html).
-[^piedra]: Cf. san Josemaría Escrivá, [*Camino*, n. 831](https://escriva.org/es/camino/831/).
+[^gracia]: N. del E.: la gracia santificante es una participación gratuita en la vida de Dios, infundida por el Espíritu Santo y recibida en el alma. Cf. *Catecismo de la Iglesia Católica*, n. 460 y nn. 1997-2000.
+[^piedra]: Cf. san Josemaría Escrivá, *Camino*, n. 831.
 [^ofrendas]: Cf. *Misal Romano*, Natividad del Señor, Misa de la noche, oración sobre las ofrendas.
 [^francisco]: Cf. Tomás de Celano, *Vida segunda de san Francisco*, n. 95.
-[^liturgica]: Cf. san Josemaría Escrivá, [*Camino*, n. 86](https://escriva.org/es/camino/86/).
+[^liturgica]: Cf. san Josemaría Escrivá, *Camino*, n. 86.

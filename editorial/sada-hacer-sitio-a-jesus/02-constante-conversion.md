@@ -54,7 +54,7 @@ Quizá lo que te pide el Señor es una rectificación pequeña que conoces desde
 
 [^isaias]: Cf. Is 40, 3-5.
 [^reino]: Cf. Mt 3, 1-3 y 4, 12-17. El comienzo de la predicación en Galilea se anuncia también en Mc 1, 14-15.
-[^ars]: Cf. Benedicto XVI, [*Carta para la convocación de un Año Sacerdotal*, 16 de junio de 2009](https://www.vatican.va/content/benedict-xvi/es/letters/2009/documents/hf_ben-xvi_let_20090616_anno-sacerdotale.html), que recoge su deseo de «llorar su pobre vida, en soledad».
-[^prodigo]: Cf. Lc 15, 11-32; san Josemaría Escrivá, [*Es Cristo que pasa*, n. 64](https://opusdei.org/es-es/article/el-hijo-prodigo/), y sus palabras de 1966 («No nos debe importar, siempre que sea necesario, hacer de hijo pródigo») y de 1975 («Un pecador que ama a Jesucristo»), recogidas en Javier Echevarría, [*Memoria del Beato Josemaría Escrivá*](https://www.unav.edu/documents/3511980/3734562/Echevarri%CC%81a-Memoria.pdf?version=1.0), Rialp, Madrid, 2000, pp. 20-21 y 308.
+[^ars]: Cf. Benedicto XVI, *Carta para la convocación de un Año Sacerdotal*, 16 de junio de 2009, que recoge su deseo de «llorar su pobre vida, en soledad».
+[^prodigo]: Cf. Lc 15, 11-32; san Josemaría Escrivá, *Es Cristo que pasa*, n. 64, y sus palabras de 1966 («No nos debe importar, siempre que sea necesario, hacer de hijo pródigo») y de 1975 («Un pecador que ama a Jesucristo»), recogidas en Javier Echevarría, *Memoria del Beato Josemaría Escrivá*, Rialp, Madrid, 2000, pp. 20-21 y 308.
 [^francisco]: Cf. Francisco, celebración penitencial en la basílica de San Pedro, 28 de marzo de 2014.
 [^bloy]: Cf. Léon Bloy, carta del 14 de febrero de 1890 a Jeanne Molbech, en *Lettres à sa fiancée*, donde cuenta que su madre había hecho a la Virgen «responsable de tout mon destin». N. del E.: no hemos hallado la fuente de la imagen de la puerta forzada.
