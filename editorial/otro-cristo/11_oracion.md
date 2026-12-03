@@ -16,4 +16,4 @@
 >
 > Santa Isabel de la Trinidad[^or-1]
 
-[^or-1]: Santa Isabel de la Trinidad, elevación «Oh Dios mío, Trinidad que adoro», escrita el 21 de noviembre de 1904. El texto sigue la traducción de Proyecto Fénix que trae Marie-Vincent Bernadot, O. P., *De la Eucaristía a la Trinidad*, cap. III, «Una condición principal de la vida de unión: el recogimiento». Es la única oración de este libro: los capítulos terminan sin ella para que el lector la rece aquí, al final, con la petición que recorre todo el libro: ser para Cristo «una humanidad de añadidura».
+[^or-1]: Santa Isabel de la Trinidad, elevación «Oh Dios mío, Trinidad que adoro», escrita el 21 de noviembre de 1904. El texto es el que trae Bernadot, *De la Eucaristía a la Trinidad*, cap. III, «Una condición principal de la vida de unión: el recogimiento». Es la única oración de este libro: los capítulos terminan sin ella para que el lector la rece aquí, al final, con la petición que recorre todo el libro: ser para Cristo «una humanidad de añadidura».

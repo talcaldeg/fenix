@@ -24,7 +24,7 @@ Habrá caídas: «Siete veces cae el justo, pero se levanta»[^c9-14]. Si la ca�
 
 Esa es la práctica entera, y quien la quiso vivir la resumió en una divisa: «el mote que de todo mi corazón pronuncio, en testimonio de fidelidad entre los azares de esta vida mortal: Viva Jesús, Viva Jesús. Sí, Señor Jesús, vivid y reinad en nuestros corazones por los siglos de los siglos»[^c9-17]. Mañana se empieza otra vez.
 
-[^c9-1]: Paul de Jaegher, S. J., *La vida de identificación con Cristo Jesús*, «La práctica. Propósitos». Las citas de esta obra siguen la traducción de Proyecto Fénix desde el original francés de 1927, publicada con permiso de los jesuitas de Flandes y de los Países Bajos.
+[^c9-1]: De Jaegher, *La vida de identificación con Cristo Jesús*, «La práctica. Propósitos».
 [^c9-2]: Sal 5, 4.
 [^c9-3]: De Jaegher, *La vida de identificación con Cristo Jesús*, «La práctica. Propósitos», 18.
 [^c9-4]: Sal 16, 8.

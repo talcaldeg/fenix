@@ -20,19 +20,19 @@ Si somos otro Cristo, lo somos como miembros de la Cabeza. Los santos lo vieron 
 
 [^c3-1]: Ef 1, 22-23.
 [^c3-2]: Col 1, 18.
-[^c3-3]: Marie-Vincent Bernadot, O. P., *De la Eucaristía a la Trinidad*, Prólogo, «Jesús nos comunica la vida divina». Las citas de esta obra siguen la traducción de Proyecto Fénix.
+[^c3-3]: Bernadot, *De la Eucaristía a la Trinidad*, prólogo, «Jesús nos comunica la vida divina».
 [^c3-4]: 1 Co 12, 12-13.
 [^c3-5]: 1 Co 12, 27.
 [^c3-6]: Rm 12, 4-5.
-[^c3-7]: Columba Marmion, O. S. B., *Jesucristo, vida del alma*, primera parte, cap. V. Las citas de esta obra siguen la traducción de Proyecto Fénix desde el original francés de 1914.
+[^c3-7]: Marmion, *Jesucristo, vida del alma*, primera parte, cap. V.
 [^c3-8]: Ef 5, 30.
 [^c3-9]: Jn 15, 4-5.
-[^c3-10]: Bernadot, *De la Eucaristía a la Trinidad*, Prólogo, «Jesús nos comunica la vida divina».
-[^c3-11]: Bernadot, *De la Eucaristía a la Trinidad*, Prólogo, «Jesús nos comunica la vida divina».
+[^c3-10]: Bernadot, *De la Eucaristía a la Trinidad*, prólogo, «Jesús nos comunica la vida divina».
+[^c3-11]: Bernadot, *De la Eucaristía a la Trinidad*, prólogo, «Jesús nos comunica la vida divina».
 [^c3-12]: Marmion, *Jesucristo, vida del alma*, primera parte, cap. V.
 [^c3-13]: Marmion, *Jesucristo, vida del alma*, primera parte, cap. V.
-[^c3-14]: Bernadot, *De la Eucaristía a la Trinidad*, Prólogo, «Permanecer en Jesús».
-[^c3-15]: Bernadot, *De la Eucaristía a la Trinidad*, Prólogo, «¿Cómo unirnos a Jesús y permanecer en Él?».
+[^c3-14]: Bernadot, *De la Eucaristía a la Trinidad*, prólogo, «Permanecer en Jesús».
+[^c3-15]: Bernadot, *De la Eucaristía a la Trinidad*, prólogo, «¿Cómo unirnos a Jesús y permanecer en Él?».
 [^c3-16]: Rm 6, 3.
 [^c3-17]: Rm 6, 5.
 [^c3-18]: Marmion, *Jesucristo, vida del alma*, primera parte, cap. V.

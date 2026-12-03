@@ -18,14 +18,14 @@ Y nada de esto nos borra. «Se entiende que conservamos siempre nuestra personal
 
 [^c2-1]: Jn 14, 23.
 [^c2-2]: 1 Co 3, 16.
-[^c2-3]: Paul de Jaegher, S. J., *La vida de identificación con Cristo Jesús*, cap. I. Las citas de esta obra siguen la traducción de Proyecto Fénix desde el original francés de 1927, publicada con permiso de los jesuitas de Flandes y de los Países Bajos.
+[^c2-3]: De Jaegher, *La vida de identificación con Cristo Jesús*, cap. I.
 [^c2-4]: De Jaegher, *La vida de identificación con Cristo Jesús*, cap. I.
 [^c2-5]: De Jaegher, *La vida de identificación con Cristo Jesús*, cap. I.
 [^c2-6]: San Agustín, *Confesiones*, libro III, 6.
 [^c2-7]: San Agustín, *Confesiones*, libro X, 27.
-[^c2-8]: Marie-Vincent Bernadot, O. P., *De la Eucaristía a la Trinidad*, prólogo, «El misterio de Cristo». Las citas de esta obra siguen la traducción de Proyecto Fénix.
+[^c2-8]: Bernadot, *De la Eucaristía a la Trinidad*, prólogo, «El misterio de Cristo».
 [^c2-9]: 2 P 1, 4.
-[^c2-10]: Columba Marmion, O. S. B., *Jesucristo, vida del alma*, primera parte, cap. I. Las citas de esta obra siguen la traducción de Proyecto Fénix desde el original francés de 1914.
+[^c2-10]: Marmion, *Jesucristo, vida del alma*, primera parte, cap. I.
 [^c2-11]: Marmion, *Jesucristo, vida del alma*, primera parte, cap. I.
 [^c2-12]: Marmion, *Jesucristo, vida del alma*, primera parte, cap. I.
 [^c2-13]: Marmion, *Jesucristo, vida del alma*, primera parte, cap. I.

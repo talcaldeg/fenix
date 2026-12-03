@@ -27,10 +27,10 @@ Lo que alegra a un hijo es lo que alegra al Hijo: «embriagarse de felicidad al 
 [^c8-1]: Ga 4, 4-5.
 [^c8-2]: Ga 4, 6-7.
 [^c8-3]: Jn 1, 12.
-[^c8-4]: Columba Marmion, O. S. B., *Jesucristo, vida del alma*, primera parte, cap. II. Las citas de esta obra siguen la traducción de Proyecto Fénix desde el original francés de 1914.
+[^c8-4]: Marmion, *Jesucristo, vida del alma*, primera parte, cap. II.
 [^c8-5]: Marmion, *Jesucristo, vida del alma*, primera parte, cap. II.
 [^c8-6]: Rm 8, 14-16.
-[^c8-7]: Marie-Vincent Bernadot, O. P., *De la Eucaristía a la Trinidad*, cap. IV, «Hijos adoptivos por Cristo Jesús». Las citas de esta obra siguen la traducción de Proyecto Fénix.
+[^c8-7]: Bernadot, *De la Eucaristía a la Trinidad*, cap. IV, «Hijos adoptivos por Cristo Jesús».
 [^c8-8]: Rm 8, 17.
 [^c8-9]: Bernadot, *De la Eucaristía a la Trinidad*, cap. IV, «Hijos adoptivos por Cristo Jesús».
 [^c8-10]: Mt 3, 17.
@@ -40,4 +40,4 @@ Lo que alegra a un hijo es lo que alegra al Hijo: «embriagarse de felicidad al 
 [^c8-14]: Marmion, *Jesucristo, vida del alma*, primera parte, cap. II.
 [^c8-15]: Marmion, *Jesucristo, vida del alma*, primera parte, cap. II.
 [^c8-16]: Marmion, *Jesucristo, vida del alma*, primera parte, cap. II.
-[^c8-17]: Paul de Jaegher, S. J., *La vida de identificación con Cristo Jesús*, cap. IV. Las citas de esta obra siguen la traducción de Proyecto Fénix desde el original francés de 1927, publicada con permiso de los jesuitas de Flandes y de los Países Bajos.
+[^c8-17]: De Jaegher, *La vida de identificación con Cristo Jesús*, cap. IV.

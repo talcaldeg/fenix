@@ -23,7 +23,7 @@ Por eso Jesús quiere que su propia alegría pase a nosotros: «Les he dicho est
 Pero esa alegría no se queda fuera de nosotros. «Sí, la verdadera alegría, esencial, la que nada puede arrebatarnos, brota de la presencia en nosotros de la adorable Trinidad»[^15]. El Dios que es vive en el alma.
 
 [^1]: Ex 3, 14.
-[^2]: Marie-Vincent Bernadot, O. P., *De la Eucaristía a la Trinidad*, cap. III, «La fuente de la alegría». Las citas de esta obra siguen la traducción de Proyecto Fénix.
+[^2]: Bernadot, *De la Eucaristía a la Trinidad*, cap. III, «La fuente de la alegría».
 [^3]: 1 Jn 4, 8 y 16.
 [^4]: Bernadot, *De la Eucaristía a la Trinidad*, cap. III, «La fuente de la alegría».
 [^marmion-1]: Columba Marmion, O. S. B., *Jesucristo, vida del alma*, primera parte, cap. I. Las citas de esta obra siguen la traducción de Proyecto Fénix desde el original francés de 1914.
@@ -31,7 +31,7 @@ Pero esa alegría no se queda fuera de nosotros. «Sí, la verdadera alegría, e
 [^6]: Rm 11, 33 y 36.
 [^7]: Ap 4, 8.
 [^8]: Bernadot, *De la Eucaristía a la Trinidad*, cap. III, «La fuente de la alegría».
-[^9]: Paul de Jaegher, S. J., *La vida de identificación con Cristo Jesús*, cap. IV. Las citas de esta obra siguen la traducción de Proyecto Fénix desde el original francés de 1927, publicada con permiso de los jesuitas de Flandes y de los Países Bajos.
+[^9]: De Jaegher, *La vida de identificación con Cristo Jesús*, cap. IV.
 [^dj-perfecciones]: De Jaegher, *La vida de identificación con Cristo Jesús*, cap. IV.
 [^10]: De Jaegher, *La vida de identificación con Cristo Jesús*, cap. IV.
 [^marmion-2]: Marmion, *Jesucristo, vida del alma*, primera parte, cap. I.

@@ -1739,6 +1739,19 @@
         // Corte dentro de una palabra: la palabra entera pasa a la página siguiente. Con un guion a mano el
         // corte caía donde no hay sílaba («contrar-», él, 2-dic-2026).
         while (k > 0 && k < plano.texto.length && /[\p{L}­]/u.test(plano.texto[k - 1]) && /[\p{L}­]/u.test(plano.texto[k])) k--;
+        // Un título nunca queda último de su página, sobre las notas: pasa a la siguiente con el texto que
+        // encabeza (él, Otro Cristo, 3-dic-2026). Corte justo después de un título o dentro de él: sube a su comienzo.
+        for (let vez = 0; vez < 4 && k > 0 && k < plano.texto.length; vez++) {
+          let j = k - 1; while (j > 0 && /\s/.test(plano.texto[j])) j--;
+          const tit = i => { const nd = plano.nodos[nodoEn(plano, i)[0]]; const h = nd && nd.n.parentElement && nd.n.parentElement.closest("h1,h2,h3,h4,h5,h6"); return h && cap.contains(h) ? h : null; };
+          const h = tit(k) || tit(j);
+          if (!h) break;
+          const nk = offsetEn(plano, h, 0);
+          if (nk < 0 || nk >= k) break;
+          const u = ubicar(plano, nk);
+          if (u.c !== c || u.y < alto * 0.15) break;
+          k = nk;
+        }
         if (k >= plano.texto.length) fin.before(caja);
         else {
           const [idx, o] = nodoEn(plano, k), nodo = plano.nodos[idx].n;

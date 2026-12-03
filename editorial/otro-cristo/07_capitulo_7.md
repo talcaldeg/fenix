@@ -20,11 +20,11 @@ La alegría convive con la pena: «Nuestra alma puede estar así desolada y gozo
 
 Todo lo de cada día, el trabajo, el combate, el dolor y la alegría, cabe en una sola palabra: «¡Mi vocación es el amor! sí, he hallado mi lugar en el seno de la Iglesia, y ese lugar, oh Dios mío, Tú me lo has dado: en el corazón de la Iglesia, mi Madre, ¡yo seré el amor!»[^c7-18]. Y para eso no hay que hacer cosas extraordinarias: «Dios no nos pide, para que seamos sus hijos, que cumplamos múltiples actos heroicos»[^c7-19].
 
-[^c7-1]: Columba Marmion, O. S. B., *Jesucristo, vida del alma*, segunda parte, cap. VI. Las citas de esta obra siguen la traducción de Proyecto Fénix desde el original francés de 1914.
+[^c7-1]: Marmion, *Jesucristo, vida del alma*, segunda parte, cap. VI.
 [^c7-2]: Marmion, *Jesucristo, vida del alma*, segunda parte, cap. VI.
 [^c7-3]: Col 3, 23.
 [^c7-4]: Col 3, 17.
-[^c7-5]: Marie-Vincent Bernadot, O. P., *De la Eucaristía a la Trinidad*, cap. III, «En el trabajo». Las citas de esta obra siguen la traducción de Proyecto Fénix.
+[^c7-5]: Bernadot, *De la Eucaristía a la Trinidad*, cap. III, «En el trabajo».
 [^c7-6]: Bernadot, *De la Eucaristía a la Trinidad*, cap. III, «En el trabajo».
 [^c7-7]: Marmion, *Jesucristo, vida del alma*, segunda parte, cap. VI.
 [^c7-8]: Bernadot, *De la Eucaristía a la Trinidad*, cap. III, «En la tentación».

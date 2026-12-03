@@ -21,12 +21,12 @@ Aquí abajo ya empieza: «Preludiemos esta alabanza de los cielos, donde resuena
 Todo viene del Padre, por Cristo, en el Espíritu Santo, y todo vuelve a Él.
 
 [^c10-1]: Ef 1, 4-6.
-[^c10-2]: Marie-Vincent Bernadot, O. P., *De la Eucaristía a la Trinidad*, cap. IV, «La gloria de la santísima Trinidad». Las citas de esta obra siguen la traducción de Proyecto Fénix.
+[^c10-2]: Bernadot, *De la Eucaristía a la Trinidad*, cap. IV, «La gloria de la santísima Trinidad».
 [^c10-3]: Bernadot, *De la Eucaristía a la Trinidad*, cap. IV, «La gloria de la santísima Trinidad».
 [^c10-4]: Ef 1, 12.
 [^c10-5]: Bernadot, *De la Eucaristía a la Trinidad*, cap. IV, «La gloria de la santísima Trinidad».
-[^c10-6]: Columba Marmion, O. S. B., *Jesucristo, vida del alma*, primera parte, cap. V. Las citas de esta obra siguen la traducción de Proyecto Fénix desde el original francés de 1914.
-[^c10-7]: Paul de Jaegher, S. J., *La vida de identificación con Cristo Jesús*, Conclusión. Las citas de esta obra siguen la traducción de Proyecto Fénix desde el original francés de 1927, publicada con permiso de los jesuitas de Flandes y de los Países Bajos.
+[^c10-6]: Marmion, *Jesucristo, vida del alma*, primera parte, cap. V.
+[^c10-7]: De Jaegher, *La vida de identificación con Cristo Jesús*, Conclusión.
 [^c10-8]: Bernadot, *De la Eucaristía a la Trinidad*, cap. IV, «La gloria de la santísima Trinidad».
 [^c10-9]: Marmion, *Jesucristo, vida del alma*, primera parte, cap. I.
 [^c10-10]: Marmion, *Jesucristo, vida del alma*, segunda parte, cap. IX.

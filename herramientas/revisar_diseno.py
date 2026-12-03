@@ -737,6 +737,9 @@ PORTADA_Y_NOTAS = """async () => {
     if (rs && Math.floor((rs.left - tx.getBoundingClientRect().left + 2) / paso) === col(c) && rs.top > c.getBoundingClientRect().top) fallas.push(`hay texto bajo la caja de notas (columna ${col(c)})`);
     if (c.previousElementSibling && c.previousElementSibling.classList.contains('lx-corta') && s && s.classList.contains('lx-sigue') && /[\\p{L}-]$/u.test(c.previousElementSibling.textContent) && /^\\p{L}/u.test(s.textContent))
       fallas.push(`palabra partida al pie (columna ${col(c)})`);
+    // Un título nunca queda último de su página, sobre las notas (él, Otro Cristo, 3-dic-2026).
+    const pe = c.previousElementSibling;
+    if (pe && /^H[1-6]$/.test(pe.tagName) && col(pe) === col(c)) fallas.push(`un título queda solo al final de la página, sobre las notas (columna ${col(c)})`);
     // Toda nota va en la página de su llamada; si no cabe, cortada con «...» (él, 2-dic-2026).
     if (c.querySelector('.lx-pie-sigue')) fallas.push('una nota sigue en la página siguiente en vez de cortarse con «...»');
     for (const n of c.querySelectorAll('.lx-pie-cortada')) if (!/\\.\\.\\.$/.test(n.textContent)) fallas.push('una nota cortada no termina en «...»');

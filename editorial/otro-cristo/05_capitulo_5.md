@@ -14,7 +14,7 @@ También el dolor se le puede prestar. «Él quiere, en efecto, asociar a su sac
 
 En el camino del Calvario, Él aceptó la ayuda del Cireneo: «Simón, en esto, nos representa a todos; miembros del Cuerpo místico de Cristo, debemos ayudar a Jesús a llevar su cruz. Esa es una señal segura de que le pertenecemos, si, tras Él, nos negamos a nosotros mismos y llevamos nuestra cruz»[^c5-12]. Lo que cuesta no vale por sí solo: «De esa unión sacan nuestros sufrimientos y nuestros sacrificios todo su valor; en sí mismos no valen nada para el cielo, pero unidos a los de Cristo, se vuelven sumamente agradables a Dios y muy saludables para nuestras almas»[^c5-13]. Así nos quiere: «llevando siempre en nuestro cuerpo el morir de Jesús, para que también la vida de Jesús se manifieste en nuestro cuerpo»[^c5-14]. Y el fin no es la muerte: «Porque nosotros, aunque vivimos, nos vemos continuamente entregados a la muerte por causa de Jesús, para que también la vida de Jesús se manifieste en nuestra carne mortal»[^c5-15].
 
-[^c5-0]: Paul de Jaegher, S. J., *La vida de identificación con Cristo Jesús*, cap. II. Las citas de esta obra siguen la traducción de Proyecto Fénix desde el original francés de 1927, publicada con permiso de los jesuitas de Flandes y de los Países Bajos.
+[^c5-0]: De Jaegher, *La vida de identificación con Cristo Jesús*, cap. II.
 [^c5-1]: De Jaegher, *La vida de identificación con Cristo Jesús*, cap. II.
 [^c5-2]: De Jaegher, *La vida de identificación con Cristo Jesús*, cap. II.
 [^c5-3]: De Jaegher, *La vida de identificación con Cristo Jesús*, cap. II.
@@ -25,7 +25,7 @@ En el camino del Calvario, Él aceptó la ayuda del Cireneo: «Simón, en esto, 
 [^c5-8]: San Juan Eudes, *Tractatus de regno Iesu*, citado en el *Catecismo de la Iglesia Católica*, n. 521.
 [^c5-9]: *Catecismo de la Iglesia Católica*, n. 618.
 [^c5-10]: Col 1, 24.
-[^c5-11]: Columba Marmion, O. S. B., *Jesucristo, vida del alma*, segunda parte, cap. IV. Las citas de esta obra siguen la traducción de Proyecto Fénix desde el original francés de 1914.
+[^c5-11]: Marmion, *Jesucristo, vida del alma*, segunda parte, cap. IV.
 [^c5-12]: Marmion, *Jesucristo, vida del alma*, segunda parte, cap. IV.
 [^c5-13]: Marmion, *Jesucristo, vida del alma*, segunda parte, cap. IV.
 [^c5-14]: 2 Co 4, 10.

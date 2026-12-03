@@ -17,11 +17,11 @@ Nada de esto se logra de una vez, ni sin esfuerzo. Lo sabía quien más lo vivi�
 [^c4-1]: Flp 1, 21.
 [^c4-2]: Flp 2, 5.
 [^c4-3]: Rm 8, 29.
-[^c4-4]: Columba Marmion, O. S. B., *Jesucristo, vida del alma*, segunda parte, cap. V. Las citas de esta obra siguen la traducción de Proyecto Fénix desde el original francés de 1914.
+[^c4-4]: Marmion, *Jesucristo, vida del alma*, segunda parte, cap. V.
 [^c4-5]: Marmion, *Jesucristo, vida del alma*, segunda parte, cap. VIII.
-[^c4-6]: Marie-Vincent Bernadot, O. P., *De la Eucaristía a la Trinidad*, cap. IV, «La Comunión y nuestra vocación sobrenatural». Las citas de esta obra siguen la traducción de Proyecto Fénix.
+[^c4-6]: Bernadot, *De la Eucaristía a la Trinidad*, cap. IV, «La Comunión y nuestra vocación sobrenatural».
 [^c4-7]: 2 Co 3, 18.
-[^c4-8]: Paul de Jaegher, S. J., *La vida de identificación con Cristo Jesús*, cap. II. Las citas de esta obra siguen la traducción de Proyecto Fénix desde el original francés de 1927, publicada con permiso de los jesuitas de Flandes y de los Países Bajos.
+[^c4-8]: De Jaegher, *La vida de identificación con Cristo Jesús*, cap. II.
 [^c4-9]: De Jaegher, *La vida de identificación con Cristo Jesús*, cap. II.
 [^c4-10]: De Jaegher, *La vida de identificación con Cristo Jesús*, cap. II.
 [^c4-11]: Bernadot, *De la Eucaristía a la Trinidad*, cap. IV, «La Comunión y nuestra vocación sobrenatural».

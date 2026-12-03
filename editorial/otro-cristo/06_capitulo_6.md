@@ -18,11 +18,11 @@ Quien la recibe así no se sacia: «¡Oh Señor Dios mío! ¿cuándo estaré tod
 
 [^c6-1]: 1 Co 11, 23-24.
 [^c6-2]: 1 Co 11, 26.
-[^c6-3]: Columba Marmion, O. S. B., *Jesucristo, vida del alma*, segunda parte, cap. VII. Las citas de esta obra siguen la traducción de Proyecto Fénix desde el original francés de 1914.
+[^c6-3]: Marmion, *Jesucristo, vida del alma*, segunda parte, cap. VII.
 [^c6-4]: 1 Co 10, 16-17.
 [^c6-5]: Marmion, *Jesucristo, vida del alma*, segunda parte, cap. VII.
 [^c6-6]: Jn 6, 56-57.
-[^c6-7]: Marie-Vincent Bernadot, O. P., *De la Eucaristía a la Trinidad*, cap. I, «Jesús se nos da sobre todo por la Comunión». Las citas de esta obra siguen la traducción de Proyecto Fénix.
+[^c6-7]: Bernadot, *De la Eucaristía a la Trinidad*, cap. I, «Jesús se nos da sobre todo por la Comunión».
 [^c6-8]: Bernadot, *De la Eucaristía a la Trinidad*, cap. I, «La Comunión nos da a Jesús entero».
 [^c6-9]: Marmion, *Jesucristo, vida del alma*, segunda parte, cap. VIII.
 [^c6-10]: Bernadot, *De la Eucaristía a la Trinidad*, cap. I, «Jesús se nos da sobre todo por la Comunión».
