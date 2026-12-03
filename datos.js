@@ -447,7 +447,7 @@ window.FENIX = {
         es: "Para ti, si has oído que el cristiano es «otro Cristo» y quieres saber qué significa, sin exagerarlo ni dejarlo en una frase bonita. Casi todo lo dicen la Escritura y los santos, con un hilo breve que lleva de una cita a otra. Se lee en pocas sesiones, pero pide ir despacio, y la práctica del final ayuda a llevarlo a la oración y al trabajo de cada día.",
         en: "For you, if you have heard that a Christian is «another Christ» and want to know what it means, without exaggerating it or leaving it as a nice phrase. Almost all of it is said by Scripture and the saints, with a short thread that leads from one quotation to the next. It can be read in a few sittings, but it asks to be taken slowly, and the practice at the end helps carry it into prayer and daily work."
       },
-      imagen: { src: "img/portadas/otro-cristo.jpg", credito: { es: "Diego Velázquez, «Cristo en la cruz», 1631", en: "Diego Velázquez, «Christ on the Cross», 1631" }, url: "https://commons.wikimedia.org/wiki/File:Cristo_en_la_Cruz_(Vel%C3%A1zquez,_1631).jpg" },
+      imagen: { src: "img/portadas/otro-cristo.jpg", credito: { es: "Diego Velázquez, Cristo crucificado, hacia 1632, Museo Nacional del Prado, P001167", en: "Diego Velázquez, The Crucified Christ, c. 1632, Museo Nacional del Prado, P001167." }, url: "https://commons.wikimedia.org/wiki/File:Cristo_crucificado.jpg" },
       citas: [
         "Cristo vivió ya su vida entera, y con todo quiere seguir viviéndola en cada uno de los suyos.",
         "Dios es Dios, y eso ya es nuestra alegría.",
@@ -6722,7 +6722,7 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Al contemplar el Cristo crucificado de Velázquez, Unamuno convierte la pintura en un extenso poema sobre el cuerpo, la muerte y una esperanza que lucha con la duda. Cuatro partes y una oración final.", "en": "Contemplating Velázquez’s crucified Christ, Unamuno turns the painting into a long poem on the body, death, and hope. Four parts and a closing prayer."},
       porque: {"es": "El lienzo se vuelve palabra: un poema que vuelve una y otra vez a lo que ve y a lo que no alcanza a ver.", "en": "The painting becomes words: a poem that keeps returning to what it sees and what it cannot see."},
-      imagen: {"src": "img/portadas/unamuno-el-cristo-de-velazquez.jpg", "credito": {"es": "Diego Velázquez, Cristo crucificado, hacia 1632, Museo Nacional del Prado, P001167. Dominio público.", "en": "Diego Velázquez, The Crucified Christ, c. 1632, Museo Nacional del Prado, P001167. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Cristo_crucificado.jpg"},
+      imagen: {"src": "img/portadas/unamuno-el-cristo-de-velazquez.jpg", "credito": {"es": "Francisco de Zurbarán, Cristo crucificado, 1627, Art Institute of Chicago, 1954.15", "en": "Francisco de Zurbarán, The Crucifixion, 1627, Art Institute of Chicago, 1954.15."}, "url": "https://commons.wikimedia.org/wiki/File:Francisco_de_Zurbar%C3%A1n_-_Crucifixion_-_The_Art_Institute_of_Chicago.jpg"},
       citas: [
         "No me verá dentro de poco el mundo",
         "Tenemos sed de la blancura eterna",
