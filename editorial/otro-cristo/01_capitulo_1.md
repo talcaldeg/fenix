@@ -16,7 +16,7 @@ Por eso el alma puede mirar sus caídas sin hundirse. No les quita peso, pero la
 
 ### Hechos para esa alegría
 
-Si no nos necesita, ¿por qué nos hizo? Solo por amor: «Dios ha querido hacernos compartir esta vida inefable que le es propia»[^marmion-2]. No es un lujo de pocos. Dios nos hizo para Él, y lo que no sea Él no nos basta: «nos hiciste para Ti, y nuestro corazón está inquieto hasta que descanse en Ti»[^11].
+Si no nos necesita, ¿por qué nos hizo? Solo por amor: «Dios ha querido hacernos compartir esta vida inefable que le es propia»[^marmion-2]. Dios nos hizo para Él, y lo que no sea Él no nos basta: «nos hiciste para Ti, y nuestro corazón está inquieto hasta que descanse en Ti»[^11].
 
 Por eso Jesús quiere que su propia alegría pase a nosotros: «Les he dicho esto para que mi alegría esté en ustedes y su alegría sea completa»[^12]. Los apóstoles anunciaron lo que vieron con el mismo fin: «para que también ustedes estén en comunión con nosotros. Y nuestra comunión es con el Padre y con su Hijo Jesucristo. Les escribimos esto para que nuestra alegría sea completa»[^13]. Y lo que es un don se vuelve también mandato: «Alégrense siempre en el Señor; se lo repito, alégrense»[^14].
 
