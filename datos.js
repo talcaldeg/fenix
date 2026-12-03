@@ -6237,6 +6237,29 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Edición digital de Proyecto Fénix sobre el texto de Vicente de la Fuente (Biblioteca de Autores Españoles, Rivadeneyra, 1877), con la ortografía actual. Edición al cuidado de Juan Ignacio Alcalde G.", "en": "Proyecto Fénix digital edition based on the text of Vicente de la Fuente (Biblioteca de Autores Españoles, Rivadeneyra, 1877), with current spelling. Edited by Juan Ignacio Alcalde G."},
       parecidos: ["teresa-de-jesus-libro-de-la-vida", "teresa-castillo-interior", "imitacion-de-cristo"]
+    },
+    {
+      id: "fenelon-carta-a-la-academia",
+      titulo: "Carta a la Academia francesa",
+      autor: "François de Fénelon",
+      anio: "1716",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Respuesta de Fénelon, escrita en 1714, a la consulta de André Dacier, secretario perpetuo de la Academia francesa, sobre los trabajos que la corporación podía emprender. Recorre en diez secciones el diccionario, la gramática, la retórica, la poética, la tragedia, la comedia y la historia, y termina con la disputa entre los antiguos y los modernos. Pide una lengua más rica y una elocuencia sencilla, puesta al servicio de la verdad y de la virtud antes que del lucimiento del autor. Lee a Homero, Virgilio y Horacio con ojos de lector y critica sin rodeos los excesos de ingenio del teatro y la poesía de su siglo.", "en": "Fénelon's reply, written in 1714, to a request from André Dacier, perpetual secretary of the French Academy, about the work the body could undertake. In ten sections it goes through the dictionary, grammar, rhetoric, poetics, tragedy, comedy and history, and ends with the quarrel between the ancients and the moderns. It asks for a richer language and a simple eloquence, placed at the service of truth and virtue before the author's display of wit. He reads Homer, Virgil and Horace as a reader and criticizes without detour the excesses of wit in the theatre and poetry of his century."},
+      porque: {"es": "Para ti, si escribes, enseñas o predicas y quieres saber qué hace buena una página: Fénelon pide claridad, orden y naturalidad, y desconfía del ingenio que se exhibe. Sirve también para leer a los clásicos con otros ojos, los de un arzobispo de Cambrai que fue preceptor del nieto de Luis XIV. Es un libro breve que se lee por secciones, y no hace falta conocer la disputa de los antiguos y los modernos para seguirlo.", "en": "For you, if you write, teach or preach and want to know what makes a page good: Fénelon asks for clarity, order and naturalness, and distrusts wit on display. It also helps you read the classics with different eyes, those of an archbishop of Cambrai who was tutor to Louis XIV's grandson. It is a short book read section by section, and you do not need to know the quarrel of the ancients and the moderns to follow it."},
+      imagen: {"src": "img/portadas/fenelon-carta-a-la-academia.jpg", "credito": {"es": "Jean-Auguste-Dominique Ingres, «Virgilio leyendo la Eneida ante Augusto, Livia y Octavia», 1812-1819 (Museo de los Agustinos, Toulouse)", "en": "Jean-Auguste-Dominique Ingres, “Virgil Reading the Aeneid before Augustus, Livia and Octavia,” 1812-1819 (Musée des Augustins, Toulouse)"}, "url": "https://commons.wikimedia.org/wiki/File:Jean-Auguste-Dominique_INGRES_-_Tu_Marcellus_Eris_-_Mus%C3%A9e_des_Augustins_-_RO_124.jpg"},
+      citas: [
+        "Quiero un hombre que me haga olvidar que es autor y que se ponga, por decirlo así, a conversar conmigo de igual a igual.",
+        "El arte se desacredita a sí mismo: se traiciona al mostrarse.",
+        "Un gran hombre no declama como un actor: conversa en términos fuertes y precisos.",
+        "Nada es más despreciable que un hablador de oficio que hace de sus palabras lo que un charlatán hace de sus remedios."
+      ],
+      archivos: {"epub": "libros/fenelon-carta-a-la-academia.epub", "pdf": "libros/fenelon-carta-a-la-academia.pdf"},
+      fuente: {"texto": "Fénelon, Réflexions sur la grammaire, la rhétorique, la poétique et l’histoire (París, 1716); edición de Eugène Despois (Ch. Delagrave, 1880) y Œuvres complètes, tomo VI (dominio público)"},
+      delibris: {"valor": 6, "genero": "Pensamiento", "url": "https://www.delibris.org/es/lettre-lacademie-reflexions-sur-la-grammaire"},
+      editorial: {"es": "Traducción nueva de Proyecto Fénix, hecha directamente del francés con ayuda de inteligencia artificial y cotejada con la edición de Despois (1880), las Œuvres complètes (tomo VI) y la edición de 1716; con las fuentes de las citas antiguas en notas al pie. Edición al cuidado de Tomás Alcalde.", "en": "New Proyecto Fénix translation, made directly from the French with the help of artificial intelligence and checked against Despois's edition (1880), the Œuvres complètes (volume VI) and the 1716 edition; with the sources of the ancient quotations in footnotes. Edited by Tomás Alcalde."},
+      parecidos: ["moratin-la-derrota-de-los-pedantes", "moratin-origenes-teatro-espanol", "platon-criton"]
     }
   ],
 

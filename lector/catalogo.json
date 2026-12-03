@@ -602,6 +602,16 @@
    "portada": "img/portadas/teresa-exclamaciones-del-alma-a-dios.jpg"
   },
   {
+   "id": "fenelon-carta-a-la-academia",
+   "idioma": "es",
+   "titulo": "Carta a la Academia francesa",
+   "autor": "François de Fénelon",
+   "epub": "libros/fenelon-carta-a-la-academia.epub",
+   "bytes": 470955,
+   "sha": "311920210f4ae63d3315d1302f9b73a5724869e972a2c2ca2413fa1a22776272",
+   "portada": "img/portadas/fenelon-carta-a-la-academia.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",

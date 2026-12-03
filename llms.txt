@@ -283,6 +283,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Walden - Henry David Thoreau (1854)](https://talcaldeg.github.io/fenix/libro/thoreau-walden/es/) - Durante dos años, desde 1845, Thoreau vivió solo en una cabaña que construyó con sus manos junto al estanque de Walden, cerca de Concord, en Massachusetts. Descarga gratuita en EPUB y PDF.
 - [Shelley - Francis Thompson (1889)](https://talcaldeg.github.io/fenix/libro/thompson-shelley/) - El ensayo que el poeta católico Francis Thompson escribió en 1889 para la Dublin Review y que se publicó después de su muerte. Descarga gratuita en EPUB y PDF.
 - [La Iglesia católica y la historia - Hilaire Belloc (1926)](https://talcaldeg.github.io/fenix/libro/belloc-la-iglesia-catolica-y-la-historia/) - Belloc examina las objeciones históricas contra la pretensión de autoridad divina de la Iglesia católica. Descarga gratuita en EPUB y PDF.
+- [Carta a la Academia francesa - François de Fénelon (1716)](https://talcaldeg.github.io/fenix/libro/fenelon-carta-a-la-academia/) - Respuesta de Fénelon, escrita en 1714, a la consulta de André Dacier, secretario perpetuo de la Academia francesa, sobre los trabajos que la corporación podía emprender. Descarga gratuita en EPUB y PDF.
 
 ## Sitio
 
