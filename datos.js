@@ -7995,7 +7995,7 @@ window.FENIX = {
       ],
       archivos: {"epub": "libros/juan-de-la-cruz-cantico-espiritual-a.epub", "pdf": "libros/juan-de-la-cruz-cantico-espiritual-a.pdf"},
       fuente: {"texto": "Obras de san Juan de la Cruz, Silverio de Santa Teresa, Burgos, 1930, tomo III, pp. 3–180. Texto histórico de dominio público.", "url": "https://archive.org/details/obrasdesanjuande03john"},
-      delibris: null,
+      delibris: {"valor":6,"genero":"Espiritualidad","url":"https://www.delibris.org/es/cantico-espiritual-0"},
       editorial: {"es": "Edición digital de la redacción de Sanlúcar (A). Incluye el prólogo y las 39 canciones con todas sus declaraciones; no sustituye la redacción B. Edición al cuidado de Tomás Alcalde.", "en": "Digital edition of the Sanlúcar redaction (A), including the prologue and all 39 stanzas and their commentaries. It is published separately from Redaction B. Edited by Tomás Alcalde."},
       parecidos: ["juan-de-la-cruz-cantico-espiritual", "juan-de-la-cruz-noche-oscura", "teresa-castillo-interior"]
     },
@@ -8139,6 +8139,9 @@ window.FENIX = {
   },
 
   // Fichas que herramientas/revisar_duplicados.js confunde pero son obras distintas, con el porqué.
+  sinDelibris: [
+    { id: "juan-de-la-cruz-poesias", porque: "el índice solo cruza con las «Poesías» de Juan Ramón Jiménez, otra obra" },
+  ],
   distintos: [
     { ids: ["calderon-la-vida-es-sueno", "calderon-auto-de-la-vida-es-sueno"], porque: "obras distintas: la comedia (1635) y el auto sacramental del mismo título" },
     { ids: ["juan-de-la-cruz-cantico-espiritual", "juan-de-la-cruz-cantico-espiritual-a"], porque: "dos redacciones del autor con texto propio: la de cuarenta canciones (B) y la de Sanlúcar, de treinta y nueve (A)" },
