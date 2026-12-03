@@ -37,6 +37,7 @@ Cuántas veces habrá que decir: perdóname, me distraje, tuve una falta de cari
 ### Empezar y acabar en Dios
 
 Los futbolistas se santiguan al entrar en la cancha, como diciendo: esto va por Ti. Termino una cosa y voy a empezar otra, y otra vez le doy dirección: por Ti. No porque esto me guste más que lo otro, sino por tu amor, porque sé que nada de lo que hago se queda en la tierra.
+
 Es lo que pide la Iglesia en una oración antigua: que toda nuestra oración y nuestro trabajo comiencen siempre en Dios y en Él terminen.[^8] Que al principio, en medio y al final sea siempre Él.
 
 Puedes incluso hacer pequeños inventos para descubrir qué relación tiene lo que haces con Dios. Voy a subir una escalera: vamos, voy subiendo al cielo, a tu corazón. Voy a limpiar o a barrer: lo ofrezco por la purificación de mis pecados y de los del mundo. Voy caminando, pero no voy solo, sino contigo. Te invito a desayunar, a comer, a cenar. Y si estoy en una clase o una reunión y me aburro, haz oración, encuéntralo. Si veo a alguien que me desagrada: Señor, Tú te escondes en esa persona, tengo que verte aquí en ella. Todo me va llevando siempre a Ti.

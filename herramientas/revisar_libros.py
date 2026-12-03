@@ -210,6 +210,13 @@ def revisar_epub(ruta: Path, creditos: dict) -> list:
                 E.append(f"{pag}: tildes rotas (UTF-8 leído como ANSI) «{re.sub(r'\s+', ' ', t[max(0, moj.start() - 20):moj.start() + 20])}» (rearmar pasando los textos desde un .py, no desde un .ps1 sin BOM)")
             if (url := re.search(r"\]\s*\(\s*https?:", t)):
                 E.append(f"{pag}: enlace Markdown con URL a la vista «{re.sub(r'\s+', ' ', t[max(0, url.start() - 30):url.start() + 30])}» (dejar solo el texto en el fuente)")
+            # Prosa armada como verso: dos párrafos sin línea en blanco en el fuente salían sangrados
+            # y en columna angosta (él, Trabajar para la eternidad, 3-dic-2026).
+            for v in re.finditer(r'<p class="verso">(.*?)</p>', t, re.S):
+                ls = [html.unescape(re.sub(r"<[^>]+>", "", x)).strip() for x in re.split(r"<br\s*/?>", v.group(1))]
+                if max(map(len, ls)) > 150 and all(re.sub(r"[\d\s*]+$", "", x)[-1:] in tuple(".?!:;»”…)]") for x in ls if x):
+                    E.append(f"{pag}: párrafos de prosa armados como verso «{ls[0][:50]}» (línea en blanco entre párrafos en el fuente y rearmar)")
+                    break
             ids = re.findall(r'\bid="([^"]+)"', t)
             if (rep := sorted({i for i in ids if ids.count(i) > 1})):
                 E.append(f"{pag}: ids repetidos {', '.join(rep[:5])}")

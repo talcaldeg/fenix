@@ -35,6 +35,7 @@ Si hago las cosas a regañadientes, de mala gana, porque estoy cansado, recuerda
 ### Lo que importa es el cómo
 
 Esto es el ABC del espíritu que san Josemaría enseñó: no importa tanto qué haces, sino cómo lo haces, con cuánto amor. La gente en el mundo se fija en el qué, y es fácil confundirse y pensar que lo importante es que mi trabajo tenga mucha relevancia humana. No es verdad. Hay que decir, con Miguel Ángel: yo trabajo para la eternidad.
+
 Ningún trabajo es vano a los ojos de Dios, aunque esté totalmente oculto. Aunque sea ordenar la habitación a la que solo entro yo. Nadie la va a ver, nadie me va a pagar por tenerla ordenada, yo ya sé dónde están las cosas. Pero si lo haces con amor, si lo haces como un juego lleno de alegría y de libertad, porque estás trabajando a los ojos de Dios, eso vale.
 
 Dios tiene una balanza especial, muy fina, como esas que pesan miligramos de oro o una piedra preciosa diminuta o un poco de polvo de oro. Con esa balanza pesa tus acciones, y las pesa con rectitud. Quiere que en todas ellas haya pureza de intención. Así lo escribió san Josemaría: «Pureza de intención. —La tendrás siempre, si, siempre y en todo, sólo buscas agradar a Dios»[^2]. Entonces tu trabajo se convierte en *Opus Dei*, *operatio Dei*: trabajo divinizado.

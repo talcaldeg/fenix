@@ -117,6 +117,18 @@ def bloques(texto):
     return [b.strip("\n") for b in re.split(r"\n\s*\n", texto) if b.strip()]
 
 
+VERSO_MAX = 150  # una línea más larga que esto no es un verso
+
+
+def es_prosa(lineas) -> bool:
+    """Bloque de varias líneas que son párrafos pegados: alguna pasa de VERSO_MAX y todas cierran
+    oración (sin la llamada ni la cursiva del final). Un poema mal cortado no cierra cada línea."""
+    if max(len(l) for l in lineas) <= VERSO_MAX:
+        return False
+    fin = lambda l: re.sub(r"(\s*\[\^[\w-]+\]|[*_\s])+$", "", l)[-1:]
+    return all(fin(l) in tuple(".?!:;»”…)]") for l in lineas if l.strip())
+
+
 class Capitulo:
     def __init__(self, titulo):
         self.titulo = titulo
@@ -212,6 +224,11 @@ def leer(carpeta: Path, imagenes: dict = None):
                 # El sumario también puede traer llamadas (la traducción de un latín).
                 sumario = re.sub(r"\s*\[\^([\w-]+)\]", llamada, enlinea(b.strip()[1:-1]))
                 c.html.append(f'<p class="subtitulo">{sumario}</p>')
+            elif len(lineas) > 1 and es_prosa(lineas):
+                # Dos párrafos de prosa sin línea en blanco entre ellos no son verso: salían
+                # sangrados y en columna angosta (él, Trabajar para la eternidad, 3-dic-2026).
+                for l in lineas:
+                    c.html.append(f"<p>{re.sub(r'\s*\[\^([\w-]+)\]', llamada, enlinea(l.strip()))}</p>")
             elif len(lineas) > 1:
                 c.html.append(f'<p class="verso">{cuerpo}</p>')
             elif unir:
