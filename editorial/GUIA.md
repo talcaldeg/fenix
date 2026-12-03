@@ -184,6 +184,14 @@ uno.
     `md_a_epub.py` no convierte y queda crudo. La nota da autor, obra y lugar («Miguel de
     Cervantes, *La gitanilla*, en *Novelas ejemplares*»); dónde se verificó va al informe de
     revisión, no al libro. `revisar_libros.py` rechaza el EPUB o PDF con «](http».
+26. **Parte de otra mano sin aviso** (*Historia de un alma*, cap. XII, escrito por el Carmelo de
+    Lisieux; reporte del 3-dic). Todo capítulo, epílogo o continuación que no escribió el autor
+    lleva al comienzo una nota «N. del E.:» que diga quién lo escribió y cuándo; que lo diga la
+    nota de la edición no basta, porque el lector entra por el capítulo.
+27. **Prosa propia coloquial o vaga** (*Otro Cristo*, prólogo y cap. 2; reporte del 3-dic). Lo
+    que escribe Fénix (prólogo, hilo entre citas, notas) va en registro formal: sin coloquialismos
+    («no la despidamos» → «no la rechacemos»), sin impersonales que esconden al sujeto («así se
+    le pidió» → quién lo pidió) y con los términos del Catecismo («pecado mortal»).
 
 ## Glosario
 
