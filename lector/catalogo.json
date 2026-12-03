@@ -87,8 +87,8 @@
    "titulo": "Otro Cristo",
    "autor": "Proyecto Fénix",
    "epub": "libros/otro-cristo.epub",
-   "bytes": 375534,
-   "sha": "ccb45581a73ba878998d56f4519502b571c050a3b0eec4186fa28d9f667893e6",
+   "bytes": 311150,
+   "sha": "2c57d3f913fdeea20688222c1b65662c3fc66b17e6ac0bae363a8b772aa70cd8",
    "portada": "img/portadas/otro-cristo.jpg"
   },
   {
@@ -817,8 +817,8 @@
    "titulo": "El Cristo de Velázquez",
    "autor": "Miguel de Unamuno",
    "epub": "libros/unamuno-el-cristo-de-velazquez.epub",
-   "bytes": 430342,
-   "sha": "bbb7c681d1068e3dbf22a858001a75526dad074c0bb59747153a6803e1f1f594",
+   "bytes": 442061,
+   "sha": "4890acbd6c6ff998a96dd26e2732c81de8f6aa1a318dfada7144af98d72d6fbb",
    "portada": "img/portadas/unamuno-el-cristo-de-velazquez.jpg"
   },
   {
