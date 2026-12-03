@@ -1,0 +1,31 @@
+## Prólogo
+
+**1.** En estos últimos días se manifestó la gracia de Dios, nuestro Salvador, en su siervo Francisco a todos los verdaderamente humildes y amigos de la santa pobreza. Ellos veneran la misericordia de Dios, que en él se derramó con tanta abundancia, y aprenden de su ejemplo a renunciar de raíz a la impiedad y a los deseos del mundo, a vivir conforme a Cristo y a tener sed de la dichosa esperanza con deseo incansable. A él, verdaderamente pobre y contrito, se dignó mirar el Dios altísimo con tan benigna condescendencia que no solo levantó al indigente del polvo de la vida mundana, sino que, hecho ya profeso, guía y pregonero de la perfección evangélica, lo puso como luz para los creyentes, a fin de que, dando testimonio de la luz, preparase para el Señor el camino de la luz y de la paz hacia el corazón de los fieles. Porque él, como estrella de la mañana en medio de la niebla, resplandeciente por el claro fulgor de su vida y de su doctrina, guio a la luz con vivísimo resplandor a los que estaban sentados en tinieblas y sombra de muerte. Y como arco que reluce entre nubes de gloria, mostrando en sí el signo de la alianza del Señor, anunció a los hombres la buena nueva de la paz y de la salvación. Fue él mismo mensajero de la verdadera paz, y Dios lo destinó a seguir las huellas del Precursor: preparando el camino en el desierto de la más excelsa pobreza, había de predicar la penitencia con el ejemplo y la palabra. Favorecido primero con los dones de la gracia celestial, acrecentado luego por los méritos de una virtud invencible, lleno también de espíritu profético, llamado a un ministerio angélico, todo encendido en fuego seráfico y, como varón de la jerarquía sagrada, arrebatado a lo alto en carro de fuego, tal como se ve claramente en el curso de su vida, se comprueba con razón que vino con el espíritu y la fuerza de Elías. Por eso no sin mérito se estima que fue anunciado por la verídica profecía de otro amigo del Esposo, el apóstol y evangelista Juan, bajo la figura del ángel que sube de donde nace el sol y lleva el sello del Dios vivo. Al abrirse, en efecto, el sexto sello, dice Juan en el Apocalipsis: «Vi a otro ángel que subía de donde nace el sol y llevaba el sello del Dios vivo».
+
+**2.** Con fe sin vacilación reconocemos que Francisco, siervo de Dios, fue este mensajero divino, amable para Cristo, digno de imitación para nosotros y admirable para el mundo, si advertimos en él la cumbre de aquella eminente santidad con que, viviendo entre los hombres, imitó la pureza de los ángeles y fue puesto por ejemplo a los seguidores perfectos de Cristo. A creerlo con fidelidad y piedad induce no solo el oficio que tuvo de llamar al llanto, al lamento, a raparse la cabeza y ceñirse de saco, y de marcar con la tau la frente de los que gimen y se duelen, con el signo de la cruz penitencial y del hábito en forma de cruz. Lo confirma además, con testimonio irrefutable de verdad, el sello de la semejanza del Dios vivo, esto es, de Cristo crucificado, que se imprimió en su cuerpo no por la virtud de la naturaleza ni por ingenio del arte, sino por el admirable poder del Espíritu del Dios vivo.
+
+**3.** Al sentirme indigno e incapaz de describir la vida de un varón tan venerable y en todo tan digno de imitación, de ningún modo lo hubiera intentado si no me hubiese movido el ferviente afecto de los hermanos, si no me hubiese inducido la súplica unánime del capítulo general y si no me hubiese apremiado la devoción que debo al santo Padre. Pues, como tengo muy presente en la memoria, en mi niñez, por su invocación y sus méritos, fui arrancado de las fauces de la muerte; y, si callara su alabanza, temo ser acusado del delito de ingratitud. Y esta fue para mí la razón principal de emprender este trabajo: yo, que reconozco que por él me conservó Dios la vida del cuerpo y del alma y que he conocido su virtud por haberla experimentado en mí mismo, quería recoger, si no por entero, al menos como pudiera, las virtudes, los hechos y las palabras de aquella vida, como fragmentos en parte desatendidos y en parte dispersos, para que no se perdiesen al morir quienes habían convivido con el siervo de Dios.
+
+**4.** Para conocer, pues, con mayor certeza y claridad la verdad de su vida, que había de transmitirse a la posteridad, fui al lugar donde el santo varón nació, vivió y murió, y deliberé cuidadosamente sobre estas cosas con sus allegados que aún sobrevivían. Ante todo, con algunos que no solo conocieron su santidad, sino que fueron sus principales seguidores, y a quienes, en razón de su veracidad conocida y de su virtud probada, se ha de dar crédito sin dudar. Al narrar lo que Dios se dignó obrar por medio de su siervo, juzgué que había de dejar de lado el ornato rebuscado del estilo, pues la devoción del lector saca más fruto de un lenguaje sencillo que de uno engalanado. Tampoco tejí siempre la historia según el orden de los tiempos, para evitar confusiones; procuré guardar más bien el orden que permitiera enlazar mejor los sucesos, según pareciera conveniente referir a distintos asuntos lo hecho en un mismo tiempo, o reunir en un asunto lo acontecido en tiempos distintos.
+
+**5.** El comienzo de su vida, su progreso y su consumación se describen en los quince capítulos que siguen:
+
+1. Su vida en hábito seglar.
+2. Su perfecta conversión a Dios y la reparación de tres iglesias.
+3. La fundación de la Orden y la aprobación de la Regla.
+4. El crecimiento de la Orden bajo su gobierno y la confirmación de la Regla ya aprobada.
+5. La austeridad de su vida y cómo las criaturas le ofrecían consuelo.
+6. Su humildad y obediencia, y cómo Dios se dignaba condescender a sus menores deseos.
+7. Su amor a la pobreza y el modo admirable en que se remediaban sus carencias.
+8. Su afecto piadoso y cómo los seres privados de razón parecían corresponderle.
+9. Su ardiente caridad y su deseo del martirio.
+10. Su entrega a la oración y el poder de esta.
+11. Su inteligencia de las Escrituras y su espíritu de profecía.
+12. La eficacia de su predicación y su don de curaciones.
+13. Los sagrados estigmas.
+14. Su paciencia y su tránsito de la muerte.
+15. Su canonización y la traslación de sus restos.
+
+Por último se añaden algunos de los milagros manifestados después de su dichoso tránsito.
+
+*Termina el prólogo. Comienza la vida del bienaventurado Francisco.*

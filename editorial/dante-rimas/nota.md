@@ -1,0 +1,5 @@
+La edición de Michele Barbi de 1921 reunió en siete libros las rimas de Dante y las composiciones de otros poetas a las que responden o que les dan respuesta. Se conserva esa secuencia. La autoría de cada texto ajeno figura junto a su poema. El apéndice de atribuciones dudosas se distingue del cuerpo principal y no se presenta como obra segura de Dante.
+
+Los 118 números del cuerpo principal comprenden 84 composiciones impresas y 34 remisiones: 31 a *Vida nueva* y tres a *Convivio*. Esta edición mantiene esas remisiones tal como se concibió el volumen, sin repetir como poemas nuevos las composiciones que ya están completas en aquellos libros. Hay, además, 30 números en el apéndice, cuatro de ellos respuestas de otros autores conocidos.
+
+Traducción directa del italiano antiguo y, donde corresponde, de las otras lenguas del original. Se conservan versos y estrofas sin imponer una rima nueva. En el texto trilingüe del apéndice se incluye también el original. Traducción de Proyecto Fénix con ayuda de inteligencia artificial, licencia CC BY-NC-SA 4.0.

@@ -622,6 +622,486 @@
    "portada": "img/portadas/fenelon-carta-a-la-academia.jpg"
   },
   {
+   "id": "sales-las-controversias",
+   "idioma": "es",
+   "titulo": "Las controversias",
+   "autor": "San Francisco de Sales",
+   "epub": "libros/sales-las-controversias.epub",
+   "bytes": 747996,
+   "sha": "0bc023a294ae11b84feb92c95ab75ecb52da2baec2300fe3b32b0f04bd26b9d0",
+   "portada": "img/portadas/sales-las-controversias.jpg"
+  },
+  {
+   "id": "sales-defensa-del-estandarte-de-la-santa-cruz",
+   "idioma": "es",
+   "titulo": "Defensa del estandarte de la Santa Cruz",
+   "autor": "San Francisco de Sales",
+   "epub": "libros/sales-defensa-del-estandarte-de-la-santa-cruz.epub",
+   "bytes": 737111,
+   "sha": "1143363eed83fc0c5f8b97f50ef2b3dbf598b4a84ac0f80ca6b878893e67ea0b",
+   "portada": "img/portadas/sales-defensa-del-estandarte-de-la-santa-cruz.jpg"
+  },
+  {
+   "id": "sales-verdaderos-entretenimientos",
+   "idioma": "es",
+   "titulo": "Verdaderos entretenimientos",
+   "autor": "San Francisco de Sales (trad. Francisco de Cubillas Donyague)",
+   "epub": "libros/sales-verdaderos-entretenimientos.epub",
+   "bytes": 693162,
+   "sha": "2749ddf31e616ed17e6f8f806c06a5888b993d96be52bd4596a07cd5ee506235",
+   "portada": "img/portadas/sales-verdaderos-entretenimientos.jpg"
+  },
+  {
+   "id": "alarcon-narraciones-inverosimiles",
+   "idioma": "es",
+   "titulo": "Narraciones inverosímiles",
+   "autor": "Pedro Antonio de Alarcón",
+   "epub": "libros/alarcon-narraciones-inverosimiles.epub",
+   "bytes": 579497,
+   "sha": "2387f4367b7d0b3d9aed1ceacb78a32e8e8be8a7c5760b36cfa887db34e8f84c",
+   "portada": "img/portadas/alarcon-narraciones-inverosimiles.jpg"
+  },
+  {
+   "id": "dostoyevski-corazon-debil",
+   "idioma": "es",
+   "titulo": "Corazón débil",
+   "autor": "Fiódor Dostoyevski",
+   "epub": "libros/dostoyevski-corazon-debil.epub",
+   "bytes": 436304,
+   "sha": "1cf738ae7cda72e1d8ea60c980878fcfccc3e7a2436cf5fce58237b1d0f95de7",
+   "portada": "img/portadas/dostoyevski-corazon-debil.jpg"
+  },
+  {
+   "id": "sofocles-traquinias",
+   "idioma": "es",
+   "titulo": "Las traquinias",
+   "autor": "Sófocles (trad. José Alemany y Bolufer)",
+   "epub": "libros/sofocles-traquinias.epub",
+   "bytes": 457826,
+   "sha": "f9c0c26c2c74b62834b06fec7db7f8a28de4fd2d3b076741e92f243065aee006",
+   "portada": "img/portadas/sofocles-traquinias.jpg"
+  },
+  {
+   "id": "sofocles-electra",
+   "idioma": "es",
+   "titulo": "Electra",
+   "autor": "Sófocles",
+   "epub": "libros/sofocles-electra.epub",
+   "bytes": 409301,
+   "sha": "040ae97f5cbb7f5f178c9629945ea7eb13238a63b1a2c5a6e943416b052e7baf",
+   "portada": "img/portadas/sofocles-electra.jpg"
+  },
+  {
+   "id": "sofocles-edipo-rey",
+   "idioma": "es",
+   "titulo": "Edipo rey",
+   "autor": "Sófocles (trad. José Alemany y Bolufer)",
+   "epub": "libros/sofocles-edipo-rey.epub",
+   "bytes": 393281,
+   "sha": "1c7fad9aa9827c5abf357d6321488bcd6a0f453da767e8b48d618e17d73fd334",
+   "portada": "img/portadas/sofocles-edipo-rey.jpg"
+  },
+  {
+   "id": "sofocles-ayax",
+   "idioma": "es",
+   "titulo": "Áyax",
+   "autor": "Sófocles (trad. José Alemany y Bolufer)",
+   "epub": "libros/sofocles-ayax.epub",
+   "bytes": 372149,
+   "sha": "6c4202b80e1f948415910e3a1127bd1395f3949283aced29f040174a9fa7c02d",
+   "portada": "img/portadas/sofocles-ayax.jpg"
+  },
+  {
+   "id": "buenaventura-leyenda-mayor",
+   "idioma": "es",
+   "titulo": "Leyenda mayor de san Francisco",
+   "autor": "San Buenaventura",
+   "epub": "libros/buenaventura-leyenda-mayor.epub",
+   "bytes": 524909,
+   "sha": "7e6f924b67ab7b93fbf3cd56a93cd315b4e735da19a52533ce72b426bd36b771",
+   "portada": "img/portadas/buenaventura-leyenda-mayor.jpg"
+  },
+  {
+   "id": "unamuno-teresa",
+   "idioma": "es",
+   "titulo": "Teresa. Rimas de un poeta desconocido",
+   "autor": "Miguel de Unamuno",
+   "epub": "libros/unamuno-teresa.epub",
+   "bytes": 657073,
+   "sha": "8da6a41c4a78c572d94265a82e9446b8639948b045b370599182319c98b9a409",
+   "portada": "img/portadas/unamuno-teresa.jpg"
+  },
+  {
+   "id": "unamuno-poesias",
+   "idioma": "es",
+   "titulo": "Poesías",
+   "autor": "Miguel de Unamuno",
+   "epub": "libros/unamuno-poesias.epub",
+   "bytes": 525599,
+   "sha": "bab6453ac93173fc1f6b0253c36cb9a50f0e277f1acc22cb7bf437097d6f6261",
+   "portada": "img/portadas/unamuno-poesias.jpg"
+  },
+  {
+   "id": "loyola-constituciones",
+   "idioma": "es",
+   "titulo": "Constituciones de la Compañía de Jesús",
+   "autor": "San Ignacio de Loyola",
+   "epub": "libros/loyola-constituciones.epub",
+   "bytes": 557130,
+   "sha": "1a9de9539c0de89afcafff5818e6a1842281ce141354babd9c236286a4acfe46",
+   "portada": "img/portadas/loyola-constituciones.jpg"
+  },
+  {
+   "id": "moro-tratado-sobre-la-pasion",
+   "idioma": "es",
+   "titulo": "Tratado sobre la Pasión de Cristo",
+   "autor": "Santo Tomás Moro",
+   "epub": "libros/moro-tratado-sobre-la-pasion.epub",
+   "bytes": 538675,
+   "sha": "7a6aa8db94f1d71615bb7f1cfbacb120d4b179ceb5f5a66ab2c42db9641f4f3a",
+   "portada": "img/portadas/moro-tratado-sobre-la-pasion.jpg"
+  },
+  {
+   "id": "unamuno-de-mi-pais",
+   "idioma": "es",
+   "titulo": "De mi país",
+   "autor": "Miguel de Unamuno",
+   "epub": "libros/unamuno-de-mi-pais.epub",
+   "bytes": 522018,
+   "sha": "f20433694c3f73a5bc61840f6f921ffe7d14a56ada0a4d19bce8b6a68589f3b3",
+   "portada": "img/portadas/unamuno-de-mi-pais.jpg"
+  },
+  {
+   "id": "machado-de-assis-casa-velha",
+   "idioma": "es",
+   "titulo": "Los papeles de Casa Velha",
+   "autor": "Machado de Assis",
+   "epub": "libros/machado-de-assis-casa-velha.epub",
+   "bytes": 501006,
+   "sha": "c6884afb11862ae19ffa4b69cefb6e0103d1197dea879e0111cc826b6d057e6d",
+   "portada": "img/portadas/machado-de-assis-casa-velha.jpg"
+  },
+  {
+   "id": "unamuno-recuerdos-de-ninez-y-de-mocedad",
+   "idioma": "es",
+   "titulo": "Recuerdos de niñez y de mocedad",
+   "autor": "Miguel de Unamuno",
+   "epub": "libros/unamuno-recuerdos-de-ninez-y-de-mocedad.epub",
+   "bytes": 662586,
+   "sha": "5e559b8d43843911450aa6c728ba88c23d59e2aa8737ffe9eb5c95e96c8f9825",
+   "portada": "img/portadas/unamuno-recuerdos-de-ninez-y-de-mocedad.jpg"
+  },
+  {
+   "id": "sofocles-antigona",
+   "idioma": "es",
+   "titulo": "Antígona",
+   "autor": "Sófocles (trad. José Alemany y Bolufer)",
+   "epub": "libros/sofocles-antigona.epub",
+   "bytes": 384570,
+   "sha": "0e2e0788452bf2b3d92aa31b4a61e48b5b399f2b28357ac2e13c74db4b8417f9",
+   "portada": "img/portadas/sofocles-antigona.jpg"
+  },
+  {
+   "id": "unamuno-el-cristo-de-velazquez",
+   "idioma": "es",
+   "titulo": "El Cristo de Velázquez",
+   "autor": "Miguel de Unamuno",
+   "epub": "libros/unamuno-el-cristo-de-velazquez.epub",
+   "bytes": 430342,
+   "sha": "bbb7c681d1068e3dbf22a858001a75526dad074c0bb59747153a6803e1f1f594",
+   "portada": "img/portadas/unamuno-el-cristo-de-velazquez.jpg"
+  },
+  {
+   "id": "loyola-relato-del-peregrino",
+   "idioma": "es",
+   "titulo": "Relato del peregrino",
+   "autor": "San Ignacio de Loyola (relato recogido por Luís Gonçalves da Câmara)",
+   "epub": "libros/loyola-relato-del-peregrino.epub",
+   "bytes": 493293,
+   "sha": "bfc948483f4ff24f41208f11eb1dea0031739ee6a17d51b0ccd68397b1b3ecbf",
+   "portada": "img/portadas/loyola-relato-del-peregrino.jpg"
+  },
+  {
+   "id": "ignacio-de-loyola-ejercicios-espirituales",
+   "idioma": "es",
+   "titulo": "Ejercicios espirituales",
+   "autor": "San Ignacio de Loyola",
+   "epub": "libros/ignacio-de-loyola-ejercicios-espirituales.epub",
+   "bytes": 549637,
+   "sha": "bcca43bc9f7b5c4f6667ae1ac48e16effa0afb540686225e9e1a357fe6b6e9f8",
+   "portada": "img/portadas/ignacio-de-loyola-ejercicios-espirituales.jpg"
+  },
+  {
+   "id": "unamuno-apuntes-para-un-tratado-de-cocotologia",
+   "idioma": "es",
+   "titulo": "Apuntes para un tratado de cocotología",
+   "autor": "Miguel de Unamuno",
+   "epub": "libros/unamuno-apuntes-para-un-tratado-de-cocotologia.epub",
+   "bytes": 491407,
+   "sha": "2af66cfa71ea02bf9dc63a8cc20e9f2fecd9d20ff03c354ae5b2da23783a821b",
+   "portada": "img/portadas/unamuno-apuntes-para-un-tratado-de-cocotologia.jpg"
+  },
+  {
+   "id": "loyola-diario-espiritual",
+   "idioma": "es",
+   "titulo": "Diario espiritual",
+   "autor": "San Ignacio de Loyola",
+   "epub": "libros/loyola-diario-espiritual.epub",
+   "bytes": 485137,
+   "sha": "2a28af468e64ea26841117c5f90faa5371bcf029e9bab9936908652596e29218",
+   "portada": "img/portadas/loyola-diario-espiritual.jpg"
+  },
+  {
+   "id": "aristoteles-acerca-del-alma",
+   "idioma": "es",
+   "titulo": "Acerca del alma",
+   "autor": "Aristóteles",
+   "epub": "libros/aristoteles-acerca-del-alma.epub",
+   "bytes": 472242,
+   "sha": "962e59bd96fd5a078ac84a08259fbf9f0d324511675a06b4ee2abee6b3208f15",
+   "portada": "img/portadas/aristoteles-acerca-del-alma.jpg"
+  },
+  {
+   "id": "moro-la-tristeza-de-cristo",
+   "idioma": "es",
+   "titulo": "La tristeza de Cristo",
+   "autor": "Santo Tomás Moro",
+   "epub": "libros/moro-la-tristeza-de-cristo.epub",
+   "bytes": 532317,
+   "sha": "fa63a36238861475ff0da0ae204ca70addbc6b8d90d2a2cb28e0442eccbe7c14",
+   "portada": "img/portadas/moro-la-tristeza-de-cristo.jpg"
+  },
+  {
+   "id": "aristoteles-metafisica",
+   "idioma": "es",
+   "titulo": "Metafísica",
+   "autor": "Aristóteles",
+   "epub": "libros/aristoteles-metafisica.epub",
+   "bytes": 682638,
+   "sha": "df60f00405c746451a37abca8aca1e1ab23908354defb53d618670d246b730bf",
+   "portada": "img/portadas/aristoteles-metafisica.jpg"
+  },
+  {
+   "id": "dante-la-flor",
+   "idioma": "es",
+   "titulo": "La flor",
+   "autor": "Atribuido a Dante Alighieri",
+   "epub": "libros/dante-la-flor.epub",
+   "bytes": 560031,
+   "sha": "05854a7a6ed526d2f072aa3d906d76075e2c10400ae56ef52a83e258de5c6591",
+   "portada": "img/portadas/dante-la-flor.jpg"
+  },
+  {
+   "id": "dante-dicho-de-amor",
+   "idioma": "es",
+   "titulo": "Dicho de amor",
+   "autor": "Atribuido a Dante Alighieri",
+   "epub": "libros/dante-dicho-de-amor.epub",
+   "bytes": 395333,
+   "sha": "783a1bf8315c62b65c4fc1f8fdd1e58df62a85ca88486cdc5f018895613fd98c",
+   "portada": "img/portadas/dante-dicho-de-amor.jpg"
+  },
+  {
+   "id": "moro-oracion-recogida-de-los-salmos",
+   "idioma": "es",
+   "titulo": "Oración recogida de los salmos",
+   "autor": "Santo Tomás Moro",
+   "epub": "libros/moro-oracion-recogida-de-los-salmos.epub",
+   "bytes": 402953,
+   "sha": "c4b67d0769a2bd2efb52e9e15efcdfe41f946fad96dcea97d5d45113a4242589",
+   "portada": "img/portadas/moro-oracion-recogida-de-los-salmos.jpg"
+  },
+  {
+   "id": "aristoteles-categorias",
+   "idioma": "es",
+   "titulo": "Categorías",
+   "autor": "Aristóteles",
+   "epub": "libros/aristoteles-categorias.epub",
+   "bytes": 376559,
+   "sha": "267e7cc251236b16f97f7f605e8df21c0f6469e89d9cfc5425dd32b649f60b10",
+   "portada": "img/portadas/aristoteles-categorias.jpg"
+  },
+  {
+   "id": "aristoteles-sobre-la-interpretacion",
+   "idioma": "es",
+   "titulo": "Sobre la interpretación",
+   "autor": "Aristóteles",
+   "epub": "libros/aristoteles-sobre-la-interpretacion.epub",
+   "bytes": 517456,
+   "sha": "587379efae7a34fcc891d047c9903aaedd25c4ef0ebdc4476cc2abe7d6450216",
+   "portada": "img/portadas/aristoteles-sobre-la-interpretacion.jpg"
+  },
+  {
+   "id": "moro-utopia",
+   "idioma": "es",
+   "titulo": "Utopía",
+   "autor": "Santo Tomás Moro",
+   "epub": "libros/moro-utopia.epub",
+   "bytes": 437963,
+   "sha": "2cec01cfee17f3493657e7dac97a0a6ef070a84bb45d8da7aa2bbd78d5639085",
+   "portada": "img/portadas/moro-utopia.jpg"
+  },
+  {
+   "id": "dante-rimas",
+   "idioma": "es",
+   "titulo": "Rimas",
+   "autor": "Dante Alighieri",
+   "epub": "libros/dante-rimas.epub",
+   "bytes": 541863,
+   "sha": "6ce74f179396b0c0cd6527b5f18214a7e5b582a8f8d11b66ab1becbcfdcabdda",
+   "portada": "img/portadas/dante-rimas.jpg"
+  },
+  {
+   "id": "moro-por-la-fe-no-se-debe-rehuir-la-muerte",
+   "idioma": "es",
+   "titulo": "Por la fe no se debe rehuir la muerte",
+   "autor": "Santo Tomás Moro",
+   "epub": "libros/moro-por-la-fe-no-se-debe-rehuir-la-muerte.epub",
+   "bytes": 397696,
+   "sha": "819821134bdf049e594459bcc55a8bc91f1cc3c844a9163f46dcf75eedacb64b",
+   "portada": "img/portadas/moro-por-la-fe-no-se-debe-rehuir-la-muerte.jpg"
+  },
+  {
+   "id": "dante-convivio",
+   "idioma": "es",
+   "titulo": "Convivio",
+   "autor": "Dante Alighieri",
+   "epub": "libros/dante-convivio.epub",
+   "bytes": 688890,
+   "sha": "333b286accd880ddbaba117e62502dfb7182b5d26c3379b9f832fdc4be34a178",
+   "portada": "img/portadas/dante-convivio.jpg"
+  },
+  {
+   "id": "aristoteles-poetica",
+   "idioma": "es",
+   "titulo": "Poética",
+   "autor": "Aristóteles",
+   "epub": "libros/aristoteles-poetica.epub",
+   "bytes": 374851,
+   "sha": "0e8043ae117bc2bb772703582e57466cab4fa206232bc8263cc5044cf37e68bf",
+   "portada": "img/portadas/aristoteles-poetica.jpg"
+  },
+  {
+   "id": "moro-tratado-para-recibir-el-santisimo-cuerpo",
+   "idioma": "es",
+   "titulo": "Tratado para recibir el santísimo Cuerpo de nuestro Señor",
+   "autor": "Santo Tomás Moro",
+   "epub": "libros/moro-tratado-para-recibir-el-santisimo-cuerpo.epub",
+   "bytes": 515917,
+   "sha": "fbf2fcdebb238206cca051c323d2c05e08d1fc6193e32dcc27731f869d09cbb8",
+   "portada": "img/portadas/moro-tratado-para-recibir-el-santisimo-cuerpo.jpg"
+  },
+  {
+   "id": "dante-cuestion-acerca-del-agua-y-la-tierra",
+   "idioma": "es",
+   "titulo": "Cuestión acerca del agua y la tierra",
+   "autor": "Dante Alighieri (atribución tradicional)",
+   "epub": "libros/dante-cuestion-acerca-del-agua-y-la-tierra.epub",
+   "bytes": 645798,
+   "sha": "da7baad60173b477fee589330f58245311aa7d0670e2e814d1b9c107bf572846",
+   "portada": "img/portadas/dante-cuestion-acerca-del-agua-y-la-tierra.jpg"
+  },
+  {
+   "id": "dante-cartas",
+   "idioma": "es",
+   "titulo": "Cartas",
+   "autor": "Dante Alighieri",
+   "epub": "libros/dante-cartas.epub",
+   "bytes": 436255,
+   "sha": "68f3245ff5d65fc30f38c5c444dddd613b20634e4614e6f911ea2597d99d6f22",
+   "portada": "img/portadas/dante-cartas.jpg"
+  },
+  {
+   "id": "dante-monarquia",
+   "idioma": "es",
+   "titulo": "Monarquía",
+   "autor": "Dante Alighieri",
+   "epub": "libros/dante-monarquia.epub",
+   "bytes": 459843,
+   "sha": "01578d50d6f277112af4af787da64d27eb987b40442d3f2884c80e9089b59dd0",
+   "portada": "img/portadas/dante-monarquia.jpg"
+  },
+  {
+   "id": "teresa-conceptos-del-amor-de-dios",
+   "idioma": "es",
+   "titulo": "Conceptos del amor de Dios",
+   "autor": "Santa Teresa de Jesús",
+   "epub": "libros/teresa-conceptos-del-amor-de-dios.epub",
+   "bytes": 331904,
+   "sha": "9014bd6701d66bce856ab719bffcc74024b14d8922d22ba60832c4a16fbd71da",
+   "portada": "img/portadas/teresa-conceptos-del-amor-de-dios.jpg"
+  },
+  {
+   "id": "dante-vida-nueva",
+   "idioma": "es",
+   "titulo": "Vida nueva",
+   "autor": "Dante Alighieri",
+   "epub": "libros/dante-vida-nueva.epub",
+   "bytes": 454588,
+   "sha": "ec8d25e7ae3e8ac6e3b60cc0b6186e6735bb1747e1c22839c8ae60f4f485075e",
+   "portada": "img/portadas/dante-vida-nueva.jpg"
+  },
+  {
+   "id": "platon-eutifron",
+   "idioma": "es",
+   "titulo": "Eutifrón",
+   "autor": "Platón (trad. Patricio de Azcárate)",
+   "epub": "libros/platon-eutifron.epub",
+   "bytes": 582983,
+   "sha": "68f569636f5a72220f81f4295f967e45dd2494bb97e853573a1feae496f21d59",
+   "portada": "img/portadas/platon-eutifron.jpg"
+  },
+  {
+   "id": "platon-fedon",
+   "idioma": "es",
+   "titulo": "Fedón",
+   "autor": "Platón (trad. Patricio de Azcárate)",
+   "epub": "libros/platon-fedon.epub",
+   "bytes": 501302,
+   "sha": "04ff3212ad1f5502d679f970282378881e46dd3971f93727df26bd0941ab39ec",
+   "portada": "img/portadas/platon-fedon.jpg"
+  },
+  {
+   "id": "platon-laques",
+   "idioma": "es",
+   "titulo": "Laques",
+   "autor": "Platón (trad. Patricio de Azcárate)",
+   "epub": "libros/platon-laques.epub",
+   "bytes": 346976,
+   "sha": "a4abf0be36f1fa3d01f9d0c52cd00e76c7394dc9907cf6b203acd73e52851632",
+   "portada": "img/portadas/platon-laques.jpg"
+  },
+  {
+   "id": "platon-carmides",
+   "idioma": "es",
+   "titulo": "Cármides",
+   "autor": "Platón (trad. Patricio de Azcárate)",
+   "epub": "libros/platon-carmides.epub",
+   "bytes": 391521,
+   "sha": "d07915a25037d7617f48540086553bef22bd0bea6d759a11284aa34e956fad9d",
+   "portada": "img/portadas/platon-carmides.jpg"
+  },
+  {
+   "id": "platon-lisis",
+   "idioma": "es",
+   "titulo": "Lisis",
+   "autor": "Platón (trad. Patricio de Azcárate)",
+   "epub": "libros/platon-lisis.epub",
+   "bytes": 386957,
+   "sha": "6cb6f2b5285a479188fa18fa73097f908d3e9af3f7d2166e012aa3f1dfe011c2",
+   "portada": "img/portadas/platon-lisis.jpg"
+  },
+  {
+   "id": "platon-protagoras",
+   "idioma": "es",
+   "titulo": "Protágoras",
+   "autor": "Platón (trad. Patricio de Azcárate)",
+   "epub": "libros/platon-protagoras.epub",
+   "bytes": 442041,
+   "sha": "869899190476be62263bdbe0188a266e4b8bebb10888e45fa77ea4d04bc97b13",
+   "portada": "img/portadas/platon-protagoras.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",

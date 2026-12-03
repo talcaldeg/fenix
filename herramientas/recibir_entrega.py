@@ -58,7 +58,9 @@ def correr(*args):
 def desempacar(origen: Path) -> Path:
     if origen.is_dir():
         return origen
-    destino = RAIZ / ".entregas" / origen.stem
+    # Solo el hash del adjunto: con el nombre del libro dos veces más, la ruta pasaba los
+    # 260 caracteres de Windows y extractall fallaba (Cocotología, 3-dic-2026).
+    destino = RAIZ / ".entregas" / origen.stem.split("__")[0][:16]
     if destino.exists():
         shutil.rmtree(destino)
     with zipfile.ZipFile(origen) as z:

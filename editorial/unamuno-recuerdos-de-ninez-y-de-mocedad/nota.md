@@ -1,0 +1,3 @@
+Estas memorias regresan al Bilbao donde Miguel de Unamuno aprendió a leer, a discutir y a imaginar: las aulas, el campo de Deusto, la vida de la calle y el bombardeo de 1874 visto por un niño. El autor vuelve a esos años para pensar en lo que una ciudad y una infancia dejan en la mirada adulta.
+
+Esta edición recoge el original castellano íntegro publicado en Madrid en 1908 por las librerías de Victoriano Suárez y Fernando Fé. Conserva los quince capítulos del primer tramo, los siete de la segunda parte, la «Moraleja» y el «Estrambote» hasta el «FIN» de la página 223. Este último repite en el impreso el número V: se conserva y el índice distingue la última sección por su invocación a Bilbao. Se regularizan tildes y signos tipográficos sin adaptar las voces locales.

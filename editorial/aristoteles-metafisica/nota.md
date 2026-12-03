@@ -1,0 +1,3 @@
+Esta edición reproduce la versión castellana íntegra de la Metafísica de Aristóteles que Patricio de Azcárate publicó en Madrid a finales del siglo XIX. El tomo original no lleva año en la portada; se sigue la datación de 1875 por la bibliografía de la edición.
+
+Los catorce libros conservan las divisiones y títulos del índice impreso y las notas históricas del traductor. La introducción de Azcárate, basada en la versión francesa de Pierron y Zévort, se presenta por separado, igual que la fe de erratas. Se mantienen las voces y los pasajes griegos. Los números de nota se reinician en cada libro para facilitar su consulta.

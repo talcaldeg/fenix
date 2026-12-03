@@ -1,0 +1,5 @@
+Tomás Moro comenzó este tratado en 1534, preso en la Torre de Londres. Quería recorrer la Pasión desde el consejo de los sacerdotes hasta la sepultura de Cristo. Lo que dejó escrito se detiene en el comentario sobre la Eucaristía. La traducción reproduce todo el tratado que se imprimió en 1557, con las oraciones, las citas latinas y las dos advertencias de quien publicó el texto. Es íntegra respecto a ese testimonio, aunque el autor no llegó a terminar la obra que proyectaba.
+
+La traducción se hizo directamente del inglés impreso en *The Workes of Sir Thomas More Knyght*, edición de William Rastell, Londres, 1557, páginas 1270 a 1349. No se incluye el texto inmediatamente siguiente, traducción del latín por Mary Basset de la obra conocida como *La tristeza de Cristo*. Se indican en nota las discrepancias que puedan dificultar la identificación de algunas citas.
+
+El texto contiene generalizaciones hostiles sobre los judíos y expresiones de la polémica religiosa del siglo XVI. Se conservan para no alterar el testimonio histórico del autor; no describen al pueblo judío ni le atribuyen una responsabilidad colectiva por la muerte de Jesús.
