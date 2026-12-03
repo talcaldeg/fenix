@@ -1,6 +1,6 @@
 ## Capítulo XII
 
-*El Calvario. El vuelo hacia el Cielo.*
+*El Calvario. El vuelo hacia el Cielo.*[^ed-c12]
 
 «Es de la más alta importancia que el alma se ejercite mucho en el AMOR, a fin de que, consumiéndose rápidamente, no se detenga apenas aquí abajo, sino que llegue pronto a ver a su Dios cara a cara.»
 
@@ -229,3 +229,5 @@ Viendo su celda vacía, y sabiendo que nunca volvería a subir a ella, la Madre 
 [^ch4]: N. del E.: santa Teresa de Jesús, Relaciones espirituales (Cuentas de conciencia), «Mercedes de Dios», n. 36 en la edición de las Obras de santa Teresa de Jesús del P. Silverio de Santa Teresa (Biblioteca Mística Carmelitana, t. II, 1915). El texto francés del libro es una paráfrasis: «las almas más queridas de mi Padre son las que Él prueba más, y la grandeza de sus pruebas es la medida de su amor».
 
 [^ch6]: N. del E.: no la hemos hallado con estas palabras en los escritos de san Juan de la Cruz; se traduce del francés.
+
+[^ed-c12]: N. del E.: este capítulo no lo escribió santa Teresa. Su relato termina con el capítulo XI; el XII lo redactó el Carmelo de Lisieux después de su muerte, el 30 de septiembre de 1897, para contar sus últimos meses. Por eso habla de ella en tercera persona.
