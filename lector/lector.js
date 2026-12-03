@@ -945,7 +945,6 @@
     $("#capAnterior").disabled = L.i === 0;
     $("#capSiguiente").disabled = L.i === L.ep.spine.length - 1;
     $("#capActual").textContent = tituloCapitulo();
-    marcarIndice();
   }
   function prepararCapituloSiguiente(){
     const L = lectura, i = L.i, cambio = L.cambioCapitulo;
@@ -1509,17 +1508,42 @@
   // ---------- índice ----------
   function pintarIndice(){
     const L = lectura;
-    const lista = items => `<ol>${items.map(x => `<li><a href="#" data-ruta="${esc(x.ruta)}" data-frag="${esc(x.frag)}">${esc(x.titulo)}</a>${x.hijos && x.hijos.length ? lista(x.hijos) : ""}</li>`).join("")}</ol>`;
+    let entradas = 0;
+    const lista = items => `<ol role="list">${items.map(x => {
+      entradas++;
+      return `<li><a href="#" data-ruta="${esc(x.ruta)}" data-frag="${esc(x.frag)}"><span>${esc(x.titulo)}</span></a>${x.hijos && x.hijos.length ? lista(x.hijos) : ""}</li>`;
+    }).join("")}</ol>`;
     const items = L.ep.toc.length ? L.ep.toc : L.ep.spine.map((s, k) => ({ titulo: `Sección ${k + 1}`, ruta: s.href, frag: "", hijos: [] }));
     $("#indice").innerHTML = lista(items);
-    marcarIndice();
+    $("#indiceCuenta").textContent = `${entradas} ${entradas === 1 ? "entrada" : "entradas"} · Toca para ir`;
+    const ruta = L.ep.spine[L.i].href;
+    let actual = null, mejor = -1;
+    // Un EPUB puede incluir todo el libro en un archivo: se distingue por fragmento, no solo por ruta.
+    for (const a of $$("#indice a")) {
+      if (a.dataset.ruta !== ruta) continue;
+      const el = a.dataset.frag ? document.getElementById("e_" + a.dataset.frag) : null;
+      if (a.dataset.frag && (!el || !el.getClientRects().length)) continue;
+      const pagina = el ? paginaDeElemento(el) : 0;
+      if (pagina <= L.pag && (pagina > mejor || (pagina === mejor && !actual?.dataset.frag && a.dataset.frag))) {
+        actual = a; mejor = pagina;
+      }
+    }
+    if (actual) {
+      actual.setAttribute("aria-current", "location");
+      const etiqueta = document.createElement("span");
+      etiqueta.className = "indice-actual";
+      etiqueta.setAttribute("aria-hidden", "true");
+      etiqueta.textContent = "Aquí";
+      actual.append(etiqueta);
+    }
+    return actual;
   }
-  function marcarIndice(){
-    if (!lectura) return;
-    const actual = lectura.ep.spine[lectura.i].href;
-    $$("#indice a").forEach(a => a.toggleAttribute("aria-current", a.dataset.ruta === actual && !a.dataset.frag));
-  }
-  $("#btnIndice").onclick = () => { pintarIndice(); $("#dlgIndice").showModal(); const a = $("#indice a[aria-current]"); if (a) a.scrollIntoView({ block: "center" }); };
+  $("#btnIndice").onclick = () => {
+    const a = pintarIndice(), dlg = $("#dlgIndice");
+    dlg.scrollTop = 0;
+    dlg.showModal();
+    if (a) a.scrollIntoView({ block: "center", inline: "nearest" });
+  };
   $("#indice").addEventListener("click", async e => {
     const a = e.target.closest("a"); if (!a) return;
     e.preventDefault();
