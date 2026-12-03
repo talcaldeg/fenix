@@ -6,21 +6,21 @@ Oh Dios mío, Trinidad bienaventurada, deseo amarte y hacerte amar, trabajar en 
 
 Puesto que me has amado hasta darme a tu Hijo único para ser mi Salvador y mi Esposo, los tesoros infinitos de sus méritos son míos; con gozo te los ofrezco, suplicándote que no me mires sino a través de la Faz de Jesús y en su Corazón ardiente de amor.
 
-Te ofrezco también todos los méritos de los Santos que están en el cielo y en la tierra, sus actos de amor y los de los santos Ángeles; por último, te ofrezco, oh Trinidad bienaventurada, el amor y los méritos de la Santísima Virgen, mi Madre querida; a ella abandono mi ofrenda, rogándole que te la presente.
+Te ofrezco también todos los méritos de los Santos que están en el Cielo y en la tierra, sus actos de amor y los de los santos Ángeles; por último, te ofrezco, oh Trinidad bienaventurada, el amor y los méritos de la Santísima Virgen, mi Madre querida; a Ella abandono mi ofrenda, rogándole que te la presente.
 
 Su divino Hijo, mi Esposo amado, en los días de su vida mortal, nos dijo: «*Todo lo que pidan a mi Padre en mi nombre, Él se lo dará*». (Jn 16, 23.) Estoy, pues, cierta de que escucharás mis deseos... Lo sé, oh Dios mío, *cuanto más quieres dar, más haces desear*.
 
-Siento en mi corazón deseos inmensos, y con confianza te pido que vengas a tomar posesión de mi alma. ¡Ah! No puedo recibir la santa comunión tan a menudo como lo deseo; pero, Señor, ¿no eres Tú Todopoderoso? Permanece en mí como en el Tabernáculo, no te alejes jamás de tu pequeña hostia.[^ed10]
+Siento en mi corazón deseos inmensos, y con confianza te pido que vengas a tomar posesión de mi alma. ¡Ah! No puedo recibir la santa Comunión tan a menudo como lo deseo; pero, Señor, ¿no eres Tú Todopoderoso? Permanece en mí como en el Tabernáculo, no te alejes jamás de tu pequeña hostia.[^ed10]
 
 Quisiera consolarte de la ingratitud de los malos, y te suplico que me quites la libertad de desagradarte.[^ed11] Si por debilidad caigo alguna vez, que enseguida tu divina mirada purifique mi alma, consumiendo todas mis imperfecciones, como el fuego que transforma todas las cosas en sí mismo.
 
-Te doy gracias, oh Dios mío, por todas las gracias que me has concedido: en particular por haberme hecho pasar por el crisol del sufrimiento. Con gozo te contemplaré en el último día, llevando el cetro de la cruz; puesto que te has dignado darme en suerte esta cruz tan preciosa, espero parecerme a Ti en el cielo y ver brillar sobre mi cuerpo glorificado los sagrados estigmas de tu pasión.
+Te doy gracias, oh Dios mío, por todas las gracias que me has concedido: en particular por haberme hecho pasar por el crisol del sufrimiento. Con gozo te contemplaré en el último día, llevando el cetro de la Cruz; puesto que te has dignado darme en suerte esta cruz tan preciosa, espero parecerme a Ti en el Cielo y ver brillar sobre mi cuerpo glorificado los sagrados estigmas de tu Pasión.
 
-Después del destierro de la tierra, espero ir a gozar de Ti en la patria; pero no quiero acumular méritos para el cielo, quiero trabajar por tu solo amor, con el único fin de agradarte, de consolar tu Corazón sagrado y de salvar almas que te amarán eternamente.
+Después del destierro de la tierra, espero ir a gozar de Ti en la patria; pero no quiero acumular méritos para el Cielo, quiero trabajar por tu solo amor, con el único fin de agradarte, de consolar tu Corazón sagrado y de salvar almas que te amarán eternamente.
 
 Al atardecer de esta vida, me presentaré ante Ti con las manos vacías; porque no te pido, Señor, que cuentes mis obras... *¡Todas nuestras Justicias tienen manchas a tus ojos!* Quiero, pues, revestirme de tu propia Justicia, y recibir de tu amor la posesión eterna de Ti mismo. ¡No quiero otro trono ni otra corona que a Ti, oh Amado mío!
 
-A Tus ojos, el tiempo no es nada; *un solo día es como mil años*[^178]. Puedes, pues, en un instante prepararme para comparecer ante Ti.
+A tus ojos, el tiempo no es nada; *un solo día es como mil años*[^178]. Puedes, pues, en un instante prepararme para comparecer ante Ti.
 
 \* \* \* \* \*
 
@@ -66,6 +66,6 @@ Oh Faz adorable, ¡sabremos obtener de Ti esta gracia! Olvidando nuestro destier
 
 [^182]: Sal 136, 4.
 
-[^ed10]: N. del E.: es un deseo amoroso, no una afirmación doctrinal. La presencia eucarística de Cristo dura mientras subsisten las especies consagradas (CEC 1377); entre una comunión y otra, Dios habita en el alma en gracia (Jn 14, 23; CEC 260).
+[^ed10]: N. del E.: es un deseo amoroso, no una afirmación doctrinal. La presencia eucarística de Cristo dura mientras subsisten las especies consagradas (CEC 1377); entre una Comunión y otra, Dios habita en el alma en gracia (Jn 14, 23; CEC 260).
 
 [^ed11]: N. del E.: pide la gracia de no ofender nunca a Dios, no la pérdida del libre albedrío: la gracia no se opone a la libertad, y cuanto más dócil es el alma a ella, más libre se hace (CEC 1742).

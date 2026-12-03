@@ -2,9 +2,9 @@
 
 *Nuevas luces sobre la caridad. El pincelito: su manera de pintar en las almas. Una oración escuchada. Las migajas que caen de la mesa de los niños. El buen samaritano. Diez minutos más preciosos que mil años de las alegrías de la tierra.*
 
-Madre querida, el buen Dios me ha concedido la gracia de penetrar las misteriosas profundidades de la caridad. Si pudiera expresar lo que comprendo, usted oiría una melodía del cielo. Pero, ¡ay!, solo tengo balbuceos infantiles y, si las palabras de Jesús no me sirvieran de apoyo, me sentiría tentada a pedirle permiso para callar.
+Madre querida, el buen Dios me ha concedido la gracia de penetrar las misteriosas profundidades de la caridad. Si pudiera expresar lo que comprendo, usted oiría una melodía del Cielo. Pero, ¡ay!, solo tengo balbuceos infantiles y, si las palabras de Jesús no me sirvieran de apoyo, me sentiría tentada a pedirle permiso para callar.
 
-Cuando el divino Maestro me dice *que dé a todo el que me pida y que deje que tomen lo que me pertenece sin reclamarlo*, pienso que no habla solo de los bienes de la tierra, sino que se refiere también a los bienes del cielo. Por lo demás, ni unos ni otros son míos: a los primeros renuncié por el voto de pobreza, y los segundos me los presta igualmente Dios, que puede quitármelos sin que me sea lícito quejarme.
+Cuando el divino Maestro me dice *que dé a todo el que me pida y que deje que tomen lo que me pertenece sin reclamarlo*, pienso que no habla solo de los bienes de la tierra, sino que se refiere también a los bienes del Cielo. Por lo demás, ni unos ni otros son míos: a los primeros renuncié por el voto de pobreza, y los segundos me los presta igualmente Dios, que puede quitármelos sin que me sea lícito quejarme.
 
 Pero los pensamientos profundos y personales, las llamas de la inteligencia y del corazón forman una riqueza a la que uno se apega como a un bien propio, que nadie tiene derecho a tocar. Por ejemplo: si comunico a una de mis hermanas alguna luz de mi oración y ella luego la da a conocer como si viniera de sí misma, parece que se apropia de mi bien; o si se dice muy bajito a la vecina, durante el recreo, una palabra ingeniosa y oportuna, y esta, sin dar a conocer su fuente, repite en voz alta esa palabra, eso parece un robo para la propietaria, que no reclama, pero tendría bastantes ganas y aprovechará la primera ocasión para hacer saber con fineza que se han apoderado de sus pensamientos.
 
@@ -79,7 +79,7 @@ Como la Cuaresma no tocaba a su fin, usted se sorprendió, Madre mía, de una pe
 
 Fuera del oficio divino, que me alegra rezar cada día, aunque muy indigna, no tengo el valor de obligarme a buscar en los libros hermosas oraciones; me duele la cabeza, ¡hay tantas! Y además, ¡todas son más hermosas unas que otras! Como no puedo, pues, rezarlas todas, y no sé cuáles escoger, hago como los niños que no saben leer: digo sencillamente al buen Dios lo que quiero decirle, y siempre me entiende.
 
-Para mí, la oración es un impulso del corazón, es una simple mirada lanzada hacia el cielo, es un grito de gratitud y de amor tanto en la prueba como en el seno de la alegría. En fin, es algo elevado, sobrenatural, que dilata el alma y la une a Dios. A veces, cuando mi espíritu se halla en una sequedad tan grande que no puedo sacar de él un solo buen pensamiento, rezo muy lentamente un *Padrenuestro* o un *Avemaría*; solo esas oraciones me arrebatan, alimentan divinamente mi alma y le bastan.
+Para mí, la oración es un impulso del corazón, es una simple mirada lanzada hacia el Cielo, es un grito de gratitud y de amor tanto en la prueba como en el seno de la alegría. En fin, es algo elevado, sobrenatural, que dilata el alma y la une a Dios. A veces, cuando mi espíritu se halla en una sequedad tan grande que no puedo sacar de él un solo buen pensamiento, rezo muy lentamente un *Padrenuestro* o un *Avemaría*; solo esas oraciones me arrebatan, alimentan divinamente mi alma y le bastan.
 
 * * * * *
 

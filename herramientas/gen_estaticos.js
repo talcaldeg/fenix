@@ -11,7 +11,8 @@
 //   - sitemap.xml: la portada, donar y cada libro; lastmod cambia solo si la página cambió.
 //   - llms.txt: el catálogo en texto plano para los sistemas de IA (llmstxt.org).
 //   - index.html: el bloque JSON-LD entre las marcas JSONLD:inicio y JSONLD:fin, y entre
-//     DESCARGAS:inicio y DESCARGAS:fin el nombre con huella con que se guarda cada EPUB.
+//     DESCARGAS:inicio y DESCARGAS:fin el nombre con huella con que se guarda cada EPUB, y entre
+//     NOVEDADES:inicio y NOVEDADES:fin la fecha de alta de cada libro (de git) para la fila Novedades.
 //   - sw.js: su VERSION, para que la app instalada se renueve al publicar.
 //
 // Uso (desde la carpeta fenix):  node herramientas/gen_estaticos.js
@@ -75,6 +76,7 @@ const MAX_MENU = 6;
   if (r.stdout.trim()) process.stdout.write(r.stdout);
 }
 const muestraDe = l => {
+  if (l.leerEnLinea === true) return null;  // con el libro entero en la web, «Hojear» sobra
   const e = (l.archivos || {}).epub;
   const f = e && path.join(RAIZ, "muestras", path.basename(e, ".epub") + ".json");
   return f && fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : null;
@@ -86,10 +88,24 @@ const vista = (l, lang) => {
   const v = (l.versiones || {})[lang];
   if (!v || l.idioma === lang) return l;
   const externos = [...(v.externos || []).map(e => ({ idioma: lang, ...e })), ...(l.externos || []).map(e => ({ idioma: l.idioma, ...e }))];
-  return { ...l, archivos: {}, comprar: [], lecturaCompleta: false, ...v, idioma: lang, externos, _ruta: `libro/${l.id}/${lang}/`, _base: "../../../" };
+  return { ...l, archivos: {}, comprar: [], lecturaCompleta: false, leerEnLinea: false, ...v, idioma: lang, externos, _ruta: `libro/${l.id}/${lang}/`, _base: "../../../" };
 };
 // Todas las páginas de libro: la de cada ficha y la de cada versión.
 const PAGINAS = D.libros.flatMap(l => [l, ...Object.keys(l.versiones || {}).map(k => vista(l, k))]);
+
+// Leer en línea: el libro entero, una página por capítulo en libro/<id>/leer/<slug>/, para que quien busca
+// en Google una frase del libro llegue a Fénix (2-dic-2026). Solo fichas con `leerEnLinea: true` y EPUB de
+// md_a_epub.py; el texto sale de herramientas/lectura_html.py (leer/<archivo>.json), que este script corre.
+const CON_LEER = D.libros.filter(l => l.leerEnLinea === true && (l.archivos || {}).epub);
+{
+  const r = require("child_process").spawnSync("python", [path.join(__dirname, "lectura_html.py"), ...CON_LEER.map(l => l.archivos.epub)], { encoding: "utf8", env: { ...process.env, PYTHONIOENCODING: "utf-8" } });
+  if (r.status !== 0){ console.error("herramientas/lectura_html.py falló:\n" + (r.stderr || r.stdout || r.error)); process.exit(1); }
+  if (r.stdout.trim()) process.stdout.write(r.stdout);
+}
+const lecturaDe = l => {
+  if (l.leerEnLinea !== true || !(l.archivos || {}).epub) return null;
+  return JSON.parse(leer(`leer/${path.basename(l.archivos.epub, ".epub")}.json`)).capitulos;
+};
 const INDEX = leer("index.html");
 
 // Lo que ya vive en index.html se toma de ahí, para no tener dos copias: favicon y escala de Delibris.
@@ -121,6 +137,7 @@ const TX = {
     biblioteca: "Biblioteca gratuita", verTodo: "Ver toda la biblioteca", abrir: "Abrir en la biblioteca",
     descargar: "Descargar", enLinea: "Leer en línea", escuchar: "Escuchar en línea", audios: "Las meditaciones, para escucharlas", comprar: "Comprar",
     ayuda: "¿Cuál elegir? El PDF se abre directo en el navegador, en cualquier celular o computador. El EPUB queda en Descargas y se lee con una aplicación de lectura (Google Play Libros en Android, Libros en iPhone, Kindle o Kobo), que deja agrandar la letra.",
+    comentarios: "Comentarios", sinComentarios: "Todavía no hay comentarios. Sé el primero en contar qué te dejó este libro.", tuNombre: "Tu nombre (opcional)", tuNombrePh: "Si lo dejas en blanco, dice Anónimo", tuComentario: "Tu comentario", publicarCom: "Enviar comentario", comentarioOk: "¡Gracias! Tu comentario ya está publicado.", cargandoCom: "Cargando comentarios…", anonimo: "Anónimo", comentarioNota: "No necesitas iniciar sesión. Tu comentario se publica de inmediato; quitamos los que ofendan.", enviando: "Enviando…", fallo: "No se pudo enviar. Inténtalo de nuevo en un momento.",
     porque: "Por qué leerlo", resumen: "Resumen", citas: "Citas", masCitas: "Ver {n} citas más", moral: "Valoración moral", sinDelibris: "Sin valoración en Delibris",
     moralNota: "Tomada de delibris.org, un sitio de reseñas (no es un juicio oficial de la Iglesia): de 1 a 6 círculos; 6 es «Sin inconvenientes».",
     verEn: "Ver en delibris.org", parecidos: "Libros parecidos", fuente: "Fuente", portada: "Portada", dominio: "dominio público, Wikimedia Commons",
@@ -136,6 +153,8 @@ const TX = {
     hojear: "Hojear las primeras páginas", primeras: "primeras páginas", volver: "Volver a la ficha del libro",
     finMuestra: "Hasta aquí las primeras páginas. Para seguir leyendo, descarga el libro completo, gratis:",
     dMuestra: (t, a) => `Lee gratis en línea las primeras páginas de «${t}» de ${a}, sin descargar nada.`,
+    leerLinea: "Leer por capítulos", indice: "Índice", anterior: "Anterior", siguiente: "Siguiente",
+    finLibro: "Fin del libro. Para leerlo sin conexión, descárgalo gratis:",
     tProp: F => `${F} gratis`, tExt: F => `${F} gratis, enlace legal`, tWeb: "Leer en línea gratis", tComprar: "Resumen y dónde comprarlo",
     sProp: F => `Gratis en ${F}`, sExt: F => `Gratis en ${F} (enlace legal)`, sWeb: "Gratis para leer en línea", sComprar: "Protegido por derechos de autor: dónde comprarlo",
     dProp: (t, a, F, ed) => `Descarga gratis «${t}» de ${a} en ${F}${ed ? ", edición Fénix" : ""}.`,
@@ -148,6 +167,7 @@ const TX = {
     biblioteca: "Free library", verTodo: "See the whole library", abrir: "Open in the library",
     descargar: "Download", enLinea: "Read online", escuchar: "Listen online", audios: "The meditations, to listen to", comprar: "Buy",
     ayuda: "Which one? The PDF opens straight away in the browser, on any phone or computer. The EPUB is saved in Downloads and is read with a reading app (Google Play Books on Android, Books on iPhone, Kindle or Kobo), which lets you enlarge the text.",
+    comentarios: "Comments", sinComentarios: "No comments yet. Be the first to say what this book meant to you.", tuNombre: "Your name (optional)", tuNombrePh: "If you leave it blank, it says Anonymous", tuComentario: "Your comment", publicarCom: "Send comment", comentarioOk: "Thank you! Your comment is now published.", cargandoCom: "Loading comments…", anonimo: "Anonymous", comentarioNota: "No sign-in needed. Your comment is published right away; we remove any that are offensive.", enviando: "Sending…", fallo: "It could not be sent. Please try again in a moment.",
     porque: "Why read it", resumen: "Summary", citas: "Quotes", masCitas: "See {n} more quotes", moral: "Moral rating", sinDelibris: "Not rated by Delibris",
     moralNota: "Taken from delibris.org, a review site (not an official judgement of the Church): from 1 to 6 circles; 6 means «No drawbacks».",
     verEn: "See on delibris.org", parecidos: "Similar books", fuente: "Source", portada: "Cover", dominio: "public domain, Wikimedia Commons",
@@ -163,6 +183,8 @@ const TX = {
     hojear: "Look inside: the first pages", primeras: "first pages", volver: "Back to the book page",
     finMuestra: "That is the end of the first pages. To keep reading, download the whole book, free:",
     dMuestra: (t, a) => `Read the first pages of «${t}» by ${a} online, free and without downloading anything.`,
+    leerLinea: "Read by chapter", indice: "Contents", anterior: "Previous", siguiente: "Next",
+    finLibro: "The end. To read it offline, download it free:",
     tProp: F => `Free ${F}`, tExt: F => `Free ${F}, legal link`, tWeb: "Read online free", tComprar: "Summary and where to buy",
     sProp: F => `Free ${F}`, sExt: F => `Free ${F} (legal link)`, sWeb: "Free to read online", sComprar: "Under copyright: where to buy it",
     dProp: (t, a, F, ed) => `Download «${t}» by ${a} free in ${F}${ed ? ", Fénix edition" : ""}.`,
@@ -247,7 +269,7 @@ const ESTILO = `
   /* Escritorio: portada grande y descargas fijas a la izquierda, texto a la derecha. Celular: título, portada, descargas y texto. */
   .ficha{display:grid; grid-template-columns:320px minmax(0,1fr); grid-template-areas:"lado cabeza" "lado cuerpo"; column-gap:44px; align-items:start}
   .ficha .lado{grid-area:lado; position:sticky; top:20px} .ficha .cabeza{grid-area:cabeza} .ficha .cuerpo{grid-area:cuerpo; max-width:640px}
-  .ficha .lado .botones{flex-direction:column} .ficha .lado .btn{justify-content:center}
+  .ficha .lado .botones{flex-direction:column} .ficha .lado .btn{justify-content:center; text-align:center}
   @media (max-width:760px){.ficha{grid-template-columns:1fr; grid-template-areas:"cabeza" "lado" "cuerpo"} .ficha .lado{position:static} .ficha img{max-width:150px} .ficha .lado .botones{flex-direction:row}}
   .ficha img{width:100%; height:auto; aspect-ratio:2/3; object-fit:cover; border-radius:10px; background:var(--chip)}
   h1{font-size:clamp(28px,5vw,38px); line-height:1.15; margin:0 0 8px}
@@ -267,8 +289,20 @@ const ESTILO = `
   .circ{display:inline-flex; gap:4px; vertical-align:middle; margin-right:8px}
   .circ i{width:12px; height:12px; border-radius:50%; border:1px solid var(--muted); opacity:.45}
   .circ i.on{background:var(--oro); border-color:var(--oro); opacity:1}
-  ul.parecidos{padding-left:20px}
-  ul.parecidos li{margin:4px 0}
+  /* Enlaces (28-nov-2026, él: «están muy feos los subrayados»): en la prosa, subrayado fino, separado de la letra y
+     tenue, que toma el color entero al pasar el mouse; en listas de títulos, sin subrayado en reposo. */
+  a{text-decoration-thickness:1px; text-underline-offset:.22em; text-decoration-color:color-mix(in srgb, currentColor 35%, transparent); transition:text-decoration-color .15s}
+  a:hover{text-decoration-color:currentColor}
+  ul.parecidos{list-style:none; padding:0; margin:0 0 8px; border-top:1px solid var(--line)}
+  ul.parecidos li{margin:0; padding:9px 0; border-bottom:1px solid var(--line); color:var(--muted); font-size:16px; line-height:1.4}
+  ul.parecidos a{font-weight:600; font-size:17px; text-decoration:none}
+  ul.parecidos a:hover{text-decoration:underline}
+  p.ver-seccion{margin:10px 0 0}
+  p.ver-seccion a{font:600 16px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none}
+  p.ver-seccion a:hover{text-decoration:underline}
+  .creditos{margin-top:28px; padding-top:14px; border-top:1px solid var(--line)}
+  .creditos .meta{margin:0 0 6px; font-size:14px}
+  .creditos a{color:inherit}
 ${PIE_CSS}
   /* Menú de la biblioteca (mismas reglas que index.html): en una fila sobre 960 px y bajo «Menú» en el celular. */
   nav.menu{display:flex; align-items:center; gap:2px; white-space:nowrap; margin-left:auto}
@@ -334,6 +368,64 @@ const SCRIPT_COMPARTIR = `<script>
 b.onclick=async function(){var d=b.dataset,u=d.url;
 if(navigator.share){try{await navigator.share({title:d.titulo,text:d.texto,url:u})}catch(e){}return}
 try{await navigator.clipboard.writeText(u);document.getElementById("avisoCompartir").textContent=d.copiado}catch(e){prompt(d.copia,u)}};})();
+</script>`;
+
+// ---------- comentarios ----------
+// Se publican al tiro (él, 28-nov-2026) en una Google Sheet por Apps Script (herramientas/comentarios_gs/, URL en
+// FENIX.contacto.comentarios) y la revisión de ofensivos es posterior (herramientas/comentarios.py). La página no
+// trae los comentarios impresos: los pide al acercarse a #comentarios (IntersectionObserver), sin frenar la carga.
+// Sin JavaScript el formulario hace un POST normal y el Apps Script responde con un enlace de vuelta al libro.
+const API_COMENTARIOS = (D.contacto || {}).comentarios || "";
+const bloqueComentarios = (l, lang) => {
+  const x = TX[lang];
+  if (!API_COMENTARIOS) return "";
+  return `<h2 id="comentarios">${esc(x.comentarios)}</h2>
+      <ul class="comentarios" aria-live="polite" data-api="${esc(API_COMENTARIOS)}" data-id="${esc(l.id)}" data-lang="${lang}" data-anonimo="${esc(x.anonimo)}" data-vacio="${esc(x.sinComentarios)}"><li class="meta vacio">${esc(x.cargandoCom)}</li></ul>
+      <form class="comentar" method="post" action="${esc(API_COMENTARIOS)}" data-ok="${esc(x.comentarioOk)}" data-enviando="${esc(x.enviando)}" data-fallo="${esc(x.fallo)}">
+        <input type="hidden" name="id_fenix" value="${esc(l.id)}"><input type="hidden" name="idioma" value="${lang}"><input type="hidden" name="volver" value="${urlLibro(l)}#comentarios">
+        <input type="text" name="_honey" class="oculto" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label>${esc(x.tuComentario)}<textarea name="comentario" required maxlength="2000"></textarea></label>
+        <label>${esc(x.tuNombre)}<input name="nombre" maxlength="60" autocomplete="nickname" placeholder="${esc(x.tuNombrePh)}"></label>
+        <button class="btn prim" type="submit">${esc(x.publicarCom)}</button>
+        <p class="meta">${esc(x.comentarioNota)}</p>
+        <p class="estado" role="status"></p>
+      </form>`;
+};
+const ESTILO_COMENTARIOS = `
+  .comentarios{list-style:none; margin:0; padding:0; display:grid; gap:12px}
+  .comentarios li{border-left:3px solid var(--line); padding:2px 0 2px 12px}
+  .comentarios li.vacio{border:0; padding:0}
+  .comentarios p{margin:0; white-space:pre-line}
+  .comentarios .meta{margin:4px 0 0}
+  form.comentar{display:grid; gap:10px; max-width:620px; margin-top:16px}
+  form.comentar label{display:grid; gap:4px; font-weight:600; font-size:15px}
+  form.comentar input, form.comentar textarea{font:inherit; font-weight:400; padding:10px 12px; border:1px solid var(--line); border-radius:10px; background:var(--card, transparent); color:inherit}
+  form.comentar textarea{min-height:110px; resize:vertical}
+  form.comentar .btn{justify-self:start}
+  form.comentar .meta, form.comentar .estado{margin:0}
+  .oculto{position:absolute; left:-9999px}
+  .estado{font-size:15px; min-height:20px} .estado.ok{color:var(--oro); font-weight:600} .estado.err{color:var(--vino); font-weight:600}`;
+// Con JavaScript: la lista se pide al acercarse (600 px antes) y el envío no sale de la página (cuerpo text/plain,
+// sin preflight CORS, que Apps Script no atiende); el comentario propio aparece arriba al tiro.
+const SCRIPT_COMENTAR = `<script>
+(function(){var u=document.querySelector("ul.comentarios[data-api]"),f=document.querySelector("form.comentar");if(!u||!f)return;
+var D=u.dataset,cargado=false;
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function fecha(s){var d=new Date(s);return isNaN(d)?"":d.toLocaleDateString(D.lang==="en"?"en-GB":"es-CL",{day:"numeric",month:"long",year:"numeric"})}
+function item(c,propio){var fe=fecha(c.fecha);return'<li'+(propio?' class="propio"':'')+'><p>'+esc(c.texto)+'</p><p class="meta">'+esc(c.nombre||D.anonimo)+(fe?" · "+esc(fe):"")+"</p></li>"}
+function vacio(){return'<li class="meta vacio">'+esc(D.vacio)+"</li>"}
+function cargar(){if(cargado)return;cargado=true;
+fetch(D.api+"?id="+encodeURIComponent(D.id)).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
+var cs=(j&&j.comentarios)||[],pr=Array.prototype.map.call(u.querySelectorAll("li.propio"),function(li){return li.outerHTML}).join("");
+u.innerHTML=pr+(cs.length?cs.map(function(c){return item(c)}).join(""):(pr?"":vacio()))}).catch(function(){if(!u.querySelector("li.propio"))u.innerHTML=vacio()})}
+if("IntersectionObserver"in window){var o=new IntersectionObserver(function(es){if(es.some(function(e){return e.isIntersecting})){o.disconnect();cargar()}},{rootMargin:"600px 0px"});o.observe(u)}else cargar();
+f.addEventListener("submit",async function(e){e.preventDefault();if(f._honey.value)return;
+var s=f.querySelector(".estado"),b=f.querySelector("button"),d=Object.fromEntries(new FormData(f));delete d._honey;delete d.volver;
+s.className="estado";s.textContent=f.dataset.enviando;b.disabled=true;
+try{var r=await fetch(f.action,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(d)});var j=await r.json();
+if(!j.ok||!j.comentario)throw 0;Array.prototype.forEach.call(u.querySelectorAll("li.vacio"),function(li){li.remove()});
+u.insertAdjacentHTML("afterbegin",item(j.comentario,true));s.className="estado ok";s.textContent=f.dataset.ok;f.reset()}
+catch(x){s.className="estado err";s.textContent=f.dataset.fallo}finally{b.disabled=false}});})();
 </script>`;
 
 // La medición (GoatCounter) se copia tal cual del bloque MEDICION de index.html, para que haya una sola versión.
@@ -411,6 +503,18 @@ function bloqueLectura(d, lang){
   </section>`;
 }
 
+// Una segunda edición en el mismo idioma tiene archivos propios, no una segunda entrada en el feed del lector.
+function edicionAdicional(l, lang){
+  const e = l.edicionAdicional;
+  if (!e || e.idioma !== lang) return null;
+  const rutas = Object.entries(e.archivos || {});
+  if (rutas.length !== 2 || !["epub", "pdf"].every(f => {
+    const u = e.archivos[f];
+    return typeof u === "string" && new RegExp(`^libros/[a-z0-9-]+[.]${f}$`).test(u) &&
+      !Object.values(l.archivos || {}).includes(u) && fs.statSync(path.join(RAIZ, u)).isFile();
+  })) throw new Error(`Archivos no válidos para la edición adicional de ${l.id}`);
+  return e;
+}
 function paginaLibro(l){
   const lang = l.idioma, x = TX[lang];
   const resumen = l.resumen[lang] || l.resumen.es;
@@ -429,12 +533,15 @@ function paginaLibro(l){
   const raizL = porId(l.id);
   const otra = raizL ? [raizL, ...Object.keys(raizL.versiones || {}).map(k => vista(raizL, k))].find(p => p.idioma !== lang) : null;
   const otraUrl = otra ? B + (otra._ruta || "libro/" + otra.id + "/") : null;
+  const adicional = edicionAdicional(l, lang);
   const botones = [
     ...Object.entries(l.idioma === lang ? (l.archivos || {}) : {}).map(([f, u]) => `<a class="btn prim" href="${B}${esc(u)}" data-archivo ${attrArchivo(f, u)}>${esc(x.descargar)} ${f.toUpperCase()}</a>`),
+    ...(adicional ? [`<a class="btn" href="#traduccion-fenix">${esc(adicional.titulo)} · ${esc(adicional.traductor)}</a>`] : []),
     // Leer en el lector del sitio (lector/): guarda el libro en el teléfono y se lee sin conexión.
     ...(l.idioma === lang && (l.archivos || {}).epub ? [`<a class="btn" href="${B}lector/#fenix=${encodeURIComponent(l.id)}&amp;l=${l.idioma}">${lang === "en" ? "Read here" : "Leer aquí"}</a>`] : []),
     ...(lectura ? [`<a class="btn" href="#texto-completo">${lang === "en" ? "Read full text" : "Leer el texto completo"}</a>`] : []),
     ...(muestraDe(l) ? [`<a class="btn" href="muestra/">${esc(x.hojear)}</a>`] : []),
+    ...(lecturaDe(l) ? [`<a class="btn" href="#leer-en-linea">${esc(x.leerLinea)}</a>`] : []),
     ...externosEn(l, lang).sort((a, b) => (b.formato === "epub") - (a.formato === "epub")).map(e => `<a class="btn prim" href="${esc(e.url)}" rel="noopener">${e.formato === "web" ? esc(e.escuchar ? x.escuchar : x.enLinea) : esc(x.descargar) + " " + esc(e.formato.toUpperCase())} · ${esc(e.texto)}</a>`),
     ...(l.idioma === lang ? (l.comprar || []) : []).map(c => `<a class="btn" href="${esc(c.url)}" rel="noopener">${esc(x.comprar)} · ${esc(c.texto)}</a>`)
   ];
@@ -460,6 +567,13 @@ function paginaLibro(l){
         url: urlLibro(l),
         isAccessibleForFree: of.tipo !== "comprar",
         ...(of.tipo === "prop" || of.tipo === "ext" ? { bookFormat: "https://schema.org/EBook", workExample: [
+          ...(adicional ? [{ "@type": "Book", name: l.titulo, bookEdition: adicional.titulo,
+            author: { "@type": "Person", name: adicional.autor },
+            translator: { "@type": "Organization", name: adicional.traductor }, inLanguage: lang,
+            url: urlLibro(l) + "#traduccion-fenix", bookFormat: "https://schema.org/EBook",
+            isAccessibleForFree: true,
+            encoding: Object.entries(adicional.archivos).map(([f,u]) => ({ "@type": "MediaObject", encodingFormat: TIPO_MIME[f], contentUrl: SITIO + u }))
+          }] : []),
           ...of.propios.map(f => ({ "@type": "Book", bookFormat: "https://schema.org/EBook", inLanguage: lang, encodingFormat: TIPO_MIME[f], url: SITIO + l.archivos[f], isAccessibleForFree: true })),
           ...(of.tipo === "ext" ? of.descargas : []).map(e => ({ "@type": "Book", bookFormat: "https://schema.org/EBook", inLanguage: lang, ...(TIPO_MIME[e.formato] ? { encodingFormat: TIPO_MIME[e.formato] } : {}), url: e.url, isAccessibleForFree: true, provider: { "@type": "Organization", name: sitioCorto(e.texto) } }))
         ] } : {}),
@@ -505,7 +619,7 @@ ${FUENTES}
 <script type="application/ld+json">
 ${JSON.stringify(ld, null, 2)}
 </script>
-<style>${estilo(B)}
+<style>${estilo(B)}${ESTILO_COMENTARIOS}
 </style>
 </head>
 <body>
@@ -523,31 +637,43 @@ ${cabecera(lang, B, otraUrl)}
       <p class="meta">${esc(l.autor)} · ${esc(l.anio).replace(/ /g, "\u00a0")} · ${urlCat ? `<a href="${urlCat}">${esc(x.cat[l.categoria])}</a>` : esc(x.cat[l.categoria])}</p>${otra ? `
       <p class="meta">${esc(x.tambien)}: <a href="${otraUrl}" hreflang="${otra.idioma}" lang="${otra.idioma}">${esc(otra.titulo)}</a></p>` : ""}${avisoPreventa(l, lang)}
     </div>
-    <div class="cuerpo">
+    <div class="cuerpo">${adicional ? `
+      <section id="traduccion-fenix" aria-labelledby="titulo-traduccion-fenix">
+        <h2 id="titulo-traduccion-fenix">${esc(adicional.titulo)} · ${esc(adicional.traductor)}</h2>
+        <p>${esc(adicional.descripcion)}</p>
+        <div class="botones">${Object.entries(adicional.archivos).map(([f, u]) => `<a class="btn prim" href="${B}${esc(u)}" data-archivo ${attrArchivo(f,u)}>${esc(x.descargar)} ${f.toUpperCase()} · ${esc(adicional.titulo.toLowerCase())}</a>`).join("")}</div>
+        <p class="ayuda">Para leer esta traducción en Lector Fénix, descarga el EPUB e impórtalo como archivo.</p>
+        <blockquote>${esc(adicional.cita)}</blockquote>
+        <p class="meta">${esc(adicional.locus)} · ${esc(adicional.traductor)}</p>
+      </section>` : ""}
       ${l.porque ? `<h2>${esc(x.porque)}</h2>
       <p>${esc(l.porque[lang] || l.porque.es)}</p>` : ""}
       <h2>${esc(x.resumen)}</h2>
-      <p>${esc(resumen)}</p>${(l.audios || []).length && l.idioma === lang ? `
+      <p>${esc(resumen)}</p>${lecturaDe(l) ? `
+      <h2 id="leer-en-linea">${esc(x.leerLinea)}</h2>
+      <ul class="parecidos">${lecturaDe(l).map(c => `<li><a href="leer/${c.slug}/">${esc(c.titulo)}</a></li>`).join("")}</ul>` : ""}${(l.audios || []).length && l.idioma === lang ? `
       <h2>${esc(x.audios)}</h2>
       <ol class="audios">${l.audios.map(a => `<li><a href="${esc(a.url)}" rel="noopener">${esc(a.titulo)}</a></li>`).join("")}</ol>` : ""}
       ${l.editorial ? `<h2>${esc(x.edFenix)}</h2>\n      <p>${esc(l.editorial[lang] || l.editorial.es)}</p>` : ""}${l.encuadernador && !l.editorial ? `\n      <h2>${esc(x.preparado)}</h2>\n      <p>${esc(l.encuadernador)}</p>` : ""}
-      ${(l.citas || []).length ? `<h2>${esc(x.citas)}</h2>\n      ${l.citas.slice(0, 2).map(c => `<blockquote>${esc(c)}</blockquote>`).join("\n      ")}${l.citas.length > 2 ? `\n      <details class="citas"><summary>${esc(x.masCitas.replace("{n}", l.citas.length - 2))}</summary>${l.citas.slice(2).map(c => `<blockquote>${esc(c)}</blockquote>`).join("")}</details>` : ""}` : ""}
+      ${(l.citas || []).length ? `<h2>${esc(x.citas)}${adicional ? " · traducción de fray Luis de Granada" : ""}</h2>\n      ${l.citas.slice(0, 2).map(c => `<blockquote>${esc(c)}</blockquote>`).join("\n      ")}${l.citas.length > 2 ? `\n      <details class="citas"><summary>${esc(x.masCitas.replace("{n}", l.citas.length - 2))}</summary>${l.citas.slice(2).map(c => `<blockquote>${esc(c)}</blockquote>`).join("")}</details>` : ""}` : ""}
       <h2>${esc(x.moral)}</h2>
       ${d ? `<p><span class="circ" aria-hidden="true">${[1, 2, 3, 4, 5, 6].map(n => `<i class="${n <= d.valor ? "on" : ""}"></i>`).join("")}</span><strong>${d.valor} ${esc(x.de)} 6</strong>: ${esc(textoDelibris(d, lang))}. <a href="${esc(d.url)}" rel="noopener">${esc(x.verEn)}</a></p>` : `<p>${esc(x.sinDelibris)}</p>`}
       <p class="meta">${esc(x.moralNota)}</p>
+      ${bloqueComentarios(l, lang)}
       ${parecidos.length ? `<h2>${esc(x.parecidos)}</h2>\n      <ul class="parecidos">${parecidos.map(p => `<li><a href="${l._ruta ? "../../" : "../"}${esc((vista(p, lang)._ruta || "libro/" + p.id + "/").slice(6))}">${esc(p.titulo)}</a> · ${esc(p.autor)}</li>`).join("")}</ul>` : ""}${mas.length ? `
       <h2>${esc(x.masEn(x.cat[l.categoria]))}</h2>
       <ul class="parecidos mas-cat">${mas.map(p => `<li><a href="${B}${esc(p._ruta || "libro/" + p.id + "/")}">${esc(p.titulo)}</a> · ${esc(p.autor)}</li>`).join("")}</ul>
-      <p class="meta"><a href="${urlCat}">${esc(x.verSeccion(enCategoria(l.categoria, lang).length))}</a></p>` : ""}
+      <p class="ver-seccion"><a href="${urlCat}">${esc(x.verSeccion(enCategoria(l.categoria, lang).length))} →</a></p>` : ""}
       <div class="botones"><a class="btn" href="${B}?${lang === "en" ? "l=en&amp;" : ""}abrir=${encodeURIComponent(l.id)}">${esc(x.abrir)}</a><a class="btn" href="${inicio}#biblioteca">${esc(x.verTodo)}</a></div>
-      ${l.fuente ? `<p class="meta">${esc(x.fuente)}: <a href="${esc(l.fuente.url)}" rel="noopener">${esc(l.fuente.texto)}</a></p>` : ""}
-      ${l.imagen ? `<p class="meta">${esc(x.portada)}: <a href="${esc(l.imagen.url)}" rel="noopener">${esc(l.imagen.credito[lang] || l.imagen.credito.es)}</a> (${esc(l.imagen.aviso ? (l.imagen.aviso[lang] || l.imagen.aviso.es) : x.dominio)})</p>` : ""}${lectura ? "\n      " + bloqueLectura(lectura, lang) : ""}
+      ${l.fuente || l.imagen ? `<div class="creditos">` : ""}${l.fuente ? `<p class="meta">${esc(x.fuente)}: <a href="${esc(l.fuente.url)}" rel="noopener">${esc(l.fuente.texto)}</a></p>` : ""}
+      ${l.imagen ? `<p class="meta">${esc(x.portada)}: <a href="${esc(l.imagen.url)}" rel="noopener">${esc(l.imagen.credito[lang] || l.imagen.credito.es)}</a> (${esc(l.imagen.aviso ? (l.imagen.aviso[lang] || l.imagen.aviso.es) : x.dominio)})</p>` : ""}${l.fuente || l.imagen ? `</div>` : ""}${lectura ? "\n      " + bloqueLectura(lectura, lang) : ""}
     </div>
   </div>
 </main>
 ${pieDePagina(lang, B)}
 ${SCRIPT_TEMA}
 ${SCRIPT_COMPARTIR}
+${SCRIPT_COMENTAR}
 ${AVISO_EPUB}
 ${MEDICION}
 </body>
@@ -631,6 +757,82 @@ ${SCRIPT_TEMA}
 // Si se llegó desde la ficha del sitio, Volver regresa ahí (con la biblioteca detrás) en vez de abrir la página suelta.
 document.getElementById("volver").onclick=function(e){try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){e.preventDefault();history.back()}}catch(err){}};
 </script>
+${AVISO_EPUB}
+${MEDICION}
+</body>
+</html>
+`;
+}
+
+// Leer en línea: un capítulo por página, con el mismo molde liviano de «Hojear» (sin imágenes ni JavaScript
+// propio) pero indexable, con sus notas al final y enlaces al anterior, al siguiente y al índice de la ficha.
+function paginaCapitulo(l, caps, i){
+  const lang = l.idioma, x = TX[lang], c = caps[i];
+  const B = (l._base || "../../") + "../../";
+  const inicio = B + (lang === "en" ? "?l=en" : "");
+  const url = urlLibro(l) + "leer/" + c.slug + "/";
+  const titulo = `${c.titulo} - ${l.titulo}, ${autorCorto(l.autor)} | Proyecto Fénix`;
+  const descripcion = recortar(c.descripcion, 158);
+  const imagen = l.imagen ? abs(l.imagen.src) : SITIO + "img/compartir.jpg";
+  const ant = caps[i - 1], sig = caps[i + 1];
+  const descargas = Object.entries(l.archivos || {}).map(([f, u]) => `<a class="btn prim" href="${B}${esc(u)}" data-archivo ${attrArchivo(f, u)}>${esc(x.descargar)} ${f.toUpperCase()}</a>`);
+  const ld = { "@context": "https://schema.org", "@type": "Chapter", name: c.titulo, url, inLanguage: lang, position: i + 1,
+    author: { "@type": "Person", name: l.autor }, isAccessibleForFree: true, isPartOf: { "@type": "Book", "@id": urlLibro(l) + "#libro", name: l.titulo, url: urlLibro(l) } };
+  return `<!doctype html>
+<html lang="${lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(titulo)}</title>
+${FAVICON}
+${pwaEn(B)}
+<meta name="description" content="${esc(descripcion)}">
+<meta name="color-scheme" content="light dark">
+${FUENTES}
+<link rel="canonical" href="${url}">${ant ? `\n<link rel="prev" href="../${ant.slug}/">` : ""}${sig ? `\n<link rel="next" href="../${sig.slug}/">` : ""}
+<meta property="og:type" content="book">
+<meta property="og:site_name" content="Proyecto Fénix">
+<meta property="og:title" content="${esc(c.titulo + " - " + l.titulo)}">
+<meta property="og:description" content="${esc(descripcion)}">
+<meta property="og:url" content="${url}">
+<meta property="og:image" content="${esc(imagen)}">
+<!-- Generada por herramientas/gen_estaticos.js desde leer/ (herramientas/lectura_html.py). No editar a mano. -->
+<script type="application/ld+json">${JSON.stringify(ld)}</script>
+<style>${estilo(B)}
+  .lectura{max-width:680px; margin:0 auto}
+  .lectura .volver{display:inline-block; margin:0 0 18px; font:600 15px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none}
+  .lectura .meta{margin-bottom:28px}
+  .texto{font-size:19px; line-height:1.75; hyphens:auto; -webkit-hyphens:auto; overflow-wrap:break-word}
+  .texto p{margin:0 0 1em}
+  .texto h2,.texto h3{text-align:center; hyphens:manual; -webkit-hyphens:manual; line-height:1.35; margin:2em 0 1em; font-size:21px}
+  .texto blockquote{font-style:normal; border-left-color:var(--line)}
+  .texto .ref{text-decoration:none} .texto sup{line-height:0}
+  .texto .notas{margin-top:2.5em; padding-top:1em; border-top:1px solid var(--line); font-size:16px; line-height:1.55; color:var(--muted)}
+  .texto .notas p{margin:0 0 .6em}
+  .pasos{display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-top:36px}
+  .pasos a{font:600 15px/1.4 var(--letra); font-size-adjust:.46; text-decoration:none; max-width:48%}
+  .pasos .sig{margin-left:auto; text-align:right}
+  .fin{margin-top:40px; padding:20px; border:1px solid var(--line); border-radius:12px; background:var(--card)}
+  .fin p{margin:0; font:16px/1.5 var(--letra); font-size-adjust:.46}
+</style>
+</head>
+<body>
+<header><div class="wrap barra"><a class="marca" href="${inicio}"><img src="${B}img/favicon.svg" alt="" width="28" height="28">Proyecto Fénix</a><button class="pildora" id="btnTema" type="button" aria-label="${esc(x.tema)}" title="${esc(x.tema)}">◐</button></div></header>
+<main class="wrap"><article class="lectura">
+  <a class="volver" href="../../">← ${esc(l.titulo)}</a>
+  <h1>${esc(c.titulo)}</h1>
+  <p class="meta">${esc(l.titulo)} · ${esc(l.autor)}</p>
+  <div class="texto">
+${c.html}
+  </div>
+  <nav class="pasos" aria-label="${esc(x.indice)}">${ant ? `<a href="../${ant.slug}/">← ${esc(ant.titulo)}</a>` : `<a href="../../#leer-en-linea">← ${esc(x.indice)}</a>`}${sig ? `<a class="sig" href="../${sig.slug}/">${esc(sig.titulo)} →</a>` : ""}</nav>${sig ? "" : `
+  <div class="fin">
+    <p>${esc(x.finLibro)}</p>
+    <div class="botones">${descargas.join("")}</div>
+  </div>`}
+</article></main>
+${pieDePagina(lang, B)}
+${SCRIPT_TEMA}
 ${AVISO_EPUB}
 ${MEDICION}
 </body>
@@ -815,6 +1017,20 @@ for (const l of PAGINAS){
   if (m){ conMuestra.add(urlLibro(l) + "muestra/"); if (escribirSiCambia(dir + "index.html", paginaMuestra(l, m))) cambiadas.add(urlLibro(l) + "muestra/"); }
   else if (fs.existsSync(path.join(RAIZ, dir))) { fs.rmSync(path.join(RAIZ, dir), { recursive: true }); console.log("borrada " + dir); }
 }
+// Leer en línea: una página por capítulo; los capítulos que ya no están (o el libro que dejó de tenerla) se borran.
+const conLeer = [];
+for (const l of PAGINAS){
+  const caps = lecturaDe(l), dir = (l._ruta || `libro/${l.id}/`) + "leer/";
+  const vigentes = new Set((caps || []).map(c => c.slug));
+  if (fs.existsSync(path.join(RAIZ, dir)))
+    for (const s of fs.readdirSync(path.join(RAIZ, dir)))
+      if (!vigentes.has(s)) { fs.rmSync(path.join(RAIZ, dir, s), { recursive: true }); console.log("borrada " + dir + s); }
+  (caps || []).forEach((c, i) => {
+    const u = urlLibro(l) + "leer/" + c.slug + "/";
+    conLeer.push(u);
+    if (escribirSiCambia(dir + c.slug + "/index.html", paginaCapitulo(l, caps, i))) cambiadas.add(u);
+  });
+}
 // Secciones: una página por categoría e idioma (ver rutaCat); la de una categoría que quedó vacía se borra.
 function paginaCategoria(cat, lang){
   const x = TX[lang], B = lang === "en" ? "../../../" : "../../";
@@ -979,12 +1195,55 @@ const descargas = `<!-- DESCARGAS:inicio - lo genera herramientas/gen_estaticos.
 const conDescargas = conJsonld.includes("<!-- DESCARGAS:inicio")
   ? conJsonld.replace(/<!-- DESCARGAS:inicio[\s\S]*?<!-- DESCARGAS:fin -->/, descargas)
   : conJsonld.replace("<!-- JSONLD:fin -->", "<!-- JSONLD:fin -->\n" + descargas);
+// Novedades (2-dic-2026, como «Recién agregado» de Netflix): fecha en que cada libro llegó a cada sitio, sacada de
+// git para que nadie tenga que anotarla. ES y EN por separado: la versión en otro idioma de una ficha vieja es
+// novedad en ese sitio desde el día en que se subió su EPUB. Lo que aún no está en git (el libro que se publica
+// ahora) lleva la fecha de hoy. La portada pinta la fila «Novedades» y la cinta «Nuevo» con esto.
+function fechasDeAlta(){
+  const git = args => require("child_process").execFileSync("git", args, { cwd: RAIZ, encoding: "utf8", maxBuffer: 1 << 28, stdio: ["ignore", "pipe", "ignore"] });
+  const idFecha = {}, archFecha = {};
+  let f = null;
+  try {
+    for (const ln of git(["log", "--reverse", "--format=@@@%cs", "-p", "-U0", "--", "datos.js"]).split("\n")) {
+      if (ln.startsWith("@@@")) { f = ln.slice(3); continue; }
+      const m = ln.match(/^\+\s*"?id"?\s*:\s*"([^"]+)"/);
+      if (m && !idFecha[m[1]]) idFecha[m[1]] = f;
+    }
+    // Sigue los renombres: un EPUB rebautizado conserva la fecha del nombre viejo.
+    for (const ln of git(["log", "--reverse", "-M", "--diff-filter=AR", "--format=@@@%cs", "--name-status", "--", "libros"]).split("\n")) {
+      if (ln.startsWith("@@@")) { f = ln.slice(3); continue; }
+      const p = ln.split("\t");
+      if (p[0] === "A" && !archFecha[p[1]]) archFecha[p[1]] = f;
+      if (p[0] && p[0][0] === "R" && !archFecha[p[2]]) archFecha[p[2]] = archFecha[p[1]] || f;
+    }
+  } catch (e) { console.warn("Novedades: sin historial de git, la portada no muestra la fila (" + e.message.split("\n")[0] + ")"); return {}; }
+  const hoy = new Date().toLocaleDateString("sv-SE", { timeZone: "America/Santiago" });
+  const res = { es: {}, en: {} };
+  for (const l of D.libros) for (const lang of ["es", "en"]) {
+    const v = l.idioma === lang ? l : (l.versiones || {})[lang];
+    if (!v) continue;
+    let fecha = [l.id, ...(l.alias || [])].map(i => idFecha[i]).filter(Boolean).sort()[0] || hoy;
+    const epub = Object.values(v.archivos || {}).find(u => /\.epub$/.test(u));
+    if (l.idioma !== lang && epub) fecha = archFecha[epub] || hoy;
+    res[lang][l.id] = fecha;
+  }
+  return res;
+}
+const novedades = `<!-- NOVEDADES:inicio - lo genera herramientas/gen_estaticos.js desde el historial de git; no editar a mano -->
+<script>window.AGREGADOS = ${JSON.stringify(fechasDeAlta())};</script>
+<!-- NOVEDADES:fin -->`;
+const conNovedades = conDescargas.includes("<!-- NOVEDADES:inicio")
+  ? conDescargas.replace(/<!-- NOVEDADES:inicio[\s\S]*?<!-- NOVEDADES:fin -->/, novedades)
+  : conDescargas.replace("<!-- DESCARGAS:fin -->", "<!-- DESCARGAS:fin -->\n" + novedades);
 // Campaña: la banda del inicio (#campana) toma fecha, enlace e ids de las constantes de arriba; la ficha de
 // index.html lee de esa banda si el libro va en la preventa, y deja de avisar cuando la banda se quita.
 const reBanda = /(<div class="caja banda campana" id="campana")[^>]*>([\s\S]*?<a class="btn prim" href=")[^"]*(")/;
-if (!reBanda.test(conDescargas)) throw new Error("index.html no tiene la banda #campana con su botón");
-const indexNuevo = conDescargas.replace(reBanda, `$1 data-hasta="${CAMPANA_HASTA}" data-libros="${CAMPANA_LIBROS.join(",")}">$2${CAMPANA_URL}$3`);
+if (!reBanda.test(conNovedades)) throw new Error("index.html no tiene la banda #campana con su botón");
+const indexNuevo = conNovedades.replace(reBanda, `$1 data-hasta="${CAMPANA_HASTA}" data-libros="${CAMPANA_LIBROS.join(",")}">$2${CAMPANA_URL}$3`);
 if (escribirSiCambia("index.html", indexNuevo)) cambiadas.add(SITIO);
+
+// Los comentarios ya no se imprimen ni se copian a comentarios/<id>.json (viven en la Google Sheet): se borra lo viejo.
+if (fs.existsSync(path.join(RAIZ, "comentarios"))) fs.rmSync(path.join(RAIZ, "comentarios"), { recursive: true, force: true });
 
 // ---------- lector/catalogo.json ----------
 // Lo que el lector (lector/) puede bajar de Fénix: cada EPUB propio, en su idioma, con la huella SHA-256
@@ -1029,8 +1288,8 @@ const hoy = new Date().toISOString().slice(0, 10);
 const previo = fs.existsSync(path.join(RAIZ, "sitemap.xml")) ? leer("sitemap.xml") : "";
 const lastmodPrevio = {};
 for (const m of previo.matchAll(/<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)) lastmodPrevio[m[1]] = m[2];
-// Las muestras no van: llevan noindex (ver paginaMuestra). Las secciones sí.
-const urls = [SITIO, SITIO + "dona/", SITIO + "dona/en/", ...CATS.map(c => SITIO + rutaCat(c.cat, c.lang)), ...PAGINAS.map(urlLibro)];
+// Las muestras no van: llevan noindex (ver paginaMuestra). Las secciones y los capítulos de Leer en línea sí.
+const urls = [SITIO, SITIO + "dona/", SITIO + "dona/en/", ...CATS.map(c => SITIO + rutaCat(c.cat, c.lang)), ...PAGINAS.map(urlLibro), ...conLeer];
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(u => `  <url>

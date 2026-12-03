@@ -1,0 +1,5 @@
+En 1839, un canónigo entra en Casa Velha para consultar el archivo de un ministro del primer emperador del Brasil. Los papeles se quedan en el gabinete: lo que termina contándonos es la historia de Félix y Lalau. Entre una y otra historia está el relato de un hombre convencido de que sabe leer lo que sucede a su alrededor.
+
+Machado de Assis publicó la novela con el título *Casa Velha* en la revista carioca *A Estação*, del 15 de enero de 1885 al 28 de febrero de 1886. Esta traducción abarca los diez capítulos de la obra. Se hizo directamente del portugués, a partir del texto que ofrece la Biblioteca Digital de Literatura de la Universidad Federal de Santa Catarina, con cotejo de pasajes del folletín. No se reproduce el prólogo de la primera edición en libro, que pertenece a Lúcia Miguel Pereira.
+
+La edición conserva los nombres portugueses y las formas familiares que usa el narrador. Las dos notas explican alusiones textuales; no pertenecen al original. La litografía de Jean-Baptiste Debret representa una casa de ciudad y otra de campo en el Brasil decimonónico; se incluye como ilustración de época, no como retrato de Casa Velha.

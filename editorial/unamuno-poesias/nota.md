@@ -1,0 +1,3 @@
+Este primer poemario de Miguel de Unamuno, publicado en 1907, reúne versos de la vida familiar, del paisaje y de la lucha interior. Empieza con una despedida a los propios cantos y termina con las versiones de Carducci, Leopardi, Coleridge y Maragall que el poeta explicó en sus notas.
+
+La edición sigue el volumen impreso por José Rojas en Bilbao. Incluye el catálogo preliminar de obras, los dieciséis grupos, las 102 composiciones y las notas del autor. El índice navegable conserva el orden del cuerpo e incorpora «Al sueño» y «La sacerdotisa», que el índice de 1907 omitió. Se regularizan tildes y signos tipográficos sin alterar la división de los versos ni el vocabulario de la edición histórica.

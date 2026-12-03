@@ -8,7 +8,7 @@ Hija de la luz, comprendí que mis deseos de serlo todo, de abrazar todas las vo
 
 Señor, no puedo profundizar mi petición, ¡temería verme aplastada bajo el peso de mis deseos audaces! Mi excusa es mi título de *niña*: los niños no reflexionan sobre el alcance de sus palabras. Sin embargo, si su padre, si su madre suben al trono y poseen inmensos tesoros, no vacilan en contentar los deseos de los pequeños seres a quienes quieren más que a sí mismos. Para darles gusto, hacen locuras, llegan incluso a la debilidad.
 
-Pues bien, yo soy la hija de la santa Iglesia. La Iglesia es reina, puesto que es tu Esposa, ¡oh divino Rey de reyes! No son las riquezas ni la gloria (ni siquiera la gloria del cielo) lo que reclama mi corazón. La gloria pertenece por derecho a mis hermanos: los Ángeles y los Santos. Mi gloria será el reflejo que irradie de la frente de mi Madre. ¡Lo que pido es *el amor*! Ya no sé más que una cosa: *amarte*, ¡oh Jesús! Las obras brillantes me están vedadas, no puedo predicar el Evangelio ni derramar mi sangre... ¿qué importa? Mis hermanos trabajan en mi lugar, y yo, *niñita*, me mantengo muy cerca del trono real, *amo* por los que combaten.
+Pues bien, yo soy la hija de la santa Iglesia. La Iglesia es reina, puesto que es tu Esposa, ¡oh divino Rey de reyes! No son las riquezas ni la gloria (ni siquiera la gloria del Cielo) lo que reclama mi corazón. La gloria pertenece por derecho a mis hermanos: los Ángeles y los Santos. Mi gloria será el reflejo que irradie de la frente de mi Madre. ¡Lo que pido es *el amor*! Ya no sé más que una cosa: *amarte*, ¡oh Jesús! Las obras brillantes me están vedadas, no puedo predicar el Evangelio ni derramar mi sangre... ¿qué importa? Mis hermanos trabajan en mi lugar, y yo, *niñita*, me mantengo muy cerca del trono real, *amo* por los que combaten.
 
 Pero ¿cómo daré testimonio de mi amor, puesto que el amor se prueba con obras? ¡Pues bien! *la niñita arrojará flores...* embalsamará con sus perfumes el trono divino, ¡cantará con su voz argentina el cántico del amor!
 
@@ -26,7 +26,7 @@ Pero ¿de qué te servirán, Jesús mío, mis flores y mis cantos? ¡Ah, bien lo
 
 Sin embargo, si permaneces sordo a los gorjeos quejumbrosos de tu pobre criatura, si sigues velado, pues bien, consiento en quedarme mojada, acepto estar transida de frío, y todavía me alegro de este sufrimiento, por lo demás merecido. ¡Oh Astro mío querido! sí, soy feliz de sentirme pequeña y débil en tu presencia y mi corazón permanece en paz... sé que todas las águilas de tu corte celestial se compadecen de mí, que me protegen, me defienden y ponen en fuga a los buitres, imagen de los demonios, que querrían devorarme. ¡Ah! no les tengo miedo, no estoy destinada a ser su presa, sino la del Águila divina.
 
-¡Oh Verbo, oh Salvador mío! Tú eres el Águila que amo y que me atraes: Tú que, lanzándote hacia la tierra del destierro, quisiste sufrir y morir para arrebatar todas las almas y sumergirlas hasta el centro de la Trinidad santa, eterno hogar del amor. Tú que, remontando hacia la luz inaccesible, permaneces oculto en nuestro valle de lágrimas bajo la apariencia de una blanca hostia, y eso para alimentarme con tu propia sustancia. ¡Oh Jesús! déjame decirte que tu amor llega hasta la locura... ¿Cómo quieres, ante esta locura, que mi corazón no se lance hacia Ti? ¿Cómo tendría límites mi confianza?
+¡Oh Verbo, oh Salvador mío! Tú eres el Águila que amo y que me atraes: Tú que, lanzándote hacia la tierra del destierro, quisiste sufrir y morir para arrebatar todas las almas y sumergirlas hasta el centro de la Trinidad santa, eterno hogar del amor. Tú que, remontando hacia la luz inaccesible, permaneces oculto en nuestro valle de lágrimas bajo la apariencia de una blanca Hostia, y eso para alimentarme con tu propia sustancia. ¡Oh Jesús! déjame decirte que tu amor llega hasta la locura... ¿Cómo quieres, ante esta locura, que mi corazón no se lance hacia Ti? ¿Cómo tendría límites mi confianza?
 
 ¡Ah! por Ti, lo sé, los Santos también han hecho locuras, han hecho grandes cosas, ¡puesto que eran águilas! Yo soy demasiado pequeña para hacer grandes cosas, y mi locura es esperar que tu amor me acepte como víctima; mi locura es contar con los Ángeles y los Santos para volar hasta Ti con tus propias alas, ¡oh mi Águila adorada! Todo el tiempo que Tú quieras, permaneceré con los ojos fijos en Ti, quiero ser *fascinada* por tu mirada divina, quiero llegar a ser presa de tu amor. Un día, tengo la esperanza, te lanzarás sobre mí y, llevándome al hogar del amor, me sumergirás por fin en ese abismo ardiente, para hacerme su feliz víctima para siempre.
 
@@ -43,7 +43,7 @@ Recuerda las divinas ternuras
 con que colmaste a los niños pequeñitos;
 yo también quiero recibir tus caricias.
 Ah, dame tus besos arrebatadores;
-para gozar en los Cielos de tu dulce presencia
+para gozar en los cielos de tu dulce presencia
 sabré practicar las virtudes de la infancia;
 Tú nos lo has dicho muchas veces:
 «*El Cielo es para el niño...*»

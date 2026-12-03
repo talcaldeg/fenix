@@ -1,0 +1,5 @@
+Dante imagina esta obra como un banquete. Las canciones son el alimento; el comentario que las acompaña es el pan que permite gustarlas. Quería hacer partícipes del saber a lectores que no podían acercarse a él en latín. Por eso escribió en lengua vulgar y puso en ella una reflexión sobre el conocimiento, la filosofía y la nobleza.
+
+El proyecto anunciado no se terminó. Esta edición reúne los cuatro tratados conservados, sin abreviar ninguno. El primero introduce el propósito de la obra. Los otros tres comienzan con su canción y prosiguen con el comentario de Dante; se conserva la disposición de los versos y se armonizaron las citas de sus primeros versos a lo largo del libro. Los corchetes mantienen lagunas o reposiciones distinguidas por el testimonio cuando son pertinentes para entender el texto.
+
+Traducción directa del italiano a partir de la edición de Ernesto Giacomo Parodi y Flaminio Pellegrini, Sociedad Dantesca Italiana, Florencia, 1921. No se reproduce una traducción ajena. Traducción de Proyecto Fénix con ayuda de inteligencia artificial, licencia CC BY-NC-SA 4.0.

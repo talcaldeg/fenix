@@ -1,0 +1,5 @@
+Dante recuerda su encuentro con Beatriz, cuenta cómo nacieron sus poemas y explica a sus lectores cómo leerlos. Esta edición conserva las cuarenta y dos secciones en la división de Michele Barbi, los treinta y un poemas, los dos comienzos del soneto del aniversario y las explicaciones del propio Dante. Los poemas se traducen verso a verso, sin imponer rima ni metro cuando hacerlo alteraría el sentido.
+
+La traducción parte del texto italiano de Dante en la edición de Michele Barbi (Florencia, Bemporad, 1932), sin la introducción ni el aparato crítico del editor. Las citas latinas se conservan y se acompañan de traducción. El italiano *salute* puede significar «saludo», «salud» y «salvación»; el juego entre estos sentidos importa sobre todo cuando Dante espera el saludo de Beatriz. «Noble» y «nobilísima» aluden normalmente a una cualidad interior, no solo al linaje.
+
+Traducción directa del italiano de Proyecto Fénix, preparada con ayuda de inteligencia artificial. Texto original en dominio público. Traducción bajo licencia CC BY-NC-SA 4.0.

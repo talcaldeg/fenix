@@ -1,0 +1,5 @@
+Al morir Eteocles y Polinices en la lucha por Tebas, Creonte ordena sepultar al primero y dejar al segundo sin honras. Antígona decide enterrar a su hermano. Su decisión obliga a los demás a tomar partido entre el decreto del rey y la ley no escrita que ampara a los muertos.
+
+Se reproduce íntegra la versión castellana de José Alemany y Bolufer, publicada en 1921 en *Las siete tragedias de Sófocles*, Biblioteca Clásica, tomo 247, Madrid, Librería de los Sucesores de Hernando, páginas 201 a 241. No es una traducción nueva. Se conservan la nómina de personajes, las voces, el coro, las acotaciones y las dos notas del traductor. Su nota «Falta un verso en el original» describe su propio testimonio y no un recorte de esta edición. También se conserva el pasaje sobre el marido, los hijos y el hermano que el traductor marcó entre corchetes.
+
+Los títulos de las partes son ayudas de lectura de esta edición. La versión de 1921 se imprimió en prosa: se mantienen así tanto el diálogo como los cantos. Las tildes y algunos signos se regularizaron, sin reemplazar el léxico del traductor. El original y la traducción histórica son de dominio público.

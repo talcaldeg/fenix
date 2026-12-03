@@ -15,11 +15,13 @@ Revisa, en ventanas de escritorio y de celular:
     en frío (sin la caché del navegador, solo con lo que guardó el lector);
   - el lector por páginas, en 390x844 y 360x740 con pantalla táctil: sin scroll; tocar el borde derecho o
     izquierdo y deslizar pasan la página; el centro muestra y oculta los controles; con letra más grande y
-    con el teléfono girado sigue a la vista la frase que se leía; la última página lleva al capítulo siguiente.
+    con el teléfono girado sigue a la vista la frase que se leía; la última página lleva al capítulo siguiente;
+  - toda llamada tiene su nota al pie de su página, y una nota larga se corta ahí con «...» (Marmion,
+    letra de 30 px); seleccionar no desplaza la página ni sale de ella al arrastrar hacia arriba.
 
 Uso: python herramientas/revisar_diseno.py [carpeta]   (por defecto, la carpeta del repo)
      --capturas <carpeta>  guarda una captura del inicio por ventana y el RECORRIDO (inicio, Biblioteca,
-                           Todos, Editorial, Citas, una ficha, una página de libro y su muestra, más el pie)
+                           Editorial, Citas, una ficha, una página de libro y su muestra, más el pie)
                            en claro y oscuro, en computador y celular; mirarlas con lib/hoja_contacto.py
 """
 import argparse
@@ -34,7 +36,7 @@ import threading
 
 # Ventanas reales: notebook con barra de favoritos (1366x600, 1536x650), escritorio y celular.
 VENTANAS = [(1366, 600), (1536, 650), (1280, 720), (1920, 950), (1024, 600), (390, 844), (360, 740)]
-VISTAS = ["inicio", "biblioteca", "todos", "editorial", "oraciones", "citas", "salvar", "contacto"]
+VISTAS = ["inicio", "biblioteca", "editorial", "oraciones", "citas", "salvar", "contacto"]
 LIBRO = "libro/one-with-jesus/"
 DONA = "dona/"  # página aparte (gen_estaticos.js), para que al compartirla salga su propia imagen
 CATEGORIA = "categoria/lectura/"  # sección (gen_estaticos.js): enlaces internos a cada ficha
@@ -76,8 +78,9 @@ def servir(raiz):
 # Recorrido para mirar a ojo (--capturas): cada página que se pide revisar tras un cambio de diseño, en claro y
 # oscuro, en computador y celular (9-nov-2026). Se capturan las primeras pantallas (hasta ALTO_CAPTURA) para que
 # las repisas y el pie entren sin llevar a la hoja de contacto la página entera.
-RECORRIDO = [("inicio", "#inicio"), ("biblioteca", "#biblioteca"), ("todos", "#todos"), ("editorial", "#editorial"),
+RECORRIDO = [("inicio", "#inicio"), ("biblioteca", "#biblioteca"), ("editorial", "#editorial"),
              ("citas", "#citas"), ("ficha", "#biblioteca"), ("libro", LIBRO), ("muestra", LIBRO + "muestra/"),
+             ("capitulo", "libro/sada-trabajar-para-la-eternidad/leer/1-dios-primer-obrero/"),
              ("seccion", CATEGORIA)]
 ALTO_CAPTURA = 2400
 
@@ -156,6 +159,19 @@ def revisar(raiz, capturas=None):
                     fallas.append(f"{donde}: scroll horizontal ({ancho}px en {w}px)")
                 for e in errores:
                     fallas.append(f"{donde}: error de JavaScript: {e}")
+                # Rendimiento (28-nov-2026): las listas largas usan content-visibility y lo de fuera de pantalla mide
+                # una altura de reserva; los enlaces a una sección (#encuadernadores, que se comparte, y #otra-humanidad)
+                # deben llegar igual a ella, con su título arriba de la pantalla y no cientos de px corrido.
+                if vista == "editorial":
+                    for sec in ("encuadernadores", "otra-humanidad"):
+                        ps = nav.new_page(viewport={"width": w, "height": h})  # como quien abre el enlace compartido
+                        ps.goto(f"{base}#{sec}")
+                        esperar_red(ps)
+                        ps.wait_for_timeout(300)
+                        top = ps.evaluate(f"document.getElementById('{sec}').getBoundingClientRect().top")
+                        ps.close()
+                        if not (-5 <= top <= h * 0.4):
+                            fallas.append(f"{w}x{h} #{sec}: el salto deja la sección a {round(top)}px del borde de arriba")
                 # Una sola letra (20-nov-2026): todo texto visible va en EB Garamond (var(--letra)); solo el código
                 # (pre, code) va en monoespaciada. Antes convivían 49 reglas en system-ui con la Garamond.
                 if w == VENTANAS[0][0] or w < 760:
@@ -212,6 +228,18 @@ def revisar(raiz, capturas=None):
                         mas: document.querySelectorAll('ul.mas-cat a[href*="libro/"]').length})""")
                     if not r["cat"] or r["mas"] < 3:
                         fallas.append(f"{donde}: la ficha no enlaza su sección o trae menos de 3 libros en «Más en» ({r})")
+                    # Subrayados (28-nov-2026, «están muy feos»): las listas de títulos y «Ver toda la sección» van sin
+                    # subrayado en reposo; el de la prosa, fino (1 px), separado de la letra y tenue.
+                    s = pg.evaluate("""() => { const sub = e => getComputedStyle(e).textDecorationLine.includes('underline');
+                        const lista = [...document.querySelectorAll('ul.parecidos a, p.ver-seccion a')].filter(sub).map(e => e.textContent.trim());
+                        const p = document.querySelector('.cabeza .meta a'); const c = p ? getComputedStyle(p) : null;
+                        const fino = !c || (parseFloat(c.textDecorationThickness) <= 1.5 && parseFloat(c.textUnderlineOffset) >= 2
+                            && c.textDecorationColor !== c.color);
+                        return {lista, fino}; }""")
+                    if s["lista"]:
+                        fallas.append(f"{donde}: títulos subrayados en reposo: {s['lista'][:3]}")
+                    if not s["fino"]:
+                        fallas.append(f"{donde}: el subrayado de los enlaces de la prosa es el grueso por defecto")
                 if vista in LECTURAS:
                     secciones, cita = LECTURAS[vista]
                     texto = pg.locator("#texto-completo")
@@ -373,6 +401,27 @@ def revisar(raiz, capturas=None):
                 return { n, ok: marca.slice(0, n).every(Boolean) }; }""")
             if r["n"] and not r["ok"]:
                 fallas.append(f"biblioteca{sufijo}: los libros de la editorial Fénix no van todos al principio")
+            # Citas solo de la editorial (él, 28-nov-2026): la cita del día de la portada y toda la
+            # sección Citas salen de libros con `editorial` (propio o de la versión del idioma).
+            ed_js = """a => { const lang = document.documentElement.lang.slice(0, 2);
+                const m = (a.getAttribute('href') || '').match(/libro\\/([^/]+)\\//); const o = m && window.FENIX.libros.find(x => x.id === m[1]);
+                return !!(o && (((o.versiones || {})[lang] || {}).editorial || (o.idioma === lang && o.editorial))); }"""
+            pg.evaluate("location.hash = '#inicio'")
+            pg.wait_for_function("(() => { const d = document.querySelector('#citaDia'); return d && (d.hidden || d.getAttribute('href')); })()", timeout=5000)
+            dia = pg.evaluate(f"() => {{ const ed = {ed_js}; const d = document.querySelector('#citaDia'); return d.hidden || ed(d); }}")
+            # Un idioma sin citas de la editorial esconde «Citas» del menú en vez de mostrarla vacía.
+            sin_citas = pg.evaluate("document.querySelector('#navCitas').hidden")
+            pg.evaluate("location.hash = '#citas'")
+            if not sin_citas:
+                pg.wait_for_function("document.querySelectorAll('#listaCitas a.cita').length > 0", timeout=5000)
+            pg.wait_for_timeout(300)
+            r = pg.evaluate(f"""() => {{ const ed = {ed_js}; const lista = [...document.querySelectorAll('#listaCitas a.cita')];
+                return {{ n: lista.length, malas: lista.filter(a => !ed(a)).length }}; }}""")
+            r["dia"] = dia
+            if (not r["n"] and not sin_citas) or r["malas"] or not r["dia"]:
+                fallas.append(f"citas{sufijo}: hay citas de libros que no son de la editorial Fénix ({r['malas']} de {r['n']}, cita del día {'bien' if r['dia'] else 'mal'})")
+            pg.evaluate("location.hash = '#biblioteca'")
+            pg.wait_for_selector("#catalogo .fila[data-id]", timeout=5000)
             # Lista o cuadros (él, 23-nov-2026): el botón «Cuadros» pasa las mismas filas, en el mismo
             # orden, a tarjetas con portada; «Lista» las devuelve.
             r = pg.evaluate("""() => { const ids = s => [...document.querySelectorAll('#catalogo ' + s)].map(e => e.dataset.id);
@@ -464,6 +513,50 @@ def revisar(raiz, capturas=None):
             pg.wait_for_timeout(300)
             if not pg.evaluate(revisa_audio):
                 fallas.append(f"audios ({donde}): falta «Escuchar en línea» o la lista de las 11 meditaciones")
+        # Comentarios (él, 28-nov-2026: se publican al tiro, revisión posterior). En la página del libro y en la ficha:
+        # formulario sin inicio de sesión; la lista llega del Apps Script (interceptado acá, sin red) y en la página
+        # estática solo al acercarse a #comentarios; el comentario enviado aparece arriba al tiro.
+        api = "https://script.google.com/macros/s/**"
+        pedidos = []
+
+        def falso_apps_script(r):
+            if r.request.method == "POST":
+                d = json.loads(r.request.post_data or "{}")
+                cuerpo = {"ok": True, "comentario": {"fecha": "2026-11-28T15:00:00.000Z", "nombre": d.get("nombre", ""), "texto": d.get("comentario", "")}}
+            else:
+                pedidos.append(r.request.url)
+                cuerpo = {"comentarios": [{"fecha": "2026-11-20T15:00:00.000Z", "nombre": "", "texto": "Comentario ya publicado (guardia)."}]}
+            r.fulfill(status=200, content_type="application/json", body=json.dumps(cuerpo))
+
+        pg.route(api, falso_apps_script)
+        for url, donde, sel in (("libro/chesterton-manalive/", "página del libro", "form.comentar"), ("?abrir=chesterton-manalive", "ficha de index.html", "#dlgLibro form.comentar")):
+            pedidos.clear()
+            pg.goto(base + url)
+            esperar_red(pg)
+            pg.wait_for_timeout(300)
+            if not pg.evaluate(f"() => {{ const f = document.querySelector('{sel}'); return !!f && !!f.querySelector('textarea[name=comentario]') && !f.querySelector('input[type=password], input[type=email]'); }}"):
+                fallas.append(f"comentarios ({donde}): falta el formulario de comentarios o pide datos de cuenta")
+                continue
+            lista = sel.replace("form.comentar", "ul.comentarios")
+            if donde == "página del libro":
+                if pedidos and pg.evaluate("() => document.querySelector('ul.comentarios').getBoundingClientRect().top > innerHeight + 700"):
+                    fallas.append("comentarios (página del libro): la lista se pide al cargar, no al acercarse")
+                pg.locator(lista).scroll_into_view_if_needed()
+            try:
+                pg.wait_for_function(f"() => (document.querySelector('{lista}') || {{}}).textContent.includes('Comentario ya publicado')", timeout=5000)
+            except Exception:
+                fallas.append(f"comentarios ({donde}): no muestra la lista que entrega el Apps Script")
+            if not any("id=chesterton-manalive" in u for u in pedidos):
+                fallas.append(f"comentarios ({donde}): la lista no se pide al Apps Script con ?id=")
+            pg.fill(f"{sel} textarea[name=comentario]", "Prueba de la guardia de diseño.")
+            pg.click(f"{sel} button[type=submit]")
+            try:
+                pg.wait_for_selector(f"{sel} .estado.ok", timeout=5000)
+                if not pg.evaluate(f"() => (document.querySelector('{lista} li') || {{}}).textContent.includes('Prueba de la guardia')"):
+                    fallas.append(f"comentarios ({donde}): el comentario enviado no aparece arriba al tiro")
+            except Exception:
+                fallas.append(f"comentarios ({donde}): enviar no muestra el aviso de publicado")
+        pg.unroute(api)
         # Exclusiva de Fénix (17-nov-2026): bajo el hero en español, con botón que abre la ficha; oculta en inglés.
         for esquema in ("light", "dark"):
             pg2 = nav.new_page(viewport={"width": 360, "height": 740}, color_scheme=esquema)
@@ -475,6 +568,20 @@ def revisar(raiz, capturas=None):
             # Él, 20-nov-2026: en la portada tiene que quedar claro que el libro es de medita.cc.
             if not pg2.evaluate("() => { const c = document.querySelector('#exclusivo'); return !!c && !!c.querySelector('a[href^=\"https://medita.cc\"]') && /medita\\.cc/.test(c.querySelector('.eyebrow')?.textContent || ''); }"):
                 fallas.append(f"exclusiva ({esquema}): el bloque no dice que las meditaciones son de medita.cc (antetítulo y enlace)")
+            # Leer en línea (2-dic-2026): la ficha de la exclusiva lista sus capítulos, y cada uno es una página
+            # indexable, con sus notas y sin scroll horizontal, para que Google lleve a Fénix desde una frase del libro.
+            pg3 = nav.new_page(viewport={"width": 360, "height": 740}, color_scheme=esquema)
+            pg3.goto(base + "libro/sada-trabajar-para-la-eternidad/")
+            esperar_red(pg3)
+            cap = pg3.evaluate("() => { const a = document.querySelector('#leer-en-linea + ul a'); return a ? a.href : ''; }")
+            if not cap:
+                fallas.append(f"leer en línea ({esquema}): la ficha de la exclusiva no lista sus capítulos")
+            else:
+                pg3.goto(cap.replace("para-cada-rato-de-oracion", "1-dios-primer-obrero"))
+                esperar_red(pg3)
+                if not pg3.evaluate("() => !!document.querySelector('h1') && !!document.querySelector('.texto .notas p') && !document.querySelector('meta[name=robots][content*=noindex]') && !!document.querySelector('.pasos a') && document.documentElement.scrollWidth <= innerWidth + 1"):
+                    fallas.append(f"leer en línea ({esquema}): el capítulo no se ve entero, no trae sus notas o no es indexable")
+            pg3.close()
             # Él, 20-nov-2026: fondo de papel verjurado (claro) o cuero (oscuro) y resplandor del fénix bajo el hero.
             if not pg2.evaluate("() => { const b = getComputedStyle(document.body).backgroundImage; const r = document.querySelector('#v-inicio > .resplandor'); return b.includes('svg') && b.includes('radial-gradient') && !!r && getComputedStyle(r, '::before').backgroundImage.includes('radial-gradient'); }"):
                 fallas.append(f"fondo ({esquema}): falta la textura de papel o cuero, o el resplandor del fénix bajo el hero")
@@ -488,6 +595,17 @@ def revisar(raiz, capturas=None):
             # etiqueta de su color.
             if not pg2.evaluate("() => { const m = getComputedStyle(document.querySelector('.hero')).backgroundColor.match(/\\d+/g).map(Number); return m[0] > m[2]; }"):
                 fallas.append(f"hero ({esquema}): el fondo del hero es frío; va en negro cálido como el resto de la paleta")
+            # Él, 2-dic-2026: «Novedades» como en Netflix. Fila de 4 en el inicio con las fechas de git
+            # (window.AGREGADOS); la cinta «Nuevo» es baja, pegada a su portada y no se sale de la pantalla.
+            nov = pg2.evaluate("""() => { const b = document.querySelector('#bloqueNovedades');
+                if (!window.AGREGADOS || !Object.keys(window.AGREGADOS.es || {}).length) return 'sin window.AGREGADOS (gen_estaticos.js)';
+                if (!b || b.hidden || b.offsetHeight === 0) return 'la fila Novedades no aparece en el inicio';
+                if (b.querySelectorAll('#novedades > .libro').length !== 4) return 'la fila Novedades no trae 4 libros';
+                const malas = [...document.querySelectorAll('.cinta-nuevo')].filter(c => { const r = c.getBoundingClientRect(), p = c.closest('.portada').getBoundingClientRect();
+                  return r.height > 30 || r.left < 0 || r.left < p.left - 8 || r.top < p.top || r.bottom > p.bottom; });
+                return malas.length ? 'cinta «Nuevo» desproporcionada o fuera de su portada' : ''; }""")
+            if nov:
+                fallas.append(f"novedades ({esquema}): {nov}")
             pg2.goto(base + "#biblioteca")  # las filas de la biblioteca traen las tres etiquetas
             esperar_red(pg2)
             pg2.wait_for_timeout(300)
@@ -608,11 +726,15 @@ PORTADA_Y_NOTAS = """async () => {
   const col = el => Math.floor((el.getBoundingClientRect().left - tx.getBoundingClientRect().left + 2) / paso);
   for (const c of cajas) {
     if (Math.abs(c.getBoundingClientRect().bottom - tx.getBoundingClientRect().bottom) > 3) { fallas.push('una caja de notas no llega al pie de la página'); break; }
-    // Nada de texto bajo la caja en su página, ni palabra partida sin guion al cortar (él, 25-nov-2026).
+    // Nada de texto bajo la caja en su página (él, 25-nov-2026), ni palabra partida al cortar: la palabra pasa
+    // entera a la página siguiente (él, 2-dic-2026: el guion a mano dejaba «contrar-»).
     const s = c.nextElementSibling, rs = s && [...s.getClientRects()].find(x => x.height > 1);
     if (rs && Math.floor((rs.left - tx.getBoundingClientRect().left + 2) / paso) === col(c) && rs.top > c.getBoundingClientRect().top) fallas.push(`hay texto bajo la caja de notas (columna ${col(c)})`);
-    if (c.previousElementSibling && c.previousElementSibling.classList.contains('lx-corta') && s && s.classList.contains('lx-sigue') && /\\p{L}$/u.test(c.previousElementSibling.textContent) && /^\\p{L}/u.test(s.textContent))
-      fallas.push(`palabra partida sin guion al pie (columna ${col(c)})`);
+    if (c.previousElementSibling && c.previousElementSibling.classList.contains('lx-corta') && s && s.classList.contains('lx-sigue') && /[\\p{L}-]$/u.test(c.previousElementSibling.textContent) && /^\\p{L}/u.test(s.textContent))
+      fallas.push(`palabra partida al pie (columna ${col(c)})`);
+    // Toda nota va en la página de su llamada; si no cabe, cortada con «...» (él, 2-dic-2026).
+    if (c.querySelector('.lx-pie-sigue')) fallas.push('una nota sigue en la página siguiente en vez de cortarse con «...»');
+    for (const n of c.querySelectorAll('.lx-pie-cortada')) if (!/\\.\\.\\.$/.test(n.textContent)) fallas.push('una nota cortada no termina en «...»');
     for (const n of c.querySelectorAll('.lx-pie-nota')) {
       const num = n.querySelector('.lx-pie-num').textContent;
       // Puede haber otro enlace con el mismo número (índice, otra numeración): basta una llamada en esa página.
@@ -621,8 +743,183 @@ PORTADA_Y_NOTAS = """async () => {
       if (/^\\s*\\d+\\s*[.:]/.test(n.textContent)) fallas.push(`la nota ${num} parte con un punto`);
     }
   }
-  return fallas.slice(0, 5);
+  return fallas.concat(LLAMADAS_SIN_NOTA()).slice(0, 5);
 }"""
+
+# Nunca una llamada sin su nota al pie de su página (él, Marmion, 26-nov-2026: con letra grande las notas
+# 25 y 28 pasaban del 55 % de la página y quedaban sin pie). Cuenta las llamadas numéricas a una nota que
+# está más adelante en el mismo capítulo.
+LLAMADAS_SIN_NOTA_JS = """() => {
+  const tx = document.querySelector('#texto'), cap = tx.querySelector('.lx-cap'), fallas = [];
+  const paso = parseFloat(getComputedStyle(tx).columnGap) + parseFloat(getComputedStyle(tx).width) / (parseInt(getComputedStyle(tx).columnCount) || 1);
+  const col = r => Math.floor((r.left - tx.getBoundingClientRect().left + 2) / paso);
+  for (const a of cap.querySelectorAll('a[data-ir]')) {
+    if (a.closest('.lx-pie') || !/^\\s*\\d{1,3}\\s*$/.test(a.textContent)) continue;
+    const id = (a.dataset.ir || '').split('#')[1], d = id && document.getElementById(id);
+    if (!d || !cap.contains(d) || d.contains(a) || !(a.compareDocumentPosition(d) & Node.DOCUMENT_POSITION_FOLLOWING)) continue;
+    const r = [...a.getClientRects()].find(x => x.width || x.height); if (!r) continue;
+    const n = a.textContent.trim();
+    if (![...tx.querySelectorAll('.lx-pie-nota')].some(p => p.querySelector('.lx-pie-num').textContent === n && col(p.getBoundingClientRect()) === col(r)))
+      fallas.push(`la llamada ${n} no tiene su nota al pie de su página (columna ${col(r)})`);
+  }
+  return fallas;
+}"""
+PORTADA_Y_NOTAS = PORTADA_Y_NOTAS.replace("LLAMADAS_SIN_NOTA()", "(" + LLAMADAS_SIN_NOTA_JS + ")()")
+
+
+def revisar_notas_largas(nav, base, w, h):
+    """Una nota más alta que media página va cortada con «...» al pie de la página de su llamada, nunca en la
+    siguiente (él, 2-dic-2026; antes seguía en la otra página y se llevaba las notas de después): con letra de
+    30 px, las notas largas de la conferencia de los sacramentos de Marmion."""
+    rot = f"lector {w}x{h} notas largas"
+    ctx = nav.new_context(viewport={"width": w, "height": h}, is_mobile=True, has_touch=True)
+    pg, errores = ctx.new_page(), []
+    pg.on("pageerror", lambda e: errores.append(str(e)))
+    pg.add_init_script("if (!localStorage.getItem('lector.ajustes')) localStorage.setItem('lector.ajustes', JSON.stringify({pantalla: 'no'}))")
+    fallas = []
+    try:
+        pg.goto(f"{base}lector/#fenix=marmion-vida-del-alma&l=es")
+        pg.wait_for_selector("#vistaLectura:not([hidden]) #texto .lx-cap", timeout=30000)
+        pg.wait_for_timeout(800)
+        for _ in range(5):
+            pg.evaluate("document.querySelector('#btnAjustes').click()")
+            pg.click("#ajustes [data-paso='1']")
+            pg.keyboard.press("Escape")
+            pg.wait_for_timeout(300)
+        r = pg.evaluate("""async () => {
+          const espera = ms => new Promise(r => setTimeout(r, ms));
+          for (let k = 0; k < 60; k++) {
+            const t = document.querySelector('#texto .lx-cap').textContent;
+            if (/producen realmente la gracia/.test(t) && /el Espíritu Santo y sus dones/.test(t)) break;
+            if (document.querySelector('#capSiguiente').disabled) return ['no se halló la conferencia de los sacramentos'];
+            document.querySelector('#capSiguiente').click(); await espera(500);
+          }
+          for (let k = 0; k < 150 && lectorEstado().piesPendientes; k++) await espera(100);
+          const f = [];
+          if (document.querySelector('#texto .lx-pie-sigue')) f.push('una nota larga sigue en la página siguiente');
+          const cortadas = [...document.querySelectorAll('#texto .lx-pie-cortada')];
+          if (!cortadas.length) f.push('ninguna nota larga se cortó con «...»');
+          if (cortadas.some(n => !/\\.\\.\\.$/.test(n.textContent))) f.push('una nota cortada no termina en «...»');
+          return f;
+        }""")
+        fallas += r + pg.evaluate(LLAMADAS_SIN_NOTA_JS)
+    except Exception as ex:
+        fallas.append(f"la prueba no terminó ({str(ex).splitlines()[0]})")
+    fallas = [f"{rot}: {x}" for x in fallas[:5]] + [f"{rot}: error de JavaScript: {x}" for x in errores]
+    ctx.close()
+    return fallas
+
+
+def revisar_bordes_tardios(nav, base, w, h):
+    """Nada bajo la caja de notas cuando la hoja cambia de alto después de paginar (él, 2-dic-2026: en la app
+    los bordes del teléfono llegan tarde, la página quedaba más alta que la caja y la primera línea de la
+    página siguiente subía bajo el pie). Se cambian --sa-t y --sa-b como lo hace la app y se recorre cada
+    caja de un capítulo con notas: llega al pie y no hay texto debajo en su página."""
+    rot = f"lector {w}x{h} bordes tardíos"
+    ctx = nav.new_context(viewport={"width": w, "height": h}, is_mobile=True, has_touch=True)
+    pg, errores = ctx.new_page(), []
+    pg.on("pageerror", lambda e: errores.append(str(e)))
+    pg.add_init_script("if (!localStorage.getItem('lector.ajustes')) localStorage.setItem('lector.ajustes', JSON.stringify({pantalla: 'no'}))")
+    fallas = []
+    try:
+        pg.goto(f"{base}lector/#fenix=marmion-vida-del-alma&l=es")
+        pg.wait_for_selector("#vistaLectura:not([hidden]) #texto .lx-cap", timeout=30000)
+        fallas += pg.evaluate("""async () => {
+          const espera = ms => new Promise(r => setTimeout(r, ms));
+          for (let k = 0; k < 15 && !document.querySelector('#texto .lx-pie-nota'); k++) {
+            if (document.querySelector('#capSiguiente').disabled) return ['ningún capítulo con notas'];
+            document.querySelector('#capSiguiente').click(); await espera(700);
+          }
+          const s = document.documentElement.style;
+          s.setProperty('--sa-t', '36px'); s.setProperty('--sa-b', '48px'); await espera(900);
+          for (let k = 0; k < 150 && lectorEstado().piesPendientes; k++) await espera(100);
+          const tx = document.querySelector('#texto'), T = tx.getBoundingClientRect(), f = [];
+          const paso = parseFloat(getComputedStyle(tx).columnGap) + parseFloat(getComputedStyle(tx).width) / (parseInt(getComputedStyle(tx).columnCount) || 1);
+          const col = r => Math.floor((r.left - T.left + 2) / paso);
+          for (const c of tx.querySelectorAll('.lx-pie')) {
+            const rc = c.getBoundingClientRect(), cc = col(rc);
+            if (Math.abs(rc.bottom - T.bottom) > 3) f.push(`una caja de notas no llega al pie (columna ${cc})`);
+            const w = document.createTreeWalker(tx, NodeFilter.SHOW_TEXT);
+            for (let t; (t = w.nextNode());) {
+              if (!t.data.trim() || t.parentElement.closest('.lx-pie, .lx-oculta')) continue;
+              const rg = document.createRange(); rg.selectNodeContents(t);
+              if ([...rg.getClientRects()].some(x => x.height > 1 && col(x) === cc && x.top >= rc.top - 1)) { f.push(`hay texto bajo la caja de notas (columna ${cc}): «${t.data.trim().slice(0, 30)}»`); break; }
+            }
+          }
+          return f;
+        }""")
+    except Exception as ex:
+        fallas.append(f"la prueba no terminó ({str(ex).splitlines()[0]})")
+    fallas = [f"{rot}: {x}" for x in fallas[:5]] + [f"{rot}: error de JavaScript: {x}" for x in errores]
+    ctx.close()
+    return fallas
+
+
+def revisar_seleccion(nav, base, w, h):
+    """Seleccionar no mueve la página (él, 26-nov-2026): al arrastrar una selección hacia arriba Android corría
+    el contenedor paginado (overflow:hidden se deja desplazar por código) y los tiradores quedaban fuera de lugar
+    sobre la primera palabra de un párrafo con sangría. Nada se desplaza aunque se fuerce, y la selección
+    arrastrada fuera del borde no sale de la página que se ve."""
+    rot = f"lector {w}x{h} selección"
+    ctx = nav.new_context(viewport={"width": w, "height": h})
+    pg, errores, fallas = ctx.new_page(), [], []
+    pg.on("pageerror", lambda e: errores.append(str(e)))
+    pg.add_init_script("if (!localStorage.getItem('lector.ajustes')) localStorage.setItem('lector.ajustes', JSON.stringify({pantalla: 'no'}))")
+    desplazados = """() => { const r = []; for (let e = document.querySelector('#texto'); e; e = e.parentElement) if (e.scrollTop || e.scrollLeft) r.push(e.id || e.localName);
+        if (scrollX || scrollY) r.push('ventana'); return r; }"""
+    try:
+        pg.goto(f"{base}lector/#fenix=marmion-vida-del-alma&l=es")
+        pg.wait_for_selector("#vistaLectura:not([hidden]) #texto .lx-cap", timeout=30000)
+        pg.wait_for_timeout(800)
+        forzado = pg.evaluate("""() => ['#vistaLectura', '#hoja', '#marco'].filter(s => { const e = document.querySelector(s);
+            e.scrollTop = 400; e.scrollLeft = 400; const movio = e.scrollTop || e.scrollLeft; e.scrollTop = e.scrollLeft = 0; return movio; })""")
+        if forzado:
+            fallas.append(f"el contenedor paginado se deja desplazar ({', '.join(forzado)})")
+        # Primera palabra de un párrafo con sangría, en una página que no sea la primera del capítulo.
+        palabra = """() => { const tx = document.querySelector('#texto'), m = document.querySelector('#marco').getBoundingClientRect();
+          for (const p of tx.querySelectorAll('.lx-cap p')) {
+            if (parseFloat(getComputedStyle(p).textIndent) < 5) continue;
+            const w = document.createTreeWalker(p, NodeFilter.SHOW_TEXT), t = w.nextNode(); if (!t) continue;
+            const k = t.data.search(/\\S/), f = t.data.slice(k).search(/\\s|$/); if (k < 0 || f < 2) continue;
+            const rg = document.createRange(); rg.setStart(t, k); rg.setEnd(t, k + f); const r = rg.getBoundingClientRect();
+            if (r.left >= m.left && r.right <= m.right && r.top >= m.top + 80 && r.bottom <= m.bottom - 200)
+              return {x: r.left + r.width / 2, y: r.top + r.height / 2, pal: rg.toString()};
+          } return null; }"""
+        pal = None
+        for _ in range(40):
+            pal = pg.evaluate(palabra)
+            if pal and pg.evaluate("lectorEstado().pag") > 0:
+                break
+            if pg.evaluate("lectorEstado().pag >= lectorEstado().paginas - 1"):
+                pg.evaluate("document.querySelector('#capSiguiente').click()")
+            else:
+                pg.keyboard.press("ArrowRight")
+            pg.wait_for_timeout(500)
+        if not pal:
+            raise RuntimeError("no hay un párrafo con sangría a la vista")
+        pag = pg.evaluate("lectorEstado().pag")
+        pg.mouse.move(pal["x"], pal["y"])
+        pg.mouse.down()
+        for y in range(int(pal["y"]), -40, -20):
+            pg.mouse.move(pal["x"] + 30, y)
+            pg.wait_for_timeout(30)
+        pg.wait_for_timeout(600)
+        if (d := pg.evaluate(desplazados)):
+            fallas.append(f"arrastrar una selección desplaza la página ({', '.join(d)})")
+        r = pg.evaluate("""() => { const s = getSelection(), m = document.querySelector('#marco').getBoundingClientRect();
+            if (s.isCollapsed) return '';
+            const rs = [...s.getRangeAt(0).getClientRects()].filter(r => r.width > 1);
+            return rs.some(r => r.right < m.left - 1 || r.left > m.right + 1) ? String(s).slice(0, 40) : ''; }""")
+        if r:
+            fallas.append(f"la selección arrastrada sale de la página que se ve («{r}»)")
+        pg.mouse.up()
+        if pg.evaluate("lectorEstado().pag") != pag:
+            fallas.append("arrastrar una selección cambió de página")
+    except Exception as ex:
+        fallas.append(f"la prueba no terminó ({str(ex).splitlines()[0]})")
+    fallas = [f"{rot}: {x}" for x in fallas] + [f"{rot}: error de JavaScript: {x}" for x in errores]
+    ctx.close()
+    return fallas
 
 
 def revisar_lector(nav, base, raiz):
@@ -654,6 +951,13 @@ def revisar_lector(nav, base, raiz):
         toque = pg.evaluate("""() => getComputedStyle(document.querySelector('#tabMios')).webkitTapHighlightColor""")
         if toque and toque not in ("transparent", "rgba(0, 0, 0, 0)"):
             fallas.append(f"{w}x{h} lector: los botones muestran el recuadro de toque de Android ({toque})")
+        # El logo lleva al menú principal del lector, no al sitio de Fénix (él, 2-dic-2026).
+        logo = pg.evaluate("""() => { const a = document.querySelector('.marca'); if (!a) return 'no está';
+            document.querySelector('#tabFenix').click(); const antes = location.href; a.click();
+            if (location.href !== antes) return 'lleva a otra página (' + location.href + ')';
+            return document.querySelector('#tabMios').getAttribute('aria-selected') === 'true' ? '' : 'no vuelve a «Mis libros»'; }""")
+        if logo:
+            fallas.append(f"{w}x{h} lector: el logo {logo}")
         fallas += [f"{w}x{h} lector: error de JavaScript: {e}" for e in errores]
         pg.close()
     with open(os.path.join(raiz, "lector", "catalogo.json"), encoding="utf-8") as f:
@@ -688,6 +992,9 @@ def revisar_lector(nav, base, raiz):
     ctx.close()
     for w, h in [(390, 844), (360, 740)]:
         fallas += revisar_paginas(nav, base, libro, w, h)
+    fallas += revisar_notas_largas(nav, base, 390, 844)
+    fallas += revisar_bordes_tardios(nav, base, 390, 844)
+    fallas += revisar_seleccion(nav, base, 390, 844)
     from revisar_lector_regresiones import verificar
     for w, h in [(360, 740), (768, 1024), (1366, 768)]:
         try:
@@ -722,13 +1029,33 @@ def revisar_paginas(nav, base, libro, w, h):
     est = lambda: pg.evaluate("lectorEstado()")
     cdp = ctx.new_cdp_session(pg)
 
-    def deslizar(x0, x1):
+    def deslizar(x0, x1, desistir=False):
         pt = lambda x: [{"x": x, "y": h / 2}]
+        avance = x1 < x0
+        ancho = pg.locator("#marco").evaluate("(e) => e.clientWidth")
+        pagina = est()
         cdp.send("Input.dispatchTouchEvent", {"type": "touchStart", "touchPoints": pt(x0)})
         for k in range(1, 9):
-            cdp.send("Input.dispatchTouchEvent", {"type": "touchMove", "touchPoints": pt(x0 + (x1 - x0) * k / 8)})
+            dx = (x1 - x0) * k / 8
+            cdp.send("Input.dispatchTouchEvent", {"type": "touchMove", "touchPoints": pt(x0 + dx)})
+            if k in (4, 8):
+                pg.wait_for_function("""({ avance, canto }) => {
+                  const raiz = document.documentElement;
+                  if (!raiz.hasAttribute('data-arrastre')) return false;
+                  const hoja = tipo => getComputedStyle(raiz, '::view-transition-' + tipo + '(hoja-lectura)');
+                  const arriba = hoja(avance ? 'old' : 'new'), abajo = hoja(avance ? 'new' : 'old');
+                  return abajo.transform === 'none' && abajo.animationName === 'none'
+                    && arriba.animationPlayState === 'paused' && arriba.transform !== 'none'
+                    && Math.abs(parseFloat(arriba.width) * new DOMMatrix(arriba.transform).m11 - canto) < 3;
+                }""", arg={"avance": avance, "canto": ancho - abs(dx) if avance else abs(dx)}, timeout=5000)
+                if (est()["i"], est()["pag"]) != (pagina["i"], pagina["pag"]):
+                    fallas.append(f"{rot}: el arrastre confirmó el cambio antes de soltar")
+        if desistir:
+            cdp.send("Input.dispatchTouchEvent", {"type": "touchMove", "touchPoints": pt(x0 + (-6 if avance else 6))})
         cdp.send("Input.dispatchTouchEvent", {"type": "touchEnd", "touchPoints": []})
-        pg.wait_for_timeout(450)
+        pg.wait_for_function("!document.documentElement.hasAttribute('data-vuelta')", timeout=5000)
+        if desistir and (est()["i"], est()["pag"], est()["ancla"]) != (pagina["i"], pagina["pag"], pagina["ancla"]):
+            fallas.append(f"{rot}: volver con el dedo al origen cambió la página guardada")
 
     def tocar(fx):
         pg.touchscreen.tap(w * fx, h / 2)
@@ -751,6 +1078,22 @@ def revisar_paginas(nav, base, libro, w, h):
         alto, ancho = pg.evaluate("[document.documentElement.scrollHeight - innerHeight, document.documentElement.scrollWidth - innerWidth]")
         if alto > 1 or ancho > 1:
             fallas.append(f"{rot}: la lectura tiene scroll ({alto}px vertical, {ancho}px horizontal)")
+        pg.evaluate("""() => {
+          const iniciar = document.startViewTransition.bind(document);
+          window.hojas = [];
+          document.startViewTransition = actualizar => {
+            const vuelta = iniciar(actualizar);
+            vuelta.ready.then(() => {
+              const anterior = getComputedStyle(document.documentElement, '::view-transition-old(hoja-lectura)');
+              const nueva = getComputedStyle(document.documentElement, '::view-transition-new(hoja-lectura)');
+              const frente = document.documentElement.dataset.vuelta === 'adelante' ? anterior : nueva;
+              const fondo = frente === anterior ? nueva : anterior;
+              hojas.push([frente.animationName, frente.animationDuration, frente.animationDirection,
+                fondo.animationName, fondo.transform, parseFloat(frente.transformOrigin)]);
+            }).catch(() => {});
+            return vuelta;
+          };
+        }""")
         p0 = est()["pag"]
         tocar(0.9)
         if est()["pag"] != p0 + 1:
@@ -758,12 +1101,29 @@ def revisar_paginas(nav, base, libro, w, h):
         tocar(0.1)
         if est()["pag"] != p0:
             fallas.append(f"{rot}: tocar el borde izquierdo no vuelve la página")
+        giros = pg.evaluate("window.hojas")
+        if giros != [["voltear-hoja", "0.13s", d, "none", "none", 0] for d in ("normal", "reverse")]:
+            fallas.append(f"{rot}: retroceder debe invertir el giro y mantener fija la página de abajo ({giros})")
+        pg.evaluate("""() => {
+          for (const key of ['ArrowRight', 'ArrowRight', 'ArrowLeft']) {
+            document.body.dispatchEvent(new KeyboardEvent('keydown', {key, bubbles: true}));
+          }
+        }""")
+        pg.wait_for_function(f"lectorEstado().pag === {p0 + 1} && !document.documentElement.hasAttribute('data-vuelta')")
+        tocar(0.1)
         deslizar(w * 0.8, w * 0.2)
         if est()["pag"] != p0 + 1:
             fallas.append(f"{rot}: deslizar hacia la izquierda no pasa la página")
         deslizar(w * 0.2, w * 0.8)
         if est()["pag"] != p0:
             fallas.append(f"{rot}: deslizar hacia la derecha no vuelve la página")
+        deslizar(w * 0.8, w * 0.2, desistir=True)
+        pg.emulate_media(reduced_motion="reduce")
+        pg.touchscreen.tap(w * 0.9, h / 2)
+        if est()["pag"] != p0 + 1 or pg.locator("html").get_attribute("data-vuelta") is not None:
+            fallas.append(f"{rot}: con movimiento reducido, el cambio debe ser inmediato")
+        tocar(0.1)
+        pg.emulate_media(reduced_motion="no-preference")
         tocar(0.5)
         if not pg.evaluate("document.querySelector('#vistaLectura').hasAttribute('data-controles')"):
             fallas.append(f"{rot}: tocar al centro no muestra los controles")
@@ -794,13 +1154,12 @@ def revisar_paginas(nav, base, libro, w, h):
                 break
             tocar(0.9)
         e = est()
-        tocar(0.9)
-        pg.wait_for_timeout(600)
+        deslizar(w * 0.8, w * 0.2, desistir=True)
+        deslizar(w * 0.8, w * 0.2)
         e2 = est()
         if (e2["i"], e2["pag"]) != (e["i"] + 1, 0):
             fallas.append(f"{rot}: la última página no lleva al comienzo del capítulo siguiente")
-        tocar(0.1)
-        pg.wait_for_timeout(600)
+        deslizar(w * 0.2, w * 0.8)
         e3 = est()
         if (e3["i"], e3["pag"]) != (e["i"], e3["paginas"] - 1):
             fallas.append(f"{rot}: volver desde el comienzo de un capítulo no lleva a la última página del anterior")

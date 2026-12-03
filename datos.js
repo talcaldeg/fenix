@@ -30,10 +30,12 @@
 //   libre (p. ej. una fotografía CC BY-SA de Commons): aviso dice la licencia.
 
 window.FENIX = {
-  actualizado: "25-nov-2026", // poner la fecha al cambiar el catálogo
+  actualizado: "3-dic-2026", // poner la fecha al cambiar el catálogo
   contacto: {
     // Destino de los formularios (FormSubmit). Cambiarlo aquí si se usa otra casilla.
     formularios: "https://formsubmit.co/ajax/talcaldeg@gmail.com",
+    // Comentarios de lectores: Apps Script (herramientas/comentarios_gs/; la URL la da desplegar.py en config.json).
+    comentarios: "https://script.google.com/macros/s/AKfycbzsthnO_lR1DHjpt__Ri3wVb61zcMVIfG5sKV75ND81nYWrf2H7-_TKC4sSIGYB4wi9Ag/exec",
     // Enlace de donación (Mercado Pago, PayPal, etc.). Vacío = la sección muestra "en preparación".
     donar: "https://ko-fi.com/proyectofenix"
   },
@@ -45,6 +47,131 @@ window.FENIX = {
   recomendadosFenix: ["one-with-jesus", "apologia-de-socrates", "saint-exupery-el-principito", "imitacion-de-cristo", "historia-de-un-alma", "confesiones"],
 
   libros: [
+    {
+      "id": "ribadeneyra-flos-sanctorum",
+      "titulo": "Flos sanctorum",
+      "autor": "Pedro de Ribadeneyra",
+      "anio": "1790",
+      "idioma": "es",
+      "categoria": "lectura",
+      "recomendado": false,
+      "resumen": {
+        "es": "Vidas de santos ordenadas a lo largo del año, con la vida de Cristo y la de su Madre al comienzo. El impreso de Barcelona de 1790 conserva las ampliaciones de Juan Eusebio Nieremberg, Francisco García y Andrés López Guerrero. Consta de tres tomos, de cuatro meses cada uno."
+      },
+      "porque": {
+        "es": "Para leer la vida del santo de cada día, según el santoral de su tiempo, o recorrer de principio a fin el santoral que leyeron generaciones de cristianos de lengua española. Ribadeneyra cuenta con viveza mártires, ermitaños, obispos y fundadores, y saca de cada vida algo que imitar."
+      },
+      "editorial": {
+        "es": "Edición tipográfica íntegra de Proyecto Fénix, con los tres tomos en un solo volumen, sobre el impreso de Barcelona de 1790, con la ortografía puesta al día y las citas del margen como notas al pie."
+      },
+      "fuente": {
+        "texto": "Barcelona, imprenta de los consortes Sierra, Olivér y Marti, 1790. Tolosana, ejemplar Res Cap A 862.1 RIB 1–3.",
+        "url": "https://tolosana.univ-toulouse.fr/fr/notice/060713607"
+      },
+      "archivos": {
+        "epub": "libros/ribadeneyra-flos-sanctorum.epub",
+        "pdf": "libros/ribadeneyra-flos-sanctorum.pdf"
+      },
+      "delibris": null,
+      "parecidos": [
+        "imitacion-de-cristo",
+        "historia-de-un-alma",
+        "combate-espiritual"
+      ],
+      "imagen": {
+        "src": "img/portadas/ribadeneyra-flos-sanctorum.jpg",
+        "credito": {
+          "es": "Fra Angelico, «Cristo glorificado en la corte del cielo» (detalle), 1423-1424"
+        },
+        "url": "https://commons.wikimedia.org/wiki/File:Beato_angelico,_cristo_glorificato_nella_corte_del_paradiso,_1423-24,_da_s._domenico,_fiesole_08.jpg"
+      }
+    },
+    {
+      "id": "shelley-frankenstein",
+      "titulo": "Frankenstein o el moderno Prometeo",
+      "autor": "Mary Shelley",
+      "anio": "1818",
+      "idioma": "es",
+      "categoria": "novela",
+      "recomendado": false,
+      "resumen": {
+        "es": "En medio del hielo ártico, el capitán Robert Walton recoge a un viajero exhausto. Se llama Víctor Frankenstein y ha llegado hasta allí persiguiendo al ser al que un día dio vida y que después abandonó. A bordo, Víctor le cuenta qué lo llevó a darle vida y qué sucedió cuando su criatura le pidió que la escuchara."
+      },
+      "porque": {
+        "es": "Mary Shelley hace que el capitán, el inventor y la criatura cuenten por turnos lo que han vivido. Escuchar a los tres cambia el sentido de una misma historia. ¿Qué le debe Víctor al ser que trajo al mundo?"
+      },
+      "editorial": {
+        "es": "Traducción propia de Proyecto Fénix, cotejada con el texto inglés de la primera edición de 1818. Conserva los tres volúmenes, el prefacio y las cartas de Walton."
+      },
+      "fuente": {
+        "texto": "Primera edición inglesa, Londres, 1818. Transcripción de Project Gutenberg, n.º 41445.",
+        "url": "https://www.gutenberg.org/ebooks/41445"
+      },
+      "imagen": {
+        "src": "img/portadas/shelley-frankenstein.jpg",
+        "credito": {
+          "es": "Caspar David Friedrich, «El mar de hielo», 1823-1824"
+        },
+        "url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Das_Eismeer.jpg"
+      },
+      "archivos": {
+        "epub": "libros/shelley-frankenstein.epub",
+        "pdf": "libros/shelley-frankenstein.pdf"
+      },
+      "delibris": {
+        "valor": 6,
+        "genero": "Literatura",
+        "url": "https://www.delibris.org/es/frankenstein-o-el-moderno-prometeo"
+      },
+      "parecidos": [
+        "melville-moby-dick",
+        "verne-la-isla-misteriosa",
+        "thompson-shelley"
+      ]
+    },
+    {
+      "id": "tolstoi-guerra-y-paz",
+      "titulo": "Guerra y paz",
+      "autor": "Lev Tolstói",
+      "anio": "1869",
+      "idioma": "es",
+      "categoria": "novela",
+      "recomendado": false,
+      "resumen": {
+        "es": "Pierre Bezújov recibe de improviso una herencia inmensa. El príncipe Andréi Bolkonski deja a su mujer encinta para ir a la guerra. Natasha Rostova, aún una niña cuando empieza la novela, crece entre bailes, canciones y las deudas de su familia. Sus vidas se cruzan desde los salones de Petersburgo hasta la retirada de Moscú en 1812."
+      },
+      "porque": {
+        "es": "Tolstói cuenta lo que un soldado alcanza a ver entre el humo y lo que, años después, un historiador cree que ocurrió en ese mismo campo. También sabe cuánto puede cambiar una vida en el trayecto de un carruaje, durante un baile o al pie de una cama. La novela invita a mirar ambas escalas a la vez."
+      },
+      "editorial": {
+        "es": "Traducción propia de Proyecto Fénix a partir del original ruso y sus pasajes en francés. Edición íntegra en cuatro tomos y un epílogo en dos partes, con notas y un segundo cotejo contra el original."
+      },
+      "fuente": {
+        "texto": "Obras completas, tomos 9 a 12. Edición digital de Tolstoy.ru",
+        "url": "https://tolstoy.ru/creativity/fiction/1071/"
+      },
+      "imagen": {
+        "src": "img/portadas/tolstoi-guerra-y-paz.jpg",
+        "credito": {
+          "es": "Vasili Vereshchaguin, «Ante Moscú, a la espera de la delegación de los boyardos»"
+        },
+        "url": "https://commons.wikimedia.org/wiki/File:In_front_of_Moscow_-_Waiting_for_the_boyards_deputation.jpg"
+      },
+      "archivos": {
+        "epub": "libros/tolstoi-guerra-y-paz.epub",
+        "pdf": "libros/tolstoi-guerra-y-paz.pdf"
+      },
+      "delibris": {
+        "valor": 6,
+        "genero": "Literatura",
+        "url": "https://www.delibris.org/es/guerra-y-paz-0"
+      },
+      "citas": [
+        "«Si todos hicieran la guerra solo por sus propias convicciones, no habría guerra», dijo.",
+        "La historia, es decir, la vida inconsciente, común, de enjambre de la humanidad, se sirve de cada minuto de la vida de los zares como instrumento para sus propios fines.",
+        "Ahora, hace ya mucho que los protagonistas de 1812 dejaron sus puestos, sus intereses personales se desvanecieron sin dejar rastro y solo tenemos ante nosotros los resultados históricos de aquel tiempo."
+      ]
+    },
     {
       "id": "becquer-rimas",
       "titulo": "Rimas",
@@ -230,6 +357,34 @@ window.FENIX = {
       parecidos: ["historia-de-un-alma", "preparacion-para-la-muerte", "imitacion-de-cristo"]
     },
     {
+      id: "nagai-rozario-no-kusari",
+      titulo: "La cadena del rosario",
+      autor: "Takashi Nagai",
+      anio: "1948",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {
+        es: "Ensayos y apuntes de Takashi Nagai (1908-1951), médico radiólogo cristiano de Nagasaki. Viudo desde la bomba atómica de 1945 y enfermo de leucemia por la radiación, escribe desde su cama, entre las ruinas de Urakami, cuarenta y seis textos breves: la choza donde vive con sus hijos Makoto y Kayano, la campana de la catedral que vuelve a sonar, la amistad inesperada con un capitán estadounidense, la ciencia y la fe, y una muerte cercana vivida como esperanza.",
+        en: "Essays and notes by Takashi Nagai (1908-1951), a Christian radiologist from Nagasaki. A widower since the atomic bomb of 1945 and ill with leukemia from the radiation, he writes from his bed among the ruins of Urakami forty-six short pieces: the hut where he lives with his children Makoto and Kayano, the cathedral bell that rings again, an unexpected friendship with an American captain, science and faith, and a death close at hand lived as hope."
+      },
+      porque: {"es": "Para cuando te toque vivir una pérdida enorme y quieras ver cómo se sigue de pie. Nagai escribe entre escombros y con la muerte a la vista, sin quejarse y con humor, y encuentra razones para dar gracias. Son textos breves, para leer de a uno, y entre ellos está el del capitán estadounidense que le manda café.", "en": "For when you face an enormous loss and want to see how someone keeps standing. Nagai writes among ruins and with death in sight, without complaint and with humour, and finds reasons to give thanks. The pieces are short, to be read one at a time, and among them is the one about the American captain who sends him coffee."},
+      imagen: { src: "img/portadas/nagai-rozario-no-kusari.jpg", credito: { es: "Kawahara Keiga, Vista de la bahía de Nagasaki, h. 1820", en: "Kawahara Keiga, View of Nagasaki Bay, c. 1820" }, url: "https://commons.wikimedia.org/wiki/File:Kawahara_Nagasaki.jpg" },
+      citas: [
+        "Lo que ocupa ahora mi corazón es un solo pensamiento: «para la gloria de Dios».",
+        "La novia, la novia que pronto vendrá a mí, es la muerte. [...] San Francisco llamó hermano a la muerte. Yo quiero llamarla esposa.",
+        "Sin sentir fronteras, sin ser consciente de la diferencia entre pueblo vencedor y pueblo vencido, olvidando incluso que éramos desconocidos que no volverían a verse, simplemente puso en práctica al pie de la letra la enseñanza de Cristo: «que se amen unos a otros»."
+      ],
+      archivos: { epub: "libros/nagai-la-cadena-del-rosario.epub", pdf: "libros/nagai-la-cadena-del-rosario.pdf" },
+      editorial: {
+        es: "Traducción de Proyecto Fénix, hecha directamente del japonés de 1948, con notas que identifican sus citas bíblicas y aclaran con el Catecismo unos pocos pasajes; revisada en sus pasajes doctrinales; preparada con ayuda de inteligencia artificial, con nota de la edición. Existió una traducción de 1952, hoy inaccesible.",
+        en: "Translation by Proyecto Fénix, made directly from the Japanese of 1948, with notes that identify its biblical quotations and clarify a few passages with the Catechism; reviewed in its doctrinal passages; prepared with the help of artificial intelligence, with an edition note. A translation of 1952 once existed and is no longer accessible."
+      },
+      fuente: { texto: "ロザリオの鎖 (Chūō Shuppansha, 1959; primera edición, 1948), texto de Aozora Bunko, tarjeta 54870 (dominio público)", url: "https://www.aozora.gr.jp/cards/000924/card54870.html" },
+      delibris: null,
+      parecidos: ["nagai-kono-ko-wo-nokoshite", "historia-de-un-alma", "preparacion-para-la-muerte"]
+    },
+    {
       id: "one-with-jesus",
       titulo: "La vida de identificación con Cristo Jesús",
       autor: "Paul de Jaegher, S.J.",
@@ -244,14 +399,14 @@ window.FENIX = {
       porque: {"es":"Para quien ya reza y siente que su relación con Cristo se ha quedado en la admiración o en la costumbre. El libro propone algo más hondo: dejar que Él viva en uno. Es corto y se lee en pocas sesiones, pero conviene volver sobre sus páginas con lápiz en mano, porque pide ser meditado.","en":"For the reader who already prays and feels that the bond with Christ has settled into admiration or habit. The book proposes something deeper: letting Him live in us. It is short and can be read in a few sittings, but it rewards a second pass with a pencil in hand, because it asks to be meditated."},
       imagen: { src: "img/portadas/one-with-jesus-es.jpg", credito: { es: "Francisco Ribalta, «Cristo abrazando a san Bernardo», c. 1625", en: "Francisco Ribalta, «Christ Embracing Saint Bernard», c. 1625" }, url: "https://commons.wikimedia.org/wiki/File:Francisco_Ribalta_001.jpg" },
       citas: [
-        "Secundando poderosamente la acción de Dios, no tardarán en hacerse otros Cristos.",
+        "Secundando poderosamente la acción de Dios, no tardarán en llegar a ser otros Cristos.",
         "Que yo, plenamente identificado contigo, llegue a ser para Ti como otra humanidad.",
-        "Toda mi vida espiritual puede entonces resumirse en morir a mí mismo, por amor de Jesús, para que Él viva y ame en mí.",
-        "Hijo mío, dame tu corazón, para que en ti y por ti, en una vida de unión, yo ame, o más bien amemos juntos, ardientemente al Padre."
+        "Toda mi vida espiritual se resume, pues, en morir a mí mismo por amor a Jesús, para dejarlo vivir y amar en mí.",
+        "Hijo mío, dame tu corazón, para que por él y en él, unido a tu vida, yo ame, o más bien amemos ardientemente al Padre."
       ],
       archivos: { epub: "libros/de-jaegher-la-vida-de-identificacion.epub", pdf: "libros/de-jaegher-la-vida-de-identificacion.pdf" },
-      editorial: { es: "Traducción nueva de Proyecto Fénix, hecha desde la traducción inglesa de 1929 (el original francés de 1927 no está digitalizado), con el prefacio, los cuatro capítulos, los propósitos, la conclusión y la oración final, las notas del autor y cuatro notas del editor, revisada en sus pasajes doctrinales contra el Catecismo; preparada con ayuda de inteligencia artificial, con nota de la edición y portada nueva. Se publica gratis con permiso de los jesuitas de Flandes y de los Países Bajos, titulares de los derechos.", en: "A new Proyecto Fénix translation, made from the 1929 English translation (the 1927 French original is not digitized), with the preface, the four chapters, the resolutions, the conclusion and the closing prayer, the author's notes and four editor's notes, reviewed in its doctrinal passages against the Catechism; prepared with the help of artificial intelligence, with an edition note and a new cover. Published free of charge with the permission of the Jesuits of Flanders and the Netherlands, who hold the rights." },
-      fuente: { texto: "Traducción de Proyecto Fénix desde One with Jesus (1929), con permiso de los jesuitas de Flandes y de los Países Bajos; gratis y sin fines comerciales", url: "https://archive.org/details/1953PaulDeJaegherSJOneWithJesus600dpi" },
+      editorial: { es: "Traducción nueva de Proyecto Fénix, hecha desde el original francés de 1927 (reimpresión de las Éditions du Cerf de 1933), con el prefacio, los cuatro capítulos, la conclusión, los propósitos de la práctica y la oración final (esta, tomada de la edición inglesa), las notas del autor y notas del editor, revisada en sus pasajes doctrinales contra el Catecismo; preparada con ayuda de inteligencia artificial, con nota de la edición y portada nueva. Se publica gratis con permiso de los jesuitas de Flandes y de los Países Bajos, titulares de los derechos.", en: "A new Proyecto Fénix translation, made from the 1927 French original (the 1933 Éditions du Cerf reprint), with the preface, the four chapters, the conclusion, the resolutions for practice and the closing prayer (taken from the English edition), the author's notes and editor's notes, reviewed in its doctrinal passages against the Catechism; prepared with the help of artificial intelligence, with an edition note and a new cover. Published free of charge with the permission of the Jesuits of Flanders and the Netherlands, who hold the rights." },
+      fuente: { texto: "Traducción de Proyecto Fénix desde el original francés La vie d'identification au Christ Jésus (Éditions du Cerf, 1927), con permiso de los jesuitas de Flandes y de los Países Bajos; gratis y sin fines comerciales", url: "https://openlibrary.org/books/OL19365897M" },
       delibris: null,
       versiones: {
         en: {
@@ -326,6 +481,7 @@ window.FENIX = {
         "Ponte primero a ti en paz, y después podrás apaciguar a los otros."
       ],
       archivos: { epub: "libros/kempis-imitacion-de-cristo-granada.epub", pdf: "libros/kempis-imitacion-de-cristo-granada.pdf" },
+      edicionAdicional: {"idioma": "es", "autor": "Tomás de Kempis", "titulo": "Traducción directa del latín", "traductor": "Proyecto Fénix", "descripcion": "Traducción íntegra de los 114 capítulos, preparada a partir de la edición latina de Michael Joseph Pohl (1904). Se ofrece por separado de la versión de fray Luis de Granada.", "archivos": {"epub": "libros/kempis-imitacion-de-cristo-fenix.epub", "pdf": "libros/kempis-imitacion-de-cristo-fenix.pdf"}, "cita": "Dios puede obrar más de lo que el hombre puede entender.", "locus": "Libro IV, capítulo 18"},
       fuente: { texto: "Transcripción de 2009 de la edición de 1817, en Internet Archive (dominio público); sin las notas al pie del transcriptor, con nota y portada de Proyecto Fénix", url: "https://archive.org/details/imitacion-de-cristo-de-fray-luis-de-granada" },
       editorial: { es: "Edición digital de Proyecto Fénix sobre la impresión de 1817, a partir de una transcripción de 2009: sin las notas al pie del transcriptor, con una nota de la edición y portada nueva.", en: "Proyecto Fénix digital edition of the 1817 printing, from a 2009 transcription: without the transcriber's footnotes, with an edition note and a new cover." },
       delibris: { valor: 6, genero: "Pensamiento", url: "https://delibris.org/es/imitacion-de-cristo" },
@@ -450,7 +606,7 @@ window.FENIX = {
       ],
       archivos: { epub: "libros/agustin-confesiones.epub", pdf: "libros/agustin-confesiones.pdf" },
       editorial: { es: "Traducción nueva de Proyecto Fénix desde el latín, de los trece libros, cotejada con la traducción inglesa de Pusey y revisada en sus pasajes doctrinales contra el Catecismo; preparada con ayuda de inteligencia artificial, con nota de la edición y portada nueva.", en: "A new Proyecto Fénix translation from the Latin of all thirteen books, checked against Pusey's English translation and reviewed in its doctrinal passages against the Catechism; prepared with the help of artificial intelligence, with an edition note and a new cover." },
-      fuente: { texto: "Traducción de Proyecto Fénix desde el latín (edición de J. J. O'Donnell en The Latin Library), cotejada con la traducción inglesa de E. B. Pusey; licencia CC BY-NC-SA 4.0", url: "https://www.thelatinlibrary.com/augustine.html" },
+      fuente: { texto: "Traducción de Proyecto Fénix desde el latín (edición de J. J. O'Donnell en The Latin Library), cotejada con la traducción inglesa de E. B. Pusey; licencia CC BY-NC-SA 4.0", url: "https://www.thelatinlibrary.com/august.html" },
       delibris: { valor: 6, genero: "Literatura", url: "https://delibris.org/es/confesiones" },
       parecidos: ["historia-de-un-alma", "imitacion-de-cristo", "marmion-vida-del-alma"],
       versiones: {
@@ -491,10 +647,10 @@ window.FENIX = {
       porque: {"es":"Para quien piensa que la santidad es cosa de personas extraordinarias y que a él no le toca. Teresa muestra un camino al alcance de cualquiera: hacer bien lo pequeño y confiar. Es un buen libro para días de poca fuerza, y se lee con facilidad porque ella escribe sin adornos.","en":"For anyone who thinks holiness belongs to extraordinary people and not to them. Thérèse shows a path within anyone's reach: doing small things well and trusting. It is a good book for days of little strength, and it reads easily because she writes without ornament."},
       imagen: { src: "img/portadas/historia-de-un-alma.jpg", credito: { es: "Henri Fantin-Latour, «Rosas y lirios», 1888", en: "Henri Fantin-Latour, «Roses and Lilies», 1888" }, url: "https://commons.wikimedia.org/wiki/File:Henri_Fantin-Latour_-_Roses_and_Lilies_MET_DT9200.jpg" },
       citas: [
-        "Él no llama a los que son dignos, sino a los que Le place.",
-        "El ascensor que debe elevarme hasta el cielo ¡son tus brazos, oh Jesús! Para eso no necesito crecer; al contrario, es preciso que siga siendo pequeña, que lo sea cada vez más.",
+        "Él no llama a los que son dignos, sino a los que le place.",
+        "El ascensor que debe elevarme hasta el Cielo ¡son tus brazos, oh Jesús! Para eso no necesito crecer; al contrario, es preciso que siga siendo pequeña, que lo sea cada vez más.",
         "¡Mi vocación es el amor! Sí, he hallado mi lugar en el seno de la Iglesia, y ese lugar, oh Dios mío, Tú me lo has dado: en el corazón de la Iglesia, mi Madre, ¡yo seré el amor!",
-        "Para mí, la oración es un impulso del corazón, es una simple mirada lanzada hacia el cielo, es un grito de gratitud y de amor tanto en la prueba como en el seno de la alegría.",
+        "Para mí, la oración es un impulso del corazón, es una simple mirada lanzada hacia el Cielo, es un grito de gratitud y de amor tanto en la prueba como en el seno de la alegría.",
         "Quiero pasar mi cielo haciendo el bien sobre la tierra."
       ],
       archivos: { epub: "libros/teresa-historia-de-un-alma.epub", pdf: "libros/teresa-historia-de-un-alma.pdf" },
@@ -1413,6 +1569,7 @@ window.FENIX = {
 
     {
       id: "sada-trabajar-para-la-eternidad",
+      leerEnLinea: true,
       titulo: "Trabajar para la eternidad",
       autor: "Ricardo Sada Fernández",
       anio: "2026",
@@ -1459,7 +1616,41 @@ window.FENIX = {
       },
       fuente: { texto: "Meditaciones del P. Ricardo Sada Fernández en medita.cc; edición de Proyecto Fénix con autorización del autor, gratis y sin fines comerciales", url: "https://medita.cc" },
       delibris: null,
-      parecidos: ["trabajar-bien-trabajar-por-amor", "escriva-surco", "escriva-amigos-de-dios"]
+      parecidos: ["sada-hacer-sitio-a-jesus", "trabajar-bien-trabajar-por-amor", "escriva-surco", "escriva-amigos-de-dios"]
+    },
+
+    {
+      id: "sada-hacer-sitio-a-jesus",
+      leerEnLinea: true,
+      titulo: "Hacer sitio a Jesús",
+      autor: "Ricardo Sada Fernández",
+      anio: "2026",
+      idioma: "es",
+      categoria: "lectura",
+      resumen: {"es": "Segundo tomo de las meditaciones de medita.cc en Proyecto Fénix. En once meditaciones, el P. Ricardo Sada Fernández recorre el Adviento y la Navidad hasta la Epifanía. La esperanza y la conversión preparan la espera con María. Después de la Visitación, el lector llega al pesebre y escucha el anuncio a los pastores. Los últimos capítulos pasan por san Esteban, la vida en familia y la gratitud al terminar el año, antes de acompañar a los Magos en su adoración.", "en": "Volume two of Proyecto Fénix’s edition of the medita.cc meditations. In eleven meditations, Fr. Ricardo Sada Fernández follows the season from Advent and Christmas to Epiphany. Hope and conversion prepare the reader to wait with Mary. After the Visitation, the reader reaches the manger and hears the news announced to the shepherds. The closing chapters turn to Saint Stephen, family life, and thanksgiving at the end of the year before joining the Magi in adoration."},
+      porque: {"es": "Para acompañar el tiempo de Navidad con ratos de oración. Puedes leerlo seguido o volver al capítulo del día. Las escenas del Evangelio llevan a preguntas concretas sobre cómo recibir una visita, cuidar a los de casa o dar gracias por el año vivido.", "en": "For times of prayer through Advent and Christmas. You can read it straight through or return to the meditation for the day. The Gospel scenes lead to concrete questions about welcoming a visitor, caring for those at home, and giving thanks for the year just lived."},
+      citas: ["Dios viene, y viene a salvarnos. Antes de anunciárselo a otro, anúnciatelo a ti mismo.", "En la Navidad vemos la humildad de Dios. El Hijo se deja encontrar como un niño que necesita que lo cuiden.", "El mismo amor que mueve las estrellas sostiene también tu camino."],
+      externos: [{"formato": "web", "escuchar": true, "texto": "medita.cc (Adviento)", "url": "https://medita.cc/index.php/meditaciones-sp-1033568393/tiempos-liturgicos/adviento"}, {"formato": "web", "escuchar": true, "texto": "medita.cc (Tiempo de Navidad)", "url": "https://www.medita.cc/index.php/meditaciones-sp-1033568393/tiempos-liturgicos/navidad/tiempo-de-navidad"}],
+      audios: [
+        {"titulo": "En Adviento renovar la alegría de la esperanza", "url": "https://medita.cc/audios/adviento/En_Adviento_esperanza.mp3"},
+        {"titulo": "Constante conversión", "url": "https://medita.cc/audios/adviento/Constante_conversion.mp3"},
+        {"titulo": "Con María en el Adviento", "url": "https://medita.cc/audios/adviento/Con_Maria_en_Adviento_.mp3"},
+        {"titulo": "La alegría de la Visitación", "url": "https://medita.cc/audios/por_temas/m/maria/La_alegria_Visitacion.mp3"},
+        {"titulo": "Posada o establo", "url": "https://medita.cc/audios/navidad/Posada_o_establo.mp3"},
+        {"titulo": "Pastores en Navidad", "url": "https://medita.cc/audios/navidad/pastoresennavidad.mp3"},
+        {"titulo": "Navidad transformante", "url": "https://medita.cc/audios/navidad/Navidad_transformante.mp3"},
+        {"titulo": "San Esteban Protomártir", "url": "https://medita.cc/audios/navidad/San_Esteban_Protomartir.mp3"},
+        {"titulo": "Virtudes familiares", "url": "https://medita.cc/audios/navidad/Virtudes_familiares.mp3"},
+        {"titulo": "Fin de año: acción de gracias", "url": "https://medita.cc/audios/navidad/Accion_gracias_Fin_Ano.mp3"},
+        {"titulo": "Sigue la Estrella", "url": "https://medita.cc/audios/navidad/Sigue_la_Estrella.mp3"}
+      ],
+      editorial: {"es": "Tomo 2 de medita.cc. Edición de once meditaciones orales con autorización del autor. Reúne al comienzo las oraciones para cada rato de meditación y da las referencias al final de cada capítulo. Preparada con ayuda de inteligencia artificial y cotejo de pasajes del audio y sus fuentes.", "en": "Volume two of medita.cc. Eleven spoken meditations edited with the author’s permission. The customary prayers appear at the start and references at the end of each chapter. Prepared with the help of artificial intelligence and by checking passages against the recordings and cited sources."},
+      fuente: {"texto": "Meditaciones de Adviento y Navidad del P. Ricardo Sada Fernández en medita.cc. Edición gratuita de Proyecto Fénix con autorización del autor.", "url": "https://medita.cc"},
+      delibris: null,
+      parecidos: ["sada-trabajar-para-la-eternidad", "escriva-es-cristo-que-pasa", "benson-misterio-de-la-natividad"],
+      recomendado: false,
+      imagen: {"src": "img/portadas/sada-hacer-sitio-a-jesus.jpg", "credito": {"es": "Pedro Pablo Rubens, «La adoración de los Reyes Magos» (detalle), 1609 y 1628-1629", "en": "Peter Paul Rubens, “The Adoration of the Magi” (detail), 1609 and 1628-1629"}, "url": "https://commons.wikimedia.org/wiki/File:La_adoraci%C3%B3n_de_los_Reyes_Magos_(Rubens,_Prado).jpg"},
+      archivos: {"epub": "libros/sada-hacer-sitio-a-jesus.epub", "pdf": "libros/sada-hacer-sitio-a-jesus.pdf"}
     },
 
     {
@@ -1920,7 +2111,7 @@ window.FENIX = {
       externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/Su_vida_(Santa_Teresa_de_Jes%C3%BAs)"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=Su_vida_%28Santa_Teresa_de_Jes%C3%BAs%29"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=Su_vida_%28Santa_Teresa_de_Jes%C3%BAs%29"}],
       fuente: {"texto": "Edición de Madrid, 1927 (Espasa-Calpe, Colección Universal), transcrita en es.wikisource.org con ortografía de la época (transcripción pendiente de revisar) (dominio público)", "url": "https://es.wikisource.org/wiki/Su_vida_(Santa_Teresa_de_Jes%C3%BAs)"},
       delibris: {"valor": 6, "genero": "Pensamiento", "url": "https://www.delibris.org/es/libro-de-la-vida"},
-      parecidos: ["fray-luis-de-leon-de-los-nombres-de-cristo"]
+      parecidos: ["fray-luis-de-leon-de-los-nombres-de-cristo", "teresa-camino-de-perfeccion"]
     },
     {
       id: "cervantes-el-trato-de-argel",
@@ -2809,7 +3000,94 @@ window.FENIX = {
       fuente: {"texto": "Edición de Vicente de la Fuente en los Escritos de Santa Teresa, tomo I (Biblioteca de Autores Españoles, tomo 53, Madrid, 1861), según la digitalización de Internet Archive (dominio público)", "url": "https://archive.org/details/escritosdesanta00jesgoog"},
       delibris: {"valor": 6, "genero": "Espiritualidad", "url": "https://www.delibris.org/es/castillo-interior-las-moradas"},
       editorial: {"es": "Edición digital de Proyecto Fénix de Castillo interior (Las Moradas), con el prólogo, las siete moradas con sus 27 capítulos y sumarios, y el epílogo; con ortografía y acentuación actualizadas sin cambiar ninguna palabra, notas al pie con el lugar de las citas de la Escritura y el latín traducido con la Biblia de Navarra. Se omiten las notas y variantes de De la Fuente. Preparada con ayuda de inteligencia artificial y revisada contra la fuente y contra una segunda edición. Edición al cuidado de Tomás Alcalde.", "en": "Proyecto Fénix digital edition of Castillo interior (The Interior Castle, or The Mansions), with the prologue, the seven dwelling places with their 27 chapters and chapter summaries, and the epilogue; spelling and accents updated without changing any word, footnotes giving the place of each quotation from Scripture, and the Latin translated with the Navarre Bible. The notes and variants of De la Fuente are omitted. Prepared with the help of artificial intelligence and checked against the source and against a second edition. Edited by Tomás Alcalde."},
-      parecidos: ["historia-de-un-alma", "imitacion-de-cristo", "marmion-vida-del-alma"]
+      parecidos: ["historia-de-un-alma", "imitacion-de-cristo", "marmion-vida-del-alma", "teresa-camino-de-perfeccion"]
+    },
+    {
+      id: "moro-dialogo-sobre-la-conciencia",
+      titulo: "Diálogo sobre la conciencia",
+      autor: "Margarita Roper, Tomás Moro y Alicia Alington",
+      anio: "1534",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Tomás Moro está preso en la Torre de Londres. Alicia Alington escribe a su hermanastra Margarita Roper para contarle que el lord canciller espera que Moro preste el juramento. Margarita le muestra la carta a su padre y relata el diálogo que sigue. Las dos cartas de agosto de 1534 muestran cómo Moro pondera la autoridad y la opinión de los demás sin delegar el juicio de su conciencia.", "en": "Thomas More is imprisoned in the Tower of London. Alice Alington writes to her stepsister Margaret Roper to tell her that the Lord Chancellor expects More to take the oath. Margaret shows her father the letter and recounts the dialogue that follows. The two letters from August 1534 show how More weighs authority and the judgment of others without handing over his conscience."},
+      porque: {"es": "Para quien quiera leer a Tomás Moro en conversación con su hija, no solo en una biografía. Entre dos fábulas, un caso de jurado y el miedo a perder la vida, la discusión no pierde su humor ni su afecto.", "en": "Read Thomas More in conversation with his daughter, not just in a biography. Through two fables, a jury case and the fear of losing his life, the discussion retains its humour and affection."},
+      imagen: {"src": "img/portadas/moro-dialogo-sobre-la-conciencia.jpg", "credito": {"es": "Hans Holbein el Joven, Margarita Roper, 1535–1536, The Metropolitan Museum of Art", "en": "Hans Holbein the Younger, Margaret Roper, 1535–36, The Metropolitan Museum of Art"}, "url": "https://commons.wikimedia.org/wiki/File:Margaret_More_(1505%E2%80%931544),_Wife_of_William_Roper_MET_DP331439.jpg"},
+      citas: ["El paso de mi pobre alma vale más que toda buena compañía.", "No puede suceder sino lo que Dios quiera."],
+      archivos: {"epub": "libros/moro-dialogo-sobre-la-conciencia.epub", "pdf": "libros/moro-dialogo-sobre-la-conciencia.pdf"},
+      fuente: {"texto": "The Workes of Sir Thomas More Knyght, ed. William Rastell, Londres, 1557, pp. 1433–1443, con apoyo de la transcripción de las cartas 205–206.", "url": "https://thomasmorestudies.org/wp-content/uploads/2020/08/Dialogue_on_Conscience.pdf"},
+      editorial: {"es": "Traducción de Proyecto Fénix preparada con asistencia de inteligencia artificial. Incluye las dos cartas completas. Rastell dejó constancia de que se desconoce si la segunda fue escrita por Margarita o por Moro en nombre de su hija. Selección de lectura espiritual de Delibris.", "en": "Proyecto Fénix translation prepared with AI assistance. It includes both letters in full. Rastell noted that it was not known whether Margaret wrote the reply or whether More wrote in his daughter's name. Included in DeLibris's spiritual reading list."},
+      parecidos: ["teresa-camino-de-perfeccion", "imitacion-de-cristo"]
+    },
+    {
+      id: "teresa-camino-de-perfeccion",
+      titulo: "Camino de perfección",
+      autor: "Santa Teresa de Jesús",
+      anio: "1566",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Santa Teresa escribe para las monjas de su primer convento, San José de Ávila, un manual de oración: cómo vivir para que la oración sea posible y cómo rezar. Primero pide lo que prepara el alma, el amor entre las hermanas, el desasimiento y la humildad; luego explica qué es la oración mental y la vocal, el recogimiento y la quietud, y comenta el Padrenuestro petición por petición. Lo escribió hacia 1566, por mandato de su confesor, en lenguaje de conversación, y llenó las páginas de comparaciones sencillas: la ciudad cercada que se defiende con oración, la fuente de agua viva al final del camino, el palacio dentro del alma donde está el Rey.", "en": "Saint Teresa of Ávila wrote for the nuns of her first convent, San José in Ávila, a manual of prayer: how to live so that prayer becomes possible, and how to pray. She begins with what prepares the soul, love among the sisters, detachment and humility; then she explains what mental and vocal prayer are, recollection and quiet, and comments on the Our Father petition by petition. She wrote it around 1566, at her confessor's command, in the language of conversation, and filled its pages with plain comparisons: the besieged city defended by prayer, the fountain of living water at the end of the road, the palace within the soul where the King dwells."},
+      porque: {"es": "Es el libro para quien quiere aprender a rezar de verdad y no sabe qué hacer cuando se pone a orar. Teresa no te pide que pienses mucho ni que sientas algo: te pide que mires a Cristo, que no te canses de empezar y que ames a quien tienes al lado. Desde el capítulo 27 te acompaña a rezar el Padrenuestro frase por frase, de modo que lo que dices cada día se vuelve conversación. Se lee de a poco, un capítulo por vez.", "en": "The book for anyone who wants to learn to pray for real and does not know what to do when he sits down to pray. Teresa does not ask you to think much or to feel anything: she asks you to look at Christ, not to tire of beginning again, and to love the person beside you. From chapter 27 on she walks you through the Our Father phrase by phrase, so that what you say every day becomes a conversation. It is best read a little at a time, one chapter at a time."},
+      imagen: {"src": "img/portadas/teresa-camino-de-perfeccion.jpg", "credito": {"es": "Aureliano de Beruete, «Una puerta en las murallas de Ávila», 1909", "en": "Aureliano de Beruete, “A gate in the walls of Ávila”, 1909"}, "url": "https://commons.wikimedia.org/wiki/File:Una_puerta_en_las_murallas_de_Ávila.jpg"},
+      citas: [
+        "una grande y muy determinada determinación de no parar hasta llegar a ella, venga lo que viniere, suceda lo que sucediere, trabájese lo que se trabajare, mormure quien mormurare",
+        "No es, hermanas mías, no es tiempo de tratar con Dios negocios de poca importancia.",
+        "No os pido ahora que penséis en Él, ni que saquéis muchos concetos, ni que hagáis grandes y delicadas consideraciones con vuestro entendimiento; no os pido más de que le miréis.",
+        "Esta es oración mental, hijas mías, entender estas verdades."
+      ],
+      archivos: {"epub": "libros/teresa-camino-de-perfeccion.epub", "pdf": "libros/teresa-camino-de-perfeccion.pdf"},
+      fuente: {"texto": "Edición del padre Silverio de Santa Teresa, Obras de Santa Teresa de Jesús, tomo III, Camino de perfección (Biblioteca Mística Carmelitana, Burgos, 1916), según el códice de Valladolid y la digitalización de Internet Archive (dominio público)", "url": "https://archive.org/details/BMC3ObrasDeSantaTeresaDeJessTomoIIICaminoDePerfecciin"},
+      delibris: {"valor": 6, "genero": "Espiritualidad", "url": "https://www.delibris.org/es/camino-de-perfeccion-0"},
+      editorial: {"es": "Edición digital de Proyecto Fénix de Camino de perfección (códice de Valladolid), con el argumento, la protestación, el prólogo y los 42 capítulos con sus sumarios; con ortografía y acentuación actualizadas sin cambiar ninguna palabra, notas al pie con el lugar de las citas de la Escritura y el latín traducido con la Biblia de Navarra. Se omiten las notas, variantes e introducciones del padre Silverio y el texto de la primera redacción (El Escorial). Preparada con ayuda de inteligencia artificial y revisada contra la fuente, contra una segunda lectura del escaneo y contra una edición de contraste. Edición al cuidado de Tomás Alcalde.", "en": "Proyecto Fénix digital edition of Camino de perfección (The Way of Perfection, Valladolid codex), with the general argument, the protestation, the prologue and the 42 chapters with their summaries; with spelling and accentuation updated without changing a single word, footnotes giving the place of the Scripture quotations, and the Latin translated with the Navarre Bible. Father Silverio's notes, variants and introductions, and the text of the first version (El Escorial), are omitted. Prepared with the help of artificial intelligence and checked against the source, against a second reading of the scan and against a comparison edition. Edition by Tomás Alcalde."},
+      parecidos: ["teresa-castillo-interior", "teresa-de-jesus-libro-de-la-vida"]
+    },
+    {
+      id: "juan-de-la-cruz-noche-oscura",
+      titulo: "Noche oscura",
+      autor: "San Juan de la Cruz",
+      anio: "h. 1584-1585",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "San Juan de la Cruz explica en este libro su poema «En una noche oscura», ocho canciones sobre la salida del alma, de noche y sin ser vista, al encuentro del Amado. Cuenta las dos purificaciones por las que Dios lleva al alma: la noche del sentido, con las imperfecciones de los principiantes y las señales de que Dios los va pasando a la contemplación, y la noche del espíritu, más honda, hasta la unión de amor. Lo escribió hacia 1584-1585 y quedó inconcluso: el comentario se detiene en la tercera canción, tras declararla en general.", "en": "Saint John of the Cross explains in this book his poem “In a dark night”, eight stanzas about the soul going out, at night and unseen, to meet the Beloved. He tells of the two purifications by which God leads the soul: the night of the senses, with the imperfections of beginners and the signs that God is bringing them into contemplation, and the deeper night of the spirit, up to union of love. He wrote it around 1584-1585 and left it unfinished: the commentary stops at the third stanza, after a general commentary on it."},
+      porque: {"es": "Para quien reza desde hace tiempo y ya no halla gusto ni consuelo, y se pregunta si ha dejado de avanzar. El santo dice que esa sequedad puede ser obra de Dios, da tres señales para reconocerla y enseña cómo portarse en ella. Es un libro exigente que se lee despacio, un capítulo por vez.", "en": "For anyone who has prayed for a long time and no longer finds taste or consolation, and wonders whether he has stopped advancing. The saint says that dryness can be God's own work, gives three signs for recognizing it and teaches how to behave in it. It is a demanding book, best read slowly, one chapter at a time."},
+      imagen: {"src": "img/portadas/juan-de-la-cruz-noche-oscura.jpg", "credito": {"es": "Caspar David Friedrich, «Dos hombres contemplando la luna», h. 1819-1820", "en": "Caspar David Friedrich, “Two Men Contemplating the Moon”, c. 1819-1820"}, "url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Two_Men_Contemplating_the_Moon_-_Google_Art_Project.jpg"},
+      citas: [
+        "la contemplación no es otra cosa que una infusión secreta, pacífica y amorosa de Dios",
+        "llamando noche oscura con harta propiedad a este camino estrecho",
+        "esta es la teología mística, que llaman los teólogos sabiduría secreta",
+        "el amor solo que en este tiempo arde, solicitando el corazón por el Amado, es el que mueve y guía al alma entonces",
+        "la purgación del sentido solo es puerta y principio de contemplación para la del espíritu"
+      ],
+      archivos: {"epub": "libros/juan-de-la-cruz-noche-oscura.epub", "pdf": "libros/juan-de-la-cruz-noche-oscura.pdf"},
+      fuente: {"texto": "Edición crítica del P. Gerardo de San Juan de la Cruz, Obras del místico doctor San Juan de la Cruz, tomo II (Toledo, 1912), según la digitalización de Internet Archive (dominio público)", "url": "https://archive.org/details/obrasdelmisticod02john"},
+      editorial: {"es": "Edición digital de Proyecto Fénix de Noche oscura, con el argumento, las ocho canciones, el libro primero (14 capítulos) y el libro segundo (25 capítulos), cada capítulo con su epígrafe; con ortografía y acentuación actualizadas sin cambiar ninguna palabra, notas al pie con el lugar de las citas de la Escritura y el latín traducido con la Biblia de Navarra. Se omiten las notas, variantes e introducción del editor. La obra quedó inconclusa y se edita tal como se conserva. Preparada con ayuda de inteligencia artificial y revisada contra la fuente y contra otras dos lecturas del texto. Edición al cuidado de Tomás Alcalde.", "en": "Proyecto Fénix digital edition of Noche oscura (Dark Night), with the argument, the eight stanzas, the first book (14 chapters) and the second book (25 chapters), each chapter with its heading; spelling and accents updated without changing any word, footnotes giving the place of each quotation from Scripture and the Latin translated with the Navarre Bible. The editor's notes, variants and introduction are omitted. The work was left unfinished and is edited as it survives. Prepared with the help of artificial intelligence and checked against the source and against two other readings of the text. Edited by Tomás Alcalde."},
+      parecidos: ["juan-de-la-cruz-cantico-espiritual", "teresa-castillo-interior", "historia-de-un-alma", "combate-espiritual"]
+    },
+    {
+      id: "juan-de-la-cruz-cantico-espiritual",
+      titulo: "Cántico espiritual",
+      autor: "San Juan de la Cruz",
+      anio: "1584-1586",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "San Juan de la Cruz explica en este libro su poema «¿A dónde te escondiste, Amado?», cuarenta canciones del alma Esposa que sale tras su Amado herida de amor: lo busca por montes y riberas, lo pregunta a las criaturas, y llega por fin a la unión de amor que él llama matrimonio espiritual. Verso por verso, el santo declara el camino de la oración, desde los principiantes hasta los perfectos. El poema nació en la cárcel de Toledo, hacia 1578, y la declaración la escribió en 1584, a petición de la madre Ana de Jesús, priora de las carmelitas descalzas de Granada; esta es la segunda redacción, que rehízo hacia 1585-1586.", "en": "Saint John of the Cross explains in this book his poem “Where have you hidden, Beloved?”, forty stanzas in which the soul as Bride goes out after her Beloved, wounded with love: she seeks him over mountains and riverbanks, asks the creatures about him, and finally reaches the union of love that he calls spiritual marriage. Verse by verse, the saint sets out the way of prayer, from beginners to the perfect. The poem was born in the prison of Toledo, around 1578, and he wrote the commentary in 1584 at the request of Mother Ana de Jesús, prioress of the Discalced Carmelites of Granada; this is the second version, which he reworked around 1585-1586."},
+      porque: {"es": "Para quien reza y siente que Dios se le esconde, y se pregunta si debe buscarlo o esperar. El santo responde que lo busques dentro de ti, donde Él mora, y que no te contentes con nada menos que con Él. Es un libro de poesía y de doctrina que se lee despacio, una canción por vez, empezando por el poema.", "en": "For anyone who prays and feels that God is hiding from them, and wonders whether to seek him or wait. The saint answers that you should seek him within yourself, where he dwells, and not settle for anything less than him. It is a book of poetry and doctrine, best read slowly, one stanza at a time, starting with the poem."},
+      imagen: {"src": "img/portadas/juan-de-la-cruz-cantico-espiritual.jpg", "credito": {"es": "Gustave Courbet, «El ciervo acorralado» (Le Cerf à l'eau, dit Le Cerf forcé), 1861", "en": "Gustave Courbet, “The Stag at the Water, or The Cornered Stag” (Le Cerf à l'eau, dit Le Cerf forcé), 1861"}, "url": "https://commons.wikimedia.org/wiki/File:The_Stag_at_the_Water_or_The_Cornered_Stag_(Gustave_Courbet)-WUS-08736.jpg"},
+      citas: [
+        "¿quién podrá escribir lo que a las almas amorosas donde Él mora hace entender?",
+        "se conocerá el que de veras ama a Dios, si con ninguna cosa menos que Él se contenta",
+        "el mirar de Dios es amar",
+        "las llama la música callada y la soledad sonora, la cual dice que es su Amado",
+        "tú misma eres el aposento donde Él mora"
+      ],
+      archivos: {"epub": "libros/juan-de-la-cruz-cantico-espiritual.epub", "pdf": "libros/juan-de-la-cruz-cantico-espiritual.pdf"},
+      fuente: {"texto": "Edición crítica del P. Gerardo de San Juan de la Cruz, Obras del místico doctor San Juan de la Cruz, tomo II (Toledo, 1912), según la digitalización de Internet Archive (dominio público)", "url": "https://archive.org/details/obrasdelmisticod02john"},
+      delibris: {"valor": 6, "genero": "Espiritualidad", "url": "https://www.delibris.org/es/cantico-espiritual-0"},
+      editorial: {"es": "Edición digital de Proyecto Fénix del Cántico espiritual (segunda redacción), con el prólogo, las cuarenta canciones del poema, el argumento y la declaración de cada canción con las anotaciones del santo; con ortografía y acentuación actualizadas sin cambiar ninguna palabra, notas al pie con el lugar de las citas de la Escritura y el latín traducido con la Biblia de Navarra. Se omiten las notas, variantes e introducción del editor. Preparada con ayuda de inteligencia artificial y revisada contra la fuente y contra otras dos lecturas del texto. Edición al cuidado de Tomás Alcalde.", "en": "Proyecto Fénix digital edition of the Cántico espiritual (Spiritual Canticle, second redaction), with the prologue, the forty stanzas of the poem, the argument and the commentary on each stanza with the saint's annotations; spelling and accents updated without changing any word, footnotes giving the place of each quotation from Scripture and the Latin translated with the Navarre Bible. The editor's notes, variants and introduction are omitted. Prepared with the help of artificial intelligence and checked against the source and against two other readings of the text. Edited by Tomás Alcalde."},
+      parecidos: ["juan-de-la-cruz-noche-oscura", "teresa-castillo-interior", "teresa-camino-de-perfeccion"]
     },
     {
       id: "calderon-el-magico-prodigioso",
@@ -3664,13 +3942,13 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Primer libro de los Episodios nacionales. Gabriel Araceli, un muchacho del barrio gaditano de la Viña, cuenta cómo en 1805 se vio metido en el combate naval de Trafalgar, entre la escuadra franco-española y la de Nelson. A su lado van marinos veteranos, entre ellos el viejo Marcial, cuyas discusiones y recuerdos muestran cómo se vivía la guerra desde abajo. Galdós mezcla la historia de España con la vida de la gente común y abre así la serie con que retrató el siglo XIX."},
       porque: {"es":"Es la puerta de entrada más cómoda a los Episodios nacionales: corto, vivo y contado por un muchacho que no entiende del todo lo que presencia. Ayuda a ver la guerra sin héroes de bronce, con la mirada de la gente común que la sufre.","en":"The easiest way into the Episodios nacionales: short, lively and told by a boy who does not fully grasp what he is witnessing. It helps you see war without bronze heroes, through the eyes of the ordinary people who live through it."},
-      imagen: {"src": "img/portadas/perez-galdos-trafalgar.jpg", "credito": {"es": "J. M. W. Turner, «La batalla de Trafalgar, 21 de octubre de 1805», 1822-1824", "en": "J. M. W. Turner, «The Battle of Trafalgar, 21 October 1805», 1822-1824"}, "url": "https://commons.wikimedia.org/wiki/File%3ATurner_-_The_Battle_of_Trafalgar,_21_October_1805,_1822%E2%80%931824,_BHC0565.jpg"},
+      imagen: {"src": "img/portadas/galdos-trafalgar.jpg", "credito": {"es": "J. M. W. Turner, «La batalla de Trafalgar», 1822", "en": "J. M. W. Turner, «The Battle of Trafalgar», 1822"}, "url": "https://commons.wikimedia.org/wiki/File:Turner,_The_Battle_of_Trafalgar_(1822).jpg"},
       citas: [
         "Por primera vez entonces percibí con completa claridad la idea de la patria, y mi corazón respondió a ella con espontáneos sentimientos, nuevos hasta aquel momento en mi alma.",
         "Pensé que también ellos tendrían su patria querida, que ésta les habría confiado la defensa de su honor; me pareció que en aquella tierra, para mí misteriosa, que se llamaba Inglaterra, habían de existir, como en España, muchas gentes honradas",
         "Cercano al sepulcro, y considerándome el más inútil de los hombres, ¡aún haces brotar lágrimas de mis ojos, amor santo de la patria!"
       ],
-      archivos: {},
+      archivos: {"epub": "libros/galdos-trafalgar.epub", "pdf": "libros/galdos-trafalgar.pdf"},
       externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/16961.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/16961"}],
       fuente: {"texto": "Project Gutenberg, libro n.º 16961 (dominio público)", "url": "https://www.gutenberg.org/ebooks/16961"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/trafalgar-0"},
@@ -3702,23 +3980,19 @@ window.FENIX = {
     {
       id: "hugo-los-miserables",
       titulo: "Los miserables",
-      autor: "Victor Hugo (trad. Jacinto Labaila)",
+      autor: "Víctor Hugo (trad. J. A. R.)",
       anio: "1862",
       idioma: "es",
       categoria: "novela",
       recomendado: false,
-      resumen: {"es": "Jean Valjean sale del presidio después de diecinueve años por robar un pan, endurecido y rechazado por todos. Un obispo lo acoge en su casa y, cuando Valjean le roba la plata, lo perdona y le regala además los candelabros. Ese perdón le cambia la vida: con otro nombre se vuelve un hombre honrado, cuida de Cosette, la hija de la pobre Fantina, y huye durante años del inspector Javert, que no cree que un hombre pueda cambiar. La novela recorre la Francia de la primera mitad del siglo XIX, de Waterloo a las barricadas de París de 1832. Se ofrece en la versión abreviada de Jacinto Labaila (Valencia, 1887)."},
-      porque: {"es":"Para quien quiere una gran novela que se lea sola y deje algo dentro. Es la historia de un hombre al que un acto de misericordia le cambia la vida, y de lo que hace con esa segunda oportunidad: Valjean pasa el resto de su vida devolviendo a otros el bien que recibió. Si alguna vez te preguntaste si alguien puede cambiar de verdad, este libro responde que sí. La versión abreviada deja la historia completa sin las largas digresiones del original.","en":"For anyone who wants a great novel that reads itself and leaves something behind. It is the story of a man whose life is changed by an act of mercy, and of what he does with that second chance: Valjean spends the rest of his life giving others the good he received. If you have ever wondered whether someone can truly change, this book answers yes. The abridged version keeps the whole story without the original's long digressions."},
+      resumen: {"es": "Francia, 1815. Juan Valjean, un presidiario que sale tras diecinueve años de galeras por haber robado un pan, es acogido por el bondadoso obispo Myriel, a quien roba la cubertería de plata; el obispo, en vez de denunciarlo, le regala los candelabros y le pide que sea un hombre honrado. Valjean se transforma en un empresario y alcalde respetado, pero lo persigue el inspector Javert. Su vida se enlaza con la de Fantina, una madre desdichada, y con la de su hija Cosette, a quien cría, y después con la del joven Mario, en el París de las barricadas de 1832. Es una de las grandes novelas del siglo XIX.", "en": "France, 1815. Jean Valjean, a convict released after nineteen years in the galleys for stealing a loaf of bread, is taken in by the kindly Bishop Myriel, whose silver he steals; instead of denouncing him, the bishop gives him the candlesticks and asks him to become an honest man. Valjean becomes a respected businessman and mayor, but Inspector Javert pursues him. His life is bound up with that of Fantine, an unhappy mother, and her daughter Cosette, whom he raises, and then with the young Marius, in the Paris of the 1832 barricades. It is one of the great novels of the nineteenth century."},
+      porque: {"es": "Para quien busca una novela larga y grande, con una historia de redención en el centro: un hombre que cambia por la misericordia que recibe y que la devuelve a otros. Mezcla aventura, persecución, amor y largas páginas sobre la historia y la sociedad de su tiempo, que se pueden leer despacio. Es larga: conviene leerla en libros, no de corrido.", "en": "For readers who want a long, great novel with a story of redemption at its center: a man who changes through the mercy he receives and gives it to others. It mixes adventure, pursuit, love and long pages on the history and society of its time, which can be read slowly. It is long: best read book by book, not at a stretch."},
       imagen: {"src": "img/portadas/hugo-los-miserables.jpg", "credito": {"es": "Frédéric Lix, «El obispo y el forzado», ilustración de «Los miserables», c. 1879", "en": "Frédéric Lix, “The Bishop and the Convict”, illustration for «Les Misérables», c. 1879"}, "url": "https://commons.wikimedia.org/wiki/File:L%E2%80%99%C3%A9v%C3%AAque_et_le_for%C3%A7at,_578.jpg"},
-      citas: [
-        "Jean Valjean, hermano mío, vos no pertenecéis al mal, sino al bien. Yo compro vuestra alma; yo la libro de las negras ideas y del espíritu de perdición, y la consagro a Dios.",
-        "No preguntéis su nombre a quien os pide asilo. Precisamente quien más necesidad tiene de asilo es el que tiene más dificultad en decir su nombre.",
-        "Visitaba a los pobres mientras tenía dinero, y cuando éste se le acababa, visitaba a los ricos.",
-        "Amaos mucho, siempre. En el mundo casi no hay nada más importante que amar."
-      ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/Los_miserables_(Labaila_tr.)"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=Los%20miserables%20%28Labaila%20tr.%29"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=Los%20miserables%20%28Labaila%20tr.%29"}],
-      fuente: {"texto": "Edición de Valencia, 1887 (Terraza, Aliena y Compañía), versión abreviada de Jacinto Labaila (1833-1895), transcrita en es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/Los_miserables_(Labaila_tr.)"},
+      citas: ["Existe un espectáculo más grande que el del mar, el del cielo; pero hay otro más grande que el del cielo, es el del interior del alma.", "Juan Valjean, hermano mío, ya no pertenecéis al mal, sino al bien. Es vuestra alma la que yo compro; yo la separo del espíritu del mal para entregársela a Dios", "Me habéis prometido ser un hombre digno. Yo compro vuestra alma. Yo se la retiro al espíritu del mal y la entrego al Dios bueno", "Escribir el poema de la conciencia humana, aunque no sea más que a propósito de un solo hombre"],
+      archivos: {"epub": "libros/hugo-los-miserables.epub", "pdf": "libros/hugo-los-miserables.pdf"},
+      externos: [{"formato": "web", "texto": "Wikisource (versión abreviada de Jacinto Labaila)", "url": "https://es.wikisource.org/wiki/Los_miserables_(Labaila_tr.)"}, {"formato": "epub", "texto": "Wikisource (versión abreviada de Jacinto Labaila)", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=Los%20miserables%20%28Labaila%20tr.%29"}, {"formato": "pdf", "texto": "Wikisource (versión abreviada de Jacinto Labaila)", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=Los%20miserables%20%28Labaila%20tr.%29"}],
+      fuente: {"texto": "Project Gutenberg, libros n.º 75739 y 78068 (dominio público), edición de Maucci, Barcelona, 1897, versión española de J. A. R.", "url": "https://www.gutenberg.org/ebooks/75739"},
+      editorial: {"es": "Edición digital de Proyecto Fénix sobre la versión española de J. A. R. (Maucci, Barcelona, 1897), con la ortografía actual y los diálogos entre comillas angulares.", "en": "Proyecto Fénix digital edition based on the Spanish version by J. A. R. (Maucci, Barcelona, 1897), with current spelling and dialogues in angle quotation marks."},
       delibris: {"valor": 5, "genero": "Literatura", "url": "https://www.delibris.org/es/los-miserables"},
       parecidos: ["manzoni-los-novios", "dickens-el-cantico-de-navidad", "wallace-ben-hur"]
     },
@@ -4735,7 +5009,10 @@ window.FENIX = {
       archivos: {"epub": "libros/chesterton-the-wisdom-of-father-brown.epub", "pdf": "libros/chesterton-the-wisdom-of-father-brown.pdf"},
       fuente: {"texto": "Project Gutenberg, libro n.º 223 (dominio público); portada de Proyecto Fénix", "url": "https://www.gutenberg.org/ebooks/223"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-sabiduria-del-padre-brown"},
-      parecidos: ["chesterton-the-innocence-of-father-brown", "chesterton-the-napoleon-of-notting-hill", "ortodoxia"]
+      parecidos: ["chesterton-the-innocence-of-father-brown", "chesterton-the-napoleon-of-notting-hill", "ortodoxia"],
+      versiones: {
+        es: {"titulo": "La sabiduría del padre Brown", "autor": "G. K. Chesterton (trad. Alfonso Nadal)", "anio": "1914", "resumen": {"es": "Doce relatos reúnen los nuevos casos del padre Brown, que suele investigar en compañía de su amigo Flambeau. Sus pesquisas van de una desaparición en la costa inglesa a un encuentro con bandidos en Italia y un crimen entre los bastidores de un teatro. El sacerdote pone a prueba las explicaciones que todos dan por seguras y presta atención a los motivos que los demás pasan por alto.", "en": "Twelve stories follow Father Brown's new cases, often in the company of his friend Flambeau. His investigations range from a disappearance on the English coast to an encounter with brigands in Italy and a crime backstage at a theatre. The priest tests the explanations everyone takes for granted and pays attention to motives others overlook."}, "porque": {"es": "Para quien disfruta de un misterio que se puede leer de una sentada y que invita a volver sobre sus primeras páginas. El humor de Chesterton y la compasión de su detective dan a los desenlaces un interés que va más allá de descubrir al culpable.", "en": "For readers who enjoy a mystery they can finish in one sitting and that makes them want to turn back to its opening pages. Chesterton's humour and his detective's compassion give the endings an appeal that goes beyond finding the culprit."}, "citas": ["Es posible que una flor no muera en invierno; pero las flores mueren. Una guija quizá no se humedezca con la marea; pero la marea se produce.", "«Nunca piensa uno en la verdadera aflicción», dijo el extraño cura. «Solo puede ser uno amable cuando llega».", "Quisiera saber… quisiera saber si un hombre es menos traidor cuando lo es dos veces"], "fuente": {"texto": "Traducción de Alfonso Nadal, edición de José Janés, Barcelona, 1956. Facsímil de la Biblioteca Digital Hispánica (dominio público en Chile).", "url": "https://commons.wikimedia.org/wiki/File:La_sabidur%C3%ADa_del_Padre_Brown_-_bdh0000289443.pdf"}, "externos": [{"formato": "pdf", "texto": "Facsímil de la Biblioteca Nacional de España (trad. Alfonso Nadal)", "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/La_sabidur%C3%ADa_del_Padre_Brown_-_bdh0000289443.pdf"}], "imagen": {"src": "img/portadas/chesterton-the-wisdom-of-father-brown-es.jpg", "credito": {"es": "Léon Cogniet, «La mujer del bandido italiano», h. 1825", "en": "Léon Cogniet, «The Italian Brigand's Wife», c. 1825"}, "url": "https://commons.wikimedia.org/wiki/File:Leon_coignet_The_Italian_Brigand_s_Wife.jpg"}}
+      }
     },
     {
       id: "saint-exupery-el-principito",
@@ -4968,7 +5245,10 @@ window.FENIX = {
       fuente: {"texto": "Project Gutenberg, libro n.º 48927 (dominio público), sobre la edición de Longmans, Green, and Co., Nueva York, 1910, con introducción y notas de Maurice Francis Egan", "url": "https://www.gutenberg.org/ebooks/48927"},
       delibris: {"valor": 6, "genero": "Pensamiento", "url": "https://www.delibris.org/es/el-sueno-de-un-anciano"},
       encuadernador: "Juan Ignacio Alcalde G.",
-      parecidos: ["newman-loss-and-gain", "imitacion-de-cristo", "fray-luis-de-leon-de-los-nombres-de-cristo"]
+      parecidos: ["newman-loss-and-gain", "imitacion-de-cristo", "fray-luis-de-leon-de-los-nombres-de-cristo"],
+      versiones: {
+        es: {"titulo": "El sueño de Geroncio", "autor": "San John Henry Newman", "anio": "1865", "resumen": {"es": "Rodeado de amigos que rezan por él, Geroncio siente que se acerca su muerte. Cuando despierta fuera del cuerpo, un ángel lo lleva al juicio. De camino, el alma oye a los demonios y los coros del Cielo. Lo que descubre ante Dios le hace pedir que lo lleven al purgatorio.", "en": "With his friends praying around him, Gerontius feels death approaching. When he wakes outside his body, an angel carries him to judgment. On the way, the soul hears the demons and the choirs of heaven. What he discovers before God makes him ask to be taken to purgatory."}, "porque": {"es": "El cambio de voces permite seguir el tránsito de Geroncio casi como si estuviera en escena. Vale la pena leerlo en voz alta para oír lo que hacen el miedo y la esperanza con el ritmo de cada intervención.", "en": "Its changing voices bring the journey of Gerontius to life almost as if it were taking place on a stage. Read it aloud to hear how fear and hope shape the rhythm of each voice."}, "citas": ["Jesús, María, estoy cerca de la muerte, / y Tú me llamas. Ahora lo sé,", "Creo con firmeza y de veras / que Dios es tres y Dios es uno, / y reconozco también, como es debido, / la humanidad que asumió el Hijo.", "¡Al Santísimo, alabanza en lo alto, / y en lo hondo, alabanza! / Admirable en todas sus palabras, / firmísimo en todos sus caminos.", "¡Adiós, pero no para siempre, hermano querido! / Sé valiente y paciente en tu lecho de dolor."], "fuente": {"texto": "John Henry Newman, The Dream of Gerontius (1865), en la edición Longmans, Green, and Co. de 1910, pp. 25-67, transcrita por Project Gutenberg (dominio público).", "url": "https://www.gutenberg.org/ebooks/48927"}, "imagen": {"src": "img/portadas/newman-the-dream-of-gerontius-es.jpg", "credito": {"es": "El Bosco, «Ascenso al Empíreo», c. 1490-1516", "en": "Hieronymus Bosch, “Ascent of the Blessed,” c. 1490-1516"}, "url": "https://commons.wikimedia.org/wiki/File:Visions_of_the_Hereafter_-_Ascent_of_the_Blessed.jpg"}, "archivos": {"epub": "libros/newman-the-dream-of-gerontius-es.epub", "pdf": "libros/newman-the-dream-of-gerontius-es.pdf"}, "editorial": {"es": "Traducción íntegra del poema al castellano, en verso libre, cotejada con la edición inglesa de 1910. Edición al cuidado de Benjamín Alcalde G.", "en": "A complete Spanish translation of the poem in free verse, checked against the 1910 English edition. Edited by Benjamín Alcalde G."}}
+      }
     },
     {
       id: "quiroga-cuentos-de-la-selva",
@@ -5060,7 +5340,29 @@ window.FENIX = {
       fuente: {"texto": "Traducción de Proyecto Fénix desde The Secret Garden (1911), Project Gutenberg, libro n.º 113 (dominio público)", "url": "https://www.gutenberg.org/ebooks/113"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-jardin-secreto"},
       editorial: {"es": "Traducción nueva de Proyecto Fénix, hecha directamente del inglés de The Secret Garden (1911), con sus veintisiete capítulos; preparada con ayuda de inteligencia artificial y revisada contra el original, con nota de la edición, notas del editor y la ilustración de Maria Louise Kirk para la primera edición norteamericana. Edición al cuidado de Tomás Alcalde.", "en": "A new Proyecto Fénix translation, made directly from the English of The Secret Garden (1911), with its twenty-seven chapters; prepared with the help of artificial intelligence and checked against the original, with an edition note, editor's notes and Maria Louise Kirk's illustration for the first American edition. Edited by Tomás Alcalde."},
-      parecidos: ["quiroga-cuentos-de-la-selva", "saint-exupery-el-principito", "chesterton-manalive"]
+      parecidos: ["quiroga-cuentos-de-la-selva", "saint-exupery-el-principito", "burnett-la-princesita"]
+    },
+    {
+      id: "burnett-la-princesita",
+      titulo: "La princesita",
+      autor: "Frances Hodgson Burnett",
+      anio: "1905",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Sara Crewe, la hija rica de un capitán inglés, llega al internado de la señorita Minchin, en Londres, y allí la tratan como a una princesa: tiene la mejor habitación, una doncella propia y muñecas de lujo. Pero el día en que cumple once años muere su padre, arruinado, y la señorita Minchin la deja en un desván, a trabajar como criada para todo, mal comida y peor vestida. Sara sigue portándose como una princesa, con la ayuda de Becky, la pinche de cocina, de Ermengarde, la compañera torpe y buena, de la pequeña Lottie y de la rata Melquisedec que vive en su cuarto. Mientras tanto, en la casa de al lado se instala un caballero venido de la India, con su criado Ram Dass. Una novela sobre la dignidad que no depende del dinero ni de lo que los demás piensen de uno.", "en": "Sara Crewe, the rich daughter of an English captain, arrives at Miss Minchin's boarding school in London, where she is treated like a princess: the best room, a maid of her own and lavish dolls. But on her eleventh birthday her father dies, ruined, and Miss Minchin sends her to live in an attic and work as a general drudge, badly fed and worse dressed. Sara goes on behaving like a princess, helped by Becky, the scullery maid, by Ermengarde, her kind and clumsy schoolmate, by little Lottie and by Melchisedec, the rat who lives in her room. Meanwhile a gentleman from India, with his servant Ram Dass, moves into the house next door. A novel about a dignity that does not depend on money or on what others think of us."},
+      porque: {"es": "Para quien ha pasado de tenerlo todo a no tener nada, o ve a alguien pasar por eso, y quiere saber cómo se aguanta con la cabeza en alto. Sara no se venga ni se amarga: decide ser cortés, repartir lo poco que tiene y tratar a la criada como a una igual, y esa fidelidad a sí misma es lo que la sostiene. Sara llama «la Magia» a lo bueno que le llega y se imagina el alma de las cosas y a su mamá mirándola desde el Cielo: son juegos de su imaginación, contados con delicadeza y sin nada contrario a la fe.", "en": "For anyone who has gone from having everything to having nothing, or has seen someone do so, and wants to know how to bear it with head held high. Sara neither takes revenge nor turns bitter: she decides to be courteous, to share the little she has and to treat the scullery maid as an equal, and that faithfulness to herself is what holds her up. Sara calls «the Magic» whatever good comes her way and imagines the soul of things and her mother watching her from Heaven: they are games of her imagination, told with delicacy and with nothing contrary to the faith."},
+      imagen: {"src": "img/portadas/burnett-la-princesita.jpg", "credito": {"es": "Harold Piffard, ilustración para «A Little Princess», 1905", "en": "Harold Piffard, illustration for «A Little Princess», 1905"}, "url": "https://commons.wikimedia.org/wiki/File:Illustration_of_Sara_Crewe_(left)_and_Anne_(right)_in_A_Little_Princess_(Frederick_Warne_%26_Co.,_1905).jpg"},
+      citas: [
+        "Una princesa debe ser cortés",
+        "Imagino que soy una princesa para tratar de portarme como una",
+        "Le pase lo que le pase, lo que sea, usted sería una princesa igual, y nada podría hacerla otra cosa"
+      ],
+      archivos: {"epub": "libros/burnett-la-princesita.epub", "pdf": "libros/burnett-la-princesita.pdf"},
+      fuente: {"texto": "Traducción de Proyecto Fénix desde A Little Princess (1905), Project Gutenberg, libro n.º 146 (dominio público)", "url": "https://www.gutenberg.org/ebooks/146"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-princesita"},
+      editorial: {"es": "Traducción nueva de Proyecto Fénix, hecha directamente del inglés de A Little Princess (1905), con sus diecinueve capítulos; preparada con ayuda de inteligencia artificial y revisada contra el original, con nota de la edición y la ilustración de Harold Piffard para la edición londinense de 1905. Edición al cuidado de Tomás Alcalde.", "en": "A new Proyecto Fénix translation, made directly from the English of A Little Princess (1905), with its nineteen chapters; prepared with the help of artificial intelligence and checked against the original, with an edition note and Harold Piffard's illustration for the 1905 London edition. Edited by Tomás Alcalde."},
+      parecidos: ["burnett-el-jardin-secreto", "burnett-el-pequeno-lord-fauntleroy", "alcott-mujercitas"]
     },
     {
       id: "burnett-el-pequeno-lord-fauntleroy",
@@ -5544,6 +5846,1504 @@ window.FENIX = {
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/aventuras-de-sherlock-holmes"},
       editorial: {"es": "Edición digital de Proyecto Fénix: seis cuentos en la traducción anónima de 1909, cotejada con el original y corregida, y seis traducidos del inglés por Proyecto Fénix. Edición al cuidado de Benjamín Ormazábal.", "en": "Proyecto Fénix digital edition: six stories in the anonymous 1909 translation, checked against the original and corrected, and six translated from English by Proyecto Fénix. Edited by Benjamín Ormazábal."},
       parecidos: ["doyle-el-sabueso-de-los-baskerville", "poe-la-carta-robada", "chesterton-the-innocence-of-father-brown"]
+    },
+    {
+      id: "homero-la-odisea",
+      titulo: "La Odisea",
+      autor: "Homero (trad. Luis Segalá y Estalella)",
+      anio: "-720",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "La Odisea narra el regreso de Ulises a Ítaca tras la guerra de Troya. Mientras su hijo Telémaco busca noticias de él y su esposa Penélope resiste a los pretendientes que se han instalado en el palacio, Ulises vaga durante diez años por el mar: el cíclope Polifemo, Circe, las sirenas, Escila y Caribdis, el descenso al país de los muertos y los años en la isla de Calipso. Llega por fin a su patria disfrazado de mendigo, se da a conocer a los suyos y recupera su casa.", "en": "The Odyssey tells of Odysseus' return to Ithaca after the Trojan War. While his son Telemachus looks for news of him and his wife Penelope holds out against the suitors who have settled in the palace, Odysseus wanders the sea for ten years: the Cyclops Polyphemus, Circe, the Sirens, Scylla and Charybdis, the descent to the land of the dead and the years on Calypso's island. He finally reaches his homeland disguised as a beggar, makes himself known to his family and recovers his house."},
+      porque: {"es": "Para quien disfruta de las aventuras, los viajes y los monstruos de la mar, desde Salgari hasta Tolkien: es el viaje más antiguo y más contado de la literatura. Detrás de cada peligro hay una virtud que se pone a prueba: la astucia, la paciencia, la fidelidad y el amor al hogar. Se lee por episodios, y los más famosos (el cíclope, las sirenas) se pueden leer solos.", "en": "For anyone who enjoys adventures, journeys and sea monsters, from Salgari to Tolkien: it is the oldest and most retold voyage in literature. Behind every danger a virtue is put to the test: cunning, patience, fidelity and love of home. It is read in episodes, and the most famous ones (the Cyclops, the Sirens) can be read on their own."},
+      imagen: {"src": "img/portadas/homero-la-odisea.jpg", "credito": {"es": "John William Waterhouse, «Ulises y las sirenas», 1891", "en": "John William Waterhouse, «Ulysses and the Sirens», 1891"}, "url": "https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_Ulysses_and_the_Sirens_-_Google_Art_Project.jpg"},
+      citas: [
+        "Háblame, Musa, de aquel varón de multiforme ingenio que, después de destruir la sacra ciudad de Troya, anduvo peregrinando larguísimo tiempo",
+        "vió las poblaciones y conoció las costumbres de muchos hombres",
+        "Tan mal procede con el huésped quien le incita á que se vaya cuando no quiere irse, como el que lo detiene si le urge partir.",
+        "más vale usar de moderación en todas las cosas."
+      ],
+      archivos: {"epub": "libros/homero-la-odisea.epub", "pdf": "libros/homero-la-odisea.pdf"},
+      fuente: {"texto": "Project Gutenberg, libro n.º 58221 (dominio público), traducción de Luis Segalá y Estalella, Barcelona, Montaner y Simón, 1910", "url": "https://www.gutenberg.org/ebooks/58221"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-odisea"},
+      encuadernador: "Juan Ignacio Alcalde G.",
+      parecidos: ["homero-la-iliada", "dante-la-divina-comedia", "ercilla-la-araucana"]
+    },
+    {
+      id: "porter-the-scottish-chiefs",
+      titulo: "The Scottish Chiefs",
+      autor: "Jane Porter",
+      anio: "1810",
+      idioma: "en",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "En 1296 Escocia se ha rendido al rey Eduardo I de Inglaterra y sus nobles han jurado vasallaje. William Wallace vive retirado en Ellerslie con su esposa Marion, hasta que un oficial inglés la asesina. Wallace levanta a los escoceses contra el invasor, vence en Stirling y llega a gobernar el reino como regente, pero los celos y la ambición de los grandes señores lo traicionan. La novela, un clásico de la narrativa histórica de aventuras, sigue sus campañas, la lealtad de sus amigos, el amor de lady Helen Mar y su final en Londres.", "en": "In 1296 Scotland has surrendered to King Edward I of England and its nobles have sworn fealty. William Wallace lives in retirement at Ellerslie with his wife Marion, until an English officer murders her. Wallace rouses the Scots against the invader, wins at Stirling and comes to govern the kingdom as regent, but the jealousy and ambition of the great lords betray him. The novel, a classic of historical adventure fiction, follows his campaigns, the loyalty of his friends, the love of Lady Helen Mar and his end in London."},
+      porque: {"es": "Para lectores que disfrutan de la épica de un pueblo que se levanta por su libertad, con batallas, traiciones y amistades a prueba de todo. Es la novela que dio a conocer a Wallace al gran público, mucho antes del cine. Es larga y de estilo romántico, y se puede leer por episodios.", "en": "For readers who enjoy the epic of a people rising for their freedom, with battles, betrayals and friendships tested to the limit. It is the novel that made Wallace known to the wider public, long before the cinema. It is long and romantic in style, and can be read in episodes."},
+      imagen: {"src": "img/portadas/porter-the-scottish-chiefs.jpg", "credito": {"es": "Daniel Maclise, «El juicio de sir William Wallace», h. 1840", "en": "Daniel Maclise, «The Trial of Sir William Wallace», c. 1840"}, "url": "https://commons.wikimedia.org/wiki/File:Daniel_Maclise,_R.A._-_The_Trial_of_Sir_William_Wallace.jpg"},
+      citas: [
+        "the spirit of one brave man remained unsubdued.",
+        "Scotland seemed proud of her chains.",
+        "Too noble to bend his spirit to the usurper, too honest to affect submission",
+        "Dearer than life! part of my being! blessed is this union, that mingles thy soul with mine, now, and forever!"
+      ],
+      archivos: {"epub": "libros/porter-the-scottish-chiefs.epub", "pdf": "libros/porter-the-scottish-chiefs.pdf"},
+      fuente: {"texto": "Project Gutenberg, libro n.º 6086 (dominio público), edición de Jane Porter, The Scottish Chiefs (1810)", "url": "https://www.gutenberg.org/ebooks/6086"},
+      delibris: null,
+      encuadernador: "Juan Ignacio Alcalde G.",
+      parecidos: ["wallace-ben-hur", "ercilla-la-araucana", "cervantes-don-quijote"]
+    },
+    {
+      id: "cooper-the-pilot",
+      titulo: "The Pilot",
+      autor: "James Fenimore Cooper",
+      anio: "1823",
+      idioma: "en",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "The Pilot es una novela de mar ambientada en la guerra de independencia de los Estados Unidos. Un misterioso piloto guía hasta la costa inglesa a una fragata y a una goleta rebeldes, la Ariel, para una misión audaz: rescatar a unos oficiales prisioneros y a las jóvenes que retiene en una abadía un coronel leal a la Corona. Entre combates, persecuciones y tempestades destaca el arponero Tom Coffin, un marino viejo, valiente y fiel hasta el final. Cooper escribió con ella la primera gran novela de mar en inglés.", "en": "The Pilot is a sea novel set in the American War of Independence. A mysterious pilot guides a rebel frigate and a schooner, the Ariel, to the English coast on a daring mission: to rescue captive officers and the young women held in an abbey by a colonel loyal to the Crown. Among fights, chases and storms, the harpooner Tom Coffin stands out, an old sailor, brave and faithful to the end. With it Cooper wrote the first great sea novel in English."},
+      porque: {"es": "Para quien disfruta de las aventuras de mar y de las historias de patriotas que arriesgan todo por la libertad de su país, como El patriota o Corazón valiente en el cine. Los combates y los temporales están muy bien contados, y la amistad de los marinos es lo mejor del libro. Es una novela larga de estilo clásico, y no es necesario conocer la historia de la época.", "en": "For anyone who enjoys sea adventures and stories of patriots who risk everything for their country's freedom, like the films The Patriot or Braveheart. The fights and the storms are told superbly, and the sailors' friendship is the best of the book. It is a long novel in a classic style, and no knowledge of the period is needed."},
+      imagen: {"src": "img/portadas/cooper-the-pilot.jpg", "credito": {"es": "Richard Paton, «El combate entre el Serapis, el Countess of Scarborough y la escuadra de Paul Jones», h. 1780", "en": "Richard Paton, «The action between the Serapis, the Countess of Scarborough and Paul Jones's Squadron», c. 1780"}, "url": "https://commons.wikimedia.org/wiki/File:The_action_between_the_Serapis,_capt._Pearson,_the_Countess_of_Scarborough,_and_Paul_Jones’s_Squadron._R.Paton_-_K325.jpg"},
+      citas: [
+        "the English shall never get them while old Tom Coffin can blow.",
+        "I have lived to bear the banners of the new republic proudly in sight of the three kingdoms",
+        "In such a business as this, I would sooner trust Tom Coffin and his harpoon to back me, than the best broadside that ever rattled out of the three decks of a ninety-gun ship.",
+        "Give us elbow-room, and the right canvas, Mr. Pilot, and I'll handle the ship like a gentleman's yacht, in this breeze."
+      ],
+      archivos: {"epub": "libros/cooper-the-pilot.epub", "pdf": "libros/cooper-the-pilot.pdf"},
+      fuente: {"texto": "Project Gutenberg, libro n.º 7974 (dominio público), The Pilot: A Tale of the Sea, de J. Fenimore Cooper (1823)", "url": "https://www.gutenberg.org/ebooks/7974"},
+      delibris: null,
+      encuadernador: "Juan Ignacio Alcalde G.",
+      parecidos: ["wallace-ben-hur", "ercilla-la-araucana", "cervantes-don-quijote"]
+    },
+    {
+      id: "melville-moby-dick",
+      titulo: "Moby Dick",
+      autor: "Herman Melville",
+      anio: "1851",
+      idioma: "en",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Ismael, un joven marino que busca remedio a su melancolía en el mar, se embarca en Nantucket en el ballenero Pequod, cuyo capitán, Ahab, perdió una pierna en un encuentro con una enorme ballena blanca, Moby Dick. Sin que la tripulación lo sepa al principio, el viaje es una cacería: Ahab ha jurado dar con ella y destruirla. Entre capítulos de aventura y capítulos sobre la vida y la ciencia de la caza de ballenas, la novela avanza hacia un enfrentamiento final de tres días, del que Ismael sale como único testigo.", "en": "Ishmael, a young sailor who seeks a cure for his melancholy at sea, ships out of Nantucket on the whaler Pequod, whose captain, Ahab, lost a leg to a huge white whale, Moby Dick. Unknown at first to the crew, the voyage is a hunt: Ahab has sworn to find the whale and destroy it. Between chapters of adventure and chapters on the life and science of whaling, the novel moves toward a final three-day confrontation, from which Ishmael emerges as the only witness."},
+      porque: {"es": "Para quien disfruta de las grandes aventuras de mar y de los libros con un personaje inolvidable, como el capitán Ahab y su obsesión. Es un libro largo y a ratos lento, pero lo que cuenta de la vida de los balleneros y del mar es muy vivo, y el final es de los más impresionantes de la literatura. Se puede leer por capítulos cortos.", "en": "For anyone who enjoys great sea adventures and books with an unforgettable character, like Captain Ahab and his obsession. It is a long book and at times slow, but what it tells of the whalers' life and the sea is very alive, and the ending is one of the most impressive in literature. It can be read in short chapters."},
+      imagen: {"src": "img/portadas/melville-moby-dick.jpg", "credito": {"es": "J. M. W. Turner, «Balleneros», h. 1845", "en": "J. M. W. Turner, «Whalers», c. 1845"}, "url": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_(1775-1851)_-_Whalers_-_N00545_-_National_Gallery.jpg"},
+      citas: [
+        "Call me Ishmael.",
+        "It is a way I have of driving off the spleen and regulating the circulation.",
+        "I know not all that may be coming, but be it what it will, I’ll go to it laughing.",
+        "to the last I grapple with thee; from hell’s heart I stab at thee; for hate’s sake I spit my last breath at thee."
+      ],
+      archivos: {"epub": "libros/melville-moby-dick.epub", "pdf": "libros/melville-moby-dick.pdf"},
+      fuente: {"texto": "Project Gutenberg, libro n.º 2701 (dominio público), Moby Dick; or, The Whale, de Herman Melville (1851)", "url": "https://www.gutenberg.org/ebooks/2701"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/moby-dick"},
+      encuadernador: "Juan Ignacio Alcalde G.",
+      parecidos: ["stevenson-isla-del-tesoro", "verne-la-vuelta-al-mundo-en-80-dias", "hope-el-prisionero-de-zenda"]
+    },
+    {
+      id: "thompson-canciones-de-hermanas",
+      titulo: "Canciones de hermanas",
+      autor: "Francis Thompson",
+      anio: "1895",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "Francis Thompson dedica este poema en dos partes a las hermanas Madeline y Monica Meynell. La primera celebra a Madeline, llamada Sylvia, entre las fiestas de una primavera poblada de duendes y ninfas. La segunda recuerda el encuentro con Monica, medita sobre cómo nace un poema e imagina la futura voz de la niña. La inscripción final dirige la ofrenda a sus padres, Alice y Wilfrid Meynell.", "en": "Francis Thompson dedicates this two-part poem to the sisters Madeline and Monica Meynell. The first celebrates Madeline, called Sylvia, amid the festivities of a spring peopled with elves and nymphs. The second recalls meeting Monica, reflects on how a poem comes to be, and imagines the girl's future voice. The closing inscription addresses the offering to their parents, Alice and Wilfrid Meynell."},
+      porque: {"es": "Para quienes disfrutan de la poesía que merece leerse en voz alta. Los estribillos a Sylvia dejan oír los cambios de una misma música, y la segunda parte explora cuánto puede deberle un poema a la voz de otra persona.", "en": "For readers who enjoy poetry worth reading aloud. The refrains to Sylvia let us hear variations on a single tune, while the second part explores how much a poem can owe to another person's voice."},
+      imagen: {"src": "img/portadas/thompson-canciones-de-hermanas.jpg", "credito": {"es": "Pierre-Auguste Renoir, «Dos hermanas (En la terraza)», 1881", "en": "Pierre-Auguste Renoir, “Two Sisters (On the Terrace),” 1881"}, "url": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Two_Sisters_(On_the_Terrace)_-_1933.455_-_Art_Institute_of_Chicago.jpg"},
+      citas: [
+        "De las cumbres ceñidas de nubes del espíritu secreto se precipita el Canto en torrentes vertiginosos.",
+        "Este pobre canto que canta de ti, este canto frágil, es solo una concha en espiral recogida de tu mar que aún murmura el lugar donde nació.",
+        "Decimos una lección aprendida sin saber cómo, y lo que de nosotros mana mejor lo conoce quien lo oye que quien lo dice.",
+        "tú has hecho de la ausencia una presencia más insistente, y tu voz hace su más dulce súplica cuando está muda."
+      ],
+      archivos: {"epub": "libros/thompson-canciones-de-hermanas.epub", "pdf": "libros/thompson-canciones-de-hermanas.pdf"},
+      fuente: {"texto": "Francis Thompson, Sister Songs: An Offering to Two Sisters, Londres, Burns & Oates, 1908 (dominio público). Transcripción cotejada con la primera edición de 1895.", "url": "https://www.gutenberg.org/ebooks/1731"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/sister-songs"},
+      editorial: {"es": "Traducción íntegra del inglés en verso libre, preparada con ayuda de inteligencia artificial y cotejada con el original. Edición al cuidado de Benjamín Alcalde G.", "en": "Complete free-verse translation from the English, prepared with AI assistance and checked against the original. Edited by Benjamín Alcalde G."},
+      parecidos: ["thompson-shelley", "newman-the-dream-of-gerontius", "belloc-cuentos-moraleja"]
+    },
+    {
+      id: "defoe-robinson-crusoe",
+      titulo: "The Life and Adventures of Robinson Crusoe",
+      autor: "Daniel Defoe",
+      anio: "1719",
+      idioma: "en",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Robinson Crusoe, hijo de un comerciante de York, desoye a su padre y se hace a la mar. Tras ser esclavo de unos piratas moros y colono en Brasil, sufre un naufragio y es el único superviviente: queda solo en una isla desierta. Con lo que rescata del barco construye una casa, cultiva trigo, doma cabras, lleva un diario y aprende a dar gracias a Dios. Después de años de soledad descubre la huella de un pie humano en la arena, salva a un salvaje al que llama Viernes y lo convierte en amigo y compañero.", "en": "Robinson Crusoe, the son of a York merchant, ignores his father and goes to sea. After being a slave of Moorish pirates and a planter in Brazil, he is shipwrecked and is the only survivor: he is left alone on a desert island. With what he salvages from the ship he builds a house, grows corn, tames goats, keeps a journal and learns to give thanks to God. After years of solitude he finds the print of a human foot in the sand, saves a savage whom he calls Friday and makes him his friend and companion."},
+      porque: {"es": "Para quien disfruta de las aventuras de supervivencia y de ver cómo un hombre solo se ingenia con muy poco. Tiene mucho de aventura y también de examen de conciencia: Crusoe pasa de la rebeldía a la gratitud y a la confianza en la Providencia. Se lee sin dificultad, y los capítulos son cortos.", "en": "For anyone who enjoys survival adventures and watching a man alone make do with very little. It is both an adventure and an examination of conscience: Crusoe moves from rebellion to gratitude and trust in Providence. It reads easily, and the chapters are short."},
+      imagen: {"src": "img/portadas/defoe-robinson-crusoe.jpg", "credito": {"es": "Walter Paget, «Robinson descubre la huella en la arena», edición Cassell, 1891", "en": "Walter Paget, «Crusoe finds the footprint in the sand», Cassell edition, 1891"}, "url": "https://commons.wikimedia.org/wiki/File:Crusoe_2_(by_Paget).jpg"},
+      citas: [
+        "I was born in the year 1632, in the city of York, of a good family, though not of that country",
+        "All our discontents about what we want appeared to me to spring from the want of thankfulness for what we have.",
+        "first, I let him know his name should be Friday, which was the day I saved his life"
+      ],
+      archivos: {"epub": "libros/defoe-robinson-crusoe.epub", "pdf": "libros/defoe-robinson-crusoe.pdf"},
+      fuente: {"texto": "Project Gutenberg, libro n.º 521 (dominio público), The Life and Adventures of Robinson Crusoe, de Daniel Defoe (1719), edición de Seeley, Service & Co., Londres", "url": "https://www.gutenberg.org/ebooks/521"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/robinson-crusoe"},
+      encuadernador: "Juan Ignacio Alcalde G.",
+      parecidos: ["stevenson-isla-del-tesoro", "verne-la-vuelta-al-mundo-en-80-dias", "hope-el-prisionero-de-zenda"]
+    },
+    {
+      id: "belloc-la-iglesia-catolica-y-la-historia",
+      titulo: "La Iglesia católica y la historia",
+      autor: "Hilaire Belloc",
+      anio: "1926",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Belloc examina las objeciones históricas contra la pretensión de autoridad divina de la Iglesia católica. Dedica la primera parte a tres argumentos de orden moral y analiza, entre otros ejemplos, la Donación de Constantino y el caso Galileo. En la segunda parte distingue entre la tesis protestante de una corrupción de la revelación original y la objeción escéptica que atribuye todo el fenómeno religioso a la acción humana.", "en": "Belloc examines historical objections to the Catholic Church’s claim to divine authority. The first part addresses three moral arguments, taking the Donation of Constantine and the Galileo affair among its examples. The second distinguishes the Protestant charge that an original revelation was corrupted from the sceptical objection that religion is entirely of human origin."},
+      porque: {"es": "Para quienes quieran conocer de primera mano la apologética católica de entreguerras. El ensayo distingue con insistencia entre refutar una objeción, aportar pruebas positivas y determinar qué puede establecer un argumento histórico.", "en": "For readers looking for a firsthand account of interwar Catholic apologetics. The essay repeatedly distinguishes answering an objection, making a positive case, and determining what a historical argument can establish."},
+      imagen: {"src": "img/portadas/belloc-la-iglesia-catolica-y-la-historia.jpg", "credito": {"es": "El Greco, «Los apóstoles Pedro y Pablo», 1587-1592", "en": "El Greco, “Saints Peter and Paul,” 1587-1592"}, "url": "https://commons.wikimedia.org/wiki/File:Greco,_El_-_Sts_Peter_and_Paul.jpg"},
+      citas: [
+        "La fe no es una teoría, sino una realidad.",
+        "La definición no crea doctrina nueva, como tampoco un nuevo tratado de geometría crea verdades matemáticas nuevas.",
+        "Su crecimiento es normal para su naturaleza y, en cuanto el crecimiento entraña cambio, ese cambio es la prueba misma de la identidad.",
+        "Ha visto desaparecer todo en Europa salvo ella misma, y su manantial sigue manando copiosamente."
+      ],
+      archivos: {"epub": "libros/belloc-la-iglesia-catolica-y-la-historia.epub", "pdf": "libros/belloc-la-iglesia-catolica-y-la-historia.pdf"},
+      fuente: {"texto": "The Macmillan Company, Nueva York. Publicación original de 1926, reimpresión de 1927 (dominio público). Transcripción de Project Gutenberg n.º 78085.", "url": "https://www.gutenberg.org/ebooks/78085"},
+      delibris: {"valor": 6, "genero": "Pensamiento", "url": "https://www.delibris.org/es/catholic-church-and-history"},
+      editorial: {"es": "Traducción íntegra del inglés preparada para Proyecto Fénix con ayuda de inteligencia artificial y cotejo por párrafos. Edición al cuidado de Benjamín Alcalde G.", "en": "Complete translation from the English prepared for Proyecto Fénix with AI assistance and checked paragraph by paragraph. Edited by Benjamín Alcalde G."},
+      parecidos: ["chesterton-heretics", "chesterton-the-everlasting-man", "newman-loss-and-gain"]
+    },
+    {
+      id: "benson-misterio-de-la-natividad",
+      titulo: "Misterio de la Natividad de Nuestro Señor",
+      autor: "Robert Hugh Benson",
+      anio: "1908",
+      idioma: "es",
+      categoria: "teatro",
+      recomendado: false,
+      resumen: {"es": "En el camino nevado hacia Belén, el anciano Zacarías tropieza con tres mercaderes, dos niños y la pareja que busca albergue. Mientras la posada se llena, algunos oyen voces que otros apenas alcanzan a percibir. Las cinco escenas llevan al público del camino y la cocina al encuentro de los pastores y los reyes con el Niño, entre villancicos y momentos de silencio. El autor explica en los apéndices cómo se puso en escena con las alumnas de un convento de Cambridge.", "en": "On a snowy road to Bethlehem, the old shepherd Zachary meets three merchants, two children, and the couple looking for shelter. As the inn fills up, some hear voices that others can barely perceive. Five scenes take the audience from the road and the inn kitchen to the shepherds' and kings' encounter with the Child, with carols and moments of silence. In the appendices, the author describes the production with schoolgirls at a Cambridge convent."},
+      porque: {"es": "Puede leerse en familia o en grupo durante el Adviento, repartiendo los papeles y alternando los parlamentos con los villancicos. Los apéndices permiten entender la puesta en escena que Benson imaginó y cómo usó el silencio, el canto y los gestos para darle ritmo.", "en": "Families and groups can read it together during Advent, sharing out the parts and alternating the dialogue with carols. The appendices show how Benson imagined the staging and used silence, song, and movement to give the play its rhythm."},
+      imagen: {"src": "img/portadas/benson-misterio-de-la-natividad.jpg", "credito": {"es": "Geertgen tot Sint Jans, «La Natividad de noche», hacia 1490. National Gallery, Londres.", "en": "Geertgen tot Sint Jans, “The Nativity at Night,” possibly about 1490. National Gallery, London."}, "url": "https://commons.wikimedia.org/wiki/File:Geertgen_tot_Sint_Jans,_The_Nativity_at_Night,_c_1490.jpg"},
+      citas: [
+        "La obra en su conjunto no aspira a que se la considere una producción literaria. Se publica únicamente como una pieza que se puede llevar a escena.",
+        "O será que tú tomas por nada los grandes misterios.",
+        "Y aun así digo que estaba lleno de gloria.",
+        "La obra está concebida como una serie de meditaciones más que como una sucesión de situaciones y desarrollos dramáticos."
+      ],
+      archivos: {"epub": "libros/benson-misterio-de-la-natividad.epub", "pdf": "libros/benson-misterio-de-la-natividad.pdf"},
+      fuente: {"texto": "Robert Hugh Benson, Longmans, Green, and Co., 1908. Texto inglés de dominio público, n.º 61606 de Project Gutenberg, confrontado con el facsímil de 1908.", "url": "https://www.gutenberg.org/ebooks/61606"},
+      delibris: null,
+      editorial: {"es": "Traducción al castellano del original inglés de 1908, con los villancicos, las acotaciones y los cuatro apéndices. Edición al cuidado de Benjamín Alcalde G.", "en": "Spanish translation of the 1908 English original, including the carols, stage directions, and all four appendices. Edited by Benjamín Alcalde G."},
+      parecidos: ["dickens-el-cantico-de-navidad", "calderon-la-vida-es-sueno", "benson-lord-of-the-world"]
+    },
+    {
+      id: "galdos-zaragoza",
+      titulo: "Zaragoza",
+      autor: "Benito Pérez Galdós",
+      anio: "1874",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Gabriel Araceli, ya adulto, cuenta cómo escapó con otros patriotas prisioneros de los franceses y llegó a Zaragoza, en vísperas del segundo sitio (1808-1809). Acogido por la familia Montoria, se alista con su amigo Agustín en el batallón de las Peñas de San Pedro y vive el hambre, las bombas, la peste y el combate casa por casa. Entre tanto conoce a Mariquilla, la hija del avaro tío Candiola. Es el sexto de los Episodios nacionales, y retrata a Palafox, a Agustina de Aragón y a un pueblo que se defiende hasta quedar en ruinas.", "en": "Gabriel Araceli, now grown, tells how he escaped from the French with a band of fellow patriots and reached Zaragoza on the eve of the second siege (1808-1809). Taken in by the Montoria family, he joins the battalion of the Peñas de San Pedro with his friend Agustín and lives through hunger, bombardment, plague and house-to-house fighting. Meanwhile he meets Mariquilla, the daughter of the miser tío Candiola. It is the sixth of the Episodios nacionales, and portrays Palafox, Agustina de Aragón and a people that defends itself until the city lies in ruins."},
+      porque: {"es": "Para quien quiere sentir de cerca uno de los grandes sitios de la historia de España, contado sin héroes de cartón: con miedo, humor, hambre y una fe sencilla que sostiene a la gente. Galdós ofrece aventura y emoción sin perder la hondura humana, y su final en ruinas se queda en la memoria.", "en": "For readers who want to live one of the great sieges of Spanish history up close, told without cardboard heroes: with fear, humour, hunger and a simple faith that holds people up. Galdós gives adventure and emotion without losing human depth, and its ending among the ruins stays with the reader."},
+      imagen: {"src": "img/portadas/galdos-zaragoza.jpg", "credito": {"es": "Francisco de Goya, «José de Palafox», 1814", "en": "Francisco de Goya, «José de Palafox», 1814"}, "url": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_de_Palafox_(Goya).jpg"},
+      citas: [
+        "Me parece que fué al anochecer del 18 cuando avistamos á Zaragoza",
+        "á los zaragozanos lo mismo les daba morir que nada",
+        "¡Aquí moriremos todos antes que dejarles pasar!",
+        "Era la ciudad de la desolación, de la epopeya digna de que la llorara Jeremías y de que la cantara Homero"
+      ],
+      archivos: {"epub": "libros/galdos-zaragoza.epub", "pdf": "libros/galdos-zaragoza.pdf"},
+      fuente: {"texto": "Project Gutenberg, libro n.º 49433 (dominio público), Episodios Nacionales, primera serie, séptima edición, Obras de Pérez Galdós, Madrid, 1901", "url": "https://www.gutenberg.org/ebooks/49433"},
+      delibris: null,
+      encuadernador: "Juan Ignacio Alcalde G.",
+      parecidos: ["galdos-batalla-arapiles", "galdos-equipaje-rey-jose", "galdos-luchana"]
+    },
+    {
+      id: "dumas-the-count-of-monte-cristo",
+      titulo: "The Count of Monte Cristo",
+      autor: "Alexandre Dumas",
+      anio: "1844",
+      idioma: "en",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Marsella, 1815. Edmond Dantès, joven marino a punto de casarse y de ser nombrado capitán, es denunciado por tres envidiosos y encerrado sin juicio en el castillo de If. Allí conoce al abate Faria, que lo educa y le revela el escondite de un tesoro en la isla de Montecristo. Tras catorce años de cárcel, Dantès huye, recupera el tesoro y vuelve a París como el misterioso conde de Montecristo para recompensar a sus amigos y castigar a quienes lo traicionaron. La novela es una de las grandes obras de aventuras de todos los tiempos.", "en": "Marseilles, 1815. Edmond Dantès, a young sailor about to marry and to be named captain, is denounced by three envious men and locked up without trial in the Château d'If. There he meets the Abbé Faria, who educates him and reveals the hiding place of a treasure on the island of Monte Cristo. After fourteen years in prison, Dantès escapes, recovers the treasure and returns to Paris as the mysterious Count of Monte Cristo to reward his friends and punish those who betrayed him. The novel is one of the great adventure stories of all time."},
+      porque: {"es": "Para quien busca una aventura larga y absorbente, con fugas, disfraces, tesoros y un plan que se va cumpliendo capítulo a capítulo. Detrás de la venganza hay una pregunta que el propio libro termina respondiendo: qué hace un hombre con el poder de juzgar a los demás. Es muy extensa, y se lee mejor sin prisa.", "en": "For anyone seeking a long, absorbing adventure, with escapes, disguises, treasure and a plan that unfolds chapter by chapter. Behind the revenge is a question the book itself ends up answering: what does a man do with the power to judge others? It is very long, and best read without hurry."},
+      imagen: {"src": "img/portadas/dumas-the-count-of-monte-cristo.jpg", "credito": {"es": "Émile Duchemin, «Marsella: el castillo de If» (fotografía), entre 1890 y 1914", "en": "Émile Duchemin, «Marseille: the Château d'If» (photograph), between 1890 and 1914"}, "url": "https://commons.wikimedia.org/wiki/File:Marseille_-_le_château_d'If_-_btv1b10664668w.jpg"},
+      citas: [
+        "On the 24th of February, 1815, the look-out at Notre-Dame de la Garde signalled the three-master",
+        "made him as much disliked by the crew as Edmond Dantès was beloved by them",
+        "until the day when God shall deign to reveal the future to man, all human wisdom is summed up in these two words",
+        "I waited a month, or rather I suffered for a month! I did hope (man is a poor wretched creature), I did hope."
+      ],
+      archivos: {"epub": "libros/dumas-the-count-of-monte-cristo.epub", "pdf": "libros/dumas-the-count-of-monte-cristo.pdf"},
+      fuente: {"texto": "Project Gutenberg, libro n.º 1184 (dominio público), The Count of Monte Cristo, traducción inglesa anónima del siglo XIX", "url": "https://www.gutenberg.org/ebooks/1184"},
+      delibris: {"valor": 5, "genero": "Literatura", "url": "https://www.delibris.org/es/el-conde-de-montecristo"},
+      encuadernador: "Juan Ignacio Alcalde G.",
+      parecidos: ["verne-la-vuelta-al-mundo-en-80-dias", "hope-el-prisionero-de-zenda", "stevenson-isla-del-tesoro"]
+    },
+    {
+      id: "alarcon-el-nino-de-la-bola",
+      titulo: "El niño de la bola",
+      autor: "Pedro Antonio de Alarcón",
+      anio: "1880",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "En una ciudad de la sierra andaluza, Manuel Venegas, a quien llaman el Niño de la Bola por su devoción a la imagen del Niño Jesús con el mundo en la mano, queda huérfano y arruinado por el usurero don Elías, a quien el pueblo llama Caifás. Enamorado desde niño de Soledad, la hija del usurero, se marcha a las Indias para hacer fortuna; vuelve rico y al cabo de ocho años, y la encuentra casada con Antonio Arregui. El buen cura don Trinidad Muley intenta apartarlo de la venganza, pero la pasión de Manuel desemboca en tragedia el día de la fiesta del Niño.", "en": "In a town of the Andalusian sierra, Manuel Venegas, called the Child of the Globe for his devotion to the image of the Christ Child holding the world, is orphaned and ruined by the usurer Don Elías, whom the townsfolk call Caiaphas. In love since childhood with Soledad, the usurer's daughter, he leaves for the Indies to make his fortune; he returns rich eight years later and finds her married to Antonio Arregui. The good priest Don Trinidad Muley tries to turn him from revenge, but Manuel's passion ends in tragedy on the feast day of the Child."},
+      porque: {"es": "Para lectores adultos que disfrutan del drama romántico: es una novela de pasiones fuertes en la que la fe del pueblo, la usura y los celos chocan con violencia. Muestra adónde lleva un amor que no se somete a la ley de Dios, y el cura don Trinidad es una figura entrañable de caridad. El final es trágico y sangriento.", "en": "For adult readers who enjoy Romantic drama: it is a novel of strong passions in which popular faith, usury and jealousy collide violently. It shows where a love that will not submit to God's law leads, and the priest Don Trinidad is an endearing figure of charity. The ending is tragic and bloody."},
+      imagen: {"src": "img/portadas/alarcon-el-nino-de-la-bola.jpg", "credito": {"es": "Alberto Durero, «El Niño Jesús con el orbe», 1493", "en": "Albrecht Dürer, «The Christ Child with the Globe», 1493"}, "url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_045.jpg"},
+      citas: [
+        "El Niño de la Bola (prosiguió diciendo el sacristan) es el hombre más valiente y más atroz que Dios ha criado.",
+        "Lo que digo que no consentiré es que hagas nada contra la Ley de Dios.",
+        "Cayeron, pues, juntos los dos amantes, y la sangre de ambos, revuelta y confundida, fué devorada por la sedienta tierra.",
+        "Antonio volvió á poner el puñal á los piés del Niño Jesus, y se entregó voluntariamente á la Justicia."
+      ],
+      archivos: {"epub": "libros/alarcon-el-nino-de-la-bola.epub", "pdf": "libros/alarcon-el-nino-de-la-bola.pdf"},
+      fuente: {"texto": "Project Gutenberg, libro n.º 59154 (dominio público), sobre la 2.ª edición: Madrid, Imprenta Central, 1880", "url": "https://www.gutenberg.org/ebooks/59154"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-nino-de-la-bola"},
+      encuadernador: "Juan Ignacio Alcalde G.",
+      parecidos: ["fernan-caballero-la-gaviota", "coloma-pequeneces", "pereda-sotileza"]
+    },
+    {
+      id: "belloc-europe-and-the-faith",
+      titulo: "Europe and the Faith",
+      autor: "Hilaire Belloc",
+      anio: "1920",
+      idioma: "en",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Un ensayo de historia en el que Belloc recorre Europa desde el Imperio romano hasta la Reforma para sostener una tesis rotunda: la civilización europea nació de la unión de Roma con la Iglesia católica y solo vive gracias a ella. Revisa qué fue realmente la «caída» del Imperio, qué pasó en Britania, la Edad Oscura, la Edad Media y la ruptura protestante, y explica por qué Inglaterra se separó de la Cristiandad.", "en": "A historical essay in which Belloc traces Europe from the Roman Empire to the Reformation in support of a bold thesis: European civilisation was born of the union of Rome and the Catholic Church and lives only through it. He re-examines what the «fall» of the Empire really was, what happened in Britain, the Dark Ages, the Middle Ages and the Protestant break, and explains why England separated from Christendom."},
+      porque: {"es": "Para quien quiere entender las raíces cristianas de Europa contadas desde dentro, por un católico y con estilo vigoroso. Es polémico y no pretende ser imparcial: discute la historia escrita desde el punto de vista protestante, y a veces simplifica; leído con criterio, ordena la cabeza y despierta el amor por la herencia común.", "en": "For anyone who wants to understand the Christian roots of Europe told from within, by a Catholic and in a vigorous style. It is polemical and does not aim at impartiality: it argues against history written from a Protestant point of view, and at times it simplifies; read with judgement, it puts things in order and awakens love for our common inheritance."},
+      imagen: {"src": "img/portadas/belloc-europe-and-the-faith.jpg", "credito": {"es": "Rafael y su taller, «La coronación de Carlomagno», 1516-1517", "en": "Raphael and workshop, «The Coronation of Charlemagne», 1516-1517"}, "url": "https://commons.wikimedia.org/wiki/File:Raphael_-_Coronation_of_Charlemagne.jpg"},
+      citas: [
+        "The Faith is Europe and Europe is the Faith.",
+        "A Catholic as he reads that story does not grope at it from without, he understands it from within.",
+        "Europe is the Church, and the Church is Europe.",
+        "Europe will return to the Faith, or she will perish."
+      ],
+      archivos: {"epub": "libros/belloc-europe-and-the-faith.epub", "pdf": "libros/belloc-europe-and-the-faith.pdf"},
+      fuente: {"texto": "Project Gutenberg, libro n.º 8442 (dominio público)", "url": "https://www.gutenberg.org/ebooks/8442"},
+      delibris: {"valor": 6, "genero": "Pensamiento", "url": "https://www.delibris.org/es/europe-and-faith"},
+      encuadernador: "Juan Ignacio Alcalde G.",
+      parecidos: ["ortodoxia", "newman-apologia-pro-vita-sua", "wiseman-fabiola"]
+    },
+    {
+      id: "lazarillo-de-tormes",
+      titulo: "La vida de Lazarillo de Tormes y de sus fortunas y adversidades",
+      autor: "Anónimo",
+      anio: "1554",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Lázaro, hijo de un molinero de Tejares, junto al río Tormes, cuenta su vida a «vuestra merced». Siendo niño su madre lo entrega a un ciego astuto y cruel, y de amo en amo (un clérigo avaro, un escudero hidalgo que pasa más hambre que él, un fraile, un buldero tramposo) aprende a sobrevivir con ingenio en la España del siglo XVI. La primera novela picaresca, breve, divertida y amarga a la vez.", "en": "Lázaro, son of a miller from Tejares on the river Tormes, tells his life to «your worship». As a boy his mother hands him over to a cunning and cruel blind man, and from master to master (a miserly priest, a proud squire hungrier than he is, a friar, a swindling seller of indulgences) he learns to survive by his wits in sixteenth-century Spain. The first picaresque novel: short, funny and bitter at once."},
+      porque: {"es": "Es uno de los libros fundamentales de la lengua castellana y abrió el camino a la novela moderna. Se lee en una tarde y hace reír, pero también muestra con agudeza la hipocresía, el hambre y la falsa honra; conviene leerlo con criterio, porque se burla de algunos clérigos y el final es irónico y amoral.", "en": "It is one of the foundational books of the Spanish language and opened the way to the modern novel. It can be read in an afternoon and makes one laugh, but it also sharply exposes hypocrisy, hunger and false honour; it is best read with judgement, since it mocks some clergymen and its ending is ironic and amoral."},
+      imagen: {"src": "img/portadas/lazarillo-de-tormes.jpg", "credito": {"es": "Bartolomé Esteban Murillo, «Joven mendigo», h. 1645-1650", "en": "Bartolomé Esteban Murillo, «The Young Beggar», c. 1645-1650"}, "url": "https://commons.wikimedia.org/wiki/File:Bartolom%C3%A9_Esteban_Murillo_-_Joven_mendigo_(1645-50).jpg"},
+      citas: [
+        "no hay libro, por malo que sea, que no tenga alguna cosa buena",
+        "Necio, aprende que el mozo del ciego un punto ha de saber más que el diablo",
+        "¡A la casa triste y desdichada, a la casa lóbrega y obscura, a la casa donde nunca comen ni beben!",
+        "Pues en este tiempo estaba en mi prosperidad y en la cumbre de toda buena fortuna."
+      ],
+      archivos: {"epub": "libros/lazarillo-de-tormes.epub", "pdf": "libros/lazarillo-de-tormes.pdf"},
+      fuente: {"texto": "Project Gutenberg, libro n.º 320 (dominio público), sobre la edición de Burgos de 1554, con las interpolaciones de la de Alcalá entre llaves", "url": "https://www.gutenberg.org/ebooks/320"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-vida-del-lazarillo-de-tormes"},
+      encuadernador: "Juan Ignacio Alcalde G.",
+      parecidos: ["cervantes-novelas-ejemplares", "cervantes-don-quijote", "alarcon-el-nino-de-la-bola"]
+    },
+    {
+      id: "newman-apologia-pro-vita-sua",
+      titulo: "Apologia pro Vita Sua: Being a History of His Religious Opinions",
+      autor: "San John Henry Newman",
+      anio: "1864",
+      idioma: "en",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "La historia de las opiniones religiosas de Newman, escrita en 1864 para responder a quien lo acusaba de no amar la verdad. Desde su conversión evangélica de adolescente, pasando por los años de Oxford y el Movimiento de Oxford, hasta su entrada en la Iglesia católica en 1845, Newman narra con total franqueza cómo el estudio de los Padres y de la historia lo llevó, paso a paso, a reconocer en Roma a la Iglesia de los apóstoles. Esta es la edición definitiva de 1890, revisada por él mismo.", "en": "The history of Newman's religious opinions, written in 1864 to answer a man who accused him of not loving the truth. From his evangelical conversion as a youth, through the Oxford years and the Oxford Movement, to his reception into the Catholic Church in 1845, Newman tells with complete candour how the study of the Fathers and of history led him, step by step, to recognise in Rome the Church of the apostles. This is the definitive 1890 edition, revised by the author himself."},
+      porque: {"es": "Para quien busca la verdad con honestidad intelectual, y para quien quiere entender por qué tantos se hicieron católicos en la Inglaterra del siglo XIX. Es una de las grandes autobiografías de la lengua inglesa, escrita por un santo y doctor de la Iglesia. Pide atención en sus capítulos de controversia, pero su retrato de una conciencia fiel a la luz recibida es inolvidable.", "en": "For anyone who seeks the truth with intellectual honesty, and for anyone who wants to understand why so many became Catholics in nineteenth-century England. It is one of the great autobiographies in the English language, written by a saint and Doctor of the Church. Its controversial chapters ask for attention, but its portrait of a conscience faithful to the light it received is unforgettable."},
+      imagen: {"src": "img/portadas/newman-apologia-pro-vita-sua.jpg", "credito": {"es": "Alphonse Legros, «Retrato del cardenal Newman», aguafuerte, h. 1889-1904", "en": "Alphonse Legros, «Portrait of Cardinal Newman», etching, c. 1889-1904"}, "url": "https://commons.wikimedia.org/wiki/File:Portrait_du_Cardinal_Newman_-_(estampe)_(2e_%C3%A9tat)_-_A._Legros_-_btv1b10545675d.jpg"},
+      citas: [
+        "two and two only absolute and luminously self-evident beings, myself and my Creator",
+        "Ten thousand difficulties do not make one doubt, as I understand the subject; difficulty and doubt are incommensurate.",
+        "it was like coming into port after a rough sea; and my happiness on that score remains to this day without interruption.",
+        "From the time that I became a Catholic, of course I have no further history of my religious opinions to narrate."
+      ],
+      archivos: {"epub": "libros/newman-apologia-pro-vita-sua.epub", "pdf": "libros/newman-apologia-pro-vita-sua.pdf"},
+      fuente: {"texto": "Project Gutenberg, libro n.º 22088 (dominio público), sobre la edición de Longmans, Green, and Co., Londres, 1890", "url": "https://www.gutenberg.org/ebooks/22088"},
+      delibris: {"valor": 6, "genero": "Espiritualidad", "url": "https://www.delibris.org/es/apologia-pro-vita-sua"},
+      encuadernador: "Juan Ignacio Alcalde G.",
+      parecidos: ["ortodoxia", "confesiones", "newman-loss-and-gain"]
+    },
+    {
+      id: "pereda-sotileza",
+      titulo: "Sotileza",
+      autor: "José María de Pereda",
+      anio: "1885",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "En el Santander marinero de mediados del siglo XIX, la huérfana Silda es recogida por el pescador tío Mechelín y su mujer, tía Sidora, y crece hasta convertirse en Sotileza, la muchacha más admirada del barrio de pescadores. A su alrededor giran el señorito Andrés, el tosco y salvaje Muergo y el callado Cleto, y la vida de la Calle Alta y del Cabildo de Abajo: las riñas de los Mocejón, las travesuras de los chicos, la doctrina del bondadoso padre Apolinar, la pesca de la merluza y la amenaza de la galerna. Pereda la escribió para resucitar un mundo que había conocido de niño.", "en": "In seafaring Santander in the mid-nineteenth century, the orphan Silda is taken in by the fisherman Uncle Mechelín and his wife Aunt Sidora, and grows up to become Sotileza, the most admired girl in the fishermen's quarter. Around her revolve the young gentleman Andrés, the rough, wild Muergo and the quiet Cleto, together with the life of the Calle Alta and the Cabildo de Abajo: the Mocejóns' quarrels, the boys' pranks, the catechism of the kindly Father Apolinar, the hake fishing and the threat of the gale. Pereda wrote it to bring back to life a world he had known as a boy."},
+      porque: {"es": "Para lectores que disfrutan de la gran novela regional y del mar: es el retrato más vivo de una comunidad de pescadores en la literatura española, con su fe, su pobreza digna y su valor ante la tormenta. El padre Apolinar es uno de los curas más entrañables de nuestra novela. Su lenguaje, con muchas voces montañesas y marineras, pide paciencia; el libro trae al final un glosario.", "en": "For readers who enjoy the great regional novel and the sea: it is the liveliest portrait of a fishing community in Spanish literature, with its faith, its dignified poverty and its courage in the face of storms. Father Apolinar is one of the most endearing priests in Spanish fiction. Its language, full of local and seafaring words, asks for patience; the book ends with a glossary."},
+      imagen: {"src": "img/portadas/pereda-sotileza.jpg", "credito": {"es": "Joaquín Sorolla, «Pescadora con su hijo», 1908", "en": "Joaquín Sorolla, «Fisherwoman with her Son», 1908"}, "url": "https://commons.wikimedia.org/wiki/File:Joaqu%C3%ADn_Sorolla_y_Bastida_-_Fisherwomen_with_her_son_-_Google_Art_Project.jpg"},
+      citas: [
+        "Así Dios me salve como no he pensado en otros lectores que vosotros al escribir este libro.",
+        "lo que en él acontece no es más que un pretexto para resucitar gentes, cosas y lugares que apenas existen ya",
+        "descollando sobre todas las cabezas, otra cabeza, gris, medio oculta por unas espaldas encorvadas, y, unido á estas espaldas, un brazo negro que trazaba una cruz en el espacio.",
+        "las nobles virtudes, el mísero vivir, las grandes flaquezas, la fe incorruptible y los épicos trabajos del valeroso y pintoresco mareante santanderino."
+      ],
+      archivos: {"epub": "libros/pereda-sotileza.epub", "pdf": "libros/pereda-sotileza.pdf"},
+      fuente: {"texto": "Project Gutenberg, libro n.º 49388 (dominio público), sobre la 4.ª edición: Obras completas, tomo IX, Madrid, Viuda e Hijos de Manuel Tello, 1906", "url": "https://www.gutenberg.org/ebooks/49388"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/sotileza"},
+      encuadernador: "Juan Ignacio Alcalde G.",
+      parecidos: ["pereda-pedro-sanchez", "fernan-caballero-la-gaviota", "coloma-pequeneces"]
+    },
+    {
+      id: "barrie-peter-pan",
+      titulo: "Peter Pan",
+      autor: "J. M. Barrie",
+      anio: "1911",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Una noche, Peter Pan, el niño que no quiere crecer, entra por la ventana del cuarto de los Darling en busca de su sombra perdida. Wendy se la cose y él la convence de ir volando con sus hermanos John y Michael al País de Nunca Jamás, para ser la madre de los Niños Perdidos. En la isla viven el hada Tinker Bell, las sirenas, los pieles rojas de Tiger Lily y los piratas del capitán Garfio, que odia a Peter desde que le cortó la mano y se la echó a un cocodrilo. Entre aventuras y juegos de casa, Wendy empieza a temer que sus padres los estén olvidando.", "en": "One night Peter Pan, the boy who will not grow up, comes in through the Darlings' nursery window looking for his lost shadow. Wendy sews it back on, and he persuades her to fly with her brothers John and Michael to the Neverland, to be mother to the Lost Boys. The island is home to the fairy Tinker Bell, the mermaids, Tiger Lily's redskins and the pirates of Captain Hook, who has hated Peter since the boy cut off his hand and threw it to a crocodile. Between adventures and games of house, Wendy begins to fear that her parents are forgetting them."},
+      porque: {"es": "Es un libro para leer en voz alta en familia, con humor para los niños y una tristeza escondida que entienden los grandes. Barrie celebra la imaginación de la infancia sin idealizarla, y muestra que el amor de una madre y la vuelta a casa valen más que la aventura sin fin. Ayuda a conversar sobre crecer, la lealtad y lo que se pierde y se gana con los años.", "en": "It is a book to read aloud as a family, with humour for children and a hidden sadness that grown-ups understand. Barrie celebrates the imagination of childhood without idealising it, and shows that a mother's love and the return home are worth more than endless adventure. It opens conversations about growing up, loyalty and what is lost and gained with the years."},
+      imagen: {"src": "img/portadas/barrie-peter-pan.jpg", "credito": {"es": "F. D. Bedford, «Peter entró volando», frontispicio de «Peter and Wendy», 1911", "en": "F. D. Bedford, «Peter flew in», frontispiece of «Peter and Wendy», 1911"}, "url": "https://commons.wikimedia.org/wiki/File:Peter_and_Wendy_(1911),_frontispiece.jpg"},
+      citas: [
+        "Todos los niños, menos uno, crecen.",
+        "La segunda a la derecha, y después todo recto hasta la mañana",
+        "cada vez que un niño dice: “No creo en las hadas”, hay un hada en alguna parte que cae muerta",
+        "Nadie se repone nunca de la primera injusticia; nadie, salvo Peter.",
+        "Morir será una aventura tremendamente grande"
+      ],
+      archivos: {"epub": "libros/barrie-peter-pan.epub", "pdf": "libros/barrie-peter-pan.pdf"},
+      fuente: {"texto": "Traducción de Proyecto Fénix desde Peter and Wendy (1911), Project Gutenberg, libro n.º 16 (dominio público)", "url": "https://www.gutenberg.org/ebooks/16"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/peter-pan-0"},
+      editorial: {"es": "Traducción nueva de Proyecto Fénix, hecha directamente del inglés de Peter and Wendy (1911), con sus diecisiete capítulos; preparada con ayuda de inteligencia artificial y revisada contra el original, con nota de la edición y la ilustración de F. D. Bedford para la primera edición. Edición al cuidado de Benjamín Ormazábal.", "en": "New Proyecto Fénix translation, made directly from the English of Peter and Wendy (1911), with its seventeen chapters; prepared with the help of artificial intelligence and checked against the original, with an edition note and F. D. Bedford's illustration for the first edition. Edited by Benjamín Ormazábal."},
+      parecidos: ["burnett-el-jardin-secreto", "stevenson-isla-del-tesoro", "saint-exupery-el-principito"]
+    },
+    {
+      id: "bernardo-amar-a-dios",
+      titulo: "Amar a Dios",
+      autor: "San Bernardo de Claraval",
+      anio: "s. XII",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Tratado breve que san Bernardo de Claraval escribió en el siglo XII para el cardenal Aimerico, que le había preguntado cómo se ha de amar a Dios. Responde que el motivo para amar a Dios es Dios mismo y que la medida es amarlo sin medida, y muestra cómo crece el amor en cuatro grados: el hombre se ama a sí mismo por sí mismo; ama a Dios por su propio bien; ama a Dios por Él mismo; y, por último, se ama a sí mismo solo por Dios, un grado que no sabe si alguien alcanza del todo en esta vida y que espera para la resurrección. Con su prefacio y quince capítulos, es una de las grandes obras de la espiritualidad medieval.", "en": "A short treatise that Saint Bernard of Clairvaux wrote in the twelfth century for Cardinal Haimeric, who had asked him how God ought to be loved. He answers that the reason for loving God is God Himself and that the measure is to love Him without measure, and shows how love grows in four degrees: man loves himself for his own sake; loves God for his own good; loves God for God's sake; and, finally, loves himself only for God, a degree that he does not know whether anyone fully reaches in this life and that he awaits in the resurrection. With its preface and fifteen chapters, it is one of the great works of medieval spirituality."},
+      porque: {"es": "Para quien se pregunta por qué y cómo amar a Dios sin convertirlo en un trato. Bernardo parte de lo que Dios ha hecho por ti y llega a un amor que no pide nada a cambio, y se lee en un par de tardes, capítulo a capítulo. Si quieres ir al centro, los capítulos VIII a X exponen los cuatro grados del amor, y el XV los resume.", "en": "For anyone who asks why and how to love God without turning it into a bargain. Bernard starts from what God has done for you and arrives at a love that asks nothing in return, and it can be read in a couple of afternoons, chapter by chapter. If you want to go straight to the heart of it, chapters VIII to X set out the four degrees of love, and chapter XV sums them up."},
+      imagen: {"src": "img/portadas/bernardo-amar-a-dios.jpg", "credito": {"es": "Bartolomé Esteban Murillo, «Aparición de la Virgen a san Bernardo», c. 1655 (Museo del Prado)", "en": "Bartolomé Esteban Murillo, «Apparition of the Virgin to Saint Bernard», c. 1655 (Museo del Prado)"}, "url": "https://commons.wikimedia.org/wiki/File:Aparici%C3%B3n_de_la_Virgen_a_san_Bernardo.jpg"},
+      citas: [
+        "El motivo para amar a Dios es Dios mismo; la medida, amarlo sin medida.",
+        "El verdadero amor no reclama recompensa, pero la merece.",
+        "Es afecto, no contrato: ni se adquiere por pacto ni busca adquirir nada. Nace espontáneamente y hace espontáneo al que ama.",
+        "Nunca habrá caridad sin temor, pero será casto; nunca sin deseo, pero será ordenado."
+      ],
+      archivos: {"epub": "libros/bernardo-amar-a-dios.epub", "pdf": "libros/bernardo-amar-a-dios.pdf"},
+      delibris: null,
+      editorial: {"es": "Traducción nueva de Proyecto Fénix, hecha directamente del latín de De diligendo Deo (siglo XII), con el prefacio, los quince capítulos y los cuarenta números del texto latino; con los pasajes doctrinales cotejados con la Patrologia Latina (t. 182), con las citas bíblicas según la Biblia de Navarra y notas del editor donde Bernardo sigue la Vulgata; preparada con ayuda de inteligencia artificial, con nota de la edición. Edición al cuidado de Tomás Alcalde.", "en": "New Proyecto Fénix translation, made directly from the Latin of De diligendo Deo (twelfth century), with the preface, the fifteen chapters and the forty numbered sections of the Latin text; with its doctrinal passages checked against the Patrologia Latina (vol. 182), with biblical quotations following the Navarre Bible and editor's notes where Bernard follows the Vulgate; prepared with the help of artificial intelligence, with an edition note. Edited by Tomás Alcalde."},
+      parecidos: ["imitacion-de-cristo", "confesiones", "introduccion-a-la-vida-devota"]
+    },
+    {
+      id: "teresa-exclamaciones-del-alma-a-dios",
+      titulo: "Exclamaciones del alma a Dios",
+      autor: "Santa Teresa de Jesús",
+      anio: "1569",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Diecisiete meditaciones breves en las que santa Teresa de Jesús habla directamente con Dios, escritas hacia 1569 en forma de exclamaciones. Entre el deseo de ver a Dios y el cansancio de esta vida, pasa de la ansiedad al agradecimiento y a la confianza. Pide perdón por sus faltas, alaba su misericordia y se ofrece a Él sin condiciones. Son textos íntimos, de gran fuerza, pensados para rezar más que para estudiar.", "en": "Seventeen short meditations in which Saint Teresa of Jesus speaks directly to God, written around 1569 as exclamations. Between the longing to see God and the weariness of this life, she moves from anxiety to gratitude and trust. She asks forgiveness for her faults, praises his mercy and offers herself to Him without conditions. They are intimate texts of great force, meant to be prayed rather than studied."},
+      porque: {"es": "Para quien busca una oración sincera y sin adornos, con las palabras de una de las grandes maestras de la vida espiritual. Cada capítulo cabe en pocos minutos y sirve como lectura de un rato de oración, para quien ya conoce el Libro de la Vida o el Castillo interior y para quien se acerca a ella por primera vez.", "en": "For anyone seeking a sincere, unadorned prayer in the words of one of the great teachers of the spiritual life. Each chapter takes only a few minutes and works as reading for a time of prayer, both for those who already know her Life or Interior Castle and for those meeting her for the first time."},
+      imagen: {"src": "img/portadas/teresa-exclamaciones-del-alma-a-dios.jpg", "credito": {"es": "Seguidor de José de Ribera, «Santa Teresa de Jesús», siglo XVII (Museo del Prado)", "en": "Follower of José de Ribera, «Saint Teresa of Jesus», 17th century (Museo del Prado)"}, "url": "https://commons.wikimedia.org/wiki/File:Santa_Teresa_de_%C3%81vila._(Museo_del_Prado).jpg"},
+      citas: [
+        "Oh vida, vida, ¿cómo puedes sustentarte estando ausente de tu Vida?",
+        "Quered Vos de mí lo que quisiereis querer, que eso quiero, pues está todo mi bien en contentaros.",
+        "Muera ya este yo, y viva en mí otro que es más que yo y para mí mejor que yo, para que yo le pueda servir.",
+        "Más quiero vivir y morir en pretender y esperar la vida eterna, que poseer todas las criaturas y todos sus bienes, que se han de acabar."
+      ],
+      archivos: {"epub": "libros/teresa-exclamaciones-del-alma-a-dios.epub", "pdf": "libros/teresa-exclamaciones-del-alma-a-dios.pdf"},
+      fuente: {"texto": "Wikisource en español, «Exclamaciones o meditaciones del alma a su Dios», según la edición de Vicente de la Fuente, Escritos de Santa Teresa, Biblioteca de Autores Españoles, Madrid, Rivadeneyra, 1877 (dominio público)", "url": "https://es.wikisource.org/wiki/Exclamaciones_o_meditaciones_del_alma_a_su_Dios"},
+      delibris: null,
+      editorial: {"es": "Edición digital de Proyecto Fénix sobre el texto de Vicente de la Fuente (Biblioteca de Autores Españoles, Rivadeneyra, 1877), con la ortografía actual. Edición al cuidado de Juan Ignacio Alcalde G.", "en": "Proyecto Fénix digital edition based on the text of Vicente de la Fuente (Biblioteca de Autores Españoles, Rivadeneyra, 1877), with current spelling. Edited by Juan Ignacio Alcalde G."},
+      parecidos: ["teresa-de-jesus-libro-de-la-vida", "teresa-castillo-interior", "imitacion-de-cristo"]
+    },
+    {
+      id: "fenelon-carta-a-la-academia",
+      titulo: "Carta a la Academia francesa",
+      autor: "François de Fénelon",
+      anio: "1716",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Respuesta de Fénelon, escrita en 1714, a la consulta de André Dacier, secretario perpetuo de la Academia francesa, sobre los trabajos que la corporación podía emprender. Recorre en diez secciones el diccionario, la gramática, la retórica, la poética, la tragedia, la comedia y la historia, y termina con la disputa entre los antiguos y los modernos. Pide una lengua más rica y una elocuencia sencilla, puesta al servicio de la verdad y de la virtud antes que del lucimiento del autor. Lee a Homero, Virgilio y Horacio con ojos de lector y critica sin rodeos los excesos de ingenio del teatro y la poesía de su siglo.", "en": "Fénelon's reply, written in 1714, to a request from André Dacier, perpetual secretary of the French Academy, about the work the body could undertake. In ten sections it goes through the dictionary, grammar, rhetoric, poetics, tragedy, comedy and history, and ends with the quarrel between the ancients and the moderns. It asks for a richer language and a simple eloquence, placed at the service of truth and virtue before the author's display of wit. He reads Homer, Virgil and Horace as a reader and criticizes without detour the excesses of wit in the theatre and poetry of his century."},
+      porque: {"es": "Para ti, si escribes, enseñas o predicas y quieres saber qué hace buena una página: Fénelon pide claridad, orden y naturalidad, y desconfía del ingenio que se exhibe. Sirve también para leer a los clásicos con otros ojos, los de un arzobispo de Cambrai que fue preceptor del nieto de Luis XIV. Es un libro breve que se lee por secciones, y no hace falta conocer la disputa de los antiguos y los modernos para seguirlo.", "en": "For you, if you write, teach or preach and want to know what makes a page good: Fénelon asks for clarity, order and naturalness, and distrusts wit on display. It also helps you read the classics with different eyes, those of an archbishop of Cambrai who was tutor to Louis XIV's grandson. It is a short book read section by section, and you do not need to know the quarrel of the ancients and the moderns to follow it."},
+      imagen: {"src": "img/portadas/fenelon-carta-a-la-academia.jpg", "credito": {"es": "Jean-Auguste-Dominique Ingres, «Virgilio leyendo la Eneida ante Augusto, Livia y Octavia», 1812-1819 (Museo de los Agustinos, Toulouse)", "en": "Jean-Auguste-Dominique Ingres, “Virgil Reading the Aeneid before Augustus, Livia and Octavia,” 1812-1819 (Musée des Augustins, Toulouse)"}, "url": "https://commons.wikimedia.org/wiki/File:Jean-Auguste-Dominique_INGRES_-_Tu_Marcellus_Eris_-_Mus%C3%A9e_des_Augustins_-_RO_124.jpg"},
+      citas: [
+        "Quiero un hombre que me haga olvidar que es autor y que se ponga, por decirlo así, a conversar conmigo de igual a igual.",
+        "El arte se desacredita a sí mismo: se traiciona al mostrarse.",
+        "Un gran hombre no declama como un actor: conversa en términos fuertes y precisos.",
+        "Nada es más despreciable que un hablador de oficio que hace de sus palabras lo que un charlatán hace de sus remedios."
+      ],
+      archivos: {"epub": "libros/fenelon-carta-a-la-academia.epub", "pdf": "libros/fenelon-carta-a-la-academia.pdf"},
+      fuente: {"texto": "Fénelon, Réflexions sur la grammaire, la rhétorique, la poétique et l’histoire (París, 1716); edición de Eugène Despois (Ch. Delagrave, 1880) y Œuvres complètes, tomo VI (dominio público)"},
+      delibris: {"valor": 6, "genero": "Pensamiento", "url": "https://www.delibris.org/es/lettre-lacademie-reflexions-sur-la-grammaire"},
+      editorial: {"es": "Traducción nueva de Proyecto Fénix, hecha directamente del francés con ayuda de inteligencia artificial y cotejada con la edición de Despois (1880), las Œuvres complètes (tomo VI) y la edición de 1716; con las fuentes de las citas antiguas en notas al pie. Edición al cuidado de Tomás Alcalde.", "en": "New Proyecto Fénix translation, made directly from the French with the help of artificial intelligence and checked against Despois's edition (1880), the Œuvres complètes (volume VI) and the 1716 edition; with the sources of the ancient quotations in footnotes. Edited by Tomás Alcalde."},
+      parecidos: ["moratin-la-derrota-de-los-pedantes", "moratin-origenes-teatro-espanol", "platon-criton"]
+    },
+    {
+      id: "sales-las-controversias",
+      titulo: "Las controversias",
+      autor: "San Francisco de Sales",
+      anio: "1898",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Durante su misión en el Chablais, Francisco de Sales escribe a los señores de Thonon para explicar cómo reconoce la autoridad de la Iglesia y cómo lee la Escritura. La edición reúne las tres partes conservadas de la traducción castellana de 1898, el prefacio histórico y los testimonios documentales. Un apéndice presenta variantes y fragmentos traducidos de la edición francesa de Annecy.", "en": "During his mission in the Chablais, Francis de Sales writes to the people of Thonon about the authority of the Church and the interpretation of Scripture. This edition presents all three surviving parts of the 1898 Spanish translation, its historical preface and documentary testimonies, with an appendix of variants translated from the Annecy edition."},
+      porque: {"es": "Para leer a Francisco de Sales en el Chablais antes de sus obras espirituales más conocidas. Las distintas redacciones permiten ver cómo trabajó sus argumentos y dónde quedó interrumpido el manuscrito.", "en": "Read Francis de Sales in the Chablais before his best-known spiritual works. The alternative drafts show how he developed his arguments and where the manuscript breaks off."},
+      imagen: {"src": "img/portadas/sales-las-controversias.jpg", "credito": {"es": "Frontispicio de las Œuvres de saint François de Sales, tomo I, Annecy, 1892. Grabado de dominio público.", "en": "Frontispiece to Œuvres de saint François de Sales, vol. I, Annecy, 1892. Public-domain engraving."}, "url": "https://www.donboscosanto.eu/francesco_di_sales/01-Oeuvres%20de%20Saint%20Francois%20de%20Sales-Tome%20I-Les%20Controverses.pdf#page=4"},
+      citas: [
+        "Quien escandaliza a otros, falta en la caridad que debe al prójimo",
+        "La verdad jamás es contraria a sí misma",
+        "Todos los que están en la Iglesia, son llamados, pero no todos los que en ella están, son elegidos"
+      ],
+      archivos: {"epub": "libros/sales-las-controversias.epub", "pdf": "libros/sales-las-controversias.pdf"},
+      fuente: {"texto": "Obras de san Francisco de Sales, tomo I. Madrid, Casa Editorial de San Francisco de Sales, 1898. Traducción publicada bajo la dirección de Juan Manuel Ortí y Lara. Facsímil de Voz Católica. Suplementos de Annecy, 1892, tomo I.", "url": "https://vozcatolica.com/biblioteca/obras-completas-i-san-francisco-de-sales-voz-catolica/"},
+      delibris: null,
+      editorial: {"es": "Se edita el texto castellano histórico de 1898 y su documentación propia. Las restituciones desde Annecy se identifican en el texto; las variantes traducidas se presentan en apéndice separado sin reclamar exhaustividad del aparato francés.", "en": "This edition contains the historical 1898 Spanish text and its accompanying documents. Restorations from Annecy are identified in the text, and the translated variants appear in a separate appendix that does not reproduce all the French critical apparatus."},
+      parecidos: ["introduccion-a-la-vida-devota", "imitacion-de-cristo", "combate-espiritual"]
+    },
+    {
+      id: "sales-defensa-del-estandarte-de-la-santa-cruz",
+      titulo: "Defensa del estandarte de la Santa Cruz",
+      autor: "San Francisco de Sales",
+      anio: "1600",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Francisco de Sales responde a una polémica nacida en el Chablais sobre la veneración de la cruz. En cuatro libros distingue el madero de la Pasión, su imagen, la señal de la cruz y las clases de honor que pueden tributársele. Esta edición reúne también el proemio, la variante manuscrita del libro cuarto y los documentos históricos que acompañan la edición castellana de 1899.", "en": "Francis de Sales responds to a controversy in the Chablais about the veneration of the cross. In four books, he distinguishes the wood of the Passion, its image, the sign of the cross, and the kinds of honour that may be paid to it. This edition also includes the author's preface, the manuscript variant of Book IV and the historical documents included in the 1899 Spanish edition."},
+      porque: {"es": "Para entender qué distinguía Francisco de Sales entre venerar un signo y adorar a Dios, y por qué le importaba esa diferencia. Los carteles y otros documentos permiten leer la polémica en su contexto, sin confundir sus acusaciones de época con hechos comprobados.", "en": "Read it to understand the difference Francis de Sales drew between venerating a sign and worshipping God, and why it mattered to him. The placards and other documents place the controversy in context without treating period accusations as established facts."},
+      imagen: {"src": "img/portadas/sales-defensa-del-estandarte-de-la-santa-cruz.jpg", "credito": {"es": "Jacques Callot, «La exaltación de la Santa Cruz», 1636. The Metropolitan Museum of Art, dominio público.", "en": "Jacques Callot, “The Exaltation of the Holy Cross”, 1636. The Metropolitan Museum of Art, public domain."}, "url": "https://commons.wikimedia.org/wiki/File:The_Exaltation_of_the_Holy_Cross_Met_DP891117.jpg"},
+      citas: [
+        "Hay honor supremo y honor subalterno; ambos corresponden a Dios, pero en distinta manera, pues que el primero debe serle dado y el segundo referido.",
+        "La Teología no destruye el uso de la razón, si no lo presupone; no lo suprime, aunque lo supera",
+        "La virtud que en los arroyos se halla por haber salido de tal fuente, más y con mayor motivo se halla en la fuente misma; y decir lo contrario es destruir la razón."
+      ],
+      archivos: {"epub": "libros/sales-defensa-del-estandarte-de-la-santa-cruz.epub", "pdf": "libros/sales-defensa-del-estandarte-de-la-santa-cruz.pdf"},
+      fuente: {"texto": "Obras de san Francisco de Sales, tomo II. Madrid, Imprenta de San Francisco de Sales, 1899. Traducción castellana publicada bajo la dirección de Juan Manuel Ortí y Lara. Facsímil digital de Voz Católica.", "url": "https://vozcatolica.com/biblioteca/obras-completas-ii-san-francisco-de-sales/"},
+      delibris: null,
+      editorial: {"es": "Edición tipográfica íntegra de la versión castellana de 1899, incluidos el prefacio histórico de Dom B. Mackey, O. S. B., el fragmento del manuscrito del autor y los apéndices documentales. Se conserva el texto histórico y se añaden tres advertencias de contexto, claramente identificadas. Un ejemplo que el impreso omitió se tradujo del francés y se identifica como nota de Fénix.", "en": "Complete typeset edition of the 1899 Spanish version, including the historical preface by Dom B. Mackey, O.S.B., the author's manuscript fragment and the documentary appendices. The historical text is preserved and three clearly labelled contextual notes are added. One example omitted by the Spanish printing was translated from the French and is labelled as a Fénix note."},
+      parecidos: ["introduccion-a-la-vida-devota", "imitacion-de-cristo", "combate-espiritual"]
+    },
+    {
+      id: "sales-verdaderos-entretenimientos",
+      titulo: "Verdaderos entretenimientos",
+      autor: "San Francisco de Sales (trad. Francisco de Cubillas Donyague)",
+      anio: "1768",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "San Francisco de Sales responde a las preguntas de las religiosas de la Visitación sobre la oración, la humildad, la convivencia, la obediencia y la confianza en Dios. Sus respuestas nacen de escenas concretas: recibir una corrección, separarse de las propias hermanas o perseverar cuando faltan los consuelos. Esta edición reúne los veintiún entretenimientos y el añadido sobre la exaltación de la Santa Cruz de la impresión de Madrid de 1768.", "en": "Francis de Sales answers questions from the Sisters of the Visitation on prayer, humility, community life, obedience, and trust in God. His answers grow out of specific experiences: receiving correction, leaving one’s sisters, or persevering without consolation. This edition includes all twenty-one conferences and the appendix on the Exaltation of the Holy Cross from the Madrid 1768 printing."},
+      porque: {"es": "Frente al perfeccionismo espiritual, estas conversaciones distinguen la fidelidad de la prisa por hacer más. Conviene leerlas despacio, retomando una pregunta concreta cada vez.", "en": "These conversations distinguish faithfulness from the urge to do more. Read them slowly, returning to one concrete question at a time."},
+      imagen: {"src": "img/portadas/sales-verdaderos-entretenimientos.jpg", "credito": {"es": "Grégoire Huret, «San Francisco de Sales, fundador de la Orden de la Visitación», siglo XVII. The Metropolitan Museum of Art, 53.600.4216. Dominio público.", "en": "Grégoire Huret, “Francis de Sales, Founder of the Order of the Visitation,” 17th century. The Metropolitan Museum of Art, 53.600.4216. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Le_B._Fran%C3%A7ois_de_Sales%2C_Evesque_et_Prince_de_Gen%C3%A8ve%2C_fondateur_de_l%27Ordre_de_la_Visitation_MET_DP836245.jpg"},
+      citas: [
+        "La humildad nos hace desconfiar de nosotros mismos, y la generosidad nos hace confiar en Dios.",
+        "No pedir nada y no rehusar nada.",
+        "Una obra buena bien hecha con tranquilidad de espíritu vale mucho más que muchas hechas con demasiado apresuramiento.",
+        "La caridad pone en orden las afecciones.",
+        "La modestia es un mudo sermón"
+      ],
+      archivos: {"epub": "libros/sales-verdaderos-entretenimientos.epub", "pdf": "libros/sales-verdaderos-entretenimientos.pdf"},
+      fuente: {"texto": "Traducción histórica de Francisco de Cubillas Donyague, Madrid, Andrés Ortega, 1768, pp. 1-250; facsímil (dominio público).", "url": "https://archive.org/details/wotb_7138348/page/n38/mode/2up"},
+      delibris: null,
+      editorial: {"es": "Edición digital íntegra a partir del impreso de Madrid de 1768, con 21 entretenimientos y el añadido XXII separado. Ortografía actualizada sin atribuir la traducción a Fénix.", "en": "Unabridged digital edition of the 1768 Madrid printing, with 21 conferences and the supplementary 22nd one separately identified. Modernized spelling, with the historical translator credited."},
+      parecidos: ["introduccion-a-la-vida-devota", "combate-espiritual", "imitacion-de-cristo"]
+    },
+    {
+      id: "alarcon-narraciones-inverosimiles",
+      titulo: "Narraciones inverosímiles",
+      autor: "Pedro Antonio de Alarcón",
+      anio: "1882",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Un joven hace un pacto con la Muerte, un hombre queda solo en una isla ártica y un paseante escucha conversaciones desde su silla del Prado. Ocho relatos en los que Alarcón mezcla fantasía, miedo, humor y escenas de costumbres.", "en": "A young man makes a pact with Death, a man is left alone on an Arctic island, and a visitor overhears conversations from a chair on the Prado promenade. Eight stories in which Alarcón combines fantasy, fear, humour and scenes of everyday life."},
+      porque: {"es": "Porque en un mismo volumen caben el cuento de miedo más sobrio y las voces más vivas de una noche de verano en Madrid.", "en": "For the range that can hold both a quietly unnerving ghost story and the lively voices of a summer night in Madrid."},
+      imagen: {"src": "img/portadas/alarcon-narraciones-inverosimiles.jpg", "credito": {"es": "Francisco de Goya, El sí pronuncian y la mano alargan al primero que llega, lámina 2 de Los caprichos (1799). The Met, dominio público.", "en": "Francisco de Goya, They say yes and give their hand to the first comer, plate 2 from Los Caprichos (1799). The Met, public domain."}, "url": "https://commons.wikimedia.org/wiki/File%3APlate_2_from_%27Los_Caprichos%27_-_They_say_yes_and_give_their_hand_to_the_first_comer_%28El_si_pronuncian_y_la_mano_alargen_al_primero_que_llega%29_MET_DP816878.jpg"},
+      citas: [
+        "el verdadero cariño que te profesa tu camarada",
+        "¡Heme aquí solo: solo en un ámbito de mil leguas!",
+        "Gil y Elena se amaban, se pertenecían, eran libres, estaban solos."
+      ],
+      archivos: {"epub": "libros/alarcon-narraciones-inverosimiles.epub", "pdf": "libros/alarcon-narraciones-inverosimiles.pdf"},
+      fuente: {"texto": "Madrid, Imprenta y Fundición de Manuel Tello, 1882; ejemplar de University of Toronto (Robarts Library)", "url": "https://archive.org/details/novelascortas03alaruoft"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/narraciones-inverosimiles"},
+      editorial: {"es": "Edición Fénix íntegra en español de la edición Tello de 1882: dedicatoria y ocho relatos, con índice enlazado.", "en": "Complete Fénix edition in Spanish from the 1882 Tello printing: dedication and eight stories, with a linked table of contents."},
+      parecidos: ["cervantes-novelas-ejemplares", "poe-el-gato-negro", "poe-el-escarabajo-de-oro"]
+    },
+    {
+      id: "dostoyevski-corazon-debil",
+      titulo: "Corazón débil",
+      autor: "Fiódor Dostoyevski",
+      anio: "1848",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "En San Petersburgo, dos jóvenes empleados comparten habitación y amistad. Vasya acaba de comprometerse, pero la gratitud hacia su superior y el miedo a fallarle vuelven insoportable una felicidad que parecía al alcance de la mano.", "en": "In Saint Petersburg, two young clerks share a room and a close friendship. Vasya has just become engaged, but his gratitude to his superior and fear of failing him make what seemed like attainable happiness unbearable."},
+      porque: {"es": "Para descubrir cómo Dostoyevski convierte la alegría de dos amigos y una tarea de oficina en una historia sobre la fragilidad.", "en": "To see how Dostoyevsky turns the warmth of two friends and an office assignment into a story about human fragility."},
+      imagen: {"src": "img/portadas/dostoyevski-corazon-debil.jpg", "credito": {"es": "Vasili Sadóvnikov, Vista del Nevá y la fortaleza de San Pedro y San Pablo (1847). Dominio público.", "en": "Vasily Sadovnikov, View of the Neva and the Peter and Paul Fortress (1847). Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Sadovnikov_Neva.jpg"},
+      citas: [
+        "¡Vasya, querido! ¡Ah, ojalá lo consiguiéramos!",
+        "A muchos les impresionó su historia, que de pronto ya todos conocían.",
+        "Le temblaron los labios, le ardieron los ojos; palideció"
+      ],
+      archivos: {"epub": "libros/dostoyevski-corazon-debil.epub", "pdf": "libros/dostoyevski-corazon-debil.pdf"},
+      fuente: {"texto": "Слабое сердце, edición exenta de Fiódor Stellovski, San Petersburgo, 1865", "url": "https://search.rsl.ru/ru/record/01003567553"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/corazon-debil"},
+      editorial: {"es": "Traducción Fénix íntegra del ruso, cotejada con la edición exenta de 1865. No se reproducen sus anuncios comerciales.", "en": "Complete Fénix translation from Russian, checked against the 1865 separate edition. Its advertisements are not reproduced."},
+      parecidos: ["dostoyevski-el-jugador", "hawthorne-la-letra-escarlata", "fernan-caballero-lagrimas"]
+    },
+    {
+      id: "sofocles-traquinias",
+      titulo: "Las traquinias",
+      autor: "Sófocles (trad. José Alemany y Bolufer)",
+      anio: "siglo V a. C.",
+      idioma: "es",
+      categoria: "teatro",
+      recomendado: false,
+      resumen: {"es": "Deyanira lleva muchos meses sin noticias de Hércules. Cuando se anuncia su regreso, descubre que el héroe ha tomado cautiva a Yola. Para recuperar su amor, confía en un antiguo regalo del centauro Neso que precipita la ruina de su casa.", "en": "Deianira has gone many months without news of Heracles. As his return is announced, she learns that the hero has taken Iole captive. To win him back, she relies on an old gift from the centaur Nessus that brings ruin upon her household."},
+      porque: {"es": "Sófocles desplaza el centro de la historia del héroe a quienes esperan su regreso. Conviene leerla prestando atención a cómo cambian de sentido las profecías cuando los personajes ya no pueden deshacer sus decisiones.", "en": "Sophocles shifts the story’s focus from the hero to those awaiting his return. Watch how prophecies change their meaning once the characters can no longer undo their decisions."},
+      imagen: {"src": "img/portadas/sofocles-traquinias.jpg", "credito": {"es": "Antonio Tempesta, «Neso intenta arrebatar a Deyanira a Hércules» (1608). The Metropolitan Museum of Art, 2012.136.425.4. Dominio público.", "en": "Antonio Tempesta, “Nessus Attempting to Take Dejanira from Hercules” (1608). The Metropolitan Museum of Art, 2012.136.425.4. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Nessus_attempting_to_take_Dejanira_from_Hercules-_Nessus_restrains_Dejanira_on_his_back_while_striding_to_the_right%2C_Hercules_draws_his_arrow_at_left%2C_from_the_series_%27The_Labors_of_Hercules%27_MET_DP832523.jpg"},
+      citas: [
+        "El hombre que obtiene la gloria del triunfo, justo es que coseche salva de aplausos.",
+        "Nada hay eterno en lo humano: ni la noche sembrada de estrellas, ni los infortunios, ni las riquezas; todo pasa, y se van sucediendo en cada uno la alegría y la tristeza.",
+        "no existe el mañana antes de haber pasado bien el día de hoy.",
+        "En una palabra: pecó queriendo hacer bien."
+      ],
+      archivos: {"epub": "libros/sofocles-traquinias.epub", "pdf": "libros/sofocles-traquinias.pdf"},
+      fuente: {"texto": "Las siete tragedias de Sófocles, Librería de los Sucesores de Hernando, Madrid, 1921, pp. 243-281 (dominio público)", "url": "https://commons.wikimedia.org/wiki/File:Las_siete_tragedias_de_S%C3%B3focles_-_Biblioteca_Cl%C3%A1sica_-_CCXLVII_%281921%29.pdf"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/las-traquinias"},
+      editorial: {"es": "Edición digital íntegra de Proyecto Fénix sobre la traducción de José Alemany y Bolufer (1921).", "en": "Unabridged Proyecto Fénix digital edition of José Alemany y Bolufer’s 1921 Spanish translation."},
+      parecidos: ["euripides-hipolito", "euripides-andromaca", "euripides-ion"]
+    },
+    {
+      id: "sofocles-electra",
+      titulo: "Electra",
+      autor: "Sófocles",
+      anio: "siglo V a. C.",
+      idioma: "es",
+      categoria: "teatro",
+      recomendado: false,
+      resumen: {"es": "En Micenas, Electra mantiene vivo el recuerdo de su padre, Agamenón, asesinado por Clitemnestra y Egisto. Mientras aguarda el regreso de su hermano Orestes, un mensajero trae noticias que parecen cerrar toda esperanza.", "en": "In Mycenae, Electra keeps alive the memory of her father, Agamemnon, murdered by Clytemnestra and Aegisthus. As she awaits the return of her brother Orestes, a messenger brings news that seems to end all hope."},
+      porque: {"es": "Sófocles convierte un relato conocido de venganza en el drama de una mujer que se niega a olvidar. El contraste entre Electra y su hermana Crisótemis abre espacio para preguntarse qué cuesta resistir y qué cuesta ceder.", "en": "Sophocles turns a familiar revenge story into the drama of a woman who refuses to forget. The contrast between Electra and her sister Chrysothemis invites readers to ask what it costs to resist and what it costs to yield."},
+      imagen: {"src": "img/portadas/sofocles-electra.jpg", "credito": {"es": "Frederic Leighton, Electra ante la tumba de Agamenón, ca. 1868-1869. Dominio público.", "en": "Frederic Leighton, Electra at the Tomb of Agamemnon, c. 1868-1869. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:1869_Frederic_Leighton_-_Electra_at_the_Tomb_of_Agamemnon.jpg"},
+      citas: [
+        "Muchas veces pocas palabras han sido bastantes para derribar y levantar a los hombres.",
+        "Suele vacilar el hombre cuando se dispone para una obra tremenda.",
+        "No hay cosa peor que un mal consejo."
+      ],
+      archivos: {"epub": "libros/sofocles-electra.epub", "pdf": "libros/sofocles-electra.pdf"},
+      fuente: {"texto": "José Alemany y Bolufer, Las siete tragedias de Sófocles, Librería de Hernando, Madrid, 1921, pp. 45 a 91", "url": "https://commons.wikimedia.org/wiki/File:Las_siete_tragedias_de_S%C3%B3focles_-_Biblioteca_Cl%C3%A1sica_-_CCXLVII_%281921%29.pdf"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/electra-1"},
+      editorial: {"es": "Edición íntegra de la traducción de José Alemany y Bolufer de 1921, con tildes actualizadas, notas originales y secciones editoriales navegables.", "en": "Unabridged edition of José Alemany y Bolufer’s 1921 translation, with updated accents, the original notes, and navigable editorial sections."},
+      parecidos: ["euripides-hipolito", "euripides-andromaca", "euripides-ion"]
+    },
+    {
+      id: "sofocles-edipo-rey",
+      titulo: "Edipo rey",
+      autor: "Sófocles (trad. José Alemany y Bolufer)",
+      anio: "siglo V a. C.",
+      idioma: "es",
+      categoria: "teatro",
+      recomendado: false,
+      resumen: {"es": "Una peste asola Tebas y Edipo promete descubrir al asesino del rey Layo. La investigación, que empezó para salvar a la ciudad, lo obliga a averiguar quién es él mismo.", "en": "A plague ravages Thebes, and Oedipus vows to find King Laius’s murderer. The inquiry begins as an effort to save the city and forces him to discover who he is."},
+      porque: {"es": "La tragedia hace que cada respuesta agrave el enigma. Vale la pena leerla entera para ver cómo la decisión de Edipo de conocer la verdad va reduciendo el margen para escapar de ella.", "en": "Each answer deepens the mystery. Reading the whole play reveals how Oedipus’s determination to know the truth steadily reduces his room for escape."},
+      imagen: {"src": "img/portadas/sofocles-edipo-rey.jpg", "credito": {"es": "Gustave Moreau, Edipo y la Esfinge, 1864. The Metropolitan Museum of Art, 21.134.1 (dominio público).", "en": "Gustave Moreau, Oedipus and the Sphinx, 1864. The Metropolitan Museum of Art, 21.134.1 (public domain)."}, "url": "https://commons.wikimedia.org/wiki/File:Oedipus_and_the_Sphinx_1864.jpg"},
+      citas: [
+        "Lo que se busca es posible encontrar",
+        "Edipo que adivinó los famosos enigmas",
+        "no juzgar feliz a nadie antes de que llegue al término de su vida"
+      ],
+      archivos: {"epub": "libros/sofocles-edipo-rey.epub", "pdf": "libros/sofocles-edipo-rey.pdf"},
+      fuente: {"texto": "Las siete tragedias de Sófocles, traducción de José Alemany y Bolufer, Biblioteca Clásica CCXLVII, Madrid, Librería de los Sucesores de Hernando, 1921, pp. 93 a 142.", "url": "https://commons.wikimedia.org/wiki/File:Las_siete_tragedias_de_S%C3%B3focles_-_Biblioteca_Cl%C3%A1sica_-_CCXLVII_(1921).pdf"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/edipo-rey"},
+      editorial: {"es": "Traducción castellana íntegra de José Alemany y Bolufer (1921), cotejada con el impreso. Conserva los parlamentos, el coro y las cuatro notas históricas del traductor.", "en": "Complete 1921 Spanish translation by José Alemany y Bolufer checked against the print edition, with dialogue, chorus, and the translator’s four original notes."},
+      parecidos: ["apologia-de-socrates", "shakespeare-hamlet", "shakespeare-romeo-y-julieta"]
+    },
+    {
+      id: "sofocles-ayax",
+      titulo: "Áyax",
+      autor: "Sófocles (trad. José Alemany y Bolufer)",
+      anio: "siglo V a. C.",
+      idioma: "es",
+      categoria: "teatro",
+      recomendado: false,
+      resumen: {"es": "Tras la muerte de Aquiles, los jefes griegos adjudican sus armas a Ulises. Áyax, que se cree deshonrado, se vuelve contra sus aliados. Cuando descubre lo que ha hecho, a Tecmesa y Teucro les queda defenderlo frente al ejército.", "en": "After Achilles dies, the Greek leaders award his armor to Odysseus. Feeling dishonored, Ajax turns against his allies. When he realizes what he has done, Tecmessa and Teucer are left to defend him against the army."},
+      porque: {"es": "Sófocles pregunta si el valor de un hombre desaparece cuando cae en desgracia. La respuesta más inesperada llega de su mayor rival.", "en": "Sophocles asks whether a man’s worth disappears when he falls from grace. The most unexpected answer comes from his greatest rival."},
+      imagen: {"src": "img/portadas/sofocles-ayax.jpg", "credito": {"es": "Colgante de ámbar etrusco: Áyax lleva el cuerpo de Aquiles, siglos VI–V a. C. The Metropolitan Museum of Art, 1992.267.2 (dominio público).", "en": "Etruscan amber pendant: Ajax carrying the body of Achilles, 6th–5th century BCE. The Metropolitan Museum of Art, 1992.267.2 (public domain)."}, "url": "https://commons.wikimedia.org/wiki/File:Pendant-_Ajax_carrying_the_body_of_Achilles_MET_DP269652.jpg"},
+      citas: [
+        "nada somos cuantos vivimos, sino apariencias y sombras vanas",
+        "antes de verlas, ningún adivino del porvenir sabe lo que sucederá",
+        "todo hombre trabaja en provecho propio"
+      ],
+      archivos: {"epub": "libros/sofocles-ayax.epub", "pdf": "libros/sofocles-ayax.pdf"},
+      fuente: {"texto": "Las siete tragedias de Sófocles, traducidas directamente del griego por José Alemany y Bolufer, Madrid, Librería de los Sucesores de Hernando, 1921, Biblioteca Clásica CCXLVII, pp. 1 a 43.", "url": "https://commons.wikimedia.org/wiki/File:Las_siete_tragedias_de_S%C3%B3focles_-_Biblioteca_Cl%C3%A1sica_-_CCXLVII_(1921).pdf"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/ajax"},
+      editorial: {"es": "Versión castellana íntegra de José Alemany y Bolufer (1921), cotejada con el impreso. No es una traducción nueva.", "en": "Complete historical Spanish translation by José Alemany y Bolufer (1921), checked against the printed edition. Not a new translation."},
+      parecidos: ["apologia-de-socrates", "shakespeare-romeo-y-julieta", "shakespeare-hamlet"]
+    },
+    {
+      id: "buenaventura-leyenda-mayor",
+      titulo: "Leyenda mayor de san Francisco",
+      autor: "San Buenaventura",
+      anio: "1263",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "San Buenaventura narra la vida de Francisco de Asís a partir de lo que averiguó en los lugares donde vivió y entre quienes lo conocieron. La conversión, la fundación de la Orden de los Hermanos Menores, el modo de orar de Francisco y los estigmas se cuentan en quince capítulos, seguidos de los milagros atribuidos a él después de su muerte.", "en": "Bonaventure tells the life of Francis of Assisi after visiting the places where he lived and speaking with those who knew him. Fifteen chapters on Francis’s conversion, the beginnings of the Friars Minor, his prayer and the stigmata are followed by the miracles attributed to him after his death."},
+      porque: {"es": "Aquí se puede leer a Francisco cerca de quienes lo conocieron, antes de que su figura se redujera a unas pocas estampas. Además de hablar a los pájaros, Francisco discute con sus hermanos si debe dejar la soledad para salir a predicar.", "en": "Read about Francis close to the people who knew him, before his figure was reduced to a few familiar scenes. Alongside the episode of the birds, there is a man who asks his brothers whether he should leave his solitude to preach."},
+      imagen: {"src": "img/portadas/buenaventura-leyenda-mayor.jpg", "credito": {"es": "Atribuido a Giotto, «Renuncia a los bienes», finales del siglo XIII, basílica superior de San Francisco de Asís (dominio público).", "en": "Attributed to Giotto, “Renunciation of Worldly Goods”, late thirteenth century, Upper Basilica of Saint Francis of Assisi (public domain)."}, "url": "https://commons.wikimedia.org/wiki/File:Giotto_-_Legend_of_St_Francis_-_-05-_-_Renunciation_of_Wordly_Goods.jpg"},
+      citas: [
+        "Esto es lo que deseo; esto es lo que anhelo con todo el corazón",
+        "Cobrad fuerzas y alegraos en el Señor.",
+        "No se tenía por amigo de Cristo si no cuidaba de las almas que él redimió."
+      ],
+      archivos: {"epub": "libros/buenaventura-leyenda-mayor.epub", "pdf": "libros/buenaventura-leyenda-mayor.pdf"},
+      fuente: {"texto": "Sancti Bonaventurae Opera omnia, tomo VIII, Quaracchi, 1898, pp. 504 a 564. Legenda sancti Francisci (opusculum XXIII).", "url": "https://archive.org/details/doctorisseraphic08bona"},
+      delibris: {"valor": 6, "genero": "Espiritualidad", "url": "https://www.delibris.org/es/leyenda-mayor-de-san-francisco"},
+      editorial: {"es": "Traducción íntegra de Proyecto Fénix hecha directamente del latín, con el prólogo, los quince capítulos de la vida y los diez grupos de milagros póstumos. Se distingue de la Leyenda menor y de los añadidos posteriores.", "en": "A complete Project Fénix translation directly from Latin, with the prologue, all fifteen chapters of the Life, and the ten groups of posthumous miracles. Distinct from the Lesser Legend and later additions."},
+      parecidos: ["chesterton-st-francis-of-assisi", "teresa-de-jesus-libro-de-la-vida", "juan-de-la-cruz-cantico-espiritual"]
+    },
+    {
+      id: "unamuno-teresa",
+      titulo: "Teresa. Rimas de un poeta desconocido",
+      autor: "Miguel de Unamuno",
+      anio: "1924",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "Unamuno presenta las 98 rimas que atribuye a Rafael, un joven que escribe tras la muerte de su prometida. Los poemas, la correspondencia evocada y las notas componen un relato sobre el amor, el duelo y la aspiración a no morir.", "en": "Unamuno presents 98 poems attributed to Rafael, a young man writing after his fiancée’s death. The poems, remembered correspondence and notes form a story about love, grief and the desire to outlive death."},
+      porque: {"es": "Por la intimidad de sus poemas de duelo y por el juego de Unamuno con un poeta inventado que parece discutirle hasta la autoría de su propia voz.", "en": "For the intimacy of its poems of grief and for the way Unamuno lets an invented poet challenge his claim to his own voice."},
+      imagen: {"src": "img/portadas/unamuno-teresa.jpg", "credito": {"es": "Gustave Doré y Henri Théophile Hildibrand, «Las riberas del Carrión, en Palencia», 1874. Grabado de dominio público. Digitalización: Universidad de Sevilla, CC BY 2.0. Recorte para esta cubierta.", "en": "Gustave Doré and Henri Théophile Hildibrand, “The Banks of the Carrión at Palencia,” 1874. Public-domain engraving. Digitized by the University of Seville, CC BY 2.0. Cropped for this cover."}, "url": "https://commons.wikimedia.org/wiki/File:%22Les_bords_du_Carrion,_a_Palencia%22_(19748954078).jpg"},
+      citas: [
+        "Hará cosa de año y medio recibí de una pequeña villa",
+        "Yo, sin saber por dónde",
+        "Sentado en la ribera de la vida"
+      ],
+      archivos: {"epub": "libros/unamuno-teresa.epub", "pdf": "libros/unamuno-teresa.pdf"},
+      fuente: {"texto": "Miguel de Unamuno, Teresa. Rimas de un poeta desconocido presentadas y presentado por Miguel de Unamuno. Madrid, Renacimiento, [1924]", "url": "https://www.cervantesvirtual.com/obra/teresa-rimas-de-un-poeta-desconocido-780047/"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/teresa-rimas-de-un-poeta-desconocido"},
+      editorial: {"es": "Texto castellano íntegro cotejado con el impreso de 1924. Incluye el prólogo de Rubén Darío, la Presentación, 98 rimas, la Epístola, las doce notas y la Despedida.", "en": "Complete Spanish text checked against the 1924 printing. Includes Rubén Darío’s prologue, the introduction, 98 poems, the verse epistle, all twelve notes and the farewell."},
+      parecidos: ["unamuno-niebla", "dario-azul", "dario-cantos-de-vida-y-esperanza"]
+    },
+    {
+      id: "unamuno-poesias",
+      titulo: "Poesías",
+      autor: "Miguel de Unamuno",
+      anio: "1907",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "Primer poemario de Unamuno: la tierra castellana y vasca, la intimidad familiar y la fe inquieta en 102 composiciones. Cierra con versiones de Carducci, Leopardi, Coleridge y Maragall, y con las notas del propio autor.", "en": "Unamuno's first poetry collection: the Castilian and Basque landscapes, family life, and a questioning faith in 102 poems. It closes with his versions of Carducci, Leopardi, Coleridge, and Maragall, and the author's own notes."},
+      porque: {"es": "Porque se oye nacer la voz poética de Unamuno, entre un credo de la escritura y una mirada a los afectos cotidianos.", "en": "Because it lets us hear Unamuno's poetic voice take shape, from a credo about writing to his attention to everyday affections."},
+      imagen: {"src": "img/portadas/unamuno-poesias.jpg", "credito": {"es": "Palacio del Conde de Monterrey en Salamanca, dibujo de Genaro Pérez Villaamil según croquis de Valentín Carderera, litografía de Fichot y Bayot, 1844. Dominio público.", "en": "Palace of the Count of Monterrey in Salamanca, drawing by Genaro Pérez Villaamil after Valentín Carderera, lithograph by Fichot and Bayot, 1844. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:1844,_Espa%C3%B1a_art%C3%ADstica_y_monumental,_vistas_y_descripci%C3%B3n_de_los_sitios_y_monumentos_m%C3%A1s_notables_de_espa%C3%B1a,_vol_2,_Palacio_del_Conde_de_Monterrey_en_Salamanca.jpg"},
+      citas: [
+        "Piensa el sentimiento, siente el pensamiento;",
+        "Torre de Monterrey, cuadrada torre,",
+        "Mira, amigo, cuando libres"
+      ],
+      archivos: {"epub": "libros/unamuno-poesias.epub", "pdf": "libros/unamuno-poesias.pdf"},
+      fuente: {"texto": "Poesías de Miguel de Unamuno, Bilbao, Imprenta y Encuadernación de José Rojas, 1907", "url": "https://archive.org/details/poesiasdemigueld00unam"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/poesias-24"},
+      editorial: {"es": "Original castellano íntegro del impreso de José Rojas de 1907: 102 composiciones en dieciséis grupos, incluidas dos ausentes del índice histórico, con sus notas autoriales e índice navegable.", "en": "The complete original Spanish text of José Rojas’s 1907 printing: 102 poems in sixteen groups, including two omitted from the historic index, with the author’s notes and linked contents."},
+      parecidos: ["unamuno-niebla", "dario-cantos-de-vida-y-esperanza", "juan-de-mena-laberinto-de-fortuna"]
+    },
+    {
+      id: "loyola-constituciones",
+      titulo: "Constituciones de la Compañía de Jesús",
+      autor: "San Ignacio de Loyola",
+      anio: "1553 a 1556",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Ignacio de Loyola y su secretario, Juan Alfonso de Polanco, fueron dando forma a la vida de la primera Compañía de Jesús en este texto. La edición reúne el Examen general, los proemios, las diez partes de las Constituciones y las declaraciones históricas en el castellano del siglo XVI.", "en": "Ignatius of Loyola and his secretary, Juan Alfonso de Polanco, gave shape to the life of the early Society of Jesus in this text. The edition brings together the General Examen, the prologues, the ten parts of the Constitutions and the historical declarations in their original sixteenth-century Spanish."},
+      porque: {"es": "Muestra cómo los primeros jesuitas llevaron a la práctica sus ideas sobre la formación, el estudio, el servicio y la vida en común.", "en": "See how the early Jesuits put their ideas about formation, study, service, and community into practice."},
+      imagen: {"src": "img/portadas/loyola-constituciones.jpg", "credito": {"es": "Giovanni Ambrogio Brambilla, Il Gesù, Roma, 1589. Metropolitan Museum of Art, 41.72(3.34), dominio público.", "en": "Giovanni Ambrogio Brambilla, The Gesù, Rome, 1589. Metropolitan Museum of Art, 41.72(3.34), public domain."}, "url": "https://www.metmuseum.org/art/collection/search/403645"},
+      citas: [
+        "el buen gobierno y conseruatión y augmento de todo el cuerpo de la Compañía",
+        "la interior ley de la charidad y amor que el Spíritu Sancto scriue y imprime en los coraçones",
+        "vnión y conformidad de vnos y de otros deue muy diligentemente procurarse"
+      ],
+      archivos: {"epub": "libros/loyola-constituciones.epub", "pdf": "libros/loyola-constituciones.pdf"},
+      fuente: {"texto": "Códice B, Archivum Romanum Societatis Iesu, compuesto en 1553 y revisado hasta 1556; cotejo con Monumenta Ignatiana, Constitución, tomo II, Roma, 1936.", "url": "https://arsi.jesuits.global/en/digital-arsi/ignatian-texts-restored/"},
+      delibris: null,
+      editorial: {"es": "Edición histórica del códice B, con las Declaraciones del Examen del segundo ejemplar (B2) como apéndice separado. No es una traducción ni la legislación vigente.", "en": "A historical edition of Codex B, with the Declarations on the Examen from the second copy (B2) in a separate appendix. This is not a translation or the current legislation."},
+      parecidos: ["imitacion-de-cristo", "confesiones", "introduccion-a-la-vida-devota"]
+    },
+    {
+      id: "moro-tratado-sobre-la-pasion",
+      titulo: "Tratado sobre la Pasión de Cristo",
+      autor: "Santo Tomás Moro",
+      anio: "1534",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "En la Torre de Londres, Tomás Moro comenzó a comentar los relatos de la Pasión de Cristo siguiendo a los cuatro evangelistas. Los capítulos que llegó a escribir van del consejo de los sacerdotes al lavatorio de los pies y la institución de la Eucaristía.", "en": "Imprisoned in the Tower of London, Thomas More began a commentary on Christ’s Passion, drawing on all four Gospels. The surviving chapters move from the priests’ council to the washing of the feet and the institution of the Eucharist."},
+      porque: {"es": "Se puede leer a Moro detenerse en un gesto o en una sola palabra del Evangelio y seguirlo hasta una pregunta práctica. ¿Qué significa que Jesús lave también los pies de Judas? ¿Qué se entiende por «nuevo» al hablar del vino en el reino de su Padre?", "en": "Read More as he lingers over a gesture or a single word of the Gospel and follows it to a practical question. What does it mean that Jesus also washes Judas’s feet? What does “new” mean when he speaks of wine in his Father’s kingdom?"},
+      imagen: {"src": "img/portadas/moro-tratado-sobre-la-pasion.jpg", "credito": {"es": "Anónimo, manierismo de Amberes, La Última Cena, 1515 a 1520, panel central. The Metropolitan Museum of Art, 17.190.18a–c (CC0).", "en": "Anonymous, Antwerp Mannerist painters, The Last Supper, 1515 to 1520, central panel. The Metropolitan Museum of Art, 17.190.18a–c (CC0)."}, "url": "https://commons.wikimedia.org/wiki/File:The_Last_Supper_MET_DT2910.jpg"},
+      citas: [
+        "No tenemos aquí ciudad donde morar, sino que buscamos la ciudad venidera.",
+        "Si sabéis estas cosas, seréis bienaventurados si las hacéis",
+        "al comenzar toda buena obra debemos dar gracias a Dios."
+      ],
+      archivos: {"epub": "libros/moro-tratado-sobre-la-pasion.epub", "pdf": "libros/moro-tratado-sobre-la-pasion.pdf"},
+      fuente: {"texto": "A treatice vpon the passion of Chryste (vnfinished), en The Workes of Sir Thomas More Knyght, William Rastell, Londres, 1557, pp. 1270 a 1349.", "url": "https://thomasmorestudies.org/wp-content/uploads/2020/08/Treatise_on_passion6-1.pdf"},
+      delibris: null,
+      editorial: {"es": "Traducción propia e íntegra del original inglés impreso en 1557. Se conservan las citas latinas, las oraciones y el aviso de que el tratado quedó inacabado. Es una obra distinta de La tristeza de Cristo.", "en": "A complete new Spanish translation of the English text printed in 1557. It preserves the Latin quotations, prayers, and notice about the unfinished treatise. It is a separate work from The Sadness of Christ."},
+      parecidos: ["moro-dialogo-sobre-la-conciencia", "de-la-eucaristia-a-la-trinidad", "imitacion-de-cristo"]
+    },
+    {
+      id: "unamuno-de-mi-pais",
+      titulo: "De mi país",
+      autor: "Miguel de Unamuno",
+      anio: "1903",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Quince estampas del primer Unamuno: recuerdos de Bilbao y Guernica, partidos de pelota, romerías y conversaciones. El prólogo y las notas dejan ver cómo el autor volvió, años después, sobre lo que había escrito de joven.", "en": "Fifteen sketches by the young Unamuno, recalling Bilbao and Guernica, pelota matches, festivals and conversations. The preface and notes show how he revisited his early accounts years later."},
+      porque: {"es": "De la romería al frontón, el libro conserva voces y costumbres que Unamuno vio cambiar. También pone en diálogo el paisaje vasco de su infancia con la Castilla donde vivió.", "en": "From the village festival to the pelota court, the book preserves voices and customs Unamuno saw change. He also sets the Basque landscape of his childhood alongside the Castile where he lived."},
+      imagen: {"src": "img/portadas/unamuno-de-mi-pais.jpg", "credito": {"es": "Darío de Regoyos, Fiesta vasca (Baile en El Antiguo, San Sebastián), hacia 1890. Museu Nacional d’Art de Catalunya, 065614-000 (dominio público).", "en": "Darío de Regoyos, Basque Celebration (Dance at El Antiguo, San Sebastián), circa 1890. Museu Nacional d’Art de Catalunya, 065614-000 (public domain)."}, "url": "https://commons.wikimedia.org/wiki/File:Dar%C3%ADo_de_Regoyos_-_Basque_Celebration_%28dance_at_El_Antiguo%2C_San_Sebasti%C3%A1n%29_-_Google_Art_Project.jpg"},
+      citas: [
+        "En el paisaje vasco todo parece estar al alcance de la mano y hecho a la medida del hombre que lo habita y anima; es un paisaje doméstico, de hogar, en el que se ve más tierra que cielo; es un nido.",
+        "La vista se dilata por el horizonte lejano, y el paisaje infunde melancolía tranquila.",
+        "Lo prometido es deuda, y yo, escritos estos recuerdos, cumplo una promesa más de una vez ratificada."
+      ],
+      archivos: {"epub": "libros/unamuno-de-mi-pais.epub", "pdf": "libros/unamuno-de-mi-pais.pdf"},
+      fuente: {"texto": "Miguel de Unamuno, De mi país: descripciones, relatos y artículos de costumbres, Madrid, Librería de Fernando Fe, 1903, XIV + 155 páginas y fe de erratas.", "url": "https://play.google.com/books/reader?id=Yy84AAAAYAAJ"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/de-mi-pais"},
+      editorial: {"es": "Primera edición castellana íntegra de 1903, cotejada con el facsímil. Incluye prólogo, quince artículos, seis notas del autor y fe de erratas.", "en": "Complete first Spanish edition of 1903, checked against the facsimile, with the preface, fifteen articles, six author’s notes and errata."},
+      parecidos: ["unamuno-niebla", "cervantes-novelas-ejemplares", "cervantes-don-quijote"]
+    },
+    {
+      id: "machado-de-assis-casa-velha",
+      titulo: "Los papeles de Casa Velha",
+      autor: "Machado de Assis",
+      anio: "1885 a 1886",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "En el Río de Janeiro de 1839, un canónigo entra en Casa Velha para consultar los papeles de un ministro fallecido. En vez de la historia política que buscaba, se encuentra con el amor de Félix y Lalau, dos jóvenes cuya suerte depende de un secreto de familia.", "en": "In Rio de Janeiro in 1839, a canon visits Casa Velha to consult a late minister’s papers. Instead of the political story he was looking for, he discovers the love of Félix and Lalau, two young people whose future depends on a family secret."},
+      porque: {"es": "Machado convierte una visita a un archivo en una historia de amor que pone a prueba la autoridad familiar. El canónigo cree estar observando desde fuera, hasta que su propia intervención cambia lo que intenta entender.", "en": "Machado turns a visit to an archive into a love story that tests the force of family authority. The canon believes he is observing from the outside until his own intervention changes what he is trying to understand."},
+      imagen: {"src": "img/portadas/machado-de-assis-casa-velha.jpg", "credito": {"es": "Jean-Baptiste Debret, Plantas y elevaciones de dos casas grandes, 1839. Litografía, Coleção Brasiliana Iconográfica (dominio público). Detalle.", "en": "Jean-Baptiste Debret, Plans and Elevations of Two Large Houses, 1839. Lithograph, Coleção Brasiliana Iconográfica (public domain). Detail."}, "url": "https://commons.wikimedia.org/wiki/File:Plans_et_el%C3%A9vations_de_deux_grandes_maisons_-_L%27une_de_ville_et_l%27autre_de_campagne_(2),_da_Cole%C3%A7%C3%A3o_Brasiliana_Iconogr%C3%A1fica.jpg"},
+      citas: [
+        "Todo puede ser política, señora mía.",
+        "No escribí la historia que esperaba. La que de allí me traje es esta.",
+        "Si él y Lalau fueron felices, no lo sé; pero fueron honrados, y basta."
+      ],
+      archivos: {"epub": "libros/machado-de-assis-casa-velha.epub", "pdf": "libros/machado-de-assis-casa-velha.pdf"},
+      fuente: {"texto": "Machado de Assis, Casa Velha, A Estação, Río de Janeiro, 15 de enero de 1885 a 28 de febrero de 1886. Base textual portuguesa de la Biblioteca Digital de Literatura de la UFSC, con cotejos puntuales con el folletín.", "url": "https://bndigital.bn.gov.br/acervo-digital/estacao/709816"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/los-papeles-de-casa-velha"},
+      editorial: {"es": "Traducción íntegra del portugués por Proyecto Fénix. Los diez capítulos se ofrecen completos, con dos notas para identificar las citas de san Agustín y Chateaubriand.", "en": "A complete new Spanish translation from the Portuguese by Proyecto Fénix. All ten chapters are included, with two notes identifying quotations from Augustine and Chateaubriand."},
+      parecidos: ["austen-mansfield-park", "galdos-marianela", "flaubert-un-corazon-sencillo"]
+    },
+    {
+      id: "unamuno-recuerdos-de-ninez-y-de-mocedad",
+      titulo: "Recuerdos de niñez y de mocedad",
+      autor: "Miguel de Unamuno",
+      anio: "1908",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Unamuno vuelve al Bilbao de su infancia: las primeras letras, las peleas de barrio, los veraneos de Deusto y el bombardeo de 1874. Desde esas escenas se pregunta qué queda en el adulto de cuanto el niño vio, imaginó y creyó por primera vez.", "en": "Unamuno returns to the Bilbao of his childhood: learning to read, street fights, summers in Deusto and the bombardment of 1874. From these scenes he asks what remains in the adult of the things the child first saw, imagined and believed."},
+      porque: {"es": "Porque aquí el Unamuno adulto se deja sorprender por su propia niñez: un cochorro o un estribillo guardan tanta vida como una lección de filosofía.", "en": "Because the adult Unamuno lets his own childhood surprise him: a beetle or a rhyme holds as much life as a lesson in philosophy."},
+      imagen: {"src": "img/portadas/unamuno-recuerdos-de-ninez-y-de-mocedad.jpg", "credito": {"es": "Bilbao, Dos de mayo: entrada del ejército libertador, dibujo de Josep Lluís Pellicer, grabado de Bernardo Rico, La Ilustración Española y Americana, 15 de mayo de 1874. Dominio público.", "en": "Bilbao, 2 May: entry of the liberating army, drawing by Josep Lluís Pellicer, engraved by Bernardo Rico, La Ilustración Española y Americana, 15 May 1874. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:1874-05-15,_La_Ilustraci%C3%B3n_Espa%C3%B1ola_y_Americana,_Bilbao,_Dos_de_mayo,_Entrada_del_ej%C3%A9rcito_libertador_(cropped).jpg"},
+      citas: [
+        "Yo no me acuerdo de haber nacido.",
+        "El mundo se empequeñece, como el pueblo nativo, según se agranda el hombre;",
+        "¡Arriba, mi Bilbao, que el porvenir es tuyo!"
+      ],
+      archivos: {"epub": "libros/unamuno-recuerdos-de-ninez-y-de-mocedad.epub", "pdf": "libros/unamuno-recuerdos-de-ninez-y-de-mocedad.pdf"},
+      fuente: {"texto": "Recuerdos de niñez y de mocedad, Madrid, librerías de Victoriano Suárez y Fernando Fé, 1908", "url": "https://archive.org/details/recuerdosdeninez00unam"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/recuerdos-de-ninez-y-mocedad"},
+      editorial: {"es": "Original castellano íntegro de 1908, con la Moraleja y el Estrambote. Se conserva la numeración histórica de los capítulos y se añade un índice navegable.", "en": "Complete original Spanish text from 1908, including the Moraleja and Estrambote. It retains the historical chapter numbering and adds a linked table of contents."},
+      parecidos: ["unamuno-niebla", "galdos-luchana", "cervantes-don-quijote"]
+    },
+    {
+      id: "sofocles-antigona",
+      titulo: "Antígona",
+      autor: "Sófocles (trad. José Alemany y Bolufer)",
+      anio: "siglo V a. C.",
+      idioma: "es",
+      categoria: "teatro",
+      recomendado: false,
+      resumen: {"es": "Creonte prohíbe sepultar a Polinices. Antígona desobedece el decreto para honrar a su hermano. El conflicto enfrenta la autoridad de la ciudad con la piedad debida a los muertos.", "en": "Creon forbids the burial of Polynices. Antigone defies his decree to honor her brother. The conflict sets the city’s authority against the duties owed to the dead."},
+      porque: {"es": "Antígona y Creonte defienden deberes irreconciliables. La tragedia hace visible lo que cada uno sacrifica, y lo que cuesta no escuchar a quienes intentan advertirles.", "en": "Antigone and Creon defend irreconcilable duties. The tragedy shows what each sacrifices and what it costs to ignore those who warn them."},
+      imagen: {"src": "img/portadas/sofocles-antigona.jpg", "credito": {"es": "Jules-Eugène Lenepveu, Antígona da sepultura simbólica al cuerpo de su hermano Polinices, 1835 a 1898. The Metropolitan Museum of Art, 1991.267 (dominio público).", "en": "Jules-Eugène Lenepveu, Antigone Gives Token Burial to the Body of Her Brother Polynices, 1835 to 1898. The Metropolitan Museum of Art, 1991.267 (public domain)."}, "url": "https://www.metmuseum.org/art/collection/search/337685"},
+      citas: [
+        "No he nacido para compartir odio, sino amor.",
+        "Muchas cosas hay admirables, pero ninguna es más admirable que el hombre.",
+        "La prudencia es la primera condición para la felicidad"
+      ],
+      archivos: {"epub": "libros/sofocles-antigona.epub", "pdf": "libros/sofocles-antigona.pdf"},
+      fuente: {"texto": "Las siete tragedias de Sófocles, traducción castellana de José Alemany y Bolufer, Biblioteca Clásica CCXLVII, Madrid, Librería de los Sucesores de Hernando, 1921, pp. 201 a 241.", "url": "https://commons.wikimedia.org/wiki/File:Las_siete_tragedias_de_S%C3%B3focles_-_Biblioteca_Cl%C3%A1sica_-_CCXLVII_(1921).pdf"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/antigona-2"},
+      editorial: {"es": "Versión castellana íntegra de José Alemany y Bolufer, 1921, cotejada con el impreso. Conserva sus dos notas y la advertencia sobre el verso faltante.", "en": "Complete historical Spanish translation by José Alemany y Bolufer, 1921, checked against the printed edition, including both original notes and the warning about a missing verse."},
+      parecidos: ["apologia-de-socrates", "shakespeare-romeo-y-julieta", "shakespeare-hamlet"]
+    },
+    {
+      id: "unamuno-el-cristo-de-velazquez",
+      titulo: "El Cristo de Velázquez",
+      autor: "Miguel de Unamuno",
+      anio: "1920",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "Al contemplar el Cristo crucificado de Velázquez, Unamuno convierte la pintura en un extenso poema sobre el cuerpo, la muerte y una esperanza que lucha con la duda. Cuatro partes y una oración final.", "en": "Contemplating Velázquez’s crucified Christ, Unamuno turns the painting into a long poem on the body, death, and hope. Four parts and a closing prayer."},
+      porque: {"es": "El lienzo se vuelve palabra: un poema que vuelve una y otra vez a lo que ve y a lo que no alcanza a ver.", "en": "The painting becomes words: a poem that keeps returning to what it sees and what it cannot see."},
+      imagen: {"src": "img/portadas/unamuno-el-cristo-de-velazquez.jpg", "credito": {"es": "Diego Velázquez, Cristo crucificado, hacia 1632, Museo Nacional del Prado, P001167. Dominio público.", "en": "Diego Velázquez, The Crucified Christ, c. 1632, Museo Nacional del Prado, P001167. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Cristo_crucificado.jpg"},
+      citas: [
+        "No me verá dentro de poco el mundo",
+        "Tenemos sed de la blancura eterna",
+        "Tú que callas, ¡oh Cristo!, para oírnos,"
+      ],
+      archivos: {"epub": "libros/unamuno-el-cristo-de-velazquez.epub", "pdf": "libros/unamuno-el-cristo-de-velazquez.pdf"},
+      fuente: {"texto": "El Cristo de Velázquez. Poema. Calpe, colección Los Poetas, Madrid, Tipográfica Europa, 1920.", "url": "https://archive.org/details/elcristodevelazq00unam"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-cristo-de-velazquez"},
+      editorial: {"es": "Primera edición de Calpe, íntegra, con texto cotejado, epígrafes y referencias marginales de Unamuno.", "en": "Complete first Calpe edition, checked against the original, with Unamuno’s epigraphs and marginal references."},
+      parecidos: ["fray-luis-de-leon-de-los-nombres-de-cristo", "juan-de-la-cruz-cantico-espiritual", "unamuno-niebla"]
+    },
+    {
+      id: "loyola-relato-del-peregrino",
+      titulo: "Relato del peregrino",
+      autor: "San Ignacio de Loyola (relato recogido por Luís Gonçalves da Câmara)",
+      anio: "1553-1555",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Ignacio de Loyola cuenta a Luís Gonçalves da Câmara el camino que lo llevó de una herida en Pamplona a Roma, con los compañeros que fundarían la Compañía de Jesús. En el centro de ese camino están su aprendizaje en Manresa, la peregrinación a Jerusalén y los años de estudio y amistad en París.", "en": "Ignatius of Loyola recounts to Luís Gonçalves da Câmara the journey from a leg wound in Pamplona to the founding of the Society of Jesus. At its heart are his years of discovery in Manresa, the pilgrimage to Jerusalem, and study and friendship in Paris."},
+      porque: {"es": "A Ignacio no le basta con decir que cambió de vida: recuerda cómo aprendió a distinguir lo que lo dejaba vacío de lo que, aun después de pensarlo, le traía alegría.", "en": "Ignatius does not merely say that his life changed: he recalls learning to tell apart what left him empty from what brought him joy even after the thought passed."},
+      imagen: {"src": "img/portadas/loyola-relato-del-peregrino.jpg", "credito": {"es": "Hieronymus Wierix, retrato grabado de Ignacio de Loyola, 1563–antes de 1619. Rijksmuseum (dominio público).", "en": "Hieronymus Wierix, engraved portrait of Ignatius of Loyola, 1563–before 1619. Rijksmuseum (public domain)."}, "url": "https://www.rijksmuseum.nl/en/collection/object/Portret-van-Ignatius-van-Loyola--052854723d9915ba01d18d871271f41c"},
+      citas: [
+        "Hasta los 26 años de su edad fue hombre dado a las vanidades del mundo",
+        "El modo que el Padre tiene de narrar es el que suele en todas las cosas",
+        "Él no quiso."
+      ],
+      archivos: {"epub": "libros/loyola-relato-del-peregrino.epub", "pdf": "libros/loyola-relato-del-peregrino.pdf"},
+      fuente: {"texto": "Acta P. Ignatii, Scripta de S. Ignatio de Loyola, tomo I, Monumenta Ignatiana, serie IV, Madrid, 1904, páginas 31 a 98; castellano original con el tramo final traducido directamente del italiano.", "url": "https://archive.org/details/monumentaignati00ignagoog"},
+      delibris: null,
+      editorial: {"es": "Primera parte en el castellano histórico de Câmara. Versión Fénix del tramo original italiano (§§ 79b a 101) y de los dos tramos latinos de los prólogos. Texto completo, cotejado con Monumenta Ignatiana de 1904.", "en": "The first part preserves Câmara’s historical Spanish. Fénix translated the original Italian portion (§§ 79b a 101) and the Latin portions of the prologues. Complete text checked against the 1904 Monumenta Ignatiana."},
+      parecidos: ["confesiones", "teresa-de-jesus-libro-de-la-vida", "historia-de-un-alma"]
+    },
+    {
+      id: "ignacio-de-loyola-ejercicios-espirituales",
+      titulo: "Ejercicios espirituales",
+      autor: "San Ignacio de Loyola",
+      anio: "s. XVI",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Un itinerario de oración en cuatro semanas para examinar la propia vida, contemplar el Evangelio y aprender a discernir. Incluye los 370 números del texto castellano y las reglas para orientar los ejercicios.", "en": "A four-week itinerary of prayer for examining one's life, contemplating the Gospel, and learning discernment. Includes all 370 sections of the Spanish text and the rules for giving the exercises."},
+      porque: {"es": "Para leer a Ignacio en sus propias palabras y entender por qué propone discernir antes de elegir. El índice permite llegar a cada semana, al examen particular y a las reglas de discernimiento.", "en": "Read Ignatius in his own words and see why he places discernment before choice. The contents lead to each week, the particular examen, and the rules for discernment."},
+      imagen: {"src": "img/portadas/ignacio-de-loyola-ejercicios-espirituales.jpg", "credito": {"es": "San Ignacio de Loyola, grabado de Hieronymus Wierix. National Gallery of Art, Washington, 1950.14.815 (dominio público).", "en": "St. Ignatius of Loyola, engraving by Hieronymus Wierix. National Gallery of Art, Washington, 1950.14.815 (public domain)."}, "url": "https://www.nga.gov/artworks/38453-st-ignatius-de-loyola"},
+      citas: [
+        "Porque no el mucho saber harta y satisface al [á]nima, mas el sentir y gustar de las cosas internamente.",
+        "El hombre es criado para alabar, hazer reuerencia y seruir a Dios nuestro Señor, y mediante esto salbar su ánima",
+        "El amor se deue poner más en las obras que en las palabras."
+      ],
+      archivos: {"epub": "libros/ignacio-de-loyola-ejercicios-espirituales.epub", "pdf": "libros/ignacio-de-loyola-ejercicios-espirituales.pdf"},
+      fuente: {"texto": "Ejercicios espirituales de san Ignacio de Loyola. Texto castellano del Autógrafo, Monumenta Ignatiana, serie segunda, tomo I. Madrid, sucesores de Rivadeneyra, 1919, páginas pares 222–562.", "url": "https://archive.org/details/monumentaignatia01igna"},
+      delibris: null,
+      editorial: {"es": "Edición íntegra del texto castellano histórico: 370 números, cuatro semanas, modos de orar, misterios de la vida de Cristo y reglas. Conserva las grafías de la edición de 1919 e incluye el esquema del examen particular.", "en": "Complete historical Spanish text: 370 sections, four weeks, modes of prayer, mysteries of the life of Christ, and rules. Retains historical spellings and includes the particular examen diagram."},
+      parecidos: ["imitacion-de-cristo", "teresa-camino-de-perfeccion", "historia-de-un-alma"]
+    },
+    {
+      id: "unamuno-apuntes-para-un-tratado-de-cocotologia",
+      titulo: "Apuntes para un tratado de cocotología",
+      autor: "Miguel de Unamuno",
+      anio: "1902",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Don Fulgencio se propone fundar una ciencia que lo explique todo a partir de la pajarita de papel. Examina su nacimiento, su anatomía y su finalidad con tanta erudición que el juguete termina poniendo en ridículo la solemnidad del método.", "en": "Don Fulgencio sets out to found a science that explains everything through a paper bird. He studies its birth, anatomy and purpose with such erudition that the toy ends up making fun of the solemnity of method."},
+      porque: {"es": "Para ver a Unamuno llevar al absurdo la pretensión de explicarlo todo, sin dejar de tomarse en serio el humilde arte de plegar papel.", "en": "To see Unamuno push the ambition to explain everything to absurdity without losing his affection for the humble art of folding paper."},
+      imagen: {"src": "img/portadas/unamuno-apuntes-para-un-tratado-de-cocotologia.jpg", "credito": {"es": "Diagrama de la pajarita desplegada, en Amor y pedagogía, primera edición, Barcelona 1902, p. 253. Dominio público.", "en": "Diagram of the unfolded paper bird, in Amor y pedagogía, first edition, Barcelona 1902, p. 253. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Amor_y_Pedagog%C3%ADa.djvu"},
+      citas: [
+        "Aquí trataré de la división de la cocotología",
+        "Porque es preciso hacer entrar la poesía entre las ciencias.",
+        "Aquí termina bruscamente el manuscrito de los"
+      ],
+      archivos: {"epub": "libros/unamuno-apuntes-para-un-tratado-de-cocotologia.epub", "pdf": "libros/unamuno-apuntes-para-un-tratado-de-cocotologia.pdf"},
+      fuente: {"texto": "Miguel de Unamuno, Amor y pedagogía, Barcelona, Imprenta de Henrich y Cía., 1902, pp. 235–267", "url": "https://archive.org/details/amorypedagogia00unam"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/tratado-de-cocotologia"},
+      editorial: {"es": "Texto castellano íntegro del apéndice de 1902, con sus nueve figuras y el comentario final del narrador. Se distingue de la novela Amor y pedagogía, que no se incluye.", "en": "The complete Spanish text of the 1902 appendix, with all nine diagrams and the narrator’s closing comment. The novel Amor y pedagogía is not included."},
+      parecidos: ["unamuno-niebla", "cervantes-don-quijote", "swift-los-viajes-de-gulliver"]
+    },
+    {
+      id: "loyola-diario-espiritual",
+      titulo: "Diario espiritual",
+      autor: "San Ignacio de Loyola",
+      anio: "1544 a 1545",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Entre 1544 y 1545, Ignacio de Loyola dejó por escrito sus oraciones, sus lágrimas y sus dudas mientras discernía la pobreza de la Compañía de Jesús. Aquí se leen los dos cuadernos autógrafos que se conservan.", "en": "Between 1544 and 1545, Ignatius of Loyola recorded prayers, tears, and doubts while discerning the practice of poverty for the Society of Jesus. This edition includes both surviving autograph notebooks."},
+      porque: {"es": "Permite ver el discernimiento ignaciano en una decisión concreta, con el paso de los días y también con sus vacilaciones.", "en": "The diary shows Ignatian discernment at work in a particular decision, day by day and with its hesitations intact."},
+      imagen: {"src": "img/portadas/loyola-diario-espiritual.jpg", "credito": {"es": "Johann Sadeler I (mencionado en el grabado), Ignacio de Loyola orando ante el crucifijo, 1560 a 1600. Rijksmuseum, RP-P-OB-5498 (dominio público).", "en": "Johann Sadeler I (named on the print), Ignatius of Loyola praying before a crucifix, 1560 to 1600. Rijksmuseum, RP-P-OB-5498 (public domain)."}, "url": "https://id.rijksmuseum.nl/200248167"},
+      citas: [
+        "y más a no nada entonces y todo el día.",
+        "Estos 4 días tomé para no mirar cosa alguna de Constituciones.",
+        "Trinitas."
+      ],
+      archivos: {"epub": "libros/loyola-diario-espiritual.epub", "pdf": "libros/loyola-diario-espiritual.pdf"},
+      fuente: {"texto": "Dos cuadernos autógrafos de Ignacio de Loyola (1544–1545), Archivum Romanum Societatis Iesu, ff. 2r a 14v y 16r a 27v, cotejados con Monumenta Constitutionum praevia, Roma, 1934, pp. 86 a 158.", "url": "https://archive.org/details/diarioespiritual"},
+      delibris: null,
+      editorial: {"es": "Edición íntegra del Diario conservado, en castellano original. Cotejo con el autógrafo restaurado de Roma y la edición de 1934; no es una traducción.", "en": "Complete surviving diary in its original Spanish, checked against the restored Rome autograph and the 1934 edition. This is not a translation."},
+      parecidos: ["imitacion-de-cristo", "confesiones", "introduccion-a-la-vida-devota"]
+    },
+    {
+      id: "aristoteles-acerca-del-alma",
+      titulo: "Acerca del alma",
+      autor: "Aristóteles",
+      anio: "siglo IV a. C.",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "¿Qué hace que un cuerpo esté vivo? Aristóteles examina la nutrición, los sentidos, la imaginación, el pensamiento y el movimiento para precisar qué es el alma.", "en": "What makes a body alive? Aristotle examines nutrition, sensation, imagination, thought, and motion to determine what the soul is."},
+      porque: {"es": "Un clásico para seguir el razonamiento de Aristóteles desde las funciones más sencillas de los seres vivos hasta el acto de pensar.", "en": "A classic that follows Aristotle’s reasoning from the simplest functions of living beings to the act of thinking."},
+      imagen: {"src": "img/portadas/aristoteles-acerca-del-alma.jpg", "credito": {"es": "William Blake, El alma suspendida sobre el cuerpo, hacia 1796. National Gallery of Art, Washington. Dominio público.", "en": "William Blake, The Soul Hovering Over the Body, ca. 1796. National Gallery of Art, Washington. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:William_Blake%2C_The_Soul_Hovering_Over_the_Body_%28from_Marriage_of_Heaven_and_Hell%2C%22_plate_14%29%2C_c._1796%2C_NGA_11491.jpg"},
+      citas: [
+        "El ser animado parece diferir del ser inanimado en dos cosas principalmente, el movimiento y la sensibilidad.",
+        "La luz es el acto de lo diáfano en tanto que diáfano.",
+        "El animal, como ya se ha dicho, posee los otros sentidos, no simplemente para existir, sino para vivir bien."
+      ],
+      archivos: {"epub": "libros/aristoteles-acerca-del-alma.epub", "pdf": "libros/aristoteles-acerca-del-alma.pdf"},
+      fuente: {"texto": "Obras de Aristóteles, Psicología, tomo primero: Tratado del alma. Versión castellana de Patricio de Azcárate. Madrid, Medina y Navarro, [1874], pp. 97–276.", "url": "https://commons.wikimedia.org/wiki/File:Obras_de_Arist%C3%B3teles_-_Tomo_IV.djvu"},
+      delibris: null,
+      editorial: {"es": "Traducción histórica de Patricio de Azcárate: los tres libros, los treinta capítulos y las notas de Barthélemy Saint-Hilaire separadas del texto.", "en": "Historical translation by Patricio de Azcárate: all three books and thirty chapters, with Barthélemy Saint-Hilaire’s notes separate from the text."},
+      parecidos: ["etica-a-nicomaco", "apologia-de-socrates", "jenofonte-apologia-de-socrates"]
+    },
+    {
+      id: "moro-la-tristeza-de-cristo",
+      titulo: "La tristeza de Cristo",
+      autor: "Santo Tomás Moro",
+      anio: "1535",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "En la Torre de Londres, Tomás Moro vuelve al monte de los Olivos. Medita sobre la tristeza, el miedo y la oración de Jesús, sigue el relato de los cuatro evangelios y se detiene en el momento del prendimiento.", "en": "From the Tower of London, Thomas More returns to the Mount of Olives. He meditates on the sorrow, fear and prayer of Jesus, follows the four Gospel accounts and breaks off at the arrest."},
+      porque: {"es": "Para leer cómo Moro, ante su propia prisión, encuentra en la angustia de Getsemaní una compañía para quien teme y aun así persevera.", "en": "To see how More, himself imprisoned, finds in the anguish of Gethsemane a companion for those who are afraid and nevertheless persevere."},
+      imagen: {"src": "img/portadas/moro-la-tristeza-de-cristo.jpg", "credito": {"es": "Albrecht Dürer, Cristo en el monte de los Olivos (1508). The Metropolitan Museum of Art, 19.73.4. Dominio público.", "en": "Albrecht Dürer, Christ on the Mount of Olives (1508). The Metropolitan Museum of Art, 19.73.4. Public domain."}, "url": "https://www.metmuseum.org/art/collection/search/391354"},
+      citas: [
+        "Triste está mi alma hasta la muerte.",
+        "Nuestro Salvador Cristo tenía por costumbre pasar noches enteras en oración sin dormir.",
+        "Solo entonces, por primera vez, echaron mano a Jesús."
+      ],
+      archivos: {"epub": "libros/moro-la-tristeza-de-cristo.epub", "pdf": "libros/moro-la-tristeza-de-cristo.pdf"},
+      fuente: {"texto": "Expositio Passionis Domini, en Thomae Mori Omnia Latina Opera (Lovaina, 1565, ff. 118r a 133v)", "url": "https://thomasmorestudies.org/wp-content/uploads/2020/12/TM_s-1565-Omnia-Opera-Expositio-Passionis-Domini.-118-133v.pdf"},
+      delibris: null,
+      editorial: {"es": "Edición Fénix con traducción directa del latín. Contiene todo el texto de esta obra en el impreso de Lovaina de 1565, incluidas sus rúbricas y la nota que señala dónde se interrumpió. No es el tratado inglés de Moro sobre la Pasión.", "en": "Fénix edition translated directly from Latin. It contains the entire text of this work in the 1565 Louvain printing, including its headings and the printer’s note marking the interruption. It is distinct from More’s English treatise on the Passion."},
+      parecidos: ["moro-dialogo-sobre-la-conciencia", "imitacion-de-cristo", "escriva-santo-rosario"]
+    },
+    {
+      id: "aristoteles-metafisica",
+      titulo: "Metafísica",
+      autor: "Aristóteles",
+      anio: "s. IV a. C.",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Aristóteles se pregunta qué tienen en común todas las cosas que existen y qué significa que algo sea. Los catorce libros examinan las causas, la sustancia, el cambio y el primer motor.", "en": "Aristotle asks what existent things have in common and what it means for something to be. The fourteen books examine causes, substance, change, and the first mover."},
+      porque: {"es": "Aquí se encuentran algunas de las preguntas que dieron forma a la filosofía: qué es una causa, qué permanece cuando algo cambia y si la realidad tiene un primer principio.", "en": "Here are some of the questions that shaped philosophy: what a cause is, what persists through change, and whether reality has a first principle."},
+      imagen: {"src": "img/portadas/aristoteles-metafisica.jpg", "credito": {"es": "Aristóteles, grabado según Enea Vico publicado por Antonio Lafreri, 1553. The Metropolitan Museum of Art (dominio público).", "en": "Aristotle, engraving after Enea Vico published by Antonio Lafreri, 1553. The Metropolitan Museum of Art (public domain)."}, "url": "https://commons.wikimedia.org/wiki/File:Speculum_Romanae_Magnificentiae-_Aristotle_MET_DP870290.jpg"},
+      citas: [
+        "Todos los hombres tienen naturalmente el deseo de saber.",
+        "Hay una ciencia que estudia el ser en tanto que ser y los accidentes propios del ser.",
+        "Hay, hemos dicho, tres esencias"
+      ],
+      archivos: {"epub": "libros/aristoteles-metafisica.epub", "pdf": "libros/aristoteles-metafisica.pdf"},
+      fuente: {"texto": "Metafísica. Traducción de Patricio de Azcárate. Obras filosóficas de Aristóteles, tomo X. Madrid, Medina y Navarro, [1875].", "url": "https://simurg.csic.es/view/990012120330204201_V05/obras-de-aristoteles-metafisica"},
+      delibris: null,
+      editorial: {"es": "Traducción histórica íntegra de Patricio de Azcárate, con introducción del traductor, catorce libros, 590 notas y fe de erratas.", "en": "Complete historical translation by Patricio de Azcárate, with an introduction, fourteen books, 590 notes, and the original errata."},
+      parecidos: ["etica-a-nicomaco", "apologia-de-socrates", "confesiones"]
+    },
+    {
+      id: "dante-la-flor",
+      titulo: "La flor",
+      autor: "Atribuido a Dante Alighieri",
+      anio: "siglo XIII",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "En 232 sonetos, un Amante trata de alcanzar la flor del jardín. Lo aconsejan Razón, Amigo y la Vieja; se le oponen los guardianes de la fortaleza. Es una recreación italiana medieval del Roman de la Rose, de atribución discutida.", "en": "In 232 sonnets, a Lover tries to reach the flower of the garden. Reason, Friend and the Old Woman offer counsel, and the keepers of the fortress stand in his way. A medieval Italian adaptation of the Roman de la Rose, of disputed authorship."},
+      porque: {"es": "Permite leer al poeta llamado Durante sin dar por resuelta su identidad, y seguir cómo rehízo en sonetos una extensa alegoría francesa.", "en": "Read the poet called Durante without taking his identity for granted, and see how he recast a long French allegory as sonnets."},
+      imagen: {"src": "img/portadas/dante-la-flor.jpg", "credito": {"es": "Anónimo, Ociosa guía al Amante a la puerta del jardín, Roman de la Rose, siglo XIV, Biblioteca Nacional de Gales, MS 5016D, f. 7r (CC0).", "en": "Anonymous, Idleness leads the Lover to the garden gate, Roman de la Rose, 14th century, National Library of Wales, MS 5016D, f. 7r (CC0)."}, "url": "https://commons.wikimedia.org/wiki/File:Roman_de_la_Rose_f._7r_(Oiseuse_leads_Lover_to_garden_gate).jpg"},
+      citas: [
+        "El dios de Amor me disparó con su arco",
+        "que Cortesía había plantado",
+        "Muchos saludos, señora, os traigo"
+      ],
+      archivos: {"epub": "libros/dante-la-flor.epub", "pdf": "libros/dante-la-flor.pdf"},
+      fuente: {"texto": "Il Fiore, ed. Ernesto Giacomo Parodi, Florencia, R. Bemporad y Figlio, 1922, pp. 3–119.", "url": "https://archive.org/details/ilfioreeildettodamoreparodi"},
+      delibris: null,
+      editorial: {"es": "Traducción de Proyecto Fénix de los 232 sonetos tal como se conservan; las lagunas se señalan. Autoría discutida.", "en": "Proyecto Fénix translation of the 232 sonnets as preserved, with gaps marked. Disputed authorship."},
+      parecidos: ["dante-la-divina-comedia", "confesiones", "ortodoxia"]
+    },
+    {
+      id: "dante-dicho-de-amor",
+      titulo: "Dicho de amor",
+      autor: "Atribuido a Dante Alighieri",
+      anio: "fines del siglo XIII",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "En este poema medieval de autoría discutida, Amor y Razón disputan por la obediencia de un amante, mientras Riqueza le aconseja cómo servir a su dama. Se conservan 480 versos, traducidos aquí íntegramente.", "en": "In this medieval poem of disputed authorship, Love and Reason vie for the lover’s obedience while Wealth advises him on how to serve his lady. All 480 surviving lines are translated here."},
+      porque: {"es": "Una breve entrada al mundo del Roman de la Rose y a las tensiones entre deseo, razón y posición social en la poesía medieval italiana.", "en": "A short introduction to the world of the Roman de la Rose and to the tension between desire, reason, and social rank in medieval Italian poetry."},
+      imagen: {"src": "img/portadas/dante-dicho-de-amor.jpg", "credito": {"es": "Miniatura del Roman de la Rose, f. 21r: Razón baja de su torre para dirigirse al Amante. Biblioteca Nacional de Gales, reproducción CC0.", "en": "Roman de la Rose, f. 21r: Reason comes down from her tower to address the Lover. National Library of Wales, CC0 reproduction."}, "url": "https://commons.wikimedia.org/wiki/File:Roman_de_la_Rose_f._21r_(Reason,_comes_off_of_her_tower_to_address_the_Lover).jpg"},
+      citas: [
+        "Amor así lo quiere y quiere que hable,",
+        "lo he tenido por mi señor",
+        "de todos los dolores la suma."
+      ],
+      archivos: {"epub": "libros/dante-dicho-de-amor.epub", "pdf": "libros/dante-dicho-de-amor.pdf"},
+      fuente: {"texto": "Detto d’amore, ed. Ernesto Giacomo Parodi, Il Fiore e il Detto d’amore, Florencia, R. Bemporad, 1922, pp. 123–136", "url": "https://archive.org/details/ilfioreeildettodamoreparodi"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra de los 480 versos conservados, desde el italiano medieval de la edición de Parodi de 1922. Se señalan la laguna y el final truncado del testimonio.", "en": "Complete translation of the surviving 480 verses from Parodi’s 1922 edition of the medieval Italian text. The manuscript gap and truncated ending are marked."},
+      parecidos: ["dante-la-divina-comedia", "edward-caballero-verde", "lope-de-vega-el-perro-del-hortelano"]
+    },
+    {
+      id: "moro-oracion-recogida-de-los-salmos",
+      titulo: "Oración recogida de los salmos",
+      autor: "Santo Tomás Moro",
+      anio: "1534",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Desde la Torre de Londres, Tomás Moro reúne pasajes de los salmos para pedir auxilio contra la tentación. La oración pasa del temor y la súplica a la confianza, y termina pidiendo la bendición de Dios para todos los pueblos.", "en": "From the Tower of London, Thomas More gathers passages from the Psalms into a prayer for help against temptation. It moves from fear and petition to trust and ends by asking God to bless all peoples."},
+      porque: {"es": "Para rezar con los salmos escogidos por Moro en prisión, en el orden en que él los enlazó y sin convertirlos en una antología.", "en": "To pray with the verses More chose in prison, in the order in which he linked them, rather than as a Psalm anthology."},
+      imagen: {"src": "img/portadas/moro-oracion-recogida-de-los-salmos.jpg", "credito": {"es": "Hoja de un gradual con David orante e inicial A del salmo 24 (Alemania, segundo cuarto del siglo XV), The Metropolitan Museum of Art, 28.225.22. Dominio público.", "en": "Gradual leaf with David at prayer in the initial A of Psalm 24 (Germany, second quarter of the 15th century), The Metropolitan Museum of Art, 28.225.22. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Manuscript_Leaf_with_Initial_A,_from_a_Gradual_MET_temp2822522v.jpg"},
+      citas: [
+        "En paz me acostaré y descansaré.",
+        "En tus manos, Señor, encomiendo mi espíritu: Tú me has redimido, Señor, Dios de verdad.",
+        "¿Por qué estás triste, alma mía, y por qué me turbas?",
+        "Crea en mí, Dios, un corazón puro y renueva en mis entrañas un espíritu recto.",
+        "A la sombra de tus alas exultaré; mi alma ha seguido asida a Ti, tu diestra me ha sostenido."
+      ],
+      archivos: {"epub": "libros/moro-oracion-recogida-de-los-salmos.epub", "pdf": "libros/moro-oracion-recogida-de-los-salmos.pdf"},
+      fuente: {"texto": "Precatio ex Psalmis collecta, en Thomae Mori Omnia Latina Opera, Lovaina, 1565, ff. 134r a 136r", "url": "https://thomasmorestudies.org/wp-content/uploads/2020/12/TM_s-1565-Omnia-Opera-Precatio-Ex-Psalmis-Collecta.-134-136.pdf"},
+      delibris: null,
+      editorial: {"es": "Edición Fénix íntegra. Traducción directa del latín del impreso de Lovaina (1565). Conserva la secuencia de la oración y las remisiones marginales de ese testimonio.", "en": "Complete Fénix edition, translated directly from the 1565 Louvain printing. It preserves the sequence of the prayer and the marginal Psalm references."},
+      parecidos: ["moro-dialogo-sobre-la-conciencia", "imitacion-de-cristo", "escriva-santo-rosario"]
+    },
+    {
+      id: "aristoteles-categorias",
+      titulo: "Categorías",
+      autor: "Aristóteles",
+      anio: "siglo IV a. C.",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "¿Qué se dice de una cosa y qué está en ella? Aristóteles distingue diez categorías y examina la sustancia, la cuantidad, la relación y la cualidad, así como los contrarios, la prioridad y el movimiento.", "en": "What is said of a thing, and what is in it? Aristotle distinguishes ten categories and examines substance, quantity, relation and quality, as well as opposites, priority and motion."},
+      porque: {"es": "Un texto breve y exigente para aprender a distinguir entre lo que una cosa es y lo que puede decirse de ella.", "en": "A short, demanding work about the difference between what a thing is and what can be said of it."},
+      imagen: {"src": "img/portadas/aristoteles-categorias.jpg", "credito": {"es": "Busto romano de Aristóteles según un original atribuido a Lisipo, Museo Nacional Romano, Palazzo Altemps, inv. 8575. Fotografía de Jastrow (2006), dominio público.", "en": "Roman bust of Aristotle after an original attributed to Lysippos, Museo Nazionale Romano, Palazzo Altemps, inv. 8575. Photograph by Jastrow (2006), public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg"},
+      citas: [
+        "Llámanse homónimos los seres que solo tienen de común un nombre igual",
+        "La cuantidad es discreta o continua.",
+        "La propiedad más especial de la sustancia parece ser que, sin dejar de ser una sola y misma cosa, puede recibir los contrarios."
+      ],
+      archivos: {"epub": "libros/aristoteles-categorias.epub", "pdf": "libros/aristoteles-categorias.pdf"},
+      fuente: {"texto": "Obras de Aristóteles, Lógica, tomo I: Categorías. Traducción castellana de Patricio de Azcárate. Madrid, Medina y Navarro, [1875], pp. 111–166.", "url": "https://simurg.csic.es/view/2117190"},
+      delibris: null,
+      editorial: {"es": "Traducción histórica de Patricio de Azcárate, con los quince capítulos y su aparato editorial separado.", "en": "Historical translation by Patricio de Azcárate, with all fifteen chapters and separate editorial apparatus."},
+      parecidos: ["etica-a-nicomaco", "jenofonte-apologia-de-socrates", "apologia-de-socrates"]
+    },
+    {
+      id: "aristoteles-sobre-la-interpretacion",
+      titulo: "Sobre la interpretación",
+      autor: "Aristóteles",
+      anio: "s. IV a. C.",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Aristóteles estudia cómo las palabras llegan a afirmar o negar algo, qué hace contrarias a dos proposiciones y si podemos decir hoy que mañana habrá una batalla naval.", "en": "Aristotle considers how words come to affirm or deny something, what makes two propositions contrary, and whether we can say today that there will be a sea battle tomorrow."},
+      porque: {"es": "Un tratado breve para distinguir entre lo falso, lo contradictorio, lo posible y lo necesario.", "en": "A short treatise on the difference between what is false, contradictory, possible, and necessary."},
+      imagen: {"src": "img/portadas/aristoteles-sobre-la-interpretacion.jpg", "credito": {"es": "Retrato xilográfico de Aristóteles, Crónica de Núremberg, 1493 (dominio público).", "en": "Woodcut portrait of Aristotle, Nuremberg Chronicle, 1493 (public domain)."}, "url": "https://commons.wikimedia.org/wiki/File:Aristotle_in_Nuremberg_Chronicle.jpg"},
+      citas: [
+        "Las cosas son unas universales y otras individuales.",
+        "Llamamos contradicción a la afirmación y a la negación que son opuestas.",
+        "El cambio de nombres y de verbos no muda el sentido de la proposición."
+      ],
+      archivos: {"epub": "libros/aristoteles-sobre-la-interpretacion.epub", "pdf": "libros/aristoteles-sobre-la-interpretacion.pdf"},
+      fuente: {"texto": "Obras de Aristóteles, traducción de Patricio de Azcárate, Lógica I. Madrid, Medina y Navarro, [1872], pp. 177–217. Espacio Cajal (CSIC).", "url": "https://simurg.csic.es/view/990012120330204201_V01/obras-de-aristoteles-logica-vol-01"},
+      delibris: null,
+      editorial: {"es": "Versión histórica íntegra de Patricio de Azcárate, con sus catorce capítulos, rúbricas y notas.", "en": "Complete historical Spanish translation by Patricio de Azcárate, with all fourteen chapters, headings and notes."},
+      parecidos: ["etica-a-nicomaco", "confesiones", "apologia-de-socrates"]
+    },
+    {
+      id: "moro-utopia",
+      titulo: "Utopía",
+      autor: "Santo Tomás Moro",
+      anio: "1516",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Rafael Hitlodeo vuelve de sus viajes con el relato de una isla donde nadie posee bienes en particular. Antes de describirla debate con Tomás Moro qué se puede hacer por la justicia desde una corte. La obra no dicta una solución: contrapone la isla imaginaria con la Europa de su tiempo.", "en": "Raphael Hythloday returns from his travels with the account of an island without private property. Before describing it, he debates Thomas More on what it is possible to do for justice in a court. An imagined island and contemporary Europe are held in contrast."},
+      porque: {"es": "Los dos libros juntos permiten seguir la discusión: qué se puede cambiar en una sociedad real y qué muestra una sociedad imaginada.", "en": "Read together, the two books explore what can be changed in a real society and what an imagined one might reveal."},
+      imagen: {"src": "img/portadas/moro-utopia.jpg", "credito": {"es": "Hans Holbein el Joven, Retrato de Tomás Moro, 1527, The Frick Collection (dominio público).", "en": "Hans Holbein the Younger, Portrait of Sir Thomas More, 1527, The Frick Collection (public domain)."}, "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Thomas_More_by_Hans_Holbein_d._J._in_the_Frick_Collection.jpg"},
+      citas: [
+        "no por eso hay que abandonar la república ni dejar la nave en la tempestad",
+        "nadie querría siquiera compartir un mulero con otro",
+        "el médico más ignorante es el que no sabe curar un mal sino con otro mal"
+      ],
+      archivos: {"epub": "libros/moro-utopia.epub", "pdf": "libros/moro-utopia.pdf"},
+      fuente: {"texto": "Thomas More, De optimo reipublicae statu deque nova insula Utopia, Basilea, Johann Froben, marzo de 1518. Universitätsbibliothek Basel, e-rara.", "url": "https://www.e-rara.ch/bau_1/content/structure/9931519"},
+      delibris: {"valor":6,"genero":"Pensamiento","url":"https://www.delibris.org/es/utopia-0"},
+      editorial: {"es": "Traducción de Proyecto Fénix del latín: la carta de Moro a Pedro Egidio y los dos libros completos.", "en": "Proyecto Fénix translation from Latin, with More’s letter to Peter Giles and both complete books."},
+      parecidos: ["moro-dialogo-sobre-la-conciencia", "apologia-de-socrates", "etica-a-nicomaco"]
+    },
+    {
+      id: "dante-rimas",
+      titulo: "Rimas",
+      autor: "Dante Alighieri",
+      anio: "1300",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "Sonetos, canciones y otros poemas de Dante, reunidos con los versos de sus interlocutores. Siguen los siete libros de Michele Barbi y conservan por separado las atribuciones dudosas del apéndice.", "en": "Dante’s sonnets, canzoni and other poems alongside the verse of his interlocutors. This edition follows Michele Barbi’s seven books and separates the disputed attributions of the appendix."},
+      porque: {"es": "Se oye a Dante discutir con otros poetas y ensayar registros que van del encuentro amoroso a la invectiva y el destierro.", "en": "Dante argues with other poets and tries out registers from love to invective and exile."},
+      imagen: {"src": "img/portadas/dante-rimas.jpg", "credito": {"es": "Andrea del Castagno, Dante, hacia 1448–1449, Galerías Uffizi (dominio público).", "en": "Andrea del Castagno, Dante, c. 1448–1449, Uffizi Galleries (public domain)."}, "url": "https://commons.wikimedia.org/wiki/File:Andrea_del_Castagno_-_Famous_Persons_-_Dante_Allighieri_-_WGA00345.jpg"},
+      citas: [
+        "He llegado al punto de la rueda",
+        "Así de áspero quiero ser al hablar",
+        "Voy a ti infinitas veces al día"
+      ],
+      archivos: {"epub": "libros/dante-rimas.epub", "pdf": "libros/dante-rimas.pdf"},
+      fuente: {"texto": "Dante Alighieri, Rime, ed. Michele Barbi, en Le opere di Dante, Sociedad Dantesca Italiana, Florencia, Bemporad, 1921, pp. 57–139.", "url": "https://archive.org/details/leoperedidantebarbi"},
+      delibris: {"valor":6,"genero":"Literatura","url":"https://www.delibris.org/es/rimas-2"},
+      editorial: {"es": "Traducción de Proyecto Fénix siguiendo el corpus completo de Barbi: 118 números y 30 de apéndice.", "en": "Proyecto Fénix translation of the full Barbi corpus: 118 entries and 30 appendix items."},
+      parecidos: ["dante-la-divina-comedia", "confesiones", "ortodoxia"]
+    },
+    {
+      id: "moro-por-la-fe-no-se-debe-rehuir-la-muerte",
+      titulo: "Por la fe no se debe rehuir la muerte",
+      autor: "Santo Tomás Moro",
+      anio: "1534",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "En la Torre de Londres, Tomás Moro medita sobre el miedo a una muerte impuesta y sobre la fidelidad a Dios bajo amenaza. Recurre a san Esteban, a las Escrituras y a una comparación atrevida con el valor de los ladrones.", "en": "In the Tower of London, Thomas More reflects on the fear of death and remaining faithful to God under threat. His examples include Saint Stephen, the Scriptures, and a bold comparison with the courage of thieves."},
+      porque: {"es": "Un texto carcelario breve, útil para leer junto al Diálogo sobre la conciencia: aquí Moro se pregunta qué se gana y qué se pierde al ceder por miedo.", "en": "A short prison work to read alongside the Dialogue on Conscience: here More asks what is gained and what is lost by giving in to fear."},
+      imagen: {"src": "img/portadas/moro-por-la-fe-no-se-debe-rehuir-la-muerte.jpg", "credito": {"es": "Lodovico Cardi, llamado Cigoli, La lapidación de san Esteban (1597), detalle. Reproducción de dominio público.", "en": "Lodovico Cardi, known as Cigoli, The Stoning of Saint Stephen (1597), detail. Public-domain reproduction."}, "url": "https://commons.wikimedia.org/wiki/File:Cigoli_-_The_Stoning_of_St_Stephen_-_WGA04883.jpg"},
+      citas: [
+        "La vida salvada a costa de ofender a Dios será odiosa para el que así se haya salvado.",
+        "Los que padecen según la voluntad de Dios encomiendan sus almas a su Creador fiel",
+        "Por más que amenace, no somos animales para dejarnos derribar por aquel rugido vano."
+      ],
+      archivos: {"epub": "libros/moro-por-la-fe-no-se-debe-rehuir-la-muerte.epub", "pdf": "libros/moro-por-la-fe-no-se-debe-rehuir-la-muerte.pdf"},
+      fuente: {"texto": "Quod pro fide mors fugienda non est, en Thomae Mori Omnia Latina Opera, Lovaina, Petrus Zangrius, 1565, ff. 133v a 134r", "url": "https://thomasmorestudies.org/wp-content/uploads/2020/12/TM_s-1565-Omnia-Opera-Quod-Pro-Fide-Mors-Fugienda-Non-Est.-133v-134.pdf"},
+      delibris: null,
+      editorial: {"es": "Edición Fénix íntegra, traducida del latín de 1565 y cotejada con la impresión de 1557.", "en": "Complete Fénix edition, translated from the 1565 Latin text and checked against the 1557 printing."},
+      parecidos: ["moro-dialogo-sobre-la-conciencia", "preparacion-para-la-muerte", "imitacion-de-cristo"]
+    },
+    {
+      id: "dante-convivio",
+      titulo: "Convivio",
+      autor: "Dante Alighieri",
+      anio: "1307",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Cuatro tratados de Dante sobre quién tiene acceso al saber, qué relación hay entre poesía y filosofía y en qué consiste la nobleza. El autor ofrece tres canciones y las comenta, verso a verso, en la lengua de sus lectores.", "en": "Four treatises on access to learning, the relation of poetry to philosophy, and the nature of nobility. Dante offers three canzoni and comments on them in the language of his readers."},
+      porque: {"es": "Sirve para leer al Dante que explica cómo escribe y por qué quiere que el saber salga de los círculos que conocen el latín.", "en": "It lets one read Dante explaining how he writes and why learning should reach readers outside Latin-speaking circles."},
+      imagen: {"src": "img/portadas/dante-convivio.jpg", "credito": {"es": "Hermanos de Limburgo, El banquete de enero, Las muy ricas horas del duque de Berry, 1411–1416, fol. 1v, Musée Condé (dominio público).", "en": "Limbourg brothers, The January Feast, Très Riches Heures du duc de Berry, 1411–1416, fol. 1v, Musée Condé (public domain)."}, "url": "https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_-_Janvier.jpg"},
+      citas: [
+        "todos los hombres desean saber por naturaleza",
+        "Las dulces rimas de amor que solía",
+        "la verdadera nobleza de los hombres"
+      ],
+      archivos: {"epub": "libros/dante-convivio.epub", "pdf": "libros/dante-convivio.pdf"},
+      fuente: {"texto": "Dante Alighieri, Convivio, ed. Ernesto Giacomo Parodi y Flaminio Pellegrini, en Le opere di Dante, Florencia, Bemporad, 1921, pp. 147–315.", "url": "https://archive.org/details/leoperedidantebarbi"},
+      delibris: null,
+      editorial: {"es": "Traducción de Proyecto Fénix del italiano: cuatro tratados conservados, 73 capítulos y tres canciones íntegras.", "en": "Proyecto Fénix translation from the Italian: all four extant treatises, 73 chapters and three complete canzoni."},
+      parecidos: ["dante-la-divina-comedia", "confesiones", "ortodoxia"]
+    },
+    {
+      id: "aristoteles-poetica",
+      titulo: "Poética",
+      autor: "Aristóteles",
+      anio: "ca. 335 a. C.",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Aristóteles explica qué hace que una tragedia conmueva y por qué la poesía no se limita a contar lo ocurrido. Examina la fábula, el reconocimiento, la peripecia y el estilo, y compara la tragedia con la epopeya.", "en": "Aristotle explains what makes tragedy moving and why poetry does more than retell events. He considers plot, recognition, reversal and style, and compares tragedy with epic."},
+      porque: {"es": "Cuando una historia sorprende, conmueve o parece inevitable, Aristóteles ayuda a ver qué ha hecho el poeta para conseguirlo.", "en": "When a story surprises, moves or seems inevitable, Aristotle helps us see what the poet did to make it so."},
+      imagen: {"src": "img/portadas/aristoteles-poetica.jpg", "credito": {"es": "Aristóteles con un busto de Homero, Rembrandt, 1653. The Metropolitan Museum of Art (CC0).", "en": "Aristotle with a Bust of Homer, Rembrandt, 1653. The Metropolitan Museum of Art (CC0)."}, "url": "https://commons.wikimedia.org/wiki/File:Aristotle_with_a_Bust_of_Homer_MET_DP319026.jpg"},
+      citas: [
+        "La fábula es un remedo de la acción",
+        "Es, pues, la fábula lo supremo y casi el alma de la tragedia",
+        "La perfección del estilo es que sea claro y no bajo."
+      ],
+      archivos: {"epub": "libros/aristoteles-poetica.epub", "pdf": "libros/aristoteles-poetica.pdf"},
+      fuente: {"texto": "El arte poética de Aristóteles en castellano, traducción y notas de José Goya y Muniain. Madrid, Benito Cano, 1798.", "url": "https://www.cervantesvirtual.com/obra/el-arte-poetica-de-aristoteles-en-castellano/"},
+      delibris: null,
+      editorial: {"es": "Traducción histórica íntegra de José Goya y Muniain (1798), con dedicatoria, prólogo y sus notas. Los seis capítulos del impreso contienen el texto transmitido de la Poética.", "en": "Complete 1798 Spanish translation by José Goya y Muniain, with his dedication, preface and notes. The original six chapters contain the surviving text of the Poetics."},
+      parecidos: ["etica-a-nicomaco", "homero-la-iliada", "homero-la-odisea"]
+    },
+    {
+      id: "moro-tratado-para-recibir-el-santisimo-cuerpo",
+      titulo: "Tratado para recibir el santísimo Cuerpo de nuestro Señor",
+      autor: "Santo Tomás Moro",
+      anio: "1534",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Desde la Torre de Londres, Tomás Moro medita sobre cómo disponerse para comulgar, qué significa recibir a Cristo con fe y qué frutos dejan la oración y la comunión.", "en": "From the Tower of London, Thomas More reflects on preparing for Communion, receiving Christ in faith, and the fruits of prayer and Communion."},
+      porque: {"es": "Para preparar la comunión y prolongar la acción de gracias, con las figuras de Isabel y Zaqueo como guías.", "en": "A guide to preparing for Communion and giving thanks afterward, through the examples of Elizabeth and Zacchaeus."},
+      imagen: {"src": "img/portadas/moro-tratado-para-recibir-el-santisimo-cuerpo.jpg", "credito": {"es": "Albrecht Durero, La última cena (1510), xilografía. The Metropolitan Museum of Art, 22.51.3, Rogers Fund, 1922. Reproducción CC0.", "en": "Albrecht Dürer, The Last Supper (1510), woodcut. The Metropolitan Museum of Art, 22.51.3, Rogers Fund, 1922. CC0 reproduction."}, "url": "https://commons.wikimedia.org/wiki/File:The_Last_Supper_MET_DP816597.jpg"},
+      citas: [
+        "no lo dejemos solo, ni nos vayamos a nuestras otras ocupaciones sin mirarlo más",
+        "Sean todos nuestros cuidados para Él.",
+        "Dios, en su altísima bondad, la acepta hasta el punto de no imputarnos para nuestro cargo aquel pecado escondido como recepción indigna de este Santísimo Sacramento."
+      ],
+      archivos: {"epub": "libros/moro-tratado-para-recibir-el-santisimo-cuerpo.epub", "pdf": "libros/moro-tratado-para-recibir-el-santisimo-cuerpo.pdf"},
+      fuente: {"texto": "A treatice to receave the blessed body of our lorde, en The Workes of Sir Thomas More Knyght, ed. William Rastell, Londres, 1557, pp. 1264 a 1269", "url": "https://thomasmorestudies.org/wp-content/uploads/2020/08/Treatise_body-1.pdf"},
+      delibris: null,
+      editorial: {"es": "Edición Fénix íntegra, traducida directamente del inglés de la edición de 1557, con las citas latinas y las referencias bíblicas.", "en": "Complete Fénix edition, translated directly from the English of 1557, retaining the Latin quotations and biblical references."},
+      parecidos: ["moro-dialogo-sobre-la-conciencia", "de-la-eucaristia-a-la-trinidad", "imitacion-de-cristo"]
+    },
+    {
+      id: "dante-cuestion-acerca-del-agua-y-la-tierra",
+      titulo: "Cuestión acerca del agua y la tierra",
+      autor: "Dante Alighieri (atribución tradicional)",
+      anio: "1320",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Disputa medieval sobre si el agua puede estar más alta que la tierra habitada. Conserva sus veinticuatro secciones y los tres diagramas geométricos. El texto, de atribución discutida, declara haberse resuelto en Verona en 1320; su primera impresión se conoce de 1508.", "en": "A medieval disputation on whether water can stand higher than the inhabited earth. This complete edition includes all 24 sections and three geometric diagrams. Traditionally attributed to Dante, the work dates its disputation to 1320; its first known printing is from 1508."},
+      porque: {"es": "Permite seguir una demostración de filosofía natural medieval, con sus argumentos, objeciones y respuestas, sin confundirla con la geografía moderna ni presentar como segura la autoría.", "en": "It presents a medieval natural philosophy argument in full, with objections and replies, while distinguishing it from modern geography and noting the disputed authorship."},
+      imagen: {"src": "img/portadas/dante-cuestion-acerca-del-agua-y-la-tierra.jpg", "credito": {"es": "Diagrama de la tierra emergida (§ XIX), detalle de la edición de Edward Moore, Oxford, 1897, p. 428. Facsímil de dominio público.", "en": "Diagram of the emerged earth (§ XIX), detail from Edward Moore’s Oxford edition, 1897, p. 428. Public-domain facsimile."}, "url": "https://archive.org/details/tutteleoperedid00aliggoog/page/428/mode/1up"},
+      citas: [
+        "Por los sentidos vemos que en toda la tierra los ríos descienden al mar",
+        "es menester que el camino de investigación de las cosas naturales vaya de los efectos a las causas.",
+        "Investiguen hasta donde puedan, para encaminarse, cuanto les sea posible, a las cosas inmortales y divinas"
+      ],
+      archivos: {"epub": "libros/dante-cuestion-acerca-del-agua-y-la-tierra.epub", "pdf": "libros/dante-cuestion-acerca-del-agua-y-la-tierra.pdf"},
+      fuente: {"texto": "Questio de aqua et terra, texto crítico latino de Ermenegildo Pistelli, Società Dantesca Italiana, Florencia, 1921 (reedición de 1960)", "url": "https://www.princeton.edu/~humcomp/dante/qaqu_sep.htm"},
+      delibris: null,
+      editorial: {"es": "Edición Fénix íntegra con traducción directa del latín, nota histórica y tres diagramas redibujados.", "en": "Complete Fénix edition in direct translation from the Latin, with a historical note and three redrawn diagrams."},
+      parecidos: ["dante-la-divina-comedia", "apologia-de-socrates", "verne-la-isla-misteriosa"]
+    },
+    {
+      id: "dante-cartas",
+      titulo: "Cartas",
+      autor: "Dante Alighieri",
+      anio: "1304–1320",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Trece cartas del corpus latino de Dante: los conflictos de Florencia, la esperanza depositada en Enrique VII, el precio del regreso del desterrado y la célebre carta de atribución discutida que comenta el comienzo del Paraíso.", "en": "Thirteen letters from Dante’s Latin corpus: Florence’s conflicts, hopes for Henry VII, the price of an exile’s return, and the famous disputed letter commenting on the opening of Paradise."},
+      porque: {"es": "Dejan oír al desterrado en situaciones concretas y muestran cómo se escribía para un cardenal, una reina o un amigo en la Italia de Dante.", "en": "They let us hear the exile in concrete situations and show what it meant to write to a cardinal, a queen, or a friend in Dante’s Italy."},
+      imagen: {"src": "img/portadas/dante-cartas.jpg", "credito": {"es": "Anónimo boloñés, inicial iluminada con san Pablo y un mensajero (detalle), hacia 1280–1290. J. Paul Getty Museum, Ms. Ludwig I 11, fol. 501 (dominio público).", "en": "Unknown Bolognese illuminator, initial with Saint Paul and a messenger (detail), c. 1280–1290. J. Paul Getty Museum, Ms. Ludwig I 11, fol. 501 (public domain)."}, "url": "https://commons.wikimedia.org/wiki/File:Initial_P-_Saint_Paul;_Initial_P-_A_Bishop_Giving_a_Letter_to_a_Messenger_-_Google_Art_Project.jpg"},
+      citas: [
+        "¿quién se atreverá a daros las gracias que merecéis?",
+        "no bastan las palabras para expresar lo que ni la mente misma, como embriagada, puede abarcar",
+        "¡Lejos de un hombre familiarizado con la filosofía una humillación de ánimo tan insensata"
+      ],
+      archivos: {"epub": "libros/dante-cartas.epub", "pdf": "libros/dante-cartas.pdf"},
+      fuente: {"texto": "Dante Alighieri, Epistole, ed. Ermenegildo Pistelli, en Le opere di Dante, Società Dantesca Italiana, Florencia, Bemporad, 1921.", "url": "https://archive.org/details/leoperedidantebarbi"},
+      delibris: null,
+      editorial: {"es": "Traducción de Proyecto Fénix del latín, con las trece cartas de Pistelli completas en lo conservado y atribuciones señaladas.", "en": "Proyecto Fénix translation from Latin, preserving the extant text of all thirteen letters in Pistelli and marking disputed attributions."},
+      parecidos: ["dante-la-divina-comedia", "confesiones", "ortodoxia"]
+    },
+    {
+      id: "dante-monarquia",
+      titulo: "Monarquía",
+      autor: "Dante Alighieri",
+      anio: "1313",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Dante examina si la humanidad necesita un gobierno universal para alcanzar la paz, qué derecho pudo tener Roma a ejercerlo y de quién recibe el emperador su autoridad. El tratado expone su teoría de los fines distintos del poder temporal y del espiritual, que le valió la condena: el libro fue quemado en 1329 y estuvo en el Índice hasta fines del siglo XIX.", "en": "Dante asks whether humanity needs a universal government to achieve peace, by what right Rome exercised it, and whence the emperor receives his authority. The treatise develops his account of the distinct ends of temporal and spiritual power."},
+      porque: {"es": "Permite leer los argumentos políticos de Dante en sus propios términos, junto a las tensiones entre Iglesia e Imperio que atraviesan la Comedia.", "en": "It gives Dante’s political arguments on their own terms, alongside the tensions between Church and Empire that run through the Comedy."},
+      imagen: {"src": "img/portadas/dante-monarquia.jpg", "credito": {"es": "Arte otoniano, Cristo recibe la catedral de Magdeburgo de manos de Otón I, hacia 962–968. The Metropolitan Museum of Art, 41.100.157 (dominio público).", "en": "Ottonian, Plaque with Christ Receiving Magdeburg Cathedral from Emperor Otto I, c. 962–968. The Metropolitan Museum of Art, 41.100.157 (public domain)."}, "url": "https://www.metmuseum.org/art/collection/search/467730"},
+      citas: [
+        "Deseo no solo henchirme sino dar fruto para el bien común",
+        "El conocimiento de la monarquía temporal es de suma utilidad y se halla muy escondido",
+        "Acometo, ciertamente, una obra ardua y superior a mis fuerzas"
+      ],
+      archivos: {"epub": "libros/dante-monarquia.epub", "pdf": "libros/dante-monarquia.pdf"},
+      fuente: {"texto": "Dante Alighieri, De Monarchia: The Oxford Text, ed. Edward Moore, Oxford, Clarendon Press, 1916, pp. 341–376.", "url": "https://archive.org/details/demonarchiaoxfor00dantuoft"},
+      delibris: null,
+      editorial: {"es": "Traducción de Proyecto Fénix del latín: tres libros íntegros, 45 capítulos según la división de la edición de Oxford.", "en": "Proyecto Fénix translation from Latin: all three books, in the 45 chapters of the Oxford edition."},
+      parecidos: ["dante-la-divina-comedia", "confesiones", "ortodoxia"]
+    },
+    {
+      id: "teresa-conceptos-del-amor-de-dios",
+      titulo: "Conceptos del amor de Dios",
+      autor: "Santa Teresa de Jesús",
+      anio: "1611",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Santa Teresa comenta algunos versículos del Cantar de los Cantares. El beso, la sombra y el vino le sirven para hablar de la amistad con Dios, de la paz verdadera y de cómo la oración mueve a servir a otros.", "en": "Saint Teresa reflects on a handful of verses from the Song of Songs. The kiss, the shade and the wine lead her to write about friendship with God, true peace, and how prayer moves us to serve others."},
+      porque: {"es": "En estas páginas, Teresa se atreve a explicar a sus hermanas cómo lee un poema de amor bíblico y qué cambia ese amor en la vida de quien lo recibe.", "en": "In these pages, Teresa dares to tell her sisters how she reads a biblical love poem and how love changes the life of those who receive it."},
+      imagen: {"src": "img/portadas/teresa-conceptos-del-amor-de-dios.jpg", "credito": {"es": "Santa Teresa de Jesús, Alonso del Arco, hacia 1700. Museo Lázaro Galdiano (dominio público).", "en": "Saint Teresa of Ávila, Alonso del Arco, circa 1700. Lázaro Galdiano Museum (public domain)."}, "url": "https://commons.wikimedia.org/wiki/File:SantaTeresa.jpg"},
+      citas: [
+        "El amor que nos tuvo y tiene me espanta a mí más y me desatina, siendo los que somos",
+        "¡Oh, hijas mías, que es Dios muy buen pagador, y tenéis un Señor y Esposo que no se le pasa nada sin que lo entienda y lo vea!",
+        "Esta, hijas, es altísima petición, como después os diré."
+      ],
+      archivos: {"epub": "libros/teresa-conceptos-del-amor-de-dios.epub", "pdf": "libros/teresa-conceptos-del-amor-de-dios.pdf"},
+      fuente: {"texto": "Vicente de la Fuente (ed.), Escritos de Santa Teresa, tomo I (BAE 53). Madrid, M. Rivadeneyra, 1861, pp. 377-404.", "url": "https://www.cervantesvirtual.com/obra/conceptos-del-amor-de-dios-sobre-algunas-palabras-de-los-cantares-de-salomon--0/"},
+      delibris: null,
+      editorial: {"es": "Edición íntegra del texto teresiano de 1861: prólogo y siete capítulos. Señala las lagunas del testimonio y distingue sus epígrafes históricos.", "en": "Complete Teresian text from the 1861 edition: prologue and seven chapters. It identifies gaps in the witness and distinguishes the historical chapter summaries."},
+      parecidos: ["teresa-camino-de-perfeccion", "teresa-castillo-interior", "teresa-de-jesus-libro-de-la-vida"]
+    },
+    {
+      id: "dante-vida-nueva",
+      titulo: "Vida nueva",
+      autor: "Dante Alighieri",
+      anio: "c. 1292-1294",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "Dante recuerda sus encuentros con Beatriz, el dolor de perderla y el cambio que ese amor produjo en su poesía. Alterna el relato con treinta y un poemas y explica cuándo los escribió y cómo están hechos.", "en": "Dante recalls his encounters with Beatrice, the grief of losing her, and how love changed his poetry. He interweaves the story with thirty-one poems and explains when and how he composed them."},
+      porque: {"es": "Es el mejor lugar para conocer a Beatriz antes de la Divina Comedia y ver a Dante examinando, verso a verso, cómo nació su propia poesía.", "en": "A way to meet Beatrice before the Divine Comedy and to see Dante examine, line by line, how his poetry came to be."},
+      imagen: {"src": "img/portadas/dante-vida-nueva.jpg", "credito": {"es": "Henry Holiday, «Dante y Beatriz» (1882-1884), Walker Art Gallery, Liverpool. Óleo en dominio público; adaptación para la portada.", "en": "Henry Holiday, Dante and Beatrice (1882-1884), Walker Art Gallery, Liverpool. Public domain oil painting; adapted for the cover."}, "url": "https://commons.wikimedia.org/wiki/File:Henry_Holiday_-_Dante_and_Beatrice_-_Google_Art_Project.jpg"},
+      citas: [
+        "En aquella parte del libro de mi memoria antes de la cual poco se podría leer",
+        "En aquellas palabras que alaban a mi señora",
+        "Amor y el corazón noble son una cosa",
+        "espero decir de ella lo que jamás se ha dicho de ninguna"
+      ],
+      archivos: {"epub": "libros/dante-vida-nueva.epub", "pdf": "libros/dante-vida-nueva.pdf"},
+      fuente: {"texto": "Vita nuova, texto italiano de Dante Alighieri en la edición crítica de Michele Barbi (Società Dantesca Italiana, Florencia, Bemporad, 1932). No se reproduce el aparato editorial.", "url": "https://liberliber.it/autori/autori-a/dante-alighieri/vita-nuova-edizione-bemporad-1932/"},
+      delibris: {"valor":6,"genero":"Literatura","url":"https://www.delibris.org/es/la-vida-nueva-rimas"},
+      editorial: {"es": "Traducción íntegra de Proyecto Fénix, directa del italiano: 42 secciones con la prosa, los 31 poemas y las divisiones explicadas por Dante.", "en": "The complete work translated from Italian by Proyecto Fénix: 42 sections with the prose, all 31 poems, and Dante’s own explanations."},
+      parecidos: ["dante-la-divina-comedia", "juan-de-mena-laberinto-de-fortuna", "ariosto-orlando-furioso"]
+    },
+    {
+      id: "platon-eutifron",
+      titulo: "Eutifrón",
+      autor: "Platón (trad. Patricio de Azcárate)",
+      anio: "siglo IV a. C.",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Ante el tribunal, Sócrates se cruza con Eutifrón, que ha denunciado a su propio padre. Para saber si tal acusación es un acto de piedad, los dos deben responder a una cuestión previa: ¿qué hace que algo sea santo?", "en": "Outside the court, Socrates encounters Euthyphro, who has accused his own father. To determine whether the accusation is an act of piety, they must first ask what makes an action holy."},
+      porque: {"es": "Léelo antes de la Apología de Sócrates. En unas pocas páginas, Platón distingue dos posibilidades que parecen idénticas: que los dioses amen algo por ser santo y que algo sea santo porque los dioses lo aman.", "en": "Read it before the Apology. In just a few pages, Plato separates two deceptively similar claims: that the gods love something because it is holy, and that something is holy because the gods love it."},
+      imagen: {"src": "img/portadas/platon-eutifron.jpg", "credito": {"es": "Busto de Platón en un nicho, Lucas Vorsterman I según Peter Paul Rubens, hacia 1620. The Metropolitan Museum of Art (dominio público).", "en": "The bust of Plato, in a niche, Lucas Vorsterman I after Peter Paul Rubens, ca. 1620. The Metropolitan Museum of Art (public domain)."}, "url": "https://www.metmuseum.org/art/collection/search/387851"},
+      citas: [
+        "Lo que me trae aquí es peor que un proceso, es lo que los atenienses llaman negocio de Estado.",
+        "¿Lo santo es amado por los dioses porque es santo, o es santo porque es amado por ellos?",
+        "Se sigue de este principio, que la santidad es la ciencia de dar y de pedir a los dioses."
+      ],
+      archivos: {"epub": "libros/platon-eutifron.epub", "pdf": "libros/platon-eutifron.pdf"},
+      fuente: {"texto": "Obras completas de Platón, traducción de Patricio de Azcárate, tomo I, Medina y Navarro, Madrid, 1871, páginas 5 a 8 y 9 a 39.", "url": "https://www.filosofia.org/cla/pla/azf01005.htm"},
+      delibris: {"valor":6,"genero":"Pensamiento","url":"https://www.delibris.org/es/eutifron"},
+      editorial: {"es": "Versión castellana íntegra de Patricio de Azcárate (1871), con el Argumento histórico y las cinco notas originales.", "en": "Complete 1871 Spanish translation by Patricio de Azcárate, with the historical introduction and all five original notes."},
+      parecidos: ["apologia-de-socrates", "jenofonte-apologia-de-socrates"]
+    },
+    {
+      id: "platon-fedon",
+      titulo: "Fedón",
+      autor: "Platón (trad. Patricio de Azcárate)",
+      anio: "siglo IV a. C.",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Fedón recuerda en qué ocupó Sócrates su último día en la cárcel. A pocas horas de su muerte, conversa con sus amigos sobre si el alma sobrevive al cuerpo y escucha las objeciones de Simmias y Cebes.", "en": "Phaedo recalls Socrates’ last day in prison. With only hours to live, Socrates asks whether the soul survives the body and takes up the objections raised by Simmias and Cebes."},
+      porque: {"es": "Después de la Apología y el Critón, este diálogo muestra cómo responde Sócrates a su propia condena. Los argumentos sobre el alma importan tanto como el modo en que sus amigos los someten a prueba en la cárcel.", "en": "After the Apology and Crito, this dialogue shows how Socrates responds to his sentence. The arguments about the soul matter as much as the way his friends put them to the test in prison."},
+      imagen: {"src": "img/portadas/platon-fedon.jpg", "credito": {"es": "La muerte de Sócrates, Jean-Baptiste Joseph Wicar, hacia 1782 a 1792, tiza negra. The Metropolitan Museum of Art (dominio público).", "en": "Death of Socrates, Jean-Baptiste Joseph Wicar, ca. 1782 to 1792, black chalk. The Metropolitan Museum of Art (public domain)."}, "url": "https://www.metmuseum.org/art/collection/search/706004"},
+      citas: [
+        "Yo mismo estaba allí, Equecrates.",
+        "Critón, debemos un gallo a Esculapio; no te olvides de pagar esta deuda",
+        "He aquí, Equecrates, cuál fue el fin de nuestro amigo"
+      ],
+      archivos: {"epub": "libros/platon-fedon.epub", "pdf": "libros/platon-fedon.pdf"},
+      fuente: {"texto": "Obras completas de Platón, traducción de Patricio de Azcárate, tomo V, Medina y Navarro, Madrid, 1871, páginas 9 a 17 y 19 a 112.", "url": "https://www.filosofia.org/cla/pla/azf05009.htm"},
+      delibris: {"valor":6,"genero":"Pensamiento","url":"https://www.delibris.org/es/fedon"},
+      editorial: {"es": "Versión castellana íntegra de Patricio de Azcárate (1871), con el Argumento por separado y treinta notas originales.", "en": "Complete 1871 Spanish translation by Patricio de Azcárate, with the historical introduction in a separate section and thirty original notes."},
+      parecidos: ["apologia-de-socrates", "jenofonte-apologia-de-socrates"]
+    },
+    {
+      id: "platon-laques",
+      titulo: "Laques",
+      autor: "Platón (trad. Patricio de Azcárate)",
+      anio: "siglo IV a. C.",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Dos padres piden consejo sobre la educación de sus hijos a los generales Laques y Nicias. Sócrates les propone una pregunta que ni la experiencia militar resuelve por sí sola: ¿qué es ser valiente?", "en": "Two fathers ask the generals Laches and Nicias for advice about their sons’ education. Socrates puts a question to them that military experience alone cannot settle: what does it mean to be brave?"},
+      porque: {"es": "Sócrates pone a prueba tres respuestas: mantenerse firme, perseverar y saber qué temer. El diálogo ayuda a distinguir el valor de la obstinación y la temeridad.", "en": "Socrates tests three answers: holding one’s ground, persevering, and knowing what to fear. The dialogue helps distinguish courage from stubbornness and recklessness."},
+      imagen: {"src": "img/portadas/platon-laques.jpg", "credito": {"es": "Guerrero en un lécito ático de terracota, segundo cuarto del siglo V a. C. The Metropolitan Museum of Art (dominio público).", "en": "Warrior on an Attic terracotta lekythos, second quarter of the 5th century BCE. The Metropolitan Museum of Art (public domain)."}, "url": "https://www.metmuseum.org/art/collection/search/254256"},
+      citas: [
+        "Me parece que es una disposición del alma a manifestar constancia en todo",
+        "Por consiguiente, aún no hemos averiguado lo que es el valor.",
+        "No faltaré, Lisímaco; iré mañana a tu casa temprano, si Dios quiere."
+      ],
+      archivos: {"epub": "libros/platon-laques.epub", "pdf": "libros/platon-laques.pdf"},
+      fuente: {"texto": "Obras completas de Platón, traducción de Patricio de Azcárate, tomo I, Medina y Navarro, Madrid, 1871, páginas 257 a 258 y 259 a 299.", "url": "https://www.filosofia.org/cla/pla/azf01255.htm"},
+      delibris: null,
+      editorial: {"es": "Versión castellana íntegra de Patricio de Azcárate (1871), con el Argumento histórico separado y las ocho notas originales.", "en": "Complete 1871 Spanish translation by Patricio de Azcárate, with the historical introduction in a separate section and all eight original notes."},
+      parecidos: ["apologia-de-socrates", "jenofonte-apologia-de-socrates"]
+    },
+    {
+      id: "platon-carmides",
+      titulo: "Cármides",
+      autor: "Platón (trad. Patricio de Azcárate)",
+      anio: "siglo IV a. C.",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Sócrates vuelve a encontrarse en la palestra con Cármides, a quien todos atribuyen templanza. Al pedirle que la defina, la conversación desemboca en un problema más difícil: si el conocimiento puede conocerse a sí mismo y qué provecho tendría.", "en": "Socrates meets Charmides at the wrestling school, where everyone credits him with moderation. Asking him to define it leads to a harder problem: whether knowledge can know itself and what good that would do."},
+      porque: {"es": "Cármides y Critias pasan de respuestas cotidianas, como la calma y el pudor, a una idea que Sócrates pone a prueba: ¿basta con saber que sabemos si no sabemos qué?", "en": "Charmides and Critias move from everyday answers such as composure and modesty to a claim Socrates tests: is knowing that we know enough if we do not know what we know?"},
+      imagen: {"src": "img/portadas/platon-carmides.jpg", "credito": {"es": "Joven tocando la lira en una copa ática, atribuida al Pintor de Akestorides, hacia 460 a. C. The Metropolitan Museum of Art (dominio público).", "en": "Youth playing a lyre on an Attic drinking cup attributed to the Akestorides Painter, ca. 460 BCE. The Metropolitan Museum of Art (public domain)."}, "url": "https://www.metmuseum.org/art/collection/search/251244"},
+      citas: [
+        "Me acordé hace un momento haber oído decir que la sabiduría consiste en hacer lo que nos es propio.",
+        "Pienso, que, única entre todas las demás ciencias, la sabiduría es la ciencia de sí misma y de todas las demás ciencias.",
+        "Y sin embargo, ¿afirmamos que existe una ciencia que no es la ciencia de ningún conocimiento particular, sino la ciencia de sí misma y de las otras ciencias?"
+      ],
+      archivos: {"epub": "libros/platon-carmides.epub", "pdf": "libros/platon-carmides.pdf"},
+      fuente: {"texto": "Obras completas de Platón, traducción de Patricio de Azcárate, tomo I, Medina y Navarro, Madrid, 1871, páginas 203 a 207 y 209 a 253.", "url": "https://www.filosofia.org/cla/pla/azf01201.htm"},
+      delibris: {"valor":6,"genero":"Pensamiento","url":"https://www.delibris.org/es/carmides"},
+      editorial: {"es": "Versión castellana íntegra de Patricio de Azcárate (1871), con el Argumento por separado y las doce notas originales.", "en": "Complete 1871 Spanish translation by Patricio de Azcárate, with the historical introduction in a separate section and all twelve original notes."},
+      parecidos: ["apologia-de-socrates", "jenofonte-apologia-de-socrates"]
+    },
+    {
+      id: "platon-lisis",
+      titulo: "Lisis",
+      autor: "Platón (trad. Patricio de Azcárate)",
+      anio: "siglo IV a. C.",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Durante una fiesta en la palestra, Sócrates pregunta a Lisis y Menexenes qué hace que dos personas sean amigas. Las respuestas más evidentes, como la semejanza o la necesidad, no resisten intactas la conversación.", "en": "During a festival at a wrestling school, Socrates asks Lysis and Menexenus what makes two people friends. The obvious answers, such as likeness or need, do not survive the conversation intact."},
+      porque: {"es": "Abre una pregunta que sigue siendo reconocible: ¿somos amigos porque encajamos, porque nos necesitamos o porque queremos el bien del otro?", "en": "It opens a question we still recognise: are we friends because we get along, because we need one another, or because we want the best for each other?"},
+      imagen: {"src": "img/portadas/platon-lisis.jpg", "credito": {"es": "Dos jóvenes en el reverso de una pélice ática, atribuida a los Manieristas tardíos, hacia 430 a. C. The Metropolitan Museum of Art (dominio público).", "en": "Two youths on the reverse of a Greek Attic pelike attributed to the Later Mannerists, ca. 430 BCE. The Metropolitan Museum of Art (public domain)."}, "url": "https://www.metmuseum.org/art/collection/search/246577"},
+      citas: [
+        "cuando un hombre ama a otro, ¿cuál de los dos se hace amigo del otro?",
+        "Y entre amigos se dice que todos los bienes son comunes",
+        "no hemos podido descubrir lo que es el amigo."
+      ],
+      archivos: {"epub": "libros/platon-lisis.epub", "pdf": "libros/platon-lisis.pdf"},
+      fuente: {"texto": "Obras completas de Platón, traducción de Patricio de Azcárate, tomo II, Medina y Navarro, Madrid, 1871, páginas 213 a 220 y 221 a 253.", "url": "https://www.filosofia.org/cla/pla/azf02213.htm"},
+      delibris: null,
+      editorial: {"es": "Versión castellana íntegra de Patricio de Azcárate (1871), con el Argumento por separado y las diez notas históricas.", "en": "Complete 1871 Spanish translation by Patricio de Azcárate, with the historical introduction in a separate section and all ten original notes."},
+      parecidos: ["apologia-de-socrates", "jenofonte-apologia-de-socrates"]
+    },
+    {
+      id: "platon-protagoras",
+      titulo: "Protágoras",
+      autor: "Platón (trad. Patricio de Azcárate)",
+      anio: "siglo IV a. C.",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Hipócrates quiere aprender con Protágoras. En casa de Calias, Sócrates le pregunta al sofista qué puede enseñarle. La cuestión, si la virtud se aprende, los lleva a discutir el mito de Prometeo, la unidad de las virtudes y qué significa saber elegir.", "en": "Hippocrates wants to study with Protagoras. At Callias’s house, Socrates asks the sophist what he can teach him. Can virtue be taught? The discussion ranges through the myth of Prometheus, the unity of the virtues, and the meaning of knowing how to choose."},
+      porque: {"es": "Un diálogo donde el desacuerdo importa tanto como las respuestas. Sócrates y Protágoras acaban defendiendo conclusiones más próximas a la posición inicial del otro que a la suya.", "en": "In a dialogue as much about disagreement as about answers, Socrates and Protagoras end up defending conclusions closer to each other’s opening position than to their own."},
+      imagen: {"src": "img/portadas/platon-protagoras.jpg", "credito": {"es": "Un hombre ofrece una lira y una pelota a un muchacho. Crátera ática atribuida al Pintor del Cerdo, ca. 475 a 465 a. C. The Metropolitan Museum of Art, 41.162.86 (dominio público).", "en": "A man offers a lyre and ball to a boy. Attic column-krater attributed to the Pig Painter, ca. 475 to 465 BCE. The Metropolitan Museum of Art, 41.162.86 (public domain)."}, "url": "https://www.metmuseum.org/art/collection/search/254258"},
+      citas: [
+        "¿Qué tiene que ver eso?",
+        "La única duda que queda en pie es la relativa a los hombres virtuosos.",
+        "Dicho esto, cada uno se retiró a donde le pareció."
+      ],
+      archivos: {"epub": "libros/platon-protagoras.epub", "pdf": "libros/platon-protagoras.pdf"},
+      fuente: {"texto": "Obras completas de Platón, versión castellana de Patricio de Azcárate, tomo II, Medina y Navarro, Madrid, 1871, pp. 9 a 13 y 15 a 92.", "url": "https://www.filosofia.org/cla/pla/azf02009.htm"},
+      delibris: {"valor":6,"genero":"Pensamiento","url":"https://www.delibris.org/es/protagoras"},
+      editorial: {"es": "Versión histórica íntegra de Patricio de Azcárate (1871), con su Argumento y notas.", "en": "Complete historical Spanish translation by Patricio de Azcárate (1871), with his introduction and notes."},
+      parecidos: ["apologia-de-socrates", "jenofonte-apologia-de-socrates"]
     }
   ],
 
@@ -5555,10 +7355,10 @@ window.FENIX = {
   buscados: [
     // Sin traducción al español hallada (23-nov-2026): se traducen del original (vía D de ENCUADERNAR.md).
     { titulo: {"es": "La mujer sabia", "en": "The Wise Woman"}, autor: "George MacDonald", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/wise-woman-lost-princess"} },
-    { titulo: {"es": "Canciones de hermanas", "en": "Sister Songs"}, autor: "Francis Thompson", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/sister-songs"} },
+    { titulo: {"en": "Sister Songs"}, autor: "Francis Thompson", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/sister-songs"} },
     { titulo: {"es": "Poemas nuevos", "en": "New Poems"}, autor: "Francis Thompson", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/new-poems"} },
     { titulo: {"es": "Belinda", "en": "Belinda"}, autor: "Hilaire Belloc", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/bellinda"} },
-    { titulo: {"es": "La Iglesia católica y la historia", "en": "The Catholic Church and History"}, autor: "Hilaire Belloc", delibris: {"valor": 6, "genero": "Pensamiento", "url": "https://www.delibris.org/es/catholic-church-and-history"} },
+    { titulo: {"en": "The Catholic Church and History"}, autor: "Hilaire Belloc", delibris: {"valor": 6, "genero": "Pensamiento", "url": "https://www.delibris.org/es/catholic-church-and-history"} },
     { titulo: {"es": "Las confesiones no católicas", "en": "Non-Catholic Denominations"}, autor: "Robert Hugh Benson", delibris: {"valor": 6, "genero": "Pensamiento", "url": "https://www.delibris.org/es/non-catholics-denominations"} },
     { titulo: {"es": "Santo Tomás de Canterbury", "en": "St. Thomas of Canterbury"}, autor: "Robert Hugh Benson", delibris: {"valor": 6, "genero": "Pensamiento", "url": "https://www.delibris.org/es/st-thomas-canterbury"} },
     { titulo: {"es": "Un hombre corriente", "en": "An Average Man"}, autor: "Robert Hugh Benson", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/average-man"} },
@@ -5572,7 +7372,6 @@ window.FENIX = {
     { titulo: {"es": "Herejes"}, autor: "G. K. Chesterton", delibris: {"valor": 6, "genero": "Pensamiento", "url": "https://www.delibris.org/es/herejes"} },
     { titulo: {"es": "El hombre eterno"}, autor: "G. K. Chesterton", delibris: {"valor": 6, "genero": "Pensamiento", "url": "https://www.delibris.org/es/el-hombre-eterno-0"} },
     { titulo: {"es": "El candor del padre Brown"}, autor: "G. K. Chesterton", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-candor-del-padre-brown"} },
-    { titulo: {"es": "La sabiduría del padre Brown"}, autor: "G. K. Chesterton", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-sabiduria-del-padre-brown"} },
     { titulo: {"es": "El hombre que fue jueves"}, autor: "G. K. Chesterton", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-hombre-que-fue-jueves"} },
     { titulo: {"es": "La esfera y la cruz"}, autor: "G. K. Chesterton", delibris: {"valor": 6, "genero": "Pensamiento", "url": "https://www.delibris.org/es/la-esfera-y-la-cruz"} },
     { titulo: {"es": "El Napoleón de Notting Hill"}, autor: "G. K. Chesterton", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-napoleon-de-notting-hill"} },
@@ -5590,14 +7389,13 @@ window.FENIX = {
     { titulo: {"es": "Progreso del alma en la vida espiritual", "en": "Growth in Holiness"}, autor: "Frederick William Faber", delibris: {"valor": 6, "genero": "Pensamiento", "url": "https://www.delibris.org/es/progreso-del-alma-en-la-vida-espiritual"} },
     { titulo: {"en": "The Soul of the Apostolate"}, autor: "Jean-Baptiste Chautard", delibris: {"valor": 6, "genero": "Espiritualidad", "url": "https://www.delibris.org/es/el-alma-de-todo-apostolado"} },
     { titulo: {"es": "El arte de aprovechar nuestras faltas", "en": "The Art of Profiting by Our Faults"}, autor: "Joseph Tissot", delibris: {"valor": 6, "genero": "Espiritualidad", "url": "https://www.delibris.org/es/el-arte-de-aprovechar-nuestras-faltas"} },
-    { titulo: {"es": "Apologia pro vita sua", "en": "Apologia pro Vita Sua"}, autor: "San John Henry Newman", delibris: {"valor": 6, "genero": "Espiritualidad", "url": "https://www.delibris.org/es/apologia-pro-vita-sua"} },
+    { titulo: {"es": "Apologia pro vita sua"}, autor: "San John Henry Newman", delibris: {"valor": 6, "genero": "Espiritualidad", "url": "https://www.delibris.org/es/apologia-pro-vita-sua"} },
     { titulo: {"es": "Perder y ganar"}, autor: "San John Henry Newman", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/perder-y-ganar"} },
-    { titulo: {"es": "El sueño de Geroncio"}, autor: "San John Henry Newman", delibris: {"valor": 6, "genero": "Pensamiento", "url": "https://www.delibris.org/es/el-sueno-de-un-anciano"} },
     { titulo: {"es": "Señor del mundo"}, autor: "Robert Hugh Benson", delibris: {"valor": 5, "genero": "Literatura", "url": "https://www.delibris.org/es/senor-del-mundo"} },
     { titulo: {"es": "La amistad de Cristo", "en": "The Friendship of Christ"}, autor: "Robert Hugh Benson", delibris: {"valor": 6, "genero": "Espiritualidad", "url": "https://www.delibris.org/es/la-amistad-de-cristo"} },
     { titulo: {"es": "¿Con qué autoridad?", "en": "By What Authority?"}, autor: "Robert Hugh Benson", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/con-que-autoridad"} },
     { titulo: {"es": "Confesiones de un converso", "en": "Confessions of a Convert"}, autor: "Robert Hugh Benson", delibris: {"valor": 6, "genero": "Espiritualidad", "url": "https://www.delibris.org/es/confesiones-de-un-converso"} },
-    { titulo: {"es": "Europa y la fe", "en": "Europe and the Faith"}, autor: "Hilaire Belloc", delibris: {"valor": 6, "genero": "Pensamiento", "url": "https://www.delibris.org/es/europe-and-faith"} },
+    { titulo: {"es": "Europa y la fe"}, autor: "Hilaire Belloc", delibris: {"valor": 6, "genero": "Pensamiento", "url": "https://www.delibris.org/es/europe-and-faith"} },
     { titulo: {"es": "Fabiola o la Iglesia de las catacumbas"}, autor: "Cardenal Nicholas Wiseman", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/fabiola-o-la-iglesia-de-las-catacumbas"} },
     { titulo: {"es": "Ben-Hur"}, autor: "Lew Wallace", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/ben-hur"} },
     { titulo: {"es": "Jeromín"}, autor: "Luis Coloma", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/jeromin"} },
@@ -5608,7 +7406,6 @@ window.FENIX = {
     { titulo: {"es": "El regreso de Sherlock Holmes"}, autor: "Arthur Conan Doyle", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-regreso-de-sherlock-holmes"} },
     { titulo: {"es": "El valle del terror"}, autor: "Arthur Conan Doyle", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-valle-del-terror"} },
     { titulo: {"es": "El último saludo de Sherlock Holmes"}, autor: "Arthur Conan Doyle", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-ultimo-saludo-de-sherlock-holmes"} },
-    { titulo: {"es": "Peter Pan"}, autor: "J. M. Barrie", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/peter-pan-0"} },
     { titulo: {"es": "Tarzán de los monos"}, autor: "Edgar Rice Burroughs", delibris: {"valor": 5, "genero": "Literatura", "url": "https://www.delibris.org/es/tarzan-de-los-monos"} },
     { titulo: {"es": "El libro de la selva"}, autor: "Rudyard Kipling", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-libro-de-la-selva"} },
     { titulo: {"es": "Sobre el problema de la empatía"}, autor: "Santa Teresa Benedicta de la Cruz (Edith Stein)", delibris: null, estimada: {"valor": 6, "genero": "Pensamiento"} },
@@ -5634,10 +7431,8 @@ window.FENIX = {
     { titulo: {"es": "Crimen y castigo"}, autor: "Fiódor Dostoievski", delibris: {"valor": 5, "genero": "Literatura", "url": "https://www.delibris.org/es/crimen-y-castigo"} },
     { titulo: {"es": "Los hermanos Karamázov"}, autor: "Fiódor Dostoievski", delibris: {"valor": 5, "genero": "Literatura", "url": "https://www.delibris.org/es/los-hermanos-karamazov"} },
     { titulo: {"es": "Los miserables"}, autor: "Victor Hugo", delibris: {"valor": 5, "genero": "Literatura", "url": "https://www.delibris.org/es/los-miserables"} },
-    { titulo: {"es": "La Odisea"}, autor: "Homero", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-odisea"} },
     { titulo: {"es": "Fábulas de Esopo"}, autor: "Esopo", delibris: null, estimada: {"valor": 6, "genero": "Literatura"} },
     { titulo: {"es": "El paraíso perdido"}, autor: "John Milton", delibris: null, estimada: {"valor": 6, "genero": "Literatura"} },
-    { titulo: {"es": "Lazarillo de Tormes"}, autor: "Anónimo", delibris: null, estimada: {"valor": 5, "genero": "Literatura"} },
     { titulo: {"es": "Jane Eyre"}, autor: "Charlotte Brontë", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/jane-eyre"} },
     { titulo: {"es": "Cumbres borrascosas"}, autor: "Emily Brontë", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/cumbres-borrascosas"} },
     { titulo: {"es": "Moby Dick"}, autor: "Herman Melville", delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/moby-dick"} },
@@ -5674,6 +7469,7 @@ window.FENIX = {
 
   // Fichas que herramientas/revisar_duplicados.js confunde pero son obras distintas, con el porqué.
   distintos: [
+    { ids: ["historia-de-un-alma", "teresa-exclamaciones-del-alma-a-dios"], porque: "dos santas distintas: la autobiografía de santa Teresa de Lisieux y las Exclamaciones de santa Teresa de Jesús" },
     { ids: ["quiroga-cuentos-de-la-selva", "quiroga-cuentos-de-amor-de-locura-y-de-muerte"], porque: "dos libros de cuentos distintos: los de la selva para niños (1918) y los de amor, de locura y de muerte (1917)" },
     { ids: ["apologia-de-socrates", "jenofonte-apologia-de-socrates"], porque: "dos obras: la Apología de Platón y la de Jenofonte" },
     { ids: ["escriva-cartas-1", "escriva-cartas-2"], porque: "volúmenes distintos: cartas 1 a 4 y cartas 5 a 8" },
@@ -5681,7 +7477,11 @@ window.FENIX = {
     { ids: ["escriva-cartas-2", "escriva-carta-29"], porque: "la carta 29 no está en el volumen II" },
     { ids: ["perez-galdos-la-corte-de-carlos-iv", "galdos-memorias-cortesano-1815"], porque: "dos Episodios nacionales distintos" },
     { ids: ["chesterton-the-everlasting-man", "chesterton-the-man-who-was-thursday"], porque: "dos obras de Chesterton: un ensayo de 1925 y una novela de 1908" },
-    { ids: ["chesterton-the-innocence-of-father-brown", "chesterton-the-wisdom-of-father-brown"], porque: "la primera y la segunda colección de relatos del padre Brown" }
+    { ids: ["chesterton-the-innocence-of-father-brown", "chesterton-the-wisdom-of-father-brown"], porque: "la primera y la segunda colección de relatos del padre Brown" },
+    { ids: ["imitacion-de-cristo", "moro-la-tristeza-de-cristo"], porque: "dos autores: la Imitación de Tomás de Kempis y La tristeza de Cristo de santo Tomás Moro" },
+    { ids: ["cervantes-el-trato-de-argel", "unamuno-apuntes-para-un-tratado-de-cocotologia"], porque: "dos autores: una comedia de Cervantes y un ensayo humorístico de Unamuno" },
+    { ids: ["moro-tratado-sobre-la-pasion", "moro-la-tristeza-de-cristo"], porque: "dos obras de santo Tomás Moro: el Tratado sobre la Pasión, escrito en inglés, y De tristitia Christi, escrito en latín en la Torre" },
+    { ids: ["ignacio-de-loyola-ejercicios-espirituales", "loyola-diario-espiritual"], porque: "dos obras de san Ignacio: los Ejercicios y su diario personal de 1544-1545" }
   ],
 
   oraciones: [

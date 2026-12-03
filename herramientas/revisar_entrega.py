@@ -166,6 +166,10 @@ def revisar(carpeta: Path):
         E.append("ficha: «idioma» debe ser es o en")
     for c in ("titulo", "autor", "anio"):
         texto(c, f.get(c))
+    # 3-dic-2026: «1534 (composición); 1557 (impresión de Rastell)...» desbordaba la línea del
+    # autor en celular y frenó la publicación del lote. Un año o un siglo, nada más.
+    if isinstance(f.get("anio"), str) and len(f["anio"]) > 20:
+        E.append(f"ficha: «anio» debe ser un año o un siglo, sin notas («{f['anio'][:40]}»); las fechas de composición e impresión van en «fuente»")
     for c in ("resumen", "porque"):
         bilingue(c)
     if ids is not None:

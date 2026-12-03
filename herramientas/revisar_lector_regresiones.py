@@ -4,6 +4,7 @@ No abre servicios externos ni envía notas o correcciones; el EPUB se arma en me
 Ejecutar con: python herramientas/revisar_lector_regresiones.py
 """
 from io import BytesIO
+from hashlib import sha256
 from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED
 import sys
@@ -109,6 +110,109 @@ def verificar(nav, base, w, h):
         ctx.close()
 
 
+def verificar_descarga(nav, base):
+    archivo = epub()["buffer"]
+    ficha = {"id": "prueba", "titulo": "Prueba de lectura", "autor": "Proyecto Fénix",
+             "idioma": "es", "epub": "libros/prueba.epub", "sha": sha256(archivo).hexdigest()}
+    with nav.new_context(viewport={"width": 360, "height": 740}, reduced_motion="reduce",
+                         service_workers="block") as ctx:
+        ctx.route("**/lector/catalogo.json", lambda r: r.fulfill(json={"libros": [ficha]}))
+        fallos = iter([True, False])
+        ctx.route("**/libros/prueba.epub?*", lambda r: r.fulfill(status=503)
+                  if next(fallos) else r.fulfill(content_type="application/epub+zip", body=archivo))
+        pg = ctx.new_page()
+        pg.add_init_script("""(() => {
+            const fetchOriginal = fetch;
+            let soltar;
+            const espera = new Promise(resolve => { soltar = resolve; });
+            window.soltarDescarga = soltar;
+            window.fetch = async (...args) => {
+                const r = await fetchOriginal(...args);
+                if (r.ok && String(args[0]).includes('/libros/prueba.epub')) await espera;
+                return r;
+            };
+        })()""")
+        pg.goto(base + "lector/")
+        pg.locator("#tabFenix").click()
+        pg.get_by_role("button", name="Agregar Prueba de lectura").click()
+        pg.get_by_text("No se pudo descargar", exact=True).wait_for()
+        pg.get_by_role("button", name="Reintentar").click()
+        pg.get_by_text("Descargando «Prueba de lectura»…", exact=True).first.wait_for()
+        pg.locator("#tabMios").click()
+        assert pg.locator("#secMios").is_visible(), "No se pudo navegar durante la descarga."
+        pg.evaluate("soltarDescarga()")
+        pg.get_by_text("Descarga lista", exact=True).wait_for()
+        assert pg.locator("#carga").is_hidden()
+        assert "sin conexión" in pg.locator("#avisoDetalle").inner_text()
+        assert pg.locator("#toast").bounding_box()["width"] <= 328
+        pg.get_by_role("button", name="Leer ahora").click()
+        pg.locator("#vistaLectura:not([hidden]) #texto .lx-cap").wait_for()
+
+
+def verificar_catalogo_local(nav, base):
+    with nav.new_context(service_workers="block") as ctx:
+        pg = ctx.new_page()
+        pg.add_init_script("""(() => {
+            window.Capacitor = {
+                isNativePlatform: () => true,
+                nativePromise: async (_, metodo) => metodo === 'info' ? { versionCode: 1 } : null,
+            };
+            let soltar;
+            const espera = new Promise(resolve => { soltar = resolve; });
+            window.soltarCatalogo = soltar;
+            const fetchOriginal = fetch;
+            window.fetch = async (...args) => {
+                if (String(args[0]).startsWith('https://talcaldeg.github.io/')) {
+                    const titulo = await espera;
+                    return Response.json({ libros: [{ id: 'remoto', titulo,
+                        autor: 'Proyecto Fénix', idioma: 'es' }] });
+                }
+                return fetchOriginal(...args);
+            };
+        })()""")
+        ctx.route("https://api.github.com/**", lambda r: r.abort())
+        pg.goto(base + "lector/")
+        pg.locator("#tabFenix").click()
+        pg.locator("#catalogo .fila").first.wait_for()
+        assert pg.locator("#catalogo .fila").count() > 10
+        pg.evaluate("soltarCatalogo('Edición de la red')")
+        pg.get_by_text("Edición de la red", exact=True).wait_for()
+        pg.wait_for_function("""() => new Promise(resolve => {
+            const abrir = indexedDB.open('fenix-lector');
+            abrir.onsuccess = () => {
+                const db = abrir.result;
+                const t = db.transaction('config');
+                const leer = t.objectStore('config').get('ultimaRevision');
+                t.oncomplete = () => { db.close(); resolve(Boolean(leer.result?.valor)); };
+            };
+        })""")
+        pg.reload()
+        pg.locator("#tabFenix").click()
+        pg.get_by_text("Edición de la red", exact=True).wait_for()
+        pg.evaluate("soltarCatalogo('Edición más reciente')")
+        pg.get_by_text("Edición más reciente", exact=True).wait_for()
+
+
+def verificar_epub_grande(nav, base, raiz):
+    # Las figuras flotantes de esta edición llegaban a bloquear la paginación en móvil.
+    with nav.new_context(viewport={"width": 360, "height": 740}, reduced_motion="reduce") as ctx:
+        ctx.route("https://**", lambda r: r.abort())
+        pg = ctx.new_page()
+        pg.goto(base + "lector/")
+        pg.wait_for_function("navigator.serviceWorker.controller")
+        pg.locator("#archivoEpub").set_input_files(raiz / "libros" / "wiseman-fabiola.epub")
+        pg.locator(".abrir-tarjeta").wait_for()
+        ctx.set_offline(True)
+        pg.reload()
+        with pg.expect_worker() as worker:
+            pg.locator(".abrir-tarjeta").click()
+        assert worker.value.url.endswith("/lector/epub-worker.js")
+        pg.wait_for_function("window.lectorEstado()?.paginas > 0 && document.querySelector('#carga').hidden",
+                             timeout=15000)
+        pg.locator("#hoja").click(position={"x": 340, "y": 300})
+        pg.wait_for_function("window.lectorEstado()?.pag === 1")
+
+
 def main():
     from playwright.sync_api import sync_playwright
     raiz = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else Path(__file__).resolve().parents[1]
@@ -120,6 +224,11 @@ def main():
             for w, h in [(360, 740), (768, 1024), (1366, 768)]:
                 verificar(nav, base, w, h)
                 print(f"Lector: regresiones OK en {w}x{h}", flush=True)
+            verificar_descarga(nav, base)
+            verificar_catalogo_local(nav, base)
+            print("Lector: descarga, reintento y catálogo local OK", flush=True)
+            verificar_epub_grande(nav, base, raiz)
+            print("Lector: EPUB de 33 MB abre y pasa página sin conexión", flush=True)
             nav.close()
     finally:
         srv.shutdown()

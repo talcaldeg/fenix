@@ -4,13 +4,13 @@
 //   hay señal o tarda más de 4 s, lo guardado de la última visita.
 // - Imágenes e índice de Delibris: lo guardado al tiro y se refresca por detrás.
 // - libros/ (EPUB y PDF) no se guarda: se descarga al teléfono, y duplicarlo llenaría la memoria.
-// - Lo de otros sitios (Open Library, GoatCounter, Delibris) pasa directo.
-// VERSION la reescribe herramientas/gen_estaticos.js cuando cambian index.html, datos.js o img/: el
+// - Lo de otros sitios (GoatCounter, Delibris) pasa directo.
+// VERSION la reescribe herramientas/gen_estaticos.js cuando cambian index.html, datos.js, img/ o lector/: el
 // navegador ve un sw.js distinto, instala el nuevo y este borra las cachés viejas.
-const VERSION = "fenix-ac9f54780c";
+const VERSION = "fenix-eb98f79441";
 // El lector (lector/) entra entero al instalarse: tiene que abrir sin señal aunque nunca se haya visitado.
 const BASICO = ["./", "datos.js", "manifest.webmanifest", "img/favicon.svg", "img/icono-192.png",
-  "lector/", "lector/lector.js", "lector/manifest.webmanifest", "lector/vendor/fflate.js", "lector/catalogo.json",
+  "lector/", "lector/lector.js", "lector/epub-worker.js", "lector/manifest.webmanifest", "lector/vendor/fflate.js", "lector/catalogo.json",
   "lector/fuentes/eb-garamond-latin-wght-normal.woff2", "lector/fuentes/eb-garamond-latin-wght-italic.woff2",
   "lector/fuentes/eb-garamond-latin-ext-wght-normal.woff2", "lector/fuentes/eb-garamond-latin-ext-wght-italic.woff2"];
 

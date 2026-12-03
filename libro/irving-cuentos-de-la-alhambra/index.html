@@ -131,7 +131,7 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
   /* Escritorio: portada grande y descargas fijas a la izquierda, texto a la derecha. Celular: título, portada, descargas y texto. */
   .ficha{display:grid; grid-template-columns:320px minmax(0,1fr); grid-template-areas:"lado cabeza" "lado cuerpo"; column-gap:44px; align-items:start}
   .ficha .lado{grid-area:lado; position:sticky; top:20px} .ficha .cabeza{grid-area:cabeza} .ficha .cuerpo{grid-area:cuerpo; max-width:640px}
-  .ficha .lado .botones{flex-direction:column} .ficha .lado .btn{justify-content:center}
+  .ficha .lado .botones{flex-direction:column} .ficha .lado .btn{justify-content:center; text-align:center}
   @media (max-width:760px){.ficha{grid-template-columns:1fr; grid-template-areas:"cabeza" "lado" "cuerpo"} .ficha .lado{position:static} .ficha img{max-width:150px} .ficha .lado .botones{flex-direction:row}}
   .ficha img{width:100%; height:auto; aspect-ratio:2/3; object-fit:cover; border-radius:10px; background:var(--chip)}
   h1{font-size:clamp(28px,5vw,38px); line-height:1.15; margin:0 0 8px}
@@ -151,8 +151,20 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
   .circ{display:inline-flex; gap:4px; vertical-align:middle; margin-right:8px}
   .circ i{width:12px; height:12px; border-radius:50%; border:1px solid var(--muted); opacity:.45}
   .circ i.on{background:var(--oro); border-color:var(--oro); opacity:1}
-  ul.parecidos{padding-left:20px}
-  ul.parecidos li{margin:4px 0}
+  /* Enlaces (28-nov-2026, él: «están muy feos los subrayados»): en la prosa, subrayado fino, separado de la letra y
+     tenue, que toma el color entero al pasar el mouse; en listas de títulos, sin subrayado en reposo. */
+  a{text-decoration-thickness:1px; text-underline-offset:.22em; text-decoration-color:color-mix(in srgb, currentColor 35%, transparent); transition:text-decoration-color .15s}
+  a:hover{text-decoration-color:currentColor}
+  ul.parecidos{list-style:none; padding:0; margin:0 0 8px; border-top:1px solid var(--line)}
+  ul.parecidos li{margin:0; padding:9px 0; border-bottom:1px solid var(--line); color:var(--muted); font-size:16px; line-height:1.4}
+  ul.parecidos a{font-weight:600; font-size:17px; text-decoration:none}
+  ul.parecidos a:hover{text-decoration:underline}
+  p.ver-seccion{margin:10px 0 0}
+  p.ver-seccion a{font:600 16px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none}
+  p.ver-seccion a:hover{text-decoration:underline}
+  .creditos{margin-top:28px; padding-top:14px; border-top:1px solid var(--line)}
+  .creditos .meta{margin:0 0 6px; font-size:14px}
+  .creditos a{color:inherit}
 
   footer{border-top:1px solid var(--line); padding:40px 0 26px; color:var(--muted); font:14px/1.55 var(--letra); font-size-adjust:.46}
   footer a.auspicio{display:inline-flex; align-items:center; gap:6px; vertical-align:bottom} footer a.auspicio img{border-radius:4px; flex:none}
@@ -275,13 +287,25 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
   .ficha img{border-radius:2px 5px 5px 2px; box-shadow:0 1px 1px rgba(30,15,5,.25), 0 12px 18px -10px rgba(30,15,5,.55)}
   footer{background:var(--madera-pie); color:var(--en-madera); border-top:3px solid var(--filete)}
   footer a, footer nav a{color:#e9c26a}
+  .comentarios{list-style:none; margin:0; padding:0; display:grid; gap:12px}
+  .comentarios li{border-left:3px solid var(--line); padding:2px 0 2px 12px}
+  .comentarios li.vacio{border:0; padding:0}
+  .comentarios p{margin:0; white-space:pre-line}
+  .comentarios .meta{margin:4px 0 0}
+  form.comentar{display:grid; gap:10px; max-width:620px; margin-top:16px}
+  form.comentar label{display:grid; gap:4px; font-weight:600; font-size:15px}
+  form.comentar input, form.comentar textarea{font:inherit; font-weight:400; padding:10px 12px; border:1px solid var(--line); border-radius:10px; background:var(--card, transparent); color:inherit}
+  form.comentar textarea{min-height:110px; resize:vertical}
+  form.comentar .btn{justify-self:start}
+  form.comentar .meta, form.comentar .estado{margin:0}
+  .oculto{position:absolute; left:-9999px}
+  .estado{font-size:15px; min-height:20px} .estado.ok{color:var(--oro); font-weight:600} .estado.err{color:var(--vino); font-weight:600}
 </style>
 </head>
 <body>
 <header><div class="wrap barra"><a class="marca" href="../../"><img src="../../img/favicon.svg" alt="" width="28" height="28">Proyecto Fénix</a><nav class="menu" id="menu" aria-label="Menú principal"><a href="../../#biblioteca" data-i18n="nav.biblioteca">Biblioteca</a>
-      <a href="../../#todos" data-i18n="nav.todos">Todos los libros</a>
       <a href="../../#editorial" data-i18n="nav.editorial">Editorial</a>
-      <a href="../../#citas" data-i18n="nav.citas">Citas</a>
+      <a href="../../#citas" data-i18n="nav.citas" id="navCitas">Citas</a>
       <details class="mas" id="menuMas">
         <summary data-i18n="nav.colaborar">Colaborar</summary>
         <div class="sub">
@@ -319,14 +343,25 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
       <h2>Valoración moral</h2>
       <p><span class="circ" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><strong>6 de 6</strong>: Sin inconvenientes. <a href="https://www.delibris.org/es/cuentos-de-la-alhambra" rel="noopener">Ver en delibris.org</a></p>
       <p class="meta">Tomada de delibris.org, un sitio de reseñas (no es un juicio oficial de la Iglesia): de 1 a 6 círculos; 6 es «Sin inconvenientes».</p>
+      <h2 id="comentarios">Comentarios</h2>
+      <ul class="comentarios" aria-live="polite" data-api="https://script.google.com/macros/s/AKfycbzsthnO_lR1DHjpt__Ri3wVb61zcMVIfG5sKV75ND81nYWrf2H7-_TKC4sSIGYB4wi9Ag/exec" data-id="irving-cuentos-de-la-alhambra" data-lang="es" data-anonimo="Anónimo" data-vacio="Todavía no hay comentarios. Sé el primero en contar qué te dejó este libro."><li class="meta vacio">Cargando comentarios…</li></ul>
+      <form class="comentar" method="post" action="https://script.google.com/macros/s/AKfycbzsthnO_lR1DHjpt__Ri3wVb61zcMVIfG5sKV75ND81nYWrf2H7-_TKC4sSIGYB4wi9Ag/exec" data-ok="¡Gracias! Tu comentario ya está publicado." data-enviando="Enviando…" data-fallo="No se pudo enviar. Inténtalo de nuevo en un momento.">
+        <input type="hidden" name="id_fenix" value="irving-cuentos-de-la-alhambra"><input type="hidden" name="idioma" value="es"><input type="hidden" name="volver" value="https://talcaldeg.github.io/fenix/libro/irving-cuentos-de-la-alhambra/#comentarios">
+        <input type="text" name="_honey" class="oculto" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label>Tu comentario<textarea name="comentario" required maxlength="2000"></textarea></label>
+        <label>Tu nombre (opcional)<input name="nombre" maxlength="60" autocomplete="nickname" placeholder="Si lo dejas en blanco, dice Anónimo"></label>
+        <button class="btn prim" type="submit">Enviar comentario</button>
+        <p class="meta">No necesitas iniciar sesión. Tu comentario se publica de inmediato; quitamos los que ofendan.</p>
+        <p class="estado" role="status"></p>
+      </form>
       <h2>Libros parecidos</h2>
       <ul class="parecidos"><li><a href="../irving-la-leyenda-de-sleepy-hollow/">La leyenda del Valle Encantado</a> · Washington Irving (trad. Carmen de Pinillos)</li><li><a href="../irving-rip-van-winkle/">Rip Van Winkle</a> · Washington Irving (trad. Carmen Torres Calderón Pinillos)</li><li><a href="../poe-metzengerstein/">Metzengerstein</a> · Edgar Allan Poe (trad. anónima)</li></ul>
       <h2>Más en Novelas</h2>
       <ul class="parecidos mas-cat"><li><a href="../../libro/balzac-eugenia-grandet/">Eugenia Grandet</a> · Honoré de Balzac (trad. Joaquín García Bravo)</li><li><a href="../../libro/pushkin-la-dama-de-pique/">La dama de pique</a> · Aleksandr Pushkin (trad. Julián Juderías)</li><li><a href="../../libro/dickens-los-ladrones-de-londres/">Los ladrones de Londres (Oliver Twist)</a> · Charles Dickens (trad. anónima)</li><li><a href="../../libro/manzoni-los-novios/">Los novios</a> · Alessandro Manzoni (trad. Juan Nicasio Gallego)</li><li><a href="../../libro/dickens-el-cantico-de-navidad/">El cántico de Navidad</a> · Charles Dickens (trad. Luis Barthe)</li><li><a href="../../libro/poe-el-escarabajo-de-oro/">El escarabajo de oro</a> · Edgar Allan Poe (trad. Manuel Cano y Cueto)</li></ul>
-      <p class="meta"><a href="../../categoria/novela/">Ver toda la sección (81 libros)</a></p>
+      <p class="ver-seccion"><a href="../../categoria/novela/">Ver toda la sección (93 libros) →</a></p>
       <div class="botones"><a class="btn" href="../../?abrir=irving-cuentos-de-la-alhambra">Abrir en la biblioteca</a><a class="btn" href="../../#biblioteca">Ver toda la biblioteca</a></div>
-      <p class="meta">Fuente: <a href="https://www.gutenberg.org/ebooks/52262" rel="noopener">Project Gutenberg, libro n.º 52262 (edición de Valencia, 1833; dominio público)</a></p>
-      <p class="meta">Portada: <a href="https://commons.wikimedia.org/wiki/File:Gustave_Vanaise_-_Court_of_the_Lions,_Granada.jpg" rel="noopener">Gustave Vanaise, «Patio de la Alhambra, Granada», 1887</a> (dominio público, Wikimedia Commons)</p>
+      <div class="creditos"><p class="meta">Fuente: <a href="https://www.gutenberg.org/ebooks/52262" rel="noopener">Project Gutenberg, libro n.º 52262 (edición de Valencia, 1833; dominio público)</a></p>
+      <p class="meta">Portada: <a href="https://commons.wikimedia.org/wiki/File:Gustave_Vanaise_-_Court_of_the_Lions,_Granada.jpg" rel="noopener">Gustave Vanaise, «Patio de la Alhambra, Granada», 1887</a> (dominio público, Wikimedia Commons)</p></div>
     </div>
   </div>
 </main>
@@ -353,6 +388,26 @@ document.getElementById("btnTema").onclick=function(){var o=r.dataset.theme?r.da
 b.onclick=async function(){var d=b.dataset,u=d.url;
 if(navigator.share){try{await navigator.share({title:d.titulo,text:d.texto,url:u})}catch(e){}return}
 try{await navigator.clipboard.writeText(u);document.getElementById("avisoCompartir").textContent=d.copiado}catch(e){prompt(d.copia,u)}};})();
+</script>
+<script>
+(function(){var u=document.querySelector("ul.comentarios[data-api]"),f=document.querySelector("form.comentar");if(!u||!f)return;
+var D=u.dataset,cargado=false;
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function fecha(s){var d=new Date(s);return isNaN(d)?"":d.toLocaleDateString(D.lang==="en"?"en-GB":"es-CL",{day:"numeric",month:"long",year:"numeric"})}
+function item(c,propio){var fe=fecha(c.fecha);return'<li'+(propio?' class="propio"':'')+'><p>'+esc(c.texto)+'</p><p class="meta">'+esc(c.nombre||D.anonimo)+(fe?" · "+esc(fe):"")+"</p></li>"}
+function vacio(){return'<li class="meta vacio">'+esc(D.vacio)+"</li>"}
+function cargar(){if(cargado)return;cargado=true;
+fetch(D.api+"?id="+encodeURIComponent(D.id)).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
+var cs=(j&&j.comentarios)||[],pr=Array.prototype.map.call(u.querySelectorAll("li.propio"),function(li){return li.outerHTML}).join("");
+u.innerHTML=pr+(cs.length?cs.map(function(c){return item(c)}).join(""):(pr?"":vacio()))}).catch(function(){if(!u.querySelector("li.propio"))u.innerHTML=vacio()})}
+if("IntersectionObserver"in window){var o=new IntersectionObserver(function(es){if(es.some(function(e){return e.isIntersecting})){o.disconnect();cargar()}},{rootMargin:"600px 0px"});o.observe(u)}else cargar();
+f.addEventListener("submit",async function(e){e.preventDefault();if(f._honey.value)return;
+var s=f.querySelector(".estado"),b=f.querySelector("button"),d=Object.fromEntries(new FormData(f));delete d._honey;delete d.volver;
+s.className="estado";s.textContent=f.dataset.enviando;b.disabled=true;
+try{var r=await fetch(f.action,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(d)});var j=await r.json();
+if(!j.ok||!j.comentario)throw 0;Array.prototype.forEach.call(u.querySelectorAll("li.vacio"),function(li){li.remove()});
+u.insertAdjacentHTML("afterbegin",item(j.comentario,true));s.className="estado ok";s.textContent=f.dataset.ok;f.reset()}
+catch(x){s.className="estado err";s.textContent=f.dataset.fallo}finally{b.disabled=false}});})();
 </script>
 <!-- AVISO_EPUB:inicio - En el celular el EPUB queda en Descargas sin abrirse: este aviso dice con qué aplicación leerlo. El mismo bloque lo pone herramientas/gen_estaticos.js en cada ficha. -->
 <style>

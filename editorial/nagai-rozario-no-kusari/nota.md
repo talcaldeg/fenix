@@ -1,0 +1,11 @@
+# Nota de esta edición
+
+Esta es una traducción al castellano, hecha por Proyecto Fénix, de *Rozario no kusari* (ロザリオの鎖), de Takashi Nagai (Matsue, 1908 - Nagasaki, 1951), médico radiólogo católico de Nagasaki. Nagai perdió a su esposa, Midori, en la bomba atómica del 9 de agosto de 1945. Enfermo de leucemia, escribió desde su cama, en el páramo de Urakami y luego en el Nyokodō, la casita de dos tatamis donde vivía con sus hijos Makoto y Kayano, estos ensayos breves sobre las ruinas de su ciudad, sus hijos, la fe y su oficio de científico. El libro se publicó en Tokio en 1948 y es de dominio público.
+
+La traducción se hizo desde el texto japonés de la biblioteca digital Aozora Bunko (tarjeta 54870), que sigue la edición de Chūō Shuppansha de 1959; la primera edición es de 1948. Comprende la obra completa, en sus cuarenta y seis secciones. Existió una traducción al castellano de 1952, *La cadena del rosario: diario de una víctima de la bomba atómica en Nagasaki* (Siglo de las Misiones), hoy inaccesible: no hemos podido consultarla, y esta versión no se apoya en ella. Los años de la era Shōwa se dejan como los da el autor, con el año occidental entre paréntesis.
+
+Las notas al pie son de esta edición. La mayoría identifica las citas de la Escritura y de las oraciones, que el autor trae en la versión japonesa antigua y que aquí siguen la redacción de la Biblia de la Universidad de Navarra; cuando el autor abrevia o parafrasea, la nota lo indica con «Cf.». Las marcadas «N. del E.» explican una palabra, un dato o una alusión japonesa, o corrigen un dato. Unas pocas aclaran, con el Catecismo de la Iglesia Católica, afirmaciones del autor que un lector de hoy podría leer mal sin contexto: se ciñen a lo que la Iglesia enseña y no discuten el resto. Las mayúsculas siguen el uso de opusdei.org: llevan mayúscula los pronombres Él, Tú y Ti referidos a Dios, y los posesivos y pronombres átonos (su, tu, le, lo, te) van en minúscula.
+
+La traducción se preparó con ayuda de inteligencia artificial, se cotejó tramo por tramo con el original japonés, la revisaron personas y se contrastó en sus pasajes doctrinales con el Catecismo de la Iglesia Católica. Si encuentra un error, puede avisarlo desde el sitio de Proyecto Fénix.
+
+Traducción de Proyecto Fénix, 2026. Se puede leer y compartir gratis, con crédito y sin fines de lucro.

@@ -1,5 +1,5 @@
 # APK de Android del Lector Fénix (app/): lo compila GitHub, no el PC.
-# Cada cambio a lector/ o app/ en main: compila y firma, lo prueba en un emulador (app/probar_emulador.sh)
+# Cada cambio a lector/ (salvo catalogo.json) o app/ en main: compila y firma, lo prueba en un emulador (app/probar_emulador.sh)
 # y, si pasa, lo publica como Release «lector-v<n>». El sitio enlaza siempre al último:
 # https://github.com/talcaldeg/fenix/releases/latest/download/lector-fenix.apk
 # La app compara su versionCode (= n) con el último Release para avisar «Hay versión nueva».
@@ -8,7 +8,10 @@ name: APK del Lector Fénix
 on:
   push:
     branches: [main]
-    paths: ["lector/**", "app/**", ".github/workflows/apk.yml"]
+    # lector/catalogo.json no cuenta: lo reescribe gen_estaticos.js con cada libro publicado y la app
+    # lo lee en línea desde el sitio (lector.js, CATALOGO); la copia del APK es solo respaldo sin red.
+    # Con él adentro, cada libro sacaba una versión nueva de la app sin cambio alguno (1-dic-2026).
+    paths: ["lector/**", "!lector/catalogo.json", "app/**", ".github/workflows/apk.yml"]
   workflow_dispatch:
 
 concurrency:

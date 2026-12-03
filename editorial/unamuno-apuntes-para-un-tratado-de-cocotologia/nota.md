@@ -1,0 +1,3 @@
+Unamuno publicó estos *Apuntes para un tratado de cocotología* como una pieza al final de *Amor y pedagogía* (Barcelona, Imprenta de Henrich y Cía., 1902). Atribuye el manuscrito al ficticio don Fulgencio, que aplica la erudición de un tratado científico a la pajarita de papel.
+
+Esta edición recoge la pieza íntegra tal como aparece en aquella impresión, con sus once secciones, nueve diagramas y el comentario final del narrador. No incluye la novela ni su epílogo. La división «Cierre del narrador» y los pies descriptivos de las figuras son editoriales. Se actualizan tildes y puntuación tipográfica sin adaptar la prosa ni quitar sus términos técnicos o sus citas extranjeras.

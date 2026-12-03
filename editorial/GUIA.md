@@ -178,6 +178,12 @@ uno.
     5.»), la traducción se suma en esa misma nota («Jn 15, 5. N. del E.: «Sin mí no pueden hacer
     nada».»); que la llamada exista no quiere decir que el pasaje esté traducido. Al revisar, se
     recorren todas las cursivas latinas del cuerpo, no solo las que no tienen llamada.
+25. **URL en las notas** (P. Sada, *Hacer sitio a Jesús*, nota 4: «Miguel de Cervantes, [La
+    gitanilla](https://es.wikisource.org/...)»; reporte del 2-dic). Ningún libro lleva URL: ni
+    en las notas, ni en la nota de la edición, ni como enlace `[texto](url)` en el fuente, que
+    `md_a_epub.py` no convierte y queda crudo. La nota da autor, obra y lugar («Miguel de
+    Cervantes, *La gitanilla*, en *Novelas ejemplares*»); dónde se verificó va al informe de
+    revisión, no al libro. `revisar_libros.py` rechaza el EPUB o PDF con «](http».
 
 ## Glosario
 
@@ -826,3 +832,109 @@ castellano llano.
   romanización Hepburn sin macrones (Ichiro, Ozasa, Tomonaga).
 - **Cifras**: años de la era Shōwa se dejan como en el original y, si aparecen, se agrega el año
   occidental entre paréntesis la primera vez: «el 30 de abril de Shōwa 23 (1948)».
+
+## La cadena del rosario (Takashi Nagai, *ロザリオの鎖*, 1948, desde el japonés)
+
+Original: texto de Aozora Bunko (tarjeta 54870; base: Chūō Shuppansha, 1959), partido en
+`fenix_fuentes/nagai-rozario/tramos/rozario_NN_secAA-BB.txt`; la salida va en
+`editorial/nagai-rozario-no-kusari/rozario_NN_secAA-BB.md` (mismo nombre base). Es la colección
+de ensayos breves que Nagai escribió en 1947-1948 desde su cama en el Nyokodō, ya enfermo de
+leucemia: recuerdos de la vida entre las ruinas de Urakami, de sus hijos Makoto y Kayano, de su
+fe y de su oficio de radiólogo. Mismo autor, misma época y misma voz que *Dejar a esta niña*.
+
+**Rige entera la guía de *Dejar a esta niña* (`fenix_fuentes/nagai-kono-ko/GUIA_nagai.md`)**:
+fidelidad, nombres (Makoto, Kayano, Midori, el Nyokodō, Urakami), glosario, habla de los niños,
+poesía, citas bíblicas con `navarra.py`, otras citas, diálogo, tratamiento, puntuación japonesa,
+decisiones fijas y cifras. Lo que sigue es lo propio de este libro y manda sobre aquella si
+chocan.
+
+- **Encabezados**: `## 自序` (gran título, 大見出し) y `### あかぎれ` (subtítulo, 中見出し) se
+  traducen breves y concretos, conservando el nivel `##` o `###`. Fijos: ロザリオの鎖 → La cadena
+  del rosario; 自序 → Prólogo del autor; 死床日記 → Diario desde el lecho; スイート・ホーム →
+  Hogar, dulce hogar; 鐘 → La campana; 幸いなるかな泣く人 → Bienaventurados los que lloran (con
+  Navarra, Mt 5, 4 en nota); 科学者の信仰 → La fe de un científico; ねずみ星を知らず → El ratón no
+  conoce las estrellas; 父の落第記 → Cuando papá suspendió; 娘カヤノの養女話 → Kayano y la
+  propuesta de adopción; 父母の思い出 → Recuerdos de mis padres; 人形問答 → Preguntas sobre una
+  muñeca. Los subtítulos numerados de 夢 (一, 二, 三) van como `### I`, `### II`, `### III`. El
+  subtítulo «──小学生に──» de 基本 va `### A los escolares`.
+- **El prólogo**: la fecha y la firma del final («昭和二十三年三月二十五日／長崎浦上の住人／永井隆»)
+  van en líneas separadas, alineadas como cierre: «25 de marzo de Shōwa 23 (1948)», «Un vecino de
+  Urakami, en Nagasaki», «Takashi Nagai». La línea sobre quién pasó en limpio el manuscrito
+  (吉田イサエさん) se traduce: «Pasó en limpio el manuscrito la señora Isae Yoshida.».
+- **Términos de este libro**: ロザリオ → rosario; 鎖 → cadena (la de la campana en 鐘 también:
+  el título juega con las dos); お告げの祈り → el ángelus; 浦上天主堂の鐘 → las campanas de la
+  catedral de Urakami (la «campana de Ángelus»); 従軍司祭 → capellán militar; 神官 → sacerdote
+  sintoísta (nunca «sacerdote» a secas: el diálogo de 透視室 depende de eso); 透視 → radioscopia;
+  透視室 → la sala de radioscopia; 慰霊祭 → misa por los difuntos si es católico, «ceremonia por
+  los difuntos» si no; 祭詞 → oración fúnebre; 煉獄 → purgatorio; 復員兵 → soldado desmovilizado;
+  銭 → sen (moneda; «cinco sen»); 丸ぼうろ → *marubōro*, galleta redonda de Saga (la primera vez,
+  en cursiva con la glosa en el texto); 水瓜 → sandía; へちま → esponja vegetal (lufa).
+- **Palabras hoy ofensivas**: めくら → ciego (sin peyorativo); lo mismo con cualquier término de
+  discapacidad o de origen que hoy hiera: se traduce con la palabra neutra actual, sin nota.
+- **Nombres nuevos** (Hepburn sin macrones): プルダン神父 → el padre Prudhon (si en otro tramo
+  aparece otra grafía, se unifica con esta); 山田さん → el señor Yamada; 中村君 → Nakamura;
+  熊野先生 → el maestro Kumano (maestro de Nagai; «el profesor Kumano» si es en la universidad);
+  井上, 山下 → Inoue, Yamashita.
+- **Oraciones**: el padrenuestro y el ángelus que se rezan en 鐘 van con el texto litúrgico
+  castellano habitual («Padre nuestro, que estás en el cielo, santificado sea tu nombre, venga a
+  nosotros tu reino...»; «En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.»),
+  partidos como en el original, cada trozo entre comillas.
+- **Sonidos**: «カーン、カーン、カーン……» → «¡Tan, tan, tan...!»
+- **Énfasis** (傍点 del original, perdido en el texto plano): «こま» (en 死床日記) y «今のうちに»
+  van en cursiva.
+- **Ciencia**: Nagai habla de rayos X, radioscopia, evolución, química (azúcar y sacarina). Se
+  traduce exacto, con el término técnico castellano actual; no se corrige lo que hoy la ciencia
+  dice distinto (eso lo ve la auditoría y, si hace falta, una nota del editor).
+
+## La princesita (Burnett, *A Little Princess*, 1905, desde el inglés)
+
+Original: Project Gutenberg n.º 146 (espejo gutenberg.pglaf.org, 1-dic-2026), partido en tramos en
+`fenix_fuentes/princesita/tramos/NN_cX.txt`; la salida va en
+`editorial/burnett-a-little-princess-es/NN_cX.md` (mismo nombre). Se omite el «Summary» de
+Gutenberg. Novela para niños y grandes, de prosa sencilla y cálida, como *El jardín secreto*:
+frases claras, sin cultismos (error 15), que un niño de diez años pueda leer en voz alta. Las rayas
+largas y los «--» del original pasan a comas, paréntesis, puntos o puntos suspensivos; cursiva
+(`_texto_`) → `*texto*`.
+
+- Encabezados: cada capítulo empieza con `## <romano>. <título>` donde el original pone su número.
+  Un capítulo partido en dos tramos (15a, 15b) lleva el encabezado solo en el primero. Títulos
+  fijos: I. Sara; II. Una lección de francés; III. Ermengarde; IV. Lottie; V. Becky; VI. Las minas
+  de diamantes; VII. Otra vez las minas de diamantes; VIII. En el desván; IX. Melquisedec;
+  X. El caballero de la India; XI. Ram Dass; XII. Al otro lado de la pared; XIII. Una del pueblo;
+  XIV. Lo que Melquisedec oyó y vio; XV. La Magia; XVI. La visita; XVII. «¡Es la niña!»;
+  XVIII. «Traté de no serlo»; XIX. Anne. El cartel «MISS MINCHIN, Select Seminary for Young
+  Ladies» → «SEÑORITA MINCHIN / Internado Selecto para Señoritas».
+- Nombres sin traducir: Sara Crewe, el capitán Crewe, la señorita Minchin, la señorita Amelia,
+  Ermengarde St. John (el señor St. John), Lavinia, Jessie, Lottie, Becky, Emily (la muñeca), Ram
+  Dass, el señor Carrisford, el señor Carmichael (la señora Carmichael), el señor Barrow, Anne,
+  monsieur Dufarge, y los apodos de la familia vecina (Montmorency, Guy Clarence, Veronica Eustacia,
+  etc.). Melchisedec → Melquisedec (la rata; «la señora Melquisedec»). The Large Family → la
+  Familia Numerosa. The Indian Gentleman → el caballero de la India. Missee Sahib → Missee Sahib.
+  «The Little Missus» → «la Señorita Pequeña». Mr./Mrs./Miss → señor, señora, señorita; «Miss
+  Sara» → «la señorita Sara».
+- Glosario: show pupil → alumna modelo; parlour boarder → interna de lujo (la que tiene salita y criada propias); seminary / school → internado o colegio; schoolroom → sala de estudio; attic →
+  desván, siempre; garret → buhardilla; scullery-maid → ayudante de cocina; drudge → criada para
+  todo; princess → princesa; Your Highness → Alteza; the populace → el pueblo; the Bastille → la
+  Bastilla; prisoner → prisionera; diamond mines → minas de diamantes; lascar → lascar; doll →
+  muñeca; bun → bollo; currant buns → bollos de pasas; sixpence → seis peniques; fourpence →
+  cuatro peniques; shilling → chelín; pound → libra; the Magic → la Magia (con mayúscula cuando
+  Sara la nombra así); to pretend / to suppose (el juego de Sara: «Suppose...», «I pretend...») →
+  «imaginar», «hacer como que», «¿y si...?», siempre del lado del juego, nunca «fingir» con
+  sentido de mentira; «I tried not to be» → «Traté de no serlo».
+- Tratamiento: Sara y los niños se tutean entre sí; los mayores tutean a los niños (también la
+  señorita Minchin, incluso cuando la llama «señorita Crewe» con frialdad) y a Becky; los niños
+  tratan de «usted» a los mayores; Becky trata a Sara de «usted» y «señorita» siempre, y Sara a
+  Becky de «tú»; el capitán Crewe y Sara se tutean; Ram Dass trata a Sara de «usted»; los mayores
+  entre sí, «usted». Plural: «ustedes».
+- **El habla de Becky** (cockney: «makin'», «'ere», «ain't») y de la panadera: registro popular
+  sencillo, con giros y sintaxis de gente humilde («la señorita es tan buena», «no hay caso»,
+  «¡qué cosa más linda!»), sin formas fonéticas cortadas ni regionalismos de un país. El inglés
+  chapurreado de Ram Dass, frases cortas y simples, sin deformar palabras.
+- Francés: las frases que Sara dice en francés quedan en francés, en cursiva si el original las
+  destaca; el texto mismo las explica o se entienden por el contexto. No se agrega nota.
+- Diálogo con verbo de decir después: coma tras el cierre de comillas, también tras ? o ! (RAE):
+  «¿Vienes?», preguntó. Sin verbo de decir, punto. El punto final va siempre fuera de la comilla de
+  cierre, también al final del párrafo: «Es mía». / «¿Vienes?».
+- Dios: mayúsculas con la regla de arriba («Dios la bendiga»; «su Dios», en boca de Ram Dass, igual
+  con mayúscula). «Good God!» → «¡Dios mío!».
+- Notas al pie: no se agregan; el revisor las pone después, si hacen falta.

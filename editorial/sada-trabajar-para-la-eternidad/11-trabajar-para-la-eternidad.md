@@ -12,7 +12,7 @@ La crónica que cuenta esta historia termina con una moraleja: también nuestro 
 
 ### Un trabajo que llega a la eternidad
 
-Esta lección de historia nos sirve en estos días en que celebramos a san Josemaría, porque él vino a recordarle al mundo la trascendencia del trabajo. Pero la mira desde otro ángulo. Ninguno de nosotros va a hacer, seguramente, un invento que dure siglos. San Josemaría habla de algo mucho más hondo: la trascendencia que, a través del trabajo, puede tener tu vida cara a la eternidad, cara a Dios.
+Esta lección de historia nos sirve para mirar a san Josemaría, que vino a recordarle al mundo la trascendencia del trabajo. Pero la mira desde otro ángulo. Ninguno de nosotros va a hacer, seguramente, un invento que dure siglos. San Josemaría habla de algo mucho más hondo: la trascendencia que, a través del trabajo, puede tener tu vida cara a la eternidad, cara a Dios.
 
 Lo que Dios le hizo comprender al fundar el Opus Dei se puede resumir en que Cristo esté en la cumbre de todas las actividades humanas. San Josemaría lo oyó como dicho por el Señor: «si vosotros me colocáis en la cumbre de todas las actividades de la tierra»[^1]. Que Jesús esté presente en cualquier trabajo honrado de los hombres, en todos.
 

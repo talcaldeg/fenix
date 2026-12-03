@@ -66,6 +66,11 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`).
   y Copilot) de las páginas con fecha de hoy; `--todas` manda el sitemap entero. El `robots.txt` y la señal de contenido para IA
   (`Content-Signal: search=yes,ai-input=yes,ai-train=yes`, igual que verumdata.cl) viven en la
   raíz del repo `talcaldeg.github.io`, que también apunta a este sitemap.
+- **Leer en línea** (2-dic-2026): una ficha con `leerEnLinea: true` (y EPUB de `md_a_epub.py`) publica el
+  libro entero, una página liviana por capítulo en `libro/<id>/leer/<slug>/`, con sus notas, indexable y en el
+  sitemap, para que quien busca en Google una frase del libro llegue a Fénix. `gen_estaticos.js` corre
+  `herramientas/lectura_html.py` (deja `leer/<archivo>.json`) y quita «Hojear» de esa ficha. Empezó con los
+  tomos de medita.cc; se suma un libro poniéndole la marca.
 - **Diseño de biblioteca** (9-nov-2026): papel y tinta donde se lee; madera solo en la cabecera, las
   repisas bajo las portadas y el pie. La madera es `img/madera/nogal.webp`, dibujada por
   `herramientas/madera.py` (anillos, poros y tono; empalma por los cuatro lados) y teñida con
@@ -264,18 +269,12 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`).
   una ficha quedó en `null` estando en el índice o con otro valor; `--arreglar` lo escribe en
   `datos.js`. Un falso cruce se declara en `FENIX.sinDelibris` (`{ id, porque }`).
   La biblioteca se ve en modo lista con esa valoración en cada fila.
-- Todos los libros (`#todos`, ficha en `#obra/<id de Open Library>`): catálogo mundial en el
-  idioma de la página, consultado en vivo a la API de Open Library (obras con edición en
-  español, o en inglés en el sitio EN). La ficha muestra la valoración de Delibris, los derechos
-  de autor estimados por la regla chilena (vida del autor + 70 años, con el año de muerte de
-  Open Library), y descarga si el libro está en Fénix (mismo título sin subtítulo y algún nombre
-  del autor en común) o un botón «Solicitar este libro» (FormSubmit) si no.
 - Índice de Delibris: delibris.org no permite consultarse desde otro sitio, así que
   `herramientas/delibris_indice.py` recorre su buscador por género (respetando su pausa de 10 s;
   el recorrido entero tarda unas 13 horas) y deja `delibris/<clave>.json`. Es incremental:
   guarda cada página en `herramientas/.cache_delibris/` (fuera de git) y sigue donde quedó. Para
-  sumar las reseñas nuevas: `--refrescar 3`. La clave del trozo se calcula igual en
-  `claveDelibris` de `index.html`.
+  sumar las reseñas nuevas: `--refrescar 3`. El índice permite comprobar las valoraciones
+  bibliográficas de las fichas antes de publicar.
 - Citas (`#citas`): todas las `citas` de las fichas en el idioma de la página (las de un libro
   en otro idioma no se muestran), con buscador y categoría; cada una lleva a la ficha de su libro.
   La portada muestra una «Cita del día» que cambia a medianoche y recorre todas antes de repetir.
@@ -285,6 +284,18 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`).
   «Solicitar una corrección» abre el formulario de errores con ese libro ya elegido.
 - Formularios (salvar un libro, error, contacto): FormSubmit, destino en
   `FENIX.contacto.formularios`. El enlace de donación va en `FENIX.contacto.donar`.
+- Comentarios de lectores (28-nov-2026): se publican al tiro y la revisión de ofensivos es posterior. La
+  ficha (index.html) y la página del libro traen un formulario sin inicio de sesión (nombre opcional; vacío
+  dice «Anónimo») que envía al Apps Script de `herramientas/comentarios_gs/` (URL en
+  `FENIX.contacto.comentarios`); este agrega la fila (fecha, id_fenix, nombre, texto, idioma) a la Google
+  Sheet «Fénix - comentarios» de talcaldeg@gmail.com, con honeypot, largo máximo y un tope de 40 envíos cada
+  10 minutos, y devuelve el comentario, que aparece arriba al tiro. La lista se pide a la misma URL
+  (`?id=<id>`) sin frenar la carga: en la ficha al abrirla y en la página estática al acercarse a
+  `#comentarios`. Revisar: `python herramientas/comentarios.py revisar [--dias N]` y `borrar <fila>`; lo
+  borrado deja de verse en a lo más un minuto, sin regenerar ni publicar el sitio. Cambiar el backend: editar
+  `Codigo.gs` y correr `python herramientas/comentarios_gs/desplegar.py` (versión nueva, misma URL; usa el
+  token de `Drive\drive_cuentas.py personal`). `revisar_diseno.py` intercepta el Apps Script y prueba lista,
+  carga diferida y envío en ambas vistas.
 - Donar es página aparte, `dona/` y `dona/en/` (la arma `gen_estaticos.js`; `#dona` lleva ahí), para
   que al compartirla por WhatsApp salga su imagen (`img/compartir-dona*.jpg`, de
   `imagen_compartir.py --dona`) y no la de la portada. Sus textos van en `DONA_TX`.

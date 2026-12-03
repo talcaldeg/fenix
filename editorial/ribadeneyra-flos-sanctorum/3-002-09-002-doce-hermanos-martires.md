@@ -1,0 +1,5 @@
+## La vida de los santos doce hermanos, mártires
+
+*[A 1 de septiembre.]*
+
+1. El mismo día que la Iglesia celebra la fiesta de san Gil hace conmemoración de doce hermanos, mártires, los cuales fueron africanos de nación, naturales de una ciudad llamada en latín *Adrumetum*, que hoy dicen que se llama Sisa, aunque no falta quien la llame Toulb y otros Macometa. Los nombres de estos valerosos guerreros del Señor fueron Donato, Félix, Aconcio, Honorato, Fortunato, Sabiniano, Septimio, Januario, Félix II, vital, Sátiro y Repósito. Eran de noble linaje y todos bien enseñados en letras humanas y divinas. Fueron presos en África y después traídos a Italia, a la ciudad de Benevento, en donde acabaron el curso de su glorioso martirio, aunque en diferentes días, siendo emperador de Roma Valeriano; y antes de darles la muerte, los atormentaron con muchos y atroces tormentos. Escribió en verso heroico su martirio Alfano, arzobispo de Salerno, que está en el séptimo tomo de Surio. También escribió de ellos Anastasio, bibliotecario, como lo dice Pedro Galesino en las anotaciones de su martirologio; y el Romano y César Baronio en sus anotaciones hacen de ellos mención.

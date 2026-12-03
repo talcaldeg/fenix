@@ -55,10 +55,10 @@ NOTA = re.compile(r'<(\w+)\b[^>]*(?:epub:type="(?:footnote|endnote|rearnote)"|cl
 CURSIVA = re.compile(r"<(?:em|i|cite)\b|font-style:\s*italic")
 from sin_gutenberg import RESTO as MARCA_PG  # noqa: E402  (lo que deja Gutenberg; citarlo como fuente no cae)
 # posesivos y átonos con mayúscula tras minúscula o coma. No cuentan tras dos puntos (saludo de
-# carta), ante otra mayúscula («Su Majestad», «Le Petit Prince») ni el «Suyo» que firma una carta.
+# carta), ante otra mayúscula («Su Majestad», «Le Petit Prince»), en «Tu es Petrus» ni en el «Suyo» que firma una carta.
 MAYUSCULA_VIEJA = re.compile(
-    r"(?<=[a-záéíóúüñ,;)] )(?:Su|Sus|Suyo|Suya|Suyos|Suyas|Tu|Tus|Tuyo|Tuya|Tuyos|Tuyas|Le|Lo|Te|Os|"
-    r"Contigo|Vuestro|Vuestra|Vuestros|Vuestras)\b(?!\s+(?:[A-ZÁÉÍÓÚÑ]|respetuo|afectísim|atent|bagatele))"
+    r"(?<=[a-záéíóúüñ,;)] )(?!Tu es Petrus\b)(?:Su|Sus|Suyo|Suya|Suyos|Suyas|Tu|Tus|Tuyo|Tuya|Tuyos|Tuyas|Le|Lo|Te|Os|"
+    r"Contigo|Vuestro|Vuestra|Vuestros|Vuestras)\b(?!\s+(?:[A-ZÁÉÍÓÚÑ]|respetuo|afectísim|atent|bagatele|retour))"
     r"|(?<=[a-záéíóúñ])(?:Le|Lo|Te|Os)\b")
 
 
@@ -200,8 +200,12 @@ def revisar_epub(ruta: Path, creditos: dict) -> list:
             # Llamadas y notas de pareja: un `[^edl1]` en el sumario salía literal y dos tramos con
             # la misma etiqueta repetían el id de la llamada (Marmion, 15-nov-2026).
             pag = nombre.rpartition("/")[2]
-            if (lit := re.search(r"\[\^\w+\]", t)):
-                E.append(f"{pag}: llamada sin convertir «{lit.group(0)}»")
+            if (lit := re.search(r"\[\^", t)):
+                E.append(f"{pag}: nota sin convertir «{re.sub(r'\s+', ' ', t[max(0, lit.start() - 20):lit.start() + 40])}»")
+            # Enlace Markdown crudo: «[La gitanilla](https://...)» se veía con la URL entera en las
+            # notas; en el libro va solo la obra y el lugar (él, P. Sada, 2-dic-2026).
+            if (url := re.search(r"\]\s*\(\s*https?:", t)):
+                E.append(f"{pag}: enlace Markdown con URL a la vista «{re.sub(r'\s+', ' ', t[max(0, url.start() - 30):url.start() + 30])}» (dejar solo el texto en el fuente)")
             ids = re.findall(r'\bid="([^"]+)"', t)
             if (rep := sorted({i for i in ids if ids.count(i) > 1})):
                 E.append(f"{pag}: ids repetidos {', '.join(rep[:5])}")
@@ -229,7 +233,9 @@ def revisar_epub(ruta: Path, creditos: dict) -> list:
         if nota and "Proyecto Fénix" in z.read(nota).decode("utf-8", "replace"):
             for nombre in nombres:
                 if nombre.endswith((".xhtml", ".html", ".htm")):
-                    t = html.unescape(re.sub(r"<[^>]+>", "", z.read(nombre).decode("utf-8", "replace")))
+                    marcado = z.read(nombre).decode("utf-8", "replace")
+                    marcado = re.sub(r"<br\s*/?>|</(?:li|p|h[1-6]|div|section|ol|ul)>", "\n", marcado)
+                    t = html.unescape(re.sub(r"<[^>]+>", "", marcado))
                     for m in MAYUSCULA_VIEJA.finditer(t):
                         divinas += 1
                         ej_d = ej_d or re.sub(r"\s+", " ", t[max(0, m.start() - 30):m.end() + 15])
@@ -320,6 +326,12 @@ def revisar_pdf(ruta: Path, creditos: dict) -> list:
     paginas = [i + 1 for i in range(d.page_count) if MARCA_PG.search(d[i].get_text())]
     if paginas:
         E.append(f"encabezado o licencia de Gutenberg en las páginas {paginas[:5]} (rehacer con epub_a_pdf.py)")
+    sueltas = [(i + 1, re.sub(r"\s+", " ", p.get_text()[max(0, k - 20):k + 40]))
+               for i, p in enumerate(d) if (k := p.get_text().find("[^")) >= 0]
+    if sueltas:
+        E.append(f"nota sin convertir («[^» literal) en las páginas {[n for n, _ in sueltas[:5]]}, p. ej. «{sueltas[0][1]}» (corregir el fuente y rearmar con md_a_epub.py)")
+    if (urls := [i + 1 for i, p in enumerate(d) if re.search(r"\]\s*\(\s*https?:", p.get_text())]):
+        E.append(f"enlace Markdown con URL a la vista en las páginas {urls[:5]} (dejar solo el texto en el fuente y rearmar)")
     deformadas = []
     for i, p in enumerate(d):
         area = p.rect.width * p.rect.height
