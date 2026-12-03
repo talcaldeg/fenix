@@ -1,0 +1,5 @@
+Esta edición reproduce íntegra *El capitán Veneno*, novela de Pedro Antonio de Alarcón publicada en 1881. El texto base es la octava edición, impresa en Madrid en 1905 por el Establecimiento Tipolitográfico Sucesores de Rivadeneyra, según la transcripción de la Biblioteca Virtual Miguel de Cervantes. Incluye la dedicatoria a Manuel Tamayo y Baus y los veintisiete capítulos de las cuatro partes. *Historia de mis libros*, que se imprime a continuación en ese volumen, es un ensayo distinto y no forma parte de la novela.
+
+Se han actualizado tildes, ortografía y signos de diálogo, sin resumir ni suavizar el relato. Se conserva el vocabulario de época, incluido un insulto antijudío pronunciado por un personaje, que no expresa un juicio de la edición. El texto se preparó con ayuda de inteligencia artificial y se cotejó con la fuente y con la edición estadounidense de 1920, sin mezclar sus variantes.
+
+El texto de Pedro Antonio de Alarcón es de dominio público. Esta edición digital de Proyecto Fénix, 2026, se puede copiar y difundir libremente.

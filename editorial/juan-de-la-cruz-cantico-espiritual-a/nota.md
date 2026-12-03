@@ -1,0 +1,7 @@
+Esta edición reúne el prólogo, las treinta y nueve canciones y todas las declaraciones del *Cántico espiritual* en la redacción de Sanlúcar. Para el texto se siguió el primer *Cántico* del tomo III de las *Obras de san Juan de la Cruz*, editadas por Silverio de Santa Teresa en Burgos, Editorial Monte Carmelo, 1930, pp. 3 a 180. El orden y el texto no se mezclan con la redacción B de Jaén, que tiene cuarenta canciones y se publica por separado.
+
+El testimonio de Sanlúcar contiene correcciones y adiciones del autor. Se siguen las adiciones que el impreso incorpora en el cuerpo; las advertencias que el testigo transmite al margen se distinguen del texto principal. No se reproduce la selección de variantes de Silverio ni se completan por conjetura las lecturas dudosas. La numeración de capítulos y párrafos facilita el cotejo; las declaraciones de las canciones XIII y XIV y de las XXIX y XXX se imprimen juntas, como en la fuente.
+
+Se han conservado la distribución de voces, los versos, los lemas y las citas bíblicas en latín. Se revisaron las grafías, las tildes y las mayúsculas según los criterios editoriales de Fénix sin cambiar la lectura del original. Preparada con ayuda de inteligencia artificial y cotejada con el facsímil.
+
+El texto de san Juan de la Cruz es de dominio público. Esta edición digital de Proyecto Fénix, 2026, se puede copiar y difundir libremente. Edición al cuidado de Tomás Alcalde.

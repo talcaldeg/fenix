@@ -1,0 +1,3 @@
+Hans Christian Andersen publicó este cuento el 24 de marzo de 1859, en la tercera colección de la primera serie de *Nye Eventyr og Historier*. Esta traducción se hizo directamente del danés. Conserva completo el cuento, con sus seis separaciones, la copla que recuerda Johanne y la despedida final del viento. El título español mantiene la forma «Waldemar» con que se conoce el relato; en el texto se conserva el nombre danés «Valdemar Daae».
+
+La traducción se preparó con ayuda de inteligencia artificial y se cotejó con el original danés. Edición al cuidado de Tomás Alcalde. El texto original es de dominio público; la traducción de Proyecto Fénix se publica con licencia CC BY-NC-SA 4.0.

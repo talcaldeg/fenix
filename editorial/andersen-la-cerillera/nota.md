@@ -1,0 +1,3 @@
+Hans Christian Andersen publicó este cuento en diciembre de 1845, en el *Dansk Folkekalender* para 1846. Lo recogió después en *Nye Eventyr*, en 1848. Esta traducción de Proyecto Fénix se hizo directamente del texto danés de la versión recogida en 1848, cotejado en la Biblioteca Real de Dinamarca. Conserva el cuento completo, incluidas las cuatro visiones y la mañana final.
+
+La traducción se preparó con ayuda de inteligencia artificial y se cotejó con el original danés. Edición al cuidado de Tomás Alcalde. El texto original es de dominio público; la traducción de Proyecto Fénix se publica con licencia CC BY-NC-SA 4.0.

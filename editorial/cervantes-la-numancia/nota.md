@@ -1,0 +1,3 @@
+Las cuatro jornadas se reproducen íntegramente a partir de Rodolfo Schevill y Adolfo Bonilla, *Comedias y entremeses*, tomo V, Madrid, 1920, pp. 103–204. Se conservan la ortografía histórica, el reparto, las acotaciones y las lecturas que los editores ponen entre corchetes o paréntesis. Las variantes de la edición de Sancha de 1784 no se incorporan al texto.
+
+No se incluyen las llamadas del aparato crítico de 1920 ni sus indicadores de página, folio y verso. Esta edición presenta la tragedia como obra independiente; en el catálogo de Fénix también forma parte del volumen *Viaje al Parnaso*. Edición al cuidado de Tomás Alcalde.

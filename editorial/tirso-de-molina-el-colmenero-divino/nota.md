@@ -1,0 +1,7 @@
+Este volumen reúne el reparto, la canción inicial, la loa y el auto sacramental de Tirso de Molina. La obra se imprimió en *Deleitar aprovechando* (Madrid, Imprenta Real, 1635). La suelta histórica conservada en la Universidad de Sevilla, sin año de imprenta, anuncia en portada que la representó Pinedo en 1621: esta es la fecha de representación indicada por el impreso, no la del ejemplar.
+
+Seguimos la transcripción digital de la comunidad de Wikisource y la comparamos con la suelta de Sevilla, signatura A 250/194(09), y, para el auto, con la colección de Eduardo González Pedroso (Madrid, Rivadeneyra, 1865). No confundimos testimonios: entre otras variantes, los impresos dicen «a nueso valle» donde la lectura digital trae «a nuestro valle». Conservamos la lectura digital, salvo errores de conversión inequívocos comprobados en los impresos. No se incorporan prólogos, notas ni enmiendas de ediciones críticas modernas.
+
+Se conservaron las voces, acotaciones, versos repartidos, cantos y formas rústicas. Se revisaron la puntuación, las tildes y las mayúsculas de la edición con ayuda de inteligencia artificial. Edición al cuidado de Tomás Alcalde.
+
+La obra de Tirso es de dominio público. Se acredita a los colaboradores de Wikisource en las revisiones 1291782, 1307088, 1307089 y 1306602; la adaptación de esa transcripción se ofrece bajo Creative Commons Atribución-CompartirIgual 4.0 Internacional.

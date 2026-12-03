@@ -1,0 +1,5 @@
+Esta edición reproduce íntegro el texto narrativo de *El sombrero de tres picos*, novela de Pedro Antonio de Alarcón publicada en 1874. Los treinta y seis capítulos proceden de la edición de Madrid, Imprenta de Pérez Dubrull, 1882, según la transcripción de la Biblioteca Virtual Miguel de Cervantes. Preceden al relato, como piezas de la primera edición, la dedicatoria a José Salvador de Salvador y el prefacio del autor, tomados de la edición madrileña de Medina y Navarro, 1874, digitalizada por la Biblioteca de Andalucía.
+
+Se conserva el texto de la edición escogida y el habla de los personajes. Se regularizan la ortografía y la puntuación, y no se incorporan las notas modernas del testimonio digital. El cotejo con la edición escolar neoyorquina de 1907 reveló que abrevia algunos pasajes; por eso no se usó como base. El trabajo se preparó con ayuda de inteligencia artificial.
+
+El texto de Pedro Antonio de Alarcón y la pintura de Francisco de Goya y Lucientes son de dominio público. Esta edición digital de Proyecto Fénix, 2026, se puede copiar y difundir libremente.

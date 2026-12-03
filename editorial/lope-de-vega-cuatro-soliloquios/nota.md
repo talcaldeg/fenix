@@ -1,0 +1,5 @@
+Lope de Vega dirige a Cristo crucificado estos cuatro poemas de arrepentimiento y esperanza. Los escribió después de recibir el hábito de la Tercera Orden de Penitencia de san Francisco. La primera edición conocida se publicó en Valladolid, en 1612.
+
+Esta edición reproduce íntegramente los cuatro soliloquios: ochenta redondillas, trescientos veinte versos. Se ha cotejado con el impreso de Antonio de Sancha, Colección de las obras sueltas de Lope de Vega, tomo XIII, Madrid, 1777, págs. 471–484. Se incluye la portadilla de ese testigo y se conservan la división y el orden de los versos, las formas históricas significativas y las expresiones del original. La ortografía, la acentuación, la puntuación y las mayúsculas se han actualizado con criterio editorial. No se han incorporado las ampliaciones en verso y en prosa de los posteriores Soliloquios amorosos.
+
+Edición al cuidado de Tomás Alcalde para Proyecto Fénix, con asistencia de inteligencia artificial para la transcripción y los controles de integridad.

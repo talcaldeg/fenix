@@ -1,0 +1,3 @@
+Hans Christian Andersen publicó este cuento en noviembre de 1843, en la primera colección del primer tomo de *Nye Eventyr*. El tomo lleva 1844 en la portada. Esta edición traduce el cuento completo directamente del danés, desde la escena de la cigüeña hasta la última frase del cisne. En el diálogo con la pata vieja, la «temporada de la feria» alude al tiempo de festejos del parque de Dyrehaven, cerca de Copenhague.
+
+La traducción de Proyecto Fénix se preparó con ayuda de inteligencia artificial y se cotejó con el original danés. Edición al cuidado de Tomás Alcalde. El texto original es de dominio público; la traducción de Proyecto Fénix se publica con licencia CC BY-NC-SA 4.0.
