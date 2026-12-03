@@ -87,8 +87,8 @@
    "titulo": "Otro Cristo",
    "autor": "Proyecto Fénix",
    "epub": "libros/otro-cristo.epub",
-   "bytes": 309952,
-   "sha": "ae514c04c16a1dfefe5b63eb01b3dc1aaa6c238bcbb2676a2766c0816f6f942c",
+   "bytes": 358965,
+   "sha": "c8d55b774b257245beb1e9fc0eca4ff1eaa15967945769fb70bbca2ef9b22fe7",
    "portada": "img/portadas/otro-cristo.jpg"
   },
   {
@@ -1110,6 +1110,296 @@
    "bytes": 442041,
    "sha": "869899190476be62263bdbe0188a266e4b8bebb10888e45fa77ea4d04bc97b13",
    "portada": "img/portadas/platon-protagoras.jpg"
+  },
+  {
+   "id": "wilde-el-principe-feliz",
+   "idioma": "es",
+   "titulo": "El príncipe feliz",
+   "autor": "Oscar Wilde",
+   "epub": "libros/wilde-el-principe-feliz.epub",
+   "bytes": 439787,
+   "sha": "1dec40896cab92635dc427da6a683912691a6f175db1e3ea997f444aa5731019",
+   "portada": "img/portadas/wilde-el-principe-feliz.jpg"
+  },
+  {
+   "id": "benson-la-amistad-de-cristo",
+   "idioma": "es",
+   "titulo": "La amistad de Cristo",
+   "autor": "Robert Hugh Benson",
+   "epub": "libros/benson-la-amistad-de-cristo.epub",
+   "bytes": 610681,
+   "sha": "9d5c7705fd2a0422fe81e65ad9daf0c8f7862a23dfca7322a7b7986a126de6f8",
+   "portada": "img/portadas/benson-la-amistad-de-cristo.jpg"
+  },
+  {
+   "id": "thompson-poemas-nuevos",
+   "idioma": "es",
+   "titulo": "Poemas nuevos",
+   "autor": "Francis Thompson",
+   "epub": "libros/thompson-poemas-nuevos.epub",
+   "bytes": 505371,
+   "sha": "accd0ce87504f0fa54c283fcf04dcbb938a92471bb266d3251df9052499324da",
+   "portada": "img/portadas/thompson-poemas-nuevos.jpg"
+  },
+  {
+   "id": "tagore-ofrenda-lirica",
+   "idioma": "es",
+   "titulo": "Ofrenda lírica (Gitanjali)",
+   "autor": "Rabindranath Tagore",
+   "epub": "libros/tagore-ofrenda-lirica.epub",
+   "bytes": 495754,
+   "sha": "1d62b67a2845200c6356fd932e0fca822b4bb6972f303aaae8721c235e0843ba",
+   "portada": "img/portadas/tagore-ofrenda-lirica.jpg"
+  },
+  {
+   "id": "zweig-mendel-el-de-los-libros",
+   "idioma": "es",
+   "titulo": "Mendel el de los libros",
+   "autor": "Stefan Zweig",
+   "epub": "libros/zweig-mendel-el-de-los-libros.epub",
+   "bytes": 516710,
+   "sha": "13354e048c5287f7a2ea5cf79324118a815b3bbd73117039ac074be1df910480",
+   "portada": "img/portadas/zweig-mendel-el-de-los-libros.jpg"
+  },
+  {
+   "id": "zweig-ardiente-secreto",
+   "idioma": "es",
+   "titulo": "Ardiente secreto",
+   "autor": "Stefan Zweig",
+   "epub": "libros/zweig-ardiente-secreto.epub",
+   "bytes": 529577,
+   "sha": "856e7e382818d9b775151df2cfe5344184a7d0be7015434578078ab97d6fab57",
+   "portada": "img/portadas/zweig-ardiente-secreto.jpg"
+  },
+  {
+   "id": "tagore-la-luna-nueva",
+   "idioma": "es",
+   "titulo": "La luna nueva",
+   "autor": "Rabindranath Tagore",
+   "epub": "libros/tagore-la-luna-nueva.epub",
+   "bytes": 407987,
+   "sha": "5b563ad581b544a6284f0e2dc65cd06c674170fdb9c5ccd7f82896d378d51c07",
+   "portada": "img/portadas/tagore-la-luna-nueva.jpg"
+  },
+  {
+   "id": "tissot-el-arte-de-aprovechar-nuestras-faltas",
+   "idioma": "es",
+   "titulo": "El arte de aprovechar nuestras faltas",
+   "autor": "Joseph Tissot",
+   "epub": "libros/tissot-el-arte-de-aprovechar-nuestras-faltas.epub",
+   "bytes": 443942,
+   "sha": "a218ffca2c30082b1a542d3a824fe3343c589bdb8519bd699bd8e93f8ef9a3e6",
+   "portada": "img/portadas/tissot-el-arte-de-aprovechar-nuestras-faltas.jpg"
+  },
+  {
+   "id": "caussade-el-abandono-de-si-mismo-en-la-providencia-divina",
+   "idioma": "es",
+   "titulo": "El abandono de sí mismo en la Providencia divina",
+   "autor": "Jean-Pierre de Caussade (atribuido)",
+   "epub": "libros/caussade-el-abandono-de-si-mismo-en-la-providencia-divina.epub",
+   "bytes": 538677,
+   "sha": "6aa4114eaeff6d40e8d509a69054304cba21117c8b0a9cda03f161f2334f9dc5",
+   "portada": "img/portadas/caussade-el-abandono-de-si-mismo-en-la-providencia-divina.jpg"
+  },
+  {
+   "id": "alarcon-el-escandalo",
+   "idioma": "es",
+   "titulo": "El escándalo",
+   "autor": "Pedro Antonio de Alarcón",
+   "epub": "libros/alarcon-el-escandalo.epub",
+   "bytes": 702377,
+   "sha": "f7dfd6b08f40b64bfb8f52326623d1e97659b332cc9e11802c812710de05c7e1",
+   "portada": "img/portadas/alarcon-el-escandalo.jpg"
+  },
+  {
+   "id": "coloma-boy",
+   "idioma": "es",
+   "titulo": "Boy",
+   "autor": "Luis Coloma",
+   "epub": "libros/coloma-boy.epub",
+   "bytes": 652641,
+   "sha": "be2f4eb951f9943625fcedcd976e078d75cfafa44467d2a2cbd06f934b2d241a",
+   "portada": "img/portadas/coloma-boy.jpg"
+  },
+  {
+   "id": "calderon-auto-de-la-vida-es-sueno",
+   "idioma": "es",
+   "titulo": "Auto de la vida es sueño",
+   "autor": "Pedro Calderón de la Barca",
+   "epub": "libros/calderon-auto-de-la-vida-es-sueno.epub",
+   "bytes": 603153,
+   "sha": "0fb28e98ed99cba33cf159c80039967f24ec50167af18c26df080398d715393e",
+   "portada": "img/portadas/calderon-auto-de-la-vida-es-sueno.jpg"
+  },
+  {
+   "id": "alarcon-historietas-nacionales",
+   "idioma": "es",
+   "titulo": "Historietas nacionales",
+   "autor": "Pedro Antonio de Alarcón",
+   "epub": "libros/alarcon-historietas-nacionales.epub",
+   "bytes": 537055,
+   "sha": "145444ff2d83472b30e23ed143744229e8a654ce03f040b594a34d3acba5d9b0",
+   "portada": "img/portadas/alarcon-historietas-nacionales.jpg"
+  },
+  {
+   "id": "cervantes-la-numancia",
+   "idioma": "es",
+   "titulo": "La Numancia",
+   "autor": "Miguel de Cervantes",
+   "epub": "libros/cervantes-la-numancia.epub",
+   "bytes": 462338,
+   "sha": "31778005f3d447a4d15e75ba160d32806e30ce406c0614b69ad9e0c8765ccfc1",
+   "portada": "img/portadas/cervantes-la-numancia.jpg"
+  },
+  {
+   "id": "lope-de-vega-romancero-espiritual",
+   "idioma": "es",
+   "titulo": "Romancero espiritual",
+   "autor": "Lope de Vega",
+   "epub": "libros/lope-de-vega-romancero-espiritual.epub",
+   "bytes": 2796187,
+   "sha": "0c6dfb711bf6c1c9f6d548f98422fd315c14423b87d2da2393f684d5944b6c6c",
+   "portada": "img/portadas/lope-de-vega-romancero-espiritual.jpg"
+  },
+  {
+   "id": "andersen-lo-que-el-viento-cuenta-de-waldemar-daae",
+   "idioma": "es",
+   "titulo": "Lo que el viento cuenta de Waldemar Daae",
+   "autor": "Hans Christian Andersen",
+   "epub": "libros/andersen-lo-que-el-viento-cuenta-de-waldemar-daae.epub",
+   "bytes": 388082,
+   "sha": "562273a12f649df81af1fff3d4e73989d428307f91911fa7064d915943cc2aa2",
+   "portada": "img/portadas/andersen-lo-que-el-viento-cuenta-de-waldemar-daae.jpg"
+  },
+  {
+   "id": "alarcon-el-final-de-norma",
+   "idioma": "es",
+   "titulo": "El final de Norma",
+   "autor": "Pedro Antonio de Alarcón",
+   "epub": "libros/alarcon-el-final-de-norma.epub",
+   "bytes": 536308,
+   "sha": "ce55065674346122db2f222005703eb8a96fc56b04d002b9f368d756700e5ac5",
+   "portada": "img/portadas/alarcon-el-final-de-norma.jpg"
+  },
+  {
+   "id": "coloma-pilatillo",
+   "idioma": "es",
+   "titulo": "Pilatillo",
+   "autor": "Luis Coloma",
+   "epub": "libros/coloma-pilatillo.epub",
+   "bytes": 1608736,
+   "sha": "0ee59c30c9668ac1699fbb08742c020ff897d5179d259538315ed4a009088b02",
+   "portada": "img/portadas/coloma-pilatillo.jpg"
+  },
+  {
+   "id": "lope-de-vega-cuatro-soliloquios",
+   "idioma": "es",
+   "titulo": "Cuatro soliloquios",
+   "autor": "Lope de Vega",
+   "epub": "libros/lope-de-vega-cuatro-soliloquios.epub",
+   "bytes": 348003,
+   "sha": "7f4fef4f4c922f66200164fff29f9c8102a62716e915cb69101c56109f8d63aa",
+   "portada": "img/portadas/lope-de-vega-cuatro-soliloquios.jpg"
+  },
+  {
+   "id": "tirso-de-molina-el-laberinto-de-creta",
+   "idioma": "es",
+   "titulo": "El laberinto de Creta",
+   "autor": "Tirso de Molina",
+   "epub": "libros/tirso-de-molina-el-laberinto-de-creta.epub",
+   "bytes": 406093,
+   "sha": "22c762e4bea194a85762755dff04d35af5410339e64f12cde130697a88e15885",
+   "portada": "img/portadas/tirso-de-molina-el-laberinto-de-creta.jpg"
+  },
+  {
+   "id": "andersen-el-soldado-de-plomo",
+   "idioma": "es",
+   "titulo": "El soldado de plomo",
+   "autor": "Hans Christian Andersen",
+   "epub": "libros/andersen-el-soldado-de-plomo.epub",
+   "bytes": 515982,
+   "sha": "d95cd56f6ef4e220f716da10f9c4e096526125324ab0e5e0a1f72c5310ddc546",
+   "portada": "img/portadas/andersen-el-soldado-de-plomo.jpg"
+  },
+  {
+   "id": "andersen-el-patito-feo",
+   "idioma": "es",
+   "titulo": "El patito feo",
+   "autor": "Hans Christian Andersen",
+   "epub": "libros/andersen-el-patito-feo.epub",
+   "bytes": 486224,
+   "sha": "85ca08c826797b18fc43ec4885cc441e2925f4ceb3e70831e14684e22eeb4f96",
+   "portada": "img/portadas/andersen-el-patito-feo.jpg"
+  },
+  {
+   "id": "alarcon-el-sombrero-de-tres-picos",
+   "idioma": "es",
+   "titulo": "El sombrero de tres picos",
+   "autor": "Pedro Antonio de Alarcón",
+   "epub": "libros/alarcon-el-sombrero-de-tres-picos.epub",
+   "bytes": 503420,
+   "sha": "3c4d30cd47e69160d25503c98e85b8937338ff9c89783e442049107ea5b81e38",
+   "portada": "img/portadas/alarcon-el-sombrero-de-tres-picos.jpg"
+  },
+  {
+   "id": "tirso-de-molina-el-colmenero-divino",
+   "idioma": "es",
+   "titulo": "El colmenero divino",
+   "autor": "Tirso de Molina",
+   "epub": "libros/tirso-de-molina-el-colmenero-divino.epub",
+   "bytes": 490932,
+   "sha": "9b14b47d21304bb42254201bbf95a47adb5883487ec5dc9d3c1ba45b0120193e",
+   "portada": "img/portadas/tirso-de-molina-el-colmenero-divino.jpg"
+  },
+  {
+   "id": "andersen-la-cerillera",
+   "idioma": "es",
+   "titulo": "La cerillera",
+   "autor": "Hans Christian Andersen",
+   "epub": "libros/andersen-la-cerillera.epub",
+   "bytes": 443480,
+   "sha": "3958022bfe236d574095e670528ba96ebe76e37256292741cfddf487d628c308",
+   "portada": "img/portadas/andersen-la-cerillera.jpg"
+  },
+  {
+   "id": "pereda-pachin-gonzalez",
+   "idioma": "es",
+   "titulo": "Pachín González",
+   "autor": "José María de Pereda",
+   "epub": "libros/pereda-pachin-gonzalez.epub",
+   "bytes": 517822,
+   "sha": "e4e895035ed6cfb4347b29e6dd99db9c7a7f8fa0820fd441c4e80ec5147bbe5f",
+   "portada": "img/portadas/pereda-pachin-gonzalez.jpg"
+  },
+  {
+   "id": "alarcon-el-capitan-veneno",
+   "idioma": "es",
+   "titulo": "El capitán Veneno",
+   "autor": "Pedro Antonio de Alarcón",
+   "epub": "libros/alarcon-el-capitan-veneno.epub",
+   "bytes": 662182,
+   "sha": "0802dae25b43dd55ac10c1975495c338a79eb2ff8701c9e5ab17666a65beab99",
+   "portada": "img/portadas/alarcon-el-capitan-veneno.jpg"
+  },
+  {
+   "id": "juan-de-la-cruz-cantico-espiritual-a",
+   "idioma": "es",
+   "titulo": "Cántico espiritual (redacción A)",
+   "autor": "San Juan de la Cruz",
+   "epub": "libros/juan-de-la-cruz-cantico-espiritual-a.epub",
+   "bytes": 459196,
+   "sha": "7b014ba1f05adabe54cbcc97fe049ee47a90195af2e5042110aaad6f0f215830",
+   "portada": "img/portadas/juan-de-la-cruz-cantico-espiritual-a.jpg"
+  },
+  {
+   "id": "juan-de-la-cruz-poesias",
+   "idioma": "es",
+   "titulo": "Poesías",
+   "autor": "San Juan de la Cruz",
+   "epub": "libros/juan-de-la-cruz-poesias.epub",
+   "bytes": 467564,
+   "sha": "ee3296bb94da9cc2d1032d89a341ba3c7fde62023cba8ae5b8fc5b860aa54c6b",
+   "portada": "img/portadas/juan-de-la-cruz-poesias.jpg"
   },
   {
    "id": "imitacion-de-cristo",

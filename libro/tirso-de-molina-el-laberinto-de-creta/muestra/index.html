@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El laberinto de Creta - primeras páginas | Proyecto Fénix</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%236b1d24%22/%3E%3Cg%20fill%3D%22%23e8b04a%22%3E%3Cpath%20d%3D%22M31%2056C24%2052%2015%2051%207%2053L6.5%2046.5%204.5%2045.5%206%2038.5%203.5%2037%205%2029%202.5%2027.5%202.5%207.5C8%2017%2019%2026%2031%2036.5Z%22/%3E%3Cpath%20d%3D%22M33%2056C40%2052%2049%2051%2057%2053L57.5%2046.5%2059.5%2045.5%2058%2038.5%2060.5%2037%2059%2029%2061.5%2027.5%2061.5%207.5C56%2017%2045%2026%2033%2036.5Z%22/%3E%3Cpath%20d%3D%22M32%2038C29.3%2033%2028.9%2027.6%2029.8%2022.8C30.7%2018.4%2033.4%2015.6%2037.2%2016.1L42.6%2018%2037.6%2020.1C36%2023%2035.7%2028%2034.8%2032.8Z%22/%3E%3Cpath%20d%3D%22M31.4%2019.4C28%2017%2026.6%2013.2%2027.7%209.2C28.8%2012.4%2030.6%2014%2033%2015.2Z%22/%3E%3Cpath%20d%3D%22M33.6%2016.4C32.4%2012.8%2033.2%209.4%2035.4%206.8C35.2%2010.2%2036.1%2012.4%2037.5%2014.4Z%22/%3E%3C/g%3E%3Cpath%20d%3D%22M5%2045.2C13%2042.6%2022%2043.4%2030.4%2048.2M4.6%2036.8C11.6%2033.6%2019.6%2034.2%2027.4%2039.2M59%2045.2C51%2042.6%2042%2043.4%2033.6%2048.2M59.4%2036.8C52.4%2033.6%2044.4%2034.2%2036.6%2039.2%22%20fill%3D%22none%22%20stroke%3D%22%236b1d24%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E">
+<!-- PWA:inicio - Instalable como app en el celular (manifest, íconos de herramientas/logo.py y sw.js). Las rutas son relativas a la
+     carpeta del sitio: herramientas/gen_estaticos.js copia el bloque en cada ficha y les antepone su base. -->
+<link rel="manifest" href="../../../manifest.webmanifest">
+<!-- La barra del sistema (hora, batería) toma el color de fondo de la cabecera, en claro y en oscuro, y lo sigue si se
+     fuerza el tema con ◐; revisar_diseno.py lo exige. -->
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#2f1d12">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1e130b">
+<script>(function(){var r=document.documentElement,m=document.querySelectorAll('meta[name="theme-color"]'),orig=[].map.call(m,function(x){return x.content;});
+new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getPropertyValue("--cabecera").trim();m.forEach(function(x,i){x.content=bg||orig[i];});}).observe(r,{attributes:true,attributeFilter:["data-theme"]});})();</script>
+<link rel="apple-touch-icon" href="../../../img/icono-apple-180.png">
+<meta name="apple-mobile-web-app-title" content="Fénix">
+<meta name="mobile-web-app-capable" content="yes">
+<script>if ("serviceWorker" in navigator) addEventListener("load", function(){ navigator.serviceWorker.register(new URL("sw.js", document.querySelector('link[rel="manifest"]').href)).catch(function(){}); });</script>
+<!-- PWA:fin -->
+<meta name="description" content="Lee gratis en línea las primeras páginas de «El laberinto de Creta» de Tirso de Molina, sin descargar nada.">
+<meta name="color-scheme" content="light dark">
+<!-- FUENTES:inicio --><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&display=swap"><!-- FUENTES:fin -->
+<link rel="canonical" href="https://talcaldeg.github.io/fenix/libro/tirso-de-molina-el-laberinto-de-creta/muestra/">
+<!-- Fuera del índice de Google (14-nov-2026): es el comienzo del libro, que en las ediciones ajenas ya está
+     en Gutenberg o Wikisource; la página que debe salir en Google es la ficha. follow: sus enlaces sí cuentan. -->
+<meta name="robots" content="noindex, follow">
+<meta property="og:type" content="book">
+<meta property="og:site_name" content="Proyecto Fénix">
+<meta property="og:title" content="El laberinto de Creta - primeras páginas">
+<meta property="og:description" content="Lee gratis en línea las primeras páginas de «El laberinto de Creta» de Tirso de Molina, sin descargar nada.">
+<meta property="og:url" content="https://talcaldeg.github.io/fenix/libro/tirso-de-molina-el-laberinto-de-creta/muestra/">
+<meta property="og:image" content="https://talcaldeg.github.io/fenix/img/portadas/og/tirso-de-molina-el-laberinto-de-creta.jpg">
+<!-- Generada por herramientas/gen_estaticos.js desde muestras/ (herramientas/muestras.py). No editar a mano. -->
+<style>
+  :root{color-scheme:light dark; --bg:#faf6ef; --card:#fffdf8; --line:#e4d8c4; --ink:#2a1f1a; --muted:#6e5d50; --vino:#6b1d24; --oro:#8a5d14; --acento:#6b1d24; --acento-ink:#fff8ec; --chip:#efe4d2}
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#16110f; --card:#231b17; --line:#3a2e27; --ink:#f2e9dc; --muted:#bfae9c; --vino:#d26a72; --oro:#e8b04a; --acento:#e8b04a; --acento-ink:#1d1206; --chip:#2e241e}}
+  :root[data-theme="dark"]{--bg:#16110f; --card:#231b17; --line:#3a2e27; --ink:#f2e9dc; --muted:#bfae9c; --vino:#d26a72; --oro:#e8b04a; --acento:#e8b04a; --acento-ink:#1d1206; --chip:#2e241e}
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--ink); font:17px/1.65 var(--letra)}
+  a{color:var(--vino)}
+  a,button{-webkit-tap-highlight-color:transparent}
+  a:active,button:active{opacity:.7}
+  .wrap{max-width:1040px; margin:0 auto; padding:0 16px}
+  header{border-bottom:1px solid var(--line)}
+  .barra{display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:60px}
+  .marca{display:flex; align-items:center; gap:10px; color:var(--ink); text-decoration:none; font-weight:700; font-size:19px}
+  .pildora{border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:999px; min-height:40px; padding:6px 14px; font:600 15px/1.33 var(--letra); font-size-adjust:.46; cursor:pointer}
+  /* Lupa: abre un buscador que lleva a la biblioteca filtrada (index.html lee ?q=). */
+  .ajustes{display:flex; align-items:center; gap:6px}
+  /* El buscador cuelga de la barra y no de la lupa: en el celular no se sale por la izquierda. */
+  .barra{position:relative} details.buscar{position:static}
+  details.buscar summary{list-style:none; display:inline-flex; align-items:center; justify-content:center; padding:6px 11px}
+  details.buscar summary::-webkit-details-marker{display:none}
+  details.buscar summary svg{width:18px; height:18px}
+  details.buscar form{position:absolute; right:16px; top:calc(100% - 4px); z-index:20; display:flex; gap:8px; width:min(380px,calc(100vw - 32px)); padding:10px; background:var(--card); border:1px solid var(--line); border-radius:12px; box-shadow:0 8px 28px rgba(0,0,0,.18)}
+  details.buscar input{flex:1 1 auto; min-width:0; padding:10px 12px; border:1px solid var(--line); border-radius:10px; background:var(--bg); color:var(--ink); font:16px/1.3 var(--letra); font-size-adjust:.46}
+  details.buscar .btn{min-height:0; padding:10px 14px; font-size:15px; cursor:pointer}
+  main.wrap{padding-top:28px; padding-bottom:48px}
+  /* Escritorio: portada grande y descargas fijas a la izquierda, texto a la derecha. Celular: título, portada, descargas y texto. */
+  .ficha{display:grid; grid-template-columns:320px minmax(0,1fr); grid-template-areas:"lado cabeza" "lado cuerpo"; column-gap:44px; align-items:start}
+  .ficha .lado{grid-area:lado; position:sticky; top:20px} .ficha .cabeza{grid-area:cabeza} .ficha .cuerpo{grid-area:cuerpo; max-width:640px}
+  .ficha .lado .botones{flex-direction:column} .ficha .lado .btn{justify-content:center; text-align:center}
+  @media (max-width:760px){.ficha{grid-template-columns:1fr; grid-template-areas:"cabeza" "lado" "cuerpo"} .ficha .lado{position:static} .ficha img{max-width:150px} .ficha .lado .botones{flex-direction:row}}
+  .ficha img{width:100%; height:auto; aspect-ratio:2/3; object-fit:cover; border-radius:10px; background:var(--chip)}
+  h1{font-size:clamp(28px,5vw,38px); line-height:1.15; margin:0 0 8px}
+  h1 .sub{display:block; margin-top:6px; font:600 16px/1.4 var(--letra); font-size-adjust:.46; color:var(--muted)}
+  h2{font-size:20px; margin:28px 0 8px}
+  .meta{font:15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted); margin:0 0 14px}
+  .botones{display:flex; flex-wrap:wrap; gap:10px; margin:18px 0 8px}
+  .btn{display:inline-flex; align-items:center; min-height:46px; padding:10px 18px; border-radius:10px; font:600 16px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none; border:1px solid var(--line); background:var(--card); color:var(--ink)}
+  .btn.prim{background:var(--acento); color:var(--acento-ink); border-color:transparent}
+  .sello{display:inline-block; margin:0 0 10px; padding:1px 10px; border:1.5px solid var(--oro); border-radius:999px; color:var(--oro); font:700 13px/1.33 var(--letra); font-size-adjust:.46}
+  .sello.exclusivo{background:var(--oro); color:var(--bg); border-color:var(--oro)}
+  .aviso{font:15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted); margin:6px 0 0}
+  .aviso:empty{display:none}
+  .ayuda{font:15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted); background:var(--chip); border-radius:10px; padding:10px 14px; margin:8px 0 0}
+  blockquote{margin:0 0 20px; padding:2px 0 2px 16px; border-left:3px solid var(--oro); font-style:italic; line-height:1.6}
+  details.citas summary{cursor:pointer; font:600 15px/1.33 var(--letra); font-size-adjust:.46; color:var(--vino); margin-bottom:14px}
+  .circ{display:inline-flex; gap:4px; vertical-align:middle; margin-right:8px}
+  .circ i{width:12px; height:12px; border-radius:50%; border:1px solid var(--muted); opacity:.45}
+  .circ i.on{background:var(--oro); border-color:var(--oro); opacity:1}
+  /* Enlaces (28-nov-2026, él: «están muy feos los subrayados»): en la prosa, subrayado fino, separado de la letra y
+     tenue, que toma el color entero al pasar el mouse; en listas de títulos, sin subrayado en reposo. */
+  a{text-decoration-thickness:1px; text-underline-offset:.22em; text-decoration-color:color-mix(in srgb, currentColor 35%, transparent); transition:text-decoration-color .15s}
+  a:hover{text-decoration-color:currentColor}
+  ul.parecidos{list-style:none; padding:0; margin:0 0 8px; border-top:1px solid var(--line)}
+  ul.parecidos li{margin:0; padding:9px 0; border-bottom:1px solid var(--line); color:var(--muted); font-size:16px; line-height:1.4}
+  ul.parecidos a{font-weight:600; font-size:17px; text-decoration:none}
+  ul.parecidos a:hover{text-decoration:underline}
+  p.ver-seccion{margin:10px 0 0}
+  p.ver-seccion a{font:600 16px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none}
+  p.ver-seccion a:hover{text-decoration:underline}
+  .creditos{margin-top:28px; padding-top:14px; border-top:1px solid var(--line)}
+  .creditos .meta{margin:0 0 6px; font-size:14px}
+  .creditos a{color:inherit}
+
+  footer{border-top:1px solid var(--line); padding:40px 0 26px; color:var(--muted); font:14px/1.55 var(--letra); font-size-adjust:.46}
+  footer a.auspicio{display:inline-flex; align-items:center; gap:6px; vertical-align:bottom} footer a.auspicio img{border-radius:4px; flex:none}
+  footer button.enlace{background:none; border:0; padding:0; font:inherit; color:inherit; text-decoration:underline; cursor:pointer}
+  footer .pie-cols{display:grid; grid-template-columns:minmax(0,1.7fr) minmax(0,1fr) minmax(0,1fr); gap:28px 48px; padding-bottom:28px}
+  footer .pie-logo{display:inline-flex; align-items:center; gap:10px; font:600 21px/1.2 var(--letra); text-decoration:none}
+  footer .pie-logo img{flex:none}
+  footer .pie-marca p{margin:12px 0 16px; max-width:38ch}
+  footer .pie-red{display:inline-flex; align-items:center; gap:8px; padding:7px 15px 7px 11px; border:1px solid rgba(233,194,106,.5); border-radius:999px; text-decoration:none; font-weight:500; transition:background .15s}
+  footer .pie-red:hover{background:rgba(233,194,106,.14)}
+  footer .pie-red svg{flex:none}
+  footer .pie-tit{margin:4px 0 12px; font:600 15px/14px var(--letra); font-size-adjust:.46; letter-spacing:.14em; font-variant-caps:all-small-caps; opacity:.7}
+  footer .pie-col ul{list-style:none; margin:0; padding:0; display:grid; gap:7px}
+  /* Ningún enlace del pie va subrayado en reposo (el botón «Instalar como app» y Verum Data lo estaban); solo al pasar. */
+  footer a, footer button.enlace{text-decoration:none} footer a:hover, footer button.enlace:hover{text-decoration:underline}
+  footer .pie-base{display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px 28px; border-top:1px solid rgba(233,194,106,.22); padding-top:18px; font-size:13px}
+  footer .pie-base p{margin:0; opacity:.85} footer .pie-base p:first-child{max-width:68ch}
+  @media (max-width:720px){ footer .pie-cols{grid-template-columns:1fr 1fr; gap:26px 24px} footer .pie-marca{grid-column:1 / -1} }
+  
+  /* Menú de la biblioteca (mismas reglas que index.html): en una fila sobre 960 px y bajo «Menú» en el celular. */
+  nav.menu{display:flex; align-items:center; gap:2px; white-space:nowrap; margin-left:auto}
+  nav.menu a, nav.menu summary{font:15px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none; color:var(--muted); padding:6px 10px; border-radius:8px}
+  nav.menu a:hover, nav.menu summary:hover{color:var(--ink); background:var(--chip)}
+  .mas{position:relative} .mas summary{list-style:none; cursor:pointer} .mas summary::-webkit-details-marker{display:none} .mas summary::after{content:" ▾"; font-size:12px}
+  .mas .sub{position:absolute; right:0; top:calc(100% + 6px); z-index:30; min-width:190px; display:flex; flex-direction:column; gap:2px; padding:6px; background:var(--card); border:1px solid var(--line); border-radius:10px; box-shadow:0 8px 28px rgba(0,0,0,.18)}
+  .ajustes-nav{display:flex; gap:6px; margin-left:10px}
+  a.pildora{display:inline-flex; align-items:center; text-decoration:none}
+  #btnMenu{display:none}
+  @media (max-width:960px){
+    #btnMenu{display:inline-block}
+    nav.menu{display:none; position:absolute; left:0; right:0; top:100%; z-index:25; background:var(--bg); border-bottom:1px solid var(--line); padding:8px 16px 12px; flex-direction:column; align-items:stretch}
+    nav.menu.abierto{display:flex}
+    .mas .sub{position:static; box-shadow:none; border:0; padding:0 0 0 12px; background:transparent}
+    .ajustes-nav{margin:8px 0 0; padding-top:12px; border-top:1px solid var(--line)}
+  }
+  /* Ambiente de biblioteca, igual que index.html (9-nov-2026): papel y tinta, cabecera y pie de nogal, EB Garamond.
+     La paleta y las texturas se toman de index.html (PALETA), para no tener dos copias. */
+  
+  :root{
+    color-scheme: light dark;
+    --bg:#f6f0e1; --bg2:#ede4cf; --card:#fbf7ec; --line:#dccfb3; --ink:#1e2230; --muted:#5a4c3e;
+    --vino:#7a1f2b; --oro:#7a5a14; --acento:#7a1f2b; --acento-ink:#fbf3e2; --chip:#ebe0c8;
+    /* Etiquetas de tarjeta: EPUB lleno, «Recomendado» con filete de --oro y «Edición Fénix» en --ed, cada una de su
+       color, de día y de noche (de noche el EPUB va en pergamino: todo en dorado no dejaba ver cuál era cuál). */
+    --epub:var(--acento); --epub-ink:var(--acento-ink); --ed:#8a3a12;
+    --ok:#2f6b3a; --sombra:0 1px 2px rgba(60,40,20,.12), 0 10px 24px -12px rgba(60,40,20,.35);
+    --c-lectura:#6b1d24; --c-oracion:#2c4a6e; --c-novela:#3f5a2e;
+    --c-teatro:#5a3a6b; --c-poesia:#7a4a1f; --c-ensayo:#3d4a52;
+    --cabecera:#2f1d12; --cabecera-2:#22140b; --en-madera:#d8c6a0; --en-madera-2:#f3e6c4; --laton:#d9a441; --filete:#8a6a2a;
+    --repisa:#6b4226; --repisa-luz:#8f5e39; --repisa-2:#4a2c18; --zocalo:#2f1d12; --zocalo-2:#1f1209;
+    --letra:"EB Garamond",Georgia,"Iowan Old Style","Palatino Linotype",serif;
+    /* Texturas en SVG incrustado (ruido de feTurbulence): grano de papel al ~5 % y veta de madera; no se descarga nada. */
+    --papel:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35  0 0 0 0 .25  0 0 0 0 .12  0 0 0 .11 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+    /* Fondo de página (20-nov-2026): papel verjurado en claro (manchas de tono, fibras a lo largo y puntizones
+       horizontales, como el papel de los libros antiguos) y cuero en oscuro. Tesela de 480 px. Sin corondeles: filetes
+       verticales rectos y parejos cada 160 px se leían como rayas de papel mural, no como papel. */
+    --fondo-papel:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.005' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45  0 0 0 0 .32  0 0 0 0 .15  0 0 0 .16 0'/%3E%3C/filter%3E%3Cfilter id='h'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.025 .5' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .4  0 0 0 0 .3  0 0 0 0 .15  0 0 0 .08 0'/%3E%3C/filter%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35  0 0 0 0 .25  0 0 0 0 .12  0 0 0 .1 0'/%3E%3C/filter%3E%3Cpattern id='v' width='480' height='5' patternUnits='userSpaceOnUse'%3E%3Crect y='4' width='480' height='1' fill='%23705030' fill-opacity='.022'/%3E%3C/pattern%3E%3Crect width='100%25' height='100%25' filter='url(%23h)'/%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3Crect width='100%25' height='100%25' fill='url(%23v)'/%3E%3C/svg%3E");
+    --fondo-cuero:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.006' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .6  0 0 0 0 .42  0 0 0 0 .25  0 0 0 .09 0'/%3E%3C/filter%3E%3Cfilter id='o'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.5' numOctaves='1' seed='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.3 -.62'/%3E%3C/filter%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 .9  0 0 0 0 .75  0 0 0 .08 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23o)' opacity='.55'/%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+    --fondo:var(--fondo-papel); --resplandor:rgba(214,140,40,.24);
+    --papel-osc:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .9  0 0 0 0 .75  0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+    /* Nogal: tabla dibujada por herramientas/madera.py (anillos, poros y tono; empalma por los cuatro lados). Se tiñe
+       con --tinte-* según dónde va y el modo. gen_estaticos.js antepone la base de cada página a url("../../../img/. */
+    --veta:url("../../../img/madera/nogal.webp"); --veta-tam:1200px 200px;
+    --tinte-cab:rgba(30,15,6,.50); --tinte-pie:rgba(22,11,4,.60); --tinte-repisa:rgba(40,20,8,.10);
+    /* Cabecera: arriba se funde con --cabecera (el theme-color de la barra del celular, sin corte) y abajo, una moldura. */
+    --madera-cab:linear-gradient(180deg,var(--cabecera) 0,rgba(0,0,0,0) 14px), linear-gradient(0deg,rgba(255,226,180,.10) 0,rgba(255,226,180,0) 3px),
+                 linear-gradient(var(--tinte-cab),var(--tinte-cab)), var(--veta) 0 0/var(--veta-tam), var(--cabecera);
+    --madera-pie:linear-gradient(180deg,rgba(255,226,180,.08) 0,rgba(0,0,0,0) 4px), linear-gradient(var(--tinte-pie),var(--tinte-pie)),
+                 var(--veta) -300px -60px/var(--veta-tam), var(--zocalo);
+    --grano:var(--papel); --luz:linear-gradient(transparent,transparent);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
+      --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
+    --epub:#d8c6a0; --epub-ink:#1b1206; --ed:var(--vino);
+      --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
+      --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
+      --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
+      --cabecera:#1e130b; --cabecera-2:#140c06; --repisa:#4a2c18; --repisa-luz:#6b4226; --repisa-2:#2e1a0d; --zocalo:#1e130b; --zocalo-2:#120a05;
+      --tinte-cab:rgba(12,6,2,.68); --tinte-pie:rgba(10,5,2,.74); --tinte-repisa:rgba(14,7,3,.18);
+      --grano:var(--papel-osc); --luz:radial-gradient(ellipse 900px 520px at 50% -80px,rgba(217,164,65,.09),transparent 70%);
+      --fondo:var(--fondo-cuero); --resplandor:rgba(232,140,50,.3);
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
+    --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
+    --epub:#d8c6a0; --epub-ink:#1b1206; --ed:var(--vino);
+    --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
+    --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
+    --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
+    --cabecera:#1e130b; --cabecera-2:#140c06; --repisa:#4a2c18; --repisa-luz:#6b4226; --repisa-2:#2e1a0d; --zocalo:#1e130b; --zocalo-2:#120a05;
+      --tinte-cab:rgba(12,6,2,.68); --tinte-pie:rgba(10,5,2,.74); --tinte-repisa:rgba(14,7,3,.18);
+    --grano:var(--papel-osc); --luz:radial-gradient(ellipse 900px 520px at 50% -80px,rgba(217,164,65,.09),transparent 70%);
+    --fondo:var(--fondo-cuero); --resplandor:rgba(232,140,50,.3);
+  }
+  
+  body{font-family:var(--letra); font-size-adjust:.46; font-variant-numeric:oldstyle-nums proportional-nums; font-kerning:normal;
+       background:var(--luz) no-repeat, var(--grano) 0 0/180px 180px repeat, var(--bg)}
+  h1,h2{font-weight:600} h2{font-weight:500}
+  header{background:var(--madera-cab);
+         border-bottom:2px solid var(--filete); box-shadow:0 6px 14px -8px rgba(40,20,5,.55)}
+  header .marca{color:var(--en-madera-2); font-weight:600; font-size:21px}
+  nav.menu a, nav.menu summary{font:500 17px/1.25 var(--letra); font-size-adjust:.46; color:var(--en-madera)}
+  nav.menu a:hover, nav.menu summary:hover{color:#fbf1d8; background:rgba(243,230,196,.10); box-shadow:inset 0 -2px 0 var(--laton)}
+  .mas .sub a{color:var(--muted)} .mas .sub a:hover{color:var(--ink); background:var(--chip); box-shadow:none}
+  header .pildora{font:600 16px/1 var(--letra); font-size-adjust:.46; background:rgba(243,230,196,.06); border-color:rgba(243,230,196,.28); color:var(--en-madera-2)}
+  /* «English» es un enlace dentro de nav.menu: sin esto heredaba el radio de 8 px y la letra de los enlaces del menú
+     y no se veía como la píldora de index.html (9-nov-2026). */
+  header nav.menu a.pildora{border-radius:999px; padding:6px 14px; font:600 16px/1 var(--letra); font-size-adjust:.46; color:var(--en-madera-2)}
+  header nav.menu a.pildora:hover{background:rgba(243,230,196,.06); box-shadow:none; border-color:var(--laton)}
+  header details.buscar summary{color:var(--en-madera-2)}
+  @media (max-width:960px){
+    nav.menu{background:linear-gradient(rgba(0,0,0,.18),rgba(0,0,0,.18)), var(--madera-cab); border-bottom:2px solid var(--filete)}
+    .mas .sub a{color:var(--en-madera)} .mas .sub a:hover{color:#fbf1d8; background:rgba(243,230,196,.10)}
+    .ajustes-nav{border-top-color:rgba(243,230,196,.2)}
+  }
+  .btn{font:600 17px/1.2 var(--letra); font-size-adjust:.46; border-radius:6px}
+  .ficha img{border-radius:2px 5px 5px 2px; box-shadow:0 1px 1px rgba(30,15,5,.25), 0 12px 18px -10px rgba(30,15,5,.55)}
+  footer{background:var(--madera-pie); color:var(--en-madera); border-top:3px solid var(--filete)}
+  footer a, footer nav a{color:#e9c26a}
+  .lectura{max-width:680px; margin:0 auto}
+  .lectura .volver{display:inline-block; margin:0 0 18px; font:600 15px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none}
+  .lectura .meta{margin-bottom:28px}
+  .texto{font-size:19px; line-height:1.75; hyphens:auto; -webkit-hyphens:auto; overflow-wrap:break-word}
+  .texto p{margin:0 0 1em}
+  .texto h2,.texto h3,.texto h4,.texto h5,.texto h6{text-align:center; hyphens:manual; -webkit-hyphens:manual; line-height:1.35; margin:2em 0 1em; font-size:22px}
+  .texto h3,.texto h4,.texto h5,.texto h6{font-size:19px}
+  .texto blockquote{font-style:normal; border-left-color:var(--line)}
+  .texto pre{white-space:pre-wrap; font:inherit}
+  .texto hr{border:0; text-align:center; margin:2em 0} .texto hr::after{content:"⁂"; color:var(--muted)}
+  .texto figure{margin:1.5em 0; text-align:center} .texto figure img{max-width:100%; height:auto; border-radius:6px}
+  .texto figcaption{margin-top:6px; font:italic 15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted)}
+  /* Los dibujos con fondo transparente (El principito) son negros: en modo oscuro van sobre papel claro. */
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .texto figure img{background:#faf6ef; padding:8px}}
+  :root[data-theme="dark"] .texto figure img{background:#faf6ef; padding:8px}
+  .fin{margin-top:40px; padding:20px; border:1px solid var(--line); border-radius:12px; background:var(--card)}
+  .fin p{margin:0; font:16px/1.5 var(--letra); font-size-adjust:.46}
+</style>
+</head>
+<body>
+<header><div class="wrap barra"><a class="marca" href="../../../"><img src="../../../img/favicon.svg" alt="" width="28" height="28">Proyecto Fénix</a><button class="pildora" id="btnTema" type="button" aria-label="Cambiar a modo claro u oscuro" title="Cambiar a modo claro u oscuro">◐</button></div></header>
+<main class="wrap"><article class="lectura">
+  <a class="volver" id="volver" href="../">← Volver a la ficha del libro</a>
+  <h1>El laberinto de Creta<span class="sub">Primeras páginas</span></h1>
+  <p class="meta">Tirso de Molina · 1638</p>
+  <div class="texto">
+<h2>Personajes</h2>
+<p>El rey de Etiopía</p>
+<p>Ariadna</p>
+<p>Un tudesco</p>
+<p>El Minotauro</p>
+<p>Teseo</p>
+<p>Minos</p>
+<p>Dédalo</p>
+<p>Risel, gracioso</p>
+<p>Fileno</p>
+<p>Floriso</p>
+<h2>Auto sacramental</h2>
+<p>Sale MINOS por la plaza sobre un carro triunfal detrás de su ejército, y en el tablado gente de recibimiento del modo que se advierte en el papel aparte, y ARIADNA y DÉDALO para recibir a MINOS</p>
+<p><strong>ARIADNA:</strong></p>
+<p>Mil veces triunfes en Creta.<br>¡Oh, padre augusto! ¡Oh, monarca!<br>¡Asombro de cuanto abarca<br>la luz del mayor planeta!<br>Mil veces huelles sujeta<br>la redondez que ya tienes<br>a tus plantas, pues que vienes<br>de aquistar cuanto dilata,<br>y otras mil. Dafnes ingrata<br>diadema ciña a tus sienes.<br>Honren mis labios tus pies.</p>
+<p><strong>MINOS:</strong></p>
+<p>O, Ariadna; no, hija mía,<br>que eres alba de mi día<br>y celestial tu interés.<br>No es bien que los labios des<br>a los pies de quien te adora,<br>si no es que con ellos Flora,<br>cuando me aprestas laureles,<br>me aprisione en tus claveles,<br>grillos ellos, tú su aurora.<br>Creta, que en el mar del Ponto<br>ceñida de su profundo,<br>es lo mismo que este mundo<br>para el torpe vicio pronto.<br>Las veces que me remonto<br>a ejercitar mis crueldades<br>en tantas diversidades<br>y naciones de su esfera,<br>por ser tu patria me espera<br>con todas sus cien ciudades.<br>Cien metrópolis, presuma<br>eternizar de edificios<br>inmortales, pues los vicios<br>que la habitan son sin suma.<br>Cuanto la escama y la pluma,<br>el aire y el agua inquieta,<br>cuanto el monte se prometa<br>delicioso, cuanto el valle,<br>todo he dispuesto que se halle<br>mejorado en nuestra Creta.</p>
+<p><strong>MINOS:</strong></p>
+<p>Aquí nos colma Minerva<br>el espléndido licor,<br>que el fuego consumidor<br>para eterna luz conserva.<br>Aquí la caza en la hierba,<br>la sierra sus salvajinas,<br>y en sus entrañas las minas<br>de los monarcas metales<br>hechizo de los mortales<br>y de la virtud ruinas.<br>Aquí, aunque en término angosto,<br>cuelgan joyeles racimos<br>de los sarmientos opimos,<br>oro potable en su mosto.<br>Aquí pródigo el agosto<br>golfos de mieses que cría<br>ondea el viento cada día,<br>conque airoso el Amor saco,<br>porque sin Ceres ni Baco<br>dicen que Venus se enfría.<br>Este es mi reino, este Creta,<br>patria de aquellos jayanes,<br>ya Curetes ya Titanes,<br>que mi dominio sujeta.<br>Los que al son de la trompeta<br>de mi voz inobediente<br>apenas en el oriente<br>de sus instantes primeros<br>desnudaron los aceros<br>contra el mismo Omnipotente.</p>
+<p><strong>MINOS:</strong></p>
+<p>Éstos y yo hemos vencido<br>cuanto esos golfos abrazan;<br>en mis deleites se enlazan<br>cuantos son, serán y han sido.<br>Mis estampas he esculpido<br>en los cuellos megarenses,<br>porque triunfen los cretenses<br>mientras el alfanje afila<br>ingrata a su padre Scila<br>y tiemblan los atenienses.<br>Reinaba en Megara Niso,<br>y en un cabello fatal<br>fundaba el trono inmortal<br>que perdió su poco aviso.<br>En solo un cabello quiso<br>que su reino eternizase<br>el hado, y que este imitase<br>de la púrpura al color,<br>el cual, cortado, al rigor<br>caduco se sujetase.<br>Significábase en ello<br>la vigilancia en la fe,<br>tan delicada que esté<br>en lo sutil de un cabello<br>purpúreo, encendido y bello,<br>porque la fe, toda llama,<br>sangre en las aras derrama,<br>y por su conservación<br>mil héroes dieron blasón<br>al martirio y a la fama.</p>
+<p><strong>MINOS:</strong></p>
+<p>Scila fue la incontinencia<br>de Niso, hija y subcesora,<br>y esta, al verme, se enamora<br>de mi hipócrita apariencia,<br>siendo sirena el delito<br>que en lo torpe solicito,<br>y cuando velar le importa,<br>ella el cabello le corta<br>y yo la vida le quito.<br>[Décima incompleta: falta un verso, de ubicación incierta.]<br>Conquistéle el reino luego<br>y, como el que engaños vende<br>al paso que sirve ofende,<br>al mar su perfidia entrego.<br>Esta es el escollo ciego<br>[Verso perdido: -ombra.]<br>que tanto su golfo asombra,<br>que en la estrechez siciliana<br>es de Caribdis hermana<br>y Scila hasta aquí se nombra.<br>Cerqué a Atenas, cuyo estrago,<br>a pesar de sus escuelas,<br>dominaron mis cautelas,<br>temblándome su Areopago<br>deleites que alisto y pago.<br>Vencen la filosofía,<br>cuando en sus fuerzas se fía.<br>Demóstenes y Solones<br>besan, con los Salomones,<br>los pies a mi idolatría.</p>
+<p><strong>MINOS:</strong></p>
+<p>Conquistéla, y en tributo<br>impongo a su rey Egeo,<br>cuando en su trono me veo,<br>parias que entristezca el luto.<br>Cada año en trágico fruto<br>han de enviarme sorteados<br>siete mozos destinados<br>para pasto miserable<br>del monstruo que, formidable,<br>vive en sitios intrincados.<br>El Minotauro, prodigio<br>de Pasife y aquel toro<br>que adulteró mi decoro,<br>Cerbero del lago Estigio.<br>Verá apenas el vestigio<br>del que el laberinto ignore<br>cuando, hambriento, le devore;<br>pues su furor me promete<br>siete vicios para siete<br>mancebos que Atenas llore.<br>Dédalo fue su inventor,<br>que es Dédalo el artificio<br>en que se ofusca el juicio<br>del lascivo pecador.<br>No me ofende a mí el error<br>de Pasife escandaloso,<br>antes me tiene gustoso,<br>pues más conmigo merece<br>aquel que más se entorpece<br>y llega a ser más vicioso.<br>Esta es, vasallos, la historia<br>de mi felice jornada.<br>Grecia queda conquistada;<br>Minos triunfa de su gloria.<br>Minos, a quien la memoria<br>dedique altares divinos,<br>cuyos lauros peregrinos<br>en los templos y en las plazas,<br>si Minos dice amenazas,<br>celebren eterno a Minos.</p>
+<p><em>Sale un TUDESCO</em></p>
+<p><strong>TUDESCO:</strong></p>
+<p>Ya que a todos desafías<br>y monarca te blasonas,<br>Minos, de las tres coronas<br>que usurpan tus tiranías,<br>yo, que en las regiones frías<br>del Boreas postré los cuellos<br>de sus héroes y sobre ellos<br>de la aurora y sol trasunto<br>su nieve y sus rayos junto<br>en mi cara y mis cabellos;<br>mientras al orbe restauro<br>la libertad que le oprimes,<br>por más que ese bosque estimes<br>cárcel de tu Minotauro,<br>antes que merezca el lauro<br>que a luchar con él me obliga,<br>porque mejor le consiga<br>y ponga fin a tu exceso<br>[Verso perdido: -eso.]<br>algún cretense me diga.</p>
+<p><strong>DÉDALO:</strong></p>
+<p>Tudesca es la presunción<br>de tu traje y tus blasones,<br>república entre cantones<br>dividida tu nación.<br>Mas, porque presto el Grisón,<br>por ser su soberbia mucha,<br>hará en sacrílega lucha<br>a la fe guerra infelice,<br>yo, que este laberinto hice,<br>te le he de explicar. Escucha:<br>Aquel jirón del mundo<br>que intitulado Grecia<br>de fábulas y engaños<br>dio asunto a los poetas;<br>aquel que, dividido<br>en infinitas sectas,<br>monarca se blasona<br>de la milicia y letras,<br>cuya filosofía<br>de errores tantos llena<br>a idólatras patriarcas<br>confusas dio materias,<br>Metrópoli obedece<br>a la facunda Atenas,<br>alcázar de las musas,<br>asilo de las ciencias,<br>si bien en opiniones<br>contrarias y diversas,<br>filósofos alista,<br>discípula y maestra.</p>
+<p><strong>DÉDALO:</strong></p>
+<p>Allí Sócrates puso<br>antiguas sus escuelas<br>que con moralidades<br>humanos vicios templan;<br>allí Platón dio fama<br>y nombre a su Academia,<br>como el estagirita<br>de la Naturaleza<br>misterios averigua<br>y el cínico desprecia<br>al Macedón monarca<br>desde su cuba estrecha.<br>Allí, en fin, griego Apolo,<br>hornero al mundo, deja<br>la fama que eterniza<br>sus versos y Uliseas,<br>y el orador süave,<br>Demóstenes, deleita<br>dueño de las pasiones<br>humanas su elocuencia.<br>En esta, que es mi patria,<br>ilustre yo por ella,<br>mi padre fue el engaño,<br>mi madre la cautela,<br>mi nombre el artificio<br>que en falsas apariencias,<br>para ofuscar virtudes<br>blasones sutilezas,<br>Dédalo me intitulan,<br>sirviendo de corteza<br>a mis cavilaciones,<br>para que más me teman,<br>este apellido humilde,<br>si acaso no es que quieran,<br>porque invente dedales,<br>que yo Dédalo sea.</p>
+<p><strong>DÉDALO:</strong></p>
+<p>De todo lo ingenioso<br>gané palma y diadema<br>a cuantos hasta hoy día<br>sutiles se veneran.<br>Yo el inventor he sido<br>del barreno, la sierra,<br>el cepillo, el taladro,<br>la plomada y la regla;<br>y hallé la glutinosa<br>y siempre útil materia<br>que junta los divisos<br>mármoles y maderas;<br>pues si el licor faltara<br>que sus cisuras pega,<br>ni hubiera estatuarios<br>ni fábricas excelsas.<br>Yo solo, en vez de plumas,<br>al leño que navega<br>le di en alas de lino<br>el uso de las velas.<br>Yo, en fin, en simulacros,<br>para que envidia tengan<br>los Fidias y Lisipos,<br>a imágenes de piedra<br>doy casi ser y vida,<br>pues hago que se mueran,<br>cual si hospedaran almas<br>sus ojos y cabezas.</p>
+<p><strong>DÉDALO:</strong></p>
+<p>De suerte la ignorancia<br>por todo esto me precia,<br>que altares me dedica<br>y divo me celebra;<br>mas como las liciones<br>socráticas, que enseñan<br>a moderar costumbres<br>y la verdad veneran,<br>conocen mis engaños,<br>y que la corruptela<br>de mis cavilaciones<br>tantos simples despeña,<br>juntando virtüosos<br>a muerte me sentencian<br>si dentro de seis días<br>no desocupo a Grecia.<br>Salí, en fin, desterrado,<br>y a Minos, rey de Creta,<br>asilo de viciosos,<br>se acogen mis tristezas.<br>Hallé en su patrocinio<br>privanzas y riquezas,<br>pues siendo él todo engaños,<br>yo todo estratagemas,<br>siempre la semejanza<br>de inclinaciones fieras<br>haciéndose acogida,<br>se abrazan y se hospedan.</p>
+<p><strong>DÉDALO:</strong></p>
+<p>Era Pasife entonces<br>esposa y compañera<br>de Minos, rey tartáreo,<br>y ella de vicios reina.<br>Pasife, que es lo mismo<br>que vil incontinencia,<br>lascivia desbocada,<br>frenética torpeza,<br>de un toro, que de Europa<br>ser robador pudiera,<br>o en el abril florido<br>constelación etérea,<br>cuya armazón diamante<br>vio el soto en su palestra<br>postrar rivales brutos<br>llevándose la presa<br>de la consorte vaca.<br>Amor sin competencia,<br>aun en los incapaces<br>se apaga entre tibiezas,<br>confusos remolinos,<br>cuello, frente y cabeza<br>le arrugan, afectando<br>robusticidad bella.<br>La piel de dos colores<br>a manchas blanca y negra,<br>en los efectos tigre<br>mejor que en la apariencia.</p>
+<p><strong>DÉDALO:</strong></p>
+<p>De este, pues, bruto torpe,<br>Pasife, amante ciega,<br>de tal modo se abrasa,<br>con tal rigor se quema,<br>que, monstruo de apetitos,<br>más desatinos ceba,<br>mirándole lasciva,<br>que el toro pace hierbas.<br>La corte por los campos,<br>intempestiva, deja,<br>gozosa con su vista,<br>llorosa con su ausencia;<br>celos irracionales<br>el alma la atormentan<br>deseando transformarse<br>en la rival juvenca,<br>tejiéndole guirnaldas<br>de rosa y madreselva,<br>a sus vaqueros manda<br>que le coronen de ellas.<br>Sonoras campanillas<br>hace que le suspendan<br>al pecho, y que le adornen<br>collares de oro y perlas.<br>Así se precipita<br>la humana incontinencia,<br>ya semejante al hombre,<br>al bruto y a la bestia.</p>
+<p><strong>DÉDALO:</strong></p>
+<p>Desesperaba modos<br>la adúltera resuelta,<br>piélago de imposibles,<br>infierno de impaciencias,<br>hasta que dos volcanes<br>la hacen caer enferma,<br>dentro del alma el uno,<br>pulsando el otro venas.<br>Contome sus congojas,<br>compadecíme de ellas.<br>Labré una hermosa vaca,<br>que fue la copia mesma<br>de la que el toro busca,<br>con una capaz puerta<br>del modo que el caballo<br>que a Troya dio tragedias.<br>Degüello, en fin, la viva,<br>cubriendo la madera<br>de estotra inanimada,<br>la piel aún no bien seca,<br>con propiedad en todo<br>tan símil a la muerta,<br>que el poderoso instinto<br>de la naturaleza<br>venció en el toro el arte,<br>pues brama solo en verla,<br>maromas despedaza<br>y encierros atropella.</p>
+<p><strong>DÉDALO:</strong></p>
+<p>Entró entonces Pasife,<br>y de la junta horrenda<br>de tan bestial consorcio,<br>el torpe amor engendra<br>al Minotauro infame<br>en cuyo cuerpo median<br>lo irracional y humano,<br>casi hombre y casi fiera.<br>Nació el bastardo monstruo,<br>nació en él la blasfemia<br>de tantos heresiarcas<br>contra la fe y la Iglesia,<br>hijo, como este bruto,<br>del vicio que sin rienda<br>por ensanchar lascivias<br>los rayos del sol niegan.<br>Temblaron los mortales,<br>porque la voraz bestia<br>destruye poblaciones,<br>abrasa cuanto encuentra.<br>Mandome entonces Minos<br>que, de mis agudezas,<br>se valga el artificio<br>para que al monstruo prenda,<br>y yo, por que segura<br>de él viva nuestra Creta,<br>un laberinto formo<br>con infinitas sendas<br>de calles enlazadas,<br>de marañosas selvas,<br>de verdes descaminos<br>que en medio el bruto de ellas,<br>por más que a la salida<br>le buscan leves vueltas,<br>al paso que más andan<br>más míseros se enredan.</p>
+<p><strong>DÉDALO:</strong></p>
+<p>Aquí los condenados,<br>sirviéndole de presa,<br>primero su muerte hallan<br>que la imposible puerta;<br>aquí cada año llora<br>la tributaria Atenas<br>siete mancebos suyos<br>que al hambre brutal pechan,<br>señal de que si el sabio<br>al vil deleite entrega<br>la libertad del alma,<br>inútiles sus ciencias,<br>padece confusiones<br>de míseras tinieblas<br>a manos de aquel monstruo<br>que el Caos eterno encierra.</p>
+<p><strong>DÉDALO:</strong></p>
+<p>Cualquier desesperado<br>que, por mostrar sus fuerzas,<br>con este error del mundo<br>inadvertido se entra<br>por nuestro Laberinto,<br>en fe de su soberbia,<br>sirviéndole de pasto<br>a muerte se condena;<br>y ya que tan dichoso<br>en esto alguno sea<br>que célebre, le rinda<br>y tanto se prometa,<br>puesto que en los mortales<br>es bárbara quimera<br>pensar que se halle hazaña<br>que postre su fiereza,<br>como en lo marañoso<br>de tanto árbol y selva<br>se le imposibilita<br>la libertad y puerta,<br>errante por sus lazos,<br>forzoso es que perezca<br>en el estéril sitio,<br>o de hambre o de impaciencia.<br>Esta es toda la historia,<br>tudesco, que deseas<br>saber, si tu arrogancia<br>valiente persevera.<br>Este es el laberinto,<br>su entrada mortal esa.<br>Su centro habita el monstruo.<br>Con él venturas prueba,<br>mas mira lo que haces,<br>que si una vez te enredas,<br>muriendo no hay librarte,<br>por más que te arrepientas.</p>
+<p><strong>TUDESCO:</strong></p>
+<p>Por más que hiperbolices,<br>por más que me encarezcas<br>peligros fabulosos<br>que te ha enseñado Grecia,<br>no puedes ser bastante<br>a que prodigios tema<br>quien viene de Alemania<br>a hacer su fama eterna.<br>Mis brazos en la lucha<br>harán un mármol piezas,<br>y por tus embarazos<br>mi espada abrirá sendas.<br>Ya, por entrar Alcides<br>por la tartárea cueva,<br>bostezo todo llamas<br>de la prisión etérea,<br>también halló salida,<br>a su pesar, por ellas.<br>Alcides soy segundo,<br>mas, ¿quién mi faena altera?</p>
+<p><em>Tocan un clarín. Sale el REY de Etiopía sobre un camello, como el papel lo pinta</em></p>
+<p><strong>REY:</strong></p>
+<p>Apóstata, sacrílego del Cielo,<br>peregrina impresión que tanto subes,<br>exhalación fantástica, en el suelo<br>te precipitas más desde las nubes<br>Faetón, hechura del señor de Delo,<br>que, amotinando angélicos querubes,<br>por presumir aleves desatinos<br>del averno dragón, te llaman Minos.<br>Yo, el rey de la Etiopía, que aparente<br>solo construyo en montes de la luna,<br>de donde el Nilo nace en la eminente<br>pirámide que al sol sirve columna,<br>y de sus plumas coronó mi frente<br>el pájaro prodigio cuya cuna<br>sepulcro, atrio, sala y parasismo<br>es Oriente y Ocaso de sí mismo.<br>Yo, que al bruto jayán, cuyas espaldas<br>sirven de pedestal a los castillos,<br>que bélicos abaten las guirnaldas<br>de los muros, si llego a combatillos,<br>y entre rubíes, diamantes y esmeraldas<br>atesoro el marfil de sus colmillos<br>y esquivo de sus últimos encierros<br>a montones la plata, el oro a cerros.</p>
+<p><strong>REY:</strong></p>
+<p>Yo, en fin, de quien el sol está envidioso<br>y cada vez que de su carro augusto<br>rayos fulmina su rigor fogoso,<br>al ébano vital siempre robusto<br>trocara, si pudiera, el luminoso<br>y dorado esplendor por el adusto<br>color que baja mi abrasada esfera,<br>porque etíope al sol el mundo hubiera.<br>Yo la conquista de tu Creta elijo,<br>de tu infiel laberinto yo el destrozo;<br>su infernal Minotauro entre el prolijo,<br>caos morirá en confuso calabozo.<br>De Salomón y de Sabá soy hijo;<br>Jerusalén, en el festivo gozo,<br>conque asombró a mi madre aquel rey sabio,<br>tálamo fue de su amoroso agravio.<br>A Etiopía ilustró su descendencia,<br>la ley de su Moisén hemos guardado<br>hasta que, humana ya la omnipotencia<br>del verbo Dios, pasible aunque increado,<br>llegó a nuestra noticia su clemencia<br>cuando Felipe, apóstol consagrado,<br>porque mi reino a todos se anticipe,<br>bautizó en Palestina a otro Felipe.<br>Candaces, reina, es la primer cristiana<br>que merecieron ver los abisinos;<br>hijo soy suyo y, pues que Dios se humana,<br>postrara en su fe tus desatinos.<br>Ya, apóstata precito, la tirana<br>confusión pereció; ya, infernal Minos,<br>no han de oprimir los hombres tus venenos;<br>Minos te llamas, ya has venido a menos.</p>
+<p><strong>MINOS:</strong></p>
+<p>Oh, prosapia de Cam, de Dios maldita,<br>aborto de la noche, todo sombra,<br>del cafre descendiente y trogoldita<br>indigno que a mis pies sirvas de alfombra,<br>entra en el laberinto, solicita<br>la muerte al monstruo, si es que no te asombra<br>su formidable forma. Entra en las redes,<br>por que en sus lazos castigado quedes.</p>
+<p><strong>REY:</strong></p>
+<p>Espera, basilisco del infierno,<br>que no te han de valer tus artificios.<br>Teseo viene y es monarca eterno<br>que te arroje a inmortales precipicios.</p>
+<p><strong>MINOS:</strong></p>
+<p>Deleite del amor lascivo y tierno,<br>engolfadle en la selva de mis vicios.</p>
+<p><strong>REY:</strong></p>
+<p>¿A Él blasfemias? ¡Oh, dragón cobarde!</p>
+<p><strong>MINOS:</strong></p>
+<p>Vendrá Teseo a redimirte tarde.</p>
+<p><em>Vanse todos y sale RISEL, rústico y gracioso</em></p>
+<p><strong>RISEL:</strong></p>
+<p>Ellos deben de cuidar<br>que es barro esto de morir.<br>¡Qué hobiese yo de salir,<br>entre tantos, a pagar<br>al tarascón el tributo,<br>que esta tierra le promete!<br>¡Que fuese yo de los siete!<br>¡Ay, mi rucio! Poneos luto<br>de hoy más por vueso Risel,<br>que ya no vos llevará<br>arre acá ni arre acullá<br>al monte ni al alcacel.</p>
+<p><em>Sale FILENO</em></p>
+<p><strong>FILENO:</strong></p>
+<p>Ánimo, pues que la suerte<br>te cupo y lo quiere Dios.</p>
+<p><strong>RISEL:</strong></p>
+<p>¿Tendredes ánimo vos<br>para el sorbo de la muerte?<br>¡Pardiez que es linda frema<br>con que animáis mi desmayo!<br>Diz que un hombre con su sayo,<br>con su cáscara y su yema<br>se mama el diablo novillo,<br>y tal vez al que le toca<br>se le cuela por la boca<br>todo entero hasta el portillo.</p>
+<p><strong>FILENO:</strong></p>
+<p>El Minotauro es voraz.</p>
+<p><strong>RISEL:</strong></p>
+<p>¿El vino-en-tarros ha nombre?<br>Y decid, si llega el hombre<br>y le habla homilde y de paz,<br>con reverencia y mesura,<br>¿será tan desacatado<br>que le coma?</p>
+<p><strong>FILENO:</strong></p>
+<p>Hanle cebado<br>con toda humana criatura;<br>lo que de hombre participas<br>será su manjar y empleo.</p>
+<p><strong>RISEL:</strong></p>
+<p>Yo os voto al sol, si me veo<br>una vez dentro sus tripas<br>y el estuémago le escarbo,<br>que en llegándome a sorber<br>más le tengo de valer<br>que seis libras de ruibarbo.<br>Dejadme entrar allá dentro.</p>
+<p><strong>FILENO:</strong></p>
+<p>Pues ¿has de vivir comido?</p>
+<p><strong>RISEL:</strong></p>
+<p>¿Por qué no? ¿Vos no heis leído<br>que saliéndole al encuentro<br>a un hombre sin más ni más<br>cuando hueron a arrojarle<br>se le tragó sin liscarle<br>la ballena de Juan Bras?</p>
+<p><strong>FILENO:</strong></p>
+<p>Ésa fue una maravilla<br>que usó Dios con su profeta.</p>
+<p><strong>RISEL:</strong></p>
+<p>Dejad vos que allá me meta<br>y veredes la rencilla<br>que el vientre conmigo tien;<br>Fileno, yo os juro a un canto,<br>que no han de armar preito tanto<br>dos suegras y un escribén.<br>Pero habrando ahora en juicio,<br>decid, ¿no huera mijor<br>que el reye, nueso señor,<br>llevara a ese sacrificio,<br>sin dar a su corte quejas,<br>las viejas que en ella están?<br>¿Para qué diabros serán<br>buenas, Fileno, las viejas?<br>Lleve a un sastre mal ladrón<br>que en la cruz de su tijera<br>colgado aplique en la fiera<br>las tripas para el pendón;<br>a un tabernero que imite<br>al signo Acuario mojado,<br>porque tragándole aguado<br>la tarasca le vomite;<br>a un mesonero barriga<br>que venda el gato por liebre<br>y las sisas del pesebre<br>mos pague vuelto en boñiga;<br>pero ¿a un pobre labrador,<br>habiendo tantas mujeres?</p>
+<p><strong>FILENO:</strong></p>
+<p>Risel, por tu patria mueres.</p>
+<p><strong>RISEL:</strong></p>
+<p>Moríos vos, consolador.</p>
+<p><strong>FILENO:</strong></p>
+<p>El Laberinto de Creta<br>nos fuerza a tanta injusticia<br>como ves.</p>
+<p><strong>RISEL:</strong></p>
+<p>El avaricia<br>decrépita no se meta<br>en hornos que el vino-en-tarros<br>sin más ni más nos meriende.</p>
+<p><strong>FILENO:</strong></p>
+<p>Ya el mar, que el zafir extiende<br>por campos de sol bizarros,<br>nos ha ofrecido a la vista<br>de Creta la injusta playa.</p>
+<p><strong>RISEL:</strong></p>
+<p>El Dimuño que allá vaya.</p>
+<p><strong>FILENO:</strong></p>
+<p>Si Teseo la conquista<br>y a Minos llega a vencer,<br>¿de qué es tu necio temor?</p>
+<p><strong>RISEL:</strong></p>
+<p>De vino-en-tarros, señor,<br>que a ser vino de beber<br>no temiera los desgarros<br>de su selva y laberinto;<br>más leche, y no branco y tinto,<br>es lo que se bebe en tarros;<br>vino-en-tarros y avaricia<br>decrépita es quien me aprieta.</p>
+<p><strong>FILENO:</strong></p>
+<p>Del Laberinto de Creta<br>destrozará la malicia.</p>
+<p><em>Dentro</em></p>
+<p><strong>VOCES:</strong></p>
+<p>¡Tierra! ¡Tierra!</p>
+<p><strong>TESEO:</strong></p>
+<p>Echa el batel.</p>
+<p><strong>RISEL:</strong></p>
+<p>Tierra dicen, hoy me entierran<br>si en vino-en-tarros me encierran.</p>
+<p><strong>FILENO:</strong></p>
+<p>Ánimo, y adiós, Risel.</p>
+<p><strong>RISEL:</strong></p>
+<p>Luego ¿a Atenas os tornáis?</p>
+<p><strong>FILENO:</strong></p>
+<p>Aguárdanme sus vecinos.</p>
+<p><strong>RISEL:</strong></p>
+<p>¿Y en poder de tarros vinos<br>sin más cuita me dejáis,<br>sin más arte ni más parte?</p>
+<p><strong>FILENO:</strong></p>
+<p>Dispónelo el hado ansí.<br>¿Qué quieres que haga por ti?</p>
+<p><strong>RISEL:</strong></p>
+<p>El que le deis de mi parte<br>al mi rucio aqueste abrazo,<br>al mi caro compañero.</p>
+<p><strong>FILENO:</strong></p>
+<p>¿A un jumento? ¡Anda, grosero!</p>
+<p><strong>RISEL:</strong></p>
+<p>Diréisle que llegó el prazo<br>del su Risel, ¡ah, mezquino!</p>
+<p><em>Llorando</em> pero si una vez me escurro...</p>
+<p><strong>FILENO:</strong></p>
+<p>¿Estás loco?</p>
+<p><strong>RISEL:</strong></p>
+<p>Estoy sin burro,<br>que es peor.</p>
+<p><strong>FILENO:</strong></p>
+<p>¡Qué desatino!</p>
+<p><strong>RISEL:</strong></p>
+<p>Como no le heis conocido<br>no lloráis cual yo le lloro,<br>que era como un pino de oro;<br>jumento más entendido<br>no le tuvo Grecia.</p>
+<p><strong>FILENO:</strong></p>
+<p>Acaba.</p>
+<p><strong>RISEL:</strong></p>
+<p>¿Cuidas que miento? Decían<br>que las burras le entendían<br>cuantas veces rebuznaba,<br>pues la vez que caminaba<br>tan cuerdo hué de día en día,<br>que siempre en todo caía<br>o al de menos trompicaba.<br>Pues ¿sofrido? No hube her,<br>por más palos que le diese,<br>que se enojase o corriese,<br>que él nunca supo correr;<br>pues si acaso algún rocín<br>le guizgaba de repente,<br>le asentaba entre la frente<br>las virillas del chapín.<br>Estas gracias y más tien,<br>que es mi rucio sin segundo.<br>Decid que vo allotro mundo<br>y que haga por mi alma bien;<br>que para que me conorte,<br>cuando al infierno me parta,<br>le enviaré de allá una carta<br>con un celemin de porte;<br>que en mi lugar quedáis vos,<br>y que os lleve por los barros,<br>y que, en fin, del vino-en-tarros<br>le libre el cielo, y adiós.</p>
+<p><em>Dentro</em></p>
+<p><strong>TESEO:</strong></p>
+<p>¡Alto! A tierra, mis soldados.</p>
+<p><strong>FILENO:</strong></p>
+<p>No temas, que este es Teseo,<br>y ya triunfante le veo<br>de los bosques intrincados.</p>
+<p><strong>RISEL:</strong></p>
+<p>Al mi rucio--¡hao!--lo primero<br>y que de él me acordaré<br>cuando en la caldera esté<br>del señor Pero Botero.</p>
+<p><em>Vanse. Sale ARIADNA sola</em></p>
+<p><strong>ARIADNA:</strong></p>
+<p>Isla, que en tanto destierro<br>prendes a tus naturales<br>y con grillos de cristales<br>sabes suplir los de hierro;<br>de deleites infinitos<br>abundas que nos enlacen,<br>mas--¡ay!--que no satisfacen<br>del todo los apetitos;<br>experiencia de ellos hago<br>y advierto en su desazón<br>lo amargo en la posesión<br>y en el hambre el empalago.<br>¿Qué importa que diferentes<br>conviden a la ignorancia<br>si les falta la sustancia<br>y todos son aparentes?<br>Minos, tirano, me nombra<br>hija suya, y soy su esclava.<br>Dichosa yo cuando andaba<br>gozando de en sombra en sombra<br>los amorosos sesteos<br>de las fuentes y los prados,<br>sin pensiones de cuidados,<br>sin asaltos de deseos,<br>que la presunción humana<br>remite a la vanidad.<br>Mi nombre era voluntad,<br>sin ella soy Ariadna.<br>En esta prisión prolija<br>quiere el tirano que sea,<br>porque crüel me posea,<br>al tiempo que esclava su hija.<br>Apoderose de mí,<br>y soy en mi adversidad<br>voluntad sin voluntad,<br>pues vivo sin ella aquí.</p>
+<p><em>Sale FLORISO</em></p>
+<p><strong>FLORISO:</strong></p>
+<p>Si, inquietando soledades<br>aumentas, señora mía,<br>tus tristezas de día en día<br>y ansias a penas añades,<br>¿qué esperas mientras que llora<br>prisiones tu adversidad<br>sino que en tu tierna edad<br>juntes tu ocaso a tu aurora?<br>Pues lo crees y al sol deseas,<br>que humanando resplandores<br>facilite tus amores<br>y a la sombra su luz veas,<br>durmiendo a la protección<br>de ese olmo alivian congojas,<br>huecos que adulan las hojas<br>de sus llamas pabellón.</p>
+<p><strong>FLORISO:</strong></p>
+<p>Yo le aceché que salía<br>de la embarcación cansado<br>Narciso, que enamorado<br>se miró a esa fuente fría<br>donde los rubios cabellos<br>sus cristales perfilaban<br>y aquí solo le dejaban<br>sus siervos, porque sin ellos<br>templase a la sed la calma,<br>y cuando al agua llegó<br>los labios, luego la halló<br>en dos búcaros con alma;<br>al besarlos se reía<br>la fuente que los copiaba,<br>y como el rostro bañaba,<br>juzgué que el sol se ponía,<br>porque empezó a oscurecerse<br>la comarcana región,<br>que no hay mucha distinción<br>entre el dormirse y ponerse.</p>
+<p><em>Descúbrese TESEO durmiendo, como dicen los versos</em></p>
+<p>Juzga, si en sueños abrasa<br>y a cierra ojos da la muerte,<br>qué ha de hacer cuando despierte,<br>que yo doy la vuelta a casa.</p>
+<p><em>Vase FLORISO</em></p>
+<p><strong>ARIADNA:</strong></p>
+<p>¡Qué poco lo encareciste<br>en comparación tan baja!<br>Concédale la ventaja<br>el que de oro cumbres viste.<br>¡Ay, cielos! En él asiste<br>no sé qué oculta deidad<br>con toda la actividad<br>que obstenta naturaleza.<br>Océano es de belleza<br>que se atreve a inmensidad.<br>Más es que amor el que admito<br>y el que adorarle me induce,<br>que este limpiezas produce<br>y el otro engendra apetito.<br>Abrásome sin delito<br>y al paso que más le veo<br>más honesta me recreo.<br>¿Qué será, si no es amor,<br>un ardor que sin ardor<br>es deseo sin deseo?<br>Átomos de aljófar suda<br>y en rayos que al viento extiende<br>sol de sí mismo se enciende.<br>¡Ay Dios! Si abrasarse duda,<br>compasión, démosle ayuda,<br>no nos usurpen las flores<br>en tan pródigos favores<br>dichas que dan al verterlas.<br>[Verso perdido: -erlas.]<br>[Verso perdido: -ores.]</p>
+<p><em>Llega a enjugarle con un lienzo el sudor, y TESEO despierta</em></p>
+<p><strong>TESEO:</strong></p>
+<p>¡Oh selvas que de engañar<br>ponéis escuela al fingir,<br>que avaras sois al cumplir,<br>qué pródigas al pintar!</p>
+<p><em>Ve a ARIADNA, levántase y cógela las manos</em></p>
+<p>¡Ay, cielos! si esto es soñar,<br>nunca el Amor me despierte.</p>
+<p><strong>ARIADNA:</strong></p>
+<p>No me toques, si perderte<br>no intentas, joven hermoso,<br>que cuanto más presuroso<br>más te acercas a la muerte.<br>Cuanto ves en mí es engaño,<br>hechizos cuanto en mí admiras,<br>un monstruo soy de mentiras,<br>áspid que en flor cubre el daño.<br>Huye, peregrino extraño,<br>Circe que entre esta aspereza<br>vendiendo falsa belleza<br>son las frutas de Segor,<br>dentro ceniza y horror<br>y hermosas en la corteza.</p>
+<p><strong>TESEO:</strong></p>
+<p>Dices, Ariadna, verdad.<br>Si yo no te conociera,<br>si limpio mi amor no fuera,<br>huyera de tu beldad.<br>¡Ay, humana voluntad!<br>¿Qué bárbaro desvarío<br>del conocimiento mío<br>te aparta? Hízote señora<br>la Omnipotencia criadora<br>de ti mesma y tu albedrío.<br>Rindiote la torpe llama<br>al basilisco de Creta,<br>que esclava vil te sujeta<br>cuando hija suya te llama.<br>La ponzoña que derrrama<br>su tiranía infernal<br>te tiene, mi Ariadna, tal,<br>y tal mis ojos te ven,<br>que te hallas mal con el bien<br>y juzgas por bien el mal.<br>Desde el trono regio y sumo<br>de mi Padre descendí,<br>Ariadna ingrata, por ti,<br>y en tus brazos me consumo;<br>dejas la luz por el humo,<br>por la infructífera arena<br>la estación del Cielo amena,<br>delicias de él cornucopia,<br>y siendo voluntad propia,<br>voluntad te hiciste ajena.</p>
+<p><strong>ARIADNA:</strong></p>
+<p>¡Ay, gozo del pesar mío!<br>Redímame tu eficacia.</p>
+<p><strong>TESEO:</strong></p>
+<p>Omnipotente es mi gracia;<br>dame tu libre albedrío,<br>que de uno y otro confío<br>efecto tan singular<br>que al monstruo puede postrar;<br>pero, aunque hombre y Dios nací,<br>quien te redimió sin ti,<br>sin ti no te ha de salvar.</p>
+<p><strong>ARIADNA:</strong></p>
+<p>Eso la fe lo celebra;<br>tenme por tuya desde hoy,<br>mi libre albedrío te doy,<br>hilo es que el pecado quiebra.</p>
+<p><em>Dale un ovillo de cordones de seda encarnada</em></p>
+<p>Pero en tus manos la hebra<br>de aqueste ovillo indistinto<br>en tu amante sangre tinto,<br>aunque al Minotauro encuentres,<br>nos sabrá librar cuando entres<br>de su mortal laberinto.<br>Cada uno por mitad corte<br>esta araña en los dos,<br>Tú la gracia, que eres Dios,<br>yo mi libre voluntad.<br>Temo la hambrienta impiedad<br>de Minos, dragón crüel.<br>Ata al confuso vergel<br>ese y lo que siendo así<br>no te librará él a Ti,<br>Tú sí a mí, por Ti y por él.</p>
+<p><em>Vanse. Salen MINOS, DÉDALO y otros</em></p>
+<p><strong>MINOS:</strong></p>
+<p>¿Nave en la plaza de guerra<br>y en sus peñas no se ha roto?</p>
+<p><strong>DÉDALO:</strong></p>
+<p>Afirman que es su piloto<br>Teseo y que ya está en tierra;<br>y si es él ya Creta sabe<br>que le tiembla y reconoce<br>Neptuno.</p>
+<p><strong>MINOS:</strong></p>
+<p>Traerá a los doce<br>Argonautas en la nave<br>de la Iglesia.</p>
+<p><strong>DÉDALO:</strong></p>
+<p>Su gobierno<br>huracanes atropella,<br>sin prevalecer contra ella<br>las puertas del mismo infierno.</p>
+<p><strong>MINOS:</strong></p>
+<p>Habiendo yo atravesado<br>tanto escollo en el camino,<br>tanto del monstruo marino<br>que ninguno se ha escapado<br>desde el primer navegante<br>ni ha de escaparse el postrero,<br>¿cómo de su golfo fiero<br>sin romperse naufragante<br>una nave tiene audacia<br>de surcar su mar remoto?</p>
+<p><strong>DÉDALO:</strong></p>
+<p>Excepcionola el piloto<br>y preservola la gracia.</p>
+<p><strong>MINOS:</strong></p>
+<p>¿Cuándo?</p>
+<p><strong>DÉDALO:</strong></p>
+<p>En el primero instante<br>que comenzó a navegar,<br>y afirman que ha de quebrar<br>con la quilla de diamante<br>la cabeza a la serpiente,<br>creyendo salirla al paso,<br>para eclipsar con su ocaso<br>la luz de su puro oriente.</p>
+<p><strong>MINOS:</strong></p>
+<p>Pues ¿por qué, si se cortó<br>la materia de esa nave<br>de aquel tronco y árbol grave<br>que la culpa corrompió,<br>de los naufragios de Adán<br>no ha de tocarla ni una ola?</p>
+<p><strong>DÉDALO:</strong></p>
+<p>Porque es nave única y sola<br>que de lejos nos trae pan<br>que de Ángeles se intitula,<br>y con dos naturalezas,<br>entre cándidas cortezas,<br>es Dios, y hombre la medula.</p>
+<p><em>Sale TESEO</em></p>
+<p>Pero--¡cielos!--el que veo,<br>¿no es el mismo de quien doy<br>noticia?</p>
+<p><strong>MINOS:</strong></p>
+<p>¡Temblando estoy!<br>¿Hombre o Dios eres, Teseo?</p>
+<p><strong>TESEO:</strong></p>
+<p>No eres digno tú, tirano,<br>de que yo quién soy te diga;<br>bien sé lo que te fatiga<br>saber, si soy puro humano<br>o aquel amoroso enjerto<br>de quien tiembla tu poder<br>y te ha de desvanecer<br>tres veces en el desierto.<br>Desvela tus confusiones,<br>busca entre la densidad<br>de tu ciega obscuridad<br>para uno y otro razones,<br>serás de ti mismo guerra.<br>Cuando amor nacer me vio<br>todo el Cielo me cantó,<br>«¡Gloria a Dios, paz a la tierra!»<br>Di que Dios soy según esto.<br>De un portal la choza baja<br>trigo me escondió entre paja<br>al hielo y la nieve expuesto.<br>Di, pues, que el que en tanta injuria<br>nace, tiembla, gime y llora,<br>no es Dios, porque a Dios ignora<br>la miseria y la penuria.<br>Tres reyes me pagan censo<br>postrados en el portal<br>por Dios, por hombre y mortal,<br>con oro, mirra e incienso;<br>conjetura de estas parias<br>lo que soy, mas no podrás,<br>que hasta en ellas hallarás<br>razones también contrarias.</p>
+<p><strong>TESEO:</strong></p>
+<p>Porque si el incienso y oro<br>por rey y Dios me pronuncia,<br>mortal la mirra me anuncia,<br>y juzgarás a desdoro<br>que un Dios muera y necesite<br>de mirra que le preserve<br>y incorrupto le conserve,<br>pues la razón no lo admite.<br>La sangre ofreció al cuchillo<br>de la ley mi amante llama,<br>y quien su sangre derrama<br>no es Dios, sino hombre sencillo.<br>Más dudará tu temor<br>de que Salvador me nombre,<br>porque sin ser Dios un hombre,<br>¿cómo será salvador?<br>De Herodes, rey idumeo,<br>que a la inocencia destruye,<br>huyendo salí, y quien huye,<br>ni aun de hombre merece empleo;<br>mas ¿cómo Herodes cruel,<br>belicoso y arrogante,<br>tembló de un desnudo infante<br>si no halló deidad en él?</p>
+  </div>
+  <div class="fin">
+    <p>Hasta aquí las primeras páginas. Para seguir leyendo, descarga el libro completo, gratis:</p>
+    <div class="botones"><a class="btn prim" href="../../../libros/tirso-de-molina-el-laberinto-de-creta.epub" data-archivo download="tirso-de-molina-el-laberinto-de-creta-6c954f.epub">Descargar EPUB</a><a class="btn prim" href="../../../libros/tirso-de-molina-el-laberinto-de-creta.pdf" data-archivo target="_blank" rel="noopener">Descargar PDF</a></div>
+    <p class="ayuda">¿Cuál elegir? El PDF se abre directo en el navegador, en cualquier celular o computador. El EPUB queda en Descargas y se lee con una aplicación de lectura (Google Play Libros en Android, Libros en iPhone, Kindle o Kobo), que deja agrandar la letra.</p>
+  </div>
+</article></main>
+<footer>
+  <div class="wrap pie-cols">
+    <div class="pie-marca"><a class="pie-logo" href="../../../"><img src="../../../img/favicon.svg" alt="" width="34" height="34">Proyecto Fénix</a><p>Biblioteca gratuita de grandes libros de todas las épocas, sin publicidad ni registro.</p><a class="pie-red" href="https://www.instagram.com/proyectofenixcl/" target="_blank" rel="noopener" aria-label="Proyecto Fénix en Instagram"><svg width="18" height="18"viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg>@proyectofenixcl</a></div>
+    <nav class="pie-col" aria-label="Biblioteca"><p class="pie-tit">Biblioteca</p><ul><li><a href="../../../categoria/lectura/">Lectura espiritual</a></li><li><a href="../../../categoria/novela/">Novelas</a></li><li><a href="../../../categoria/teatro/">Teatro</a></li><li><a href="../../../categoria/poesia/">Poesía</a></li><li><a href="../../../categoria/ensayo/">Ensayo e historia</a></li></ul></nav>
+    <nav class="pie-col" aria-label="Proyecto"><p class="pie-tit">Proyecto</p><ul><li><a href="../../../#contacto">Contacto</a></li><li><a href="../../../#error">Avisar un error</a></li><li><a href="../../../dona/">Donar</a></li></ul></nav>
+  </div>
+  <div class="wrap pie-base"><p>Solo publicamos obras de dominio público o con permiso de difusión; las demás se enlazan a donde se pueden leer en línea o comprar.</p><p>Con el auspicio de <a class="auspicio" href="https://verumdata.cl/" target="_blank" rel="noopener"><img src="../../../img/verum-data.svg" alt="" width="18" height="18">Verum Data</a></p></div>
+</footer>
+<script>
+(function(){var r=document.documentElement,k="fenix:tema";try{var g=JSON.parse(localStorage.getItem(k));if(g)r.dataset.theme=g}catch(e){}
+var b=document.querySelector("details.buscar"),n=document.getElementById("menu"),m=document.getElementById("btnMenu"),s=document.getElementById("menuMas");
+function cm(){if(n){n.classList.remove("abierto");m.setAttribute("aria-expanded","false")}}
+if(m)m.addEventListener("click",function(){if(b)b.open=false;m.setAttribute("aria-expanded",n.classList.toggle("abierto"))});
+if(b){b.addEventListener("toggle",function(){if(b.open){cm();setTimeout(function(){b.querySelector("input[name=q]").focus()},0)}})}
+document.addEventListener("click",function(e){if(b&&b.open&&!b.contains(e.target))b.open=false;if(s&&s.open&&!s.contains(e.target))s.open=false;if(n&&n.classList.contains("abierto")&&!n.contains(e.target)&&!m.contains(e.target))cm()});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){if(b)b.open=false;cm()}});
+document.getElementById("btnTema").onclick=function(){var o=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;r.dataset.theme=o?"light":"dark";try{localStorage.setItem(k,JSON.stringify(r.dataset.theme))}catch(e){}};})();
+</script>
+<script>
+// Si se llegó desde la ficha del sitio, Volver regresa ahí (con la biblioteca detrás) en vez de abrir la página suelta.
+document.getElementById("volver").onclick=function(e){try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){e.preventDefault();history.back()}}catch(err){}};
+</script>
+<!-- AVISO_EPUB:inicio - En el celular el EPUB queda en Descargas sin abrirse: este aviso dice con qué aplicación leerlo. El mismo bloque lo pone herramientas/gen_estaticos.js en cada ficha. -->
+<style>
+/* Arriba: abajo lo tapa el mensaje «Descarga completa · Abrir» de Chrome, que es justo el que hay que tocar. */
+.aviso-epub{position:fixed; left:16px; right:16px; top:16px; z-index:1000; max-width:520px; margin:0 auto; display:flex; gap:10px; align-items:flex-start; padding:14px 8px 14px 16px; border:1px solid var(--line); border-left:4px solid var(--acento); border-radius:12px; background:var(--card); color:var(--ink); box-shadow:0 8px 28px rgba(0,0,0,.3); font:15px/1.5 var(--letra); font-size-adjust:.46}
+.aviso-epub p{margin:0; flex:1}
+.aviso-epub a{color:var(--vino); font-weight:600}
+.aviso-epub button{flex:none; width:40px; height:40px; border:0; background:none; color:var(--muted); font-size:24px; line-height:1; cursor:pointer}
+</style>
+<script>
+document.addEventListener("click", function(e){
+  var a = e.target.closest && e.target.closest('a[download][href$=".epub"]');
+  if (!a) return;
+  var ua = navigator.userAgent, android = /Android/.test(ua), ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  if (!android && !ios) return;
+  var en = /^en/.test(document.documentElement.lang), play = "https://play.google.com/store/apps/details?id=com.google.android.apps.books";
+  var html = android
+    ? (en ? 'It does not open by itself: when it finishes, tap <b>Open</b> in the message at the bottom and choose <b>Play Books</b> or your reading app. Missed it? It is in <b>Files › Downloads</b>. No app? <a href="' + play + '" target="_blank" rel="noopener">Install Play Books for free</a>.'
+          : 'No se abre solo: cuando termine de bajar, toca <b>Abrir</b> en el mensaje de abajo y elige <b>Play Libros</b> o tu app de lectura. ¿Se te pasó? Está en <b>Archivos › Descargas</b>. ¿Sin app? <a href="' + play + '" target="_blank" rel="noopener">Instala Play Libros gratis</a>.')
+    : (en ? 'Tap <b>Download</b>. Then open it from Safari\'s downloads (the ↓ arrow), tap Share and choose <b>Books</b>. The PDF, instead, opens straight away.'
+          : 'Toca <b>Descargar</b>. Después ábrelo desde las descargas de Safari (la flecha ↓), toca Compartir y elige <b>Libros</b>. El PDF, en cambio, se abre directo.');
+  var v = document.querySelector(".aviso-epub");
+  if (v) v.remove();
+  v = document.createElement("div");
+  v.className = "aviso-epub"; v.setAttribute("role", "status");
+  v.innerHTML = "<p>" + html + '</p><button type="button" aria-label="' + (en ? "Close" : "Cerrar") + '">×</button>';
+  v.querySelector("button").onclick = function(){ v.remove(); };
+  // Dentro del diálogo abierto (la ficha es modal y tapa todo lo demás).
+  (a.closest("dialog") || document.body).appendChild(v);
+});
+</script>
+<!-- AVISO_EPUB:fin -->
+<!-- MEDICION:inicio - GoatCounter: cuenta visitas y clics de descarga sin cookies ni datos personales. El mismo bloque lo pone herramientas/gen_estaticos.js en cada ficha. -->
+<script>
+window.goatcounter = {path: function(p){ return p + location.hash; }};
+document.addEventListener("click", function(e){
+  var a = e.target.closest && e.target.closest("a.btn[href]");
+  if (!a || !window.goatcounter.count) return;
+  var externo = a.host && a.host !== location.host;
+  if (!a.hasAttribute("download") && !a.hasAttribute("data-archivo") && !externo) return;
+  var libro = (location.hash.match(/libro\/([^/?&]+)/) || location.pathname.match(/libro\/([^/]+)/) || [0, "sin-libro"])[1];
+  goatcounter.count({path: "clic/" + libro + "/" + a.textContent.trim().replace(/\s+/g, " "), title: a.href, event: true});
+});
+</script>
+<script data-goatcounter="https://proyectofenix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<!-- MEDICION:fin -->
+</body>
+</html>
