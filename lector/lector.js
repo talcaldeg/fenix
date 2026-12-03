@@ -995,6 +995,7 @@
   // ---------- páginas ----------
   // Mide la hoja y arma las columnas: una página por pantalla, o dos (libro abierto) en pantalla ancha y
   // apaisada. Corre al abrir un capítulo, al girar el teléfono, al cambiar la letra y al cargar una imagen.
+  var bordesListos = Promise.resolve();
   async function maquetar(hasta = Infinity, provisional = false){
     const L = lectura; if (!L) return;
     const cambio = L.cambioCapitulo;
@@ -1002,6 +1003,9 @@
     // Se fuerza el armado antes de esperar las letras: sin eso la cursiva de un capítulo nuevo aún no se pedía,
     // fonts.ready salía al tiro, se medía con otra letra y las notas quedaban corridas (él, 25-nov-2026).
     void $("#texto").offsetHeight;
+    // En la app, se pagina con los bordes del teléfono ya puestos: si no, la primera página se armaba con otro
+    // alto y una línea aparecía bajo el pie hasta que se volvía a paginar (él, 3-dic-2026).
+    try { await Promise.race([bordesListos, espera(1500)]); } catch {}
     try { await Promise.race([document.fonts.ready, espera(800)]); } catch {}
     if (lectura !== L || L.cambioCapitulo !== cambio) return;
     const v = $("#vistaLectura"), hoja = $("#hoja"), marco = $("#marco"), texto = $("#texto");
@@ -2428,7 +2432,7 @@
       s.setProperty("--sa-l", i.izquierda + "px"); s.setProperty("--sa-r", i.derecha + "px");
     } catch {}
   }
-  if (APP) { ajustarBordes(); addEventListener("resize", () => setTimeout(ajustarBordes, 300)); }
+  if (APP) { bordesListos = ajustarBordes(); addEventListener("resize", () => setTimeout(ajustarBordes, 300)); }
 
   // ---------- arranque ----------
   async function iniciar(){
