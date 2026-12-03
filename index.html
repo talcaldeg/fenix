@@ -2138,11 +2138,10 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
   #listaEditorial > .caja.ed{contain-intrinsic-height:auto 224px}
   #listaBuscados > .buscado{contain-intrinsic-height:auto 69px}
   #listaCitas > .cita{contain-intrinsic-height:auto 140px}
-  /* En el inicio, el bloque de la editorial (unas 40 tarjetas, bajo el pliegue) se diseña recién al acercarse. El margen
-     negativo con su relleno deja lugar a las repisas, que salen medio hueco por los lados y que el bloque recortaría. */
-  #bloqueEdFenix{content-visibility:auto; contain-intrinsic-height:auto 6300px; margin-inline:-10px; padding-inline:10px}
+  /* En el inicio, el bloque de la editorial muestra 8 tarjetas (3-dic-2026), así que se dibuja de una, sin altura de
+     reserva. El margen negativo con su relleno deja lugar a las repisas, que salen medio hueco por los lados. */
+  #bloqueEdFenix{margin-inline:-10px; padding-inline:10px}
   @media (max-width:700px){
-    #bloqueEdFenix{contain-intrinsic-height:auto 10100px}
     #catalogo .fila:not(.cab){contain-intrinsic-height:auto 113px}
     #listaEditorial > .caja.ed{contain-intrinsic-height:auto 410px}
     #listaBuscados > .buscado{contain-intrinsic-height:auto 130px}
@@ -3700,7 +3699,8 @@ function iniciar(){
     const selloF = filasEnteras(todosSello);
     const propias = ordenar(libros().filter(l => l.editorial && tieneEpub(l) && !selloF.includes(l)));
     const relleno = [...new Set([porId("imitacion-de-cristo"), ...selloF])].filter(l => l && l.editorial && selloF.includes(l));
-    const ediciones = filasEnteras(propias.length ? [...propias, ...relleno.slice(0, (4 - propias.length % 4) % 4)] : []);
+    // Dos filas como máximo (él, 3-dic-2026: con las 108 ediciones el inicio medía 11.000 px); el resto, en «Ver la editorial →».
+    const ediciones = filasEnteras(propias.length ? [...propias, ...relleno.slice(0, (4 - propias.length % 4) % 4)] : []).slice(0, 8);
     $("#selloFenix").innerHTML = selloF.map(tarjeta).join("");
     $("#bloqueSello").hidden = !selloF.length;
     $("#recomendados").innerHTML = ediciones.map(tarjeta).join("");

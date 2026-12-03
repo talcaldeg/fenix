@@ -585,6 +585,11 @@ def revisar(raiz, capturas=None):
             # Él, 20-nov-2026: fondo de papel verjurado (claro) o cuero (oscuro) y resplandor del fénix bajo el hero.
             if not pg2.evaluate("() => { const b = getComputedStyle(document.body).backgroundImage; const r = document.querySelector('#v-inicio > .resplandor'); return b.includes('svg') && b.includes('radial-gradient') && !!r && getComputedStyle(r, '::before').backgroundImage.includes('radial-gradient'); }"):
                 fallas.append(f"fondo ({esquema}): falta la textura de papel o cuero, o el resplandor del fénix bajo el hero")
+            # Él, 3-dic-2026: el inicio medía 11.000 px (17.600 en celular) porque «Editorial Fénix» pintaba las
+            # 108 ediciones; el inicio muestra dos filas y el resto queda en la vista Editorial.
+            n_ed, alto_ed = pg2.evaluate("() => { const b = document.querySelector('#bloqueEdFenix'); return [document.querySelectorAll('#recomendados > *').length, Math.round(b.getBoundingClientRect().height)]; }")
+            if n_ed > 8 or alto_ed > 3000:
+                fallas.append(f"inicio ({esquema}): «Editorial Fénix» muestra {n_ed} libros en {alto_ed} px; máximo 8 (el resto va en la vista Editorial) y sin altura de reserva")
             # Él, 20-nov-2026: la etiqueta «Solo en Fénix» heredó el estilo del bloque .exclusivo y salió
             # como un botón enorme, separado del libro. Toda etiqueta de tarjeta es una píldora baja.
             grandes = pg2.evaluate("() => [...document.querySelectorAll('.libro .etq')].filter(e => e.offsetHeight > 30 || e.offsetWidth > 220).map(e => e.textContent.trim()).slice(0, 3)")
