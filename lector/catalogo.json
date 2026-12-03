@@ -82,6 +82,16 @@
    "portada": "img/portadas/one-with-jesus-es.jpg"
   },
   {
+   "id": "otro-cristo",
+   "idioma": "es",
+   "titulo": "Otro Cristo",
+   "autor": "Proyecto Fénix",
+   "epub": "libros/otro-cristo.epub",
+   "bytes": 333724,
+   "sha": "6390e39e60bbd1918148b483eb18375b0c93bd675b8ef75f583b83bd329fc6f9",
+   "portada": "img/portadas/otro-cristo.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "es",
    "titulo": "Imitación de Cristo o menosprecio del mundo",

@@ -204,6 +204,10 @@ def revisar_epub(ruta: Path, creditos: dict) -> list:
                 E.append(f"{pag}: nota sin convertir «{re.sub(r'\s+', ' ', t[max(0, lit.start() - 20):lit.start() + 40])}»")
             # Enlace Markdown crudo: «[La gitanilla](https://...)» se veía con la URL entera en las
             # notas; en el libro va solo la obra y el lugar (él, P. Sada, 2-dic-2026).
+            # Mojibake: UTF-8 leído como ANSI. Un .ps1 sin BOM pasó «Fénix» a md_a_epub y la
+            # portadilla dijo «FÃ©nix» (él, Otro Cristo, 3-dic-2026).
+            if (moj := re.search(r"Ã[\u0080-¿]|Â[ -¿]|â€", t)):
+                E.append(f"{pag}: tildes rotas (UTF-8 leído como ANSI) «{re.sub(r'\s+', ' ', t[max(0, moj.start() - 20):moj.start() + 20])}» (rearmar pasando los textos desde un .py, no desde un .ps1 sin BOM)")
             if (url := re.search(r"\]\s*\(\s*https?:", t)):
                 E.append(f"{pag}: enlace Markdown con URL a la vista «{re.sub(r'\s+', ' ', t[max(0, url.start() - 30):url.start() + 30])}» (dejar solo el texto en el fuente)")
             ids = re.findall(r'\bid="([^"]+)"', t)

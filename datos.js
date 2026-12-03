@@ -432,6 +432,36 @@ window.FENIX = {
       parecidos: ["marmion-vida-del-alma", "imitacion-de-cristo", "presencia-de-dios"]
     },
     {
+      id: "otro-cristo",
+      titulo: "Otro Cristo",
+      autor: "Proyecto Fénix",
+      anio: "2026",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {
+        es: "Un libro hecho casi entero de citas de la Escritura y de autores espirituales sobre lo que significa ser «otro Cristo»: no porque el Verbo vuelva a encarnarse ni porque dejemos de ser quienes somos, sino por la gracia y como miembros de su Cuerpo, prestándole libremente nuestra humanidad para que Él siga amando, trabajando y sufriendo en el mundo. Parte de Dios, que es y que vive en el alma en gracia; pasa por Cristo cabeza, su vida en nosotros, la Eucaristía y la filiación divina; baja a lo de cada día, con el trabajo, la tentación y el dolor, y a una práctica sencilla; y termina en la alabanza de la gloria de Dios, con la oración a la Trinidad de santa Isabel de la Trinidad. Sus voces principales son dom Columba Marmion, el P. Marie-Vincent Bernadot y el P. Paul de Jaegher, S.J., cuyos pasajes se publican con permiso de los jesuitas de Flandes y de los Países Bajos; los acompañan san Agustín, santa Teresa de Lisieux, san Juan Eudes, san Francisco de Sales y Tomás de Kempis.",
+        en: "A book made almost entirely of quotations from Scripture and from spiritual writers on what it means to be «another Christ»: not because the Word becomes incarnate again, nor because we stop being who we are, but by grace and as members of His Body, freely lending Him our humanity so that He may go on loving, working and suffering in the world. It begins with God, who is and who dwells in the soul in grace; it goes on to Christ the head, His life in us, the Eucharist and divine filiation; it comes down to everyday life, with work, temptation and suffering, and to a simple practice; and it ends in the praise of God's glory, with Saint Elizabeth of the Trinity's prayer to the Trinity. Its main voices are Dom Columba Marmion, Fr. Marie-Vincent Bernadot and Fr. Paul de Jaegher, S.J., whose passages are published with the permission of the Jesuits of Flanders and the Netherlands; with them are Saint Augustine, Saint Thérèse of Lisieux, Saint John Eudes, Saint Francis de Sales and Thomas à Kempis."
+      },
+      porque: {
+        es: "Para ti, si has oído que el cristiano es «otro Cristo» y quieres saber qué significa, sin exagerarlo ni dejarlo en una frase bonita. Casi todo lo dicen la Escritura y los santos, con un hilo breve que lleva de una cita a otra. Se lee en pocas sesiones, pero pide ir despacio, y la práctica del final ayuda a llevarlo a la oración y al trabajo de cada día.",
+        en: "For you, if you have heard that a Christian is «another Christ» and want to know what it means, without exaggerating it or leaving it as a nice phrase. Almost all of it is said by Scripture and the saints, with a short thread that leads from one quotation to the next. It can be read in a few sittings, but it asks to be taken slowly, and the practice at the end helps carry it into prayer and daily work."
+      },
+      imagen: { src: "img/portadas/otro-cristo.jpg", credito: { es: "Bartolomé Esteban Murillo, «San Francisco abrazando a Cristo en la cruz», c. 1668-1669", en: "Bartolomé Esteban Murillo, «Saint Francis Embracing Christ on the Cross», c. 1668-1669" }, url: "https://commons.wikimedia.org/wiki/File:Bartolome_esteban_murillo_saint_francis_embracing_christ_on_the_cross115516%29.jpg" },
+      citas: [
+        "Cristo vivió ya su vida entera, y con todo quiere seguir viviéndola en cada uno de los suyos.",
+        "Dios es Dios, y eso ya es nuestra alegría.",
+        "La distancia nunca la pone Él. Por eso la vida interior no consiste en ir a buscarlo lejos, sino en volver a casa.",
+        "Primero fuimos alcanzados; el esfuerzo viene después, y también lo sostiene Él.",
+        "Todo viene del Padre, por Cristo, en el Espíritu Santo, y todo vuelve a Él."
+      ],
+      archivos: { epub: "libros/otro-cristo.epub", pdf: "libros/otro-cristo.pdf" },
+      editorial: { es: "Libro propio de Proyecto Fénix: citas de la Escritura (Biblia de Navarra) y de autores espirituales unidas por un hilo breve, cada una cotejada literalmente en su obra y con su nota al pie; revisado en sus pasajes doctrinales contra el Catecismo; preparado con ayuda de inteligencia artificial, con edición al cuidado de Tomás Alcalde, nota de la edición y portada nueva. Los pasajes del P. Paul de Jaegher siguen la traducción de Proyecto Fénix de La vida de identificación con Cristo Jesús y se publican gratis, sin venta, con permiso de los jesuitas de Flandes y de los Países Bajos, titulares de sus derechos." },
+      fuente: { texto: "Libro propio de Proyecto Fénix (2026), con pasajes de sus traducciones de Marmion, Bernadot y De Jaegher (este, con permiso de los jesuitas de Flandes y de los Países Bajos; gratis y sin fines comerciales)", url: "https://talcaldeg.github.io/fenix/libro/one-with-jesus/" },
+      delibris: null,
+      parecidos: ["one-with-jesus", "marmion-vida-del-alma", "de-la-eucaristia-a-la-trinidad"]
+    },
+    {
       id: "tardif-jesus-esta-vivo",
       titulo: "Jesús está vivo",
       autor: "P. Emiliano Tardif, M.S.C., y José H. Prado Flores",
