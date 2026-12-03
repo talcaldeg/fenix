@@ -592,6 +592,16 @@
    "portada": "img/portadas/barrie-peter-pan.jpg"
   },
   {
+   "id": "bernardo-amar-a-dios",
+   "idioma": "es",
+   "titulo": "Amar a Dios",
+   "autor": "San Bernardo de Claraval",
+   "epub": "libros/bernardo-amar-a-dios.epub",
+   "bytes": 380471,
+   "sha": "a2a15ad9546f27d639445108377bdfb1cdfad35ce68e9e6536b1f2390a6862fa",
+   "portada": "img/portadas/bernardo-amar-a-dios.jpg"
+  },
+  {
    "id": "teresa-exclamaciones-del-alma-a-dios",
    "idioma": "es",
    "titulo": "Exclamaciones del alma a Dios",
