@@ -56,9 +56,34 @@ def correr(*args):
         raise RuntimeError(f"{' '.join(str(a) for a in args[1:3])} falló:\n{cola}")
 
 
+def desde_integracion(c: Path):
+    """Paquete con `ficha-integracion.json` e `instalar.py` (edición para una ficha con `archivos: {}`,
+    con libros/, editorial/<id>/, img/cuadros/ y lecturas/ como en el repo). El instalar.py no se
+    corre: se deja la carpeta como la espera instalar_edicion. 38 ediciones del 4-dic-2026 salían
+    «.zip ajenos a Fénix»."""
+    fi = c / "ficha-integracion.json"
+    if not fi.exists() or (c / "ficha.json").exists():
+        return
+    f = json.loads(fi.read_text(encoding="utf-8"))
+    i = f["id"]
+    for ext in ("epub", "pdf"):
+        shutil.copyfile(c / f["archivos"][ext], c / f"{i}.{ext}")
+    if (c / "editorial" / i).is_dir() and not (c / "texto").exists():
+        shutil.copytree(c / "editorial" / i, c / "texto")
+    cuadro = next((p for p in (c / "img" / "cuadros").glob("*.jpg")), None) if (c / "img" / "cuadros").is_dir() else None
+    if cuadro and not (c / "cuadro.jpg").exists():
+        shutil.copyfile(cuadro, c / "cuadro.jpg")
+    ficha = {k: f[k] for k in ("id", "anio", "fuente", "citas", "imagen", "editorial", "autor", "resumen", "porque") if k in f}
+    if f.get("lecturaCompleta") and (c / "lecturas").is_dir():
+        ficha["lectura"] = [p.name for p in (c / "lecturas").glob(f"{i}.*.json")]
+    (c / "ficha.json").write_text(json.dumps(ficha, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
 def libros_en(c: Path) -> list[Path]:
     """Un paquete puede traer varios libros, cada uno en su carpeta con ficha.json
     («Clasicos-Fenix»: 21 paquetes devueltos por «falta ficha.json», 4-dic-2026)."""
+    for p in [c, *(p for p in c.iterdir() if p.is_dir())]:
+        desde_integracion(p)
     if (c / "ficha.json").exists():
         return [c]
     varios = sorted(p for p in c.iterdir() if p.is_dir() and (p / "ficha.json").exists())
@@ -289,6 +314,15 @@ def instalar_edicion(c: Path, f: dict, listos: list) -> str:
     previo = RAIZ / "img" / "cuadros" / f"{i}.jpg"
     if not (c / "cuadro.jpg").exists() and previo.exists():
         shutil.copyfile(previo, c / "cuadro.jpg")
+    # Sin «imagen» en el paquete se queda la portada de la ficha (Lope, El remedio en su desdicha,
+    # 4-dic-2026): sin esto, «Falta el cuadro de la portada».
+    if not f.get("imagen") and previo.exists():
+        t0 = (RAIZ / "datos.js").read_text(encoding="utf-8")
+        a, b = tramo_ficha(t0, i)
+        m = re.search(r'(?m)^      "?imagen"?: (\{.*\}),?$', t0[a:b])
+        if m:
+            f["imagen"] = json.loads(m.group(1))
+            shutil.copyfile(previo, c / "cuadro.jpg")
     asegurar_cuadro(c, f)
     ruta = RAIZ / "datos.js"
     t = ruta.read_text(encoding="utf-8")
@@ -306,8 +340,13 @@ def instalar_edicion(c: Path, f: dict, listos: list) -> str:
     shutil.copytree(c / "texto", ed)
     if (c / "INFORME.md").exists():
         shutil.copyfile(c / "INFORME.md", ed / "INFORME.md")
+    for n in f.get("lectura", []):
+        (RAIZ / "lecturas").mkdir(exist_ok=True)
+        shutil.copyfile(c / "lecturas" / n, RAIZ / "lecturas" / n)
     fuente = f["fuente"]["texto"].rstrip(".")
-    if re.search(r"traducci[oó]n de proyecto f[eé]nix", texto_epub(epub), re.I):
+    if f.get("editorial"):
+        editorial = f["editorial"]
+    elif re.search(r"traducci[oó]n de proyecto f[eé]nix", texto_epub(epub), re.I):
         editorial = {"es": f"Traducción de Proyecto Fénix, directa del original ({fuente}).",
                      "en": f"A Proyecto Fénix translation made directly from the original ({fuente})."}
     else:
@@ -318,9 +357,11 @@ def instalar_edicion(c: Path, f: dict, listos: list) -> str:
               "fuente": js(f["fuente"]),
               "imagen": js({"src": f"img/portadas/{i}.jpg", "credito": im["credito"], "url": im["url"]}),
               "editorial": js(editorial)}
-    for k in ("autor", "resumen", "porque"):
+    for k in ("autor", "anio", "resumen", "porque"):
         if k in f:
             campos[k] = js(f[k])
+    if f.get("lectura"):
+        campos["lecturaCompleta"] = "true"
     if f.get("citas"):
         campos["citas"] = "[\n" + ",\n".join(f"        {js(x)}" for x in f["citas"]) + "\n      ]"
     for k, v in campos.items():
@@ -406,11 +447,13 @@ def bajar_de_gmail(query: str) -> list[Path]:
     df = g.buscar(query + " has:attachment filename:zip", maximo=50)
     destino = RAIZ / ".entregas"
     rutas, ajenos = [], []
-    for _, fila in df.iterrows():
+    # Gmail entrega lo más nuevo primero; se recorre en orden de llegada para que, si un libro
+    # llega dos veces, gane el último envío (El vellocino de oro con la portada corregida, 4-dic-2026).
+    for _, fila in df.sort_values("fecha").iterrows():
         bajados = [Path(r) for r in g.descargar_adjuntos(fila["id"], str(destino), r"\.zip$")]
         # La búsqueda ya no exige el asunto del formulario (Juan mandó la Ilíada como «La Iliada» y
         # el lote no la vio, 20-nov-2026): un .zip es entrega solo si trae ficha.json.
-        if any(zipfile.is_zipfile(z) and any(n.endswith("ficha.json") for n in zipfile.ZipFile(z).namelist()) for z in bajados):
+        if any(zipfile.is_zipfile(z) and any(n.endswith(("ficha.json", "ficha-integracion.json")) for n in zipfile.ZipFile(z).namelist()) for z in bajados):
             rutas += bajados
         else:
             ajenos.append(fila)

@@ -2059,16 +2059,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Poema alegórico de Juan de Mena, escrito en el siglo XV y dedicado al rey Juan II de Castilla. En trescientas coplas, el poeta es llevado ante la rueda de la Fortuna y contempla el destino de personajes de la historia y de la Castilla de su tiempo. El recorrido ofrece una reflexión sobre el poder, la suerte y las virtudes y vicios de los hombres. Es una de las obras mayores de la poesía castellana del siglo XV."},
       porque: {"es":"Para quien quiere conocer la poesía castellana anterior al Siglo de Oro y no le asusta un desafío. Es un recorrido por la casa de la Fortuna, con los círculos de los planetas y figuras del pasado y del presente que sirven de ejemplo o de advertencia, escrito para aconsejar a un rey y a sus caballeros. Pide paciencia con una lengua llena de latinismos; ayuda una edición con notas y leerlo copla por copla, atento a cómo la suerte reparte sus golpes entre grandes y pequeños.","en":"For readers who want to know Castilian poetry before the Golden Age and do not mind a challenge. It is a tour through the house of Fortune, with the circles of the planets and figures from past and present who serve as examples or warnings, written to advise a king and his knights. It asks for patience with a language full of Latinisms; an annotated edition helps, and so does reading it stanza by stanza, watching how luck hands out its blows to great and small alike."},
-      imagen: {"src": "img/portadas/juan-de-mena-laberinto-de-fortuna.jpg", "credito": {"es": "Edward Burne-Jones, «La rueda de la Fortuna»", "en": "Edward Burne-Jones, «The Wheel of Fortune»"}, "url": "https://commons.wikimedia.org/wiki/File:Edward_Burne-Jones_-_The_Wheel_of_Fortune.jpg"},
+      imagen: {"src": "img/portadas/juan-de-mena-laberinto-de-fortuna.jpg", "credito": {"es": "Edward Burne-Jones, «La rueda de la Fortuna», 1875–1883. Musée d’Orsay, París, RF 1980 3.", "en": "Edward Burne-Jones, The Wheel of Fortune, 1875–1883. Musée d’Orsay, Paris, RF 1980 3."}, "url": "https://commons.wikimedia.org/wiki/File:Edward_Burne-Jones_-_The_Wheel_of_Fortune.jpg"},
       citas: [
-        "Tus casos falaçes, Fortuna, cantamos, / estados de gentes que giras e trocas, / tus grandes discordias, tus firmezas pocas, / y los que en tu rueda quexosos fallamos",
-        "¡O vida segura la mansa pobreza, / dádiva santa desagradesçida! / Rica se llama, non pobre, la vida / del que se contenta bevir sin riqueza;",
-        "e como los rayos las torres mayores / fieren enante que no en las baxuras, / así dan los fados sus desaventuras / más a los grandes que a los menores."
+        "Tus casos falaçes, Fortuna, cantamos, / estados de gentes que giras e trocas, / tus grandes discordias, tus firmezas pocas, / e los que en tu rueda quexosos fallamos,",
+        "O vida segura la mansa pobreza, / dadiua santa desagradeçida! / rica se llama, non pobre, la vida / del que se contenta beuir sin riqueza;",
+        "e como los rayos las torres mayores / fieren enantes que non las baxuras, / assi dan los Fados sus desauenturas / mas a los grandes que no a los menores."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/Laberinto_de_fortuna"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=Laberinto_de_fortuna"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=Laberinto_de_fortuna"}],
-      fuente: {"texto": "Texto transcrito en es.wikisource.org, marcado como dominio público (la página no identifica la edición, sin notas ni estudio modernos)", "url": "https://es.wikisource.org/wiki/Laberinto_de_fortuna"},
+      archivos: {"epub": "libros/juan-de-mena-laberinto-de-fortuna.epub", "pdf": "libros/juan-de-mena-laberinto-de-fortuna.pdf"},
+      fuente: {"texto": "Raymond Foulché-Delbosc, Cancionero castellano del siglo XV, t. I, Madrid, Bailly-Baillière, 1912, pieza 14, pp. 152–182.", "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Cancionero_castellano_del_siglo_XV_-_Tomo_I_%281912%29.pdf#page=160"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/laberinto-de-fortuna-0"},
+      editorial: {"es": "Edición íntegra de las 297 coplas del testigo Foulché-Delbosc de 1912, con sus grafías históricas.", "en": "Complete digital edition of all 297 stanzas of the 1912 Foulché-Delbosc printing, retaining the historical spelling."},
+      lecturaCompleta: true,
       parecidos: ["ariosto-orlando-furioso", "dante-la-divina-comedia", "ercilla-la-araucana"]
     },
     {
@@ -2171,16 +2172,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Comedia de enredos de Lope de Vega ambientada en el bullicio de las ferias de Madrid, con sus buhoneros, caballeros y damas en torno a las tiendas de la calle. Entre compras, galanteos y rondas de noche se cruzan los pretendientes de Violante y las intrigas de su amiga Eufrasia, mientras un ladrón y un alguacil añaden movimiento a la escena. La obra retrata con humor y colorido la vida urbana de la corte, con su habla popular y sus tipos callejeros."},
       porque: {"es":"Una comedia ligera para quien quiere conocer el Madrid vivo del Siglo de Oro, con su ruido, sus tiendas y sus galanteos. No pide nada al lector, solo ganas de reírse un rato del amor y del ingenio con que se enredan los personajes.","en":"A light comedy for anyone who wants to meet the lively Madrid of the Golden Age, with its noise, its shops and its courtships. It asks nothing of the reader except a willingness to smile for a while at love and at the wit of its tangled characters."},
-      imagen: {"src": "img/portadas/lope-de-vega-las-ferias-de-madrid.jpg", "credito": {"es": "Juan de la Corte, «La Plaza Mayor de Madrid», siglo XVII", "en": "Juan de la Corte, “The Plaza Mayor of Madrid”, 17th century"}, "url": "https://commons.wikimedia.org/wiki/File:Corte-plaza_mayor.jpg"},
+      imagen: {"src": "img/portadas/lope-de-vega-las-ferias-de-madrid.jpg", "credito": {"es": "Juan de la Corte, «Fiesta en la Plaza Mayor», siglo XVII. Museo de Historia de Madrid, 00003.422.", "en": "Juan de la Corte, Fiesta en la Plaza Mayor, 17th century. Museo de Historia de Madrid, 00003.422."}, "url": "https://commons.wikimedia.org/wiki/File:Corte-plaza_mayor.jpg"},
       citas: [
-        "¡Callad, hombre sin razón; / que no hay puerta al corazón. / Todo está de guardas lleno! / Dadme que la mujer quiera, / que el guardarla es imposible.",
-        "Tanto me quema el amor / como me hiela el temor.",
-        "Sabed que es la fragua el dar / donde se apura el amor."
+        "¡Callad, hombre sin razón, / que no hay puerta al corazón: / todo está de guardas lleno! / Dadme que la mujer quiera, / que guardalla es imposible.",
+        "Tanto me envidia el amor / como me hiela el temor:",
+        "Sabed que es la fragua el dar, / donde se apura el amor."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/Las_ferias_de_Madrid"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=Las_ferias_de_Madrid"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=Las_ferias_de_Madrid"}],
-      fuente: {"texto": "Texto transcrito en es.wikisource.org con ortografía modernizada; la página no identifica la edición (dominio público)", "url": "https://es.wikisource.org/wiki/Las_ferias_de_Madrid"},
+      archivos: {"epub": "libros/lope-de-vega-las-ferias-de-madrid.epub", "pdf": "libros/lope-de-vega-las-ferias-de-madrid.pdf"},
+      fuente: {"texto": "Segunda parte de las comedias de Lope de Vega, Barcelona, Sebastián de Cormellas, 1611. Biblioteca Nacional de España, R/25186.", "url": "https://www.cervantesvirtual.com/nd/ark:/59851/bmccz3q3"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/las-ferias-de-madrid"},
+      editorial: {"es": "Edición íntegra con el reparto y las tres jornadas, cotejada con la impresión de Barcelona de 1611.", "en": "Unabridged digital edition including the cast and three acts, checked against the 1611 Barcelona printing."},
+      lecturaCompleta: true,
       parecidos: ["lope-de-vega-amor-pleito-y-desafio", "lope-de-vega-arte-nuevo-de-hacer-comedias", "lope-de-vega-ay-verdades-que-en-amor"]
     },
     {
@@ -2231,23 +2233,24 @@ window.FENIX = {
     {
       id: "shakespeare-la-comedia-de-las-equivocaciones",
       titulo: "La comedia de las equivocaciones",
-      autor: "William Shakespeare (trad. José Arnaldo Márquez)",
+      autor: "William Shakespeare",
       anio: "1592",
       idioma: "es",
       categoria: "teatro",
       recomendado: false,
       resumen: {"es": "Comedia de enredo ambientada en Éfeso, donde un mercader de Siracusa es detenido y obligado a contar su historia. Años atrás un naufragio separó a sus dos hijos gemelos, cada uno acompañado de un criado también gemelo, y ahora los cuatro coinciden en la misma ciudad. Las confusiones de identidad se multiplican entre esposas, amigos, deudores y criados, con golpes, malentendidos y escenas de gran enredo. La obra juega con el parecido, la familia perdida y el reencuentro."},
       porque: {"es":"Una de las obras más cortas de Shakespeare y una de las más fáciles de leer, buena para empezar con él. Su mérito es la maquinaria del enredo, que se sigue con una sonrisa, y bajo la risa late una pregunta seria: qué nos hace ser quienes somos.","en":"One of Shakespeare's shortest plays and among the easiest to read, a good place to start with him. Its pleasure lies in the machinery of the mix-ups, which you follow with a smile, and beneath the laughter runs a serious question: what makes us who we are."},
-      imagen: {"src": "img/portadas/shakespeare-la-comedia-de-las-equivocaciones.jpg", "credito": {"es": "Henry J. Richter y Job Bauer, «The Two Dromios», 1883-1884", "en": "Henry J. Richter and Job Bauer, «The Two Dromios», 1883-1884"}, "url": "https://commons.wikimedia.org/wiki/File:(Comedy_of_errors)_The_two_dromios._Dromio_of_Ephesus._Methinks_you_are_my_glass_and_not_my_brother_-_Isee_by_you,_I_am_a_sweet-faced_youth._Comedy_of_Errors._Act_V_scene_1_-_estampe_-_Richter_pinxt_;_J._Bauer_Scupt_-_btv1b8437089t.jpg"},
+      imagen: {"src": "img/portadas/shakespeare-la-comedia-de-las-equivocaciones.jpg", "credito": {"es": "Henry J. Richter, dibujo, y Job Bauer, grabado, «Los dos Dromios», 1883–1884. Bibliothèque nationale de France, Gallica, btv1b8437089t.", "en": "Henry J. Richter (artist) and Job Bauer (engraver), The Two Dromios, 1883–1884. Bibliothèque nationale de France, Gallica, btv1b8437089t."}, "url": "https://gallica.bnf.fr/ark:/12148/btv1b8437089t"},
       citas: [
-        "Estoy en el mundo como una gota de agua que busca en el Océano otra gota; y no pudiendo encontrar allí su compañera, se pierde ella propia errante e inapercibida. Así yo, desgraciado, para encontrar una madre y un hermano, me pierdo a mí propio buscándolos.",
-        "Hemos entrado en el mundo como dos hermanos: entremos aquí mano en mano y no uno delante del otro.",
-        "te sería tan fácil dejar caer una gota de agua en el Océano y recogerla en seguida sin mezcla, sin adición, ni disminución alguna, como separarte de mí sin arrastrarme contigo también."
+        "En este mundo soy como una gota de agua que busca otra gota en el océano",
+        "Tú eres el olmo, esposo mío; yo soy la vid, cuya flaqueza, casada con tu tronco más fuerte, participa de tu fortaleza.",
+        "Pues no, hagámoslo así: vinimos al mundo como hermano y hermano; y ahora vayamos de la mano, sin que uno vaya delante del otro."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg, volumen 4 (incluye Comedia de equivocaciones)", "url": "https://www.gutenberg.org/ebooks/59686.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg, volumen 4 (incluye Comedia de equivocaciones)", "url": "https://www.gutenberg.org/ebooks/59686"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 59686: Dramas de Guillermo Shakspeare, vol. 4, traducción de José Arnaldo Márquez (Barcelona, 1883) (dominio público)", "url": "https://www.gutenberg.org/ebooks/59686"},
+      archivos: {"epub": "libros/shakespeare-la-comedia-de-las-equivocaciones.epub", "pdf": "libros/shakespeare-la-comedia-de-las-equivocaciones.pdf"},
+      fuente: {"texto": "Primer Folio, Londres, 1623, pp. 85–100, ejemplar Brandeis. Traducción de Proyecto Fénix.", "url": "https://hcmc.uvic.ca/eol/internetshakespeare.uvic.ca/Library/facsimile/bookplay/Bran_F1/err/index.html"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-comedia-de-las-equivocaciones"},
+      editorial: {"es": "Traducción nueva y directa del Primer Folio de 1623. Cinco actos, once escenas y créditos completos.", "en": "A new Spanish translation of the 1623 First Folio text. Five acts and eleven scenes."},
+      lecturaCompleta: true,
       parecidos: ["shakespeare-como-gusteis", "shakespeare-el-mercader-de-venecia", "shakespeare-enrique-iv"]
     },
     {
@@ -2285,14 +2288,15 @@ window.FENIX = {
       porque: {"es":"Una buena lectura para quien busca un ideal de nobleza que no sea ingenuo. Presenta a enemigos que se respetan y a un hombre que cumple su palabra aunque le cueste caro, algo que hoy se agradece encontrar en una página, y más en una tan ágil.","en":"A good read for anyone seeking an ideal of nobility that is not naive. It presents enemies who respect one another and a man who keeps his word even at great cost, something one is glad to find on a page today, especially one this lively."},
       imagen: {"src": "img/portadas/lope-el-remedio-en-su-desdicha.jpg", "credito": {"es": "Ignacio Merino, «El último abencerraje», h. 1870", "en": "Ignacio Merino, «The Last Abencerraje», c. 1870"}, "url": "https://commons.wikimedia.org/wiki/File:El_%C3%BAltimo_abencerraje.jpg"},
       citas: [
-        "Ámala, sirve y regala, / con celos no la des pena; / que no hay mujer que sea buena / si ve que piensan que es mala.",
-        "Moro, la libertad que yo te he dado me obliga a tu defensa; y sabe el cielo que te he dado tres cosas en un día, que es de ellas cada cual la más preciosa: la libertad, la honra, y hoy la vida.",
-        "Rendido estoy a tu nobleza, y veo que mi ignorancia fue mi propio engaño, aunque si amor a todos da disculpa, ¿por qué no la tendrán mi amor y celos?"
+        "Moro, la libertad que yo te he dado / Me obliga a tu defensa; y sabe el cielo / Que te he dado tres cosas en un día, / Que es dellas cada cual la más preciosa: / La libertad, la honra, y hoy la vida.",
+        "Rendido estoy a tu nobleza, y veo / Que mi ignorancia fué mi propio engaño / Aunque si amor a todos da disculpa, / ¿Por qué no la tendrán mi amor y celos?",
+        "Su palabra ha cumplido Abindarráez."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/El%20remedio%20en%20su%20desdicha"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=El%20remedio%20en%20su%20desdicha"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=El%20remedio%20en%20su%20desdicha"}],
-      fuente: {"texto": "Transcripción de es.wikisource (dominio público)", "url": "https://es.wikisource.org/wiki/El_remedio_en_su_desdicha"},
+      archivos: {"epub": "libros/lope-el-remedio-en-su-desdicha.epub", "pdf": "libros/lope-el-remedio-en-su-desdicha.pdf"},
+      fuente: {"texto": "La Lectura (1920), con restitución del tomo XI de la RAE (1900)", "url": "https://www.gutenberg.org/ebooks/28408"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-remedio-en-la-desdicha"},
+      editorial: {"es": "Edición digital íntegra con texto en verso y restitución de un pasaje del acto II.", "en": "Complete digital edition in verse, with a restored passage in Act II."},
+      lecturaCompleta: true,
       parecidos: ["lope-de-vega-amor-pleito-y-desafio", "lope-de-vega-arte-nuevo-de-hacer-comedias", "lope-de-vega-ay-verdades-que-en-amor"]
     },
     {
@@ -2345,46 +2349,47 @@ window.FENIX = {
     {
       id: "shakespeare-las-alegres-comadres-de-windsor",
       titulo: "Las alegres comadres de Windsor",
-      autor: "William Shakespeare (trad. José Arnaldo Márquez)",
+      autor: "William Shakespeare",
       anio: "1598",
       idioma: "es",
       categoria: "teatro",
       recomendado: false,
       resumen: {"es": "Comedia sobre sir John Falstaff, caballero pobre y presumido que decide cortejar a dos vecinas acomodadas de Windsor para sacarles dinero. Las señoras Ford y Page se enteran de la treta y se unen para burlarlo con una serie de trampas. Entretanto, el señor Ford, celoso, se disfraza para vigilar a su esposa, y los pretendientes de la joven Ana Page buscan su mano. Es una comedia de costumbres de una villa inglesa, de ritmo vivo y mucho humor."},
       porque: {"es":"Es la comedia más doméstica de Shakespeare y la más sencilla de disfrutar. Sirve para reírse de la vanidad y de los celos, propios y ajenos, y para comprobar que el ingenio de dos mujeres puede más que la presunción de un caballero muy seguro de sí.","en":"The most down-to-earth of Shakespeare's comedies and the easiest to enjoy. It is good for laughing at vanity and jealousy, our own and other people's, and for seeing that the wit of two women outweighs the conceit of a knight very sure of himself."},
-      imagen: {"src": "img/portadas/shakespeare-las-alegres-comadres-de-windsor.jpg", "credito": {"es": "John S. Clifton, «Buck Washing on Datchet Mead», 1849", "en": "John S. Clifton, «Buck Washing on Datchet Mead», 1849"}, "url": "https://commons.wikimedia.org/wiki/File:John_S._Clifton_-_Buck_Washing_on_Datchet_Mead_from_%27The_Merry_Wives_of_Windsor,%27_III,_v_-_Google_Art_Project.jpg"},
+      imagen: {"src": "img/portadas/shakespeare-las-alegres-comadres-de-windsor.jpg", "credito": {"es": "John Skinner Clifton, «Buck Washing on Datchet Mead from The Merry Wives of Windsor, III, v», 1849. Óleo sobre tabla. Yale Center for British Art, YCBA/lido-TMS-232.", "en": "John Skinner Clifton, “Buck Washing on Datchet Mead from The Merry Wives of Windsor, III, v,” 1849. Oil on panel. Yale Center for British Art, YCBA/lido-TMS-232."}, "url": "https://commons.wikimedia.org/wiki/File:John_S._Clifton_-_Buck_Washing_on_Datchet_Mead_from_%27The_Merry_Wives_of_Windsor,%27_III,_v_-_Google_Art_Project.jpg"},
       citas: [
-        "Haré del mundo una ostra y la abriré con mi espada.",
-        "No hay pecado en burlarse de tales libertinos y de su corrupción.",
-        "Principio a comprender que me han hecho hacer el papel de asno."
+        "Entonces el mundo es mi ostra: la abriré con mi espada.",
+        "Aunque Amor tome a la Razón por su maestra de ceremonias, no la admite por consejera.",
+        "Mejor tres horas antes que un minuto después."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg, volumen 4 (incluye Las alegres comadres de Windsor)", "url": "https://www.gutenberg.org/ebooks/59686.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg, volumen 4 (incluye Las alegres comadres de Windsor)", "url": "https://www.gutenberg.org/ebooks/59686"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 59686: Dramas de Guillermo Shakspeare, vol. 4, traducción de José Arnaldo Márquez (Barcelona, 1883) (dominio público)", "url": "https://www.gutenberg.org/ebooks/59686"},
+      archivos: {"epub": "libros/shakespeare-las-alegres-comadres-de-windsor.epub", "pdf": "libros/shakespeare-las-alegres-comadres-de-windsor.pdf"},
+      fuente: {"texto": "Primer Folio, Londres, 1623. Bibliotecas Bodleianas de Oxford, Arch. G c.7 (transcripción CC BY 3.0).", "url": "https://firstfolio.bodleian.ox.ac.uk/download/pdfs/F-wiv.pdf"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/las-alegres-comadres-de-windsor"},
+      editorial: {"es": "Traducción directa de Proyecto Fénix del Primer Folio de 1623, en cinco actos y veintitrés escenas, con reparto y las acotaciones del testigo. Edición al cuidado de Tomás Alcalde.", "en": "Unabridged Spanish translation from the 1623 First Folio, with all five acts and 23 scenes."},
+      lecturaCompleta: true,
       parecidos: ["shakespeare-como-gusteis", "shakespeare-el-mercader-de-venecia", "shakespeare-enrique-iv"]
     },
     {
       id: "shakespeare-como-gusteis",
       titulo: "Como gustéis",
-      autor: "William Shakespeare (trad. José Arnaldo Márquez)",
+      autor: "William Shakespeare",
       anio: "1599",
       idioma: "es",
       categoria: "teatro",
       recomendado: false,
       resumen: {"es": "Comedia pastoril en la que un duque desterrado vive con sus fieles en el bosque de Arden, mientras su hermano usurpador gobierna la corte. Rosalinda, hija del duque, huye también al bosque con su prima Celia y disfrazada de joven, y allí encuentra a Orlando, que la ama sin reconocerla. Entre enredos amorosos, bufones y reflexiones sobre la vida, la obra contrapone la corte y la naturaleza. De ella procede el célebre pasaje en que el mundo se compara con un escenario."},
       porque: {"es":"Una obra para leer con calma cuando se necesita aire. El bosque de Arden ofrece un descanso de la ambición y del bullicio, y entre bromas deja ideas sobre el amor, la vida sencilla y el papel que cada uno representa ante los demás.","en":"A play to read slowly when you need some air. The forest it describes offers a rest from ambition and bustle, and between the jokes it leaves ideas about love, simple living and the part each of us plays before others."},
-      imagen: {"src": "img/portadas/shakespeare-como-gusteis.jpg", "credito": {"es": "James Archer, «Rosalind and Celia»", "en": "James Archer, «Rosalind and Celia»"}, "url": "https://commons.wikimedia.org/wiki/File:Rosalind_and_Celia_James_Archer_(1823%E2%80%931904)_Royal_Scottish_Academy_of_Art_%26_Architecture.jpg"},
+      imagen: {"src": "img/portadas/shakespeare-como-gusteis.jpg", "credito": {"es": "James Archer, «Rosalind and Celia», hacia 1854–1858. Royal Scottish Academy of Art & Architecture.", "en": "James Archer, Rosalind and Celia, c. 1854–1858. Royal Scottish Academy of Art & Architecture."}, "url": "https://commons.wikimedia.org/wiki/File:Rosalind_and_Celia_James_Archer_(1823%E2%80%931904)_Royal_Scottish_Academy_of_Art_%26_Architecture.jpg"},
       citas: [
-        "Todo el mundo es un escenario, y todos, hombres y mujeres, son meros actores. Todos tienen sus entradas y salidas, y cada hombre en su vida representa muchos papeles, siendo los actos siete edades.",
-        "Dulces son los frutos de la adversidad que, semejante al feo y venenoso sapo, lleva en la cabeza una preciosa joya.",
-        "Esta nuestra vida retirada del bullicio público, descubre idiomas en los árboles, libros en los arroyos, sermones en las piedras, y el bien en todas las cosas.",
-        "El necio se cree discreto y el discreto se tiene a sí propio en concepto de necio."
+        "El mundo entero es un escenario, / y todos los hombres y mujeres son meros actores. / Tienen sus entradas y sus salidas, / y cada cual, en su tiempo, representa muchos papeles, / pues los actos son siete edades.",
+        "Dulces son los frutos de la adversidad: / como el sapo, feo y venenoso, / lleva, con todo, una joya preciosa en la cabeza.",
+        "Y esta vida nuestra, libre de la frecuentación del mundo, / encuentra lenguas en los árboles, libros en los arroyos, / sermones en las piedras, y el bien en todas las cosas.",
+        "el necio se cree sabio, pero el sabio sabe que es un necio."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg, volumen 4 (incluye Como gustéis)", "url": "https://www.gutenberg.org/ebooks/59686.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg, volumen 4 (incluye Como gustéis)", "url": "https://www.gutenberg.org/ebooks/59686"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 59686: Dramas de Guillermo Shakspeare, vol. 4, traducción de José Arnaldo Márquez (Barcelona, 1883) (dominio público)", "url": "https://www.gutenberg.org/ebooks/59686"},
+      archivos: {"epub": "libros/shakespeare-como-gusteis.epub", "pdf": "libros/shakespeare-como-gusteis.pdf"},
+      fuente: {"texto": "As You Like It, Primer Folio, Londres, 1623, pp. 185–207 (Chatsworth). Traducción de Proyecto Fénix.", "url": "https://oll.libertyfund.org/titles/shakespeare-as-you-like-it-facs-1st-folio-1623"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/como-gusteis"},
+      editorial: {"es": "Traducción íntegra de Proyecto Fénix a partir del Primer Folio (Londres, 1623): cinco actos, veintidós escenas y epílogo.", "en": "Unabridged Spanish translation from the 1623 First Folio: five acts, twenty-two scenes and epilogue."},
       parecidos: ["shakespeare-el-mercader-de-venecia", "shakespeare-enrique-iv", "shakespeare-hamlet"]
     },
     {
@@ -2457,24 +2462,24 @@ window.FENIX = {
     {
       id: "shakespeare-otelo",
       titulo: "Otelo",
-      autor: "William Shakespeare (trad. Marcelino Menéndez y Pelayo)",
+      autor: "William Shakespeare (trad. Guillermo Macpherson)",
       anio: "1604",
       idioma: "es",
       categoria: "teatro",
       recomendado: false,
-      resumen: {"es": "Tragedia de Shakespeare en cinco actos. Otelo, general moro al servicio de Venecia, se casa en secreto con Desdémona y parte a defender Chipre de los turcos. Allí su alférez Yago, resentido con él, urde con paciencia un plan para sembrarle la sospecha y los celos. La obra muestra cómo la calumnia bien dirigida puede destruir la confianza y la felicidad de una pareja. Se ofrece en la traducción de Marcelino Menéndez y Pelayo, publicada en Barcelona en 1881."},
+      resumen: {"es": "Otelo, general al servicio de Venecia, se casa en secreto con Desdémona y parte a defender Chipre. Allí su alférez Yago, resentido por no haber ascendido, siembra una sospecha que va destruyendo la confianza de los esposos. Proyecto Fénix reproduce la traducción histórica de Guillermo Macpherson de 1899, con su prólogo y las quince escenas de la tragedia.", "en": "Othello, a general in the service of Venice, secretly marries Desdemona and leaves to defend Cyprus. Iago, angry at being passed over for promotion, plants a suspicion that slowly destroys their trust. This Spanish edition presents Guillermo Macpherson’s 1899 translation, including its prologue and all fifteen scenes."},
       porque: {"es":"Muestra con precisión cómo una sospecha bien sembrada puede más que el amor y la razón. Le sirve a todo el que alguna vez dio crédito a un rumor, y enseña a desconfiar de la voz que dice aconsejar con honradez mientras empuja hacia el daño.","en":"It shows precisely how a well-planted suspicion can outweigh love and reason. It serves anyone who ever gave credit to a rumor, and teaches distrust of the voice that claims to advise honestly while pushing toward harm."},
-      imagen: {"src": "img/portadas/shakespeare-otelo.jpg", "credito": {"es": "Théodore Chassériau, «Otelo y Desdémona en Venecia», 1850", "en": "Théodore Chassériau, “Othello and Desdemona in Venice”, 1850"}, "url": "https://commons.wikimedia.org/wiki/File:Othello_et_Desd%C3%A9mone_%C3%A0_Venise_-_Th%C3%A9odore_Chass%C3%A9riau_-_Mus%C3%A9e_du_Louvre_Peintures_RF_3897.jpg"},
+      imagen: {"src": "img/portadas/shakespeare-otelo.jpg", "credito": {"es": "Théodore Chassériau, «Desdémona (La canción del sauce)», 1849. The Metropolitan Museum of Art, 2019.141.8. Legado de la Sra. Charles Wrightsman, 2019.", "en": "Théodore Chassériau, “Desdemona (The Song of the Willow)”, 1849. The Metropolitan Museum of Art, 2019.141.8. Bequest of Mrs. Charles Wrightsman, 2019."}, "url": "https://www.metmuseum.org/art/collection/search/438107"},
       citas: [
-        "Señor, temed mucho a los celos, pálido monstruo, burlador del alma que le da abrigo. Feliz el engañado que descubre el engaño y consigue aborrecer a la engañadora, pero ¡ay del infeliz que aún la ama, y duda, y vive entre amor y recelo!",
-        "La buena reputación, así en hombre como en mujer, es el tesoro más preciado. Poco roba quien roba mi dinero: antes fue algo, después nada: antes mío, ahora suyo, y puede ser de otros cincuenta. Pero quien me roba la fama, no se enriquece, y a mí me deja pobre.",
-        "La voluntad es el hortelano de la vida, y puede criar en ella ortigas y cardos, o hisopos y tomillo: una sola yerba o muchas: enriquecer la tierra o empobrecerla: tenerla de barbecho o abonarla. Para eso es la prudencia, el seso y el libre albedrío.",
-        "La sombra más vana, la más ligera sospecha son para un celoso irrecusables pruebas."
+        "Me amó por los peligros que he pasado,",
+        "Nuestro cuerpo es verjel y nuestro albedrío el jardinero;",
+        "Sed simple espectador entre barreras.",
+        "La esencia de la honra es invisible, / Y la suele tener quien no la tiene;"
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/Otelo_(Men%C3%A9ndez_y_Pelayo_tr.)"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=Otelo_%28Men%C3%A9ndez_y_Pelayo_tr.%29"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=Otelo_%28Men%C3%A9ndez_y_Pelayo_tr.%29"}],
-      fuente: {"texto": "Traducción de Marcelino Menéndez y Pelayo (Dramas de Guillermo Shakespeare, Barcelona, 1881), transcrita en es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/Otelo_(Men%C3%A9ndez_y_Pelayo_tr.)"},
+      archivos: {"epub": "libros/shakespeare-otelo.epub", "pdf": "libros/shakespeare-otelo.pdf"},
+      fuente: {"texto": "Guillermo Macpherson, Obras dramáticas de Guillermo Shakespeare, tomo III, Librería de Hernando y C.ª, Madrid, 1899, pp. 3–129.", "url": "https://es.wikisource.org/wiki/Archivo:Obras_dram%C3%A1ticas_de_Guillermo_Shakespeare_-_Tomo_III_(1899).pdf"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/otelo"},
+      editorial: {"es": "Edición del texto íntegro del impreso histórico de 1899, con prólogo, reparto, cinco actos y quince escenas. Traducción de Guillermo Macpherson.", "en": "Complete reading edition of the 1899 Spanish printing by Guillermo Macpherson, with its prologue, cast of characters, five acts and fifteen scenes."},
       parecidos: ["shakespeare-como-gusteis", "shakespeare-el-mercader-de-venecia", "shakespeare-enrique-iv"]
     },
     {
@@ -2558,16 +2563,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Comedia en tres actos de Lope de Vega ambientada en el ducado de Cleves. La joven duquesa Elena debe decidir sobre su matrimonio con el rey de Frisia, que sus nobles consideran lo más conveniente para el Estado, mientras las ambiciones y las envidias de la corte complican el asunto. En paralelo, unos villanos y criados aportan la parte cómica con sus propios enredos. Está escrita en verso, con el ritmo ágil del teatro del Siglo de Oro."},
       porque: {"es":"Una obra poco frecuentada que ofrece la ocasión de ver a Lope fuera de sus títulos más famosos. Sirve al lector curioso del teatro áureo y a quien se interesa por cómo se mezclan, desde entonces, el cálculo político y los sentimientos en una decisión de matrimonio.","en":"A little-visited play that offers a chance to see the author outside his most famous titles. It suits the reader curious about Golden Age theater and anyone interested in how political calculation and feeling were already mixed in a decision about marriage."},
-      imagen: {"src": "img/portadas/lope-de-vega-la-discordia-en-los-casados.jpg", "credito": {"es": "William Hogarth, «Matrimonio a la moda, 2: El tête à tête», c. 1743", "en": "William Hogarth, “Marriage A-la-Mode, 2: The Tête à Tête”, c. 1743"}, "url": "https://commons.wikimedia.org/wiki/File:Marriage_A-la-Mode_2,_The_T%C3%AAte_%C3%A0_T%C3%AAte_-_William_Hogarth.jpg"},
+      imagen: {"src": "img/portadas/lope-de-vega-la-discordia-en-los-casados.jpg", "credito": {"es": "William Hogarth, «Matrimonio a la moda: 2, El tête-à-tête», hacia 1743. The National Gallery, Londres, NG114.", "en": "William Hogarth, Marriage A-la-Mode: 2, The Tête-à-Tête, about 1743. The National Gallery, London, NG114."}, "url": "https://commons.wikimedia.org/wiki/File:Marriage_A-la-Mode_2,_The_T%C3%AAte_%C3%A0_T%C3%AAte_-_William_Hogarth.jpg"},
       citas: [
         "Lo que gana me fatiga, / desháceme lo que pierdo, / porque es mi definición / pesarme del bien ajeno.",
         "Mal conoces el furor / que amor ofendido alcanza; / quédese atrás el honor, / porque no hay mayor venganza / que por ofensas de amor.",
         "Mayormente que el honor / pocas firmezas ofrece, / porque es un vidrio traidor / que con quebrarse agradece / querer limpiarle mejor."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/La_discordia_en_los_casados"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=La_discordia_en_los_casados"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=La_discordia_en_los_casados"}],
-      fuente: {"texto": "Transcripción de es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/La_discordia_en_los_casados"},
+      archivos: {"epub": "libros/lope-de-vega-la-discordia-en-los-casados.epub", "pdf": "libros/lope-de-vega-la-discordia-en-los-casados.pdf"},
+      fuente: {"texto": "Obras de Lope de Vega, Real Academia Española, tomo II, Madrid, 1916, págs. 125–160; manuscrito autógrafo BNE RES/77.", "url": "https://archive.org/details/obrasdelopedeveg02vegauoft"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-discordia-en-los-casados"},
+      editorial: {"es": "Edición íntegra con las tres jornadas, sus repartos, la firma y las licencias, cotejada con la edición de la Real Academia Española de 1916.", "en": "Unabridged digital edition with three acts, cast lists, autograph signature and licences, checked against the Royal Spanish Academy’s 1916 edition."},
+      lecturaCompleta: true,
       parecidos: ["lope-de-vega-amor-pleito-y-desafio", "lope-de-vega-arte-nuevo-de-hacer-comedias", "lope-de-vega-ay-verdades-que-en-amor"]
     },
     {
@@ -2653,37 +2659,38 @@ window.FENIX = {
       porque: {"es":"Se lee con gusto y con cierto reconocimiento, porque retrata la persona que ni quiere ni deja querer por orgullo. Es una comedia de diálogo vivo, buena para quien teme leer clásicos: todo es cercano, y el que sabe reírse de sí mismo aprende más.","en":"It reads with pleasure and a touch of recognition, because it portrays the person who neither wants nor allows wanting, out of pride. It is a comedy of lively dialogue, good for anyone wary of the classics: everything is close at hand, and whoever can laugh at himself learns more."},
       imagen: {"src": "img/portadas/lope-de-vega-el-perro-del-hortelano.jpg", "credito": {"es": "Francisco de Goya, «El perro» (Pinturas negras), 1820-1823", "en": "Francisco de Goya, “The Dog” (Black Paintings), 1820-1823"}, "url": "https://commons.wikimedia.org/wiki/File:Goya_Dog.jpg"},
       citas: [
-        "No dudes, naturalmente / es del hortelano el perro: / ni come ni comer deja, / ni está fuera ni está dentro.",
-        "Es el amor común naturaleza; / mas yo tengo mi honor por más tesoro, / que los respetos de quien soy adoro, / y aun el pensarlo tengo por bajeza.",
-        "porque quisiera yo que, por lo menos, / Teodoro fuera más, para igualarme, / o yo, para igualarle, fuera menos.",
-        "Ni me dejo forzar ni me defiendo; / darme quiero a entender sin decir nada: / entiéndame quien puede; yo me entiendo."
+        "No dudes; naturalmente, / es del hortelano el perro: / ni come ni comer deja, / ni está fuera ni está dentro.",
+        "Es el amor común naturaleza, / mas yo tengo mi honor por más tesoro, / que los respetos de quien soy adoro / y aun el pensarlo tengo por bajeza.",
+        "porque quisiera yo que, por lo menos, / Teodoro fuera más para igualarme / o yo, para igualarle, fuera menos.",
+        "Ni me dejo forzar, ni me defiendo; / darme quiero a entender sin decir nada: / entiéndame quien puede; yo me entiendo."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/El_perro_del_hortelano"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=El_perro_del_hortelano"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=El_perro_del_hortelano"}],
-      fuente: {"texto": "Transcripción de es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/El_perro_del_hortelano"},
+      archivos: {"epub": "libros/lope-de-vega-el-perro-del-hortelano.epub", "pdf": "libros/lope-de-vega-el-perro-del-hortelano.pdf"},
+      fuente: {"texto": "Onzena parte de las comedias de Lope de Vega, Madrid, 1618, ff. 1–27v. Biblioteca Nacional de España, R/14104.", "url": "https://www.cervantesvirtual.com/nd/ark:/59851/bmcmk6b1"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-perro-del-hortelano"},
+      editorial: {"es": "Edición digital íntegra con reparto y tres actos, cotejada con la impresión de 1618.", "en": "Complete digital edition, with cast and three acts, checked against the 1618 edition."},
       parecidos: ["lope-de-vega-amor-pleito-y-desafio", "lope-de-vega-arte-nuevo-de-hacer-comedias", "lope-de-vega-ay-verdades-que-en-amor"]
     },
     {
       id: "lope-de-vega-el-vellocino-de-oro",
       titulo: "El vellocino de oro",
       autor: "Lope de Vega",
-      anio: "1620",
+      anio: "1622",
       idioma: "es",
       categoria: "teatro",
       recomendado: false,
       resumen: {"es": "Comedia mitológica de Lope de Vega, precedida de una loa, sobre la expedición de los argonautas al reino de Colcos. Jasón y sus compañeros, entre ellos Teseo, buscan el vellocino de oro, y en la aventura conocen a la hechicera Medea. La obra mezcla personajes de la mitología, entre ellos el dios Marte, con la música y la vistosidad de una fiesta cortesana. Muestra cómo el teatro del Siglo de Oro recogió los mitos clásicos."},
       porque: {"es":"Una puerta al mundo mitológico tal como lo veía el teatro del Siglo de Oro, con ánimo de espectáculo. Sirve a quien conoce la historia de los argonautas y quiere verla pasar por la mirada de un español del siglo XVII, más pendiente de la fiesta que de la erudición.","en":"A doorway into the mythological world as the Golden Age stage saw it, with an eye to spectacle. It suits readers who know the story of the Argonauts and want to see it through the eyes of a seventeenth-century Spaniard, more attentive to pageantry than to scholarship."},
-      imagen: {"src": "img/portadas/lope-de-vega-el-vellocino-de-oro.jpg", "credito": {"es": "John William Waterhouse, «Jasón y Medea», 1907", "en": "John William Waterhouse, “Jason and Medea”, 1907"}, "url": "https://commons.wikimedia.org/wiki/File:Jason_and_Medea_-_John_William_Waterhouse.jpg"},
+      imagen: {"src": "img/portadas/lope-de-vega-el-vellocino-de-oro.jpg", "credito": {"es": "Jean-Baptiste Nolin, según Giovanni Francesco Romanelli, «Jasón se lleva el vellocino de oro», 1690–1725, The Metropolitan Museum of Art", "en": "Jean-Baptiste Nolin after Giovanni Francesco Romanelli, Jason Carrying Off the Golden Fleece, 1690–1725, The Metropolitan Museum of Art"}, "url": "https://www.metmuseum.org/art/collection/search/817551"},
       citas: [
-        "No hay sirena en mar, ni en fuente / ninfa, que no tenga amor. / No hay pez en el mar profundo / que no tenga sentimiento: / amor es un elemento / en que se conserva el mundo.",
         "Contra quien ayuda Dios, / cánsase la envidia necia; / que cuando hubiera fortuna, / Dios gobernará su rueda.",
-        "en los reinos reinan / todos los reyes, / en las almas solo / quien los merece"
+        "no hay sirena en mar, ni en fuente / ninfa, que no tenga amor. / No hay pez en el mar profundo / que no tenga sentimiento: / amor es un elemento / en que se conserva el mundo.",
+        "en los reinos reinan / todos los reyes, / en las almas solo / quien los merece;"
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/El_vellocino_de_oro"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=El_vellocino_de_oro"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=El_vellocino_de_oro"}],
-      fuente: {"texto": "Transcripción de es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/El_vellocino_de_oro"},
+      archivos: {"epub": "libros/lope-de-vega-el-vellocino-de-oro.epub", "pdf": "libros/lope-de-vega-el-vellocino-de-oro.pdf"},
+      fuente: {"texto": "Obras de Lope de Vega, Real Academia Española, tomo VI (1896)", "url": "https://archive.org/details/obras06barruoft"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-vellocino-de-oro-0"},
+      editorial: {"es": "Edición digital íntegra con dedicatoria, figuras, loa y comedia en dos tramos.", "en": "Complete digital edition with dedication, cast, prologue and the play in two parts."},
+      lecturaCompleta: true,
       parecidos: ["lope-de-vega-amor-pleito-y-desafio", "lope-de-vega-arte-nuevo-de-hacer-comedias", "lope-de-vega-ay-verdades-que-en-amor"]
     },
     {
@@ -2696,17 +2703,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Comedia en tres actos de Tirso de Molina sobre Jacobo de Gratis, el Caballero de Gracia, figura de la corte de Felipe II en Madrid. Reacio al matrimonio que su cuñado le propone, se entrega a la caridad y a proyectos piadosos que lo enfrentan con autoridades y con quienes miran con recelo su celo. Con humor, la obra mezcla la vida de la corte, sus enredos y su devoción. Hacia el final promete una segunda parte para seguir contando sus hechos."},
       porque: {"es":"Una comedia distinta para su época: el protagonista no conquista a nadie, sino que se entrega a los pobres y a la oración, y por eso choca con quienes lo rodean. Se basa en la vida real de Jacobo de Gratis, que llegó a sacerdote; Tirso se toma licencias históricas, pero acierta en el humor y en los versos. Léela si buscas una mirada amable y sin sermones sobre la santidad en medio de la ciudad.","en":"A comedy unlike most of its time: the hero wins no one over, but gives himself to the poor and to prayer, and that sets him at odds with those around him. It is based on the real Jacobo de Gratis, who became a priest; Tirso takes historical liberties, but his humour and verse are excellent. Read it if you want a kind, sermon-free look at holiness lived in the middle of the city."},
-      imagen: {"src": "img/portadas/tirso-de-molina-el-caballero-de-gracia.jpg", "credito": {"es": "El Greco, «El caballero de la mano en el pecho», c. 1580", "en": "El Greco, “The Nobleman with his Hand on his Chest”, c. 1580"}, "url": "https://commons.wikimedia.org/wiki/File:The_Nobleman_with_his_hand_on_his_chest,_by_El_Greco_(Museo_del_Prado,_Madrid).jpg"},
+      imagen: {"src": "img/portadas/tirso-de-molina-el-caballero-de-gracia.jpg", "credito": {"es": "El Greco, «El caballero de la mano en el pecho», hacia 1580. Museo Nacional del Prado, Madrid, P000809.", "en": "El Greco, The Nobleman with his Hand on his Chest, c. 1580. Museo Nacional del Prado, Madrid, P000809."}, "url": "https://commons.wikimedia.org/wiki/File:The_Nobleman_with_his_hand_on_his_chest,_by_El_Greco_(Museo_del_Prado,_Madrid).jpg"},
       citas: [
-        "Puesto que de más estima es la virtud que la sangre.",
-        "Poco precia, mi Conrado, el oro quien no conoce el hierro y el acero. Quien nunca empobreció no ama el tesoro.",
-        "Si de estos extremos dos quieres hallar el remedio, la virtud consiste en medio.",
-        "Pues aunque se suba al cielo Amor, porque todo es alas, cuando son de oro las alas cualquiera le alcanza el vuelo."
+        "puesto que de más estima / es la virtud que la sangre.",
+        "la virtud consiste en medio,",
+        "para la segunda parte,"
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/El_caballero_de_gracia"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=El_caballero_de_gracia"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=El_caballero_de_gracia"}],
-      fuente: {"texto": "Transcripción de es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/El_caballero_de_gracia"},
+      archivos: {"epub": "libros/tirso-de-molina-el-caballero-de-gracia.epub", "pdf": "libros/tirso-de-molina-el-caballero-de-gracia.pdf"},
+      fuente: {"texto": "Comedias de Tirso de Molina, t. II, ed. Emilio Cotarelo y Mori, Madrid, Bailly-Baillière, 1907, pp. 358–387.", "url": "https://archive.org/details/comediascolecci02moliuoft/page/358/mode/2up"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-caballero-de-gracia"},
+      editorial: {"es": "Comedia en tres jornadas según el texto de Emilio Cotarelo y Mori (1907), con sus escenas, acotaciones y notas. No es el auto sacramental homónimo.", "en": "Three-act play following Emilio Cotarelo y Mori’s 1907 edition, with its scenes, stage directions and notes. Not the sacramental play of the same title."},
+      lecturaCompleta: true,
       parecidos: ["tirso-el-burlador-de-sevilla", "lope-de-vega-el-vellocino-de-oro", "lope-de-vega-amor-pleito-y-desafio"]
     },
     {
@@ -2719,17 +2726,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Comedia en tres actos de Lope de Vega. Don Juan de Padilla ama a doña Beatriz, hija del anciano don Álvaro de Rojas, que lo recibe en su casa con ira y desconfianza. El rey don Alfonso interviene en el asunto, y entre el pleito que se entabla y el desafío que se anuncia, el galán tendrá que defender su honra y su amor. Los criados acompañan y comentan la acción con su gracia."},
       porque: {"es":"Para el lector que disfruta de la comedia de honor con espadas, cartas y un padre testarudo. Se lee rápido, con la gracia de los criados, y muestra cómo el amor y el orgullo de familia chocan en una mesa donde ninguno quiere ceder primero.","en":"For the reader who enjoys a comedy of honor with swords, letters and a stubborn father. It reads quickly, with the charm of the servants, and shows how love and family pride collide at a table where nobody wants to give way first."},
-      imagen: {"src": "img/portadas/lope-de-vega-amor-pleito-y-desafio.jpg", "credito": {"es": "Jean-Léon Gérôme, «El duelo tras la mascarada», 1857-1859", "en": "Jean-Léon Gérôme, “The Duel After the Masquerade”, 1857-1859"}, "url": "https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_The_Duel_After_the_Masquerade_-_Walters_3751.jpg"},
+      imagen: {"src": "img/portadas/lope-de-vega-amor-pleito-y-desafio.jpg", "credito": {"es": "Jean-Léon Gérôme, «El duelo tras la mascarada», 1857–1859. The Walters Art Museum, 37.51.", "en": "Jean-Léon Gérôme, The Duel After the Masquerade, 1857–1859. The Walters Art Museum, 37.51."}, "url": "https://art.thewalters.org/object/37.51/"},
       citas: [
-        "Nunca los reyes largos prólogos emplean en lo que mandan y es justo.",
-        "Mas ¡qué locuras el amor concierta! / ¡Qué de doncellas con mentiras casa! / ¡Qué de tormentas son después espumas! / ¡Qué de ansias, hielos, y palabras, plumas!",
-        "Mal hayan los celos, / bien hayan las paces.",
-        "Aquí, senado, se acaban / Amor, pleito y desafío, / si perdonáis nuestras faltas."
+        "Aquí, senado, se acaban / Amor, pleito y desafío, / Si perdonais nuestras faltas.",
+        "Querer pintar el deseo / Con que don Juan os adora, / Es disparate excusado, / Un ingenio como el mio.",
+        "Si el báculo fuera espada, / Ya estuviera castigada, / Padilla, vuestra malicia."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/Amor,_pleito_y_desaf%C3%ADo"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=Amor%2C_pleito_y_desaf%C3%ADo"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=Amor%2C_pleito_y_desaf%C3%ADo"}],
-      fuente: {"texto": "Transcripción de es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/Amor,_pleito_y_desaf%C3%ADo"},
+      archivos: {"epub": "libros/lope-de-vega-amor-pleito-y-desafio.epub", "pdf": "libros/lope-de-vega-amor-pleito-y-desafio.pdf"},
+      fuente: {"texto": "Comedias inéditas, Madrid, M. Rivadeneyra, 1873; manuscrito autógrafo de 1621 (BNE, RES/134).", "url": "https://www.cervantesvirtual.com/nd/ark:/59851/bmc25223"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/amor-pleito-y-desafio"},
+      editorial: {"es": "Edición íntegra del texto histórico de 1873 derivado del autógrafo de 1621, con reparto, tres jornadas y aprobación.", "en": "Complete edition of the 1873 reading text based on Lope’s 1621 autograph, including cast, three acts and the approval."},
+      lecturaCompleta: true,
       parecidos: ["lope-de-vega-arte-nuevo-de-hacer-comedias", "lope-de-vega-ay-verdades-que-en-amor", "lope-de-vega-el-perro-del-hortelano"]
     },
     {
@@ -2742,18 +2749,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Comedia en tres jornadas, considerada la primera de Calderón de la Barca que se conoce, y basada en una leyenda inglesa sobre un rey y una dama a la que desea. Estela vive retirada en el campo, lejos de las miradas de la corte, hasta que el rey la ve durante una cacería. Su hermano Enrico y el resto de la familia deben proteger el honor frente al poder del monarca. El título resume los tres impulsos que se enfrentan a lo largo de la obra."},
       porque: {"es":"Sirve para ver a Calderón en sus comienzos, antes de las obras que lo hicieron famoso, con los temas que lo acompañarían toda la vida. Es una lectura útil para quien quiere seguir el trabajo de un autor y entender cuánto pesaban el honor y la lealtad al rey.","en":"It lets you see the author at his beginnings, before the plays that made him famous, with the themes that would stay with him all his life. A useful read for anyone who wants to follow a writer's development and understand how heavily honor and loyalty to the king weighed."},
-      imagen: {"src": "img/portadas/calderon-amor-honor-y-poder.jpg", "credito": {"es": "Pedro de Villafranca, «Retrato de Pedro Calderón de la Barca», 1676", "en": "Pedro de Villafranca, “Portrait of Pedro Calderón de la Barca”, 1676"}, "url": "https://commons.wikimedia.org/wiki/File:Villafranca-Retrato_de_Pedro_Calder%C3%B3n_de_la_Barca-BNE.jpg"},
+      imagen: {"src": "img/portadas/calderon-amor-honor-y-poder.jpg", "credito": {"es": "Loyset Liédet y colaboradores, «Coronación de Eduardo III de Inglaterra», ca. 1470–1475, Bibliothèque nationale de France, manuscrito Français 2643, f. 12r.", "en": "Loyset Liédet and collaborators, Coronation of Edward III of England, c. 1470–1475, Bibliothèque nationale de France, manuscript Français 2643, fol. 12r."}, "url": "https://mandragore.bnf.fr/mdgcd1443"},
       citas: [
         "¿Para cuándo es la lealtad / sino cuando es menester / saberse un hombre vencer?",
-        "Ojos, lengua, deteneos, / basta la ocasión, deseos, / que hay lealtad donde hay nobleza.",
         "La esperanza en el amor / es un dorado veneno, / puñal de hermosuras lleno, / que hiere y mata en rigor.",
-        "Esta es la industria contra la fuerza / y el honor contra el poder.",
         "porque a tus plantas puesto, / poder, amor y honor den fin con esto."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/Amor,_honor_y_poder"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=Amor%2C_honor_y_poder"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=Amor%2C_honor_y_poder"}],
-      fuente: {"texto": "Edición de 1744 transcrita en es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/Amor,_honor_y_poder"},
+      archivos: {"epub": "libros/calderon-amor-honor-y-poder.epub", "pdf": "libros/calderon-amor-honor-y-poder.pdf"},
+      fuente: {"texto": "Segunda parte de comedias, Madrid, María de Quiñones, 1637, ff. 221r–241v. Institut del Teatre de Barcelona, sig. 56024; facsímil.", "url": "https://www.cervantesvirtual.com/nd/ark:/59851/bmcqz2c2"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/amor-honor-y-poder"},
+      editorial: {"es": "Edición de las tres jornadas según el impreso de 1637, con reparto, versos y acotaciones.", "en": "Digital edition of all three acts from the 1637 printing, including the cast, verse and stage directions."},
+      lecturaCompleta: true,
       parecidos: ["calderon-casa-con-dos-puertas", "calderon-el-alcalde-de-zalamea", "calderon-el-gran-teatro-del-mundo"]
     },
     {
@@ -2766,17 +2772,18 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Comedia de capa y espada en tres actos de Lope de Vega. Don Juan, un galán de lengua ingeniosa, sigue por la calle a Celia, una dama que se oculta bajo el manto, e intenta ganarla con sus argumentos. De ahí nace una cadena de equívocos entre galanes, damas y criados, con los sentimientos reales siempre un paso detrás de lo que se dice. El gracioso Martín aporta el contrapunto cómico."},
       porque: {"es":"Una comedia de ingenio para quien disfruta del juego de palabras. Entre disfraces y malentendidos plantea algo muy actual: lo que decimos para seducir rara vez coincide con lo que sentimos, y las verdades en amor, como dice el título, duelen a quien las oye.","en":"A comedy of wit for anyone who enjoys wordplay. Among disguises and misunderstandings it raises something very current: what we say to charm rarely matches what we feel, and truths spoken in love, as the title hints, sting the one who hears them."},
-      imagen: {"src": "img/portadas/lope-de-vega-ay-verdades-que-en-amor.jpg", "credito": {"es": "Diego Velázquez, «La dama del abanico», c. 1635-1640", "en": "Diego Velázquez, “The Lady with a Fan”, c. 1635-1640"}, "url": "https://commons.wikimedia.org/wiki/File:La_dama_del_abanico,_por_Diego_Vel%C3%A1zquez.jpg"},
+      imagen: {"src": "img/portadas/lope-de-vega-ay-verdades-que-en-amor.jpg", "credito": {"es": "Diego Velázquez, «La dama del abanico», hacia 1640. Wallace Collection, P88.", "en": "Diego Velázquez, The Lady with a Fan, about 1640. Wallace Collection, P88."}, "url": "https://www.wallacecollection.org/explore/collection/search-the-collection/lady-fan/"},
       citas: [
-        "Martín, cuando celos hablan / muy lindas verdades dicen, / que es vino que no las calla.",
-        "Es condición del Amor / pesarle de ver alegre / lo que ama, que querría / que siempre triste estuviese.",
-        "Temo el tenerle afición, / que una larga sinrazón / el mayor amor enfría.",
-        "No soy la Celia que fui, / sino la Celia que ves."
+        "Martín, cuando celos hablan, / muy libres verdades dicen, / que es vino que no las calla.",
+        "Es condición del amor / pesarle de ver alegre / lo que ama, que querría / que siempre triste estuviese.",
+        "temo el tenerle afición, / que una larga sinrazón / el mayor amor enfría.",
+        "no soy la Celia que fui, / sino la Celia que ves."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/Ay,_verdades,_que_en_amor"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=Ay%2C_verdades%2C_que_en_amor"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=Ay%2C_verdades%2C_que_en_amor"}],
-      fuente: {"texto": "Transcripción de es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/Ay,_verdades,_que_en_amor"},
+      archivos: {"epub": "libros/lope-de-vega-ay-verdades-que-en-amor.epub", "pdf": "libros/lope-de-vega-ay-verdades-que-en-amor.pdf"},
+      fuente: {"texto": "Veinte y una parte verdadera, Madrid, viuda de Alonso Martín (María de Quiñones), 1635, ff. 25v–44v (BNE, R-13872).", "url": "https://www.cervantesvirtual.com/obra/ay-verdades-que-en-amor-famosa-comedia/"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/ay-verdades-que-en-amor"},
+      editorial: {"es": "Edición digital íntegra de la comedia según la impresión madrileña de 1635, con reparto, tres jornadas y cierre.", "en": "Complete edition of the 1635 Madrid printing, including cast, three acts and ending."},
+      lecturaCompleta: true,
       parecidos: ["lope-de-vega-amor-pleito-y-desafio", "lope-de-vega-arte-nuevo-de-hacer-comedias", "lope-de-vega-el-perro-del-hortelano"]
     },
     {
@@ -2826,24 +2833,24 @@ window.FENIX = {
     {
       id: "tirso-el-burlador-de-sevilla",
       titulo: "El burlador de Sevilla",
-      autor: "Tirso de Molina",
+      autor: "Tirso de Molina (atribuido)",
       anio: "1630",
       idioma: "es",
       categoria: "teatro",
       recomendado: false,
       resumen: {"es": "Comedia que dio origen a la leyenda de don Juan Tenorio, el joven noble que se vale de engaños, disfraces y falsas promesas para seducir a mujeres de toda condición, desde una duquesa napolitana hasta una pescadora y una novia en vísperas de boda. Lo acompañan su criado Catalinón, que lo reprueba sin atreverse a dejarlo, y el rey, los padres y los novios burlados. La obra plantea qué ocurre con quien confía en que siempre habrá tiempo para arrepentirse."},
       porque: {"es":"Es el origen de un mito, y leerlo de primera mano da una sorpresa: el seductor no es un romántico, sino un hombre que juega con la palabra dada y cree que siempre habrá tiempo. Sirve para pensar en la responsabilidad que viene con lo que se promete.","en":"This is the origin of a myth, and reading it first-hand brings a surprise: the seducer is no romantic but a man who plays with his given word and believes there will always be time. It is good for thinking about the responsibility that comes with what we promise."},
-      imagen: {"src": "img/portadas/tirso-el-burlador-de-sevilla.jpg", "credito": {"es": "Eugène Delacroix, «El naufragio de don Juan», 1840", "en": "Eugène Delacroix, “The Shipwreck of Don Juan”, 1840"}, "url": "https://commons.wikimedia.org/wiki/File:Don_Juan_by_Eugène_Delacroix.jpg"},
+      imagen: {"src": "img/portadas/tirso-el-burlador-de-sevilla.jpg", "credito": {"es": "Eugène Delacroix, «El naufragio de don Juan», 1841 según la ficha del Louvre. Musée du Louvre, París, RF 359.", "en": "Eugène Delacroix, The Shipwreck of Don Juan, 1841 according to the Louvre catalogue. Musée du Louvre, Paris, RF 359."}, "url": "https://commons.wikimedia.org/wiki/File:Don_Juan_by_Eug%C3%A8ne_Delacroix.jpg"},
       citas: [
-        "¡Qué largo me lo fiáis!",
-        "Advierte, mi bien, que hay Dios y que hay muerte.",
-        "Los que fingís y engañáis las mujeres de esa suerte, lo pagaréis en la muerte.",
-        "Ésta es justicia de Dios: quien tal hace, que tal pague."
+        "Los que fingís y engañáis / las mujeres desa suerte / lo pagaréis en la muerte.",
+        "Advierte, / mi bien, que hay Dios y que hay muerte.",
+        "me manda que así te mate, / castigando tus delitos. / Quien tal hace, que tal pague.»"
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/El_burlador_de_Sevilla"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=El_burlador_de_Sevilla"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=El_burlador_de_Sevilla"}],
-      fuente: {"texto": "Transcripción de es.wikisource.org; la página no identifica la edición (dominio público)", "url": "https://es.wikisource.org/wiki/El_burlador_de_Sevilla"},
+      archivos: {"epub": "libros/tirso-el-burlador-de-sevilla.epub", "pdf": "libros/tirso-el-burlador-de-sevilla.pdf"},
+      fuente: {"texto": "Cotarelo y Mori, Comedias de Tirso de Molina, t. II, Madrid, 1907, pp. 623–655; adaptación de Wikisource (CC BY-SA 4.0).", "url": "https://archive.org/details/comediascolecci02moliuoft/page/623/mode/2up"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-burlador-de-sevilla"},
+      editorial: {"es": "Tres jornadas y aparato histórico del testigo Cotarelo (1907); autoría tradicionalmente atribuida a Tirso de Molina, discutida.", "en": "Three acts with the notes in Cotarelo’s historical 1907 edition. Traditionally attributed to Tirso de Molina; authorship is disputed."},
+      lecturaCompleta: true,
       parecidos: ["tirso-de-molina-el-caballero-de-gracia", "calderon-el-principe-constante", "calderon-la-dama-duende"]
     },
     {
@@ -2922,16 +2929,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Drama de honor ambientado en la Sevilla del rey don Pedro. Don Gutierre, casado con doña Mencía, empieza a sospechar de ella cuando hay indicios de que el infante don Enrique frecuenta su casa, y esa duda lo lleva a tomar decisiones graves, mientras el rey observa y actúa. Calderón examina el código del honor y sus costos, y muestra cómo la sospecha y la reputación pueden más que la verdad."},
       porque: {"es":"Una obra dura que no pide aplauso para su protagonista, sino reflexión. Sirve para entender cómo una sospecha sin pruebas, unida a la presión social, puede conducir a un hombre a un acto terrible, y por qué esa lógica del qué dirán sigue a la vista.","en":"A harsh play that asks for reflection rather than applause for its protagonist. It helps one understand how an unproven suspicion, joined to social pressure, can lead a man to a terrible act, and why that logic of what others will say is still around us."},
-      imagen: {"src": "img/portadas/calderon-el-medico-de-su-honra.jpg", "credito": {"es": "Germán Hernández Amores, «Pedro I de Castilla», 1849", "en": "Germán Hernández Amores, “Peter I of Castile”, 1849"}, "url": "https://commons.wikimedia.org/wiki/File:Pedro_I_de_Castilla_(Museo_del_Prado).jpg"},
+      imagen: {"src": "img/portadas/calderon-el-medico-de-su-honra.jpg", "credito": {"es": "Germán Hernández Amores, «Pedro I de Castilla», 1849. Museo Nacional del Prado, P007072.", "en": "Germán Hernández Amores, Peter I of Castile, 1849. Museo Nacional del Prado, P007072."}, "url": "https://commons.wikimedia.org/wiki/File:Pedro_I_de_Castilla_(Museo_del_Prado).jpg"},
       citas: [
-        "Pues no hay virtud sin experiencia. Perfeto está el oro en el crisol, el imán en el acero, el diamante en el diamante, los metales en el fuego; y así mi honor en sí mismo se acrisola, cuando llego a vencerme.",
-        "El honor es reservado lugar, donde el alma asiste; yo no soy rey de las almas.",
-        "Médico de mi honra me llamo, pues procuro mi deshonra curar."
+        "pues no hay virtud / sin experiencia. Perfeto / está el oro en el crisol, / el imán en el acero, / el diamante en el diamante, / los metales en el fuego; / y así, mi honor en sí mismo / se acrisola cuando llego / a vencerme",
+        "el honor es reservado / lugar donde el alma asiste; / yo no soy rey de las almas",
+        "Médico de mi honra / me llamo pues procuro mi deshonra / curar"
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/El_m%C3%A9dico_de_su_honra"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=El_m%C3%A9dico_de_su_honra"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=El_m%C3%A9dico_de_su_honra"}],
-      fuente: {"texto": "Transcripción de es.wikisource.org; la página no identifica la edición (dominio público)", "url": "https://es.wikisource.org/wiki/El_m%C3%A9dico_de_su_honra"},
+      archivos: {"epub": "libros/calderon-el-medico-de-su-honra.epub", "pdf": "libros/calderon-el-medico-de-su-honra.pdf"},
+      fuente: {"texto": "Segunda parte de las comedias, Madrid, María de Quiñones, a costa de Pedro Coello, 1637, ff. 95v–118v; Universidad Complutense de Madrid, BH FLL Res.509.", "url": "https://patrimoniodigital.ucm.es/s/patrimonio/item/514735"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-medico-de-su-honra"},
+      editorial: {"es": "Comedia íntegra en tres jornadas, con el reparto de la edición príncipe de 1637 y la cubierta en el marco Fénix.", "en": "Unabridged digital edition of the three-act play, checked against the 1637 first edition."},
+      lecturaCompleta: true,
       parecidos: ["calderon-amor-honor-y-poder", "calderon-casa-con-dos-puertas", "calderon-el-alcalde-de-zalamea"]
     },
     {
@@ -3101,17 +3109,18 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Drama religioso ambientado en Antioquía. Cipriano, estudioso de la filosofía y de las ciencias ocultas, se enamora de Justina, una joven cristiana, y recurre al Demonio para vencer su resistencia. Mientras los rivales Floro y Lelio y los criados Moscón y Clarín aportan el contrapunto cómico, la obra confronta la ambición del saber, el poder del mal y la fuerza de una voluntad que no cede."},
       porque: {"es":"Sirve a quien quiere ver el drama de la ambición intelectual separada de la humildad. Cipriano busca saberlo todo y se topa con algo que su ciencia no explica, y la obra deja ver cómo un hombre puede ser cambiado por lo que no logra dominar.","en":"Suited to anyone who wants to see the drama of intellectual ambition cut off from humility. The scholar wants to know everything and runs into something his learning cannot explain, and the play shows how a man can be changed by what he fails to master."},
-      imagen: {"src": "img/portadas/calderon-el-magico-prodigioso.jpg", "credito": {"es": "Menologio de Basilio II, «San Cipriano y santa Justina», h. 1000", "en": "Menologion of Basil II, “Saints Cyprian and Justina”, c. 1000"}, "url": "https://commons.wikimedia.org/wiki/File:Cyprian_and_Justina_(Menologion_of_Basil_II).jpg"},
+      imagen: {"src": "img/portadas/calderon-el-magico-prodigioso.jpg", "credito": {"es": "Jacques Callot, S. Cyprien et Ste. Justine, martyrs (1636), de la serie Images de Tous Les Saincts et Saintes de L’Année. The Metropolitan Museum of Art, inv. 17.50.17-371(338).", "en": "Jacques Callot, S. Cyprien et Ste. Justine, martyrs (1636), from Images de Tous Les Saincts et Saintes de L’Année. The Metropolitan Museum of Art, 17.50.17-371(338)."}, "url": "https://www.metmuseum.org/art/collection/search/420058"},
       citas: [
-        "Pensar que hay un Dios, / suma bondad, suma gracia, / todo vista, todo manos, / infalible, que no engaña, / superior, que no compite, / Dios a quien ninguno iguala, / un principio sin principio,",
-        "Lo que ofrecí está en mi mano, / pero lo que tú me ofreces / no está en la tuya, pues hallo / que sobre el libre albedrío / ni hay conjuros ni hay encantos.",
-        "Desconfiarme es en vano, / aunque pensé; que aunque es llano / que el pensar es empezar, / no está en mi mano el pensar, / y está el obrar en mi mano.",
-        "No fuera libre albedrío / si se dejara forzar."
+        "Ynfalible, que no engaña, / Superior, que no conpite, / Dios á quien ninguno yguala, / Principio, al fin, sin principio,",
+        "Lo que ofreci está en mi mano, / Pero lo que tú me ofreces / No está en la tuya, pues hallo / Que para el libre albedrio / Ni ay conjuros, ni ay encantos.",
+        "Desconfiarme es en vano, / Aunque pensé; que aunque es llano / Que el pensar es empeçar, / No está en mi mano el pensar, / Y está el obrar en mi mano.",
+        "Nunca es tarde para Dios, / Que para Dios sienpre es tienpo."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/El_m%C3%A1gico_prodigioso"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=El_m%C3%A1gico_prodigioso"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=El_m%C3%A1gico_prodigioso"}],
-      fuente: {"texto": "Transcripción de es.wikisource.org; la página no identifica la edición (dominio público)", "url": "https://es.wikisource.org/wiki/El_m%C3%A1gico_prodigioso"},
+      archivos: {"epub": "libros/calderon-el-magico-prodigioso.epub", "pdf": "libros/calderon-el-magico-prodigioso.pdf"},
+      fuente: {"texto": "El mágico prodigioso, edición de Alfred Morel-Fatio, Heilbronn, Henninger, 1877, pp. 1–240. Facsímil de la Universidad de Toronto.", "url": "https://commons.wikimedia.org/wiki/File:El_M%C3%A1gico_prodigioso%3B_(IA_elmgicoprodigios00cald).pdf"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-magico-prodigioso"},
+      editorial: {"es": "Tres jornadas según el impreso de 1877, con el fragmento alternativo inconcluso y pasajes autógrafos y una primera redacción de la jornada I en apéndices.", "en": "Three acts from the 1877 printing, with the unfinished alternative fragment and manuscript passages and the first draft of a passage from act I in separate appendices."},
+      lecturaCompleta: true,
       parecidos: ["calderon-amor-honor-y-poder", "calderon-casa-con-dos-puertas", "calderon-el-alcalde-de-zalamea"]
     },
     {
@@ -3124,16 +3133,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Comedia de enredo en la que don Alonso y don Juan cortejan a las hijas de don Pedro Enríquez, doña Leonor y doña Beatriz, una de ellas aficionada a la erudición y desdeñosa con los galanes. Entre ardides, fingimientos y celos, y con la ayuda del gracioso Moscatel y de la criada Inés, los jóvenes descubren que el amor no admite juegos. La obra es una sátira amable de la afectación y la pedantería."},
       porque: {"es":"Una comedia para sonreír con las vanidades del saber. Muestra a quien presume de despreciar el amor tropezando con él, y es una lectura grata para quien guarda cierta sospecha hacia el que todo lo explica y poco se deja conmover.","en":"A comedy for smiling at the vanities of learning. It shows the person who boasts of scorning love stumbling right into it, and makes pleasant reading for anyone with some suspicion of the one who explains everything and lets himself be moved by little."},
-      imagen: {"src": "img/portadas/calderon-no-hay-burlas-con-el-amor.jpg", "credito": {"es": "Peter Paul Rubens, «El jardín del amor», h. 1633", "en": "Peter Paul Rubens, “The Garden of Love”, c. 1633"}, "url": "https://commons.wikimedia.org/wiki/File:El_Jardín_del_Amor_(Rubens).jpg"},
+      imagen: {"src": "img/portadas/calderon-no-hay-burlas-con-el-amor.jpg", "credito": {"es": "Gabriel Metsu, «Mujer leyendo una carta», 1664–1666, National Gallery of Ireland, NGI.4537.", "en": "Gabriel Metsu, Woman Reading a Letter, 1664–1666, National Gallery of Ireland, NGI.4537."}, "url": "https://onlinecollection.nationalgallery.ie/objects/8709/woman-reading-a-letter"},
       citas: [
-        "Mar es amor en rigor; / luego en placer y en pesar, / si no hay burlas con el mar, / no hay burlas con el amor.",
-        "¿qué acción, qué pasión, qué afecto, / decid, si no es amor, es / el que al hombre da valor, / el que le hace liberal, / cuerdo y galán?",
-        "como eres (en el abismo / de amor jugando a dos manos, / potente rey de romanos) / mal vencedor de ti mismo"
+        "¡Válgate el diablo! ¿qué tienes, / Que andas todos estos dias / Con mil necias fantasías?",
+        "Amor es quien da valor / Y hace al hombre liberal, / Cuerdo y galan.",
+        "No se burle con él nadie, / Sino escarmentad en mí. / Todos del amor se guarden,"
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/No_hay_burlas_con_el_amor"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=No_hay_burlas_con_el_amor"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=No_hay_burlas_con_el_amor"}],
-      fuente: {"texto": "Transcripción de es.wikisource.org; la página no identifica la edición (dominio público)", "url": "https://es.wikisource.org/wiki/No_hay_burlas_con_el_amor"},
+      archivos: {"epub": "libros/calderon-no-hay-burlas-con-el-amor.epub", "pdf": "libros/calderon-no-hay-burlas-con-el-amor.pdf"},
+      fuente: {"texto": "Teatro selecto de Calderón de la Barca, tomo III, Madrid, Librería de la Viuda de Hernando y Compañía, 1887, pp. 235–340; facsímil.", "url": "https://archive.org/details/teatroselectodec0003dmar"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/no-hay-burlas-con-el-amor"},
+      editorial: {"es": "Edición íntegra de las tres jornadas, con 49 escenas y dos notas históricas, basada en el impreso de 1887.", "en": "Complete digital edition of all three acts, with 49 scenes and two historical notes, based on the 1887 printing."},
+      lecturaCompleta: true,
       parecidos: ["calderon-amor-honor-y-poder", "calderon-casa-con-dos-puertas", "calderon-el-alcalde-de-zalamea"]
     },
     {
@@ -3625,17 +3635,18 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Novela histórica del Romanticismo español, ambientada en el Bierzo a comienzos del siglo XIV. Narra el amor de Álvaro Yáñez, señor de Bembibre, y Beatriz, hija del señor de Arganza, un amor que choca con las ambiciones de las casas nobles. Al fondo corre el destino de los caballeros templarios, a los que Álvaro está ligado. Es famosa por sus descripciones del paisaje leonés."},
       porque: {"es":"Para el lector que aprecia el paisaje y el amor contrariado, a ritmo romántico de otro siglo. Sirve a quien quiere conocer una novela histórica española menos transitada, y acompaña bien a quien lee descansado, con vistas largas y sentimientos intensos.","en":"For readers who value landscape and thwarted love, told at the unhurried pace of another century. It suits anyone who wants to discover a less-travelled Spanish historical novel, and it is good company for relaxed reading, with long views and strong feelings."},
-      imagen: {"src": "img/portadas/gil-y-carrasco-el-senor-de-bembibre.jpg", "credito": {"es": "Genaro Pérez Villaamil, «El castillo de Gaucín», siglo XIX", "en": "Genaro Pérez Villaamil, “The Castle of Gaucín”, 19th century"}, "url": "https://commons.wikimedia.org/wiki/File:El_Castillo_de_Gaucin_-_Jenaro_Pérez_Villaamil.jpg"},
+      imagen: {"src": "img/portadas/gil-y-carrasco-el-senor-de-bembibre.jpg", "credito": {"es": "Campuzano, según croquis de Álvarez Armesto (dibujo), y Bernardo Rico (grabado), «El castillo de los Templarios de Ponferrada», La Ilustración Española y Americana, 30 de abril de 1883.", "en": "Campuzano, after a sketch by Álvarez Armesto (drawing), and Bernardo Rico (engraving), The Templars’ Castle at Ponferrada, La Ilustración Española y Americana, 30 April 1883."}, "url": "https://commons.wikimedia.org/wiki/File:Grabado_castillo_de_Ponferrada_Siglo_XIX.jpg"},
       citas: [
-        "Mirad que la esperanza es una virtud divina.",
-        "El conocimiento recíproco de los caracteres y la consonancia de los sentimientos, son fiadores más seguros de la paz y dicha doméstica que la razón de estado y los cálculos de la conveniencia.",
-        "Así estuvieron algunos instantes, como dos puros y cristalinos ríos que mezclan sus aguas.",
-        "El que no es agradecido no es bien nacido."
+        "Cuidad que la esperanza es una virtud divina.",
+        "el conocimiento recíproco de los caracteres y la consonancia de los sentimientos son fiadores más seguros de la paz y dicha doméstica que la razón de estado y los cálculos de la conveniencia.",
+        "Así estuvieron algunos instantes, como dos puros y cristalinos ríos que mezclan sus aguas",
+        "el que no es agradecido, no es bien nacido."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/49413.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/49413"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 49413 (dominio público); edición de Gil-Blas, Madrid, 1920", "url": "https://www.gutenberg.org/ebooks/49413"},
+      archivos: {"epub": "libros/gil-y-carrasco-el-senor-de-bembibre.epub", "pdf": "libros/gil-y-carrasco-el-senor-de-bembibre.pdf"},
+      fuente: {"texto": "Primera edición, Establecimiento Tipográfico de Francisco de P. Mellado (Madrid, 1844), con ortografía regularizada.", "url": "https://www.cervantesvirtual.com/obra/el-senor-de-bembibre--novela-original/"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-senor-de-bembibre"},
+      editorial: {"es": "Texto íntegro de la novela de 1844: 38 capítulos, conclusión, versos intercalados y nota original de autor. Ortografía regularizada.", "en": "Unabridged text of the 1844 novel: 38 chapters, conclusion, verse passages and the original authorial note. Regularized spelling."},
+      lecturaCompleta: true,
       parecidos: ["dickens-el-cantico-de-navidad", "poe-el-escarabajo-de-oro", "poe-el-gato-negro"]
     },
     {
@@ -3737,17 +3748,18 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Novela de costumbres contemporáneas de Fernán Caballero. Se abre con una tempestad en alta mar, en cuyo barco agoniza una mujer. La protagonista, apodada Lágrimas, es una joven de los trópicos, modesta y humilde, y la historia vuelve a Villamar, el pueblo que ya conocían los lectores de La gaviota. Allí su sencillez contrasta con los tipos de la sociedad lugareña, que la autora retrata con su mirada de costumbrista. Lleva un prólogo de Antonio Cavanilles."},
       porque: {"es":"Para quien ya conoce «La gaviota» y quiere volver a Villamar, o busca una novela de costumbres con una protagonista sencilla frente a un entorno que la mira desde arriba. Es una lectura tranquila, de pueblo, que valora la humildad sin predicar.","en":"For anyone who already knows «La gaviota» and wants to return to Villamar, or who looks for a novel of manners with a simple heroine facing surroundings that look down on her. A quiet, small-town read that values humility without preaching."},
-      imagen: {"src": "img/portadas/fernan-caballero-lagrimas.jpg", "credito": {"es": "Ivan Aivazovsky, «Tempest by Sounion», 1856", "en": "Ivan Aivazovsky, «Tempest by Sounion», 1856"}, "url": "https://commons.wikimedia.org/wiki/File:Ivan_Aivazovsky_-_Tempest_by_Sounion.jpg"},
+      imagen: {"src": "img/portadas/fernan-caballero-lagrimas.jpg", "credito": {"es": "Iván Aivazovski, «Sunión en una tempestad», 1856. Galería Nacional de Grecia, inv. Π.257.", "en": "Ivan Aivazovsky, “Sounion in a Tempest”, 1856. National Gallery of Greece, inv. Π.257."}, "url": "https://www.nationalgallery.gr/en/artwork/sounion-in-a-tempest/"},
       citas: [
         "La compasión inactiva es un cuerpo sin alma. Es un deber gastar todas nuestras facultades en ver el modo de proporcionar alivio a los que padecen aunque no lo logremos.",
         "Que la bondad es el suave óleo que debe ungir todos los ejes sobre los que giran nuestras acciones y relaciones con todo el mundo, y hasta con los animales, pobres seres desvalidos que tiraniza el hombre.",
-        "Su alma era como el cristal, la empañaba un soplo, la traspasaba un rayo de sol, un choque la hubiese quebrado: almas de ángeles que tienen su mayor mérito en ignorar lo que valen; que no lloran sobre él, sino sobre el dolor, que es herencia común.",
+        "Su alma era como el cristal, la empañaba un soplo, la traspasaba un rayo de sol, un choque la hubiese quebrado: almas de ángeles que tienen su mayor mérito en ignorar lo que valen; que no lloran sobre él, sino sobre el dolor, que es herencia común",
         "Débese ejercer, no por mayor y en teorías; pero al pormenor y en práctica. Débese emplear, no como arma contra los ricos, sino como auxilio para los pobres."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/L%C3%A1grimas_(Fern%C3%A1n_Caballero)"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=L%C3%A1grimas%20%28Fern%C3%A1n%20Caballero%29"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=L%C3%A1grimas%20%28Fern%C3%A1n%20Caballero%29"}],
-      fuente: {"texto": "Edición de Madrid, Establecimiento Tipográfico de Mellado, 1862, transcrita en es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/L%C3%A1grimas_(Fern%C3%A1n_Caballero)"},
+      archivos: {"epub": "libros/fernan-caballero-lagrimas.epub", "pdf": "libros/fernan-caballero-lagrimas.pdf"},
+      fuente: {"texto": "Madrid, Establecimiento Tipográfico de Mellado, 1862; facsímil de la Biblioteca Nacional de Colombia y transcripción paginada BVMC/ELTeC‑SPA", "url": "https://www.bibliotecadigitaldebogota.gov.co/resources/2203024/"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/lagrimas"},
+      editorial: {"es": "Edición digital íntegra a partir de la impresión de Mellado de 1862, con prólogo, treinta capítulos y quince notas originales.", "en": "Unabridged digital edition based on the 1862 Madrid printing, with its prologue, thirty chapters and fifteen original notes."},
+      lecturaCompleta: true,
       parecidos: ["fernan-caballero-el-alcazar-de-sevilla", "fernan-caballero-la-gaviota", "hawthorne-la-letra-escarlata"]
     },
     {
@@ -3898,16 +3910,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Tercer Episodio nacional. En marzo de 1808 Gabriel Araceli trabaja como cajista en la imprenta del «Diario de Madrid» y vive de cerca los sucesos que cambian el país: el motín de Aranjuez contra Godoy y la entrada de los franceses en Madrid. El relato llega hasta el levantamiento popular del 2 de mayo, con figuras como Daoiz, y mezcla la historia con los amores y las preocupaciones del narrador. Galdós cuenta en primera persona cómo un pueblo comienza una guerra."},
       porque: {"es":"Para quien quiere aprender historia de España con el tono de un testigo: Galdós cuenta los días de 1808 con el pulso de un muchacho común, no de un general. Sirve a quien empieza los Episodios nacionales y quiere ver cómo una gran guerra nace desde la calle.","en":"For readers who want to learn Spanish history in the voice of an eyewitness: Galdós tells the days of 1808 through the pulse of an ordinary young man, not a general. It suits anyone starting the Episodios nacionales who wants to see how a great war begins in the street."},
-      imagen: {"src": "img/portadas/perez-galdos-el-19-de-marzo-y-el-2-de-mayo.jpg", "credito": {"es": "Francisco de Goya, «El 2 de mayo de 1808 en Madrid (La carga de los mamelucos)», 1814", "en": "Francisco de Goya, «The Second of May 1808 (The Charge of the Mamelukes)», 1814"}, "url": "https://commons.wikimedia.org/wiki/File%3AEl_dos_de_mayo_de_1808_en_Madrid.jpg"},
+      imagen: {"src": "img/portadas/perez-galdos-el-19-de-marzo-y-el-2-de-mayo.jpg", "credito": {"es": "Enrique y Arturo Mélida (ilustradores del tomo), «Godoy preso en el motín de Aranjuez», Episodios nacionales, tomo II (Madrid, Administración de La Guirnalda y Episodios Nacionales, 1882), p. 80.", "en": "Enrique and Arturo Mélida (illustrators of the volume), Godoy taken prisoner in the Aranjuez mutiny, Episodios nacionales, vol. II (Madrid, 1882), p. 80."}, "url": "https://archive.org/details/EpisodiosNacionalesT2/page/n87/mode/2up"},
       citas: [
         "Pasan años y más años: las revoluciones se suceden, hechas en comandita por los grandes hombres y por el vulgo, sin que todo lo demás que existe en medio de estas dos extremidades se tome el trabajo de hacer sentir su existencia.",
-        "El hombre es así. Gusta mucho de las caídas, y el día en que un poderoso de la tierra viene al suelo siempre es un día feliz.",
-        "Mi vida al principio era tan triste y tan uniforme como aquel oficio, que en sus rudimentos esclaviza la inteligencia sin entretenerla"
+        "Mi vida al principio era tan triste y tan uniforme como aquel oficio, que en sus rudimentos esclaviza la inteligencia sin entretenerla;",
+        "Los sábados eran para mí de una belleza incomparable: su luz me parecía más clara, su ambiente más puro;"
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/67189.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/67189"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 67189 (edición de 1907; dominio público)", "url": "https://www.gutenberg.org/ebooks/67189"},
+      archivos: {"epub": "libros/perez-galdos-el-19-de-marzo-y-el-2-de-mayo.epub", "pdf": "libros/perez-galdos-el-19-de-marzo-y-el-2-de-mayo.pdf"},
+      fuente: {"texto": "Perlado, Páez y Compañía, Madrid, 1907; transcripción cotejada con el facsímil del mismo impreso", "url": "https://www.gutenberg.org/ebooks/67189"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/ep-nac-1a-3-el-19-de-marzo-y-el-2-de-mayo"},
+      editorial: {"es": "Edición digital íntegra del tercer episodio de la primera serie, según el impreso de 1907.", "en": "Unabridged digital edition of the third episode in the first series, based on the 1907 printing."},
+      lecturaCompleta: true,
       parecidos: ["galdos-batalla-arapiles", "galdos-de-onate-a-la-granja", "galdos-equipaje-rey-jose"]
     },
     {
@@ -3920,17 +3933,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Segundo de los Episodios nacionales. En 1807 Gabriel Araceli vive en Madrid como criado de una actriz del teatro del Príncipe y desde allí asiste a la vida de la capital y a las intrigas de la Corte. El favorito Godoy, el príncipe Fernando y la conspiración de El Escorial forman el telón de fondo de una historia en que también hay amores y enredos personales. Galdós retrata la España de vísperas de la invasión francesa a través de los ojos de un joven que tiene que abrirse paso."},
       porque: {"es":"Sirve a quien quiere entender cómo se llegó a la crisis de 1808 sin abrir un manual de historia. Mirar la Corte desde el piso de un criado enseña que el poder también se ve desde abajo, y Galdós lo cuenta con ritmo de folletín, ameno de leer.","en":"A good pick if you want to understand how Spain slid into the crisis of 1808 without opening a history textbook. Watching the Court from a servant's point of view shows that power looks different from below, and Galdós tells it at the pace of a serial novel, easy and entertaining to read."},
-      imagen: {"src": "img/portadas/perez-galdos-la-corte-de-carlos-iv.jpg", "credito": {"es": "Francisco de Goya, «La familia de Carlos IV», 1800-1801", "en": "Francisco de Goya, «The Family of Charles IV», 1800-1801"}, "url": "https://commons.wikimedia.org/wiki/File%3ALa_familia_de_Carlos_IV.jpg"},
+      imagen: {"src": "img/portadas/perez-galdos-la-corte-de-carlos-iv.jpg", "credito": {"es": "Enrique Mélida y Alinari, «Amaranta», lámina de la edición ilustrada de los Episodios nacionales, tomo I (Madrid, Imprenta y Litografía de La Guirnalda, 1882), antes del capítulo V.", "en": "Enrique Mélida y Alinari, Amaranta, plate in the illustrated Episodios nacionales, vol. I (Madrid, La Guirnalda, 1882), before chapter V."}, "url": "https://www.cervantesvirtual.com/nd/ark:/59851/bmcq8188"},
       citas: [
         "Pues tú pensando en ser hombre ilustre y poderoso, sin ser noble, ni rico, ni sabio, eres como una tortuga que se empeñara en subir volando al pico más alto de Guadarrama.",
-        "Si esa personita le sube a usted, será como si un águila o buitre cogiera por su concha a la tortuga para llevársela por los aires. Sí, te levantará; pero cuando estés arriba, el pájaro no va a estarse toda la vida con tanto peso en las alas, te dirá: «Ahora, niño mío, mantente solo.»",
         "La verdad es que había mucha hipocresía entonces: porque las cosas no se hicieran en público, no dejaban de hacerse, y siendo menos libres las costumbres, no por eso eran mejores.",
         "En cuanto a mí, siempre me han hecho gracia estos tipos de la vanidad humana, que son sin disputa los que más divierten y los que más enseñan."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/67155.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/67155"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 67155 (edición de Madrid, 1886; dominio público)", "url": "https://www.gutenberg.org/ebooks/67155"},
+      archivos: {"epub": "libros/perez-galdos-la-corte-de-carlos-iv.epub", "pdf": "libros/perez-galdos-la-corte-de-carlos-iv.pdf"},
+      fuente: {"texto": "Transcripción de Project Gutenberg n.º 67155, cuarta edición, Imprenta y Litografía de La Guirnalda, Madrid, 1886.", "url": "https://www.gutenberg.org/ebooks/67155"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-corte-de-carlos-iv"},
+      editorial: {"es": "Edición digital del segundo episodio de la primera serie, basada en la transcripción de la cuarta edición, de 1886.", "en": "Digital edition of the second episode in the first series, based on the transcription of the fourth edition, from 1886."},
+      lecturaCompleta: true,
       parecidos: ["galdos-batalla-arapiles", "galdos-de-onate-a-la-granja", "galdos-equipaje-rey-jose"]
     },
     {
@@ -4030,16 +4043,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Noveno de los Episodios nacionales, dedicado a la guerra de guerrillas contra Napoleón. Galdós deja un momento las grandes batallas y las luchas políticas para contar el levantamiento del pueblo en los campos, con partidas que nacen en la tierra y se organizan sin ayuda del Estado. El centro del relato es Juan Martín Díez, el Empecinado, jefe guerrillero popular, y la campaña de 1811 en torno a Guadalajara y Valencia. Es una mirada a esa guerra irregular que sostuvo la resistencia española."},
       porque: {"es":"Muestra que una nación puede resistir desde la base, sin generales ni decretos. Sirve a quien quiere pensar qué mueve a un hombre del campo a levantarse contra un ejército poderoso, y a quien disfruta de un Galdós más rural y menos cortesano.","en":"It shows that a nation can resist from the ground up, without generals or decrees. It suits anyone who wonders what moves a countryman to rise against a powerful army, and readers who enjoy a Galdós who is more rural and less courtly."},
-      imagen: {"src": "img/portadas/perez-galdos-juan-martin-el-empecinado.jpg", "credito": {"es": "Francisco de Goya, «Juan Martín Díez, el Empecinado», c. 1814-1815", "en": "Francisco de Goya, «Juan Martín Díez, the Empecinado», c. 1814-1815"}, "url": "https://commons.wikimedia.org/wiki/File%3AJuan_Mart%C3%ADn_D%C3%ADez,_el_Empecinado_by_Goya.jpg"},
+      imagen: {"src": "img/portadas/perez-galdos-juan-martin-el-empecinado.jpg", "credito": {"es": "Ángel Lizcano Monedero, «El Empecinado», retrato grabado para la edición ilustrada de los Episodios nacionales, tomo V (Madrid, Administración de La Guirnalda y Episodios Nacionales, 1883, pág. 47).", "en": "Ángel Lizcano Monedero, The Empecinado, engraved portrait for the illustrated Episodios nacionales, vol. V (Madrid, 1883), p. 47."}, "url": "https://www.cervantesvirtual.com/nd/ark:/59851/bmcjh3h5"},
       citas: [
-        "Hablaremos ahora de las guerrillas, que son la verdadera guerra nacional; del levantamiento del pueblo en los campos; de aquellos ejércitos espontáneos, nacidos en la tierra como la yerba nativa, cuya misteriosa simiente no arrojaron las manos del hombre.",
-        "Los guerrilleros constituyen nuestra esencia nacional. Ellos son nuestro cuerpo y nuestra alma; son el espíritu, el genio, la Historia de España; ellos son todo, grandeza y miseria, un conjunto informe de cualidades contrarias, la dignidad dispuesta al heroísmo, la crueldad inclinada al pillaje.",
-        "Hay algo más: hay ambición de gloria, de llevar a cabo grandes proezas, de asombrar al mundo con el poder de un solo hombre; hay un ansia horrorosa de que ningún nacido valga más que yo, ni pueda más que yo."
+        "Anteriormente he contado a ustedes las hazañas de los ejércitos, las luchas de los políticos, la heroica conducta del pueblo dentro de las ciudades; pero esto, con ser tanto, tan vario y no poco interesante, aunque referido por mí, no basta al conocimiento de la gran guerra.",
+        "Hablaremos ahora de las guerrillas, que son la verdadera guerra nacional; del levantamiento del pueblo en los campos; de aquellos ejércitos espontáneos, nacidos en la tierra como la yerba nativa, cuya misteriosa simiente no arrojaron las manos del hombre;",
+        "Recé un Padrenuestro y me volví a Cifuentes."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/67705.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/67705"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 67705 (edición de 1908; dominio público)", "url": "https://www.gutenberg.org/ebooks/67705"},
+      archivos: {"epub": "libros/perez-galdos-juan-martin-el-empecinado.epub", "pdf": "libros/perez-galdos-juan-martin-el-empecinado.pdf"},
+      fuente: {"texto": "Librería de los Sucesores de Hernando, Madrid, 1908; transcripción cotejada con el facsímil", "url": "https://www.gutenberg.org/ebooks/67705"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/ep-nac-1a-9-juan-martin-el-empecinado"},
+      editorial: {"es": "Edición digital íntegra del noveno episodio de la primera serie, según el impreso de 1908.", "en": "Unabridged digital edition of the ninth episode in the first series, based on the 1908 printing."},
+      lecturaCompleta: true,
       parecidos: ["galdos-batalla-arapiles", "galdos-de-onate-a-la-granja", "galdos-equipaje-rey-jose"]
     },
     {
@@ -4052,16 +4066,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Quinto de los Episodios nacionales. A fines de 1808 Napoleón se instala en Chamartín, a las puertas de Madrid, y la ciudad se prepara para resistir o rendirse. Gabriel Araceli sigue allí los pasos de personajes madrileños, entre ellos el conde de Rumblar, y retrata la vida de una capital dividida entre la defensa y el miedo. Galdós combina las escenas históricas, como las jornadas de Somosierra y el cerco de la capital, con las historias personales de sus protagonistas."},
       porque: {"es":"Muy útil para sentir cómo se vive una ciudad que espera al invasor: el miedo, las dudas y las ganas de resistir conviven en las mismas calles. Quien ya leyó los primeros Episodios encontrará aquí un Madrid más tenso y más humano.","en":"Very useful for feeling what it is like to live in a city waiting for the invader: fear, doubt and the will to resist share the same streets. Readers who have already enjoyed the first Episodios will find here a tenser and more human Madrid."},
-      imagen: {"src": "img/portadas/perez-galdos-napoleon-en-chamartin.jpg", "credito": {"es": "Antoine-Jean Gros, «Capitulación de Madrid, 4 de diciembre de 1808», 1810", "en": "Antoine-Jean Gros, «Capitulation of Madrid, 4 December 1808», 1810"}, "url": "https://commons.wikimedia.org/wiki/File%3AAntoine-Jean_Gros_-_Capitulation_de_Madrid,_le_4_d%C3%A9cembre_1808.jpg"},
+      imagen: {"src": "img/portadas/perez-galdos-napoleon-en-chamartin.jpg", "credito": {"es": "Arturo Mélida, viñeta de portada de Napoleón en Chamartín, Episodios nacionales, tomo III, Madrid, Administración de La Guirnalda y Episodios Nacionales, 1882", "en": "Arturo Mélida, Napoleón en Chamartín title vignette, Episodios nacionales, vol. III, Madrid, Administración de La Guirnalda y Episodios Nacionales, 1882"}, "url": "https://www.cervantesvirtual.com/obra/napoleon-en-chamartin--0/"},
       citas: [
         "Levantábase tarde, y después de dar cuerda a sus relojes, se ponía a disposición del peluquero, quien en poco más de hora y media le arreglaba la cabeza por fuera, que por dentro solo Dios pudiera hacerlo.",
         "Parece, en verdad, mentira que Moratín y Rabadán, que Comella y Meléndez hayan vivido en un mismo siglo. Pero España es así.",
         "¿Tú sabes lo que significa cumplir uno con su deber? ¿Tú sabes lo que significa el honor? Y si sabes todo esto, ¿ignoras lo que es la honra de la patria, que vale más que la propia honra?"
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/67360.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/67360"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 67360 (edición de 1907; dominio público)", "url": "https://www.gutenberg.org/ebooks/67360"},
+      archivos: {"epub": "libros/perez-galdos-napoleon-en-chamartin.epub", "pdf": "libros/perez-galdos-napoleon-en-chamartin.pdf"},
+      fuente: {"texto": "Librería de los Sucesores de Hernando, Madrid, 1907, 43.º millar; transcripción cotejada con el facsímil", "url": "https://www.gutenberg.org/ebooks/67360"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/ep-nac-1a-5-napoleon-en-chamartin"},
+      editorial: {"es": "Edición digital íntegra del quinto episodio de la primera serie, según el impreso madrileño de 1907.", "en": "Unabridged digital edition of the fifth episode in the first series, based on the 1907 Madrid printing."},
+      lecturaCompleta: true,
       parecidos: ["galdos-batalla-arapiles", "galdos-de-onate-a-la-granja", "galdos-equipaje-rey-jose"]
     },
     {
@@ -4074,17 +4089,18 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Décimo episodio de la primera serie de los Episodios nacionales, narrado por Gabriel Araceli. En 1812 las tropas de Wellington avanzan por Castilla contra el ejército francés hasta chocar con él junto a Salamanca. Mientras tanto Gabriel sigue la pista de Santorcaz y de Inés, las personas que marcan su destino personal. La novela une la crónica de una batalla decisiva de la guerra de la Independencia con la historia íntima de su narrador."},
       porque: {"es":"Para el lector que ya se encariñó con Gabriel Araceli y quiere ver cómo cierra su camino: la batalla importa, pero lo que se queda es el destino de un hombre. Cierra la primera serie con pulso y deja ganas de seguir con Galdós.","en":"For the reader who has grown fond of Gabriel Araceli and wants to see where his path leads: the battle matters, but what stays with you is one man's fate. It closes the first series with energy and leaves you wanting more of Galdós."},
-      imagen: {"src": "img/portadas/galdos-batalla-arapiles.jpg", "credito": {"es": "Francisco de Goya, «El duque de Wellington», c. 1812-1814", "en": "Francisco Goya, «The Duke of Wellington», c. 1812-1814"}, "url": "https://commons.wikimedia.org/wiki/File:Goya_-_Duke_of_Wellington_-_NG6322.jpg"},
+      imagen: {"src": "img/portadas/galdos-batalla-arapiles.jpg", "credito": {"es": "José Luis Pellicer, «Amaranta escribiendo», Episodios nacionales, tomo V, 1883, p. 199", "en": "José Luis Pellicer, Amaranta Writing, Episodios nacionales, vol. V, 1883, p. 199"}, "url": "https://revistas.usc.gal/index.php/moenia/article/view/8386/12795#gf35-8386"},
       citas: [
-        "La desesperación no es la principal fuente del valor",
-        "Tornando a cargar con aquella constancia imperturbable que, si no es el heroísmo mismo, es lo que más se le parece",
         "Ellos suspenden el ánimo, despiertan la sensibilidad, avivan el valor, infunden entusiasmo por las grandes acciones, engrandecen la gloria y achican el peligro en todos los momentos de la vida.",
-        "Retrocede la Historia, cansada de hacer tonterías, y con pueril entusiasmo hojea las páginas de su propio diario, y luego busca la espada en el cajón de los olvidados y sublimes juguetes"
+        "acordaos de Gabriel Araceli, que nació sin nada y lo tuvo todo.",
+        "La desesperación —me dijo luego Wellington—, no es la principal fuente del valor",
+        "retrocede la Historia, cansada de hacer tonterías, y con pueril entusiasmo hojea las páginas de su propio diario, y luego busca la espada en el cajón de los olvidados y sublimes juguetes"
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/67817.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/67817"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 67817 (dominio público). Edición de Madrid, Perlado, Páez y Compañía, 1907", "url": "https://www.gutenberg.org/ebooks/67817"},
+      archivos: {"epub": "libros/galdos-batalla-arapiles.epub", "pdf": "libros/galdos-batalla-arapiles.pdf"},
+      fuente: {"texto": "Perlado, Páez y Compañía, Madrid, 1907 · Biblioteca de la Universidad de Toronto", "url": "https://archive.org/details/labatalladelosar00prez"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/ep-nac-1a-10-la-batalla-de-los-arapiles"},
+      editorial: {"es": "Edición íntegra de la novela, cotejada con el impreso madrileño de 1907. Incluye los 43 capítulos, las cartas, los versos y el colofón.", "en": "Unabridged edition checked against the 1907 Madrid printing. Includes all 43 chapters, letters, verse and the colophon."},
+      lecturaCompleta: true,
       parecidos: ["galdos-de-onate-a-la-granja", "galdos-equipaje-rey-jose", "galdos-faccioso-mas-frailes-menos"]
     },
     {
@@ -4097,17 +4113,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Episodio nacional de la segunda serie. En marzo de 1813, cuando el rey José Bonaparte y su corte se preparan para dejar Madrid, el traslado de su equipaje cruza la vida de varios madrileños y de Salvador Monsalud, el protagonista de la serie. Galdós retrata el ocaso del dominio francés y la incertidumbre de una ciudad que no sabe qué vendrá después. La historia mezcla intriga, humor y afectos con el telón de fondo de la guerra de la Independencia."},
       porque: {"es":"Interesa a quien busca ver la historia desde su lado menos épico: el fin de un régimen visto en maletas, carros y vecinos desconcertados. Es una buena lectura para quien quiere entender cómo se vive un cambio de época sin saber aún qué viene.","en":"It appeals to those who like history from its least epic side: the end of a regime seen through luggage, carts and bewildered neighbors. A good read if you want to grasp what it feels like to live through a change of era without knowing what comes next."},
-      imagen: {"src": "img/portadas/galdos-equipaje-rey-jose.jpg", "credito": {"es": "Robert Lefèvre, «José Bonaparte, rey de España», retrato", "en": "Robert Lefèvre, «Joseph Bonaparte, King of Spain», portrait"}, "url": "https://commons.wikimedia.org/wiki/File:Joseph_Bonaparte,_King_of_Spain,_by_Robert_Lefevre_-_Apsley_House_-_London,_UK_-_DSC06657.jpg"},
+      imagen: {"src": "img/portadas/galdos-equipaje-rey-jose.jpg", "credito": {"es": "Apeles Mestres i Oñós, «Despojando el convoy», hacia 1884. Dibujo reproducido en Episodios nacionales, tomo VI, p. 157, edición ilustrada de La Guirnalda. Reproducción de la Casa-Museo Pérez Galdós (Cabildo de Gran Canaria).", "en": "Apeles Mestres i Oñós, Looting the Convoy, c. 1884; drawing reproduced in the illustrated Episodios nacionales, vol. VI, p. 157 (La Guirnalda). Reproduction from the Casa-Museo Pérez Galdós (Cabildo de Gran Canaria)."}, "url": "https://audema.org/wp-content/uploads/2020/11/Benito-Perez-Galdos.pdf#page=21"},
       citas: [
         "¿Por qué hemos de ver la Historia en los bárbaros fusilazos de algunos millares de hombres que se mueven como máquinas a impulsos de una ambición superior, y no hemos de verla en las ideas y en los sentimientos de ese joven oscuro?",
         "¡Si en la Historia no hubiera más que batallas; si sus únicos actores fueran las personas célebres, cuán pequeña sería! Está en el vivir lento y casi siempre doloroso de la sociedad, en lo que hacen todos y en lo que hace cada uno.",
-        "En ella nada es indigno de la narración, así como en la naturaleza no es menos digno de estudio el olvidado insecto que la inconmensurable arquitectura de los mundos.",
         "Está escrito que en ciertos casos, tal vez siempre, el rostro de una mujer tenga mayores dimensiones y ocupe dentro del universo más grande espacio que las inmensidades materiales y morales de la patria."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/69578.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/69578"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 69578 (dominio público). Edición de Madrid, Sucesores de Hernando, 1908", "url": "https://www.gutenberg.org/ebooks/69578"},
+      archivos: {"epub": "libros/galdos-equipaje-rey-jose.epub", "pdf": "libros/galdos-equipaje-rey-jose.pdf"},
+      fuente: {"texto": "Librería de los Sucesores de Hernando, Madrid, 1908; facsímil del impreso cotejado (University of Toronto)", "url": "https://archive.org/details/elequipajedelrey00prez"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/ep-nac-2a-1-el-equipaje-del-rey-jose"},
+      editorial: {"es": "Edición digital íntegra del primer episodio de la segunda serie, según el impreso de 1908.", "en": "Unabridged digital edition of the first episode in the second series, based on the 1908 printing."},
+      lecturaCompleta: true,
       parecidos: ["galdos-batalla-arapiles", "galdos-de-onate-a-la-granja", "galdos-faccioso-mas-frailes-menos"]
     },
     {
@@ -4120,17 +4136,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Episodio nacional de la segunda serie, contado en primera persona por Juan Bragas de Pipaón, un funcionario que sirvió a José Bonaparte y que, tras la restauración de Fernando VII, busca hacerse un lugar en la corte. Pipaón relata con ironía sus trabajos, sus astucias y su ascenso entre las covachuelas y el Consejo de Castilla. A través de su voz, Galdós retrata las intrigas, los favores y las ambiciones de un Madrid que vuelve al absolutismo."},
       porque: {"es":"Un retrato irónico del oportunista que sabe sobrevivir a todos los gobiernos. Se disfruta por su humor seco y sirve para reconocer, hoy como entonces, las artes de quien medra cerca del poder. Buena lectura para quien guste de la sátira bien servida.","en":"An ironic portrait of the opportunist who knows how to survive every government. It is enjoyed for its dry humor and helps you recognize, today as then, the arts of those who climb near power. A fine read for anyone who likes satire well served."},
-      imagen: {"src": "img/portadas/galdos-memorias-cortesano-1815.jpg", "credito": {"es": "Francisco de Goya, «Fernando VII con manto real», 1814-1815", "en": "Francisco Goya, «Ferdinand VII in his robes of state», 1814-1815"}, "url": "https://commons.wikimedia.org/wiki/File:Francisco_Goya_-_Portrait_of_Ferdinand_VII_of_Spain_in_his_robes_of_state_(1815)_-_Prado.jpg"},
+      imagen: {"src": "img/portadas/galdos-memorias-cortesano-1815.jpg", "credito": {"es": "Emilio Sala, «Nos hallamos en un patio», ilustración del capítulo XIV de Memorias de un cortesano de 1815, Episodios nacionales, tomo VI, Madrid, 1884. Reproducción de la Biblioteca Virtual Miguel de Cervantes.", "en": "Emilio Sala, We found ourselves in a courtyard, illustration for chapter XIV of Memorias de un cortesano de 1815, Episodios nacionales, vol. VI, Madrid, 1884. Reproduction by Biblioteca Virtual Miguel de Cervantes."}, "url": "https://www.cervantesvirtual.com/obra-visor/memorias-de-un-cortesano-de-1815--0/html/ff3557d6-82b1-11df-acc7-002185ce6064_3.html#V_546"},
       citas: [
-        "Así es el absolutismo, hijo mío: sus palabras podrán ser bonitas, rosadas, luminosas y movibles; pero sus ideas son fijas, inmutables, pesadas. No mires lo de fuera, sino lo de dentro. Estudia el corazón de los hombres y no atiendas a lo que articulan los labios, que siempre han de pagar tributo a las conveniencias, a la moda, a las preocupaciones.",
-        "No insultaba jamás a los vencidos, sin duda por la consideración de que pudieran ser vencedores.",
-        "Casi siempre engaña la apariencia en los hombres de estado.",
+        "Así es el absolutismo, hijo mío: sus palabras podrán ser bonitas, rosadas, luminosas y movibles; pero sus ideas son fijas, inmutables, pesadas.",
+        "Bajo las fugaces palabras están las inmóviles ideas, como bajo las vagas nubes las montañas ingentes, que no dan un paso adelante ni atrás.",
         "Cuanto puede denigrar a los hombres la bajeza, la adulación, la falsedad, la doblez, la vil codicia, la envidia, la crueldad, todo lo acumuló aquel sexenio en su nefanda empolladura, que ni siquiera supo hacer el mal con talento."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/70868.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/70868"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 70868 (dominio público). Séptima edición, Madrid, Obras de Pérez Galdós, 1903", "url": "https://www.gutenberg.org/ebooks/70868"},
+      archivos: {"epub": "libros/galdos-memorias-cortesano-1815.epub", "pdf": "libros/galdos-memorias-cortesano-1815.pdf"},
+      fuente: {"texto": "Obras de Pérez Galdós, Madrid, séptima edición, 1903; facsímil de University of Toronto", "url": "https://archive.org/details/memoriasdeuncort00prez"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/ep-nac-2a-2-memorias-de-un-cortesano-de-1815"},
+      editorial: {"es": "Edición íntegra del segundo episodio de la segunda serie, cotejada con el impreso de 1903.", "en": "Unabridged digital edition of the second episode in the second series, checked against the 1903 printing."},
+      lecturaCompleta: true,
       parecidos: ["galdos-batalla-arapiles", "galdos-de-onate-a-la-granja", "galdos-equipaje-rey-jose"]
     },
     {
@@ -4187,16 +4203,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Un viajero se extravía en una región minera del norte de España y conoce a Nela, una muchacha pobre y poco agraciada que sirve de guía a Pablo, un joven ciego de nacimiento. Entre ambos crece un cariño sostenido por la imaginación del muchacho, hasta que llega el médico Teodoro Golfín con la promesa de devolverle la vista. La novela contrapone la belleza, la ciencia y la compasión en una historia de infancia y desencuentros."},
       porque: {"es":"Una de las novelas más queridas de Galdós y una buena puerta para quien aún no lo ha leído. Hace pensar en lo que vemos y en lo que preferimos no ver, y en cómo el cariño puede sostenerse sobre una imagen que luego se pone a prueba.","en":"One of Galdós's best-loved novels and a good entry point for those who have not read him yet. It makes you think about what we see and what we prefer not to see, and about how affection can rest on an image that is later put to the test."},
-      imagen: {"src": "img/portadas/galdos-marianela.jpg", "credito": {"es": "John Everett Millais, «La niña ciega», 1854-1856", "en": "John Everett Millais, «The Blind Girl», 1854-1856"}, "url": "https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_The_Blind_Girl,_1854-56.jpg"},
+      imagen: {"src": "img/portadas/galdos-marianela.jpg", "credito": {"es": "John Everett Millais, «La niña ciega», 1854–1856. Birmingham Museum and Art Gallery, 1892P3.", "en": "John Everett Millais, The Blind Girl, 1854–1856. Birmingham Museum and Art Gallery, 1892P3."}, "url": "https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_The_Blind_Girl,_1854-56.jpg"},
       citas: [
         "Una palabra cariñosa, un halago, un trato delicado y amante que hicieran olvidar al pequeño su pequeñez, al miserable su miseria, son heroísmos de más precio que el bodrio sobrante de una mala comida.",
         "Hablaba el autor de la belleza, y decía que era el resplandor de la bondad y de la verdad, con otros muchos conceptos ingeniosos y tan bien traídos y pensados, que daba gusto oírlos.",
         "He podido comprender que la parte más maravillosa del universo es esa que me está vedada."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/17340.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/17340"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 17340 (dominio público). Texto de la edición de Madrid, 1878", "url": "https://www.gutenberg.org/ebooks/17340"},
+      archivos: {"epub": "libros/galdos-marianela.epub", "pdf": "libros/galdos-marianela.pdf"},
+      fuente: {"texto": "Madrid, Imprenta y Litografía de La Guirnalda, 1878. Facsímil de la Biblioteca Nacional de España", "url": "https://commons.wikimedia.org/wiki/File:Marianela_por_B._P%C3%A9rez_Gald%C3%B3s_-_bdh0000250027.pdf"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/marianela"},
+      editorial: {"es": "Edición íntegra cotejada con la primera edición de 1878.", "en": "Unabridged digital edition collated against the first edition of 1878."},
+      lecturaCompleta: true,
       parecidos: ["galdos-batalla-arapiles", "galdos-de-onate-a-la-granja", "galdos-equipaje-rey-jose"]
     },
     {
@@ -4209,17 +4226,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Vigésimo episodio de la segunda serie. Comienza en octubre de 1832, con la caída del ministro Calomarde y un país dividido por la sucesión de Fernando VII, y sigue a don Benigno Cordero y a Salvador Monsalud mientras la tensión política desemboca en las primeras partidas carlistas. Galdós mezcla las vidas de sus personajes con los sucesos de la corte y de las provincias. El título anticipa, con ironía, el clima de violencia que se avecina."},
       porque: {"es":"Para quien quiere entender cómo una familia política termina en guerra civil: aquí se ve nacer el conflicto carlista desde la casa y la conversación, antes de los cañones. Resulta aleccionador sobre cómo se rompe un país por pasos pequeños.","en":"For anyone who wants to understand how a political quarrel ends in civil war: here the Carlist conflict is born in homes and conversations, before the cannons. It is instructive about how a country breaks apart through small steps."},
-      imagen: {"src": "img/portadas/galdos-faccioso-mas-frailes-menos.jpg", "credito": {"es": "Isidore Magués, «Zumalacárregui», litografía, 1837", "en": "Isidore Magués, «Zumalacárregui», lithograph, 1837"}, "url": "https://commons.wikimedia.org/wiki/File:Zumalac%C3%A1rregui-Magues.jpg"},
+      imagen: {"src": "img/portadas/galdos-faccioso-mas-frailes-menos.jpg", "credito": {"es": "«Cordero salió a paseo con Sola», ilustración del capítulo XVI de Un faccioso más y algunos frailes menos, Episodios nacionales, tomo X, La Guirnalda; reproducción de la Biblioteca Virtual Miguel de Cervantes.", "en": "Cordero walks out with Sola, illustration for chapter XVI of Un faccioso más y algunos frailes menos, Episodios nacionales, vol. X, La Guirnalda; reproduction from the Biblioteca Virtual Miguel de Cervantes."}, "url": "https://www.lluisvives.com/s3/BVMC_OBRAS/ff3/7f3/d88/2b1/11d/fac/c70/021/85c/e60/64/mimes/imagenes/ff37f3d8-82b1-11df-acc7-002185ce6064_25.jpg"},
       citas: [
         "El alma, el alma, señor mío, es la que está enferma, y al alma se ha de aplicar la medicina. ¿Cuál es esta? Pues es un confortamiento dulce que se consigue mezclando la confianza con la paz y la indulgencia con la piedad.",
         "Renuncia a toda idea de violencia y asesinato. Pensando en un castigo imposible, te envenenas el alma. Renuncia también a la agitación de la política y no conspires, no seas instrumento de ambiciones de príncipes. Retírate a nuestro pueblo, busca en la paz la reparación que necesitas y cúrate con la medicina del olvido.",
-        "Parece imposible que basten algunos años para que los ángeles se conviertan en demonios, y los hombres en fieras...",
         "En casa donde no existen ni los vínculos ni los afectos que constituyen la familia, donde la paz deja su puesto a la discordia y los vicios ocupan el lugar de la economía y la sobriedad, no pueden de modo alguno afincar las prosperidades."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/17443.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/17443"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 17443 (dominio público). Texto de la edición de Madrid, 1884", "url": "https://www.gutenberg.org/ebooks/17443"},
+      archivos: {"epub": "libros/galdos-faccioso-mas-frailes-menos.epub", "pdf": "libros/galdos-faccioso-mas-frailes-menos.pdf"},
+      fuente: {"texto": "Episodios nacionales, tomo X, La Guirnalda, pp. 239–456 (ficha BVMC: 1884; posfacio fechado en 1885)", "url": "https://www.cervantesvirtual.com/nd/ark:/59851/bmcdb7z9"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/ep-nac-2a-10-un-faccioso-mas-y-unos-frailes-menos"},
+      editorial: {"es": "Edición digital íntegra del último episodio de la segunda serie, con el posfacio autoral y las ilustraciones de la edición histórica.", "en": "Unabridged reading edition of the last episode of the second series, with the author’s afterword and illustrations from the historical edition."},
+      lecturaCompleta: true,
       parecidos: ["galdos-batalla-arapiles", "galdos-de-onate-a-la-granja", "galdos-equipaje-rey-jose"]
     },
     {
@@ -4321,16 +4338,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Tercer episodio de la tercera serie de los Episodios nacionales. Don Fernando Calpena y don Pedro Hillo pasan sus días de prisión política en pleno conflicto carlista, mientras la novela sigue las intrigas de la corte y los campamentos entre el País Vasco y el palacio de La Granja. Galdós entrelaza las peripecias del joven Calpena con los sucesos de 1836 en un retrato vivo de la guerra civil y de la política del momento."},
       porque: {"es":"Es un buen episodio para el lector que ya conoce a Calpena y quiere ver cómo la guerra se cruza con las intrigas de palacio. Muestra que la política de una época se decide tanto en los campamentos como en los salones.","en":"A good episode for the reader who already knows Calpena and wants to see how war intersects with palace intrigue. It shows that the politics of an age is decided as much in army camps as in drawing rooms."},
-      imagen: {"src": "img/portadas/galdos-de-onate-a-la-granja.jpg", "credito": {"es": "Francisco de Paula Van Halen, «Batalla de la primera guerra carlista», antes de 1887", "en": "Francisco de Paula Van Halen, «Battle of the First Carlist War», before 1887"}, "url": "https://commons.wikimedia.org/wiki/File:Bataille_de_la_premi%C3%A8re_guerre_carliste_1833-1840.jpg"},
+      imagen: {"src": "img/portadas/galdos-de-onate-a-la-granja.jpg", "credito": {"es": "según Fernando Brambila, «Vista general de la Cascada Nueva y parterre grande del palacio de La Granja», composición de 1821. Estampa histórica reproducida en Wikimedia Commons.", "en": "After Fernando Brambila, General view of the Cascada Nueva and large parterre of La Granja Palace, composition dated 1821. Historical print reproduced on Wikimedia Commons."}, "url": "https://commons.wikimedia.org/wiki/File:Brambilla_Cascada_La_Granja.jpg"},
       citas: [
         "Mejor era dejarle solo con su conciencia, en la cual la verdad iba labrando el hondo surco.",
-        "Es la política un terreno movedizo y desigual, y andando por ella, ya se pone el pie en firme, ya se hunde en ciénagas malsanas.",
-        "Tal idea fue la verdadera medicina de su grave turbación, y acariciándola y fomentándola en su alma, llegó a soportar resignado la sombría tristeza de la clausura."
+        "Tal idea fue la verdadera medicina de su grave turbación, y acariciándola y fomentándola en su alma, llegó a soportar resignado la sombría tristeza de la clausura.",
+        "Es el tiempo un océano de aguas hondas y corrientes insensibles, que lleva los objetos flotantes a playas desconocidas y los arroja donde menos se piensa."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/76264.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/76264"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 76264: edición de Madrid, Librería de los Sucesores de Hernando, 1907 (dominio público)", "url": "https://www.gutenberg.org/ebooks/76264"},
+      archivos: {"epub": "libros/galdos-de-onate-a-la-granja.epub", "pdf": "libros/galdos-de-onate-a-la-granja.pdf"},
+      fuente: {"texto": "Librería de los Sucesores de Hernando, Madrid, 1907; facsímil del impreso cotejado (University of Toronto)", "url": "https://archive.org/details/deoatelagranja00prez"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/ep-nac-3a-3-de-onate-la-granja"},
+      editorial: {"es": "Edición digital íntegra del tercer episodio de la tercera serie, según el impreso de 1907.", "en": "Unabridged digital edition of the third episode in the third series, based on the 1907 printing."},
+      lecturaCompleta: true,
       parecidos: ["galdos-batalla-arapiles", "galdos-equipaje-rey-jose", "galdos-faccioso-mas-frailes-menos"]
     },
     {
@@ -4343,17 +4361,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Quinto episodio de la tercera serie de los Episodios nacionales. La acción parte de la villa aragonesa de Fuentes de Ebro y acompaña a Fernando Calpena por los campos de la guerra carlista, donde Cabrera y sus partidas dominan el Maestrazgo. Galdós combina la crónica de las operaciones militares con los enredos sentimentales y familiares de su joven protagonista."},
       porque: {"es":"Sirve a quien quiere sentir la guerra carlista en el terreno, con sus pueblos y sus caminos, sin perder el hilo de los personajes. Mezcla crónica y novela con equilibrio y deja ver lo que cuesta, a la gente común, una guerra interminable.","en":"It suits those who want to feel the Carlist war on the ground, with its villages and roads, without losing the thread of the characters. It blends chronicle and novel with balance and shows what an endless war costs ordinary people."},
-      imagen: {"src": "img/portadas/galdos-la-campana-del-maestrazgo.jpg", "credito": {"es": "W. E. Kilburn, retrato de Ramón Cabrera, 1850", "en": "W. E. Kilburn, portrait of Ramón Cabrera, 1850"}, "url": "https://commons.wikimedia.org/wiki/File:Ram%C3%B3n_Cabrera.jpg"},
+      imagen: {"src": "img/portadas/galdos-la-campana-del-maestrazgo.jpg", "credito": {"es": "William E. Kilburn, retrato de Ramón Cabrera y Griñó, daguerrotipo coloreado, Londres, 1852–1855. Museo del Ejército, Toledo.", "en": "William E. Kilburn, Portrait of Ramón Cabrera y Griñó, hand-coloured daguerreotype, London, 1852–1855. Museo del Ejército, Toledo."}, "url": "https://commons.wikimedia.org/wiki/File:Ram%C3%B3n_Cabrera.jpg"},
       citas: [
-        "Dentro del fuero del amor no he cometido vilezas; pero sepan que ese fuero es puro artificio inventado para nuestro uso por los galanteadores, y que no vale ante la ordenanza del decálogo.",
-        "Ni por cuantos bienes hay en el mundo, ni por la vida, que es el primero de los bienes, mancillaría yo con una traición el nombre que llevo.",
-        "La guerra no es más que el arte de la oportunidad.",
-        "El amor viene siempre de Dios."
+        "La guerra no es más que el arte de la oportunidad",
+        "el amor viene siempre de Dios.",
+        "Es Dios la original circunferencia"
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/78775.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/78775"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 78775: edición de Madrid, Perlado, Páez y Compañía, 1906 (dominio público)", "url": "https://www.gutenberg.org/ebooks/78775"},
+      archivos: {"epub": "libros/galdos-la-campana-del-maestrazgo.epub", "pdf": "libros/galdos-la-campana-del-maestrazgo.pdf"},
+      fuente: {"texto": "Madrid, Perlado, Páez y Compañía (Sucesores de Hernando), 1906, tirada «14.000». Ejemplar de la Biblioteca Robarts, Universidad de Toronto", "url": "https://archive.org/details/lacampaadelmaest00prez"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/ep-nac-3a-5-la-campana-del-maestrazgo"},
+      editorial: {"es": "Edición digital íntegra del quinto episodio de la tercera serie, cotejada con la edición de Perlado, Páez y Compañía de 1906.", "en": "Unabridged digital edition of the fifth episode in the third series, checked against the 1906 Perlado, Páez y Compañía printing."},
+      lecturaCompleta: true,
       parecidos: ["galdos-batalla-arapiles", "galdos-de-onate-a-la-granja", "galdos-equipaje-rey-jose"]
     },
     {
@@ -4366,16 +4384,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Sexto episodio de la tercera serie de los Episodios nacionales. La novela se abre y avanza en buena parte mediante cartas entre familias de provincia, que dan noticia de planes matrimoniales y de las vicisitudes de la guerra carlista. Galdós retrata así, con tono íntimo, la vida doméstica y los afectos de una época de inestabilidad política."},
       porque: {"es":"Una lectura distinta dentro de los Episodios: la historia llega por cartas, con voces de familias corrientes. Gusta a quien disfruta del género epistolar y quiere ver la guerra desde la sala de estar, en un tono íntimo y casi doméstico.","en":"A different kind of read within the Episodios: history arrives through letters, in the voices of ordinary families. It pleases those who enjoy the epistolary form and want to see the war from the living room, in an intimate, almost domestic tone."},
-      imagen: {"src": "img/portadas/galdos-la-estafeta-romantica.jpg", "credito": {"es": "Gerard ter Borch, «Mujer leyendo una carta», c. 1660-1662", "en": "Gerard ter Borch, «Woman Reading a Letter», c. 1660-1662"}, "url": "https://commons.wikimedia.org/wiki/File:Gerard_ter_Borch_(II)_-_Woman_Reading_a_Letter_-_WGA22139.jpg"},
+      imagen: {"src": "img/portadas/galdos-la-estafeta-romantica.jpg", "credito": {"es": "Gerard ter Borch, «La carta» (también titulada «Mujer leyendo una carta»), c. 1660–1665, Royal Collection, RCIN 405532.", "en": "Gerard ter Borch, The Letter (also titled Woman Reading a Letter), c. 1660–1665, Royal Collection, RCIN 405532."}, "url": "https://www.rct.uk/collection/405532/the-letter"},
       citas: [
-        "Ya vemos que es romántico el que se mata porque le deja la novia, o se le casa. El mundo está perdido, y España acabará de volverse loca si Dios no ataja estas guerras, que también me van pareciendo a mí algo románticas.",
         "Llegaste al fin, pero llegaste tarde, cosa también vulgarísima y de clavo pasado, pues desde que el mundo es mundo, la humanidad incurre en esa fatalidad vulgarísima de llegar tarde...",
-        "Échate a la espalda el amor propio, y búscate algo en que pensar que no sea esto, que no te faltará algún quebradero de cabeza por otro lado. Distráete aunque sea con disgustos nuevos, y el tiempo, con nuevos afanes, de los viejos te curará."
+        "Échate a la espalda el amor propio, y búscate algo en que pensar que no sea esto, que no te faltará algún quebradero de cabeza por otro lado.",
+        "El mundo está perdido, y España acabará de volverse loca si Dios no ataja estas guerras, que también me van pareciendo a mí algo románticas."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/78963.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/78963"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 78963: edición de Madrid, Librería de los Sucesores de Hernando, 1924 (dominio público)", "url": "https://www.gutenberg.org/ebooks/78963"},
+      archivos: {"epub": "libros/galdos-la-estafeta-romantica.epub", "pdf": "libros/galdos-la-estafeta-romantica.pdf"},
+      fuente: {"texto": "Librería de los Sucesores de Hernando, Madrid, 1924; facsímil de University of North Carolina at Chapel Hill", "url": "https://archive.org/details/laestafetaromnti13prez"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/ep-nac-3a-6-la-estafeta-romantica"},
+      editorial: {"es": "Edición digital íntegra del sexto episodio de la tercera serie, cotejada con el impreso de 1924.", "en": "Unabridged digital edition of the sixth episode in the third series, checked against the 1924 printing."},
+      lecturaCompleta: true,
       parecidos: ["galdos-batalla-arapiles", "galdos-de-onate-a-la-granja", "galdos-equipaje-rey-jose"]
     },
     {
@@ -4388,16 +4407,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Cuarto episodio de la tercera serie de los Episodios nacionales. Ambientada en 1836, durante el sitio de Bilbao, la novela sigue a Fernando Calpena en medio de la guerra carlista y de las conspiraciones de la corte. Galdós narra el avance del general Espartero hacia Luchana y el socorro de la villa, sin dejar de lado los amores y las intrigas de sus personajes."},
       porque: {"es":"Es el cuarto libro de la tercera serie de los Episodios nacionales: un joven cruza media España para buscar a una mujer y termina en Bilbao, sitiada por los carlistas en 1836. Sirve a quien prefiere aprender historia a través de personas concretas, con el hambre y la espera de un socorro de fondo. Se lee como novela de aventuras; solo ten presente la imagen algo estereotipada que Galdós da de las mujeres devotas.","en":"This is the fourth book of the third series of the Episodios nacionales: a young man crosses half of Spain to find a woman and ends up in Bilbao, besieged by the Carlists in 1836. It suits anyone who prefers to learn history through specific people, with hunger and the wait for relief in the background. It reads like an adventure novel; just keep in mind the somewhat stereotyped way Galdós draws devout women."},
-      imagen: {"src": "img/portadas/galdos-luchana.jpg", "credito": {"es": "Anónimo, «Ataque al puente de Luchana», 1845", "en": "Anonymous, «Attack on the Luchana Bridge», 1845"}, "url": "https://commons.wikimedia.org/wiki/File:Ataque_al_Puente_de_Luchana.jpg"},
+      imagen: {"src": "img/portadas/galdos-luchana.jpg", "credito": {"es": "Anónimo, «Ataque al puente de Luchana», grabado fechado en 1845 y reproducido en Panorama Español (1849). Museo Zumalakarregi.", "en": "Anonymous, “Attack on the Luchana Bridge,” engraving dated 1845 and reproduced in Panorama Español (1849). Museo Zumalakarregi."}, "url": "https://commons.wikimedia.org/wiki/File:Ataque_al_Puente_de_Luchana.jpg"},
       citas: [
-        "Quiero que venga al bien, a la paz, a mi cariño, con espontaneidad y efusión; no atraído por maestros o empujado por rodrigones. El sistema de la vigilancia, del espionaje, de la previsión, me dio un resultado desastroso: ha sido la derrota del régimen absoluto. He de probar ahora el régimen contrario: la libertad.",
-        "Reconozcamos que el soldado español es la virtud misma, pues por un cuarto diario consagra a la patria su existencia, por un cuarto se somete a los rigores de la disciplina, por un cuarto nos custodia y nos defiende hasta dejarse matar. No creo que en ningún país exista abnegación más barata.",
-        "Naturalmente, hice todo lo contrario de lo que nuestro sabio Mentor con notoria prudencia me aconsejaba"
+        "Naturalmente, hice todo lo contrario de lo que nuestro sabio Mentor con notoria prudencia me aconsejaba",
+        "Reconozcamos que el soldado español es la virtud misma, pues por un cuarto diario consagra a la patria su existencia",
+        "He de probar ahora el régimen contrario: la libertad."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/76572.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/76572"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 76572: edición de Madrid, Perlado, Páez y Compañía, 1906 (dominio público)", "url": "https://www.gutenberg.org/ebooks/76572"},
+      archivos: {"epub": "libros/galdos-luchana.epub", "pdf": "libros/galdos-luchana.pdf"},
+      fuente: {"texto": "Madrid, Perlado, Páez y Compañía (Sucesores de Hernando), 1906, tirada «14.000». Ejemplar de la Biblioteca Robarts, Universidad de Toronto", "url": "https://archive.org/details/luchana00prez"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/luchana"},
+      editorial: {"es": "Edición digital íntegra del cuarto episodio de la tercera serie, cotejada con la edición de Perlado, Páez y Compañía de 1906.", "en": "Unabridged digital edition of the fourth episode in the third series, checked against the 1906 Perlado, Páez y Compañía printing."},
+      lecturaCompleta: true,
       parecidos: ["galdos-batalla-arapiles", "galdos-de-onate-a-la-granja", "galdos-equipaje-rey-jose"]
     },
     {
@@ -4501,16 +4521,16 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Novela psicológica en la que un hombre meditativo se plantea, una noche de invierno en Madrid, el problema de la calidad de la vida. La reflexión lo lleva a una obsesión con la muerte, donde la realidad se mezcla con la fantasía. La obra explora el deseo, la lucha interior y los dilemas de su protagonista, y es considerada un clásico de la narrativa española."},
       porque: {"es":"Sirve a quien, en una noche de insomnio, se ha preguntado por el sentido de su vida. La novela entra en esa inquietud sin respuestas fáciles y deja pensando en cómo la mente puede volverse contra uno mismo. Lectura densa, pero breve y honda.","en":"It suits anyone who, on a sleepless night, has wondered about the meaning of their life. The novel enters that unease without easy answers and leaves you thinking about how the mind can turn against itself. Dense reading, but short and deep."},
-      imagen: {"src": "img/portadas/pardo-bazan-la-sirena-negra.jpg", "credito": {"es": "Arnold Böcklin, «La isla de los muertos» (segunda versión), 1880", "en": "Arnold Böcklin, «Isle of the Dead» (second version), 1880"}, "url": "https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_-_Die_Toteninsel_II_(Metropolitan_Museum_of_Art).jpg"},
+      imagen: {"src": "img/portadas/pardo-bazan-la-sirena-negra.jpg", "credito": {"es": "Arnold Böcklin, «La isla de los muertos» (segunda versión), 1880. The Metropolitan Museum of Art, 26.90.", "en": "Arnold Böcklin, Island of the Dead (second version), 1880. The Metropolitan Museum of Art, 26.90."}, "url": "https://www.metmuseum.org/art/collection/search/435683"},
       citas: [
         "Ningún problema, para el que vive, revestirá mayor interés que este de la calidad de la vida.",
-        "Majadero: lo que te impresiona, ni es la materia, ni es el alma. Es la forma, la forma engañosa, algo lineal y superficial, que sobrevive a la vida.",
-        "La convicción de que la vida es excelente, que nacer es un don, y que hay fuera de nosotros y por encima de nosotros una ley que hemos de acatar y un criterio definido que se nos impone."
+        "Majadero: lo que te impresiona, ni es la materia, ni es el alma. Es la forma, la forma engañosa, algo lineal y superficial, que sobrevive á la vida.",
+        "He aquí que tengo un corazón virgen, joven, sangrante, limpio como una Hostia."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/51450.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/51450"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 51450 (dominio público)", "url": "https://www.gutenberg.org/ebooks/51450"},
+      archivos: {"epub": "libros/pardo-bazan-la-sirena-negra.epub", "pdf": "libros/pardo-bazan-la-sirena-negra.pdf"},
+      fuente: {"texto": "Madrid, M. Pérez Villavicencio, 1908, pp. 7–255. Primera edición, cotejada con el ejemplar de Toronto y el de Harvard.", "url": "https://archive.org/details/lasirenanegranov00pard"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-sirena-negra"},
+      editorial: {"es": "Edición íntegra de la primera impresión madrileña de 1908, con dieciocho capítulos.", "en": "Unabridged edition after the 1908 Madrid first printing, eighteen chapters."},
       parecidos: ["pardo-bazan-la-quimera", "lecomte-du-nouy-incertidumbre", "salgari-el-rey-del-mar"]
     },
     {
@@ -5692,18 +5712,19 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Novela de costumbres ambientada en Villalegre, un pueblo vinatero de Andalucía donde manda el cacique don Andrés Rubio y gobierna en la práctica su secretario, don Paco, viudo de cincuenta y tres años. Juanita, hija ilegítima de la trabajadora y austera Juana la Larga, es hermosa y lista, y tiene que defenderse de las hablillas del pueblo y de los pretendientes. Doña Inés, hija de don Paco, quiere verla monja; Juanita, que no tiene vocación, responde con ingenio y buen humor. Valera retrata con humor suave la política de pueblo, las envidias y las diferencias de clase, y la historia termina en boda.", "en": "A novel of manners set in Villalegre, a wine-growing town in Andalusia ruled by the local boss, don Andrés Rubio, and run in practice by his secretary, don Paco, a fifty-three-year-old widower. Juanita, the illegitimate daughter of the hard-working and austere Juana la Larga, is beautiful and clever, and must fend off village gossip and her suitors. Doña Inés, don Paco's daughter, wants to see her become a nun; Juanita, who has no vocation, answers with wit and good humor. Valera portrays with gentle humor small-town politics, envy and class differences, and the story ends in a wedding."},
       porque: {"es": "Para quien busca una novela amable y bien escrita, con un pueblo andaluz lleno de personajes y una protagonista que se las arregla sola. Es lectura de tarde tranquila: la trama avanza despacio y lo mejor está en las conversaciones y en el humor de Valera. Ten en cuenta que el origen ilegítimo de Juanita y las intrigas del pueblo son tema central, y que el autor trata con ironía la idea de que una joven deba hacerse monja por conveniencia de otros.", "en": "For readers who want a pleasant, well-written novel, with an Andalusian town full of characters and a heroine who manages on her own. It suits a quiet afternoon: the plot moves slowly and the best of it lies in the conversations and Valera's humor. Be aware that Juanita's illegitimate birth and the town's intrigues are central themes, and that the author treats with irony the idea that a young woman should become a nun to suit others."},
-      imagen: {"src": "img/portadas/valera-juanita-la-larga.jpg", "credito": {"es": "Gonzalo Bilbao, «Modista sevillana», 1904", "en": "Gonzalo Bilbao, «Seville Seamstress», 1904"}, "url": "https://commons.wikimedia.org/wiki/File:Modista_sevillana_-_Gonzalo_Bilbao.jpg"},
+      imagen: {"src": "img/portadas/valera-juanita-la-larga.jpg", "credito": {"es": "Gonzalo Bilbao, «Modista sevillana», 1904. Museo de Bellas Artes de Córdoba, CE1635P.", "en": "Gonzalo Bilbao, Seville Seamstress, 1904. Museum of Fine Arts, Córdoba, CE1635P."}, "url": "https://commons.wikimedia.org/wiki/File:Modista_sevillana_-_Gonzalo_Bilbao.jpg"},
       citas: [
-        "Reza el refrán, que honra y provecho no caben en un saco",
+        "Reza el refrán que honra y provecho no caben en un saco",
         "se contentó y se aquietó con ser el cacique, o más bien el César o el emperador de Villalegre, donde ejercía mero y mixto imperio y donde le acataban todos obedeciéndole gustosos.",
-        "Dios la ha hecho hermosísima, y casi, casi estoy por decir que no sólo tiene derecho, sino que tiene el deber de acicalarse y de realzar y mostrar la hermosura que Dios le ha dado.",
-        "Los dineros son la Tarifa de mi mujer, y no los entregará aunque me degolléis.",
-        "Yo no quiero cortarme el pelo y regalárselo a doña Inés. Un esportón de basura será lo que yo le regale."
+        "Dios la ha hecho hermosísima y casi estoy por decir que no sólo tiene derecho, sino que tiene el deber de acicalarse y de realzar y mostrar la hermosura que Dios le ha dado.",
+        "Los dineros son la Tarifa de mi mujer y no los entregará aunque me degolléis.",
+        "Yo no quiero cortarme el pelo y regalársele a doña Inés. Un esportón de basura será lo que yo le regale."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/16484.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/16484"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 16484: Salvat Editores, Biblioteca Básica Salvat, con prólogo de Paulino Garagorri (Estella, 1982-1983), texto de la obra en dominio público", "url": "https://www.gutenberg.org/ebooks/16484"},
+      archivos: {"epub": "libros/valera-juanita-la-larga.epub", "pdf": "libros/valera-juanita-la-larga.pdf"},
+      fuente: {"texto": "Librería de Fernando Fé, Madrid, 1896 (primera edición en libro), transcripción de Biblioteca Virtual Miguel de Cervantes; cotejo de ediciones de 1906 y 1929.", "url": "https://www.cervantesvirtual.com/obra/juanita-la-larga--0/"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/juanita-la-larga"},
+      editorial: {"es": "Novela íntegra: carta dedicatoria, 45 capítulos, epílogo y versos intercalados. Primera edición en libro, Fernando Fé, 1896, cotejada con los impresos de 1906 y 1929.", "en": "Unabridged novel: dedicatory letter, 45 chapters, epilogue and verse passages. First book edition, Fernando Fé, 1896, checked against the 1906 and 1929 editions."},
+      lecturaCompleta: true,
       parecidos: ["fernan-caballero-la-gaviota", "fernan-caballero-el-alcazar-de-sevilla", "pereda-pedro-sanchez"]
     },
     {

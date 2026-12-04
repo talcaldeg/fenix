@@ -1,0 +1,9 @@
+# Validación del testigo teatral de 1877
+
+Se cotejaron por separado las 240 páginas impresas del cuerpo teatral y del fragmento alternativo, equivalentes a las imágenes 87–326 del ejemplar de Toronto, rangos 1–64, 65–128, 129–198 y 199–240. Se verificó la correspondencia de cada archivo con el SHA de su registro de revisión (`cotejo-final.tsv`). La capa OCR se usó para contrastar y localizar, no para cubrir huecos de lectura sin imagen.
+
+El reparto, las tres jornadas y su desenlace están separados del fragmento autógrafo inconcluso. Se conserva el inicio del Demonio, que falta en la tradición impresa anterior, y la distinción de los cierres. No se añade el verso ausente junto al 1894, ni los dos que representa la pauta punteada después del 2932. Se conservan los corchetes y la ortografía histórica sustantiva, así como las acotaciones. El archivo de marcas del fragmento registra 188 posiciones de cinco en cinco y las referencias marginales; esos números no se confunden con el texto escénico.
+
+La edición no se describe como una transcripción de todo el autógrafo, aparato crítico completo o reconstrucción de palabras ilegibles. Sigue la lectura histórica de Morel-Fatio, y distingue las adiciones y correcciones autógrafas identificadas en sus notas, que se anexan sin injertarlas ni completar redacciones que el editor no logró leer. Otras variantes y pruebas quedan en la documentación de cada rango.
+
+El apéndice incorpora además las páginas impresas 248–250 de la edición de 1877 (físicas 334–336), cotejadas por separado: primera redacción de la conversación con el Demonio transmitida en la nota al v. 364, con 71 unidades versales, diez rótulos y tres notas históricas. Se registran las veinte entradas de la fe de erratas de 1877 y se aplican únicamente las doce que conciernen al cuerpo o al fragmento; el cotejo diplomático de cada página continúa conservando la lectura material del impreso.

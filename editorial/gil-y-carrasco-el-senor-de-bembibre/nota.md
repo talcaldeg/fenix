@@ -1,0 +1,3 @@
+La edición conserva los treinta y ocho capítulos, la conclusión, los versos intercalados y la nota autoral de la primera edición de la novela (Madrid, Establecimiento Tipográfico de Francisco de P. Mellado, 1844). El texto de lectura sigue la transcripción con ortografía regularizada de la Biblioteca Virtual Miguel de Cervantes, cotejada con los ejemplares de 1844 de la Universidad de Toronto y la Universidad de Alicante. Se recuperó del impreso la nota del capítulo XXV sobre una lápida en Ponferrada. Las hileras de puntos del impreso se marcan con separadores de discontinuidad. La portada no forma parte del libro de 1844.
+
+Edición de Proyecto Fénix. Texto de dominio público.

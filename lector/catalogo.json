@@ -252,6 +252,16 @@
    "portada": "img/portadas/jenofonte-apologia-de-socrates.jpg"
   },
   {
+   "id": "juan-de-mena-laberinto-de-fortuna",
+   "idioma": "es",
+   "titulo": "Laberinto de Fortuna",
+   "autor": "Juan de Mena",
+   "epub": "libros/juan-de-mena-laberinto-de-fortuna.epub",
+   "bytes": 471523,
+   "sha": "062b2c4d21cf00773a4183aa9daecbb4ba8e0a469079a2edc6e1587f5e1c7517",
+   "portada": "img/portadas/juan-de-mena-laberinto-de-fortuna.jpg"
+  },
+  {
    "id": "cervantes-el-trato-de-argel",
    "idioma": "es",
    "titulo": "El trato de Argel",
@@ -260,6 +270,16 @@
    "bytes": 499647,
    "sha": "27bb0d10762d5ef0b93824c328f4eee783347b87791ab71af4228c0189bb73c0",
    "portada": "img/portadas/cervantes-el-trato-de-argel.jpg"
+  },
+  {
+   "id": "lope-de-vega-las-ferias-de-madrid",
+   "idioma": "es",
+   "titulo": "Las ferias de Madrid",
+   "autor": "Lope de Vega",
+   "epub": "libros/lope-de-vega-las-ferias-de-madrid.epub",
+   "bytes": 499618,
+   "sha": "374a06a2a2357c164432d08c36dafc9752f2bf945a3a8d6856d8b8a55ba0909b",
+   "portada": "img/portadas/lope-de-vega-las-ferias-de-madrid.jpg"
   },
   {
    "id": "ercilla-la-araucana",
@@ -272,6 +292,26 @@
    "portada": "img/portadas/ercilla-la-araucana.jpg"
   },
   {
+   "id": "shakespeare-la-comedia-de-las-equivocaciones",
+   "idioma": "es",
+   "titulo": "La comedia de las equivocaciones",
+   "autor": "William Shakespeare",
+   "epub": "libros/shakespeare-la-comedia-de-las-equivocaciones.epub",
+   "bytes": 544497,
+   "sha": "3e98ee3a12724b413f0c739db96527e1d8375521ec5502d5eda7047699c3b8ac",
+   "portada": "img/portadas/shakespeare-la-comedia-de-las-equivocaciones.jpg"
+  },
+  {
+   "id": "lope-el-remedio-en-su-desdicha",
+   "idioma": "es",
+   "titulo": "El remedio en su desdicha",
+   "autor": "Lope de Vega",
+   "epub": "libros/lope-el-remedio-en-su-desdicha.epub",
+   "bytes": 526016,
+   "sha": "e61d71d6fdffc3d2917a4c5c6ae71e00b26840835dc6ad83b3a352cf03862a8f",
+   "portada": "img/portadas/lope-el-remedio-en-su-desdicha.jpg"
+  },
+  {
    "id": "shakespeare-el-mercader-de-venecia",
    "idioma": "es",
    "titulo": "El mercader de Venecia",
@@ -282,6 +322,26 @@
    "portada": "img/portadas/shakespeare-el-mercader-de-venecia.jpg"
   },
   {
+   "id": "shakespeare-las-alegres-comadres-de-windsor",
+   "idioma": "es",
+   "titulo": "Las alegres comadres de Windsor",
+   "autor": "William Shakespeare",
+   "epub": "libros/shakespeare-las-alegres-comadres-de-windsor.epub",
+   "bytes": 491811,
+   "sha": "d10237652b4c874c630493fc597a9254ca088bc886813f3a26c5155046b614af",
+   "portada": "img/portadas/shakespeare-las-alegres-comadres-de-windsor.jpg"
+  },
+  {
+   "id": "shakespeare-como-gusteis",
+   "idioma": "es",
+   "titulo": "Como gustéis",
+   "autor": "William Shakespeare",
+   "epub": "libros/shakespeare-como-gusteis.epub",
+   "bytes": 475880,
+   "sha": "bdc10c72331be463bf91d14dbefa738b20bb5e7119ee35f9706382acf2a15652",
+   "portada": "img/portadas/shakespeare-como-gusteis.jpg"
+  },
+  {
    "id": "shakespeare-macbeth",
    "idioma": "es",
    "titulo": "Macbeth",
@@ -290,6 +350,16 @@
    "bytes": 583948,
    "sha": "1a2a95ead49c451318870524e45d426e0365970e58974b520ac8257445f9ed8b",
    "portada": "img/portadas/shakespeare-macbeth.jpg"
+  },
+  {
+   "id": "shakespeare-otelo",
+   "idioma": "es",
+   "titulo": "Otelo",
+   "autor": "William Shakespeare (trad. Guillermo Macpherson)",
+   "epub": "libros/shakespeare-otelo.epub",
+   "bytes": 463518,
+   "sha": "3bb6e8f59a7b973edd8f4878752ac3e39220e7be9d8496aeb62d22604cba8b3e",
+   "portada": "img/portadas/shakespeare-otelo.jpg"
   },
   {
    "id": "cervantes-don-quijote",
@@ -322,6 +392,16 @@
    "portada": "img/portadas/lope-de-vega-peribanez.jpg"
   },
   {
+   "id": "lope-de-vega-la-discordia-en-los-casados",
+   "idioma": "es",
+   "titulo": "La discordia en los casados",
+   "autor": "Lope de Vega",
+   "epub": "libros/lope-de-vega-la-discordia-en-los-casados.epub",
+   "bytes": 437761,
+   "sha": "08743bbbaf377cf273cb590ba4a34a672b87f877dcb3dc41cb1861fb5b868ac4",
+   "portada": "img/portadas/lope-de-vega-la-discordia-en-los-casados.jpg"
+  },
+  {
    "id": "lope-de-vega-la-dama-boba",
    "idioma": "es",
    "titulo": "La dama boba",
@@ -342,6 +422,66 @@
    "portada": "img/portadas/cervantes-viaje-al-parnaso.jpg"
   },
   {
+   "id": "lope-de-vega-el-perro-del-hortelano",
+   "idioma": "es",
+   "titulo": "El perro del hortelano",
+   "autor": "Lope de Vega",
+   "epub": "libros/lope-de-vega-el-perro-del-hortelano.epub",
+   "bytes": 532813,
+   "sha": "c4bf1e46fc7b7bc4c69ea14801721606457490a77748bad631492f8ea5c730c4",
+   "portada": "img/portadas/lope-de-vega-el-perro-del-hortelano.jpg"
+  },
+  {
+   "id": "lope-de-vega-el-vellocino-de-oro",
+   "idioma": "es",
+   "titulo": "El vellocino de oro",
+   "autor": "Lope de Vega",
+   "epub": "libros/lope-de-vega-el-vellocino-de-oro.epub",
+   "bytes": 484163,
+   "sha": "365cefd2b22016b1e32cb9b6c760a4fe230b1e36e8d4caa933c11f4eb17eed2d",
+   "portada": "img/portadas/lope-de-vega-el-vellocino-de-oro.jpg"
+  },
+  {
+   "id": "tirso-de-molina-el-caballero-de-gracia",
+   "idioma": "es",
+   "titulo": "El caballero de Gracia",
+   "autor": "Tirso de Molina",
+   "epub": "libros/tirso-de-molina-el-caballero-de-gracia.epub",
+   "bytes": 449931,
+   "sha": "c7faa6ba312fc0b0324308e70095d631d6a8216612d2130a0fca9e596da5c761",
+   "portada": "img/portadas/tirso-de-molina-el-caballero-de-gracia.jpg"
+  },
+  {
+   "id": "lope-de-vega-amor-pleito-y-desafio",
+   "idioma": "es",
+   "titulo": "Amor, pleito y desafío",
+   "autor": "Lope de Vega",
+   "epub": "libros/lope-de-vega-amor-pleito-y-desafio.epub",
+   "bytes": 448482,
+   "sha": "87e1e05b992af9097a6e321bbb526755053a09b789f89c7726e73c98bb499f33",
+   "portada": "img/portadas/lope-de-vega-amor-pleito-y-desafio.jpg"
+  },
+  {
+   "id": "calderon-amor-honor-y-poder",
+   "idioma": "es",
+   "titulo": "Amor, honor y poder",
+   "autor": "Pedro Calderón de la Barca",
+   "epub": "libros/calderon-amor-honor-y-poder.epub",
+   "bytes": 476274,
+   "sha": "67d150eeb221b4598d3ae73ab81b958c2dc499612e7dcaab1f9d73181b50e587",
+   "portada": "img/portadas/calderon-amor-honor-y-poder.jpg"
+  },
+  {
+   "id": "lope-de-vega-ay-verdades-que-en-amor",
+   "idioma": "es",
+   "titulo": "¡Ay, verdades, que en amor!",
+   "autor": "Lope de Vega",
+   "epub": "libros/lope-de-vega-ay-verdades-que-en-amor.epub",
+   "bytes": 422789,
+   "sha": "6b5a641bf767d1fa271c8bd825ec02c0a30ffdcf18f71323fdedf8b1b877ed1a",
+   "portada": "img/portadas/lope-de-vega-ay-verdades-que-en-amor.jpg"
+  },
+  {
    "id": "calderon-el-principe-constante",
    "idioma": "es",
    "titulo": "El príncipe constante",
@@ -360,6 +500,16 @@
    "bytes": 418108,
    "sha": "b90ac0844f80d0a170ebef1b8a118fba675b40f79d3a6faf5d5963c9712f52b5",
    "portada": "img/portadas/calderon-la-dama-duende.jpg"
+  },
+  {
+   "id": "tirso-el-burlador-de-sevilla",
+   "idioma": "es",
+   "titulo": "El burlador de Sevilla",
+   "autor": "Tirso de Molina (atribuido)",
+   "epub": "libros/tirso-el-burlador-de-sevilla.epub",
+   "bytes": 523768,
+   "sha": "8b51b3a4892730a82a718fd89019ffd0cee1e0bbe1dc8da05c3d40c1fc33b259",
+   "portada": "img/portadas/tirso-el-burlador-de-sevilla.jpg"
   },
   {
    "id": "lope-el-castigo-sin-venganza",
@@ -390,6 +540,16 @@
    "bytes": 404367,
    "sha": "c05366b93bc53588a56c815c9b7e3f6a18cd674666c8f10fe4d1607f29d76462",
    "portada": "img/portadas/lope-la-gatomaquia.jpg"
+  },
+  {
+   "id": "calderon-el-medico-de-su-honra",
+   "idioma": "es",
+   "titulo": "El médico de su honra",
+   "autor": "Pedro Calderón de la Barca",
+   "epub": "libros/calderon-el-medico-de-su-honra.epub",
+   "bytes": 412184,
+   "sha": "8c3c6a7472823d56dd55a46d35a1e9f0d2696a49d722918985608368360e0ed3",
+   "portada": "img/portadas/calderon-el-medico-de-su-honra.jpg"
   },
   {
    "id": "calderon-el-gran-teatro-del-mundo",
@@ -460,6 +620,26 @@
    "bytes": 620747,
    "sha": "08497519308eff6c93e167df53aeb3656fd533ba929fec7fbfc89cd171066cac",
    "portada": "img/portadas/juan-de-la-cruz-cantico-espiritual.jpg"
+  },
+  {
+   "id": "calderon-el-magico-prodigioso",
+   "idioma": "es",
+   "titulo": "El mágico prodigioso",
+   "autor": "Pedro Calderón de la Barca",
+   "epub": "libros/calderon-el-magico-prodigioso.epub",
+   "bytes": 555260,
+   "sha": "9bd4d4db4de3f0de46ad65c44ed94d6f37681089a565759f47192496b57b1817",
+   "portada": "img/portadas/calderon-el-magico-prodigioso.jpg"
+  },
+  {
+   "id": "calderon-no-hay-burlas-con-el-amor",
+   "idioma": "es",
+   "titulo": "No hay burlas con el amor",
+   "autor": "Pedro Calderón de la Barca",
+   "epub": "libros/calderon-no-hay-burlas-con-el-amor.epub",
+   "bytes": 465311,
+   "sha": "7c0cd3056315529142469dfda5fe2eda976fc210afed74c23ba6d1a10263b26c",
+   "portada": "img/portadas/calderon-no-hay-burlas-con-el-amor.jpg"
   },
   {
    "id": "calderon-el-alcalde-de-zalamea",
@@ -602,6 +782,16 @@
    "portada": "img/portadas/poe-el-gato-negro.jpg"
   },
   {
+   "id": "gil-y-carrasco-el-senor-de-bembibre",
+   "idioma": "es",
+   "titulo": "El señor de Bembibre",
+   "autor": "Enrique Gil y Carrasco",
+   "epub": "libros/gil-y-carrasco-el-senor-de-bembibre.epub",
+   "bytes": 759269,
+   "sha": "252e92635549c2f3407b652d1e59455370eaee96545b5b54747e71b72e22b919",
+   "portada": "img/portadas/gil-y-carrasco-el-senor-de-bembibre.jpg"
+  },
+  {
    "id": "zorrilla-don-juan-tenorio",
    "idioma": "es",
    "titulo": "Don Juan Tenorio",
@@ -632,6 +822,16 @@
    "portada": "img/portadas/poe-el-barril-de-amontillado.jpg"
   },
   {
+   "id": "fernan-caballero-lagrimas",
+   "idioma": "es",
+   "titulo": "Lágrimas",
+   "autor": "Fernán Caballero",
+   "epub": "libros/fernan-caballero-lagrimas.epub",
+   "bytes": 575407,
+   "sha": "a19f5407608dc654377ed1f1b1c11d8c7e5c2f13d044f1a5f16415f6cc589f25",
+   "portada": "img/portadas/fernan-caballero-lagrimas.jpg"
+  },
+  {
    "id": "fernan-caballero-el-alcazar-de-sevilla",
    "idioma": "es",
    "titulo": "El Alcázar de Sevilla",
@@ -642,6 +842,26 @@
    "portada": "img/portadas/fernan-caballero-el-alcazar-de-sevilla.jpg"
   },
   {
+   "id": "perez-galdos-el-19-de-marzo-y-el-2-de-mayo",
+   "idioma": "es",
+   "titulo": "El 19 de marzo y el 2 de mayo",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/perez-galdos-el-19-de-marzo-y-el-2-de-mayo.epub",
+   "bytes": 660294,
+   "sha": "b52cbd586aedf48137e9e6510b52f0c995b47fce6c9149174937b8eeca2f3c86",
+   "portada": "img/portadas/perez-galdos-el-19-de-marzo-y-el-2-de-mayo.jpg"
+  },
+  {
+   "id": "perez-galdos-la-corte-de-carlos-iv",
+   "idioma": "es",
+   "titulo": "La corte de Carlos IV",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/perez-galdos-la-corte-de-carlos-iv.epub",
+   "bytes": 626777,
+   "sha": "abe8b3dbd7a3e3e7b5358b3e3d799e9790d21138febd6d74e1aa390fe9dbade1",
+   "portada": "img/portadas/perez-galdos-la-corte-de-carlos-iv.jpg"
+  },
+  {
    "id": "hugo-los-miserables",
    "idioma": "es",
    "titulo": "Los miserables",
@@ -650,6 +870,56 @@
    "bytes": 1526393,
    "sha": "d3bd7a73fab3b2d0d80287738961f81cbef9df97a2aeb7bcbb0cbdb06669bcb0",
    "portada": "img/portadas/hugo-los-miserables.jpg"
+  },
+  {
+   "id": "perez-galdos-juan-martin-el-empecinado",
+   "idioma": "es",
+   "titulo": "Juan Martín el Empecinado",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/perez-galdos-juan-martin-el-empecinado.epub",
+   "bytes": 687872,
+   "sha": "5a483d3146b3912f5ebd3941f4127fcfb7d7ee5f1c8ad10e6325e933220f527f",
+   "portada": "img/portadas/perez-galdos-juan-martin-el-empecinado.jpg"
+  },
+  {
+   "id": "perez-galdos-napoleon-en-chamartin",
+   "idioma": "es",
+   "titulo": "Napoleón en Chamartín",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/perez-galdos-napoleon-en-chamartin.epub",
+   "bytes": 654202,
+   "sha": "4bcd2e545c8a0cb1d7083449c14f97400c05030706e5dde62fcfd79c8ad782ef",
+   "portada": "img/portadas/perez-galdos-napoleon-en-chamartin.jpg"
+  },
+  {
+   "id": "galdos-batalla-arapiles",
+   "idioma": "es",
+   "titulo": "La batalla de los Arapiles",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-batalla-arapiles.epub",
+   "bytes": 720735,
+   "sha": "5fb1a0280ef94e3dbf5cf4987f96b82698a7f1020e28ca2433ad0c63f79d6da0",
+   "portada": "img/portadas/galdos-batalla-arapiles.jpg"
+  },
+  {
+   "id": "galdos-equipaje-rey-jose",
+   "idioma": "es",
+   "titulo": "El equipaje del rey José",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-equipaje-rey-jose.epub",
+   "bytes": 578322,
+   "sha": "4e564a3e58bfde9fcd680c9bce1acb044dd88aa6b8587f603117eff71455989c",
+   "portada": "img/portadas/galdos-equipaje-rey-jose.jpg"
+  },
+  {
+   "id": "galdos-memorias-cortesano-1815",
+   "idioma": "es",
+   "titulo": "Memorias de un cortesano de 1815",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-memorias-cortesano-1815.epub",
+   "bytes": 650308,
+   "sha": "2b38a5f95da28a701b884e5affdc5f739273a17d8ba458dd33dca8d716aae8e5",
+   "portada": "img/portadas/galdos-memorias-cortesano-1815.jpg"
   },
   {
    "id": "flaubert-leyenda-san-julian",
@@ -672,6 +942,66 @@
    "portada": "img/portadas/flaubert-un-corazon-sencillo.jpg"
   },
   {
+   "id": "galdos-marianela",
+   "idioma": "es",
+   "titulo": "Marianela",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-marianela.epub",
+   "bytes": 603977,
+   "sha": "7aeebede0fbc620c5ef8b212d6b5f37dc7eb8e506f330432d1e30503a6d7869d",
+   "portada": "img/portadas/galdos-marianela.jpg"
+  },
+  {
+   "id": "galdos-faccioso-mas-frailes-menos",
+   "idioma": "es",
+   "titulo": "Un faccioso más y algunos frailes menos",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-faccioso-mas-frailes-menos.epub",
+   "bytes": 4740813,
+   "sha": "9fda12edbae329e993949974c52b2670904a8a59235e3a0da08f5125b6ac30e8",
+   "portada": "img/portadas/galdos-faccioso-mas-frailes-menos.jpg"
+  },
+  {
+   "id": "galdos-de-onate-a-la-granja",
+   "idioma": "es",
+   "titulo": "De Oñate a La Granja",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-de-onate-a-la-granja.epub",
+   "bytes": 635342,
+   "sha": "e898583b0c846af37041de8a575fce08eb626cec613d25381eb50303a9457ea2",
+   "portada": "img/portadas/galdos-de-onate-a-la-granja.jpg"
+  },
+  {
+   "id": "galdos-la-campana-del-maestrazgo",
+   "idioma": "es",
+   "titulo": "La campaña del Maestrazgo",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-la-campana-del-maestrazgo.epub",
+   "bytes": 572551,
+   "sha": "1bebb7231d0d4e2ccc260a6b655b73373f28ba93648cebb78c3f4e0c70605c9a",
+   "portada": "img/portadas/galdos-la-campana-del-maestrazgo.jpg"
+  },
+  {
+   "id": "galdos-la-estafeta-romantica",
+   "idioma": "es",
+   "titulo": "La estafeta romántica",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-la-estafeta-romantica.epub",
+   "bytes": 625950,
+   "sha": "5083a4ad8fd58d250e6e52b9b9e51e859857180714da42ed7e0566808bba0ea0",
+   "portada": "img/portadas/galdos-la-estafeta-romantica.jpg"
+  },
+  {
+   "id": "galdos-luchana",
+   "idioma": "es",
+   "titulo": "Luchana",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-luchana.epub",
+   "bytes": 871377,
+   "sha": "1f72eb86eb03931457156ee441856bf261df5735bd36ffb0b04fe4cbdab31ddb",
+   "portada": "img/portadas/galdos-luchana.jpg"
+  },
+  {
    "id": "dario-cantos-de-vida-y-esperanza",
    "idioma": "es",
    "titulo": "Cantos de vida y esperanza, Los cisnes y otros poemas",
@@ -680,6 +1010,16 @@
    "bytes": 464035,
    "sha": "9c6f1783cc1d4148cfb6110024a8b5500708f4cc37e23d71b6b2aaf0de158772",
    "portada": "img/portadas/dario-cantos-de-vida-y-esperanza.jpg"
+  },
+  {
+   "id": "pardo-bazan-la-sirena-negra",
+   "idioma": "es",
+   "titulo": "La sirena negra",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-la-sirena-negra.epub",
+   "bytes": 466882,
+   "sha": "b97f363dc36097d6a1a5cd7b998f9aaf84247bd0b2f93c3dc4f846382c9d48e8",
+   "portada": "img/portadas/pardo-bazan-la-sirena-negra.jpg"
   },
   {
    "id": "guiraldes-don-segundo-sombra",
@@ -940,6 +1280,16 @@
    "bytes": 402600,
    "sha": "272ed05c3436f33b4a140aa009eafc58340b56a00b68beb29e9e2a86315b8369",
    "portada": "img/portadas/lope-de-vega-la-moza-de-cantaro.jpg"
+  },
+  {
+   "id": "valera-juanita-la-larga",
+   "idioma": "es",
+   "titulo": "Juanita la Larga",
+   "autor": "Juan Valera",
+   "epub": "libros/valera-juanita-la-larga.epub",
+   "bytes": 683628,
+   "sha": "04ac17061196dc2960d2bbf36016872704eabb5aa86fa7b0f50a6d0a4d8020be",
+   "portada": "img/portadas/valera-juanita-la-larga.jpg"
   },
   {
    "id": "doyle-las-aventuras-de-sherlock-holmes",
