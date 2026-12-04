@@ -274,7 +274,11 @@ def revisar(carpeta: Path):
         if llamadas - defs:
             E.append(f"{p.name}: notas sin texto {sorted(llamadas - defs)}")
         if f.get("idioma") == "es":
-            n = len(re.findall(r"[—–]", t))
+            # 4-dic-2026 (Poe, «El escarabajo de oro»): el criptograma y su tabla de frecuencias traen
+            # «—» como un símbolo más del cifrado. Una línea con menos de la mitad de letras no es
+            # prosa: no cuenta sus rayas.
+            n = sum(len(re.findall(r"[—–]", ln)) for ln in t.split("\n")
+                    if sum(ch.isalpha() for ch in ln) * 2 >= len(ln.strip()))
             if n:
                 E.append(f"{p.name}: {n} rayas largas o semirrayas (en español van «» o comas)")
             n = t.count('"')

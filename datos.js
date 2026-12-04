@@ -186,41 +186,17 @@ window.FENIX = {
       "porque": {
         "es": "Para leer un poema de una sentada y volver a él otro día. El índice permite saltar directamente a cada rima, tanto si ya conoces el número como si quieres recorrer el libro en orden."
       },
-      "imagen": {
-        "src": "img/portadas/becquer-rimas.jpg",
-        "credito": {
-          "es": "Valeriano Domínguez Bécquer, «Retrato de Gustavo Adolfo Bécquer (1862)»"
-        },
-        "url": "https://commons.wikimedia.org/wiki/File:Gustavo_Adolfo_B%C3%A9cquer_(Valeriano_Dom%C3%ADnguez_B%C3%A9cquer).jpg"
-      },
+      "imagen": {"src": "img/portadas/becquer-rimas.jpg", "credito": {"es": "Atribuido a Gustavo Adolfo Bécquer, Patio de la casa de Bécquer en la calle de San Ildefonso, Toledo, 1869. Libro de los gorriones, p. 533. Imagen procedente de los fondos de la Biblioteca Nacional de España, Madrid (MSS/013216). Dominio público.", "en": "Attributed to Gustavo Adolfo Bécquer, Courtyard of Bécquer’s house on San Ildefonso Street, Toledo, 1869. Libro de los gorriones, p. 533. Image from the collections of the National Library of Spain, Madrid (MSS/013216). Public domain."}, "url": "https://www.bne.es/es/obras/libro-gorriones"},
       "citas": [
         "Por una mirada, un mundo;",
         "Poesía... eres tú.",
         "Volverán las oscuras golondrinas"
       ],
-      "externos": [
-        {
-          "formato": "web",
-          "texto": "Wikisource",
-          "url": "https://es.wikisource.org/wiki/Rimas_(B%C3%A9cquer,_1885)"
-        },
-        {
-          "formato": "epub",
-          "texto": "Asociación Mestre Mateo",
-          "url": "https://www.mestremateo.org/media/biblioteca/obras/rimas.epub"
-        },
-        {
-          "formato": "pdf",
-          "texto": "Asociación Mestre Mateo",
-          "url": "https://www.mestremateo.org/media/biblioteca/obras/rimas.pdf"
-        }
-      ],
-      "fuente": {
-        "texto": "Obras, Fernando Fe, 1885, tomo III · Wikisource",
-        "url": "https://es.wikisource.org/wiki/Rimas_(B%C3%A9cquer,_1885)"
-      },
+      "fuente": {"texto": "Obras, cuarta edición aumentada, tomo III, Madrid, Fernando Fé, 1885, pp. 135–212, ejemplar digitalizado por Internet Archive", "url": "https://archive.org/details/obrasdegustavoab03bc"},
       "lecturaCompleta": true,
       "delibris": { "valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/rimas-5" },
+      "archivos": {"epub": "libros/becquer-rimas.epub", "pdf": "libros/becquer-rimas.pdf"},
+      "editorial": {"es": "Edición de Proyecto Fénix, sobre Obras, cuarta edición aumentada, tomo III, Madrid, Fernando Fé, 1885, pp. 135–212, ejemplar digitalizado por Internet Archive.", "en": "Proyecto Fénix edition, based on Obras, cuarta edición aumentada, tomo III, Madrid, Fernando Fé, 1885, pp. 135–212, ejemplar digitalizado por Internet Archive."},
       "parecidos": [
         "dario-cantos-de-vida-y-esperanza",
         "dario-azul"
@@ -3196,17 +3172,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Tragicomedia sobre el amor de don Alonso, caballero de Olmedo, por doña Inés, a quien conoce en la feria de Medina del Campo. Con la ayuda del criado Tello y de la alcahueta Fabia, don Alonso avanza en su pretensión, mientras el rival don Rodrigo lo observa con envidia y el rey don Juan II preside las fiestas. Lope parte de una antigua copla popular para construir una historia de amor, presagios y honor."},
       porque: {"es":"Una de las historias de amor más delicadas del teatro español, que cambia de tono hacia el final. Sirve a quien quiere sentir cómo una obra alegre se vuelve grave de a poco, con presagios que, vistos al releer, estaban desde el comienzo.","en":"One of the most delicate love stories of Spanish theater, which changes tone toward the end. It serves anyone who wants to feel how a cheerful play slowly turns grave, with omens that, seen on a second reading, were there from the beginning."},
-      imagen: {"src": "img/portadas/lope-el-caballero-de-olmedo.jpg", "credito": {"es": "Francisco Prats y Velasco, «El rey Juan II de Castilla», 1848", "en": "Francisco Prats y Velasco, “King John II of Castile”, 1848"}, "url": "https://commons.wikimedia.org/wiki/File:El_rey_Juan_II_de_Castilla_(Museo_del_Prado).jpg"},
+      imagen: {"src": "img/portadas/lope-el-caballero-de-olmedo.jpg", "credito": {"es": "Albrecht Dürer, El caballero, la Muerte y el Diablo, 1513. The Metropolitan Museum of Art, Fondo Harris Brisbane Dick, 1943 (43.106.2). Dominio público (CC0).", "en": "Albrecht Dürer, Knight, Death, and the Devil, 1513. The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1943 (43.106.2). Public domain (CC0)."}, "url": "https://www.metmuseum.org/art/collection/search/336223"},
       citas: [
         "Que de noche le mataron / al caballero, / la gala de Medina, / la flor de Olmedo.",
         "Amor, no te llame amor / el que no te corresponde, / pues que no hay materia adonde / no imprima forma el favor.",
         "Las penas anticipadas / dicen que matan dos veces, / y a mí sola Inés me mata, / no como pena, que es gloria.",
         "¡Ay, riguroso estado, / ausencia mi enemiga, / que dividiendo el alma / puedes dejar la vida! / ¡Cuán bien por tus efetos / te llaman muerte viva, / pues das vida al deseo / y matas a la vista!"
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/El_caballero_de_Olmedo"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=El_caballero_de_Olmedo"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=El_caballero_de_Olmedo"}],
-      fuente: {"texto": "Transcripción de es.wikisource.org; la página no identifica la edición (dominio público)", "url": "https://es.wikisource.org/wiki/El_caballero_de_Olmedo"},
+      archivos: {"epub": "libros/lope-el-caballero-de-olmedo.epub", "pdf": "libros/lope-el-caballero-de-olmedo.pdf"},
+      fuente: {"texto": "Ventiquatro parte perfeta de las Comedias del Fénix de España, Zaragoza, Pedro Vergés, 1641, ff. 43r–62v, Biblioteca Nacional de España, R/13875", "url": "https://www.cervantesvirtual.com/obra/el-cauallero-de-olmedo--0/"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-caballero-de-olmedo"},
+      editorial: {"es": "Edición de Proyecto Fénix, sobre Ventiquatro parte perfeta de las Comedias del Fénix de España, Zaragoza, Pedro Vergés, 1641, ff. 43r–62v, Biblioteca Nacional de España, R/13875.", "en": "Proyecto Fénix edition, based on Ventiquatro parte perfeta de las Comedias del Fénix de España, Zaragoza, Pedro Vergés, 1641, ff. 43r–62v, Biblioteca Nacional de España, R/13875."},
       parecidos: ["lope-de-vega-amor-pleito-y-desafio", "lope-de-vega-arte-nuevo-de-hacer-comedias", "lope-de-vega-ay-verdades-que-en-amor"]
     },
     {
@@ -3517,16 +3493,16 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "En la Sevilla del siglo XVIII, un caballero de origen misterioso ama a la hija de un marqués que se opone a la unión. Un accidente en el peor momento desencadena una cadena de desgracias que persigue a los protagonistas por España e Italia. El drama en cinco jornadas, en prosa y verso, rompió con las reglas del teatro neoclásico y abrió el romanticismo español. Su tema central es el destino que parece cerrarse sobre un hombre pese a sus esfuerzos."},
       porque: {"es":"Para quien quiere conocer el Romanticismo español en su forma más intensa. Es un drama de pasiones y destino que se lee con rapidez, y plantea una pregunta que cada generación se repite: cuánto de lo que nos pasa depende de nosotros y cuánto del azar.","en":"For anyone who wants to meet Spanish Romanticism at its most intense. It is a drama of passion and fate that reads quickly, and it raises a question every generation asks again: how much of what happens to us depends on us, and how much on chance."},
-      imagen: {"src": "img/portadas/duque-de-rivas-don-alvaro.jpg", "credito": {"es": "Caspar David Friedrich, «Abadía en el robledal», 1809-1810", "en": "Caspar David Friedrich, “The Abbey in the Oakwood”, 1809-1810"}, "url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Abtei_im_Eichwald_-_Google_Art_Project.jpg"},
+      imagen: {"src": "img/portadas/duque-de-rivas-don-alvaro.jpg", "credito": {"es": "Gabriel Maureta y Aracil, Ángel de Saavedra, duque de Rivas, hacia 1881, a partir de una litografía de Federico de Madrazo. Museo Nacional del Prado (P003450), depositado en el Instituto de España. Dominio público.", "en": "Gabriel Maureta y Aracil, Ángel de Saavedra, Duke of Rivas, c. 1881, after a lithograph by Federico de Madrazo. Museo Nacional del Prado (P003450), on deposit at the Instituto de España. Public domain."}, "url": "https://www.museodelprado.es/coleccion/obra-de-arte/don-angel-de-saavedra-duque-de-rivas/957bd626-aa71-4d06-811c-ff2348f0e018"},
       citas: [
         "Parece, sí, que a medida / que es más dura y más amarga, / más extiende, más alarga / el destino nuestra vida.",
         "¡Qué carga tan insufrible / es el ambiente vital, / para el mezquino mortal / que nace en signo terrible! / ¡Qué eternidad tan horrible / la breve vida!",
         "Caridad, hermano, caridad, que son hijos de Dios."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/59492.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/59492"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 59492 (Madrid, Imprenta de José M. Ducazcal, 1879; dominio público)", "url": "https://www.gutenberg.org/ebooks/59492"},
+      archivos: {"epub": "libros/duque-de-rivas-don-alvaro.epub", "pdf": "libros/duque-de-rivas-don-alvaro.pdf"},
+      fuente: {"texto": "Don Álvaro ó La fuerza del sino. Madrid, Imprenta de José M. Ducazcal, 1879. Ejemplar de la Spanish Drama Collection, Universidad de Carolina del Norte en Chapel Hill", "url": "https://archive.org/details/donalvaroolafuer504riva"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/don-alvaro-o-la-fuerza-del-sino"},
+      editorial: {"es": "Edición de Proyecto Fénix, sobre Don Álvaro ó La fuerza del sino. Madrid, Imprenta de José M. Ducazcal, 1879. Ejemplar de la Spanish Drama Collection, Universidad de Carolina del Norte en Chapel Hill.", "en": "Proyecto Fénix edition, based on Don Álvaro ó La fuerza del sino. Madrid, Imprenta de José M. Ducazcal, 1879. Ejemplar de la Spanish Drama Collection, Universidad de Carolina del Norte en Chapel Hill."},
       parecidos: ["zorrilla-don-juan-tenorio", "moratin-el-si-de-las-ninas", "lope-el-caballero-de-olmedo"]
     },
     {
@@ -3578,24 +3554,24 @@ window.FENIX = {
     {
       id: "dickens-el-cantico-de-navidad",
       titulo: "El cántico de Navidad",
-      autor: "Charles Dickens (trad. Luis Barthe)",
+      autor: "Charles Dickens",
       anio: "1843",
       idioma: "es",
       categoria: "novela",
       recomendado: false,
       resumen: {"es": "En la víspera de Navidad, el viejo Scrooge, avaro y hostil, recibe la visita del espectro de su antiguo socio Marley. Esa noche tres espíritus, el de las Navidades pasadas, presentes y futuras, lo llevan a revisar su vida y las consecuencias de su dureza. La historia, dividida en cinco estrofas, es una de las más queridas de la literatura navideña y habla de la generosidad y la segunda oportunidad."},
       porque: {"es":"Para releer cada diciembre, o para leerlo por primera vez sin las versiones de cine en la cabeza. Es corto, se lee en un par de tardes y recuerda con cariño que nadie está demasiado endurecido para cambiar, ni es demasiado tarde para empezar a dar.","en":"To reread every December, or to read for the first time without the film versions in your head. It is short, it takes a couple of evenings, and it reminds us warmly that no one is too hardened to change, and that it is never too late to start giving."},
-      imagen: {"src": "img/portadas/dickens-el-cantico-de-navidad.jpg", "credito": {"es": "John Leech, «El fantasma de Marley», 1843", "en": "John Leech, «Marley's Ghost», 1843"}, "url": "https://commons.wikimedia.org/wiki/File:Marley%27s_Ghost-John_Leech,_1843_(DYK_crop).jpg"},
+      imagen: {"src": "img/portadas/dickens-el-cantico-de-navidad.jpg", "credito": {"es": "John Leech, El baile del señor Fezziwig, frontispicio coloreado a mano de A Christmas Carol (Chapman & Hall, Londres, 1843). British Library, C.58.b.7. Dominio público (CC0).", "en": "John Leech, Mr Fezziwig’s Ball, hand-coloured frontispiece to A Christmas Carol (Chapman & Hall, London, 1843). British Library, C.58.b.7. Public domain (CC0)."}, "url": "https://www.flickr.com/photos/britishlibrary/12459361594"},
       citas: [
-        "Para empezar: Marley había muerto. Sobre ello no había ni la menor sombra de duda.",
-        "La humanidad era mi negocio: el bien general era mi negocio: la caridad, la misericordia, la benevolencia eran mis negocios. Las operaciones del comercio no constituían más que una gota de agua en el vasto mar de mis negocios.",
-        "Celebraré la Navidad en el fondo de mi corazón, y me esforzaré en conservar su culto todo el año.",
-        "¡Que Dios bendiga a cada uno de nosotros!"
+        "He procurado suscitar en este librito de fantasmas el Fantasma de una Idea, que no ponga a mis lectores de mal humor consigo mismos, ni unos con otros, ni con estas fiestas, ni conmigo.",
+        "Marley había muerto: para empezar por ahí.",
+        "La mención del entierro de Marley me devuelve al punto de partida.",
+        "Scrooge nunca borró el nombre del viejo Marley."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/El_c%C3%A1ntico_de_Navidad"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=El%20c%C3%A1ntico%20de%20Navidad"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=El%20c%C3%A1ntico%20de%20Navidad"}],
-      fuente: {"texto": "Edición de Madrid, Biblioteca Universal, 1883, transcrita en es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/El_c%C3%A1ntico_de_Navidad"},
+      archivos: {"epub": "libros/dickens-el-cantico-de-navidad.epub", "pdf": "libros/dickens-el-cantico-de-navidad.pdf"},
+      fuente: {"texto": "A Christmas Carol, Londres, Chapman & Hall, 1843, pp. 1–166 y prefacio, ejemplar de St Michael’s College, University of Toronto", "url": "https://archive.org/details/1843christmascar00dickuoft"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/cuento-de-navidad-0"},
+      editorial: {"es": "Traducción de Proyecto Fénix, directa del original (A Christmas Carol, Londres, Chapman & Hall, 1843, pp. 1–166 y prefacio, ejemplar de St Michael’s College, University of Toronto).", "en": "A Proyecto Fénix translation made directly from the original (A Christmas Carol, Londres, Chapman & Hall, 1843, pp. 1–166 y prefacio, ejemplar de St Michael’s College, University of Toronto)."},
       parecidos: ["dickens-los-ladrones-de-londres", "poe-el-escarabajo-de-oro", "poe-el-gato-negro"]
     },
     {

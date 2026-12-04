@@ -145,7 +145,8 @@ def ficha_js(f: dict, epub: Path) -> str:
 
 def tramo_ficha(t: str, id_: str):
     """Inicio y fin (el "\\n    }" que la cierra) de la ficha `id_` en datos.js, o None."""
-    i = t.find(f'\n      id: "{id_}",')
+    # Hay fichas con las claves entre comillas ("id": ...): 5 de 339 (Rimas de Bécquer, 4-dic-2026).
+    i = max(t.find(f'\n      id: "{id_}",'), t.find(f'\n      "id": "{id_}",'))
     if i < 0:
         return None
     return i, t.index("\n    }", i)
@@ -221,12 +222,52 @@ def asegurar_cuadro(c: Path, f: dict) -> dict:
 
 def poner_campo(bloque: str, campo: str, valor: str) -> str:
     """Reemplaza (o agrega antes de `parecidos`, o al final) un campo de primer nivel de una ficha."""
-    patron = rf"(?ms)^      {campo}: .+?(?=,\n      [A-Za-z_]\w*:|\Z)"
+    patron = rf'(?ms)^      "?{campo}"?: .+?(?=,\n      "?[A-Za-z_]\w*"?:|\Z)'
+    q = '"' if re.search(r'(?m)^      "id": ', bloque) else ""
     if re.search(patron, bloque):
-        return re.sub(patron, lambda _: f"      {campo}: {valor}", bloque, count=1)
-    m = re.search(r"(?m),\n      parecidos: ", bloque)
+        return re.sub(patron, lambda _: f"      {q}{campo}{q}: {valor}", bloque, count=1)
+    m = re.search(r'(?m),\n      "?parecidos"?: ', bloque)
     p = m.start() if m else len(bloque)
-    return bloque[:p] + f",\n      {campo}: {valor}" + bloque[p:]
+    return bloque[:p] + f",\n      {q}{campo}{q}: {valor}" + bloque[p:]
+
+
+def rearmar_si_prosa_como_verso(c: Path, i: str):
+    """El EPUB del paquete puede venir de un md_a_epub viejo: nombre del personaje y su parlamento en
+    prosa quedan como un solo bloque «verso» y la guardia lo rechaza. Si es el caso, se rearma desde
+    texto/ con el md_a_epub de hoy, con los metadatos del propio EPUB (titulo, autor, subtitulo,
+    editor, idioma, derechos, fuente). Arreglo general, 4-dic-2026 (Olmedo y Don Álvaro, que
+    quedaron fuera del lote por «párrafos de prosa armados como verso»)."""
+    epub = c / f"{i}.epub"
+    r = subprocess.run([PY, str(RAIZ / "herramientas" / "revisar_libros.py"), str(epub)], cwd=RAIZ,
+                       capture_output=True, text=True, encoding="utf-8", errors="replace")
+    if "prosa armados como verso" not in r.stdout + r.stderr:
+        return
+    with zipfile.ZipFile(epub) as z:
+        opf = z.read("OEBPS/content.opf").decode("utf-8")
+        porta = z.read("OEBPS/portadilla.xhtml").decode("utf-8")
+    import html as _h
+    def dc(k):
+        m = re.search(rf"<dc:{k}>(.*?)</dc:{k}>", opf, re.S)
+        return _h.unescape(m.group(1).strip()) if m else ""
+    def t(n):
+        m = re.search(rf'<p class="t{n}">(.*?)</p>', porta, re.S)
+        return _h.unescape(m.group(1).strip()) if m else ""
+    editor = re.sub(r"^Edición al cuidado de\s*", "", t(4)) or "Proyecto Fénix"
+    nuevo = c / "nuevo" / f"{i}.epub"
+    args = [PY, "herramientas/md_a_epub.py", c / "texto", nuevo, "--titulo", dc("title"),
+            "--autor", dc("creator"), "--subtitulo", t(3), "--original", dc("source"),
+            "--idioma", dc("language") or "es", "--editor", editor, "--derechos", dc("rights")]
+    if "Proyecto Fénix (traducción)" not in opf:
+        args.append("--sin-traduccion")
+    if args[-1] == "--sin-traduccion" and "Proyecto Fénix" in t(3):
+        args[args.index("--subtitulo") + 1] = "Edición íntegra"
+    correr(*args)
+    nuevo.replace(epub)
+    nuevo.parent.rmdir()
+    sj = json.loads((c / "sumas.json").read_text(encoding="utf-8"))
+    if epub.name in sj:
+        sj[epub.name] = hashlib.sha256(epub.read_bytes()).hexdigest()
+        (c / "sumas.json").write_text(json.dumps(sj, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
 def instalar_edicion(c: Path, f: dict, listos: list) -> str:
@@ -239,6 +280,7 @@ def instalar_edicion(c: Path, f: dict, listos: list) -> str:
     mal = [n for n, h in sumas.items() if hashlib.sha256((c / n).read_bytes()).hexdigest() != h]
     if mal:
         return "DEVOLVER: sumas que no calzan: " + ", ".join(mal[:5])
+    rearmar_si_prosa_como_verso(c, i)
     ruta = RAIZ / "datos.js"
     t = ruta.read_text(encoding="utf-8")
     ini, fin = tramo_ficha(t, i)
@@ -275,7 +317,7 @@ def instalar_edicion(c: Path, f: dict, listos: list) -> str:
     for k, v in campos.items():
         bloque = poner_campo(bloque, k, v)
     # Ficha con edición propia: solo los archivos de Fénix (él, Flos sanctorum, 2-dic-2026).
-    bloque = re.sub(r"(?ms),\n      externos: .+?(?=,\n      [A-Za-z_]\w*:|\Z)", "", bloque, count=1)
+    bloque = re.sub(r'(?ms),\n      "?externos"?: .+?(?=,\n      "?[A-Za-z_]\w*"?:|\Z)', "", bloque, count=1)
     ruta.write_text(t[:ini + 1] + bloque + t[fin:], encoding="utf-8")
     try:
         # Llegan con portada de otro diseño (sin el marco de su categoría), sin ex libris ni
@@ -298,7 +340,7 @@ def instalar_edicion(c: Path, f: dict, listos: list) -> str:
     # Lo que la ficha vieja decía de la edición que se dejó (traductor, sitio): se lee a ojo.
     viejo = []
     for k in ("resumen", "porque", "autor"):
-        m = re.search(rf"(?ms)^      {k}: .+?(?=,\n      [A-Za-z_]\w*:|\Z)", bloque)
+        m = re.search(rf'(?ms)^      "?{k}"?: .+?(?=,\n      "?[A-Za-z_]\w*"?:|\Z)', bloque)
         if k not in f and m and re.search(r"trad\.|traducci|wikisource|gutenberg|cervantes virtual", m.group(0), re.I):
             viejo.append(k)
     listos.append({"id": i, "categoria": "edición nueva", **{k: f[k] for k in ("resumen", "porque") if k in f}})
@@ -311,7 +353,11 @@ def recibir(c: Path, listos: list) -> str:
     if previa.get("id") and not previa.get("titulo") and (c / f"{previa['id']}.epub").exists():
         t = (RAIZ / "datos.js").read_text(encoding="utf-8")
         tr = tramo_ficha(t, previa["id"])
-        if tr and re.search(r"(?m)^      archivos: \{\s*\},?$", t[tr[0]:tr[1]]):
+        # Sin archivos propios: «archivos: {}» o ficha sin la clave (Rimas de Bécquer, 4-dic-2026).
+        # Con `editorial` ya es una edición de Fénix: no se reemplaza, se reporta.
+        if tr and not re.search(r'(?m)^      "?archivos"?: \{\s*"?\w', t[tr[0]:tr[1]]):
+            if re.search(r'(?m)^      "?editorial"?: ', t[tr[0]:tr[1]]):
+                return "NO instalada: la ficha ya tiene `editorial` (edición de Fénix); no se reemplaza"
             return instalar_edicion(c, previa, listos)
     if previa.get("id") and ya_publicado(previa):
         return f"ya estaba publicado ({previa.get('versionDe') or previa['id']}, {previa.get('idioma')})"

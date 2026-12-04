@@ -32,6 +32,16 @@
    "portada": "img/portadas/tolstoi-guerra-y-paz.jpg"
   },
   {
+   "id": "becquer-rimas",
+   "idioma": "es",
+   "titulo": "Rimas",
+   "autor": "Gustavo Adolfo Bécquer",
+   "epub": "libros/becquer-rimas.epub",
+   "bytes": 511547,
+   "sha": "a4f9a5253d261a5c8d8726d690da48dc6cdeb93479341a97365b307b86adb48d",
+   "portada": "img/portadas/becquer-rimas.jpg"
+  },
+  {
    "id": "belloc-cuentos-moraleja",
    "idioma": "es",
    "titulo": "Cuentos con moraleja para niños",
@@ -442,6 +452,16 @@
    "portada": "img/portadas/calderon-el-alcalde-de-zalamea.jpg"
   },
   {
+   "id": "lope-el-caballero-de-olmedo",
+   "idioma": "es",
+   "titulo": "El caballero de Olmedo",
+   "autor": "Lope de Vega",
+   "epub": "libros/lope-el-caballero-de-olmedo.epub",
+   "bytes": 559072,
+   "sha": "f8343023682ce82c472aecd9959c7b8b4990a15d91ce1cf076e88a3ac0c04f78",
+   "portada": "img/portadas/lope-el-caballero-de-olmedo.jpg"
+  },
+  {
    "id": "velez-de-guevara-el-diablo-cojuelo",
    "idioma": "es",
    "titulo": "El diablo cojuelo",
@@ -520,6 +540,26 @@
    "bytes": 547614,
    "sha": "ba312eb10663789b2fdb9f69eff84df743a43cdad495b8522ff37a21351d7f1c",
    "portada": "img/portadas/pushkin-la-hija-del-capitan.jpg"
+  },
+  {
+   "id": "duque-de-rivas-don-alvaro",
+   "idioma": "es",
+   "titulo": "Don Álvaro o La fuerza del sino",
+   "autor": "Duque de Rivas (Ángel de Saavedra)",
+   "epub": "libros/duque-de-rivas-don-alvaro.epub",
+   "bytes": 417101,
+   "sha": "293265132a3d28a76918df0317ba9838fae62d26f2860bdf82d8c15913af778f",
+   "portada": "img/portadas/duque-de-rivas-don-alvaro.jpg"
+  },
+  {
+   "id": "dickens-el-cantico-de-navidad",
+   "idioma": "es",
+   "titulo": "El cántico de Navidad",
+   "autor": "Charles Dickens",
+   "epub": "libros/dickens-el-cantico-de-navidad.epub",
+   "bytes": 1863949,
+   "sha": "3856b25d19ef060cfce6694a149892fab3cf14cfd3c2d1a324a2f0baebc6d4b1",
+   "portada": "img/portadas/dickens-el-cantico-de-navidad.jpg"
   },
   {
    "id": "zorrilla-don-juan-tenorio",
