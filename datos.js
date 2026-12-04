@@ -3431,17 +3431,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "En una casa sombría de Saumur vive Eugenia, hija de un tonelero enriquecido cuya avaricia gobierna a toda la familia. La llegada de un primo arruinado, venido de París, despierta en ella su primer amor y la lleva a desafiar la autoridad de su padre. La novela retrata con detalle el poder del dinero en la provincia francesa y el costo humano de la codicia. Forma parte de «La comedia humana»."},
       porque: {"es":"Para quien quiere entender cómo el apego al dinero va empobreciendo a una casa entera, aunque no falte nada en la despensa. Es una novela de ritmo sereno y sirve en particular al lector joven, que ve en Eugenia a alguien que aprende, poco a poco, a decidir por sí misma.","en":"For anyone who wants to understand how attachment to money slowly impoverishes a whole household, even when the pantry is full. It is a novel of calm pace, and it suits younger readers especially, who will watch Eugénie learn, little by little, to decide for herself."},
-      imagen: {"src": "img/portadas/balzac-eugenia-grandet.jpg", "credito": {"es": "Daniel Hernández, «Eugenia Grandet», siglo XIX", "en": "Daniel Hernández, «Eugénie Grandet», 19th century"}, "url": "https://commons.wikimedia.org/wiki/File:BalzacEugenieGrandet01.jpg"},
+      imagen: {"src": "img/portadas/balzac-eugenia-grandet.jpg", "credito": {"es": "Daniel Hernández, ilustración para «Eugénie Grandet». Filadelfia, George Barrie & Son, 1897.", "en": "Daniel Hernández, illustration for “Eugénie Grandet”. Philadelphia, George Barrie & Son, 1897."}, "url": "https://commons.wikimedia.org/wiki/File:BalzacEugenieGrandet01.jpg"},
       citas: [
-        "Los avaros no creen en otra vida, y el presente es el todo para ellos.",
-        "El amor es nuestra segunda transformación.",
-        "El amor de aquella joven fue el amor solitario, el amor verdadero que persiste, que anima todos los pensamientos y que se convierte, por decirlo así, en la substancia de la vida.",
-        "El dinero tenía que comunicar su frialdad a aquella vida celestial y hacer sentir desconfianza por los sentimientos a una mujer que era todo sentimiento."
+        "Hay en ciertas provincias casas cuya vista inspira una melancolía igual a la que despiertan los claustros más sombríos, los páramos más deslucidos o las ruinas más tristes.",
+        "parecía economizarlo todo, hasta el movimiento.",
+        "Aquella atroz lástima de avaro, que despertaba mil placeres en el corazón del viejo tonelero, era para Nanon toda su felicidad."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/Eugenia_Grandet"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=Eugenia%20Grandet"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=Eugenia%20Grandet"}],
-      fuente: {"texto": "Edición de Barcelona, 1902, transcrita en es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/Eugenia_Grandet"},
+      archivos: {"epub": "libros/balzac-eugenia-grandet.epub", "pdf": "libros/balzac-eugenia-grandet.pdf"},
+      fuente: {"texto": "Honoré de Balzac, Eugénie Grandet, La Comédie humaine, tomo V, París, Furne, J.-J. Dubochet et Cie, J. Hetzel y Paulin, 1843, pp. 206–365. Transcripción eBalzac del impreso (no Furne corrigé), con referencias al ejemplar BnF bpt6k6116567g, f225–390.", "url": "https://ebalzac.com/edition/30-eugenie-grandet/furne"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/eugenia-grandet"},
+      editorial: {"es": "Traducción propia íntegra de Proyecto Fénix, directamente del francés de la edición Furne de 1843. Conserva la dedicatoria, las cartas, los versos y la fecha final. Edición al cuidado de Tomás Alcalde.", "en": "Complete Proyecto Fénix translation, made directly from the French 1843 Furne edition. Preserves the dedication, letters, verse and closing date. Edited by Tomás Alcalde."},
+      lecturaCompleta: true,
       parecidos: ["pushkin-la-dama-de-pique", "irving-cuentos-de-la-alhambra", "poe-metzengerstein"]
     },
     {
@@ -3774,16 +3774,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Novela ambientada en la colonia puritana de Boston, en el siglo XVII. Hester Prynne es condenada por la comunidad a llevar bordada en el pecho una letra «A» escarlata, mientras guarda silencio sobre el padre de su hija. Alrededor de ella se mueven un joven ministro de la iglesia y un anciano médico recién llegado, y la obra explora la culpa, el secreto y el juicio de los demás. Se considera una de las grandes novelas norteamericanas del siglo XIX."},
       porque: {"es":"Para quien ha sentido el peso de ser juzgado por los demás, o de guardar un secreto. Hawthorne muestra qué hace la mirada de la comunidad, y qué hace el silencio, en quienes cargan una culpa. Es una lectura lenta que se queda en la memoria y da para conversar después.","en":"For anyone who has felt the weight of being judged by others, or of keeping a secret. Hawthorne shows what a community's gaze does, and what silence does, to those who carry guilt. A slow read that stays in the memory and gives you plenty to talk about afterwards."},
-      imagen: {"src": "img/portadas/hawthorne-la-letra-escarlata.jpg", "credito": {"es": "Hugues Merle, «The Scarlet Letter» (encargado en 1859)", "en": "Hugues Merle, «The Scarlet Letter» (commissioned in 1859)"}, "url": "https://commons.wikimedia.org/wiki/File:Hugues_Merle_-_The_Scarlet_Letter_-_Walters_37172.jpg"},
+      imagen: {"src": "img/portadas/hawthorne-la-letra-escarlata.jpg", "credito": {"es": "Hugues Merle, La letra escarlata (The Scarlet Letter), 1861, encargo de 1859 de William T. Walters; Walters Art Museum, 37.172.", "en": "Hugues Merle, The Scarlet Letter, 1861, commissioned in 1859 by William T. Walters; Walters Art Museum, 37.172."}, "url": "https://commons.wikimedia.org/wiki/File:Hugues_Merle_-_The_Scarlet_Letter_-_Walters_37172.jpg"},
       citas: [
-        "¡Sé sincero! ¡Sé sincero! ¡Sé sincero! Muestra al mundo, sin ambajes, si no lo peor de tu naturaleza, por lo menos algún rasgo del que se pueda inferir lo peor.",
-        "Es asunto digno de investigarse saber hasta qué punto el odio y el amor vienen a ser en realidad la misma cosa. Cada uno de estos sentimientos, en su más completo desarrollo, presupone un profundo e íntimo conocimiento del corazón humano.",
-        "Había hablado la pura verdad, transformándola sin embargo en la falsedad más completa. Y no obstante esto, por instinto, por educación, por principios, amaba la verdad y aborrecía la mentira como pocos hombres."
+        "¡Sé veraz! ¡Sé veraz! ¡Sé veraz! Muestra al mundo sin reservas, si no lo peor de ti, al menos algún rasgo por el que pueda inferirse lo peor",
+        "Es asunto curioso de observación e indagación si el odio y el amor no son en el fondo una misma cosa.",
+        "Había dicho la purísima verdad y la había convertido en la más pura falsedad."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/36990.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/36990"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 36990 (dominio público); versión castellana de Francisco Sellén, Nueva York, D. Appleton, 3.ª ed. 1903 (copyright 1894)", "url": "https://www.gutenberg.org/ebooks/36990"},
+      archivos: {"epub": "libros/hawthorne-la-letra-escarlata.epub", "pdf": "libros/hawthorne-la-letra-escarlata.pdf"},
+      fuente: {"texto": "Nathaniel Hawthorne, The Scarlet Letter: A Romance, Boston, Ticknor, Reed, and Fields, 1850, primera edición, pp. 1–322. Ejemplar de Duke University Libraries.", "url": "https://archive.org/details/scarletletterrom01hawt"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-letra-escarlata"},
+      editorial: {"es": "Traducción íntegra del inglés de Proyecto Fénix basada en la primera edición de Ticknor, Reed, and Fields (Boston, 1850). Incluye «La Aduana», su nota original, los veinticuatro capítulos y la divisa heráldica final.", "en": "Complete Spanish translation by Proyecto Fénix, based on the first Ticknor, Reed, and Fields edition (Boston, 1850). Includes “The Custom-House,” its original footnote, all twenty-four chapters and the concluding heraldic motto."},
+      lecturaCompleta: true,
       parecidos: ["fernan-caballero-lagrimas", "fernan-caballero-la-gaviota", "poe-el-barril-de-amontillado"]
     },
     {
@@ -3842,17 +3843,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Alexei, un joven preceptor ruso, acompaña a la familia de un general arruinado a Ruletenburg, una ciudad balneario alemana. Allí todos esperan la herencia de una anciana pariente, mientras Alexei vive pendiente de Paulina, y la ruleta pasa de entretención a obsesión. Dostoyevski escribió la novela con prisa, en 1866, presionado por sus propias deudas. Esta edición es la traducción de Alfonso Nadal, publicada en Madrid en 1928."},
       porque: {"es":"Para quien quiere entender la obsesión desde dentro, sin sermón: Dostoyevski retrata cómo una afición se vuelve cadena y cómo uno se miente a sí mismo. Es una entrada más breve y ágil que sus novelas grandes, útil para quien teme empezar por Rusia.","en":"For readers who want to understand obsession from the inside, without a sermon: Dostoevsky shows how a pastime turns into a chain and how a person lies to himself. It is a shorter, quicker way in than his big novels, useful for anyone nervous about starting with Russia."},
-      imagen: {"src": "img/portadas/dostoyevski-el-jugador.jpg", "credito": {"es": "Edvard Munch, «En la mesa de ruleta en Monte Carlo», 1892", "en": "Edvard Munch, «At the Roulette Table in Monte Carlo», 1892"}, "url": "https://commons.wikimedia.org/wiki/File%3AEdvard_Munch_-_At_the_Roulette_Table_in_Monte_Carlo_-_MM.M.00050_-_Munch_Museum.jpg"},
+      imagen: {"src": "img/portadas/dostoyevski-el-jugador.jpg", "credito": {"es": "Edvard Munch, «En la mesa de ruleta en Monte Carlo», 1892. MUNCH, Oslo, inv. MM.M.00050.", "en": "Edvard Munch, “At the Roulette Table in Monte Carlo”, 1892. MUNCH, Oslo, inv. MM.M.00050."}, "url": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_At_the_Roulette_Table_in_Monte_Carlo_-_MM.M.00050_-_Munch_Museum.jpg"},
       citas: [
-        "¿Qué soy ahora? Un cero. ¿Qué puedo ser mañana? ¡Mañana puedo resucitar de entre los muertos, comenzar una vida nueva! Puedo descubrir al hombre que hay en mí todavía en tanto que no esté hundido del todo.",
-        "Paso días enteros junto al tapete verde observando el juego, sueño con él, me siento embrutecido y me veo cubierto de lodo, como si hubiera caído en una charca.",
-        "No sólo ha renunciado usted a la vida, a los intereses personales y sociales, a los deberes de hombre y de ciudadano, a sus amigos... ha renunciado también a sus recuerdos, todo a causa del juego.",
-        "Quizás estas sensaciones múltiples, lejos de saciar el alma, no hacen más que irritarla y hacer que exija sensaciones nuevas, cada vez más intensas hasta el agotamiento total."
+        "Era evidente que habían conseguido dinero en alguna parte.",
+        "¿Y por qué habría de ser el juego peor que cualquier otro modo de conseguir dinero, por ejemplo el comercio?",
+        "¡Mañana, mañana se acabará todo!"
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/El_jugador"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=El%20jugador"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=El%20jugador"}],
-      fuente: {"texto": "Edición de Madrid, 1928 (Góngora), traducción de Alfonso Nadal, transcrita en es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/El_jugador"},
+      archivos: {"epub": "libros/dostoyevski-el-jugador.epub", "pdf": "libros/dostoyevski-el-jugador.pdf"},
+      fuente: {"texto": "Fiódor Dostoievski, Игрокъ. Романъ (Изъ записокъ молодого человѣка), F. Stellovski, San Petersburgo, 1866, pp. 3–191. Ejemplar de la Biblioteca Estatal de Rusia, NEB 000199_000009_003568292.", "url": "https://rusneb.ru/catalog/000199_000009_003568292/"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-jugador-0"},
+      editorial: {"es": "Traducción propia íntegra de Proyecto Fénix, directamente de la impresión rusa de F. Stellovski de 1866. Comprende los diecisiete capítulos y el cierre impreso. Edición al cuidado de Tomás Alcalde.", "en": "Complete Proyecto Fénix translation, made directly from the 1866 Russian printing by F. Stellovsky. Includes all seventeen chapters and the printed ending. Edited by Tomás Alcalde."},
+      lecturaCompleta: true,
       parecidos: ["george-eliot-silas-marner", "perez-galdos-el-19-de-marzo-y-el-2-de-mayo", "perez-galdos-la-corte-de-carlos-iv"]
     },
     {
@@ -3981,17 +3982,16 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "En 1872, Phileas Fogg, un caballero inglés de hábitos exactos, apuesta con sus compañeros del Reform Club que puede dar la vuelta al mundo en ochenta días. Parte esa misma noche con su criado Picaporte, y el viaje por tren, barco, elefante y trineo se llena de contratiempos, además de un detective que lo sigue creyéndolo un ladrón. La novela es una carrera contra el calendario por la India, Asia y Estados Unidos, y todo depende de la puntualidad. Esta edición es la traducción de Vicente Guimerá, publicada en Madrid en 1885."},
       porque: {"es":"Para quien busca una lectura que se avance sola, de esas que se devoran en un fin de semana. Verne convierte una apuesta en una carrera contra el reloj y, de paso, regala un buen rato de buen humor, ideal para lectores jóvenes o para volver a la aventura de la infancia.","en":"For anyone looking for a book that practically reads itself, the kind you finish in a weekend. Verne turns a bet into a race against the clock and, along the way, offers a good dose of humor. It suits young readers as much as adults who miss the adventures of childhood."},
-      imagen: {"src": "img/portadas/verne-la-vuelta-al-mundo-en-80-dias.jpg", "credito": {"es": "Alphonse de Neuville y Léon Benett, ilustración de «La vuelta al mundo en ochenta días», 1872", "en": "Alphonse de Neuville and Léon Benett, illustration for «Around the World in Eighty Days», 1872"}, "url": "https://commons.wikimedia.org/wiki/File%3A'Around_the_World_in_Eighty_Days'_by_Neuville_and_Benett_06.jpg"},
+      imagen: {"src": "img/portadas/verne-la-vuelta-al-mundo-en-80-dias.jpg", "credito": {"es": "Alphonse de Neuville, ilustración de la apuesta del capítulo III de La vuelta al mundo en ochenta días. Reproducción del grabado de la edición de James R. Osgood, Boston, 1873.", "en": "Alphonse de Neuville, illustration of the wager in Chapter III of Around the World in Eighty Days. Reproduction of the engraving from James R. Osgood’s edition, Boston, 1873."}, "url": "https://commons.wikimedia.org/wiki/File:%27Around_the_World_in_Eighty_Days%27_by_Neuville_and_Benett_06.jpg"},
       citas: [
-        "Pero, ¿qué había ganado con esa excursión? ¿Qué había traído de su viaje? Nada, se dirá. Nada, enhorabuena, a no ser una linda mujer, que, por inverosímil que parezca, le hizo el más feliz de los hombres. Y en verdad, ¿no se daría por menos que eso la vuelta al mundo?",
-        "No existe lo imprevisto.",
-        "Un mínimo bien empleado basta para todo.",
-        "Sabía que en la vida hay que dedicar mucho al rozamiento, y como el rozamiento entorpece, no se rozaba con nadie."
+        "Phileas Fogg era miembro del Reform Club, y nada más.",
+        "Era el hombre menos apresurado del mundo, pero llegaba siempre a tiempo.",
+        "Un mínimo bien empleado basta para todo"
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/La_vuelta_al_mundo_en_ochenta_d%C3%ADas"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=La%20vuelta%20al%20mundo%20en%20ochenta%20d%C3%ADas"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=La%20vuelta%20al%20mundo%20en%20ochenta%20d%C3%ADas"}],
-      fuente: {"texto": "Edición de Madrid, 1885 (Sáenz de Jubera), traducción de Vicente Guimerá, transcrita en es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/La_vuelta_al_mundo_en_ochenta_d%C3%ADas"},
+      archivos: {"epub": "libros/verne-la-vuelta-al-mundo-en-80-dias.epub", "pdf": "libros/verne-la-vuelta-al-mundo-en-80-dias.pdf"},
+      fuente: {"texto": "Jules Verne, Le Tour du monde en quatre-vingts jours, París, J. Hetzel et Compagnie, [1873], pp. 1–217, ejemplar de la Universidad de Toronto, reproducido en Internet Archive.", "url": "https://archive.org/details/delaterrelalun00vernuoft/page/n370/mode/2up"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-vuelta-al-mundo-en-80-dias"},
+      editorial: {"es": "Traducción íntegra del francés de Proyecto Fénix, a partir de la edición de J. Hetzel et Compagnie de 1873. Conserva el texto, los títulos, el itinerario y la nota del autor.", "en": "Complete Spanish translation by Proyecto Fénix, based on the 1873 J. Hetzel et Compagnie edition. It preserves the text, chapter headings, itinerary, and the author’s note."},
       parecidos: ["perez-galdos-el-19-de-marzo-y-el-2-de-mayo", "perez-galdos-la-corte-de-carlos-iv", "perez-galdos-trafalgar"]
     },
     {
@@ -4252,17 +4252,16 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Novela en primera persona en la que Pedro Sánchez recuerda su vida desde la infancia en un pueblo de la Montaña, en una casa hidalga venida a menos, hasta su aventura en Madrid. Allí intenta abrirse camino entre la política y la vida de la capital, entre ambiciones, amistades y desengaños. Pereda combina el retrato de costumbres de su tierra con la sátira de la sociedad madrileña de su tiempo."},
       porque: {"es":"Para quien disfruta una novela de formación contada en primera persona, con humor y buen ojo para el retrato. Pedro deja su aldea de la Montaña y en Madrid se topa con políticos de dos caras, ambiciones y amistades interesadas; Pereda lo cuenta sin amargura y con gracia. Léela si te interesa la política del siglo XIX, o si alguna vez dejaste tu pueblo para buscar futuro y después miraste atrás.","en":"For readers who enjoy a first-person coming-of-age novel with humour and a sharp eye for character. Pedro leaves his village in the mountains of Cantabria and in Madrid runs into two-faced politicians, ambition and self-interested friendships; Pereda tells it without bitterness and with wit. Read it if you are curious about nineteenth-century politics, or if you ever left your hometown to look for a future and later looked back."},
-      imagen: {"src": "img/portadas/pereda-pedro-sanchez.jpg", "credito": {"es": "Carlos de Haes, «Los Picos de Europa», 1876", "en": "Carlos de Haes, “The Picos de Europa”, 1876"}, "url": "https://commons.wikimedia.org/wiki/File:Carlos_de_Haes_-_Los_picos_de_Europa.jpg"},
+      imagen: {"src": "img/portadas/pereda-pedro-sanchez.jpg", "credito": {"es": "Cecilio Pizarro y Librado, 19 de julio de 1854 en la Puerta del Sol de Madrid, 1840–1873, lápiz compuesto sobre papel avitelado, Museo del Prado, Madrid.", "en": "Cecilio Pizarro y Librado, 19 July 1854 at Madrid's Puerta del Sol, 1840–1873, composite pencil on wove paper, Museo del Prado, Madrid."}, "url": "https://commons.wikimedia.org/wiki/File:19_de_julio_de_1854_en_la_Puerta_del_Sol_de_Madrid.jpg"},
       citas: [
-        "El que hace una pillada política, es un pillo como todos los pillos; quien no es honrado en su vida pública, tampoco puede serlo en su vida privada. ¡Ni que fuera la honra prenda de dos caras, o mueble de varios usos!",
-        "Los hombres consecuentes y los escritores concienzudos son los primeros que se mueren de hambre en los tiempos que se usan.",
-        "El que no se consuela es porque no quiere.",
-        "El hombre, por sí, es tonto a cierta edad de la vida, sean cuales fueren los elementos que le rodeen; o lo que es lo mismo, que los resabios peculiares a la naturaleza humana, pueden corregirse con la educación, pero no desarraigarse."
+        "Entonces no era mi pueblo la mitad de lo que es hoy.",
+        "Yo estaba borracho de felicidad.",
+        "pues, al fin y al cabo, de breves goces y de amargas y muy hondas pesadumbres se compone el caudal de la vida humana."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/74981.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/74981"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 74981 (dominio público). Obras completas, tomo XIII, Madrid, 1904", "url": "https://www.gutenberg.org/ebooks/74981"},
+      archivos: {"epub": "libros/pereda-pedro-sanchez.epub", "pdf": "libros/pereda-pedro-sanchez.pdf"},
+      fuente: {"texto": "José María de Pereda, Pedro Sánchez, Madrid, Imprenta y Fundición de M. Tello, 1883, primera edición, pp. 5–475. Facsímil University of Texas en Internet Archive, con cotejo de pasajes dañados en el ejemplar de la Biblioteca Nacional de España, signatura 3-1847.", "url": "https://archive.org/details/pedrosnchez00peregoog"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/pedro-sanchez-0"},
+      editorial: {"es": "Edición digital de lectura a partir de la primera edición de 1883. Conserva sus 32 capítulos y la fecha final en Polanco.", "en": "Digital reading edition based on the first edition of 1883. It preserves its 32 chapters and the closing date in Polanco."},
       parecidos: ["stevenson-isla-del-tesoro", "galdos-faccioso-mas-frailes-menos", "galdos-marianela"]
     },
     {
@@ -4275,16 +4274,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Jim Hawkins, hijo del dueño de una posada de la costa inglesa, narra cómo la llegada de un viejo marino lo arrastra a una expedición en busca de un tesoro enterrado en una isla lejana. A bordo del barco lo acompañan el caballero Trelawney, el doctor Livesey y una tripulación en la que no todos son de fiar, entre ellos el cocinero John Silver. Es la novela de aventuras marinas por excelencia, con mapas, piratas y lealtades que cambian de bando."},
       porque: {"es":"Un libro para leer a cualquier edad, y ojalá en voz alta a los más chicos. Stevenson logra que el miedo, la lealtad y la codicia se vean claros desde los ojos de un niño, y lo hace con una prosa tan ágil que se olvida que es un clásico.","en":"A book for any age, ideally read aloud to the little ones. Stevenson makes fear, loyalty and greed clear through a boy's eyes, and does it with prose so quick that you forget you are reading a classic."},
-      imagen: {"src": "img/portadas/stevenson-isla-del-tesoro.jpg", "credito": {"es": "N. C. Wyeth, «Captain Bill Bones», 1911", "en": "N. C. Wyeth, «Captain Bill Bones», 1911"}, "url": "https://commons.wikimedia.org/wiki/File:N._C._Wyeth_-_Treasure_Island_-_Captain_Bill_Bones.jpg"},
+      imagen: {"src": "img/portadas/stevenson-isla-del-tesoro.jpg", "credito": {"es": "Howard Pyle, «Abandonado» (Marooned), 1909, Delaware Art Museum. Pintura alusiva; no pertenece a la edición de 1883.", "en": "Howard Pyle, “Marooned,” 1909, Delaware Art Museum. The painting is evocative; it is not part of the 1883 edition."}, "url": "https://commons.wikimedia.org/wiki/File:Marooned.jpg"},
       citas: [
-        "Son quince los que quieren el cofre de aquel muerto, / Son quince ¡yo-ho-hó! son quince ¡viva el rom! / El diablo y la bebida hicieron todo el resto, / El diablo ¡yo-ho-hó! el diablo ¡viva el rom!",
-        "Los muertos no muerden, Jim; esa es mi opinión, esa es mi fe, y así sea...",
-        "Oigo el sordo mugido de la mar estrellándose en sus escarpadas costas, hasta que me despierto sudoroso sobre mi lecho tan luego como la pesadilla me hace oír la voz aguda y penetrante de Capitán Flint, gritando desesperadamente: «¡Piezas de a ocho! ¡Piezas de a ocho! ¡Piezas de a ocho!»"
+        "Quince hombres sobre el cofre del muerto",
+        "Lo recuerdo como si fuera ayer",
+        "Que Dios ampare a las pobres almas de la tripulación"
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/45438.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/45438"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 45438 (dominio público). Traducción de Manuel Caballero, 1901", "url": "https://www.gutenberg.org/ebooks/45438"},
+      archivos: {"epub": "libros/stevenson-isla-del-tesoro.epub", "pdf": "libros/stevenson-isla-del-tesoro.pdf"},
+      fuente: {"texto": "Robert Louis Stevenson, Treasure Island, Londres, París y Nueva York, Cassell and Company, Limited, 1883, preliminares y pp. 1–292. Ejemplar de University of California Libraries.", "url": "https://archive.org/details/islandtreasure00stevrich"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-isla-del-tesoro"},
+      editorial: {"es": "Traducción íntegra de Proyecto Fénix, directamente del inglés de la edición Cassell de 1883. Incluye mapa, dedicatoria, poema, seis partes, treinta y cuatro capítulos y nota del autor.", "en": "Complete Spanish translation by Proyecto Fénix from Cassell’s 1883 English edition. Includes the map, dedication, poem, six parts, thirty-four chapters, and the author’s note."},
+      lecturaCompleta: true,
       parecidos: ["pereda-pedro-sanchez", "galdos-faccioso-mas-frailes-menos", "galdos-marianela"]
     },
     {
@@ -4320,16 +4320,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Rodolfo Raséndil, un caballero inglés de ánimo holgado, viaja a Ruritania para presenciar la coronación de un pariente lejano, el rey, a quien se parece de modo asombroso. Cuando el monarca cae víctima de una conjura de su hermanastro, Rodolfo se ve obligado a ocupar su lugar ante la corte. La novela mezcla intriga palaciega, duelos y una lealtad puesta a prueba, y dio origen a todo un género de aventuras en reinos imaginarios."},
       porque: {"es":"Para quien busca aventura con capa y espada, pero con humor y buen ritmo. Hace preguntarse qué hace falta para ser digno de un cargo, y se lee con la rapidez de una película de época. Ideal para un fin de semana largo.","en":"For anyone seeking cloak-and-dagger adventure with humor and a good pace. It makes you ask what it takes to be worthy of an office, and it reads as quickly as a period film. Ideal for a long weekend."},
-      imagen: {"src": "img/portadas/hope-el-prisionero-de-zenda.jpg", "credito": {"es": "Charles Dana Gibson, «El castillo de Zenda», frontispicio de The Prisoner of Zenda, 1921", "en": "Charles Dana Gibson, «The Castle of Zenda», frontispiece of The Prisoner of Zenda, 1921"}, "url": "https://commons.wikimedia.org/wiki/File:The_Prisoner_of_Zenda_(1921)_frontispiece.jpg"},
+      imagen: {"src": "img/portadas/hope-el-prisionero-de-zenda.jpg", "credito": {"es": "Charles Dana Gibson, «Acompañé a Flavia por la ancha escalinata de mármol», lámina de la edición ilustrada de Henry Holt (1898), reproducida en la edición de 1921.", "en": "Charles Dana Gibson, “I handed Flavia down the broad marble steps,” plate from the illustrated Henry Holt edition (1898), reproduced in the 1921 edition."}, "url": "https://commons.wikimedia.org/wiki/File:The_Prisoner_of_Zenda_(1921)_page_139.jpg"},
       citas: [
-        "Es usted más Elsberg que todos ellos. Pero yo he comido el pan del Rey y mi deber es servirle.",
-        "Más noble y grande, por ese acto, ha llevado el cumplimiento de su deber para con su país y su regia estirpe hasta el punto de contraer matrimonio con el Rey, conquistando para este el amor de sus súbditos, asegurando la paz y concordia del país a costa de su propio sacrificio.",
-        "Doy gracias a Dios por haberme concedido amar a la mujer más noble que existe, a la vez que la más hermosa, y por haber impedido que mi amor llegase a ser un día obstáculo insuperable para el cumplimiento de la altísima misión de Flavia."
+        "las oportunidades son deberes.",
+        "¡Si es pelirrojo, es el rey legítimo!",
+        "¡Siempre fuiste tú, nunca el rey!"
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/24801.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/24801"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 24801: edición de la Biblioteca de «La Nación», Buenos Aires, 1909, traducción anónima (dominio público)", "url": "https://www.gutenberg.org/ebooks/24801"},
+      archivos: {"epub": "libros/hope-el-prisionero-de-zenda.epub", "pdf": "libros/hope-el-prisionero-de-zenda.pdf"},
+      fuente: {"texto": "Anthony Hope, The Prisoner of Zenda, Nueva York, Henry Holt and Company, 1898, pp. 1–307. Ejemplar de UCLA. Primera publicación: Bristol, J. W. Arrowsmith, 1894.", "url": "https://commons.wikimedia.org/wiki/File:The_prisoner_of_Zenda_-_being_the_history_of_three_months_in_the_life_of_an_English_gentleman_(IA_prisonerofzendab00hopeiala).pdf"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-prisionero-de-zenda"},
+      editorial: {"es": "Traducción íntegra del inglés de Proyecto Fénix basada en el impreso ilustrado de Henry Holt (1898). Incluye los 22 capítulos y las siete ilustraciones de Charles Dana Gibson y Howard Ince.", "en": "Complete Spanish translation by Proyecto Fénix, based on Henry Holt’s illustrated 1898 edition. Includes all 22 chapters and seven illustrations by Charles Dana Gibson and Howard Ince."},
+      lecturaCompleta: true,
       parecidos: ["galdos-de-onate-a-la-granja", "asensi-novelas-cortas", "galdos-la-campana-del-maestrazgo"]
     },
     {
@@ -4479,17 +4480,18 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Novela de Emilia Pardo Bazán que sigue la vida de un pintor, Silvio Lago, entregado a conseguir el dominio absoluto de su arte. Su talento lo lleva de Galicia a la fama en Madrid y luego a París, y en su camino se cruzan mujeres muy distintas. La narración es la historia de un ideal siempre lejano, la quimera del título. Con ella la autora deja atrás el naturalismo y se acerca a una novela más espiritual."},
       porque: {"es":"Para quien se ha entregado a un ideal, artístico o no, y ha sentido que se aleja a cada paso. Pardo Bazán retrata con lucidez el precio de la ambición y deja una pregunta incómoda sobre qué se persigue en realidad cuando se persigue la perfección.","en":"For anyone who has given themselves to an ideal, artistic or not, and felt it recede with every step. Pardo Bazán portrays the price of ambition with lucidity and leaves an uncomfortable question about what we are really chasing when we chase perfection."},
-      imagen: {"src": "img/portadas/pardo-bazan-la-quimera.jpg", "credito": {"es": "Joaquín Sorolla, «Autorretrato», 1900", "en": "Joaquín Sorolla, «Self-portrait», 1900"}, "url": "https://commons.wikimedia.org/wiki/File:(Sorolla_Museum)_-_Joaqu%C3%ADn_Sorolla_Self_portrait_1900.jpg"},
+      imagen: {"src": "img/portadas/pardo-bazan-la-quimera.jpg", "credito": {"es": "Joaquín Sorolla, Autorretrato, 1909, Museo Sorolla, Madrid.", "en": "Joaquín Sorolla, Self-portrait, 1909, Museo Sorolla, Madrid."}, "url": "https://commons.wikimedia.org/wiki/File:Joaqu%C3%ADn_Sorolla_y_Bastida_-_Self_Portrait_-_Google_Art_Project_(mQHeYSdfMUBpSQ).jpg"},
       citas: [
         "Una de las cosas más innobles de la pintura moderna es querer pintar todos los artistas con una misma luz. La luz va dentro de nosotros.",
-        "Acuérdese de que la belleza no es sino lo profundo y refinado del sentimiento.",
-        "Si bajo la ficción novelesca palpita algún problema superior a los efímeros eventos que tejen el relato; si un instante el soplo divino nos cruza la sien, ¿por qué ocultarlo? ¿No es esto tan verdad como las funciones del organismo?",
-        "La vida no es joya de gran valer, aunque a veces encanta."
+        "la belleza no es sino lo profundo y refinado del sentimiento",
+        "¿No es esto tan verdad como las funciones del organismo?",
+        "La vida no es joya de gran valer, aunque a veces encanta"
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/49756.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/49756"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 49756 (dominio público)", "url": "https://www.gutenberg.org/ebooks/49756"},
+      archivos: {"epub": "libros/pardo-bazan-la-quimera.epub", "pdf": "libros/pardo-bazan-la-quimera.pdf"},
+      fuente: {"texto": "Emilia Pardo Bazán, La Quimera, Obras completas, tomo XXIX, Madrid, Establecimiento tipográfico de Idamor Moreno, [1905], pp. 5–577; Biblioteca Nacional de España, Mimo0000052574.", "url": "https://commons.wikimedia.org/wiki/File:Emilia_Pardo_Baz%C3%A1n,_obras_completas_tomo_29,_La_quimera.pdf"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-quimera-0"},
+      editorial: {"es": "Edición íntegra con prólogo de Pardo Bazán, La muerte de la Quimera en dos actos y las seis partes de la novela, cotejada con el impreso madrileño de Idamor Moreno.", "en": "Complete edition with Pardo Bazán’s prologue, the two-act Death of the Chimera and all six parts of the novel, collated against the Madrid printing by Idamor Moreno."},
+      lecturaCompleta: true,
       parecidos: ["pardo-bazan-la-sirena-negra", "salgari-el-rey-del-mar", "doyle-el-sabueso-de-los-baskerville"]
     },
     {
@@ -5789,17 +5791,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Novela satírica sobre la ambición política en la España del siglo XIX. Simón Cerojo, soldado licenciado casado con una moza vanidosa, abre una tienda en su aldea, se enriquece y se muda a la ciudad. Convertido en don Simón, se deja convencer de que un hombre de su fortuna debe ser diputado, y se lanza a una campaña en la que los caciques de los pueblos le sacan dinero a cambio de votos. Ya en Madrid, su familia se enreda con un joven diplomático que corteja a su hija Julieta, y una quiebra se lleva dos tercios de su fortuna. Esta edición es el tomo I de las Obras completas de Pereda (Madrid, 1921), con prólogo de Menéndez y Pelayo.", "en": "A satirical novel about political ambition in nineteenth-century Spain. Simón Cerojo, a discharged soldier married to a vain young woman, opens a shop in his village, grows rich and moves to the city. Now addressed as don Simón, he lets himself be persuaded that a man of his fortune ought to be a deputy, and launches a campaign in which the local bosses of the villages drain his money in exchange for votes. Once in Madrid, his family gets tangled up with a young diplomat who courts his daughter Julieta, and a bankruptcy takes away two thirds of his fortune. This edition is volume I of Pereda's Complete Works (Madrid, 1921), with a preface by Menéndez y Pelayo."},
       porque: {"es": "Para quien quiere ver la política española del siglo XIX contada con humor y sin solemnidad, por alguien que conoce bien a los aldeanos y a los aspirantes a cargo. Es una novela ágil, de capítulos cortos y mucho diálogo. Conviene leerla pensando cuánto de lo que cuenta sigue pasando en cualquier elección.", "en": "For readers who want to see nineteenth-century Spanish politics told with humour and without solemnity, by someone who knows villagers and office-seekers well. It is a brisk novel, with short chapters and plenty of dialogue. It is worth reading while asking how much of what it describes still happens at any election."},
-      imagen: {"src": "img/portadas/pereda-los-hombres-de-pro.jpg", "credito": {"es": "Carl Spitzweg, «El escribiente», h. 1880", "en": "Carl Spitzweg, “The Clerk”, c. 1880"}, "url": "https://commons.wikimedia.org/wiki/File:Carl_Spitzweg_-_Der_Schreiber.jpg"},
+      imagen: {"src": "img/portadas/pereda-los-hombres-de-pro.jpg", "credito": {"es": "Carl Spitzweg, El escribiente (Der Schreiber), hacia 1860, óleo sobre cartón, Neue Pinakothek, Múnich, inv. 8516.", "en": "Carl Spitzweg, The Clerk (Der Schreiber), c. 1860, oil on cardboard, Neue Pinakothek, Munich, inv. 8516."}, "url": "https://commons.wikimedia.org/wiki/File:Carl_Spitzweg_-_Der_Schreiber.jpg"},
       citas: [
-        "En el tal pueblo todos los vecinos eran pobres, incluso el señor cura, que se remendaba sus propios calzones y se aderezaba las cuatro patatas y pocas más alubias con que se alimentaba cada día.",
         "Todos dije, y dije mal: todos menos uno.",
-        "la vida regalona y el apego a las comodidades del rico Peñascales, habían enervado los bríos y arrugado el corazón del apuesto cortejante de la arisca Juana.",
-        "El mal no está en que, por casualidad, salga de un mal tabernero un buen ministro, o un gran alcalde, o un perfecto modelo de hombres de sociedad; la desgracia de España, la del mundo actual, consiste en que quieran ser ministros todos los taberneros"
+        "una sociedad en que dan el tono los caldistas como yo.",
+        "Varios ejemplos, que recuerdo, me dicen que no; uno solo, pero de mucha calidad, afirma que ni las erratas de la primera edición de un libro deben desaparecer de las sucesivas"
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/14995.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/14995"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 14995: Obras completas de D. José M. de Pereda, tomo I, sexta edición, Madrid, Librería General de Victoriano Suárez, 1921 (dominio público)", "url": "https://www.gutenberg.org/ebooks/14995"},
+      archivos: {"epub": "libros/pereda-los-hombres-de-pro.epub", "pdf": "libros/pereda-los-hombres-de-pro.pdf"},
+      fuente: {"texto": "José María de Pereda, Los hombres de pro, Obras completas, tomo I, sexta edición, Madrid, Librería General de Victoriano Suárez, Imprenta Clásica Española, 1921. Prólogo de Marcelino Menéndez y Pelayo (pp. V–XC); advertencia y novela (pp. 1–239). Transcripción de Project Gutenberg contrastada con el facsímil.", "url": "https://archive.org/details/loshombresdepro0001unse"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/los-hombres-de-pro"},
+      editorial: {"es": "Novela íntegra en veinticuatro capítulos, con la Advertencia de Pereda y el prólogo, la postdata y la reseña de época de Menéndez y Pelayo que acompañan la edición de 1921.", "en": "The complete novel in twenty-four chapters, with Pereda’s author’s note and the historical preface, postscript and review by Menéndez y Pelayo that accompany the 1921 edition."},
+      lecturaCompleta: true,
       parecidos: ["pereda-pedro-sanchez", "coloma-pequeneces", "pardo-bazan-la-quimera"]
     },
     {
@@ -5812,16 +5814,16 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Marcelo, un joven ocioso de Madrid, recibe cartas de su tío don Celso, que desde su casona de las montañas de Cantabria, ya viejo y enfermo, le pide que vaya a vivir con él. Marcelo acepta y hace el viaje a caballo hasta el valle de Tablanca, donde conoce al cura don Sabas, al médico Neluco y al guía Chisco, y a las gentes de las aldeas. La vida del valle, con su trabajo, sus fiestas y sus peligros, lo va transformando. Decide casarse con Lituca, y un epílogo escrito años después da cuenta de la felicidad de la casa. Pereda dedica el libro a la memoria de su hijo Juan Manuel.", "en": "Marcelo, an idle young man from Madrid, receives letters from his uncle don Celso, who, old and ill in his big house in the mountains of Cantabria, asks him to come and live with him. Marcelo agrees and rides to the valley of Tablanca, where he meets the parish priest don Sabas, the doctor Neluco, the guide Chisco and the people of the villages. Life in the valley, with its work, its feasts and its dangers, gradually changes him. He decides to marry Lituca, and an epilogue written years later tells of the happiness of the household. Pereda dedicates the book to the memory of his son Juan Manuel."},
       porque: {"es": "Para quien siente que la ciudad lo ha dejado sin raíces y quiere ver cómo un hombre se rehace en un lugar pequeño y duro. Es una novela larga y pausada, con descripciones minuciosas de la sierra y un lenguaje montañés que se agradece leer sin prisa. Conviene leerla por tramos, atendiendo más al paisaje y a las personas que a la intriga.", "en": "For readers who feel the city has left them without roots and want to see a man rebuild himself in a small, hard place. It is a long, unhurried novel, with careful descriptions of the mountains and a regional speech that is best read without haste. It is best read in stretches, paying more attention to landscape and people than to plot."},
-      imagen: {"src": "img/portadas/pereda-penas-arriba.jpg", "credito": {"es": "Carlos de Haes, «Montañas de Asturias», 1872", "en": "Carlos de Haes, “Mountains in Asturias”, 1872"}, "url": "https://commons.wikimedia.org/wiki/File:Carlos_de_Haes_-_Mountains_in_Asturias_-_Google_Art_Project.jpg"},
+      imagen: {"src": "img/portadas/pereda-penas-arriba.jpg", "credito": {"es": "Carlos de Haes, Montañas de Asturias, 1872. Museu Nacional d’Art de Catalunya, Barcelona, n.º 011021-000.", "en": "Carlos de Haes, Mountains in Asturias, 1872. Museu Nacional d’Art de Catalunya, Barcelona, no. 011021-000."}, "url": "https://commons.wikimedia.org/wiki/File:Carlos_de_Haes_-_Mountains_in_Asturias_-_Google_Art_Project.jpg"},
       citas: [
         "Las razones en que mi tío fundaba la tenacidad de su empeño eran muy juiciosas, y me las iba enviando por el correo, escritas con mano torpe, pluma de ave, tinta rancia, letras gordas y anticuada ortografía, en papel de barbas comprado en el estanquillo del lugar.",
         "¿qué mejor nido que este vallecito abrigado y recóndito en que tan cercanos se ven, se sienten y se admiran los prodigios de la Naturaleza, y la inmensidad, la omnipotencia y la misericordia de su Creador?",
         "Porque tan cabal, tan intensa, tan continua ha sido mi felicidad en ese tiempo, que a veces me espantan los temores de que no haya sido mi gratitud tan grande como el beneficio recibido"
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/24127.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/24127"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 24127: el texto no declara la edición impresa que sigue (dominio público)", "url": "https://www.gutenberg.org/ebooks/24127"},
+      archivos: {"epub": "libros/pereda-penas-arriba.epub", "pdf": "libros/pereda-penas-arriba.pdf"},
+      fuente: {"texto": "José María de Pereda, Peñas arriba, Madrid, Establecimiento Tipográfico de la Viuda e Hijos de M. Tello, 1895, Biblioteca Nacional de España, signatura 7-97596, pp. V y 1–543.", "url": "https://www.cervantesvirtual.com/nd/ark:/59851/bmcwh2h8"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/penas-arriba"},
+      editorial: {"es": "Edición de lectura a partir del impreso madrileño de 1895. Conserva la dedicatoria, los treinta y cuatro capítulos y la fecha final.", "en": "Reading edition based on the 1895 Madrid printing. It preserves the dedication, all thirty-four chapters, and the closing date."},
       parecidos: ["pereda-pedro-sanchez", "galdos-marianela", "fernan-caballero-la-gaviota"]
     },
     {

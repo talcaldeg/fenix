@@ -742,6 +742,16 @@
    "portada": "img/portadas/poe-metzengerstein.jpg"
   },
   {
+   "id": "balzac-eugenia-grandet",
+   "idioma": "es",
+   "titulo": "Eugenia Grandet",
+   "autor": "Honoré de Balzac (trad. Joaquín García Bravo)",
+   "epub": "libros/balzac-eugenia-grandet.epub",
+   "bytes": 659063,
+   "sha": "44cd5ec4f2b72cb88c7219222ebb5bb571c109d161c48aaf781e305db9bbaca7",
+   "portada": "img/portadas/balzac-eugenia-grandet.jpg"
+  },
+  {
    "id": "pushkin-la-dama-de-pique",
    "idioma": "es",
    "titulo": "La dama de pique",
@@ -852,6 +862,16 @@
    "portada": "img/portadas/fernan-caballero-lagrimas.jpg"
   },
   {
+   "id": "hawthorne-la-letra-escarlata",
+   "idioma": "es",
+   "titulo": "La letra escarlata",
+   "autor": "Nathaniel Hawthorne (trad. Francisco Sellén)",
+   "epub": "libros/hawthorne-la-letra-escarlata.epub",
+   "bytes": 593913,
+   "sha": "ccfb6dc4163f4b1ff7cb42976af3f586ef174587fd006705ffd713be4224fa49",
+   "portada": "img/portadas/hawthorne-la-letra-escarlata.jpg"
+  },
+  {
    "id": "george-eliot-silas-marner",
    "idioma": "es",
    "titulo": "Silas Marner",
@@ -870,6 +890,16 @@
    "bytes": 435577,
    "sha": "8fbb15437caaab232d726e57eff724b2cb2b557e3ce6a8f0cc9065c9a63b53b0",
    "portada": "img/portadas/fernan-caballero-el-alcazar-de-sevilla.jpg"
+  },
+  {
+   "id": "dostoyevski-el-jugador",
+   "idioma": "es",
+   "titulo": "El jugador",
+   "autor": "Fiódor Dostoyevski (trad. Alfonso Nadal)",
+   "epub": "libros/dostoyevski-el-jugador.epub",
+   "bytes": 570764,
+   "sha": "c766f5ffcbe9c983f4e054fe00000e0eafbdf533788a7b3e925c1dfead0ef141",
+   "portada": "img/portadas/dostoyevski-el-jugador.jpg"
   },
   {
    "id": "hernandez-martin-fierro",
@@ -900,6 +930,16 @@
    "bytes": 626777,
    "sha": "abe8b3dbd7a3e3e7b5358b3e3d799e9790d21138febd6d74e1aa390fe9dbade1",
    "portada": "img/portadas/perez-galdos-la-corte-de-carlos-iv.jpg"
+  },
+  {
+   "id": "verne-la-vuelta-al-mundo-en-80-dias",
+   "idioma": "es",
+   "titulo": "La vuelta al mundo en ochenta días",
+   "autor": "Julio Verne (trad. Vicente Guimerá)",
+   "epub": "libros/verne-la-vuelta-al-mundo-en-80-dias.epub",
+   "bytes": 775292,
+   "sha": "506464f2274f0920e8ad71aee4b0e7e91e56ba99d0aebe8810ac4c37010fd1a3",
+   "portada": "img/portadas/verne-la-vuelta-al-mundo-en-80-dias.jpg"
   },
   {
    "id": "hugo-los-miserables",
@@ -1002,6 +1042,26 @@
    "portada": "img/portadas/galdos-faccioso-mas-frailes-menos.jpg"
   },
   {
+   "id": "pereda-pedro-sanchez",
+   "idioma": "es",
+   "titulo": "Pedro Sánchez",
+   "autor": "José María de Pereda",
+   "epub": "libros/pereda-pedro-sanchez.epub",
+   "bytes": 690025,
+   "sha": "bbc583f6fb7ce55fadc9f08a0f190e3b29058c68128a1db7ddf6e92e733d0693",
+   "portada": "img/portadas/pereda-pedro-sanchez.jpg"
+  },
+  {
+   "id": "stevenson-isla-del-tesoro",
+   "idioma": "es",
+   "titulo": "La isla del tesoro",
+   "autor": "Robert Louis Stevenson (trad. Manuel Caballero)",
+   "epub": "libros/stevenson-isla-del-tesoro.epub",
+   "bytes": 3420912,
+   "sha": "1c1019caee19c3b02fe81a1b2c657f1bdf33ce11d8d681af8c4c84a78ff80462",
+   "portada": "img/portadas/stevenson-isla-del-tesoro.jpg"
+  },
+  {
    "id": "asensi-novelas-cortas",
    "idioma": "es",
    "titulo": "Novelas cortas",
@@ -1010,6 +1070,16 @@
    "bytes": 529873,
    "sha": "f88cd5fa1c2e93b8d30942776370ee4d40849b098f5dd37188ce5d3805129f0f",
    "portada": "img/portadas/asensi-novelas-cortas.jpg"
+  },
+  {
+   "id": "hope-el-prisionero-de-zenda",
+   "idioma": "es",
+   "titulo": "El prisionero de Zenda",
+   "autor": "Anthony Hope (trad. anónimo)",
+   "epub": "libros/hope-el-prisionero-de-zenda.epub",
+   "bytes": 3082322,
+   "sha": "f0a77ae1f69c11309fb001c8dc09d478dabacb364133ac8197369a87d2ce1948",
+   "portada": "img/portadas/hope-el-prisionero-de-zenda.jpg"
   },
   {
    "id": "galdos-de-onate-a-la-granja",
@@ -1060,6 +1130,16 @@
    "bytes": 464035,
    "sha": "9c6f1783cc1d4148cfb6110024a8b5500708f4cc37e23d71b6b2aaf0de158772",
    "portada": "img/portadas/dario-cantos-de-vida-y-esperanza.jpg"
+  },
+  {
+   "id": "pardo-bazan-la-quimera",
+   "idioma": "es",
+   "titulo": "La Quimera",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-la-quimera.epub",
+   "bytes": 758550,
+   "sha": "cb9e5306d1c9ea18dbdfe5497b115b329d3aa7c91a8b1f6bb9744e503da86995",
+   "portada": "img/portadas/pardo-bazan-la-quimera.jpg"
   },
   {
    "id": "pardo-bazan-la-sirena-negra",
@@ -1370,6 +1450,26 @@
    "bytes": 686489,
    "sha": "0dfed75e5251822008c5aec4dc89a75d502205e9d012c931d4e35c91f6b2c5f4",
    "portada": "img/portadas/pereda-escenas-montanesas.jpg"
+  },
+  {
+   "id": "pereda-los-hombres-de-pro",
+   "idioma": "es",
+   "titulo": "Los hombres de pro",
+   "autor": "José María de Pereda",
+   "epub": "libros/pereda-los-hombres-de-pro.epub",
+   "bytes": 602517,
+   "sha": "2e7a53c3cef0246a7fde2534e000c0474613264e9c786db8157baebd3c5f4751",
+   "portada": "img/portadas/pereda-los-hombres-de-pro.jpg"
+  },
+  {
+   "id": "pereda-penas-arriba",
+   "idioma": "es",
+   "titulo": "Peñas arriba",
+   "autor": "José María de Pereda",
+   "epub": "libros/pereda-penas-arriba.epub",
+   "bytes": 764382,
+   "sha": "a758815441064e25fd1d28309567a49cea171bc9d805528493603557f532203a",
+   "portada": "img/portadas/pereda-penas-arriba.jpg"
   },
   {
    "id": "doyle-las-aventuras-de-sherlock-holmes",
