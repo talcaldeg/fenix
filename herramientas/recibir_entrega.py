@@ -27,6 +27,7 @@ queda a mano: auditar-teologia sobre resumen y «por qué leerlo» si el libro e
 sesion.py publicar.
 """
 import argparse
+import hashlib
 import json
 import re
 import shutil
@@ -53,6 +54,15 @@ def correr(*args):
     if r.returncode:
         cola = "\n".join((r.stdout + r.stderr).strip().splitlines()[-25:])
         raise RuntimeError(f"{' '.join(str(a) for a in args[1:3])} falló:\n{cola}")
+
+
+def libros_en(c: Path) -> list[Path]:
+    """Un paquete puede traer varios libros, cada uno en su carpeta con ficha.json
+    («Clasicos-Fenix»: 21 paquetes devueltos por «falta ficha.json», 4-dic-2026)."""
+    if (c / "ficha.json").exists():
+        return [c]
+    varios = sorted(p for p in c.iterdir() if p.is_dir() and (p / "ficha.json").exists())
+    return varios or [c]
 
 
 def desempacar(origen: Path) -> Path:
@@ -209,9 +219,100 @@ def asegurar_cuadro(c: Path, f: dict) -> dict:
     return im
 
 
+def poner_campo(bloque: str, campo: str, valor: str) -> str:
+    """Reemplaza (o agrega antes de `parecidos`, o al final) un campo de primer nivel de una ficha."""
+    patron = rf"(?ms)^      {campo}: .+?(?=,\n      [A-Za-z_]\w*:|\Z)"
+    if re.search(patron, bloque):
+        return re.sub(patron, lambda _: f"      {campo}: {valor}", bloque, count=1)
+    m = re.search(r"(?m),\n      parecidos: ", bloque)
+    p = m.start() if m else len(bloque)
+    return bloque[:p] + f",\n      {campo}: {valor}" + bloque[p:]
+
+
+def instalar_edicion(c: Path, f: dict, listos: list) -> str:
+    """Edición propia, ya armada (EPUB y PDF), para una ficha que hasta hoy solo enlazaba afuera
+    (`archivos: {}`). Llegan en paquetes de varios libros con `instalar-lote.py`, que no se corre:
+    se hace aquí, con las mismas comprobaciones y la regla de la ficha con edición propia (sin
+    `externos`, con `editorial`). 32 ediciones del 4-dic-2026 salían «ya estaba publicado»."""
+    i = f["id"]
+    sumas = json.loads((c / "sumas.json").read_text(encoding="utf-8"))
+    mal = [n for n, h in sumas.items() if hashlib.sha256((c / n).read_bytes()).hexdigest() != h]
+    if mal:
+        return "DEVOLVER: sumas que no calzan: " + ", ".join(mal[:5])
+    ruta = RAIZ / "datos.js"
+    t = ruta.read_text(encoding="utf-8")
+    ini, fin = tramo_ficha(t, i)
+    bloque = t[ini + 1:fin]
+    epub = RAIZ / "libros" / f"{i}.epub"
+    pdf = epub.with_suffix(".pdf")
+    shutil.copyfile(c / f"{i}.epub", epub)
+    shutil.copyfile(c / f"{i}.pdf", pdf)
+    (RAIZ / "img" / "cuadros").mkdir(exist_ok=True)
+    shutil.copyfile(c / "cuadro.jpg", RAIZ / "img" / "cuadros" / f"{i}.jpg")
+    ed = RAIZ / "editorial" / i
+    if ed.exists():
+        shutil.rmtree(ed)
+    shutil.copytree(c / "texto", ed)
+    if (c / "INFORME.md").exists():
+        shutil.copyfile(c / "INFORME.md", ed / "INFORME.md")
+    fuente = f["fuente"]["texto"].rstrip(".")
+    if re.search(r"traducci[oó]n de proyecto f[eé]nix", texto_epub(epub), re.I):
+        editorial = {"es": f"Traducción de Proyecto Fénix, directa del original ({fuente}).",
+                     "en": f"A Proyecto Fénix translation made directly from the original ({fuente})."}
+    else:
+        editorial = {"es": f"Edición de Proyecto Fénix, sobre {fuente}.",
+                     "en": f"Proyecto Fénix edition, based on {fuente}."}
+    im = f["imagen"]
+    campos = {"archivos": js({"epub": f"libros/{epub.name}", "pdf": f"libros/{pdf.name}"}),
+              "fuente": js(f["fuente"]),
+              "imagen": js({"src": f"img/portadas/{i}.jpg", "credito": im["credito"], "url": im["url"]}),
+              "editorial": js(editorial)}
+    for k in ("autor", "resumen", "porque"):
+        if k in f:
+            campos[k] = js(f[k])
+    if f.get("citas"):
+        campos["citas"] = "[\n" + ",\n".join(f"        {js(x)}" for x in f["citas"]) + "\n      ]"
+    for k, v in campos.items():
+        bloque = poner_campo(bloque, k, v)
+    # Ficha con edición propia: solo los archivos de Fénix (él, Flos sanctorum, 2-dic-2026).
+    bloque = re.sub(r"(?ms),\n      externos: .+?(?=,\n      [A-Za-z_]\w*:|\Z)", "", bloque, count=1)
+    ruta.write_text(t[:ini + 1] + bloque + t[fin:], encoding="utf-8")
+    try:
+        # Llegan con portada de otro diseño (sin el marco de su categoría), sin ex libris ni
+        # crédito: se rehacen como las de un libro nuevo y se rehace el PDF. Va después de
+        # escribir la ficha: con `archivos: {}`, portadas.py no sabe a qué EPUB ponérsela.
+        correr(PY, "herramientas/portadas.py", i, "--cuadro", c / "cuadro.jpg",
+               "--cx", im.get("cx", 0.5), "--cy", im.get("cy", 0.5), "--epub")
+        correr(PY, "herramientas/exlibris.py", epub.relative_to(RAIZ))
+        correr(PY, "herramientas/credito_portada.py", epub.relative_to(RAIZ))
+        correr(PY, "herramientas/revisar_libros.py", "--arreglar", epub.relative_to(RAIZ))
+        correr(PY, "herramientas/epub_a_pdf.py", epub.relative_to(RAIZ))
+        correr(PY, "herramientas/revisar_libros.py", epub.relative_to(RAIZ), pdf.relative_to(RAIZ))
+    except RuntimeError as e:
+        ruta.write_text(t, encoding="utf-8")
+        epub.unlink()
+        pdf.unlink(missing_ok=True)
+        return f"DEVOLVER: {e}"
+    import miniaturas
+    miniaturas.generar([i])
+    # Lo que la ficha vieja decía de la edición que se dejó (traductor, sitio): se lee a ojo.
+    viejo = []
+    for k in ("resumen", "porque", "autor"):
+        m = re.search(rf"(?ms)^      {k}: .+?(?=,\n      [A-Za-z_]\w*:|\Z)", bloque)
+        if k not in f and m and re.search(r"trad\.|traducci|wikisource|gutenberg|cervantes virtual", m.group(0), re.I):
+            viejo.append(k)
+    listos.append({"id": i, "categoria": "edición nueva", **{k: f[k] for k in ("resumen", "porque") if k in f}})
+    return "listo (edición nueva en ficha existente)" + (f"; revisar en la ficha: {', '.join(viejo)}" if viejo else "")
+
+
 def recibir(c: Path, listos: list) -> str:
     """Procesa un paquete ya desempacado, suma su ficha a `listos` y devuelve su línea del resumen."""
     previa = json.loads((c / "ficha.json").read_text(encoding="utf-8")) if (c / "ficha.json").exists() else {}
+    if previa.get("id") and not previa.get("titulo") and (c / f"{previa['id']}.epub").exists():
+        t = (RAIZ / "datos.js").read_text(encoding="utf-8")
+        tr = tramo_ficha(t, previa["id"])
+        if tr and re.search(r"(?m)^      archivos: \{\s*\},?$", t[tr[0]:tr[1]]):
+            return instalar_edicion(c, previa, listos)
     if previa.get("id") and ya_publicado(previa):
         return f"ya estaba publicado ({previa.get('versionDe') or previa['id']}, {previa.get('idioma')})"
     E, A, f = revisar(c)
@@ -288,7 +389,10 @@ def para_revisar(listos: list):
     """Lo único que queda a ojo, sin abrir fichas ni PDF: resumen y porque de cada libro (para
     auditar-teologia) y una sola hoja de contacto con las 3 primeras páginas de cada PDF."""
     for f in listos:
-        print(f"\n[{f['id']}] {f.get('categoria', '-')}\n  resumen: {f['resumen']['es']}\n  porque: {f['porque']['es']}")
+        print(f"\n[{f['id']}] {f.get('categoria', '-')}")
+        for k in ("resumen", "porque"):
+            if k in f:
+                print(f"  {k}: {f[k]['es']}")
     lab = next((p / "Laboral" / "lib" for p in RAIZ.parents if (p / "Laboral" / "lib" / "hoja_contacto.py").exists()), None)
     if not lab:
         return
@@ -317,10 +421,17 @@ def main():
     if not origenes:
         ap.error("falta un paquete o --gmail")
     # Se desempacan todos antes de revisar: un paquete puede citar a otro del lote en «parecidos».
-    carpetas = [desempacar(o) for o in origenes]
+    carpetas = [libro for o in origenes for libro in libros_en(desempacar(o))]
+    # El mismo libro reenviado: vale el último paquete (los adjuntos van en orden de llegada). Con el
+    # primero ganaba la versión vieja (Flaubert: la de Luis Bello sobre la traducción nueva, 4-dic-2026).
+    ultimo = {}
+    for c in carpetas:
+        if (c / "ficha.json").exists():
+            ultimo[json.loads((c / "ficha.json").read_text(encoding="utf-8")).get("id")] = c
+    carpetas = [c for c in carpetas if not (c / "ficha.json").exists() or c in ultimo.values()]
     resumen, listos = [], []
     for c in carpetas:
-        print(f"\n== {c.name}")
+        print(f"\n== {c.name}", flush=True)
         try:
             r = recibir(c, listos)
         except (Exception, SystemExit) as e:  # uno que falla no frena a los demás

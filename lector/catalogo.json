@@ -212,6 +212,26 @@
    "portada": "img/portadas/etica-a-nicomaco.jpg"
   },
   {
+   "id": "jenofonte-apologia-de-socrates",
+   "idioma": "es",
+   "titulo": "Apología de Sócrates",
+   "autor": "Jenofonte (trad. Antonio González Garbín)",
+   "epub": "libros/jenofonte-apologia-de-socrates.epub",
+   "bytes": 391955,
+   "sha": "211f8034a57120dbd81d584ccbbc3275bc79738ea4c604255edae38d3f5e4e38",
+   "portada": "img/portadas/jenofonte-apologia-de-socrates.jpg"
+  },
+  {
+   "id": "cervantes-el-trato-de-argel",
+   "idioma": "es",
+   "titulo": "El trato de Argel",
+   "autor": "Miguel de Cervantes",
+   "epub": "libros/cervantes-el-trato-de-argel.epub",
+   "bytes": 499647,
+   "sha": "27bb0d10762d5ef0b93824c328f4eee783347b87791ab71af4228c0189bb73c0",
+   "portada": "img/portadas/cervantes-el-trato-de-argel.jpg"
+  },
+  {
    "id": "ercilla-la-araucana",
    "idioma": "es",
    "titulo": "La Araucana",
@@ -232,6 +252,16 @@
    "portada": "img/portadas/shakespeare-el-mercader-de-venecia.jpg"
   },
   {
+   "id": "shakespeare-macbeth",
+   "idioma": "es",
+   "titulo": "Macbeth",
+   "autor": "William Shakespeare",
+   "epub": "libros/shakespeare-macbeth.epub",
+   "bytes": 583948,
+   "sha": "1a2a95ead49c451318870524e45d426e0365970e58974b520ac8257445f9ed8b",
+   "portada": "img/portadas/shakespeare-macbeth.jpg"
+  },
+  {
    "id": "cervantes-don-quijote",
    "idioma": "es",
    "titulo": "Don Quijote de la Mancha",
@@ -240,6 +270,106 @@
    "bytes": 1603241,
    "sha": "1776cf00a01cfc69a0cc014749bacb53bcd70d08e17a9385c11543dd7fc27778",
    "portada": "img/portadas/cervantes-don-quijote.jpg"
+  },
+  {
+   "id": "lope-de-vega-arte-nuevo-de-hacer-comedias",
+   "idioma": "es",
+   "titulo": "El arte nuevo de hacer comedias",
+   "autor": "Lope de Vega",
+   "epub": "libros/lope-de-vega-arte-nuevo-de-hacer-comedias.epub",
+   "bytes": 505811,
+   "sha": "0e530628574e2e5135318d317cfe848aa5bc287e8d311d0efc80cc503ebfa793",
+   "portada": "img/portadas/lope-de-vega-arte-nuevo-de-hacer-comedias.jpg"
+  },
+  {
+   "id": "lope-de-vega-peribanez",
+   "idioma": "es",
+   "titulo": "Peribáñez y el comendador de Ocaña",
+   "autor": "Lope de Vega",
+   "epub": "libros/lope-de-vega-peribanez.epub",
+   "bytes": 494935,
+   "sha": "fbf61dd355a60043bbb6478d59ea1c0d84a1eb8aa532b4a677041e6768d62417",
+   "portada": "img/portadas/lope-de-vega-peribanez.jpg"
+  },
+  {
+   "id": "lope-de-vega-la-dama-boba",
+   "idioma": "es",
+   "titulo": "La dama boba",
+   "autor": "Lope de Vega",
+   "epub": "libros/lope-de-vega-la-dama-boba.epub",
+   "bytes": 397271,
+   "sha": "28e4c5fd89f0c5df2cb713857945bcd9850df3ea0ab27723f6b2ee47c33e7801",
+   "portada": "img/portadas/lope-de-vega-la-dama-boba.jpg"
+  },
+  {
+   "id": "cervantes-viaje-al-parnaso",
+   "idioma": "es",
+   "titulo": "Viaje al Parnaso",
+   "autor": "Miguel de Cervantes",
+   "epub": "libros/cervantes-viaje-al-parnaso.epub",
+   "bytes": 651138,
+   "sha": "989e0c4cdde74213f2f2fd84823c3b7202627d1cd4299440307f7d7d706347a4",
+   "portada": "img/portadas/cervantes-viaje-al-parnaso.jpg"
+  },
+  {
+   "id": "calderon-el-principe-constante",
+   "idioma": "es",
+   "titulo": "El príncipe constante",
+   "autor": "Pedro Calderón de la Barca",
+   "epub": "libros/calderon-el-principe-constante.epub",
+   "bytes": 489961,
+   "sha": "570602bc7027ceb468082d2c7108db2fb650491fc70c216cbd895dd7ab3ffbce",
+   "portada": "img/portadas/calderon-el-principe-constante.jpg"
+  },
+  {
+   "id": "calderon-la-dama-duende",
+   "idioma": "es",
+   "titulo": "La dama duende",
+   "autor": "Pedro Calderón de la Barca",
+   "epub": "libros/calderon-la-dama-duende.epub",
+   "bytes": 418108,
+   "sha": "b90ac0844f80d0a170ebef1b8a118fba675b40f79d3a6faf5d5963c9712f52b5",
+   "portada": "img/portadas/calderon-la-dama-duende.jpg"
+  },
+  {
+   "id": "lope-el-castigo-sin-venganza",
+   "idioma": "es",
+   "titulo": "El castigo sin venganza",
+   "autor": "Lope de Vega",
+   "epub": "libros/lope-el-castigo-sin-venganza.epub",
+   "bytes": 465602,
+   "sha": "3057ac673e8d815318c55025ee84787222493e2fbe553929fddbe0d15030e8d9",
+   "portada": "img/portadas/lope-el-castigo-sin-venganza.jpg"
+  },
+  {
+   "id": "calderon-casa-con-dos-puertas",
+   "idioma": "es",
+   "titulo": "Casa con dos puertas, mala es de guardar",
+   "autor": "Pedro Calderón de la Barca",
+   "epub": "libros/calderon-casa-con-dos-puertas.epub",
+   "bytes": 490954,
+   "sha": "093aea4648720d25c5c662d716dc2669a4b5e5bb8d1f4d6905f1419e1ca78996",
+   "portada": "img/portadas/calderon-casa-con-dos-puertas.jpg"
+  },
+  {
+   "id": "lope-la-gatomaquia",
+   "idioma": "es",
+   "titulo": "La gatomaquia",
+   "autor": "Lope de Vega",
+   "epub": "libros/lope-la-gatomaquia.epub",
+   "bytes": 404367,
+   "sha": "c05366b93bc53588a56c815c9b7e3f6a18cd674666c8f10fe4d1607f29d76462",
+   "portada": "img/portadas/lope-la-gatomaquia.jpg"
+  },
+  {
+   "id": "calderon-el-gran-teatro-del-mundo",
+   "idioma": "es",
+   "titulo": "El gran teatro del mundo",
+   "autor": "Pedro Calderón de la Barca",
+   "epub": "libros/calderon-el-gran-teatro-del-mundo.epub",
+   "bytes": 474500,
+   "sha": "541e693ff2480a834354b2cc0a551a6545e47887cb38b6bbe7a9f2b80c546736",
+   "portada": "img/portadas/calderon-el-gran-teatro-del-mundo.jpg"
   },
   {
    "id": "calderon-la-vida-es-sueno",
@@ -302,6 +432,86 @@
    "portada": "img/portadas/juan-de-la-cruz-cantico-espiritual.jpg"
   },
   {
+   "id": "calderon-el-alcalde-de-zalamea",
+   "idioma": "es",
+   "titulo": "El alcalde de Zalamea",
+   "autor": "Pedro Calderón de la Barca",
+   "epub": "libros/calderon-el-alcalde-de-zalamea.epub",
+   "bytes": 460003,
+   "sha": "869bb4d326410ab2210cdc60752580a592ecdb045f2752fb060b77d66af49d45",
+   "portada": "img/portadas/calderon-el-alcalde-de-zalamea.jpg"
+  },
+  {
+   "id": "velez-de-guevara-el-diablo-cojuelo",
+   "idioma": "es",
+   "titulo": "El diablo cojuelo",
+   "autor": "Luis Vélez de Guevara",
+   "epub": "libros/velez-de-guevara-el-diablo-cojuelo.epub",
+   "bytes": 648257,
+   "sha": "7effe3561bd5bc17c9ba98cec4b5c7dd5d4742e477f10203f47dab4caef4f00a",
+   "portada": "img/portadas/velez-de-guevara-el-diablo-cojuelo.jpg"
+  },
+  {
+   "id": "swift-una-modesta-proposicion",
+   "idioma": "es",
+   "titulo": "Una modesta proposición",
+   "autor": "Jonathan Swift",
+   "epub": "libros/swift-una-modesta-proposicion.epub",
+   "bytes": 481335,
+   "sha": "27e8016eb68a1758ceb2a0d898fbb97bc8427065f4cc1eb23b3abe6553f71077",
+   "portada": "img/portadas/swift-una-modesta-proposicion.jpg"
+  },
+  {
+   "id": "moratin-la-derrota-de-los-pedantes",
+   "idioma": "es",
+   "titulo": "La derrota de los pedantes",
+   "autor": "Leandro Fernández de Moratín",
+   "epub": "libros/moratin-la-derrota-de-los-pedantes.epub",
+   "bytes": 471681,
+   "sha": "4992f2207330a581b2f51c2422a60b4f70daad22b6f7bf8d11aab592f9a6858d",
+   "portada": "img/portadas/moratin-la-derrota-de-los-pedantes.jpg"
+  },
+  {
+   "id": "moratin-el-si-de-las-ninas",
+   "idioma": "es",
+   "titulo": "El sí de las niñas",
+   "autor": "Leandro Fernández de Moratín",
+   "epub": "libros/moratin-el-si-de-las-ninas.epub",
+   "bytes": 497893,
+   "sha": "fe835abe449d994fc38f57c3a7363c186edce111e8a7de1f029dce5de6f9d081",
+   "portada": "img/portadas/moratin-el-si-de-las-ninas.jpg"
+  },
+  {
+   "id": "irving-rip-van-winkle",
+   "idioma": "es",
+   "titulo": "Rip Van Winkle",
+   "autor": "Washington Irving",
+   "epub": "libros/irving-rip-van-winkle.epub",
+   "bytes": 429238,
+   "sha": "85909bb7167da8e68064cdde1d6d035c68bcd2c9ecf73234b047ff1a11d6d8ca",
+   "portada": "img/portadas/irving-rip-van-winkle.jpg"
+  },
+  {
+   "id": "irving-la-leyenda-de-sleepy-hollow",
+   "idioma": "es",
+   "titulo": "La leyenda del Valle Encantado",
+   "autor": "Washington Irving",
+   "epub": "libros/irving-la-leyenda-de-sleepy-hollow.epub",
+   "bytes": 468548,
+   "sha": "2aa5296725285913abe540678a53515276993ff0f0fff64a57609a4701b8430a",
+   "portada": "img/portadas/irving-la-leyenda-de-sleepy-hollow.jpg"
+  },
+  {
+   "id": "pushkin-la-dama-de-pique",
+   "idioma": "es",
+   "titulo": "La dama de pique",
+   "autor": "Aleksandr Pushkin",
+   "epub": "libros/pushkin-la-dama-de-pique.epub",
+   "bytes": 442127,
+   "sha": "cc155f69e34cff22ecabb2510a7e3a20ef044fbba63bb49330806bf2df7f128f",
+   "portada": "img/portadas/pushkin-la-dama-de-pique.jpg"
+  },
+  {
    "id": "pushkin-la-hija-del-capitan",
    "idioma": "es",
    "titulo": "La hija del capitán",
@@ -312,6 +522,26 @@
    "portada": "img/portadas/pushkin-la-hija-del-capitan.jpg"
   },
   {
+   "id": "zorrilla-don-juan-tenorio",
+   "idioma": "es",
+   "titulo": "Don Juan Tenorio",
+   "autor": "José Zorrilla",
+   "epub": "libros/zorrilla-don-juan-tenorio.epub",
+   "bytes": 516292,
+   "sha": "59a69c656a589d0a8fb1710b745fdaab333c5490e6b39ff939b5409ae58d2cb3",
+   "portada": "img/portadas/zorrilla-don-juan-tenorio.jpg"
+  },
+  {
+   "id": "fernan-caballero-el-alcazar-de-sevilla",
+   "idioma": "es",
+   "titulo": "El Alcázar de Sevilla",
+   "autor": "Fernán Caballero (Cecilia Böhl de Faber)",
+   "epub": "libros/fernan-caballero-el-alcazar-de-sevilla.epub",
+   "bytes": 435577,
+   "sha": "8fbb15437caaab232d726e57eff724b2cb2b557e3ce6a8f0cc9065c9a63b53b0",
+   "portada": "img/portadas/fernan-caballero-el-alcazar-de-sevilla.jpg"
+  },
+  {
    "id": "hugo-los-miserables",
    "idioma": "es",
    "titulo": "Los miserables",
@@ -320,6 +550,46 @@
    "bytes": 1526393,
    "sha": "d3bd7a73fab3b2d0d80287738961f81cbef9df97a2aeb7bcbb0cbdb06669bcb0",
    "portada": "img/portadas/hugo-los-miserables.jpg"
+  },
+  {
+   "id": "flaubert-leyenda-san-julian",
+   "idioma": "es",
+   "titulo": "La leyenda de San Julián el Hospitalario",
+   "autor": "Gustave Flaubert",
+   "epub": "libros/flaubert-leyenda-san-julian.epub",
+   "bytes": 402965,
+   "sha": "e9ab71cc2a73d9c652d20d49aff6f484b1f705d97ef9715c909b05b49808b6f2",
+   "portada": "img/portadas/flaubert-leyenda-san-julian.jpg"
+  },
+  {
+   "id": "flaubert-un-corazon-sencillo",
+   "idioma": "es",
+   "titulo": "Un corazón sencillo",
+   "autor": "Gustave Flaubert",
+   "epub": "libros/flaubert-un-corazon-sencillo.epub",
+   "bytes": 390038,
+   "sha": "a029056e91b4abb39ca38d3fece6ec16d2cd5e80f6daece5c025969618687613",
+   "portada": "img/portadas/flaubert-un-corazon-sencillo.jpg"
+  },
+  {
+   "id": "dario-cantos-de-vida-y-esperanza",
+   "idioma": "es",
+   "titulo": "Cantos de vida y esperanza, Los cisnes y otros poemas",
+   "autor": "Rubén Darío",
+   "epub": "libros/dario-cantos-de-vida-y-esperanza.epub",
+   "bytes": 464035,
+   "sha": "9c6f1783cc1d4148cfb6110024a8b5500708f4cc37e23d71b6b2aaf0de158772",
+   "portada": "img/portadas/dario-cantos-de-vida-y-esperanza.jpg"
+  },
+  {
+   "id": "guiraldes-don-segundo-sombra",
+   "idioma": "es",
+   "titulo": "Don Segundo Sombra",
+   "autor": "Ricardo Güiraldes",
+   "epub": "libros/guiraldes-don-segundo-sombra.epub",
+   "bytes": 581613,
+   "sha": "59d8efe7d23178fbc50990b230e4ec030af36482d9c460de3b1707762fed276f",
+   "portada": "img/portadas/guiraldes-don-segundo-sombra.jpg"
   },
   {
    "id": "austen-emma",
@@ -550,6 +820,26 @@
    "bytes": 438253,
    "sha": "fea698ed5b1ccd0fd8cc9649512b3a9c8a317e59d18d7d271ec2087bc03d8ace",
    "portada": "img/portadas/ligorio-visitas-al-santisimo-sacramento-y-a-maria-santisima.jpg"
+  },
+  {
+   "id": "hartzenbusch-los-amantes-de-teruel",
+   "idioma": "es",
+   "titulo": "Los amantes de Teruel",
+   "autor": "Juan Eugenio Hartzenbusch",
+   "epub": "libros/hartzenbusch-los-amantes-de-teruel.epub",
+   "bytes": 534874,
+   "sha": "88b0d5bc52343a151f9746af524e0734325b3c062ac8515a9610d065b6a55132",
+   "portada": "img/portadas/hartzenbusch-los-amantes-de-teruel.jpg"
+  },
+  {
+   "id": "lope-de-vega-la-moza-de-cantaro",
+   "idioma": "es",
+   "titulo": "La moza de cántaro",
+   "autor": "Lope de Vega",
+   "epub": "libros/lope-de-vega-la-moza-de-cantaro.epub",
+   "bytes": 402600,
+   "sha": "272ed05c3436f33b4a140aa009eafc58340b56a00b68beb29e9e2a86315b8369",
+   "portada": "img/portadas/lope-de-vega-la-moza-de-cantaro.jpg"
   },
   {
    "id": "doyle-las-aventuras-de-sherlock-holmes",
@@ -1400,6 +1690,116 @@
    "bytes": 467564,
    "sha": "ee3296bb94da9cc2d1032d89a341ba3c7fde62023cba8ae5b8fc5b860aa54c6b",
    "portada": "img/portadas/juan-de-la-cruz-poesias.jpg"
+  },
+  {
+   "id": "maupassant-el-collar",
+   "idioma": "es",
+   "titulo": "El collar",
+   "autor": "Guy de Maupassant",
+   "epub": "libros/maupassant-el-collar.epub",
+   "bytes": 406586,
+   "sha": "7bec3e50dcc5b1636ad829aa40a382c6b9a851271ec02ecffcd742e0f5d0ce5a",
+   "portada": "img/portadas/maupassant-el-collar.jpg"
+  },
+  {
+   "id": "maupassant-el-mendigo",
+   "idioma": "es",
+   "titulo": "El mendigo",
+   "autor": "Guy de Maupassant",
+   "epub": "libros/maupassant-el-mendigo.epub",
+   "bytes": 358407,
+   "sha": "38ff4dfa049127df7137a21b34d6021dd857f62e7896c1a8c6db1e5b78e30722",
+   "portada": "img/portadas/maupassant-el-mendigo.jpg"
+  },
+  {
+   "id": "maupassant-el-tic",
+   "idioma": "es",
+   "titulo": "El tic",
+   "autor": "Guy de Maupassant",
+   "epub": "libros/maupassant-el-tic.epub",
+   "bytes": 517961,
+   "sha": "e8a1857021dfe83440cff70b4a97fceb8753f8072dd702c07eb6618eef221113",
+   "portada": "img/portadas/maupassant-el-tic.jpg"
+  },
+  {
+   "id": "maupassant-la-cuestion-del-latin",
+   "idioma": "es",
+   "titulo": "La cuestión del latín",
+   "autor": "Guy de Maupassant",
+   "epub": "libros/maupassant-la-cuestion-del-latin.epub",
+   "bytes": 460301,
+   "sha": "bb12ff3db83294f8ad033c145c09869f1922ded929498bba8b5c96c8d642b8b0",
+   "portada": "img/portadas/maupassant-la-cuestion-del-latin.jpg"
+  },
+  {
+   "id": "maupassant-los-prisioneros",
+   "idioma": "es",
+   "titulo": "Los prisioneros",
+   "autor": "Guy de Maupassant",
+   "epub": "libros/maupassant-los-prisioneros.epub",
+   "bytes": 401817,
+   "sha": "f4fae13e95d75eeeae506d351c5a0279a3943b0b9cd86406b2d03c68be30ab94",
+   "portada": "img/portadas/maupassant-los-prisioneros.jpg"
+  },
+  {
+   "id": "maupassant-toine",
+   "idioma": "es",
+   "titulo": "Toine",
+   "autor": "Guy de Maupassant",
+   "epub": "libros/maupassant-toine.epub",
+   "bytes": 416500,
+   "sha": "4c401caae968c53c812f8786f807018c4779cf32b1126f54f3880ccec1397fe5",
+   "portada": "img/portadas/maupassant-toine.jpg"
+  },
+  {
+   "id": "wilde-el-abanico-de-lady-windermere",
+   "idioma": "es",
+   "titulo": "El abanico de Lady Windermere",
+   "autor": "Oscar Wilde",
+   "epub": "libros/wilde-el-abanico-de-lady-windermere.epub",
+   "bytes": 512433,
+   "sha": "cdddae32f23400721ba7c7bdb1627c182f1ff663d38438a8ce6908a0b3945f30",
+   "portada": "img/portadas/wilde-el-abanico-de-lady-windermere.jpg"
+  },
+  {
+   "id": "wilde-el-millonario-modelo",
+   "idioma": "es",
+   "titulo": "El millonario modelo",
+   "autor": "Oscar Wilde",
+   "epub": "libros/wilde-el-millonario-modelo.epub",
+   "bytes": 449661,
+   "sha": "cb485b257d8f64a3c5b84c6a6d4d0b8c3723c66cae613b00d5c638476c218781",
+   "portada": "img/portadas/wilde-el-millonario-modelo.jpg"
+  },
+  {
+   "id": "wilde-el-ruisenor-y-la-rosa",
+   "idioma": "es",
+   "titulo": "El ruiseñor y la rosa",
+   "autor": "Oscar Wilde",
+   "epub": "libros/wilde-el-ruisenor-y-la-rosa.epub",
+   "bytes": 442846,
+   "sha": "181d1f46d1e364cf6b1da592b7faf71e4496f0276e189c3d1d11be1f81f1f73f",
+   "portada": "img/portadas/wilde-el-ruisenor-y-la-rosa.jpg"
+  },
+  {
+   "id": "tolstoi-cuanta-tierra-necesita-un-hombre",
+   "idioma": "es",
+   "titulo": "¿Cuánta tierra necesita un hombre?",
+   "autor": "León Tolstói",
+   "epub": "libros/tolstoi-cuanta-tierra-necesita-un-hombre.epub",
+   "bytes": 416931,
+   "sha": "69ecea2774796b0606ba9d3f9d6916b83396e75a957e80db9e4838bbc8e8611f",
+   "portada": "img/portadas/tolstoi-cuanta-tierra-necesita-un-hombre.jpg"
+  },
+  {
+   "id": "tolstoi-la-muerte-de-ivan-ilich",
+   "idioma": "es",
+   "titulo": "La muerte de Iván Ilich",
+   "autor": "León Tolstói",
+   "epub": "libros/tolstoi-la-muerte-de-ivan-ilich.epub",
+   "bytes": 421504,
+   "sha": "af8b491eac09511d628743d9b3a19e29109ef91b92d34214c1ed59a3de6840b0",
+   "portada": "img/portadas/tolstoi-la-muerte-de-ivan-ilich.jpg"
   },
   {
    "id": "imitacion-de-cristo",

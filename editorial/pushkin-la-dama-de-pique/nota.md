@@ -1,0 +1,3 @@
+Traducción íntegra del ruso, cotejada con la primera publicación de marzo de 1834. Se conservan los epígrafes, las seis secciones y la conclusión, incluida la diferencia entre las dos fórmulas de Hermann. La traducción histórica de Julián Juderías se mantiene como enlace independiente en la ficha. El impreso presenta algunas lecturas que se conservan: menciona cuatro hijos y, a continuación, a los tres jugadores; en el capítulo II, en tres pasajes llama «princesa» al personaje presentado como condesa.
+
+Traducción de Proyecto Fénix, con asistencia de inteligencia artificial. Edición al cuidado de Tomás Alcalde.

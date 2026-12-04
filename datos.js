@@ -30,7 +30,7 @@
 //   libre (p. ej. una fotografía CC BY-SA de Commons): aviso dice la licencia.
 
 window.FENIX = {
-  actualizado: "3-dic-2026", // poner la fecha al cambiar el catálogo
+  actualizado: "4-dic-2026", // poner la fecha al cambiar el catálogo
   contacto: {
     // Destino de los formularios (FormSubmit). Cambiarlo aquí si se usa otra casilla.
     formularios: "https://formsubmit.co/ajax/talcaldeg@gmail.com",
@@ -2038,7 +2038,7 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Breve escrito en el que Jenofonte explica por qué Sócrates, ante el tribunal que lo juzgó en Atenas, habló con serena altivez y no buscó la clemencia de los jueces. El autor reúne lo que le contaron quienes estuvieron presentes para defender la memoria de su maestro. Sócrates aparece tranquilo ante la posibilidad de morir, convencido de que su vida estuvo bien empleada. La edición incluye la introducción y las notas del traductor, Antonio González Garbín."},
       porque: {"es":"Es el mismo juicio que cuenta Platón, visto por otro discípulo: más práctico y anecdótico, con un Sócrates convencido de que obrar con honestidad vale más que salvar la vida. Es breve y sirve a quien quiere comparar testimonios o ver cómo se enfrenta una condena injusta con serenidad. Va bien después de la versión de Platón.","en":"It is the same trial Plato describes, seen by another disciple: more practical and anecdotal, with a Socrates convinced that acting honestly matters more than saving his own life. It is short, and it suits anyone who wants to compare witnesses or see how a man faces an unjust sentence with calm. It reads well after Plato's version."},
-      imagen: {"src": "img/portadas/jenofonte-apologia-de-socrates.jpg", "credito": {"es": "Leo von Klenze, «Vista ideal de la Acrópolis y el Areópago de Atenas», 1846", "en": "Leo von Klenze, «Ideal View of the Acropolis and the Areopagus in Athens», 1846"}, "url": "https://commons.wikimedia.org/wiki/File:Leo-von-klenze-ideale-ansicht-der-akropolis-und-des-areopag-in-athen.jpg"},
+      imagen: {"src": "img/portadas/jenofonte-apologia-de-socrates.jpg", "credito": {"es": "Artista romano no identificado, Gema de cornalina grabada con un retrato de Sócrates, hacia el siglo I a. C.–siglo I d. C. The Metropolitan Museum of Art, Nueva York, donación de John Taylor Johnston, 1881 (81.6.81). Dominio público (CC0).", "en": "Unidentified Roman artist, Carnelian engraved gem with a portrait of Sokrates, ca. 1st century BCE–1st century CE. The Metropolitan Museum of Art, New York, Gift of John Taylor Johnston, 1881 (81.6.81). Public domain (CC0)."}, "url": "https://www.metmuseum.org/art/collection/search/244952"},
       citas: [
         "¿Por ventura querríais mejor verme morir con justicia que con inocencia?",
         "Mi conciencia me dice, y es mi más dulce satisfacción, que he vivido de una manera justa y religiosa.",
@@ -2046,10 +2046,10 @@ window.FENIX = {
         "Preferiré morir antes que mendigar servilmente que se me otorgue la prolongación de una vida cien veces peor que la muerte.",
         "Estoy seguro que el tiempo pasado y los siglos venideros atestiguarán que no he hecho mal a nadie, que a nadie he pervertido, sino que he sido benéfico con mis discípulos, enseñándoles de buen grado lo bueno que he podido."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/La_Apolog%C3%ADa_de_S%C3%B3crates"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=La_Apolog%C3%ADa_de_S%C3%B3crates"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=La_Apolog%C3%ADa_de_S%C3%B3crates"}],
-      fuente: {"texto": "Edición de Madrid, 1889 (Imprenta de Iniesta, Biblioteca Andaluza), traducción de Antonio González Garbín, transcrita en es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/La_Apolog%C3%ADa_de_S%C3%B3crates"},
+      archivos: {"epub": "libros/jenofonte-apologia-de-socrates.epub", "pdf": "libros/jenofonte-apologia-de-socrates.pdf"},
+      fuente: {"texto": "La Antígona de Sófocles, La Apología de Sócrates, Las poetisas de Lesbos, Antonio González Garbín, Madrid, Iniesta, 1889; ejemplar de la Universidad de Sevilla", "url": "https://archive.org/details/HCa096013"},
       delibris: {"valor": 6, "genero": "Pensamiento", "url": "https://www.delibris.org/es/apologia-de-socrates-0"},
+      editorial: {"es": "Edición de Proyecto Fénix, sobre La Antígona de Sófocles, La Apología de Sócrates, Las poetisas de Lesbos, Antonio González Garbín, Madrid, Iniesta, 1889; ejemplar de la Universidad de Sevilla.", "en": "Proyecto Fénix edition, based on La Antígona de Sófocles, La Apología de Sócrates, Las poetisas de Lesbos, Antonio González Garbín, Madrid, Iniesta, 1889; ejemplar de la Universidad de Sevilla."},
       parecidos: ["acosta-historia-natural-y-moral-de-las-indias", "lope-de-vega-arte-nuevo-de-hacer-comedias", "swift-una-modesta-proposicion"]
     },
     {
@@ -2153,16 +2153,16 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Comedia de Cervantes en cuatro jornadas, inspirada en los años en que estuvo cautivo en Argel. Muestra la vida de los cristianos esclavos, con sus penas, su fe y sus amores, junto a personajes alegóricos como la Ocasión y la Necesidad. Entre los personajes figura un soldado llamado Saavedra, que recuerda al propio autor. Es una de las primeras obras teatrales de Cervantes. Se ofrece en la edición de Calpe de 1922, con notas."},
       porque: {"es":"Es la ocasión de leer a Cervantes antes de la fama, hablando de lo que vivió en carne propia. Ayuda a quien conoce solo el Quijote a ver de dónde sale su mirada compasiva, y recuerda lo que significaron la fe y la esperanza para un hombre encerrado.","en":"A chance to read Cervantes before his fame, writing about what he lived through himself. It helps anyone who knows only his famous novel see where his compassionate eye comes from, and it recalls what faith and hope meant to a man held in captivity."},
-      imagen: {"src": "img/portadas/cervantes-el-trato-de-argel.jpg", "credito": {"es": "Georg Braun y Franz Hogenberg, «Vista de Argel», c. 1575", "en": "Georg Braun and Franz Hogenberg, “View of Algiers”, c. 1575"}, "url": "https://commons.wikimedia.org/wiki/File:Braun_Hogenberg_Algiers.tif"},
+      imagen: {"src": "img/portadas/cervantes-el-trato-de-argel.jpg", "credito": {"es": "Cornelis Anthonisz., La ciudad de Argel (De stadt van Aelgier), 1542, xilografía coloreada a mano. Rijksmuseum, Ámsterdam, adquirida con apoyo de la Vereniging Rembrandt (RP-P-1932-123). Dominio público.", "en": "Cornelis Anthonisz., The City of Algiers (De stadt van Aelgier), 1542, hand-colored woodcut. Rijksmuseum, Amsterdam, purchased with support from the Vereniging Rembrandt (RP-P-1932-123). Public domain."}, "url": "https://www.rijksmuseum.nl/en/collection/object/Beleg-van-Algiers-1541--2293a9b631bdd04c3c8d6811fc432e26"},
       citas: [
         "¡Oh purgatorio en la vida, infierno puesto en el mundo, mal que no tiene segundo, estrecho do no hay salida!",
         "Yo moriré, por lo que al alma toca, antes que hacer lo que mi ama quiere; firme he de estar cual bien fundada roca que en torno el viento, el mar combate y hiere. Que sea mi vida mucha, o que sea poca, importa poco; sólo el que bien muere puede decir que tiene larga vida, y el que mal, una muerte sin medida.",
         "A la triste fortuna alegre cara debe mostrar el pecho generoso: que a cualquier mal buen ánimo repara."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/El_trato_de_Argel_(1922)"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=El_trato_de_Argel_%281922%29"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=El_trato_de_Argel_%281922%29"}],
-      fuente: {"texto": "Edición de Madrid, 1922 (Calpe, Colección Universal, «Comedias»), transcrita en es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/El_trato_de_Argel_(1922)"},
+      archivos: {"epub": "libros/cervantes-el-trato-de-argel.epub", "pdf": "libros/cervantes-el-trato-de-argel.pdf"},
+      fuente: {"texto": "Miguel de Cervantes, El trato de Argel, en Comedias, Madrid, Calpe, 1922, Colección Universal 644–646. Preliminar y pp. 9–136; BNE bimo0000658986", "url": "https://commons.wikimedia.org/wiki/File:Comedias_-_El_trato_de_Argel_-_El_cerco_de_Numancia_(1922).pdf"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-trato-de-argel"},
+      editorial: {"es": "Edición de Proyecto Fénix, sobre Miguel de Cervantes, El trato de Argel, en Comedias, Madrid, Calpe, 1922, Colección Universal 644–646. Preliminar y pp. 9–136; BNE bimo0000658986.", "en": "Proyecto Fénix edition, based on Miguel de Cervantes, El trato de Argel, en Comedias, Madrid, Calpe, 1922, Colección Universal 644–646. Preliminar y pp. 9–136; BNE bimo0000658986."},
       parecidos: ["cervantes-don-quijote", "cervantes-novelas-ejemplares", "cervantes-viaje-al-parnaso"]
     },
     {
@@ -2462,24 +2462,23 @@ window.FENIX = {
     {
       id: "shakespeare-macbeth",
       titulo: "Macbeth",
-      autor: "William Shakespeare (trad. Marcelino Menéndez y Pelayo)",
+      autor: "William Shakespeare",
       anio: "1603",
       idioma: "es",
       categoria: "teatro",
       recomendado: false,
-      resumen: {"es": "Tragedia de Shakespeare en cinco actos. Macbeth, un valiente general escocés, recibe de unas brujas una profecía que despierta en él y en su esposa una ambición sin freno. A partir de ahí, la obra sigue cómo la sed de poder lo arrastra a la culpa, la desconfianza y el miedo. Se ofrece en la traducción de Marcelino Menéndez y Pelayo, publicada en Barcelona en 1881."},
+      resumen: {"es": "La profecía de tres brujas promete la corona a un general escocés. Su ambición y la de su esposa lo llevan al crimen y a una cadena de sospechas, culpa y violencia. Traducción íntegra de Proyecto Fénix, directa del inglés.", "en": "Three witches promise the crown to a Scottish general. His ambition and his wife’s lead him to murder, suspicion, guilt and violence. An unabridged Spanish translation from the English by Proyecto Fénix."},
       porque: {"es":"Una advertencia tan breve como eficaz sobre lo que la ambición hace al que la consiente. Se lee de un tirón, con ritmo de novela negra, y deja una pregunta incómoda: cuántas pequeñas concesiones bastan para que un hombre honrado ya no se reconozca.","en":"A warning as brief as it is effective about what ambition does to the man who indulges it. It reads in one go, with the pace of a thriller, and leaves an uncomfortable question: how many small concessions does it take before an honest man no longer recognizes himself."},
-      imagen: {"src": "img/portadas/shakespeare-macbeth.jpg", "credito": {"es": "Henry Fuseli, «Macbeth, Banquo y las brujas», c. 1793-1794", "en": "Henry Fuseli, “Macbeth, Banquo and the Witches”, c. 1793-1794"}, "url": "https://commons.wikimedia.org/wiki/File:Henry_Fuseli_(1741-1825)_-_Macbeth,_Banquo_and_the_Witches_(from_William_Shakespeare's_'Macbeth',_Act_I,_Scene_iii)_-_486261_-_National_Trust.jpg"},
+      imagen: {"src": "img/portadas/shakespeare-macbeth.jpg", "credito": {"es": "«Lady Macbeth en la cámara de Duncan», ilustración junto a la p. 134 de Dramas de Guillermo Shakspeare, t. I, Biblioteca Arte y Letras, Barcelona, 1881.", "en": "“Lady Macbeth in Duncan’s Chamber,” illustration by p. 134 in Dramas de Guillermo Shakspeare, vol. I, Biblioteca Arte y Letras, Barcelona, 1881."}, "url": "https://commons.wikimedia.org/wiki/File:Dramas_de_Guillermo_Shakespeare.djvu"},
       citas: [
-        "Esa engañosa palabra mañana, mañana, mañana nos va llevando por días al sepulcro, y la falaz lumbre del ayer ilumina al necio hasta que cae en la fosa. ¡Apágate ya, luz de mi vida! ¿Qué es la vida sino una sombra, un histrión que pasa por el teatro, y a quien se olvida después, o la vana y ruidosa fábula de un necio?",
-        "La ambición me impele a escalar la cima, ¿pero rodaré por la pendiente opuesta?",
-        "¡Horror contra naturaleza! ¡La ambición se devora a sí misma!",
-        "No bastaría todo el Océano para lavar la sangre de mis dedos. Ellos bastarían para enrojecerle y mancharle."
+        "Mañana, y mañana, y mañana: / se arrastra con ese paso mezquino de un día a otro / hasta la última sílaba del tiempo registrado.",
+        "¿Quién no ha nacido de mujer? / A ese debo temer, o a nadie.",
+        "La vida no es más que una sombra que camina: un pobre actor / que, durante su hora en escena, se pavonea y se agita, / y después no se le oye más."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/Macbeth_(Men%C3%A9ndez_y_Pelayo_tr.)"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=Macbeth_%28Men%C3%A9ndez_y_Pelayo_tr.%29"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=Macbeth_%28Men%C3%A9ndez_y_Pelayo_tr.%29"}],
-      fuente: {"texto": "Traducción de Marcelino Menéndez y Pelayo (Dramas de Guillermo Shakespeare, Barcelona, 1881), transcrita en es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/Macbeth_(Men%C3%A9ndez_y_Pelayo_tr.)"},
+      archivos: {"epub": "libros/shakespeare-macbeth.epub", "pdf": "libros/shakespeare-macbeth.pdf"},
+      fuente: {"texto": "Traducción directa del inglés. Edición digital Project Gutenberg n.º 1533, cotejada con el texto de Folger Shakespeare Library", "url": "https://www.gutenberg.org/ebooks/1533"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/macbeth"},
+      editorial: {"es": "Traducción de Proyecto Fénix, directa del original (Traducción directa del inglés. Edición digital Project Gutenberg n.º 1533, cotejada con el texto de Folger Shakespeare Library).", "en": "A Proyecto Fénix translation made directly from the original (Traducción directa del inglés. Edición digital Project Gutenberg n.º 1533, cotejada con el texto de Folger Shakespeare Library)."},
       parecidos: ["shakespeare-como-gusteis", "shakespeare-el-mercader-de-venecia", "shakespeare-enrique-iv"]
     },
     {
@@ -2539,7 +2538,7 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Poema didáctico en verso en el que Lope de Vega explica, ante una academia madrileña, cómo escribir comedias para el público de su tiempo. Defiende la mezcla de lo trágico y lo cómico, la división en tres actos y la variedad de metros según la situación. Con humor y desenfado, discute además las reglas de los antiguos y justifica por qué el teatro nuevo busca agradar al espectador. Es un texto clave para entender el teatro español del Siglo de Oro."},
       porque: {"es":"Para quien escribe, dirige o simplemente va al teatro, y quiere saber qué busca el público y por qué. Es breve y está escrito con gracia, así que se lee de una sentada. Muestra a un autor que defiende su oficio con franqueza y sin solemnidad, y ayuda a ver mejor las comedias del Siglo de Oro.","en":"For anyone who writes, directs or simply goes to the theatre and wants to know what audiences look for and why. It is short and written with charm, so it can be read in one sitting. It shows an author defending his craft frankly and without solemnity, and it helps you see Golden Age plays more clearly."},
-      imagen: {"src": "img/portadas/lope-de-vega-arte-nuevo-de-hacer-comedias.jpg", "credito": {"es": "Antoine Watteau, «Los comediantes italianos», c. 1720", "en": "Antoine Watteau, “The Italian Comedians”, c. 1720"}, "url": "https://commons.wikimedia.org/wiki/File:Antoine_Watteau,_The_Italian_Comedians,_probably_1720,_NGA_32687.jpg"},
+      imagen: {"src": "img/portadas/lope-de-vega-arte-nuevo-de-hacer-comedias.jpg", "credito": {"es": "Jacques Callot, Frontispicio de Balli di Sfessania, hacia 1622. National Gallery of Art, Washington, Colección Rosenwald (1946.21.204). Dominio público.", "en": "Jacques Callot, Frontispiece for Balli di Sfessania, c. 1622. National Gallery of Art, Washington, Rosenwald Collection (1946.21.204). Public domain."}, "url": "https://www.nga.gov/artworks/33535-frontispiece-balli-di-sfessania"},
       citas: [
         "Y cuando he de escribir una comedia, / encierro los preceptos con seis llaves, / saco a Terencio y Plauto de mi estudio / para que no me den voces, que suele / dar gritos la verdad en libros mudos",
         "porque como las paga el vulgo, es justo / hablarle en necio para darle gusto.",
@@ -2547,10 +2546,10 @@ window.FENIX = {
         "Buen ejemplo nos da naturaleza, / que por tal variedad tiene belleza.",
         "Los casos de la honra son mejores, / porque mueven con fuerza a toda gente, / con ellos las acciones virtuosas, / que la virtud es dondequiera amada"
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/El_arte_nuevo_de_hacer_comedias"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=El_arte_nuevo_de_hacer_comedias"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=El_arte_nuevo_de_hacer_comedias"}],
-      fuente: {"texto": "Transcripción de es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/El_arte_nuevo_de_hacer_comedias"},
+      archivos: {"epub": "libros/lope-de-vega-arte-nuevo-de-hacer-comedias.epub", "pdf": "libros/lope-de-vega-arte-nuevo-de-hacer-comedias.pdf"},
+      fuente: {"texto": "Rimas de Lope de Vega, Madrid, Alonso Martín, 1609, ff. 200r–210v; facsímil De Vinne Press para la Hispanic Society of America", "url": "https://archive.org/details/rimasaoradenuevo02vega"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/arte-nuevo-de-hacer-comedias"},
+      editorial: {"es": "Edición de Proyecto Fénix, sobre Rimas de Lope de Vega, Madrid, Alonso Martín, 1609, ff. 200r–210v; facsímil De Vinne Press para la Hispanic Society of America.", "en": "Proyecto Fénix edition, based on Rimas de Lope de Vega, Madrid, Alonso Martín, 1609, ff. 200r–210v; facsímil De Vinne Press para la Hispanic Society of America."},
       parecidos: ["lope-de-vega-amor-pleito-y-desafio", "lope-de-vega-ay-verdades-que-en-amor", "lope-de-vega-el-perro-del-hortelano"]
     },
     {
@@ -2563,17 +2562,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Comedia en tres actos de Lope de Vega. En plena boda del labrador Peribáñez con Casilda, un percance durante los festejos lleva al comendador de Ocaña a fijarse en la novia. El poderoso señor intenta ganarse a la joven y apartar al marido con los medios que su rango le da. La obra enfrenta el honor de un hombre del pueblo con los abusos de la nobleza, hasta un desenlace que llega ante el propio rey."},
       porque: {"es":"Para quien se pregunta qué es la dignidad de un hombre sencillo frente a un poderoso. Lope hace hablar al labrador con una altura que sorprende, y el lector sale con la idea, nada pasada de moda, de que el honor no depende del apellido.","en":"For anyone who wonders what the dignity of a plain man amounts to before a powerful one. The author lets the farmer speak with a stature that surprises, and the reader leaves with the idea, not at all outdated, that honor does not depend on a surname."},
-      imagen: {"src": "img/portadas/lope-de-vega-peribanez.jpg", "credito": {"es": "Francisco de Goya, «La boda», 1791-1792", "en": "Francisco de Goya, “The Wedding”, 1791-1792"}, "url": "https://commons.wikimedia.org/wiki/File:Goya_-_La_boda,_1791_-_1792,_P000799.jpg"},
+      imagen: {"src": "img/portadas/lope-de-vega-peribanez.jpg", "credito": {"es": "Francisco de Goya y Lucientes, Un hombre y una mujer montados en una mula, hacia 1812–1820, folio 36 del álbum Imágenes de España (F). The Metropolitan Museum of Art, Fondo Harris Brisbane Dick, 1935 (35.103.21). Dominio público (CC0).", "en": "Francisco de Goya y Lucientes, A man and a woman riding a mule, ca. 1812–1820, page 36 from the Images of Spain Album (F). The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1935 (35.103.21). Public domain (CC0)."}, "url": "https://www.metmuseum.org/art/collection/search/334021"},
       citas: [
         "Amar y honrar su marido / es letra de este abecé, / siendo buena por la B, / que es todo el bien que te pido.",
         "¡Cosa extraña! ¡Que un labrador tan humilde / estime tanto su fama!",
         "Bien decís; no me acordaba / que las partes se han de oír, / y más cuando son tan flacas.",
         "Con razón todos te llaman / don Enrique el Justiciero."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/Perib%C3%A1%C3%B1ez_y_el_comendador_de_Oca%C3%B1a"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=Perib%C3%A1%C3%B1ez_y_el_comendador_de_Oca%C3%B1a"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=Perib%C3%A1%C3%B1ez_y_el_comendador_de_Oca%C3%B1a"}],
-      fuente: {"texto": "Transcripción de es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/Perib%C3%A1%C3%B1ez_y_el_comendador_de_Oca%C3%B1a"},
+      archivos: {"epub": "libros/lope-de-vega-peribanez.epub", "pdf": "libros/lope-de-vega-peribanez.pdf"},
+      fuente: {"texto": "Peribañez y el Comendador de Ocaña, ed. Adolfo Bonilla y San Martín, Madrid, Ruiz Hermanos, 1916, pp. 3–226", "url": "https://archive.org/details/peribaezyelcomen00vega"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/peribanez-y-el-comendador-de-ocana"},
+      editorial: {"es": "Edición de Proyecto Fénix, sobre Peribañez y el Comendador de Ocaña, ed. Adolfo Bonilla y San Martín, Madrid, Ruiz Hermanos, 1916, pp. 3–226.", "en": "Proyecto Fénix edition, based on Peribañez y el Comendador de Ocaña, ed. Adolfo Bonilla y San Martín, Madrid, Ruiz Hermanos, 1916, pp. 3–226."},
       parecidos: ["lope-de-vega-amor-pleito-y-desafio", "lope-de-vega-arte-nuevo-de-hacer-comedias", "lope-de-vega-ay-verdades-que-en-amor"]
     },
     {
@@ -2632,17 +2631,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Comedia en tres actos de Lope de Vega sobre dos hermanas muy distintas: Nise, culta y presumida, y Finea, tenida por simple. Su padre ofrece una dote a cada una, y el amor y el interés mueven a los pretendientes. A medida que avanza la historia, el amor despierta en Finea una inteligencia que nadie había notado. Es una de las comedias más celebradas de Lope por su humor y por su retrato de la educación y de la discreción."},
       porque: {"es":"Una comedia para sonreír, con un fondo que anima: el amor puede despertar en una persona capacidades que nadie, ni ella misma, sospechaba. Resulta útil para quien se siente subestimado y para quien tiende a juzgar a los demás por su fama de torpes.","en":"A comedy for smiling, with an encouraging core: love can awaken in a person abilities that nobody, herself included, suspected. It helps those who feel underestimated and those who tend to judge others by their reputation for being slow."},
-      imagen: {"src": "img/portadas/lope-de-vega-la-dama-boba.jpg", "credito": {"es": "Bartolomé Esteban Murillo, «Dos mujeres en una ventana», siglo XVII", "en": "Bartolomé Esteban Murillo, “Two Women at a Window”, 17th century"}, "url": "https://commons.wikimedia.org/wiki/File:Bartolom%C3%A9_Esteban_Perez_Murillo_014FXD.jpg"},
+      imagen: {"src": "img/portadas/lope-de-vega-la-dama-boba.jpg", "credito": {"es": "Bartolomé Esteban Murillo, Dos mujeres en una ventana, hacia 1655–1660. National Gallery of Art, Washington, Colección Widener (1942.9.46). Dominio público.", "en": "Bartolomé Esteban Murillo, Two Women at a Window, c. 1655/1660. National Gallery of Art, Washington, Widener Collection (1942.9.46). Public domain."}, "url": "https://www.nga.gov/artworks/1185-two-women-window"},
       citas: [
         "Amor, señores, ha sido / aquel ingenio profundo, / que llaman alma del mundo, / y es el dotor que ha tenido / la cátedra de las ciencias; / porque solo con amor / aprende el hombre mejor / sus divinas diferencias.",
         "Amor con fuerza süave / dio al hombre el saber sentir, / dio leyes para vivir / político, honesto y grave. / Amor repúblicas hizo; / que la concordia nació / de amor, con que a ser volvió / lo que la guerra deshizo.",
         "Ya no es menester hacellos / para saber murmurallos; / que se atreve a censurallos / quien no se atreve a entendellos.",
         "Que aquí, para los discretos, / da fin La comedia boba."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/La_dama_boba"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=La_dama_boba"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=La_dama_boba"}],
-      fuente: {"texto": "Transcripción de es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/La_dama_boba"},
+      archivos: {"epub": "libros/lope-de-vega-la-dama-boba.epub", "pdf": "libros/lope-de-vega-la-dama-boba.pdf"},
+      fuente: {"texto": "Autógrafo de Lope de Vega, Madrid, 1613, BNE VITR/7/5; cotejo con The Dramatic Art of Lope de Vega, together with La dama boba, ed. Rudolph Schevill, Berkeley, Universidad de California, 1918, pp. 143–250", "url": "https://archive.org/details/dramaticartoflopsche00rich"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-dama-boba"},
+      editorial: {"es": "Edición de Proyecto Fénix, sobre Autógrafo de Lope de Vega, Madrid, 1613, BNE VITR/7/5; cotejo con The Dramatic Art of Lope de Vega, together with La dama boba, ed. Rudolph Schevill, Berkeley, Universidad de California, 1918, pp. 143–250.", "en": "Proyecto Fénix edition, based on Autógrafo de Lope de Vega, Madrid, 1613, BNE VITR/7/5; cotejo con The Dramatic Art of Lope de Vega, together with La dama boba, ed. Rudolph Schevill, Berkeley, Universidad de California, 1918, pp. 143–250."},
       parecidos: ["lope-de-vega-amor-pleito-y-desafio", "lope-de-vega-arte-nuevo-de-hacer-comedias", "lope-de-vega-ay-verdades-que-en-amor"]
     },
     {
@@ -2655,7 +2654,7 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Poema alegórico en ocho capítulos en el que Cervantes emprende un viaje imaginario hacia el monte Parnaso para defender la causa de los buenos poetas. En el camino pasa revista, con ironía y afecto, a los poetas de su época y a sus propios méritos y desengaños. El volumen de esta edición incluye también la tragedia La Numancia y la comedia El trato de Argel. Es un retrato personal del mundo literario del Siglo de Oro."},
       porque: {"es":"Para quien ya conoce el Quijote y quiere oír a Cervantes hablar de sí mismo, de sus colegas y de sus desengaños, con ironía y sin amargura. Sirve a quien gusta de la vida literaria de otra época. El tomo trae además dos piezas de teatro, que amplían la mirada sobre su obra.","en":"For readers who already know Don Quixote and want to hear Cervantes speak about himself, his colleagues and his disappointments, with irony and without bitterness. It suits anyone who enjoys the literary life of another age. The volume also includes two plays, which widen the view of his work."},
-      imagen: {"src": "img/portadas/cervantes-viaje-al-parnaso.jpg", "credito": {"es": "Rafael Sanzio, «El Parnaso», 1511", "en": "Raphael, “The Parnassus”, 1511"}, "url": "https://commons.wikimedia.org/wiki/File:Raphael_-_The_Parnassus.jpg"},
+      imagen: {"src": "img/portadas/cervantes-viaje-al-parnaso.jpg", "credito": {"es": "Hans Süss von Kulmbach, Apolo en el Parnaso, xilografía publicada en 1502. National Gallery of Art, Washington, Colección Rosenwald (1944.2.98). Dominio público.", "en": "Hans Süss von Kulmbach, Apollo on Parnasus, woodcut published in 1502. National Gallery of Art, Washington, Rosenwald Collection (1944.2.98). Public domain."}, "url": "https://www.nga.gov/artworks/30329-apollo-parnasus"},
       citas: [
         "Yo, que siempre trabajo y me desvelo / por parecer que tengo de poeta / la gracia que no quiso darme el cielo",
         "Yo corté con mi ingenio aquel vestido / con que al mundo la hermosa Galatea / salió para librarse del olvido.",
@@ -2663,10 +2662,10 @@ window.FENIX = {
         "Yo he abierto en mis Novelas un camino / por do la lengua castellana puede / mostrar con propiedad un desatino.",
         "Nunca voló la pluma humilde mía / por la región satírica, bajeza / que a infames premios y desgracias guía."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/16110.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/16110"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 16110 (edición de Antonio de Sancha, Madrid, 1784; dominio público)", "url": "https://www.gutenberg.org/ebooks/16110"},
+      archivos: {"epub": "libros/cervantes-viaje-al-parnaso.epub", "pdf": "libros/cervantes-viaje-al-parnaso.pdf"},
+      fuente: {"texto": "Viaje del Parnaso. Madrid, viuda de Alonso Martín, 1614, primera edición. Biblioteca Nacional de España R/12007", "url": "https://www.cervantesvirtual.com/nd/ark:/59851/bmc571b1"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/viaje-al-parnaso"},
+      editorial: {"es": "Edición de Proyecto Fénix, sobre Viaje del Parnaso. Madrid, viuda de Alonso Martín, 1614, primera edición. Biblioteca Nacional de España R/12007.", "en": "Proyecto Fénix edition, based on Viaje del Parnaso. Madrid, viuda de Alonso Martín, 1614, primera edición. Biblioteca Nacional de España R/12007."},
       parecidos: ["cervantes-don-quijote", "cervantes-el-trato-de-argel", "cervantes-novelas-ejemplares"]
     },
     {
@@ -2817,16 +2816,16 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Drama histórico sobre el infante don Fernando de Portugal, que tras el fracaso de la expedición a Tánger cae prisionero del rey de Fez. Los moros le ofrecen la libertad a cambio de entregar la plaza de Ceuta, y el infante rechaza el trato aun a costa de su propia vida. Entre la corte mora, la lealtad de sus compañeros y la figura de Fénix, la obra pone a prueba qué significa mantenerse constante en la fe y en el deber."},
       porque: {"es":"Para quien quiere ver la fortaleza llevada hasta el final, sin gestos de héroe de cartón. Don Fernando sufre y no cede, y el lector queda pensando qué cosas valen más que la libertad propia, y qué se puede sostener cuando ya no queda nada que perder.","en":"For anyone who wants to see fortitude carried to the end, without cardboard heroics. The prince suffers and does not yield, and the reader is left thinking about what is worth more than one's own freedom, and what can be sustained when there is nothing left to lose."},
-      imagen: {"src": "img/portadas/calderon-el-principe-constante.jpg", "credito": {"es": "Wenceslaus Hollar, «Tánger visto desde el este», siglo XVII", "en": "Wenceslaus Hollar, “Tangier from the East”, 17th century"}, "url": "https://commons.wikimedia.org/wiki/File:Wenceslas_Hollar_-_Tangier_from_the_E._(State_2).jpg"},
+      imagen: {"src": "img/portadas/calderon-el-principe-constante.jpg", "credito": {"es": "Wenceslaus Hollar, Vista del interior de Tánger, con el castillo alto, desde el sureste, serie Vistas de Tánger, 1669–1673. The Metropolitan Museum of Art, legado Joseph Pulitzer, 1917 (17.50.17-416). Dominio público (CC0).", "en": "Wenceslaus Hollar, Prospect of the inner part of Tangier, with the upper Castle, from South-East, Views of Tangier, 1669–73. The Metropolitan Museum of Art, Purchase, Joseph Pulitzer Bequest, 1917 (17.50.17-416). Public domain (CC0)."}, "url": "https://www.metmuseum.org/art/collection/search/360695"},
       citas: [
         "Estas, que fueron pompas y alegría / despertando el albor de la mañana, / a la tarde serán lástima vana / durmiendo en brazos de la noche fría.",
         "A florecer las rosas madrugaron / y para envejecerse florecieron: / cuna y sepulcro en un botón hallaron. / Tales los hombres sus fortunas vieron: / en un día nacieron y espiraron, / que pasados los siglos horas fueron.",
         "que en un ánimo constante / siempre se halla igual semblante / para el bien y el mal."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/El_pr%C3%ADncipe_constante"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=El_pr%C3%ADncipe_constante"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=El_pr%C3%ADncipe_constante"}],
-      fuente: {"texto": "Transcripción de es.wikisource.org; la página no identifica la edición (dominio público)", "url": "https://es.wikisource.org/wiki/El_pr%C3%ADncipe_constante"},
+      archivos: {"epub": "libros/calderon-el-principe-constante.epub", "pdf": "libros/calderon-el-principe-constante.pdf"},
+      fuente: {"texto": "Primera parte de comedias de Pedro Calderón de la Barca, Madrid, viuda de Juan Sánchez para Gabriel de León, 1640, h. 276–298, Biblioteca Nacional de España R/12588", "url": "https://cervantesvirtual.com/obra/el-principe-constante--7/"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-principe-constante"},
+      editorial: {"es": "Edición de Proyecto Fénix, sobre Primera parte de comedias de Pedro Calderón de la Barca, Madrid, viuda de Juan Sánchez para Gabriel de León, 1640, h. 276–298, Biblioteca Nacional de España R/12588.", "en": "Proyecto Fénix edition, based on Primera parte de comedias de Pedro Calderón de la Barca, Madrid, viuda de Juan Sánchez para Gabriel de León, 1640, h. 276–298, Biblioteca Nacional de España R/12588."},
       parecidos: ["calderon-amor-honor-y-poder", "calderon-casa-con-dos-puertas", "calderon-el-alcalde-de-zalamea"]
     },
     {
@@ -2839,16 +2838,16 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Comedia de capa y espada ambientada en Madrid. Doña Ángela, una joven viuda a quien sus hermanos mantienen recluida, descubre que una puerta disimulada comunica su cuarto con el de don Manuel, huésped de la casa, y se vale de ella para entrar y salir sin ser vista. Don Manuel y su criado Cosme, a quienes empiezan a aparecer y desaparecer objetos y cartas, creen que los visita un duende. La obra enreda equívocos, celos y ocultamientos con mucho humor."},
       porque: {"es":"Una comedia redonda, entretenida de principio a fin, para quien quiere conocer a Calderón en versión ligera. La ingeniosa Ángela muestra cómo se defiende la libertad dentro de una casa que la encierra, y el humor de Cosme alivia hasta al lector cansado.","en":"A well-rounded comedy, entertaining from start to finish, for anyone who wants to meet the author in a lighter vein. Its clever heroine shows how freedom is defended inside a house that confines her, and the servant's humor eases even a tired reader."},
-      imagen: {"src": "img/portadas/calderon-la-dama-duende.jpg", "credito": {"es": "Godfried Schalcken, «Muchacha con una vela», c. 1670-1675", "en": "Godfried Schalcken, “Young Girl with a Candle”, c. 1670-1675"}, "url": "https://commons.wikimedia.org/wiki/File:Godfried_Schalcken_-_Young_Girl_with_a_Candle_-_WGA20944.jpg"},
+      imagen: {"src": "img/portadas/calderon-la-dama-duende.jpg", "credito": {"es": "Gerrit Dou, Joven con un candil en una ventana, hacia 1660. Rijksmuseum, Ámsterdam (SK-A-89). Dominio público.", "en": "Gerrit Dou, Girl with an Oil Lamp at a Window, c. 1660. Rijksmuseum, Amsterdam (SK-A-89). Public domain."}, "url": "https://www.rijksmuseum.nl/en/collection/object/Girl-with-an-Oil-Lamp-at-a-Window--4146056bb8ff7081af79ce04f36d8fbd"},
       citas: [
         "¡Qué gran músico es el miedo!",
         "Las grandes dificultades hasta saberse lo son, que sabido, todo es fácil.",
         "Bien como el sol cuando esparce bellos rayos, que una flor se marchita y otra nace."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/La_dama_duende"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=La_dama_duende"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=La_dama_duende"}],
-      fuente: {"texto": "Transcripción de es.wikisource.org; la página no identifica la edición (dominio público)", "url": "https://es.wikisource.org/wiki/La_dama_duende"},
+      archivos: {"epub": "libros/calderon-la-dama-duende.epub", "pdf": "libros/calderon-la-dama-duende.pdf"},
+      fuente: {"texto": "Primera parte de comedias de Pedro Calderón de la Barca, Madrid, viuda de Juan Sánchez para Gabriel de León, 1640, h. 195–222, Biblioteca Nacional de España R/12588", "url": "https://www.cervantesvirtual.com/obra/la-dama-duende--6/"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-dama-duende"},
+      editorial: {"es": "Edición de Proyecto Fénix, sobre Primera parte de comedias de Pedro Calderón de la Barca, Madrid, viuda de Juan Sánchez para Gabriel de León, 1640, h. 195–222, Biblioteca Nacional de España R/12588.", "en": "Proyecto Fénix edition, based on Primera parte de comedias de Pedro Calderón de la Barca, Madrid, viuda de Juan Sánchez para Gabriel de León, 1640, h. 195–222, Biblioteca Nacional de España R/12588."},
       parecidos: ["calderon-amor-honor-y-poder", "calderon-casa-con-dos-puertas", "calderon-el-alcalde-de-zalamea"]
     },
     {
@@ -2884,16 +2883,16 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Tragedia ambientada en la corte de Ferrara. El duque, tras una vida disipada, se casa con la joven Casandra, y esta y el conde Federico, hijo natural del duque, comienzan a sentir una inclinación que ninguno de los dos debería permitirse. Lope, ya al final de su carrera, construye una obra de honor, culpa y razón de Estado, en la que el duque debe decidir cómo actuar cuando descubre lo que ocurre en su casa."},
       porque: {"es":"Para el lector que busca algo más hondo que una comedia de enredos, y que acepta una historia dura. Lope, ya maduro, pone ante nosotros lo que ocurre cuando el deber público pasa por encima de los afectos, y deja la pregunta sobre dónde acaba la justicia.","en":"For the reader who looks for something deeper than a comedy of intrigue and is ready for a hard story. The author, by then mature, sets before us what happens when public duty overrides affection, and leaves the question of where justice ends."},
-      imagen: {"src": "img/portadas/lope-el-castigo-sin-venganza.jpg", "credito": {"es": "Battista Dossi, «Retrato de Alfonso I de Este, duque de Ferrara», h. 1534-1536", "en": "Battista Dossi, “Portrait of Alfonso I d’Este, Duke of Ferrara”, c. 1534-1536"}, "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Alfonso_I_d'Este,_Duke_of_Ferrara_(1476%E2%80%931534),_by_Battista_Dossi.jpg"},
+      imagen: {"src": "img/portadas/lope-el-castigo-sin-venganza.jpg", "credito": {"es": "Pintor anónimo de Ferrara, Alfonso II de Este, duque de Ferrara, finales del siglo XVI. The Metropolitan Museum of Art, donación de William H. Riggs, 1913 (14.25.1870). Dominio público (CC0).", "en": "Unknown Ferrarese painter, Alfonso II d’Este, Duke of Ferrara, late 16th century. The Metropolitan Museum of Art, Gift of William H. Riggs, 1913 (14.25.1870). Public domain (CC0)."}, "url": "https://www.metmuseum.org/art/collection/search/436343"},
       citas: [
         "Que aunque parece defensa / de la honra el desagravio, / no deja de ser agravio / cuando se sabe la ofensa.",
         "Señor, no uséis del poder, que amor es gusto y no ha de forzarse.",
         "¿Qué quieres, amor? ¿No ves que Dios a los hijos manda honrar los padres, y el Conde su mandamiento quebranta?"
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/El_castigo_sin_venganza"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=El_castigo_sin_venganza"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=El_castigo_sin_venganza"}, {"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/78160.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/78160"}],
-      fuente: {"texto": "Transcripción de es.wikisource.org; la página no identifica la edición (dominio público)", "url": "https://es.wikisource.org/wiki/El_castigo_sin_venganza"},
+      archivos: {"epub": "libros/lope-el-castigo-sin-venganza.epub", "pdf": "libros/lope-el-castigo-sin-venganza.pdf"},
+      fuente: {"texto": "El castigo sin venganza, suelta de Barcelona, Pedro Lacavallería, 1634. Biblioteca Nacional de España, R/4021", "url": "https://www.cervantesvirtual.com/nd/ark:/59851/bmc6m3r7"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-castigo-sin-venganza"},
+      editorial: {"es": "Edición de Proyecto Fénix, sobre El castigo sin venganza, suelta de Barcelona, Pedro Lacavallería, 1634. Biblioteca Nacional de España, R/4021.", "en": "Proyecto Fénix edition, based on El castigo sin venganza, suelta de Barcelona, Pedro Lacavallería, 1634. Biblioteca Nacional de España, R/4021."},
       parecidos: ["lope-de-vega-amor-pleito-y-desafio", "lope-de-vega-arte-nuevo-de-hacer-comedias", "lope-de-vega-ay-verdades-que-en-amor"]
     },
     {
@@ -2906,16 +2905,16 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Comedia de capa y espada situada en Madrid, donde dos damas, Marcela y Laura, y sus galanes Lisardo y don Félix se ven envueltos en un laberinto de embozos, billetes, celos y equívocos. El título alude a una casa con dos entradas, que facilita los encuentros secretos y complica la vigilancia del honor. Con criados graciosos y un enredo que se tensa acto tras acto, es una de las comedias más celebradas del género."},
       porque: {"es":"Una comedia de ritmo, buena para quien quiere entrar al teatro áureo por su lado más festivo. Se disfruta como un juego de relojería, y deja ver cómo era la vida de las damas y los galanes de una ciudad donde cada puerta, cada billete y cada manto escondían algo.","en":"A comedy with rhythm, good for anyone who wants to enter Golden Age theater through its most festive door. It is enjoyed like clockwork, and it shows what life was like for the ladies and gentlemen of a city where every door, note and veil hid something."},
-      imagen: {"src": "img/portadas/calderon-casa-con-dos-puertas.jpg", "credito": {"es": "Pedro Teixeira Albernaz, «Topographia de la Villa de Madrid» (detalle), 1656", "en": "Pedro Teixeira Albernaz, “Topographia de la Villa de Madrid” (detail), 1656"}, "url": "https://commons.wikimedia.org/wiki/File:Teixeira_-_Topographia_de_la_Villa_de_Madrid_1656.jpg"},
+      imagen: {"src": "img/portadas/calderon-casa-con-dos-puertas.jpg", "credito": {"es": "Anónimo español, Puerta de nogal, finales del siglo XV o principios del XVI. The Metropolitan Museum of Art, The Cloisters Collection, 1925 (25.120.542). Dominio público (CC0).", "en": "Unidentified Spanish maker, Walnut Door, late 15th or early 16th century. The Metropolitan Museum of Art, The Cloisters Collection, 1925 (25.120.542). Public domain (CC0)."}, "url": "https://www.metmuseum.org/art/collection/search/470759"},
       citas: [
         "Si una casa con dos puertas / mala es de guardar, repara / que peor de guardar será / con dos puertas una sala.",
         "pues no soy de los amigos / yo, con quien solo se hablan / las cosas; que precio más / las obras que las palabras.",
         "Que donde hay celos se acaba / todo, porque no hay honor / ni amistad que tanto valga."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/Casa_con_dos_puertas,_mala_es_de_guardar"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=Casa_con_dos_puertas%2C_mala_es_de_guardar"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=Casa_con_dos_puertas%2C_mala_es_de_guardar"}],
-      fuente: {"texto": "Transcripción de es.wikisource.org; la página no identifica la edición (dominio público)", "url": "https://es.wikisource.org/wiki/Casa_con_dos_puertas,_mala_es_de_guardar"},
+      archivos: {"epub": "libros/calderon-casa-con-dos-puertas.epub", "pdf": "libros/calderon-casa-con-dos-puertas.pdf"},
+      fuente: {"texto": "Primera parte de comedias de Pedro Calderón de la Barca, Madrid, viuda de Juan Sánchez para Gabriel de León, 1640, h. 27–50, Biblioteca Nacional de España R/12588", "url": "https://cervantesvirtual.com/obra/casa-con-dos-puertas--2/"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/casa-con-dos-puertas-mala-es-de-guardar"},
+      editorial: {"es": "Edición de Proyecto Fénix, sobre Primera parte de comedias de Pedro Calderón de la Barca, Madrid, viuda de Juan Sánchez para Gabriel de León, 1640, h. 27–50, Biblioteca Nacional de España R/12588.", "en": "Proyecto Fénix edition, based on Primera parte de comedias de Pedro Calderón de la Barca, Madrid, viuda de Juan Sánchez para Gabriel de León, 1640, h. 27–50, Biblioteca Nacional de España R/12588."},
       parecidos: ["calderon-amor-honor-y-poder", "calderon-el-alcalde-de-zalamea", "calderon-el-gran-teatro-del-mundo"]
     },
     {
@@ -2928,16 +2927,16 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Poema épico burlesco en siete silvas que cuenta, con el tono grave de la épica clásica, los amores y rivalidades de un grupo de gatos. El valiente Marramaquiz pretende a la gata Zapaquilda, que también es cortejada por el rival Micifuf, y la disputa se resuelve entre serenatas, tejados y batallas. Lope parodia la épica italiana y la literatura caballeresca con humor, erudición y mucha gracia."},
       porque: {"es":"Para quien quiere sonreír con la literatura sin que nadie lo apure. Lope toma la solemnidad de la épica y la pone al servicio de unos gatos enamorados, y el contraste hace reír. Es breve, ideal para un descanso entre lecturas más serias o para acercar a un lector joven al verso clásico.","en":"For anyone who wants to smile over a book with no pressure. Lope takes the solemnity of epic and puts it at the service of lovesick cats, and the contrast is funny. It is short, ideal as a break between more serious reading or as a way to introduce a young reader to classical verse."},
-      imagen: {"src": "img/portadas/lope-la-gatomaquia.jpg", "credito": {"es": "Francisco de Goya, «Riña de gatos», 1786-1787", "en": "Francisco de Goya, “Cats Fighting”, 1786-1787"}, "url": "https://commons.wikimedia.org/wiki/File:Riña_de_gatos.jpg"},
+      imagen: {"src": "img/portadas/lope-la-gatomaquia.jpg", "credito": {"es": "Édouard Manet, Los gatos (Les chats), 1869, aguafuerte. National Gallery of Art, Washington, Colección Rosenwald (1952.8.259). Dominio público.", "en": "Édouard Manet, The Cats (Les chats), 1869, etching. National Gallery of Art, Washington, Rosenwald Collection (1952.8.259). Public domain."}, "url": "https://www.nga.gov/artworks/41992-cats-les-chats"},
       citas: [
         "que no hay para olvidar amor remedio / como otro nuevo amor, o tierra en medio.",
         "¡Oh celos!, si entre gatos, / de burlas y de veras, / formáis tales quimeras, / ¿qué haréis entre los hombres / de hidalgo proceder y honrados nombres?",
         "¡Bien haya quien desprecia / esta fábula necia / de honores, pretensiones y lugares, / por estudios o acciones militares!"
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/La_Gatomaquia"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=La_Gatomaquia"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=La_Gatomaquia"}],
-      fuente: {"texto": "Transcripción de es.wikisource.org; la página no identifica la edición (dominio público)", "url": "https://es.wikisource.org/wiki/La_Gatomaquia"},
+      archivos: {"epub": "libros/lope-la-gatomaquia.epub", "pdf": "libros/lope-la-gatomaquia.pdf"},
+      fuente: {"texto": "Colección escogida de obras no dramáticas de Frey Lope Félix de Vega Carpio, ed. Cayetano Rosell, Biblioteca de Autores Españoles XXXVIII, Madrid, M. Rivadeneyra, 1872, núm. 346, pp. 435–452", "url": "https://commons.wikimedia.org/wiki/File:Biblioteca_de_Autores_Espa%C3%B1oles_(Vol._38).djvu"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-gatomaquia"},
+      editorial: {"es": "Edición de Proyecto Fénix, sobre Colección escogida de obras no dramáticas de Frey Lope Félix de Vega Carpio, ed. Cayetano Rosell, Biblioteca de Autores Españoles XXXVIII, Madrid, M. Rivadeneyra, 1872, núm. 346, pp. 435–452.", "en": "Proyecto Fénix edition, based on Colección escogida de obras no dramáticas de Frey Lope Félix de Vega Carpio, ed. Cayetano Rosell, Biblioteca de Autores Españoles XXXVIII, Madrid, M. Rivadeneyra, 1872, núm. 346, pp. 435–452."},
       parecidos: ["lope-de-vega-amor-pleito-y-desafio", "lope-de-vega-arte-nuevo-de-hacer-comedias", "lope-de-vega-ay-verdades-que-en-amor"]
     },
     {
@@ -2972,16 +2971,16 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Auto sacramental alegórico en que el Autor, que representa a Dios, convoca a los personajes del mundo para representar una comedia en el gran teatro de la vida. El Rey, la Discreción, la Hermosura, el Rico, el Labrador y el Pobre reciben sus papeles y los interpretan según su libertad, bajo la mirada del Mundo y la Ley de Gracia. La obra reflexiona sobre la fugacidad de la vida y el valor de obrar bien, y se acompaña de una loa."},
       porque: {"es":"Un texto corto para quien quiere pensar el sentido de su papel en la vida. Plantea con sencillez que cada uno recibe su parte y responde por cómo la representa, no por si le tocó ser rey o labrador, y esa idea consuela y exige a la vez.","en":"A short text for anyone who wants to think about the meaning of his part in life. It states simply that each person receives a role and answers for how he plays it, not for whether he was cast as king or farmer, and that idea both consoles and demands."},
-      imagen: {"src": "img/portadas/calderon-el-gran-teatro-del-mundo.jpg", "credito": {"es": "Peter Paul Rubens, «Victoria de la Eucaristía sobre el paganismo» (boceto), siglo XVII", "en": "Peter Paul Rubens, “Victory of the Eucharist over Paganism” (modello), 17th century"}, "url": "https://commons.wikimedia.org/wiki/File:Victory_of_the_Eucharist_over_Paganism_-_modello.jpg"},
+      imagen: {"src": "img/portadas/calderon-el-gran-teatro-del-mundo.jpg", "credito": {"es": "Mathäus Küsel, según Ludovico Ottavio Burnacini, Jóvenes que bailan bajo la mirada de los dioses, decorado para Il pomo d’oro, 1668. The Metropolitan Museum of Art, Nueva York, Harris Brisbane Dick Fund, 1953 (53.600.3560). Dominio público (CC0).", "en": "Mathäus Küsel, after Ludovico Ottavio Burnacini, A group of young men dancing as the gods look on from above, set design for Il pomo d’oro, 1668. The Metropolitan Museum of Art, New York, Harris Brisbane Dick Fund, 1953 (53.600.3560). Public domain (CC0)."}, "url": "https://www.metmuseum.org/art/collection/search/700500"},
       citas: [
         "Obrar bien, que Dios es Dios.",
         "Con cualquier papel se gana, que toda la vida humana representaciones es. Y la comedia acabada ha de cenar a mi lado el que haya representado, sin haber errado en nada, su parte más acertada; allí igualaré a los dos.",
         "Solo no vestiré al pobre porque es papel de desnudo, porque ninguno después se queje de que no tuvo para hacer bien su papel todo el adorno que pudo, pues el que bien no le hiciere será por defecto suyo, no mío."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/El_Gran_Teatro_del_Mundo"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=El_Gran_Teatro_del_Mundo"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=El_Gran_Teatro_del_Mundo"}],
-      fuente: {"texto": "Transcripción de es.wikisource.org; la página no identifica la edición (dominio público)", "url": "https://es.wikisource.org/wiki/El_Gran_Teatro_del_Mundo"},
+      archivos: {"epub": "libros/calderon-el-gran-teatro-del-mundo.epub", "pdf": "libros/calderon-el-gran-teatro-del-mundo.pdf"},
+      fuente: {"texto": "Autos sacramentales, alegóricos e historiales, parte primera, ed. Pedro de Pando y Mier, Madrid, Manuel Ruiz de Murga, 1717, pp. 139–163, facsímil de la Biblioteca Histórica de la Universidad Complutense", "url": "https://commons.wikimedia.org/wiki/File:El_gran_teatro_del_mundo.pdf"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-gran-teatro-del-mundo"},
+      editorial: {"es": "Edición de Proyecto Fénix, sobre Autos sacramentales, alegóricos e historiales, parte primera, ed. Pedro de Pando y Mier, Madrid, Manuel Ruiz de Murga, 1717, pp. 139–163, facsímil de la Biblioteca Histórica de la Universidad Complutense.", "en": "Proyecto Fénix edition, based on Autos sacramentales, alegóricos e historiales, parte primera, ed. Pedro de Pando y Mier, Madrid, Manuel Ruiz de Murga, 1717, pp. 139–163, facsímil de la Biblioteca Histórica de la Universidad Complutense."},
       parecidos: ["calderon-amor-honor-y-poder", "calderon-casa-con-dos-puertas", "calderon-el-alcalde-de-zalamea"]
     },
     {
@@ -3174,17 +3173,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Drama ambientado en tiempos de Felipe II. Pedro Crespo, un labrador rico y respetado, es elegido alcalde de Zalamea mientras una compañía de soldados se aloja en el pueblo, y una ofensa a su familia lo enfrenta con el capitán don Álvaro y con la autoridad militar de don Lope de Figueroa. La obra opone el honor de un hombre del pueblo al fuero de los soldados y se pregunta hasta dónde llega la justicia de quien la ejerce."},
       porque: {"es":"Para quien se pregunta qué hacer cuando la autoridad abusa. Pedro Crespo habla con firmeza y sin gritar, y su defensa de la dignidad de la gente común, hecha hace casi cuatrocientos años, sigue leyéndose con un nudo en la garganta.","en":"For anyone who asks what to do when authority abuses its power. The farmer speaks with firmness and without shouting, and his defense of the dignity of ordinary people, made nearly four hundred years ago, can still be read with a lump in the throat."},
-      imagen: {"src": "img/portadas/calderon-el-alcalde-de-zalamea.jpg", "credito": {"es": "Diego Velázquez, «La rendición de Breda», 1634-1635", "en": "Diego Velázquez, “The Surrender of Breda”, 1634-1635"}, "url": "https://commons.wikimedia.org/wiki/File:Velázquez_-_de_Breda_o_Las_Lanzas_(Museo_del_Prado,_1634-35)FXD.jpg"},
+      imagen: {"src": "img/portadas/calderon-el-alcalde-de-zalamea.jpg", "credito": {"es": "Tiziano Vecellio, Felipe II, 1551. Museo Nacional del Prado, Madrid (P000411). Dominio público.", "en": "Titian (Tiziano Vecellio), Philip II in Armour, 1551. Museo Nacional del Prado, Madrid (P000411). Public domain."}, "url": "https://www.museodelprado.es/coleccion/obra-de-arte/felipe-ii/d12e683b-7a51-41db-b7a8-725244206e21"},
       citas: [
         "Al Rey la hacienda y la vida se ha de dar; pero el honor es patrimonio del alma, y el alma sólo es de Dios.",
         "¡Cuántos, teniendo en el mundo algún defecto consigo, le han borrado por humildes; y cuántos, que no han tenido defecto, se le han hallado, por estar ellos mal vistos!",
         "Sé cortés sobre manera; sé liberal y partido, que el sombrero y el dinero son los que hacen los amigos.",
         "No hables mal de las mujeres; la más humilde, te digo, que es digna de estimación; porque al fin de ellas nacimos."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/El_alcalde_de_Zalamea"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=El_alcalde_de_Zalamea"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=El_alcalde_de_Zalamea"}],
-      fuente: {"texto": "Transcripción de es.wikisource.org; la página no identifica la edición (dominio público)", "url": "https://es.wikisource.org/wiki/El_alcalde_de_Zalamea"},
+      archivos: {"epub": "libros/calderon-el-alcalde-de-zalamea.epub", "pdf": "libros/calderon-el-alcalde-de-zalamea.pdf"},
+      fuente: {"texto": "Teatro selecto de Calderón de la Barca, t. II, Biblioteca Clásica XXXVII, Madrid, Luis Navarro, 1881, pp. 215–322", "url": "https://archive.org/details/teatroselecto02cald"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-alcalde-de-zalamea"},
+      editorial: {"es": "Edición de Proyecto Fénix, sobre Teatro selecto de Calderón de la Barca, t. II, Biblioteca Clásica XXXVII, Madrid, Luis Navarro, 1881, pp. 215–322.", "en": "Proyecto Fénix edition, based on Teatro selecto de Calderón de la Barca, t. II, Biblioteca Clásica XXXVII, Madrid, Luis Navarro, 1881, pp. 215–322."},
       parecidos: ["calderon-amor-honor-y-poder", "calderon-casa-con-dos-puertas", "calderon-el-gran-teatro-del-mundo"]
     },
     {
@@ -3220,17 +3219,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Novela satírica en forma de viaje: el estudiante don Cleofás Pérez Zambullo, que huye de la justicia por los tejados de Madrid, libera de una redoma al Diablo Cojuelo, y este, en agradecimiento, levanta los techos de la ciudad para mostrarle lo que ocurre dentro de las casas. Entre alguaciles, damas, poetas, médicos y enamorados, la obra retrata con ingenio los vicios y costumbres de la corte, y se divide en «trancos» en lugar de capítulos."},
       porque: {"es":"Para el lector con sentido del humor, que disfruta de la sátira ágil y de ver a la gente tal cual es cuando cree que nadie la mira. Es breve, vertiginoso y muy ingenioso en el lenguaje, y deja la sospecha, siempre actual, de que los vicios de la corte cambian poco de siglo en siglo.","en":"For readers with a sense of humour who enjoy quick satire and the sight of people as they really are when they think no one is watching. It is short, dizzying and wonderfully witty in its language, and it leaves the ever-current suspicion that the vices of the powerful change little from one century to the next."},
-      imagen: {"src": "img/portadas/velez-de-guevara-el-diablo-cojuelo.jpg", "credito": {"es": "Tony Johannot, ilustración para «Le Diable boiteux», 1840", "en": "Tony Johannot, illustration for “Le Diable boiteux”, 1840"}, "url": "https://commons.wikimedia.org/wiki/File:Le_Diable_boiteux_par_Le_(...)Lesage_Alain-René_btv1b86002074.jpg"},
+      imagen: {"src": "img/portadas/velez-de-guevara-el-diablo-cojuelo.jpg", "credito": {"es": "Francisco de Goya, «Duendecitos», lámina 49 de Los caprichos, 1799. The Metropolitan Museum of Art, 18.64(49).", "en": "Francisco de Goya, “Hobgoblins,” plate 49 of Los Caprichos, 1799. The Metropolitan Museum of Art, 18.64(49)."}, "url": "https://www.metmuseum.org/art/collection/search/371683"},
       citas: [
         "Y como es El Diablo Cojuelo, no lo reparto en capítulos, sino en trancos.",
         "Y levantando a los techos de los edificios, por arte diabólica, lo hojaldrado, se descubrió la carne del pastelón de Madrid",
         "En el mundo todos somos locos, los unos de los otros.",
         "Treguas que dan los cuidados a la vida, siendo común el silencio a las fieras y a los hombres; medida que a todos hace iguales."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/12457.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/12457"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 12457 (edición de Clásicos Castellanos de 1922, con prólogo y notas de Francisco Rodríguez Marín; dominio público)", "url": "https://www.gutenberg.org/ebooks/12457"},
+      archivos: {"epub": "libros/velez-de-guevara-el-diablo-cojuelo.epub", "pdf": "libros/velez-de-guevara-el-diablo-cojuelo.pdf"},
+      fuente: {"texto": "Madrid, Ediciones de La Lectura, 1922, segunda edición de Francisco Rodríguez Marín, Clásicos Castellanos 38; transcripción Project Gutenberg 12457", "url": "https://www.gutenberg.org/ebooks/12457"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-diablo-cojuelo"},
+      editorial: {"es": "Edición de Proyecto Fénix, sobre Madrid, Ediciones de La Lectura, 1922, segunda edición de Francisco Rodríguez Marín, Clásicos Castellanos 38; transcripción Project Gutenberg 12457.", "en": "Proyecto Fénix edition, based on Madrid, Ediciones de La Lectura, 1922, segunda edición de Francisco Rodríguez Marín, Clásicos Castellanos 38; transcripción Project Gutenberg 12457."},
       parecidos: ["cervantes-novelas-ejemplares", "cervantes-don-quijote", "swift-los-viajes-de-gulliver"]
     },
     {
@@ -3259,24 +3258,24 @@ window.FENIX = {
     {
       id: "swift-una-modesta-proposicion",
       titulo: "Una modesta proposición",
-      autor: "Jonathan Swift (trad. voluntarios de Wikisource)",
+      autor: "Jonathan Swift",
       anio: "1729",
       idioma: "es",
       categoria: "ensayo",
       recomendado: false,
       resumen: {"es": "Breve panfleto satírico en el que un supuesto economista propone, con fría seriedad, una solución al hambre y la miseria de las familias pobres de Irlanda. Swift adopta la voz de un razonador sin entrañas para denunciar, por contraste, la indiferencia de los poderosos y de los propietarios ante la pobreza del país. Es una de las piezas de ironía más célebres de la literatura inglesa y debe leerse como una crítica social y no como una propuesta en serio."},
       porque: {"es":"Para quien se indigna ante la pobreza y desconfía de quienes la explican con cifras frías. Son pocas páginas, y la ironía golpea más fuerte justamente porque el narrador no pestañea. Es un buen ejercicio para aprender a leer una sátira y a notar cuándo un razonamiento impecable parte de una premisa inhumana.","en":"For anyone who is angered by poverty and wary of those who explain it with cold figures. It runs only a few pages, and the irony hits harder precisely because the narrator never blinks. It is good practice in how to read satire and in noticing when flawless reasoning rests on an inhuman premise."},
-      imagen: {"src": "img/portadas/swift-una-modesta-proposicion.jpg", "credito": {"es": "George Frederic Watts, «La hambruna irlandesa», 1850", "en": "George Frederic Watts, “The Irish Famine”, 1850"}, "url": "https://commons.wikimedia.org/wiki/File:George_Frederic_Watts_(1817-1904)_-_Irish_Famine_-_COMWG_132_-_Watts_Gallery.jpg"},
+      imagen: {"src": "img/portadas/swift-una-modesta-proposicion.jpg", "credito": {"es": "Atribuido a Pierre Fourdrinier, según Charles Jervas, Retrato de Jonathan Swift, 1725–1763. Rijksmuseum, Ámsterdam (RP-P-1962-186). Dominio público.", "en": "Attributed to Pierre Fourdrinier, after Charles Jervas, Portrait of Jonathan Swift, 1725–1763. Rijksmuseum, Amsterdam (RP-P-1962-186). Public domain."}, "url": "https://id.rijksmuseum.nl/200192252"},
       citas: [
-        "Es objeto de melancolía para aquellos, que caminan por esta gran ciudad, o viajan por el campo, cuando ven las calles, los caminos y los portales llenos de pordioseras del sexo femenino, seguidas por tres, cuatro o seis niños, todos ellos cubiertos de harapos y molestando a cada pasajero al pedirle una limosna.",
-        "Me ha asegurado un sabio americano, que he conocido en Londres, que un niño saludable y bien alimentado es, al año de edad, un alimento de lo más delicioso y nutritivo, ya sea estofado, rostizado, horneado o hervido.",
-        "Profeso, en la sinceridad de mi corazón, que no tengo el más mínimo interés personal en promover este necesario trabajo, no teniendo otro motivo que el bien público de mi país, al promover nuestro comercio, dando sustento a los infantes, aliviando a los pobres y proporcionando algún placer a los ricos.",
-        "No tengo niños por los que pudiera planear ganar un sólo centavo; el menor de ellos contando con nueve años de edad, y mi esposa habiendo ya superado la edad de concebir."
+        "*Para evitar que los hijos de los pobres sean una carga para sus padres o para el país, y para hacerlos provechosos al público*",
+        "Pero mi intención dista mucho de limitarse a proveer solo al sustento de los hijos de *mendigos de profesión*.",
+        "Como se suele calcular en un millón y medio el número de almas de este reino, estimo que entre ellas puede haber unas doscientas mil parejas cuyas mujeres están en condiciones de procrear.",
+        "Pasaré, pues, a proponer humildemente mis propias ideas, contra las que espero que no pueda hacerse la menor objeción."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/Una_modesta_proposición"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=Una%20modesta%20proposici%C3%B3n"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=Una%20modesta%20proposici%C3%B3n"}],
-      fuente: {"texto": "Traducción libre publicada en es.wikisource.org (licencia libre CC BY-SA); obra de 1729 en dominio público", "url": "https://es.wikisource.org/wiki/Una_modesta_proposici%C3%B3n"},
+      archivos: {"epub": "libros/swift-una-modesta-proposicion.epub", "pdf": "libros/swift-una-modesta-proposicion.pdf"},
+      fuente: {"texto": "A Modest Proposal, Dublín, imprenta de S. Harding, 1729, pp. 3–16, facsímil de la primera edición, referencia N005335", "url": "https://archive.org/details/bim_eighteenth-century_a-modest-proposal-for-pr_swift-jonathan_1729"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/una-modesta-proposicion"},
+      editorial: {"es": "Traducción de Proyecto Fénix, directa del original (A Modest Proposal, Dublín, imprenta de S. Harding, 1729, pp. 3–16, facsímil de la primera edición, referencia N005335).", "en": "A Proyecto Fénix translation made directly from the original (A Modest Proposal, Dublín, imprenta de S. Harding, 1729, pp. 3–16, facsímil de la primera edición, referencia N005335)."},
       parecidos: ["swift-los-viajes-de-gulliver", "moratin-la-derrota-de-los-pedantes", "moratin-origenes-teatro-espanol"]
     },
     {
@@ -3289,18 +3288,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Sátira literaria en prosa en la que Apolo y las Musas, perturbados por el alboroto de los malos poetas y críticos, se ven obligados a poner orden en el Parnaso. Moratín, joven todavía, se burla de los autores presuntuosos, los eruditos de mala fe y la pedantería que ahogaba la literatura de su época. El tono es ligero y burlón, con numerosas alusiones a escritores y polémicas de la España del siglo XVIII."},
       porque: {"es":"Para quien disfruta de la sátira literaria y quiere ver cómo un autor todavía muy joven se ríe de la pedantería. Sirve a estudiantes y aficionados al siglo XVIII español. Es ligera y breve, y recuerda algo que sigue vigente: la tentación de aparentar saber más de lo que se sabe.","en":"For readers who enjoy literary satire and want to see how a still very young author laughs at pedantry. It suits students and enthusiasts of eighteenth-century Spain. It is light and short, and it recalls something that has not gone out of date: the temptation to appear to know more than one does."},
-      imagen: {"src": "img/portadas/moratin-la-derrota-de-los-pedantes.jpg", "credito": {"es": "Nicolas Poussin, «Apolo y las Musas (el Parnaso)», c. 1631-1633", "en": "Nicolas Poussin, «Apollo and the Muses (Parnassus)», c. 1631-1633"}, "url": "https://commons.wikimedia.org/wiki/File:Nicolas_Poussin_-_Apollo_and_the_Muses_(Parnassus)_-_WGA18307.jpg"},
+      imagen: {"src": "img/portadas/moratin-la-derrota-de-los-pedantes.jpg", "credito": {"es": "Francisco de Goya y Lucientes, «¡Qué pico de oro!», estampa 53 de Los Caprichos, 1799. The Metropolitan Museum of Art, Nueva York (18.64(53)). Dominio público (CC0).", "en": "Francisco de Goya y Lucientes, “What a Golden Beak!”, plate 53 from Los Caprichos, 1799. The Metropolitan Museum of Art, New York (18.64(53)). Public domain (CC0)."}, "url": "https://www.metmuseum.org/art/collection/search/380701"},
       citas: [
-        "Esta obra no necesita prólogo: por eso no le tiene. Necesitaba notas; pero el autor no ha querido ponérselas.",
-        "Para ser buenos ciudadanos no es menester ser malos poetas.",
-        "A todo crítico se le llamará envidioso, a toda prueba calumnia, a toda censura libelo, y a todo raciocinio personalidad.",
-        "La falsa sabiduría, más funesta mil veces que la total ignorancia.",
-        "La verdad, por más que se presente desaliñada y adusta, la verdad es el lenguaje de un buen ciudadano, y el que no la lleva en la boca como la concibe en el entendimiento, es indigno de vivir entre los hombres."
+        "> Neminem specialiter meus sermo pulsabit.",
+        "*Esta obra no necesita prólogo: por eso no le tiene.",
+        "En esto se ocupaban las dos referidas deidades, cuando de repente se levantó tal estruendo en los patios, corredores y portalon del palacio, que parecia hundirse aquella soberbia máquina.",
+        "Ya que se halló decente el correveidile de los dioses, salió en pernetas con su caduceo en la mano, y en la cabeza el acostumbrado sombrerillo."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/La_derrota_de_los_pedantes_(1830)"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=La%20derrota%20de%20los%20pedantes%20%281830%29"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=La%20derrota%20de%20los%20pedantes%20%281830%29"}],
-      fuente: {"texto": "Obras de Leandro Fernández de Moratín, tomo IV, Madrid, Aguado, 1830, transcrita en es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/La_derrota_de_los_pedantes_(1830)"},
+      archivos: {"epub": "libros/moratin-la-derrota-de-los-pedantes.epub", "pdf": "libros/moratin-la-derrota-de-los-pedantes.pdf"},
+      fuente: {"texto": "Obras de Leandro Fernández de Moratín, Real Academia de la Historia, tomo IV, Madrid, Aguado, 1831, pp. 3–78, con portadilla y nota del autor, ejemplar Universidad de Toronto", "url": "https://archive.org/details/obrasdadasluzp04fern"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-derrota-de-los-pedantes"},
+      editorial: {"es": "Edición de Proyecto Fénix, sobre Obras de Leandro Fernández de Moratín, Real Academia de la Historia, tomo IV, Madrid, Aguado, 1831, pp. 3–78, con portadilla y nota del autor, ejemplar Universidad de Toronto.", "en": "Proyecto Fénix edition, based on Obras de Leandro Fernández de Moratín, Real Academia de la Historia, tomo IV, Madrid, Aguado, 1831, pp. 3–78, con portadilla y nota del autor, ejemplar Universidad de Toronto."},
       parecidos: ["moratin-el-si-de-las-ninas", "moratin-origenes-teatro-espanol", "swift-una-modesta-proposicion"]
     },
     {
@@ -3313,61 +3311,62 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Comedia en tres actos que transcurre en una posada de Alcalá de Henares, donde doña Irene lleva a su hija Francisca para casarla con don Diego, un caballero maduro y acomodado. La joven, obediente, calla un afecto que tiene por otro, y una noche de equívocos y confidencias hace salir la verdad. Moratín defiende que los padres no deben imponer a las hijas un matrimonio sin su libre consentimiento. Es una de las comedias más representadas del teatro español del siglo XIX."},
       porque: {"es":"Una comedia que se lee en una tarde y que trata un asunto de hoy: lo que cuesta a los hijos callar, y lo que pierden los padres que deciden por ellos. Sirve a padres, hijos y a quien tenga que dar una respuesta que otros esperan escuchar de otra manera.","en":"A comedy that reads in an afternoon and deals with a matter of today: what it costs children to stay silent, and what parents lose when they decide for them. It serves parents, children, and anyone who has to give an answer others expect to hear differently."},
-      imagen: {"src": "img/portadas/moratin-el-si-de-las-ninas.jpg", "credito": {"es": "Francisco de Goya, «El sí pronuncian y la mano alargan al primero que llega» (Caprichos, n.º 2), 1797-1799", "en": "Francisco de Goya, “They Say Yes and Give Their Hand to the First Comer” (Los Caprichos, no. 2), 1797-1799"}, "url": "https://commons.wikimedia.org/wiki/File:Museo_del_Prado_-_Goya_-_Caprichos_-_No._02_-_El_si_pronuncian_y_la_mano_alargan_al_primero_que_llega.jpg"},
+      imagen: {"src": "img/portadas/moratin-el-si-de-las-ninas.jpg", "credito": {"es": "Francisco de Goya y Lucientes, ¡Qué sacrificio!, lámina 14 de Los Caprichos, 1799. The Metropolitan Museum of Art, donación de M. Knoedler & Co., 1918 (18.64(14)). Dominio público (CC0).", "en": "Francisco de Goya y Lucientes, What a sacrifice!, plate 14 from Los Caprichos, 1799. The Metropolitan Museum of Art, Gift of M. Knoedler & Co., 1918 (18.64(14)). Public domain (CC0)."}, "url": "https://www.metmuseum.org/art/collection/search/370576"},
       citas: [
         "Esto resulta del abuso de la autoridad, de la opresión que la juventud padece: estas son las seguridades que dan los padres y los tutores, y esto lo que se debe fiar en el sí de las niñas.",
         "Esto es lo que se llama criar bien a una niña; enseñarla a que desmienta y oculte las pasiones más inocentes con una pérfida disimulación. Las juzgan honestas luego que las ven instruidas en el arte de callar y mentir.",
         "Todo se las permite, menos la sinceridad. Con tal que no digan lo que sienten, con tal que finjan aborrecer lo que más desean, con tal que se presten a pronunciar, cuando se lo manden, un sí perjuro, sacrílego, origen de tantos escándalos, ya están bien criadas."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/50027.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/50027"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 50027 (edición de Barcelona, Librería Mayol, 1875; dominio público)", "url": "https://www.gutenberg.org/ebooks/50027"},
+      archivos: {"epub": "libros/moratin-el-si-de-las-ninas.epub", "pdf": "libros/moratin-el-si-de-las-ninas.pdf"},
+      fuente: {"texto": "El sí de las niñas, Madrid, Imprenta de Villalpando, 1806", "url": "https://archive.org/details/elsdelasnias35fernuoft"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-si-de-las-ninas"},
+      editorial: {"es": "Edición de Proyecto Fénix, sobre El sí de las niñas, Madrid, Imprenta de Villalpando, 1806.", "en": "Proyecto Fénix edition, based on El sí de las niñas, Madrid, Imprenta de Villalpando, 1806."},
       parecidos: ["moratin-la-derrota-de-los-pedantes", "moratin-origenes-teatro-espanol", "duque-de-rivas-don-alvaro"]
     },
     {
       id: "irving-rip-van-winkle",
       titulo: "Rip Van Winkle",
-      autor: "Washington Irving (trad. Carmen Torres Calderón Pinillos)",
+      autor: "Washington Irving",
       anio: "1819",
       idioma: "es",
       categoria: "novela",
       recomendado: false,
       resumen: {"es": "Cuento clásico de la literatura estadounidense, presentado como un manuscrito hallado entre los papeles del historiador Diedrich Knickerbocker. Rip Van Winkle, un aldeano holandés de las montañas Catskill, bonachón y poco amigo del trabajo, huye un día de las quejas de su mujer y se interna en el monte. Allí conoce a unos hombres extraños y se queda dormido. Al despertar descubre que el mundo ha cambiado más de lo que imagina."},
       porque: {"es":"Un cuento corto y amable, para una tarde tranquila, sobre alguien que se pierde de su propio tiempo. Le sirve especialmente a quien siente que los años pasan sin que los note, y deja una pregunta serena sobre qué permanece y qué cambia cuando uno se distrae del mundo.","en":"A short, friendly tale for a quiet afternoon, about a man who loses track of his own time. It is especially good for anyone who feels the years slipping by unnoticed, and it leaves a calm question about what stays and what changes when we stop paying attention to the world."},
-      imagen: {"src": "img/portadas/irving-rip-van-winkle.jpg", "credito": {"es": "John Quidor, «El regreso de Rip Van Winkle», 1849", "en": "John Quidor, «The Return of Rip Van Winkle», 1849"}, "url": "https://commons.wikimedia.org/wiki/File:John_Quidor,_The_Return_of_Rip_Van_Winkle,_1849,_NGA_1104.jpg"},
+      imagen: {"src": "img/portadas/irving-rip-van-winkle.jpg", "credito": {"es": "Rip Van Winkle ante su casa (título descriptivo), frontispicio de Rip Van Winkle and The Legend of Sleepy Hollow (The Century Co., Nueva York, 1899). Library of Congress (LCCN 22017103). Dominio público.", "en": "Rip Van Winkle at his house (descriptive title), frontispiece from Rip Van Winkle and The Legend of Sleepy Hollow (The Century Co., New York, 1899). Library of Congress (LCCN 22017103). Public domain."}, "url": "https://www.loc.gov/resource/gdcmassbookdig.ripvanwinklelege01irvi/?sp=10"},
       citas: [
-        "Rip Van Winkle era, sin embargo, uno de aquellos felices mortales de disposición fácil y bobalicona que toman el mundo descuidadamente, comen con la misma indiferencia pan blanco o pan moreno a condición de evitarse la menor molestia, y preferirían morirse de hambre con un penique a trabajar por una libra.",
-        "En realidad, Rip no era político: las transiciones de estados e imperios hacíanle muy poca mella; pero existía cierta clase de despotismo bajo el cual había gemido largo tiempo: el gobierno de las faldas.",
-        "Yo no soy yo mismo, soy alguna otra persona; no estoy allá, no; ése es alguien que se ha metido dentro de mi piel."
+        "De todas sus investigaciones resultó una historia de la provincia bajo los gobernadores holandeses, que publicó hace ya algunos años.",
+        "El anciano caballero murió poco después de publicar su obra.",
+        "Quien haya remontado el Hudson en barco recordará sin duda los montes Kaatskill.",
+        "El gran defecto de Rip era una aversión insuperable a toda clase de trabajo que diera provecho."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/Rip_Van_Winkle_(traducci%C3%B3n_de_Carmen_Torres_Calder%C3%B3n_Pinillos)"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=Rip%20Van%20Winkle%20%28traducci%C3%B3n%20de%20Carmen%20Torres%20Calder%C3%B3n%20Pinillos%29"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=Rip%20Van%20Winkle%20%28traducci%C3%B3n%20de%20Carmen%20Torres%20Calder%C3%B3n%20Pinillos%29"}],
-      fuente: {"texto": "Traducción de Carmen Torres Calderón Pinillos en Cuentos clásicos del norte, segunda serie (1920), transcrita en es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/Rip_Van_Winkle_(traducción_de_Carmen_Torres_Calderón_Pinillos)"},
+      archivos: {"epub": "libros/irving-rip-van-winkle.epub", "pdf": "libros/irving-rip-van-winkle.pdf"},
+      fuente: {"texto": "Rip Van Winkle and The Legend of Sleepy Hollow, 1899, reimpresión de la edición Knickerbocker de The Sketch Book, ejemplar de la Biblioteca del Congreso de Estados Unidos", "url": "https://www.loc.gov/item/22017103/"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/rip-van-winkle-0"},
+      editorial: {"es": "Traducción de Proyecto Fénix, directa del original (Rip Van Winkle and The Legend of Sleepy Hollow, 1899, reimpresión de la edición Knickerbocker de The Sketch Book, ejemplar de la Biblioteca del Congreso de Estados Unidos).", "en": "A Proyecto Fénix translation made directly from the original (Rip Van Winkle and The Legend of Sleepy Hollow, 1899, reimpresión de la edición Knickerbocker de The Sketch Book, ejemplar de la Biblioteca del Congreso de Estados Unidos)."},
       parecidos: ["irving-cuentos-de-la-alhambra", "irving-la-leyenda-de-sleepy-hollow", "poe-metzengerstein"]
     },
     {
       id: "irving-la-leyenda-de-sleepy-hollow",
       titulo: "La leyenda del Valle Encantado",
-      autor: "Washington Irving (trad. Carmen de Pinillos)",
+      autor: "Washington Irving",
       anio: "1820",
       idioma: "es",
       categoria: "novela",
       recomendado: false,
       resumen: {"es": "En la aldea holandesa de Sleepy Hollow, a orillas del Hudson, el maestro Ichabod Crane, supersticioso y goloso, pretende la mano de la rica Katrina Van Tassel, y debe medirse con el rudo Brom Bones. Las veladas de la aldea se llenan de cuentos de aparecidos, en especial el del jinete sin cabeza que cabalga por el camino. Irving mezcla humor, costumbrismo y el gusto por lo misterioso en uno de los relatos más conocidos de la literatura norteamericana. Se edita aquí en la traducción de Carmen de Pinillos, de 1920."},
       porque: {"es":"Para leer en una noche de invierno, con una lámpara y sin apuro: mezcla el miedo suave del cuento de fogata con una sonrisa ante la vanidad del maestro. Sirve a quien busca un clásico breve y ameno, que recuerda cómo se contaban las historias en la aldea antes de las pantallas.","en":"Best read on a winter night, under a lamp and without hurry: it blends the gentle fear of a fireside tale with a smile at the schoolmaster's vanity. It suits anyone looking for a brief, enjoyable classic that recalls how stories were told in the village before screens."},
-      imagen: {"src": "img/portadas/irving-la-leyenda-de-sleepy-hollow.jpg", "credito": {"es": "John Quidor, «El jinete sin cabeza persiguiendo a Ichabod Crane», 1858", "en": "John Quidor, «The Headless Horseman Pursuing Ichabod Crane», 1858"}, "url": "https://commons.wikimedia.org/wiki/File:John_Quidor_-_The_Headless_Horseman_Pursuing_Ichabod_Crane_-_Google_Art_Project.jpg"},
+      imagen: {"src": "img/portadas/irving-la-leyenda-de-sleepy-hollow.jpg", "credito": {"es": "Ichabod Crane en el valle (título descriptivo), lámina frente a la p. 55 de Rip Van Winkle and The Legend of Sleepy Hollow (The Century Co., Nueva York, 1899). Library of Congress (LCCN 22017103). Dominio público.", "en": "Ichabod Crane in the hollow (descriptive title), plate facing p. 55 from Rip Van Winkle and The Legend of Sleepy Hollow (The Century Co., New York, 1899). Library of Congress (LCCN 22017103). Public domain."}, "url": "https://www.loc.gov/resource/gdcmassbookdig.ripvanwinklelege01irvi/?sp=78"},
       citas: [
-        "Si alguna vez anhelara yo un pacífico retiro donde huir del mundo y de sus distracciones y soñar en tranquila quietud todo el resto de una agitada existencia, nada respondería mejor a tal propósito que este escondido vallecito.",
-        "Por más despierta que haya sido una persona antes de penetrar en la región de los sueños, es seguro que se apropiará en poco tiempo la influencia encantada del ambiente, volviéndose fantástica, fingiendo quimeras y viendo aparecidos.",
-        "Son como aquellas fajas de agua tranquila que bordean algún tumultuoso arroyo, donde permanecen quietamente al ancla burbujas y pajas meciéndose con suavidad en su improvisado puerto sin ser molestadas por el flujo de la corriente.",
-        "Todas las historias de duendes y espectros que había oído al crepúsculo, acudían ahora en tropel a su memoria."
+        "Recuerdo que, de mozo, mi primera hazaña en la caza de ardillas tuvo lugar en un bosque de altos nogales que da sombra a una ladera del valle.",
+        "Sin embargo, el espíritu que domina en esta comarca hechizada y parece ser el comandante en jefe de todas las potencias del aire es la aparición de una figura sin cabeza, montada a caballo.",
+        "Es notable que la propensión a las visiones de que he hablado no sea privativa de los nacidos en el valle, sino que, sin advertirlo, la adquiere todo el que reside allí algún tiempo.",
+        "Su escuela era un edificio bajo, de una sola pieza grande, construido toscamente con troncos; las ventanas tenían en parte cristales y en parte remiendos de hojas de viejos cuadernos."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/La_leyenda_del_Valle_Encantado_(traducción_de_Carmen_Torres_Calderón_Pinillos)"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=La%20leyenda%20del%20Valle%20Encantado%20%28traducci%C3%B3n%20de%20Carmen%20Torres%20Calder%C3%B3n%20Pinillos%29"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=La%20leyenda%20del%20Valle%20Encantado%20%28traducci%C3%B3n%20de%20Carmen%20Torres%20Calder%C3%B3n%20Pinillos%29"}],
-      fuente: {"texto": "Cuentos clásicos del norte (Segunda serie), traducción de Carmen de Pinillos, 1920, transcrito en es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/La_leyenda_del_Valle_Encantado_(traducci%C3%B3n_de_Carmen_Torres_Calder%C3%B3n_Pinillos)"},
+      archivos: {"epub": "libros/irving-la-leyenda-de-sleepy-hollow.epub", "pdf": "libros/irving-la-leyenda-de-sleepy-hollow.pdf"},
+      fuente: {"texto": "Rip Van Winkle and The Legend of Sleepy Hollow, 1899, reimpresión de la edición Knickerbocker de The Sketch Book, ejemplar de la Biblioteca del Congreso de Estados Unidos", "url": "https://www.loc.gov/item/22017103/"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-leyenda-de-sleepy-hollow"},
+      editorial: {"es": "Traducción de Proyecto Fénix, directa del original (Rip Van Winkle and The Legend of Sleepy Hollow, 1899, reimpresión de la edición Knickerbocker de The Sketch Book, ejemplar de la Biblioteca del Congreso de Estados Unidos).", "en": "A Proyecto Fénix translation made directly from the original (Rip Van Winkle and The Legend of Sleepy Hollow, 1899, reimpresión de la edición Knickerbocker de The Sketch Book, ejemplar de la Biblioteca del Congreso de Estados Unidos)."},
       parecidos: ["irving-cuentos-de-la-alhambra", "irving-rip-van-winkle", "poe-metzengerstein"]
     },
     {
@@ -3464,23 +3463,24 @@ window.FENIX = {
     {
       id: "pushkin-la-dama-de-pique",
       titulo: "La dama de pique",
-      autor: "Aleksandr Pushkin (trad. Julián Juderías)",
+      autor: "Aleksandr Pushkin",
       anio: "1833",
       idioma: "es",
       categoria: "novela",
       recomendado: false,
       resumen: {"es": "En San Petersburgo, el oficial Hermann observa cada noche las mesas de juego sin atreverse a apostar. Al oír que una anciana condesa conoce el secreto de tres cartas ganadoras, decide acercarse a ella por medio de su joven protegida. La obsesión por el dinero lo empuja a cruzar límites cada vez más peligrosos. Es un relato breve y tenso, considerado una joya de la prosa rusa."},
       porque: {"es":"Para quien tiene poco tiempo y quiere una lectura que no suelte: en pocas páginas muestra cómo una idea fija va tomando a un hombre. Sirve de introducción amable a la prosa rusa y deja una advertencia discreta sobre la ambición que no sabe detenerse.","en":"For readers short on time who want something that will not let go: in a few pages it shows how a fixed idea gradually takes hold of a man. It is a friendly introduction to Russian prose and leaves a quiet warning about ambition that does not know when to stop."},
-      imagen: {"src": "img/portadas/pushkin-la-dama-de-pique.jpg", "credito": {"es": "Nikolái Tyrsa, «Ilustración para La dama de pique», 1936", "en": "Nikolay Tyrsa, «Illustration for The Queen of Spades», 1936"}, "url": "https://commons.wikimedia.org/wiki/File:%D0%A2%D1%8B%D1%80%D1%81%D0%B0_%D0%9F%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F_%D0%B4%D0%B0%D0%BC%D0%B0_1936.jpg"},
+      imagen: {"src": "img/portadas/pushkin-la-dama-de-pique.jpg", "credito": {"es": "Kinney Brothers Tobacco Company (editor), Dama de picas, serie Transparent Playing Cards, 1888. The Metropolitan Museum of Art, Nueva York, Colección Jefferson R. Burdick (Burdick 218, N233.12). Dominio público (CC0).", "en": "Issued by Kinney Brothers Tobacco Company, Queen of Spades, from Transparent Playing Cards, 1888. The Metropolitan Museum of Art, New York, The Jefferson R. Burdick Collection (Burdick 218, N233.12). Public domain (CC0)."}, "url": "https://www.metmuseum.org/art/collection/search/717873"},
       citas: [
-        "Así como en la naturaleza física no pueden dos cuerpos ocupar el mismo lugar al mismo tiempo, en la naturaleza moral tan poco puede haber dos ideas fijas. El tres, el siete y el as expulsaron muy pronto de la imaginación de Hermann la tétrica figura de la condesa.",
-        "Siendo en el fondo amigo del juego, no tocaba jamás una carta, porque calculaba que su fortuna no le permitía (según decía él) sacrificar lo indispensable a la esperanza de conseguir lo superfluo",
-        "Cálculo, moderación y laboriosidad, estas son mis tres cartas; ellas triplicarán, multiplicarán mi capital y me darán la tranquilidad y la independencia."
+        "Una vez jugaban a las cartas en casa de Narúmov, oficial de la Guardia a Caballo.",
+        "«¿Qué tal te ha ido, Surin?», preguntó el dueño de la casa.",
+        "«¿Y no has caído ni una sola vez en la tentación?",
+        "«¡Y qué me dicen de Hermann!», dijo uno de los invitados señalando al joven ingeniero."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/La_dama_de_%22pique%22"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=La%20dama%20de%20%22pique%22"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=La%20dama%20de%20%22pique%22"}],
-      fuente: {"texto": "«Páginas eslavas», traducción directa del ruso de Julián Juderías, 1912, transcrita en es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/La_dama_de_%22pique%22"},
+      archivos: {"epub": "libros/pushkin-la-dama-de-pique.epub", "pdf": "libros/pushkin-la-dama-de-pique.pdf"},
+      fuente: {"texto": "Píkovaya dama, Biblioteka dlya chteniya, tomo II, sección I, San Petersburgo, marzo de 1834, pp. 109–140, facsímil de la primera publicación", "url": "https://archive.org/details/bibliotekadliach22senk"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-dama-de-pique"},
+      editorial: {"es": "Traducción de Proyecto Fénix, directa del original (Píkovaya dama, Biblioteka dlya chteniya, tomo II, sección I, San Petersburgo, marzo de 1834, pp. 109–140, facsímil de la primera publicación).", "en": "A Proyecto Fénix translation made directly from the original (Píkovaya dama, Biblioteka dlya chteniya, tomo II, sección I, San Petersburgo, marzo de 1834, pp. 109–140, facsímil de la primera publicación)."},
       parecidos: ["balzac-eugenia-grandet", "irving-cuentos-de-la-alhambra", "poe-metzengerstein"]
     },
     {
@@ -3676,17 +3676,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "En la Sevilla de Carlos V, don Juan Tenorio y don Luis Mejía apuestan sobre cuál de los dos ha cometido más delitos y seducido a más mujeres. Don Juan se propone además conquistar a doña Inés, novicia de un convento. La segunda parte, cinco años después, lo enfrenta con las consecuencias de su vida. El drama religioso-fantástico en verso se representa en España cada año alrededor del día de Todos los Santos."},
       porque: {"es":"Una obra de lectura amena, popular en España y en América, que se entiende mejor leída que oída de pasada. Su segunda parte la hace distinta: habla del arrepentimiento y de la posibilidad de cambiar, algo que le sirve a quien siente que ya es tarde.","en":"An enjoyable read, popular in Spain and Latin America, better understood when read than heard in passing. Its second part sets it apart: it speaks of repentance and the chance to change, something that helps anyone who feels it is already too late."},
-      imagen: {"src": "img/portadas/zorrilla-don-juan-tenorio.jpg", "credito": {"es": "Alexandre-Évariste Fragonard, «Don Juan y la estatua del comendador», c. 1830-1835", "en": "Alexandre-Évariste Fragonard, “Don Juan and the Statue of the Commander”, c. 1830-1835"}, "url": "https://commons.wikimedia.org/wiki/File:113_Alexandre-Evariste_Fragonard,_Don_Juan_et_la_statue_du_commandeur,_vers_1830-35.jpg"},
+      imagen: {"src": "img/portadas/zorrilla-don-juan-tenorio.jpg", "credito": {"es": "Ilustración de Don Juan Tenorio, primera parte, acto IV, escena 10. Edición ilustrada por Perea, Ferrant, Mestres, Plá y Huertas, Madrid, 1892. Biblioteca Virtual Miguel de Cervantes, Literatura ilustrada del siglo XIX (bmcgt7n5). Dominio público.", "en": "Illustration for Don Juan Tenorio, Part One, Act IV, Scene 10. Illustrated edition by Perea, Ferrant, Mestres, Plá, and Huertas, Madrid, 1892. Biblioteca Virtual Miguel de Cervantes, Nineteenth-Century Illustrated Literature (bmcgt7n5). Public domain."}, "url": "https://www.cervantesvirtual.com/nd/ark:/59851/bmcgt7n5"},
       citas: [
         "Llamé al cielo y no me oyó, / y pues sus puertas me cierra, / de mis pasos en la tierra / responda el cielo, y no yo.",
         "¡Ah! ¿No es cierto, ángel de amor, / que en esta apartada orilla / más pura la luna brilla / y se respira mejor?",
         "Yo a las cabañas bajé, / yo a los palacios subí, / yo los claustros escalé, / y en todas partes dejé / memoria amarga de mí.",
         "Suéltala, que si es verdad / que un punto de contrición / da a un alma la salvación / de toda una eternidad, / yo, Santo Dios, creo en Ti: / si es mi maldad inaudita, / tu piedad es infinita... / ¡Señor, ten piedad de mí!"
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/Don_Juan_Tenorio_(1844)"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=Don%20Juan%20Tenorio%20%281844%29"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=Don%20Juan%20Tenorio%20%281844%29"}],
-      fuente: {"texto": "Edición de Madrid, Imprenta de Repullés, 1844, transcrita en es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/Don_Juan_Tenorio_(1844)"},
+      archivos: {"epub": "libros/zorrilla-don-juan-tenorio.epub", "pdf": "libros/zorrilla-don-juan-tenorio.pdf"},
+      fuente: {"texto": "Don Juan Tenorio. Drama religioso-fantástico en dos partes, Madrid, Imprenta de Repullés, 1844", "url": "https://commons.wikimedia.org/wiki/File:Don_Juan_Tenorio.pdf"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/don-juan-tenorio"},
+      editorial: {"es": "Edición de Proyecto Fénix, sobre Don Juan Tenorio. Drama religioso-fantástico en dos partes, Madrid, Imprenta de Repullés, 1844.", "en": "Proyecto Fénix edition, based on Don Juan Tenorio. Drama religioso-fantástico en dos partes, Madrid, Imprenta de Repullés, 1844."},
       parecidos: ["duque-de-rivas-don-alvaro", "moratin-el-si-de-las-ninas", "lope-el-caballero-de-olmedo"]
     },
     {
@@ -3833,17 +3833,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Fernán Caballero guía al lector por el Real Alcázar de Sevilla y lo describe de sala en sala: los patios, el salón de Embajadores, las galerías con sus artesonados y mosaicos, y los jardines con sus rincones. Mezcla la descripción con la memoria de los reyes y las épocas que habitaron el palacio, y no oculta su cariño por el lugar. Es un texto breve del siglo XIX, a medio camino entre la crónica de viaje y la evocación literaria de una ciudad. Sirve de recorrido por un monumento y de muestra de la prosa de la autora de «La Gaviota»."},
       porque: {"es":"Para quien viaja a Sevilla, o sueña con hacerlo, y prefiere llegar con una guía escrita con cariño y no con datos secos. Es corta y se lee en una tarde. También sirve para conocer la prosa de Fernán Caballero lejos de la novela, en un tono más personal.","en":"For anyone travelling to Seville, or dreaming of it, who would rather arrive with a guide written with affection than with dry facts. It is short and can be read in an afternoon. It is also a chance to meet the prose of Fernán Caballero away from the novel, in a more personal tone."},
-      imagen: {"src": "img/portadas/fernan-caballero-el-alcazar-de-sevilla.jpg", "credito": {"es": "Photoglob Co., «Patio de las Doncellas, Alcázar de Sevilla», c. 1890", "en": "Photoglob Co., «Court of the Maidens, Alcázar of Seville», c. 1890"}, "url": "https://commons.wikimedia.org/wiki/File%3ASevilla._Alc%C3%A1zar._Patio_de_las_Doncellas_LCCN2017660794.jpg"},
+      imagen: {"src": "img/portadas/fernan-caballero-el-alcazar-de-sevilla.jpg", "credito": {"es": "Jean Laurent y Minier, Fachada del Salón de Carlos V, patio de las Doncellas, Alcázar de Sevilla, 1860–1880. Library of Congress, Prints and Photographs Division (LOT 7736; LC-USZ62-108708). Dominio público.", "en": "Jean Laurent y Minier, Façade of the Hall of Charles V, Court of the Maidens, Alcázar of Seville, 1860–1880. Library of Congress, Prints and Photographs Division (LOT 7736; LC-USZ62-108708). Public domain."}, "url": "https://www.loc.gov/item/94512205/"},
       citas: [
         "¡Lo pasado es tan poético! ¡Lo porvenir lo es tan poco! Hay más mérito en amar lo que fue, que en amar lo que será.",
         "Para evitar, Soberano Señor, que si encuentro agradable la salsa, vaya a antojárseme la perdiz.",
         "Se alza de trecho en trecho una de sus torres, como un roble entre las zarzas que lo oprimen, para respirar en ancha atmósfera y no ahogarse mezquinamente.",
         "Hay otra cosa en estos jardines, que sin ser cosa artística ni regia, sin recuerdo histórico y sin ayuda del tiempo ni del hombre, encanta, y admira, y es un ruiseñor que no busca recuerdos ni bellezas, sino verde hojarasca"
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/El_Alc%C3%A1zar_de_Sevilla"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=El%20Alc%C3%A1zar%20de%20Sevilla"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=El%20Alc%C3%A1zar%20de%20Sevilla"}],
-      fuente: {"texto": "Transcripción de es.wikisource (dominio público)", "url": "https://es.wikisource.org/wiki/El_Alc%C3%A1zar_de_Sevilla"},
+      archivos: {"epub": "libros/fernan-caballero-el-alcazar-de-sevilla.epub", "pdf": "libros/fernan-caballero-el-alcazar-de-sevilla.pdf"},
+      fuente: {"texto": "El Alcázar de Sevilla, 2.ª edición, Sevilla, La Andalucía, 1862; ejemplar digitalizado de la Universidad de Sevilla, hojas físicas 1–29", "url": "https://archive.org/details/HCSFCa08061"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-alcazar-de-sevilla"},
+      editorial: {"es": "Edición de Proyecto Fénix, sobre El Alcázar de Sevilla, 2.ª edición, Sevilla, La Andalucía, 1862; ejemplar digitalizado de la Universidad de Sevilla, hojas físicas 1–29.", "en": "Proyecto Fénix edition, based on El Alcázar de Sevilla, 2.ª edición, Sevilla, La Andalucía, 1862; ejemplar digitalizado de la Universidad de Sevilla, hojas físicas 1–29."},
       parecidos: ["fernan-caballero-la-gaviota", "fernan-caballero-lagrimas", "mansilla-excursion-a-los-indios-ranqueles"]
     },
     {
@@ -4165,46 +4165,45 @@ window.FENIX = {
     {
       id: "flaubert-leyenda-san-julian",
       titulo: "La leyenda de San Julián el Hospitalario",
-      autor: "Gustave Flaubert (trad. Luis Bello)",
+      autor: "Gustave Flaubert",
       anio: "1877",
       idioma: "es",
       categoria: "novela",
       recomendado: false,
-      resumen: {"es": "Cuento ambientado en la Edad Media sobre Julián, hijo de unos señores que viven en un castillo entre bosques. Apasionado por la caza desde joven, recibe un día un anuncio que le cambia la vida, y el relato sigue sus esfuerzos por escapar de ese destino y su largo camino de penitencia. Flaubert lo escribió inspirado en una antigua vidriera de la catedral de Ruan, con un estilo de crónica sobria y luminosa."},
+      resumen: {"es": "Julián abandona su casa para escapar de una profecía. El desenlace lo obliga a afrontar lo que ha hecho y transforma su relación con los desconocidos que llaman a su puerta. Traducción íntegra de Proyecto Fénix, directa del francés.", "en": "Julian leaves home to escape a prophecy. Its fulfilment forces him to face what he has done and changes the way he receives strangers who come to his door. An unabridged Spanish translation by Proyecto Fénix, directly from the French."},
       porque: {"es":"Para quien quiere probar a Flaubert en pocas páginas y en tono de leyenda antigua. Es un relato breve que invita a pensar en lo que ocurre cuando se huye de un destino, y se lee de una sentada con mucha atención a su imaginería medieval.","en":"For anyone who wants to try Flaubert in just a few pages and in the tone of an ancient legend. A short tale that invites you to think about what happens when someone runs from a destiny, and it can be read in one sitting, with attention to its medieval imagery."},
-      imagen: {"src": "img/portadas/flaubert-leyenda-san-julian.jpg", "credito": {"es": "Atribuido a Franciabigio, «San Julián el Hospitalario encuentra a su esposa tras haber matado a sus padres», c. 1515", "en": "Attributed to Franciabigio, «Saint Julian the Hospitaller Meeting his Wife after Killing his Parents», c. 1515"}, "url": "https://commons.wikimedia.org/wiki/File:Attributed_to_Franciabigio,_Saint_Julian_the_Hospitaller_Meeting_his_Wife_after_Killing_his_Parents.jpg"},
+      imagen: {"src": "img/portadas/flaubert-leyenda-san-julian.jpg", "credito": {"es": "Atribuido a Franciabigio, «San Julián el Hospitalario encuentra a su esposa tras haber matado a sus padres», hacia 1515. Philadelphia Museum of Art, objeto 103673.", "en": "Attributed to Franciabigio, “Saint Julian the Hospitaler Meeting His Wife after Killing His Parents,” ca. 1515. Philadelphia Museum of Art, object 103673."}, "url": "https://www.philamuseum.org/objects/103673"},
       citas: [
-        "El padre y la madre de Julián habitaban en un castillo en medio de los bosques, sobre la pendiente de una colina.",
-        "¡Maldito! ¡Maldito! ¡Maldito! ¡Corazón de fiera! ¡Un día asesinarás a tu padre y a tu madre!",
-        "El techo se desvaneció, el firmamento se desplegó, y Julián subió hacia los espacios azules cara a cara con Nuestro Señor Jesucristo, que le llevaba al Cielo.",
-        "Y ésta es la historia de San Julián el Hospitalario, poco más o menos, tal como puede verse en un vitral de iglesia de mi país."
+        "El padre y la madre de Julián vivían en un castillo, en medio de los bosques, en la ladera de una colina.",
+        "Se alistó en una partida de aventureros que pasaba.",
+        "Se fue por el mundo, viviendo de limosna."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/La_leyenda_de_San_Julián_el_Hospitalario"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=La%20leyenda%20de%20San%20Juli%C3%A1n%20el%20Hospitalario"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=La%20leyenda%20de%20San%20Juli%C3%A1n%20el%20Hospitalario"}],
-      fuente: {"texto": "Tres cuentos (Madrid, Tipográfica Renovación, 1919), traducción de Luis Bello, transcrita en es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/La_leyenda_de_San_Juli%C3%A1n_el_Hospitalario"},
+      archivos: {"epub": "libros/flaubert-leyenda-san-julian.epub", "pdf": "libros/flaubert-leyenda-san-julian.pdf"},
+      fuente: {"texto": "Traducción directa del francés de Trois contes, quinta edición, G. Charpentier, París, 1877, Project Gutenberg 12065", "url": "https://www.gutenberg.org/ebooks/12065"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-leyenda-de-san-julian"},
+      editorial: {"es": "Traducción de Proyecto Fénix, directa del original (Traducción directa del francés de Trois contes, quinta edición, G. Charpentier, París, 1877, Project Gutenberg 12065).", "en": "A Proyecto Fénix translation made directly from the original (Traducción directa del francés de Trois contes, quinta edición, G. Charpentier, París, 1877, Project Gutenberg 12065)."},
       parecidos: ["flaubert-un-corazon-sencillo", "galdos-marianela", "galdos-batalla-arapiles"]
     },
     {
       id: "flaubert-un-corazon-sencillo",
       titulo: "Un corazón sencillo",
-      autor: "Gustave Flaubert (trad. Luis Bello)",
+      autor: "Gustave Flaubert",
       anio: "1877",
       idioma: "es",
       categoria: "novela",
       recomendado: false,
-      resumen: {"es": "Cuento sobre Felicidad, la criada de la señora Aubain en Pont-l'Évêque, una mujer humilde que sirve durante medio siglo con una fidelidad silenciosa. Su vida, hecha de trabajo, de afectos que se le escapan y de una fe sencilla, transcurre en la Normandía del siglo XIX. Flaubert retrata con sobriedad y ternura a un personaje sin historia aparente, y el relato se cuenta entre sus mejores páginas."},
+      resumen: {"es": "Félicité sirve durante décadas en una casa de Pont-l’Évêque. Sus afectos, sus pérdidas y su devoción, junto con la compañía de un loro, revelan la vida interior de una mujer que casi nadie mira. Traducción íntegra de Proyecto Fénix, directa del francés.", "en": "Félicité serves for decades in a house in Pont-l’Évêque. Her affections, losses and devotion, alongside the companionship of a parrot, reveal a life few people notice. An unabridged Spanish translation by Proyecto Fénix, directly from the French."},
       porque: {"es":"Es un relato breve sobre una criada de provincia que casi nadie nota y que ama sin pedir nada: a los niños de la casa, a su sobrino, a un loro. Sirve a quien siente que su trabajo o su cariño pasan inadvertidos, y a quien quiere ver cómo se escribe con sobriedad. Se lee en una tarde; el final merece ir despacio.","en":"A short story about a provincial servant whom almost nobody notices and who loves without asking for anything: the children of the house, her nephew, a parrot. It speaks to anyone who feels their work or their affection goes unseen, and to anyone who wants to see how restraint is written. You can finish it in an afternoon; the ending deserves to be read slowly."},
-      imagen: {"src": "img/portadas/flaubert-un-corazon-sencillo.jpg", "credito": {"es": "Eugène Boudin, «Honfleur, el puerto», c. 1858-1862", "en": "Eugène Boudin, «Honfleur, the Port», c. 1858-1862"}, "url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Boudin._Honfleur._Der_Hafen.jpg"},
+      imagen: {"src": "img/portadas/flaubert-un-corazon-sencillo.jpg", "credito": {"es": "Édouard Manet, «Dama joven en 1866», 1866. The Metropolitan Museum of Art, Nueva York, 89.21.3.", "en": "Édouard Manet, “Young Lady in 1866,” 1866. The Metropolitan Museum of Art, New York, 89.21.3."}, "url": "https://www.metmuseum.org/art/collection/search/436964"},
       citas: [
-        "Durante medio siglo, las vecinas acomodadas de Pont-l'Evêque envidiaron a la señora Aubain por su criada Felicidad.",
-        "Simientes, mieses, lagares, todas estas cosas domésticas de que habla el Evangelio las tenía ella en su vida; Dios, al pasar, las había santificado, y así quiso con más ternura a los corderos por amor al Cordero, y a las palomas por causa del Espíritu Santo.",
-        "Los latidos de su corazón iban retardándose uno a uno, cada vez más vagos, más dulces, como se agota una fuente, como desaparece un eco; y al exhalar el último suspiro creyó ella ver en los cielos, entreabiertos, un papagayo gigantesco volando sobre su cabeza."
+        "Durante medio siglo, las burguesas de Pont-l’Évêque envidiaron a la señora Aubain por su criada Félicité.",
+        "También ella, como cualquier otra, había tenido su historia de amor.",
+        "Y al exhalar el último suspiro, creyó ver en los cielos entreabiertos un loro gigantesco que planeaba por encima de su cabeza."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/Un_corazón_sencillo"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=Un%20coraz%C3%B3n%20sencillo"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=Un%20coraz%C3%B3n%20sencillo"}],
-      fuente: {"texto": "Tres cuentos (Madrid, Tipográfica Renovación, 1919), traducción de Luis Bello, transcrita en es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/Un_coraz%C3%B3n_sencillo"},
+      archivos: {"epub": "libros/flaubert-un-corazon-sencillo.epub", "pdf": "libros/flaubert-un-corazon-sencillo.pdf"},
+      fuente: {"texto": "Traducción directa del francés de Trois contes, edición Louis Conard, París, 1910, pp. 3–64", "url": "https://fr.wikisource.org/wiki/Trois_Contes_(Flaubert)/Un_c%C5%93ur_simple"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/un-corazon-sencillo-0"},
+      editorial: {"es": "Traducción de Proyecto Fénix, directa del original (Traducción directa del francés de Trois contes, edición Louis Conard, París, 1910, pp. 3–64).", "en": "A Proyecto Fénix translation made directly from the original (Traducción directa del francés de Trois contes, edición Louis Conard, París, 1910, pp. 3–64)."},
       parecidos: ["flaubert-leyenda-san-julian", "galdos-marianela", "galdos-batalla-arapiles"]
     },
     {
@@ -4462,17 +4461,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Colección de poemas de madurez del poeta nicaragüense, en la que su estilo modernista se une a una reflexión sobre el paso del tiempo, la muerte, la fe y la incertidumbre ante el futuro. Incluye poemas como «Salutación del optimista», «A Roosevelt» y «Lo fatal». El libro expresa también su mirada sobre América y su identidad cultural. El lenguaje es refinado, musical y lleno de símbolos y referencias que van de lo clásico a lo contemporáneo."},
       porque: {"es":"Para quien se acerca al modernismo por un libro de madurez: Darío mira atrás con lucidez, se pregunta por la fe, el tiempo y la muerte, y también toma posición ante el mundo de su época, como en «A Roosevelt», un reclamo por la identidad de los pueblos hispanoamericanos. «Lo fatal» dice en pocos versos el dolor de existir. Se lee de a uno, en voz alta, y la música del verso gana con cada relectura.","en":"For readers approaching modernismo through a book from the poet's maturity: Darío looks back with lucidity, questions faith, time and death, and also takes a stand on the world of his day, as in \"A Roosevelt\", a plea for the identity of the Spanish-American peoples. \"Lo fatal\" says the pain of existing in a few lines. Read one poem at a time, aloud; the music of the verse grows with each rereading."},
-      imagen: {"src": "img/portadas/dario-cantos-de-vida-y-esperanza.jpg", "credito": {"es": "Jan Asselijn, «El cisne amenazado», c. 1650", "en": "Jan Asselijn, “The Threatened Swan”, c. 1650"}, "url": "https://commons.wikimedia.org/wiki/File:De_bedreigde_zwaan_Rijksmuseum_SK-A-4.jpeg"},
+      imagen: {"src": "img/portadas/dario-cantos-de-vida-y-esperanza.jpg", "credito": {"es": "P. Russ, Retrato de Rubén Darío, 1892. Biblioteca Nacional de Chile (MC0010587). Patrimonio cultural común.", "en": "P. Russ, Portrait of Rubén Darío, 1892. National Library of Chile (MC0010587). Public domain."}, "url": "https://www.memoriachilena.gob.cl/602/w3-article-69483.html"},
       citas: [
         "Yo soy aquel que ayer no más decía / el verso azul y la canción profana, / en cuya noche un ruiseñor había / que era alondra de luz por la mañana.",
         "Dichoso el árbol que es apenas sensitivo, / y más la piedra dura porque esa ya no siente, / pues no hay dolor más grande que el dolor de ser vivo, / ni mayor pesadumbre que la vida consciente.",
         "¡Juventud, divino tesoro, / ya te vas para no volver! / Cuando quiero llorar, no lloro... / Y a veces lloro sin querer...",
         "Y, pues contáis con todo, falta una cosa: ¡Dios!"
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/50341.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/50341"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 50341 (dominio público)", "url": "https://www.gutenberg.org/ebooks/50341"},
+      archivos: {"epub": "libros/dario-cantos-de-vida-y-esperanza.epub", "pdf": "libros/dario-cantos-de-vida-y-esperanza.pdf"},
+      fuente: {"texto": "Cantos de vida y esperanza. Los cisnes y otros poemas. Madrid, Tipografía de la Revista de Archivos, Bibliotecas y Museos, 1905. BNE BDH0000201359; reproducción textual BVMC basada en la misma edición", "url": "https://www.cervantesvirtual.com/obra/cantos-de-vida-y-esperanza/"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/cantos-de-vida-y-esperanza"},
+      editorial: {"es": "Edición de Proyecto Fénix, sobre Cantos de vida y esperanza. Los cisnes y otros poemas. Madrid, Tipografía de la Revista de Archivos, Bibliotecas y Museos, 1905. BNE BDH0000201359; reproducción textual BVMC basada en la misma edición.", "en": "Proyecto Fénix edition, based on Cantos de vida y esperanza. Los cisnes y otros poemas. Madrid, Tipografía de la Revista de Archivos, Bibliotecas y Museos, 1905. BNE BDH0000201359; reproducción textual BVMC basada en la misma edición."},
       parecidos: ["hernandez-martin-fierro", "lope-la-gatomaquia", "cervantes-viaje-al-parnaso"]
     },
     {
@@ -4597,7 +4596,7 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Clásico de la literatura gauchesca argentina, narrado por Fabio Cáceres, un muchacho que vive en un pueblo de la pampa. Un día conoce a Don Segundo Sombra, un resero de austera dignidad, y se va con él a recorrer el campo. Lo sigue como ahijado, aprende los oficios y las costumbres del paisano criollo y descubre el valor de la libertad y del trabajo. La novela retrata con nostalgia el paisaje y la vida de la pampa."},
       porque: {"es":"Para quien quiere entender qué es crecer al lado de un maestro: más que lecciones, un ejemplo de sobriedad y de libertad bien llevada. Sus páginas respiran campo y oficio, y interesan a cualquier lector que valore la dignidad de lo austero.","en":"For anyone who wants to understand what it means to grow up beside a master: less lessons than an example of sobriety and freedom well carried. Its pages breathe countryside and craft, and will interest any reader who values the dignity of austerity."},
-      imagen: {"src": "img/portadas/guiraldes-don-segundo-sombra.jpg", "credito": {"es": "Prilidiano Pueyrredón, «Un alto en el campo», 1861", "en": "Prilidiano Pueyrredón, «Un alto en el campo», 1861"}, "url": "https://commons.wikimedia.org/wiki/File:Prilidiano_Pueyrredón_-_Un_alto_en_el_campo,_1861.jpg"},
+      imagen: {"src": "img/portadas/guiraldes-don-segundo-sombra.jpg", "credito": {"es": "Prilidiano Pueyrredón, «Un alto en el campo», 1861. Museo Nacional de Bellas Artes, Buenos Aires, inv. 3187.", "en": "Prilidiano Pueyrredón, “A Halt in the Country,” 1861. Museo Nacional de Bellas Artes, Buenos Aires, inv. 3187."}, "url": "https://commons.wikimedia.org/wiki/File:Un_alto_en_el_campo_-_Prilidiano_Pueyrred%C3%B3n.jpg"},
       citas: [
         "Tenían alma de reseros, que es tener alma de horizonte.",
         "Ansina es el destino del hombre. Naides empezaría el camino si le mostraran lo que lo espera.",
@@ -4605,10 +4604,10 @@ window.FENIX = {
         "Pero por sobre todo y contra todo, don Segundo quería su libertad.",
         "Me fui, como quien se desangra."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/Don_Segundo_Sombra"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=Don%20Segundo%20Sombra"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=Don%20Segundo%20Sombra"}],
-      fuente: {"texto": "Edición de Establecimiento Gráfico de Olivieri y Domínguez, Buenos Aires, 1927, transcrita en es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/Don_Segundo_Sombra"},
+      archivos: {"epub": "libros/guiraldes-don-segundo-sombra.epub", "pdf": "libros/guiraldes-don-segundo-sombra.pdf"},
+      fuente: {"texto": "Buenos Aires, Editorial Proa, 1926; transcripción digital de la Biblioteca Virtual Miguel de Cervantes", "url": "https://www.cervantesvirtual.com/obra/don-segundo-sombra--0/"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/don-segundo-sombra"},
+      editorial: {"es": "Edición de Proyecto Fénix, sobre Buenos Aires, Editorial Proa, 1926; transcripción digital de la Biblioteca Virtual Miguel de Cervantes.", "en": "Proyecto Fénix edition, based on Buenos Aires, Editorial Proa, 1926; transcripción digital de la Biblioteca Virtual Miguel de Cervantes."},
       parecidos: ["conscience-la-nina-robada", "lecomte-du-nouy-incertidumbre", "pardo-bazan-la-sirena-negra"]
     },
     {
@@ -5653,20 +5652,18 @@ window.FENIX = {
       idioma: "es",
       categoria: "teatro",
       recomendado: false,
-      resumen: {"es": "Drama romántico en verso, en cuatro actos, sobre la leyenda de los amantes de Teruel, ambientado en el año 1217. Diego Marsilla e Isabel de Segura se aman, pero él no tiene fortuna, y el padre de ella le concede un plazo para volver rico. Marsilla queda cautivo en Valencia, donde la reina mora Zulima, enamorada de él, lo libera y lo colma de riquezas. Cuando regresa a Teruel, Isabel acaba de casarse con don Rodrigo de Azagra, engañada con la noticia de su muerte. Marsilla muere de dolor al creer que ella lo rechaza, e Isabel muere sobre su cuerpo. Esta edición, de G. W. Umphrey (1920), trae introducción, notas y vocabulario en inglés.", "en": "A Romantic verse drama in four acts on the legend of the lovers of Teruel, set in the year 1217. Diego Marsilla and Isabel de Segura love each other, but he has no fortune, and her father grants him a term in which to return rich. Marsilla is held captive in Valencia, where the Moorish queen Zulima, in love with him, frees him and showers him with wealth. When he returns to Teruel, Isabel has just married Don Rodrigo de Azagra, misled by the news of his death. Marsilla dies of grief believing she rejects him, and Isabel dies over his body. This edition, by G. W. Umphrey (1920), has an introduction, notes and vocabulary in English."},
-      porque: {"es":"Para quien disfruta del drama romántico y de las historias de amor que acaban en tragedia. Conviene leerlo en voz alta, porque su fuerza está en el verso, y con las notas de la edición, que están en inglés. Es una buena puerta al teatro español del siglo XIX.","en":"For anyone who enjoys Romantic drama and love stories that end in tragedy. It is best read aloud, because its strength lies in the verse, and with the notes of the edition, which are in English. It is a good gateway to nineteenth-century Spanish theatre."},
-      imagen: {"src": "img/portadas/hartzenbusch-los-amantes-de-teruel.jpg", "credito": {"es": "Antonio Muñoz Degrain, «Los amantes de Teruel», 1884", "en": "Antonio Muñoz Degrain, «The Lovers of Teruel», 1884"}, "url": "https://commons.wikimedia.org/wiki/File:Los_amantes_de_Teruel_(Mu%C3%B1oz_Degrain).jpg"},
+      resumen: {"es": "En Teruel, Diego Marsilla e Isabel de Segura se aman, pero deben separarse mientras él busca fortuna. El drama sigue los equívocos, promesas y decisiones que los llevan a un desenlace trágico. Esta edición reproduce la refundición del autor de 1849, en cuatro actos, en verso y prosa.", "en": "In Teruel, Diego Marsilla and Isabel de Segura love each other but must part while he seeks his fortune. Misunderstandings, promises and decisions lead to tragedy. This edition follows the author’s 1849 four-act revision, in verse and prose."},
+      porque: {"es": "Para leer en voz alta y descubrir cómo el teatro romántico español convierte una leyenda local en una tragedia de promesas, honor y decisiones apresuradas.", "en": "Read it aloud to discover how Spanish Romantic theatre turns a local legend into a tragedy of promises, honour and hasty decisions."},
+      imagen: {"src": "img/portadas/hartzenbusch-los-amantes-de-teruel.jpg", "credito": {"es": "Antonio Muñoz Degrain, «Los amantes de Teruel», 1884. Museo Nacional del Prado, Madrid, P004521.", "en": "Antonio Muñoz Degrain, “The Lovers of Teruel,” 1884. Museo Nacional del Prado, Madrid, P004521."}, "url": "https://commons.wikimedia.org/wiki/File:Los_amantes_de_Teruel_(Mu%C3%B1oz_Degrain).jpg"},
       citas: [
         "El cielo que en la vida nos aparta, / nos unirá en la tumba.",
-        "«Para ti (sollozando me decías), / o si no, para Dios.»",
-        "Yo con ella, por ella, para ella / viví... Sin ella, sin su amor, me falta / aire que respirar...",
-        "Tuya fuí, tuya soy: en pos del tuyo / mi enamorado espíritu se lanza.",
-        "Juntos aquí nos desterró la mano / que gozo y pena distribuye sabia: / juntos al fin de la mortal carrera / nos toca ver la celestial morada."
+        "Tuya fui, tuya soy: en pos del tuyo / mi enamorado espíritu se lanza.",
+        "Ya cesó la vocería."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/10909.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/10909"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 10909: edición de G. W. Umphrey, Heath's Modern Language Series, 1920, sobre el texto de Adolf Kressner (Leipzig, 1887) (dominio público)", "url": "https://www.gutenberg.org/ebooks/10909"},
+      archivos: {"epub": "libros/hartzenbusch-los-amantes-de-teruel.epub", "pdf": "libros/hartzenbusch-los-amantes-de-teruel.pdf"},
+      fuente: {"texto": "Madrid, Imprenta de la Viuda de D. R. J. Domínguez, 1849; edición digital de la Biblioteca Virtual Miguel de Cervantes", "url": "https://www.cervantesvirtual.com/nd/ark:/59851/bmczg6m2"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/los-amantes-de-teruel"},
+      editorial: {"es": "Edición de Proyecto Fénix, sobre Madrid, Imprenta de la Viuda de D. R. J. Domínguez, 1849; edición digital de la Biblioteca Virtual Miguel de Cervantes.", "en": "Proyecto Fénix edition, based on Madrid, Imprenta de la Viuda de D. R. J. Domínguez, 1849; edición digital de la Biblioteca Virtual Miguel de Cervantes."},
       parecidos: ["zorrilla-don-juan-tenorio", "duque-de-rivas-don-alvaro", "lope-el-caballero-de-olmedo"]
     },
     {
@@ -5679,17 +5676,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Comedia escrita hacia 1625 y revisada en 1632. En Ronda, doña María mata en la cárcel a don Diego, que había abofeteado a su padre, don Bernardo, y huye a Madrid disfrazada de criada. Con el nombre de Isabel sirve a un indiano y a una viuda, y se gana el pan acarreando agua como moza de cántaro. Allí la conoce don Juan, un caballero que la ama aunque la cree de humilde cuna y prefiere su amor a la riqueza. Al final María revela quién es y la comedia termina en boda. Esta edición, de Madison Stathers (1913), trae introducción y notas en inglés.", "en": "A comedy written around 1625 and revised in 1632. In Ronda, doña María kills Don Diego in prison, because he had slapped her father, Don Bernardo, and flees to Madrid disguised as a maid. Under the name Isabel she serves a returned colonial and a widow, and earns her bread carrying water as a water-girl. There she meets Don Juan, a gentleman who loves her although he thinks her of humble birth, and who prefers her love to wealth. In the end María reveals who she is and the comedy ends in a wedding. This edition, by Madison Stathers (1913), has an introduction and notes in English."},
       porque: {"es":"Para quien se anime a un primer Lope de Vega: la trama es ágil, con enredo, disfraz y criados graciosos, y el verso se sigue bien en voz alta. Conviene leerla con las notas del editor, que están en inglés, y fijarse en una protagonista que decide por sí misma. Ten en cuenta que hay una venganza con muerte, enredos de amor y algunas bromas picantes de los criados.","en":"For anyone ready for a first Lope de Vega: the plot is brisk, with intrigue, disguise and comic servants, and the verse is easy to follow aloud. It is best read with the editor's notes, which are in English, noticing a heroine who makes her own decisions. Be aware that it contains a revenge killing, love intrigues and some risqué jokes from the servants."},
-      imagen: {"src": "img/portadas/lope-de-vega-la-moza-de-cantaro.jpg", "credito": {"es": "Francisco de Goya, «La aguadora», 1808-1812", "en": "Francisco de Goya, «The Water Carrier», 1808-1812"}, "url": "https://commons.wikimedia.org/wiki/File:Francisco_de_Goya_y_Lucientes_-_The_Water_Carrier_-_Google_Art_Project.jpg"},
+      imagen: {"src": "img/portadas/lope-de-vega-la-moza-de-cantaro.jpg", "credito": {"es": "Johannes Vermeer, Joven con una jarra de agua, hacia 1662. The Metropolitan Museum of Art, Nueva York, Colección Marquand, donación de Henry G. Marquand, 1889 (89.15.21). Dominio público (CC0).", "en": "Johannes Vermeer, Young Woman with a Water Pitcher, c. 1662. The Metropolitan Museum of Art, New York, Marquand Collection, Gift of Henry G. Marquand, 1889 (89.15.21). Public domain (CC0)."}, "url": "https://www.metmuseum.org/art/collection/search/437881"},
       citas: [
         "Una moza de cántaro y del río, / Más limpia que la plata que en él lleva, / Recién herrada de chinela nueva, / Honor del devantal, reina del brío;",
         "Que si tienes nobleza y hermosura, / Del cántaro por armas pienso honrarme;",
         "Nací con esta arrogancia. / No me puedo sujetar, / Si es sujetarse el casar.",
         "Herrado traigo, María, / El rostro con cinco letras, / Esclavo soy de la infamia, / Cautivo soy de la afrenta."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/23206.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/23206"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 23206: edición de Madison Stathers, con introducción y notas, sobre el texto de las Comedias escogidas de Hartzenbusch (Henry Holt and Company, 1913) (dominio público)", "url": "https://www.gutenberg.org/ebooks/23206"},
+      archivos: {"epub": "libros/lope-de-vega-la-moza-de-cantaro.epub", "pdf": "libros/lope-de-vega-la-moza-de-cantaro.pdf"},
+      fuente: {"texto": "Comedias escogidas de frey Lope Félix de Vega Carpio, t. I, ed. Juan Eugenio Hartzenbusch, Biblioteca de Autores Españoles XXIV. Madrid, Rivadeneyra, 1853, pp. 549–565", "url": "https://archive.org/details/bibliotecadeauto24madruoft"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-moza-de-cantaro"},
+      editorial: {"es": "Edición de Proyecto Fénix, sobre Comedias escogidas de frey Lope Félix de Vega Carpio, t. I, ed. Juan Eugenio Hartzenbusch, Biblioteca de Autores Españoles XXIV. Madrid, Rivadeneyra, 1853, pp. 549–565.", "en": "Proyecto Fénix edition, based on Comedias escogidas de frey Lope Félix de Vega Carpio, t. I, ed. Juan Eugenio Hartzenbusch, Biblioteca de Autores Españoles XXIV. Madrid, Rivadeneyra, 1853, pp. 549–565."},
       parecidos: ["lope-de-vega-la-dama-boba", "lope-de-vega-el-perro-del-hortelano", "lope-de-vega-peribanez"]
     },
     {
@@ -8020,6 +8017,259 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Transcripción cotejada, con arreglo ortográfico y notas de edición. Cántico: texto poético de la colección de Silverio; no sustituye la edición en prosa de ninguna de las dos redacciones.", "en": "Collated transcription with typographical normalization and editorial notes. The Song appears as printed in Silverio’s poetry collection and does not replace the prose commentary of either recension."},
       parecidos: ["juan-de-la-cruz-cantico-espiritual", "juan-de-la-cruz-noche-oscura", "teresa-castillo-interior"]
+    },
+    {
+      id: "maupassant-el-collar",
+      titulo: "El collar",
+      autor: "Guy de Maupassant",
+      anio: "1884",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Mathilde Loisel pide prestado un collar para asistir a un baile. Cuando desaparece, ella y su marido toman una decisión que cambia sus vidas.", "en": "Mathilde Loisel borrows a necklace for a ball. When it goes missing, her decision changes her life and her husband’s."},
+      porque: {"es": "Maupassant deja que la distancia entre las apariencias y el dinero se mida en decisiones concretas, con consecuencias que duran años.", "en": "Maupassant brings appearance, pride, and money together in the consequences of a single decision."},
+      imagen: {"src": "img/portadas/maupassant-el-collar.jpg", "credito": {"es": "Théophile Alexandre Steinlen, «La Parure», 1893. Ilustración de portada de Gil Blas illustré, París, núm. 41, detalle. Obra de dominio público.", "en": "Théophile Alexandre Steinlen, “La Parure,” 1893. Cover illustration for Gil Blas illustré, Paris, no. 41, detail. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:La_Parure_-_Gil_Blas.jpg"},
+      citas: [
+        "Era una de esas muchachas lindas y encantadoras que nacen, como por un error del destino, en una familia de empleados.",
+        "Vestía con sencillez porque no podía engalanarse, pero era desdichada como quien ha descendido de clase.",
+        "Sufría sin cesar, sintiéndose nacida para todas las delicadezas y todos los lujos.",
+        "Cuando se sentaba a cenar ante la mesa redonda cubierta con un mantel de hacía tres días, frente a su marido, que"
+      ],
+      archivos: {"epub": "libros/maupassant-el-collar.epub", "pdf": "libros/maupassant-el-collar.pdf"},
+      fuente: {"texto": "Contes du jour et de la nuit, Marpon y Flammarion, París, 1885, pp. 73–93 (f. 75–95)", "url": "https://gallica.bnf.fr/ark:/12148/bpt6k1031357"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-collar"},
+      editorial: {"es": "Traducción íntegra de Proyecto Fénix, realizada a partir de un testigo histórico en francés. Edición al cuidado de Tomás Alcalde.", "en": "A complete Proyecto Fénix translation based on a historical French edition. Edited by Tomás Alcalde."},
+      parecidos: []
+    },
+    {
+      id: "maupassant-el-mendigo",
+      titulo: "El mendigo",
+      autor: "Guy de Maupassant",
+      anio: "1885",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Nicolas Toussaint, al que llaman Campana, recorre desde hace años los mismos caminos pidiendo limosna. Cuando el hambre lo desborda, el pueblo deja de verlo como a uno de los suyos.", "en": "Nicolas Toussaint has begged along the same roads for years. One day, driven by hunger, he faces a village that no longer cares what becomes of him."},
+      porque: {"es": "El narrador deja que la indiferencia de quienes rodean al mendigo diga más que cualquier discurso.", "en": "The story lets the villagers’ indifference speak more forcefully than a sermon."},
+      imagen: {"src": "img/portadas/maupassant-el-mendigo.jpg", "credito": {"es": "P. Cousturier (crédito del volumen), viñeta final de «Le Gueux», en Contes du jour et de la nuit, París, C. Marpon y E. Flammarion, 1885, p. 228. Bibliothèque nationale de France, Gallica. Obra de dominio público.", "en": "P. Cousturier (credited in the volume), closing vignette for “Le Gueux,” in Contes du jour et de la nuit, Paris, C. Marpon and E. Flammarion, 1885, p. 228. Bibliothèque nationale de France, Gallica. Public domain."}, "url": "https://gallica.bnf.fr/ark:/12148/bpt6k1031357"},
+      citas: [
+        "Había conocido días mejores, pese a su miseria y su impedimento.",
+        "A los quince años, un carruaje le había aplastado las dos piernas en la carretera de Varville.",
+        "Era un niño que el cura de Les Billettes había encontrado en una zanja la víspera del Día de Difuntos.",
+        "En otros tiempos, la baronesa de Avary le dejaba para dormir una especie de caseta llena de paja, junto al gallinero,"
+      ],
+      archivos: {"epub": "libros/maupassant-el-mendigo.epub", "pdf": "libros/maupassant-el-mendigo.pdf"},
+      fuente: {"texto": "Contes du jour et de la nuit, Marpon y Flammarion, París, 1885, pp. 217–228 (f. 219–230)", "url": "https://gallica.bnf.fr/ark:/12148/bpt6k1031357"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/contes-du-jour-et-de-la-nuit-le-gueux"},
+      editorial: {"es": "Traducción íntegra de Proyecto Fénix, realizada a partir de un testigo histórico en francés. Edición al cuidado de Tomás Alcalde.", "en": "A complete Proyecto Fénix translation based on a historical French edition. Edited by Tomás Alcalde."},
+      parecidos: []
+    },
+    {
+      id: "maupassant-el-tic",
+      titulo: "El tic",
+      autor: "Guy de Maupassant",
+      anio: "1884",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "En una estación termal, un viajero conoce a un padre y a su hija. Un gesto que el hombre repite le despierta la curiosidad, hasta que escucha su explicación.", "en": "At a spa town, a traveller meets a father and daughter. A gesture the father keeps repeating prompts a disturbing story."},
+      porque: {"es": "La curiosidad del narrador y la conversación de hotel sostienen el suspenso sin necesidad de explicar el gesto desde el principio.", "en": "The hotel conversation sustains the suspense before revealing the meaning of the father’s gesture."},
+      imagen: {"src": "img/portadas/maupassant-el-tic.jpg", "credito": {"es": "Édouard Manet, En el café (Au café), 1869. National Gallery of Art, Washington, Colección Rosenwald, 1953.6.82. Dominio público.", "en": "Édouard Manet, At the Café (Au café), 1869. National Gallery of Art, Washington, Rosenwald Collection, 1953.6.82. Public domain."}, "url": "https://www.nga.gov/artworks/42632-cafe-au-cafe"},
+      citas: [
+        "Los comensales entraban despacio en el gran salón del hotel y se sentaban en sus sitios.",
+        "Esa es la gran distracción de las ciudades balnearias.",
+        "Se tienen antipatías de una semana y amistades de un mes.",
+        "Allí se forman también lazos duraderos y serios, antes que en ningún otro lugar."
+      ],
+      archivos: {"epub": "libros/maupassant-el-tic.epub", "pdf": "libros/maupassant-el-tic.pdf"},
+      fuente: {"texto": "Le Colporteur, en Œuvres posthumes, tomo I, Louis Conard, París, 1910, pp. 227–234 (f. 239–246)", "url": "https://archive.org/details/oeuvresposthumes01maupuoft"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/toine-le-tic"},
+      editorial: {"es": "Traducción íntegra de Proyecto Fénix, realizada a partir de un testigo histórico en francés. Edición al cuidado de Tomás Alcalde.", "en": "A complete Proyecto Fénix translation based on a historical French edition. Edited by Tomás Alcalde."},
+      parecidos: []
+    },
+    {
+      id: "maupassant-la-cuestion-del-latin",
+      titulo: "La cuestión del latín",
+      autor: "Guy de Maupassant",
+      anio: "1886",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Un alumno recuerda al señor Piquedent, un profesor de latín tan entregado a su oficio como poco preparado para vivir de él.", "en": "A former pupil recalls Monsieur Piquedent, a Latin teacher whose devotion to his subject leaves him ill prepared to earn a living."},
+      porque: {"es": "Maupassant retrata con humor y afecto a un maestro cuando su vocación tropieza con el dinero.", "en": "Maupassant makes a comic and affectionate portrait of a teacher whose vocation collides with financial reality."},
+      imagen: {"src": "img/portadas/maupassant-la-cuestion-del-latin.jpg", "credito": {"es": "Honoré Daumier, «Robert Macaire, profesor de francés» (Robert Macaire professeur de français), 1840. Litografía. National Gallery of Art, Washington, inv. 2015.143.276. Obra de dominio público.", "en": "Honoré Daumier, “Robert Macaire professeur de français,” 1840. Lithograph. National Gallery of Art, Washington, acc. no. 2015.143.276. Public domain."}, "url": "https://www.nga.gov/artworks/196443-robert-macaire-professeur-de-francais"},
+      citas: [
+        "Esta cuestión del latín, con que llevan algún tiempo atontándonos, me recuerda una historia, una historia de mi juventud.",
+        "Terminaba mis estudios con un mercader de sopa de una gran ciudad del centro, en la institución Robineau, famosa en",
+        "Desde hacía diez años, la institución Robineau vencía en todos los certámenes al liceo imperial de la ciudad y a todos",
+        "Era uno de esos medio viejos, enteramente canosos, cuya edad no hay modo de saber y cuya historia se adivina a primera"
+      ],
+      archivos: {"epub": "libros/maupassant-la-cuestion-del-latin.epub", "pdf": "libros/maupassant-la-cuestion-del-latin.pdf"},
+      fuente: {"texto": "Le Colporteur, en Œuvres posthumes, tomo I, Louis Conard, París, 1910, pp. 253–264 (f. 265–276)", "url": "https://archive.org/details/oeuvresposthumes01maupuoft"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/toine-la-question-du-latin"},
+      editorial: {"es": "Traducción íntegra de Proyecto Fénix, realizada a partir de un testigo histórico en francés. Edición al cuidado de Tomás Alcalde.", "en": "A complete Proyecto Fénix translation based on a historical French edition. Edited by Tomás Alcalde."},
+      parecidos: []
+    },
+    {
+      id: "maupassant-los-prisioneros",
+      titulo: "Los prisioneros",
+      autor: "Guy de Maupassant",
+      anio: "1884",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Durante la guerra franco-prusiana, una hija de guardabosques y su padre se enfrentan a una patrulla que llega a su casa aislada en el bosque.", "en": "During the Franco-Prussian War, a forester and his daughter confront a patrol that arrives at their isolated house in the woods."},
+      porque: {"es": "Maupassant cuenta una historia de guerra desde una casa de campo, donde el ingenio pesa más que los discursos sobre el valor.", "en": "It is a war story seen from a woodland house, where quick thinking matters more than speeches about valour."},
+      imagen: {"src": "img/portadas/maupassant-los-prisioneros.jpg", "credito": {"es": "Alfred Sisley, «Rue Eugène Moussoir en Moret: invierno» (Rue Eugène Moussoir at Moret: Winter), 1891. Óleo sobre lienzo. The Metropolitan Museum of Art, legado de Ralph Friedman, 1992, inv. 1992.366. Imagen CC0. Paisaje elegido para evocar el invierno del cuento.", "en": "Alfred Sisley, “Rue Eugène Moussoir at Moret: Winter,” 1891. Oil on canvas. The Metropolitan Museum of Art, Bequest of Ralph Friedman, 1992, acc. no. 1992.366. CC0 image, chosen to evoke the winter setting."}, "url": "https://www.metmuseum.org/art/collection/search/437686"},
+      citas: [
+        "Ni un ruido en el bosque, salvo el leve susurro de la nieve al caer sobre los árboles.",
+        "Delante de la puerta de la casa del guarda, una mujer joven, con los brazos desnudos, partía leña a hachazos sobre una",
+        "Una voz gritó desde dentro de la casa:",
+        "«Estamos solas esta noche, Berthine."
+      ],
+      archivos: {"epub": "libros/maupassant-los-prisioneros.epub", "pdf": "libros/maupassant-los-prisioneros.pdf"},
+      fuente: {"texto": "Toine, Œuvres complètes, tomo XI, Louis Conard, París, 1908, pp. 179–199 (f. 187–207)", "url": "https://fr.wikisource.org/wiki/Toine_(recueil)/%C3%89dition_Conard,_1910"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/toine-les-prisonniers"},
+      editorial: {"es": "Traducción íntegra de Proyecto Fénix, realizada a partir de un testigo histórico en francés. Edición al cuidado de Tomás Alcalde.", "en": "A complete Proyecto Fénix translation based on a historical French edition. Edited by Tomás Alcalde."},
+      parecidos: []
+    },
+    {
+      id: "maupassant-toine",
+      titulo: "Toine",
+      autor: "Guy de Maupassant",
+      anio: "1885",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Toine, el tabernero más conocido de su aldea normanda, queda postrado tras una apoplejía. Su mujer descubre una manera insólita de tenerlo ocupado.", "en": "Toine, the best-known innkeeper in his Normandy village, is bedridden after a stroke. His wife finds an unusual way to keep him busy."},
+      porque: {"es": "El humor nace del contraste entre el ingenio práctico de la mujer y la forma en que Toine, aun postrado, se gana a sus vecinos.", "en": "The comedy turns on his wife’s resourcefulness and on Toine’s talent for winning over his neighbours, even from his bed."},
+      imagen: {"src": "img/portadas/maupassant-toine.jpg", "credito": {"es": "Claude Monet, «Patio de una granja en Normandía» (Cour de ferme en Normandie), hacia 1863. Óleo sobre lienzo. Musée d’Orsay, París, inv. RF 3703. Obra de dominio público; reproducción de JackyM59, Wikimedia Commons (PD-Art).", "en": "Claude Monet, “Farmyard in Normandy” (Cour de ferme en Normandie), c. 1863. Oil on canvas. Musée d’Orsay, Paris, inv. RF 3703. Public-domain artwork; reproduction by JackyM59, Wikimedia Commons (PD-Art)."}, "url": "https://commons.wikimedia.org/wiki/File:Cour_de_ferme_en_Normandie_-_Claude_Monet.jpg"},
+      citas: [
+        "Lo conocían a diez leguas a la redonda al tío Toine, al gordo Toine, a Toine-Mi-Coñac, a Antoine Mâcheblé, alias",
+        "Había dado fama al caserío hundido en un pliegue del valle que bajaba hacia el mar, pobre aldea campesina de diez casas",
+        "Allí estaban, acurrucadas en aquel barranco cubierto de hierba y tojo, detrás de la curva que había dado nombre a",
+        "Pero el caserío entero parecía propiedad de Antoine Mâcheblé, alias Quemado, al que también llamaban, con igual"
+      ],
+      archivos: {"epub": "libros/maupassant-toine.epub", "pdf": "libros/maupassant-toine.pdf"},
+      fuente: {"texto": "Toine, Œuvres complètes, tomo XI, Louis Conard, París, 1908, pp. 1–18 (f. 9–26)", "url": "https://gallica.bnf.fr/ark:/12148/bpt6k61149929"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/toine-toine"},
+      editorial: {"es": "Traducción íntegra de Proyecto Fénix, realizada a partir de un testigo histórico en francés. Edición al cuidado de Tomás Alcalde.", "en": "A complete Proyecto Fénix translation based on a historical French edition. Edited by Tomás Alcalde."},
+      parecidos: []
+    },
+    {
+      id: "wilde-el-abanico-de-lady-windermere",
+      titulo: "El abanico de Lady Windermere",
+      autor: "Oscar Wilde",
+      anio: "1893",
+      idioma: "es",
+      categoria: "teatro",
+      recomendado: false,
+      resumen: {"es": "La noche de su cumpleaños, Lady Windermere sospecha que su marido oculta una relación. La llegada de la señora Erlynne a la fiesta pone en marcha una comedia de equívocos.", "en": "On her birthday, Lady Windermere suspects that her husband is hiding a relationship. Mrs Erlynne’s arrival at the party sets a comedy of misunderstandings in motion."},
+      porque: {"es": "Con cuatro actos, Wilde deja a la vista la distancia entre la reputación pública y lo que las personas hacen unas por otras.", "en": "In four acts, Wilde exposes the distance between public reputation and what people do for one another."},
+      imagen: {"src": "img/portadas/wilde-el-abanico-de-lady-windermere.jpg", "credito": {"es": "Autor desconocido, «Abanico», Francia, segunda mitad del siglo XIX. Encaje y concha. The Metropolitan Museum of Art, donación de las hijas de Allison Pierce Moore, 1975, inv. 1975.324.1. Imagen de dominio público (CC0).", "en": "Unknown maker, “Fan,” France, second half of the 19th century. Lace and shell. The Metropolitan Museum of Art, Gift of the daughters of Allison Pierce Moore, 1975, acc. no. 1975.324.1. Public-domain image (CC0)."}, "url": "https://www.metmuseum.org/art/collection/search/209479"},
+      citas: [
+        "Arrendatario y director: George Alexander.",
+        "Mejor será verlo antes de esta noche.",
+        "Ojalá hubiera sabido que era su cumpleaños, lady Windermere.",
+        "Lord Darlington, anoche me molestó usted en el Ministerio de Asuntos Exteriores."
+      ],
+      archivos: {"epub": "libros/wilde-el-abanico-de-lady-windermere.epub", "pdf": "libros/wilde-el-abanico-de-lady-windermere.pdf"},
+      fuente: {"texto": "Lady Windermere’s Fan: A Play About a Good Woman, Elkin Mathews y John Lane, Londres, 1893, primera edición, pp. 1–132", "url": "https://archive.org/details/ladywindermeresf00wildrich"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-abanico-de-lady-windermere"},
+      editorial: {"es": "Traducción íntegra de Proyecto Fénix, realizada a partir de un testigo histórico en inglés. Edición al cuidado de Tomás Alcalde.", "en": "A complete Proyecto Fénix translation based on a historical English edition. Edited by Tomás Alcalde."},
+      parecidos: []
+    },
+    {
+      id: "wilde-el-millonario-modelo",
+      titulo: "El millonario modelo",
+      autor: "Oscar Wilde",
+      anio: "1887",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Hughie Erskine necesita una fortuna para poder casarse. Una visita al estudio de un pintor pone a prueba su generosidad.", "en": "Hughie Erskine needs a fortune before he can marry. A visit to a painter’s studio tests his generosity."},
+      porque: {"es": "Un cuento breve en el que una moneda y un retrato bastan para que Wilde juegue con las apariencias de la riqueza.", "en": "A coin and a portrait are all Wilde needs to play with the outward signs of wealth."},
+      imagen: {"src": "img/portadas/wilde-el-millonario-modelo.jpg", "credito": {"es": "Rembrandt van Rijn, «Mendigo con gorro alto, de pie y apoyado en un bastón», hacia 1629. Aguafuerte, Bartsch 162. Rijksmuseum, Ámsterdam. Obra alusiva a la escena del pintor, no ilustración original. Dominio público.", "en": "Rembrandt van Rijn, “Beggar in a High Cap, Standing and Leaning on a Stick,” ca. 1629. Etching, Bartsch 162. Rijksmuseum, Amsterdam. An allusion to the painter’s scene, not an original illustration. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:B162_Rembrandt.jpg"},
+      citas: [
+        "Si uno no es rico, de nada le sirve ser encantador.",
+        "Para colmo de males, estaba enamorado.",
+        "«Ven a verme, muchacho, cuando tengas diez mil libras tuyas, y entonces veremos», solía decir.",
+        "Una mañana, camino de Holland Park, donde vivían los Merton, pasó a ver a un gran amigo suyo, Alan Trevor."
+      ],
+      archivos: {"epub": "libros/wilde-el-millonario-modelo.epub", "pdf": "libros/wilde-el-millonario-modelo.pdf"},
+      fuente: {"texto": "Lord Arthur Savile’s Crime and Other Stories, Methuen, 7.ª edición, Londres, abril de 1912, pp. 133–142, con portadilla en f. 143", "url": "https://archive.org/details/lordarthursavile00wildiala"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/model-millionaire"},
+      editorial: {"es": "Traducción íntegra de Proyecto Fénix, realizada a partir de un testigo histórico en inglés. Edición al cuidado de Tomás Alcalde.", "en": "A complete Proyecto Fénix translation based on a historical English edition. Edited by Tomás Alcalde."},
+      parecidos: []
+    },
+    {
+      id: "wilde-el-ruisenor-y-la-rosa",
+      titulo: "El ruiseñor y la rosa",
+      autor: "Oscar Wilde",
+      anio: "1888",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Un estudiante necesita una rosa roja para ir al baile con la joven a la que ama. Un ruiseñor escucha su lamento y decide ayudarlo.", "en": "A student needs a red rose to attend the ball with the young woman he loves. A nightingale hears him and decides to help."},
+      porque: {"es": "Wilde cuenta la misma historia de amor desde dos miradas que no entienden lo mismo por amar.", "en": "Wilde sees the same love story through two eyes that understand love very differently."},
+      imagen: {"src": "img/portadas/wilde-el-ruisenor-y-la-rosa.jpg", "credito": {"es": "George Percy Jacomb-Hood, viñeta de apertura de «El ruiseñor y la rosa», en The Happy Prince and Other Tales, Londres, David Nutt, 1888, p. 27. Ejemplar de Brigham Young University. Dominio público.", "en": "George Percy Jacomb-Hood, opening vignette for “The Nightingale and the Rose,” in The Happy Prince and Other Tales, London, David Nutt, 1888, p. 27. Brigham Young University copy. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Page_27_illustration_of_The_Happy_Prince_and_Other_Tales_(1888).png"},
+      citas: [
+        "«Me dijo que bailaría conmigo si le llevaba rosas rojas», exclamó el joven estudiante, «pero en todo mi jardín no hay",
+        "Desde su nido en la encina lo oyó el ruiseñor, y miró entre las hojas, con asombro.",
+        "«¡Ni una rosa roja en todo mi jardín!», exclamó él, y sus hermosos ojos se llenaron de lágrimas.",
+        "«He aquí, por fin, a un verdadero enamorado», dijo el ruiseñor."
+      ],
+      archivos: {"epub": "libros/wilde-el-ruisenor-y-la-rosa.epub", "pdf": "libros/wilde-el-ruisenor-y-la-rosa.pdf"},
+      fuente: {"texto": "The Happy Prince and Other Tales, David Nutt, Londres, 1888, pp. 27–41, ejemplar Brigham Young University", "url": "https://archive.org/details/happyprinceother02wild"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-ruisenor-y-la-rosa"},
+      editorial: {"es": "Traducción íntegra de Proyecto Fénix, realizada a partir de un testigo histórico en inglés. Edición al cuidado de Tomás Alcalde.", "en": "A complete Proyecto Fénix translation based on a historical English edition. Edited by Tomás Alcalde."},
+      parecidos: []
+    },
+    {
+      id: "tolstoi-cuanta-tierra-necesita-un-hombre",
+      titulo: "¿Cuánta tierra necesita un hombre?",
+      autor: "León Tolstói",
+      anio: "1886",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Pajom, un campesino convencido de que con más tierra resolverá todos sus problemas, acepta una oferta que parece no tener límite.", "en": "Pakhom, a peasant convinced that more land will solve all his problems, accepts an offer that seems to have no limit."},
+      porque: {"es": "En pocas páginas, Tolstói hace de una promesa de prosperidad una prueba de lo que uno es capaz de reconocer como suficiente.", "en": "In a few pages, Tolstoy turns the promise of prosperity into a test of what a person is willing to call enough."},
+      imagen: {"src": "img/portadas/tolstoi-cuanta-tierra-necesita-un-hombre.jpg", "credito": {"es": "Iván Shishkin, Centeno (Рожь), 1878. Galería Estatal Tretiakov, Moscú (inv. 837). Dominio público.", "en": "Ivan Shishkin, Rye (Рожь), 1878. State Tretyakov Gallery, Moscow (inv. 837). Public domain."}, "url": "https://my.tretyakov.ru/app/masterpiece/8401"},
+      citas: [
+        "La hermana mayor vino de la ciudad a visitar a la menor, que vivía en el campo.",
+        "La hermana menor se sintió ofendida y empezó a menospreciar la vida de los mercaderes y a alabar la suya de campesina.",
+        "«¡Bonita manera de hartarse, entre cerdos y terneros!",
+        "Pajom, el marido, escuchaba desde lo alto de la estufa la charla de las mujeres."
+      ],
+      archivos: {"epub": "libros/tolstoi-cuanta-tierra-necesita-un-hombre.epub", "pdf": "libros/tolstoi-cuanta-tierra-necesita-un-hombre.pdf"},
+      fuente: {"texto": "L. N. Tolstói, Obras completas en 90 tomos, tomo 25, Moscú, 1937, pp. 67–78", "url": "https://tolstoy.ru/online/90/25/"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/cuanta-tierra-necesita-un-hombre-0"},
+      editorial: {"es": "Traducción íntegra del ruso. Edición al cuidado de Tomás Alcalde.", "en": "A complete translation from Russian. Edited by Tomás Alcalde."},
+      parecidos: []
+    },
+    {
+      id: "tolstoi-la-muerte-de-ivan-ilich",
+      titulo: "La muerte de Iván Ilich",
+      autor: "León Tolstói",
+      anio: "1886",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Un juez de carrera ascendente cae gravemente enfermo. Mientras los demás siguen con sus rutinas, Iván Ilich vuelve sobre lo que había dado por una vida lograda.", "en": "A rising judge falls gravely ill. While others carry on with their routines, Ivan Ilyich returns to what he had taken to be a successful life."},
+      porque: {"es": "Tolstói mira una vida corriente desde el final y encuentra en los gestos de un criado lo que el círculo del juez no sabe darle.", "en": "Tolstoy looks at an ordinary life from its end and finds in a servant’s actions what the judge’s circle cannot offer him."},
+      imagen: {"src": "img/portadas/tolstoi-la-muerte-de-ivan-ilich.jpg", "credito": {"es": "Isaac Levitán, Sobre el descanso eterno (Над вечным покоем), 1894. Galería Estatal Tretiakov, Moscú (inv. 1486). Dominio público.", "en": "Isaac Levitan, Above Eternal Peace (Над вечным покоем), 1894. State Tretyakov Gallery, Moscow (inv. 1486). Public domain."}, "url": "https://my.tretyakov.ru/app/masterpiece/9903"},
+      citas: [
+        "«Tenga, lea», le dijo a Fiódor Vasílievich, tendiéndole el número recién salido, que aún olía a tinta.",
+        "Iván Ilich era compañero de los señores allí reunidos y todos lo querían.",
+        "«Ahora seguro que conseguiré la plaza de Shtábel o la de Vínnikov», pensó Fiódor Vasílievich.",
+        "«Ahora habrá que pedir que trasladen a mi cuñado desde Kaluga», pensó Piotr Ivánovich."
+      ],
+      archivos: {"epub": "libros/tolstoi-la-muerte-de-ivan-ilich.epub", "pdf": "libros/tolstoi-la-muerte-de-ivan-ilich.pdf"},
+      fuente: {"texto": "L. N. Tolstói, Obras completas en 90 tomos, tomo 26, Moscú, 1936, pp. 61–113", "url": "https://tolstoy.ru/online/90/26/"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-muerte-de-ivan-ilich"},
+      editorial: {"es": "Traducción íntegra del ruso. Edición al cuidado de Tomás Alcalde.", "en": "A complete translation from Russian. Edited by Tomás Alcalde."},
+      parecidos: []
     }
   ],
 
