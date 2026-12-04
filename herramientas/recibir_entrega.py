@@ -397,6 +397,44 @@ def instalar_edicion(c: Path, f: dict, listos: list) -> str:
     return "listo (edición nueva en ficha existente)" + (f"; revisar en la ficha: {', '.join(viejo)}" if viejo else "")
 
 
+def corregir_paquete(c: Path, pares: list[tuple[str, str]], usados: set) -> None:
+    """Corrige el texto de un paquete antes de instalarlo: los .md (texto/ y editorial/), los
+    XHTML de su EPUB ya armado y sumas.json, para que la comprobación de sumas no lo devuelva.
+    El PDF lo rehace la instalación. Pedro Sánchez, 4-dic-2026: 17 comas por punto («un mar, Lo
+    menos») y tres scripts a mano porque el paquete trae el EPUB armado y sumas que no calzan."""
+    def aplicar(t: str, donde: str) -> str:
+        for a, b in pares:
+            if a in t:
+                print(f"  corregido en {donde}: {a} -> {b}")
+                usados.add(a)
+                t = t.replace(a, b)
+        return t
+    for md in c.rglob("*.md"):
+        t = md.read_text(encoding="utf-8")
+        n = aplicar(t, md.relative_to(c).as_posix())
+        if n != t:
+            md.write_text(n, encoding="utf-8", newline="")
+    for epub in c.glob("*.epub"):
+        tmp = epub.with_suffix(".tmp")
+        cambio = False
+        with zipfile.ZipFile(epub) as zi, zipfile.ZipFile(tmp, "w") as zo:
+            for it in zi.infolist():
+                d = zi.read(it.filename)
+                if it.filename.endswith((".xhtml", ".html")):
+                    t = d.decode("utf-8")
+                    n = aplicar(t, f"{epub.name}/{it.filename}")
+                    cambio |= n != t
+                    d = n.encode("utf-8")
+                zo.writestr(it, d, compress_type=zipfile.ZIP_STORED if it.filename == "mimetype" else zipfile.ZIP_DEFLATED)
+        tmp.replace(epub) if cambio else tmp.unlink()
+    if (c / "sumas.json").exists():
+        sj = json.loads((c / "sumas.json").read_text(encoding="utf-8"))
+        for k in sj:
+            if (c / k).exists():
+                sj[k] = hashlib.sha256((c / k).read_bytes()).hexdigest()
+        (c / "sumas.json").write_text(json.dumps(sj, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
 def recibir(c: Path, listos: list) -> str:
     """Procesa un paquete ya desempacado, suma su ficha a `listos` y devuelve su línea del resumen."""
     previa = json.loads((c / "ficha.json").read_text(encoding="utf-8")) if (c / "ficha.json").exists() else {}
@@ -514,7 +552,13 @@ def main():
     # no hace falta buscar antes quién mandó qué.
     ap.add_argument("--gmail", nargs="?", const="newer_than:14d",
                     help="búsqueda de Gmail (talcaldeg@gmail.com) cuyos .zip se reciben; sola, las de los últimos 14 días")
+    ap.add_argument("--corregir", action="append", default=[], metavar='"viejo=>nuevo"',
+                    help="reemplazo en el texto de los paquetes (md, EPUB armado y sumas) antes de instalarlos; "
+                         "repetible. Con el contexto justo para no tocar otro pasaje: \"un mar, Lo menos=>un mar. Lo menos\"")
     a = ap.parse_args()
+    pares = [tuple(x.split("=>", 1)) for x in a.corregir]
+    if any(len(p) != 2 for p in pares):
+        ap.error('--corregir va como "viejo=>nuevo"')
     origenes = [Path(p).resolve() for p in a.paquetes] + (bajar_de_gmail(a.gmail) if a.gmail else [])
     if not origenes:
         ap.error("falta un paquete o --gmail")
@@ -527,9 +571,11 @@ def main():
         if (c / "ficha.json").exists():
             ultimo[json.loads((c / "ficha.json").read_text(encoding="utf-8")).get("id")] = c
     carpetas = [c for c in carpetas if not (c / "ficha.json").exists() or c in ultimo.values()]
-    resumen, listos = [], []
+    resumen, listos, usados = [], [], set()
     for c in carpetas:
         print(f"\n== {c.name}", flush=True)
+        if pares:
+            corregir_paquete(c, pares, usados)
         try:
             r = recibir(c, listos)
         except (Exception, SystemExit) as e:  # uno que falla no frena a los demás
@@ -538,6 +584,9 @@ def main():
     if any(r.startswith("listo") for _, r in resumen):
         correr("node", "herramientas/revisar_duplicados.js")
         correr("node", "herramientas/gen_estaticos.js")
+    for a_, _ in pares:
+        if a_ not in usados:
+            print(f"AVISO: --corregir no halló «{a_}» en ningún paquete")
     print("\nResumen:")
     for n, r in resumen:
         print(f"- {n}: {r}")

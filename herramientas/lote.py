@@ -2,6 +2,7 @@
 Lote de encuadernadores en dos comandos, para que recibirlo cueste ~6 llamadas y no 30.
 
     python herramientas/lote.py recibir      copia lote-AAAAMMDD + recibir_entrega.py --gmail en ella
+    python herramientas/lote.py recibir --corregir "un mar, Lo menos=>un mar. Lo menos"   (repetible)
     python herramientas/lote.py publicar     publica, IndexNow, pide la indexación en Google y cierra
     (--tema <nombre> para otra copia que la del día)
 
@@ -41,12 +42,15 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("accion", choices=["recibir", "publicar"])
     ap.add_argument("--tema", default="lote-" + datetime.date.today().strftime("%Y%m%d"))
+    ap.add_argument("--corregir", action="append", default=[], metavar='"viejo=>nuevo"',
+                    help="pasa a recibir_entrega.py: corrige el texto de los paquetes antes de instalarlos")
     a = ap.parse_args()
     os.chdir(RAIZ)  # nunca parado dentro de la copia: Windows no dejaría borrarla al cerrar
     ruta = ruta_de(a.tema)
     if a.accion == "recibir":
         nueva(a.tema)
-        sys.exit(subprocess.run([PY, os.path.join("herramientas", "recibir_entrega.py"), "--gmail"], cwd=ruta).returncode)
+        sys.exit(subprocess.run([PY, os.path.join("herramientas", "recibir_entrega.py"), "--gmail",
+                                 *[x for p in a.corregir for x in ("--corregir", p)]], cwd=ruta).returncode)
     if not os.path.isdir(ruta):
         sys.exit(f"No existe la copia {ruta}: correr antes `lote.py recibir`.")
     ids, paginas = nuevos(ruta)

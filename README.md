@@ -159,7 +159,10 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`).
   quién mandó cada correo y si es su primera entrega (lleva bienvenida). El lote entero son dos
   comandos: `herramientas/lote.py recibir` (copia del día más `recibir_entrega.py --gmail`) y,
   tras mirar la hoja de contacto, `herramientas/lote.py publicar` (publica, IndexNow, enlaces de
-  Search Console y cierra la copia). El mensaje tipo
+  Search Console y cierra la copia). Un paquete devuelto por una errata de su texto (p. ej. coma
+  por punto, «un mar, Lo menos», que la guardia de mayúsculas de Dios lista entera) se corrige
+  con `lote.py recibir --corregir "viejo=>nuevo"` (repetible): toca los .md, el EPUB armado y
+  `sumas.json` antes de instalar, y la instalación rehace el PDF. El mensaje tipo
   para invitarlos está en `editorial/ENCUADERNADORES.md`; el formulario llega con asunto
   «Fénix - encuadernador».
   **Regla dura: lo que Fénix tenga que arreglarle a un paquete recibido, lo paga el agente del

@@ -240,7 +240,9 @@ def revisar_epub(ruta: Path, creditos: dict) -> list:
         # Edición de Fénix (md_a_epub pone su nota): mayúsculas de Dios según opusdei.org, solo
         # Él, Tú, Ti con mayúscula. Confesiones, Historia de un alma y Preparación seguían con
         # «Su», «Le», «Tus» a media oración (5-nov-2026).
-        divinas, ej_d = 0, ""
+        # Todos los casos (hasta 10), no uno: Pedro Sánchez traía comas por punto («un mar, Lo
+        # menos») y con un ejemplo por vuelta costó tres rearmados (4-dic-2026).
+        divinas, ej_d = 0, []
         nota = next((x for x in nombres if x.endswith("/nota.xhtml")), None)
         if nota and "Proyecto Fénix" in z.read(nota).decode("utf-8", "replace"):
             for nombre in nombres:
@@ -250,9 +252,12 @@ def revisar_epub(ruta: Path, creditos: dict) -> list:
                     t = html.unescape(re.sub(r"<[^>]+>", "", marcado))
                     for m in MAYUSCULA_VIEJA.finditer(t):
                         divinas += 1
-                        ej_d = ej_d or re.sub(r"\s+", " ", t[max(0, m.start() - 30):m.end() + 15])
+                        if len(ej_d) < 10:
+                            ej_d.append(re.sub(r"\s+", " ", t[max(0, m.start() - 30):m.end() + 15]))
     if divinas:
-        E.append(f"{divinas} pronombres de Dios con mayúscula a media oración (solo Él, Tú, Ti), p. ej. «{ej_d}»")
+        E.append(f"{divinas} pronombres de Dios con mayúscula a media oración (solo Él, Tú, Ti): "
+                 + "; ".join(f"«{x}»" for x in ej_d)
+                 + ". Si es coma por punto en un paquete: recibir_entrega.py --corregir")
     if pg:
         E.append(f"encabezado, licencia o marca de Gutenberg en {', '.join(pg[:3])} (correr sin_gutenberg.py)")
     if n:
