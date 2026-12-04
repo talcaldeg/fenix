@@ -11,7 +11,8 @@ Uso (desde cualquier carpeta):
                                                    commitea lo pendiente, se pone al día con main,
                                                    revisa los libros que cambiaron (revisar_libros.py),
                                                    regenera las páginas, corre la guardia de diseño
-                                                   (revisar_diseno.py) y sube a main (GitHub Pages)
+                                                   (revisar_diseno.py), sube los PDF nuevos o cambiados
+                                                   a fenix-pdf (pdfs.py) y sube a main (GitHub Pages)
   python herramientas/sesion.py cerrar <tema>      borra la copia y su rama (solo si ya se publicó)
   python herramientas/sesion.py lista              copias abiertas y si tienen algo sin publicar
 
@@ -22,6 +23,9 @@ import argparse
 import os
 import subprocess
 import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import pdfs  # noqa: E402
 
 _AQUI = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # La carpeta principal, aunque el script se corra desde una copia: el padre del .git común.
@@ -89,6 +93,11 @@ def integrar(ruta):
         if not choques:
             git("rebase", "--abort", cwd=ruta, check=False)
             sys.exit(f"El rebase falló sin choques de archivo:\n{r.stdout}{r.stderr}")
+        # Un PDF rehecho en una copia abierta antes del 4-dic-2026 choca con su borrado en main (ahora
+        # viven en fenix-pdf): se saca de git y se deja el archivo, que pdfs.subir publica.
+        for f in [f for f in choques if f.startswith("libros/") and f.endswith(".pdf")]:
+            git("rm", "-q", "--cached", "--", f, cwd=ruta)
+            choques.remove(f)
         propios = [f for f in choques if not f.startswith(GENERADOS)]
         if propios:
             git("rebase", "--abort", cwd=ruta, check=False)
@@ -100,6 +109,14 @@ def integrar(ruta):
         env = dict(os.environ, GIT_EDITOR="true")
         r = subprocess.run(["git", "rebase", "--continue"], cwd=ruta, capture_output=True, text=True,
                            encoding="utf-8", env=env)
+
+
+def sacar_pdfs_de_git(ruta):
+    """Los PDF viven en fenix-pdf (pdfs.py). Si un commit de la copia los volvió a meter en git
+    (copia abierta antes del cambio), salen del índice; el archivo queda en libros/ para subirlo."""
+    if git("ls-files", "--", "libros/*.pdf", cwd=ruta).stdout.strip():
+        git("rm", "-q", "-r", "--cached", "--", "libros/*.pdf", cwd=ruta)
+        git("commit", "-q", "-m", "PDF fuera de git (viven en fenix-pdf)", cwd=ruta)
 
 
 def publicar(tema, mensaje):
@@ -114,6 +131,7 @@ def publicar(tema, mensaje):
             git("commit", "-q", "-m", mensaje + "\n\nCo-Authored-By: Claude <noreply@anthropic.com>", cwd=ruta)
     for intento in range(3):
         integrar(ruta)
+        sacar_pdfs_de_git(ruta)
         revisar_libros(ruta)
         generar(ruta)
         revisar_diseno(ruta)
@@ -125,8 +143,12 @@ def publicar(tema, mensaje):
         marcas = git("grep", "-n", "-I", "-E", "^(<{7} |>{7} )", "HEAD", "--", ".", cwd=ruta, check=False).stdout.strip()
         if marcas:
             sys.exit("Quedaron marcas de choque de git; resolverlas y volver a publicar:\n" + marcas)
+        # Los PDF van a fenix-pdf (otro sitio de Pages) antes que el sitio que los enlaza (pdfs.py).
+        subidos = pdfs.subir(ruta)
+        if subidos:
+            print(f"PDF subidos a fenix-pdf: {len(subidos)}")
         if git("rev-list", "--count", "origin/main..HEAD", cwd=ruta).stdout.strip() == "0":
-            print("Nada nuevo que publicar.")
+            print("Nada nuevo que publicar." if not subidos else "Sitio sin cambios; solo PDF.")
             break
         r = git("push", "-q", "origin", "HEAD:main", cwd=ruta, check=False)
         if r.returncode == 0:

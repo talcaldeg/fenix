@@ -4014,7 +4014,10 @@ function iniciar(){
   // El PDF se abre en el visor del navegador (con `download`, en el celular solo quedaba en Descargas);
   // el EPUB se descarga y el bloque AVISO_EPUB explica con qué aplicación abrirlo. Se guarda con el
   // nombre con huella de DESCARGAS: si el libro se rearmó, Chrome no pregunta «¿Descargar de nuevo?».
-  const botonArchivo = (f, url) => `<a class="btn prim" href="${esc(url)}" data-archivo ${f === "pdf" ? `target="_blank" rel="noopener"` : `download="${esc((window.DESCARGAS || {})[url] || "")}"`}>${esc(t("x.leer"))} ${f.toUpperCase()}</a>`;
+  // Los PDF viven en otro sitio de Pages, fenix-pdf (1 GB por sitio; herramientas/pdfs.py): datos.js
+  // guarda libros/<archivo>.pdf y aquí se vuelve su URL.
+  const urlArchivo = url => /\.pdf$/i.test(url) && !/^https?:/.test(url) ? "https://talcaldeg.github.io/fenix-pdf/" + url : url;
+  const botonArchivo = (f, url) => `<a class="btn prim" href="${esc(urlArchivo(url))}" data-archivo ${f === "pdf" ? `target="_blank" rel="noopener"` : `download="${esc((window.DESCARGAS || {})[url] || "")}"`}>${esc(t("x.leer"))} ${f.toUpperCase()}</a>`;
 
   // ---------- ficha del libro ----------
   // Preventa impresa (Colección Fénix): fecha, enlace e ids vienen de la banda #campana, que gen_estaticos.js

@@ -43,6 +43,7 @@ import fitz  # PyMuPDF
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import credito_portada  # noqa: E402
 import indice  # noqa: E402
+import pdfs  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
 LIBROS = RAIZ / "libros"
@@ -398,8 +399,13 @@ def cambiados(desde: str) -> list:
                        cwd=RAIZ, capture_output=True, text=True, encoding="utf-8")
     if r.returncode != 0:
         sys.exit(f"git diff falló:\n{r.stderr}")
-    tallos = {Path(f).stem for f in r.stdout.split() if f.endswith((".epub", ".pdf"))}
-    return [p for s in sorted(tallos) for p in (LIBROS / f"{s}.epub", LIBROS / f"{s}.pdf") if p.exists()]
+    tallos = {Path(f).stem for f in r.stdout.split() if f.endswith(".epub")}
+    # Los PDF no van en git (viven en fenix-pdf, pdfs.py): cuentan los de la copia que difieren de
+    # los publicados. Y si un EPUB cambió, su PDF tiene que estar rehecho en la copia: si no, el
+    # sitio seguiría ofreciendo el PDF viejo (se pide como ruta inexistente y main() lo rechaza).
+    tallos |= {p.stem for p in pdfs.pendientes(RAIZ)}
+    return [p for s in sorted(tallos) for p in (LIBROS / f"{s}.epub", LIBROS / f"{s}.pdf")
+            if p.exists() or p.suffix == ".pdf"]
 
 
 def main():
@@ -411,7 +417,10 @@ def main():
                     help="antes de revisar, quita la cursiva de las notas de los EPUB (después, epub_a_pdf.py)")
     a = ap.parse_args()
     if a.todos:
-        archivos = sorted(LIBROS.glob("*.epub")) + sorted(LIBROS.glob("*.pdf"))
+        # Los PDF publicados están en la copia local de fenix-pdf; uno rehecho en la copia manda.
+        locales = {p.name: p for p in LIBROS.glob("*.pdf")}
+        publicados = {p.name: p for p in pdfs.carpeta_pdf().joinpath("libros").glob("*.pdf")}
+        archivos = sorted(LIBROS.glob("*.epub")) + sorted({**publicados, **locales}.values())
     elif a.desde:
         archivos = cambiados(a.desde)
     else:
@@ -428,7 +437,12 @@ def main():
     errores = 0
     creditos = credito_portada.creditos()
     for ruta in sorted(archivos):
-        E = revisar_pdf(ruta, creditos) if ruta.suffix == ".pdf" else revisar_epub(ruta, creditos)
+        if not ruta.exists() and ruta.suffix == ".pdf" and a.todos is False and not a.archivos:
+            E = ["cambió el EPUB y falta su PDF en libros/ de la copia (rehacerlo con epub_a_pdf.py)"]
+        elif not ruta.exists():
+            E = ["no existe"]
+        else:
+            E = revisar_pdf(ruta, creditos) if ruta.suffix == ".pdf" else revisar_epub(ruta, creditos)
         for e in E:
             print(f"ERROR {ruta.name}: {e}")
         errores += len(E)

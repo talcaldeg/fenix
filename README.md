@@ -89,6 +89,15 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`).
   de Tomás del 22-oct-2026, con el riesgo de un aviso DMCA asumido; si llega, se baja y queda
   como enlace); en inglés, libre en Chile y en EE.UU. Lo demás va como `externos` (descarga
   legal en otro sitio) o `comprar`.
+- **Los PDF no van en este repo** (desde el 4-dic-2026): viven en el repo `talcaldeg/fenix-pdf`,
+  otro sitio de GitHub Pages (`talcaldeg.github.io/fenix-pdf/libros/<archivo>.pdf`), porque Pages
+  publica hasta 1 GB por sitio y este llegó a 912 MB. Las Releases se descartaron: fuerzan la
+  descarga y el PDF dejaba de abrirse en el navegador. En `datos.js` la ruta sigue siendo
+  `libros/<archivo>.pdf` (`urlArchivo` en `index.html` y `gen_estaticos.js` la vuelve URL) y las
+  herramientas siguen escribiendo el PDF en `libros/` de la copia, ignorado por git: `sesion.py
+  publicar` sube los nuevos o cambiados a la carpeta hermana `fenix-pdf` (`herramientas/pdfs.py`)
+  antes que el sitio. Si cambia un EPUB, su PDF tiene que estar rehecho en la copia o
+  `revisar_libros.py` no deja publicar. Cuando `fenix-pdf` se acerque a 1 GB, se abre `fenix-pdf-2`.
 - `herramientas/epub_a_pdf.py`: saca el PDF de un EPUB de `libros/`, con el índice y sus enlaces
   al capítulo (PyMuPDF los deja todos en la portada si no se reponen) y el índice lateral del
   lector de PDF. Antes corre `herramientas/anclas.py`, que corrige en el EPUB los enlaces a un

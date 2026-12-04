@@ -3,3 +3,6 @@ herramientas/.cache_delibris/
 # Copias de trabajo de cada sesión (herramientas/sesion.py)
 .sesiones/
 .entregas/
+
+# PDF: viven en el repo fenix-pdf, otro sitio de Pages (herramientas/pdfs.py)
+libros/*.pdf
