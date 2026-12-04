@@ -1967,17 +1967,16 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Tragedia de Eurípides ambientada en Ftía, años después de la caída de Troya. Andrómaca, viuda de Héctor, vive como esclava y concubina de Neoptólemo, y por haberle dado un hijo es blanco de los celos de Hermíone, la esposa legítima. Con su hijo en peligro, busca amparo en el santuario de Tetis mientras Hermíone y su padre, Menelao, preparan su ruina. La pieza muestra la fragilidad de los vencidos, el poder de los celos y la fuerza de los lazos familiares. Se ofrece en la versión directa del griego de Eduardo de Mier."},
       porque: {"es":"Le conviene al lector que quiere ver cómo se vive la dignidad cuando todo se ha perdido. Andrómaca enseña a resistir sin odio ni bajeza, y el contraste con los celos y la crueldad de los poderosos deja una lección que sigue vigente en cualquier casa o corte.","en":"Worth reading if you want to see how dignity is lived when everything has been lost. Andromache shows how to endure without hatred or meanness, and the contrast with the jealousy and cruelty of the powerful leaves a lesson that holds in any household or court."},
-      imagen: {"src": "img/portadas/euripides-andromaca.jpg", "credito": {"es": "Pierre-Narcisse Guérin, «Andrómaca y Pirro», 1810", "en": "Pierre-Narcisse Guérin, «Andromache and Pyrrhus», 1810"}, "url": "https://commons.wikimedia.org/wiki/File:Gu%C3%A9rin_Andromaque_et_Pyrrhus_1810.jpg"},
+      imagen: {"src": "img/portadas/euripides-andromaca.jpg", "credito": {"es": "Según Frederic, lord Leighton, «Andrómaca en cautiverio» (Andromache in Captivity), 1889. Fotograbado publicado por George Barrie. The Metropolitan Museum of Art, donación de Donato Esposito (2015), inv. 2015.653.1. Imagen de dominio público (CC0). Evoca el cautiverio de Andrómaca tras la caída de Troya, trasfondo de la tragedia, no una escena de la obra.", "en": "After Frederic, Lord Leighton, «Andromache in Captivity», 1889. Photogravure published by George Barrie. The Metropolitan Museum of Art, Gift of Donato Esposito (2015), acc. no. 2015.653.1. Public-domain image (CC0). It evokes Andromache’s captivity after the fall of Troy, the background to the tragedy, rather than a scene from the play."}, "url": "https://www.metmuseum.org/art/collection/search/700927"},
       citas: [
-        "Ningún mortal puede llamarse feliz hasta su día postrimero y su descenso en los infiernos.",
-        "Para todos los hombres, los hijos son tan amados como el vivir.",
-        "Los verdaderamente amigos no tienen nada propio: son comunes sus bienes.",
-        "¡Oh fama, fama!, a miles de mortales que nada eran concediste gloriosa vida. Felices juzgo a los que disfrutan de renombre merecido."
+        "¡Oh señora!, que no temo darte este nombre, habiéndolo pronunciado tantas veces en tu palacio, cuando",
+        "¡Oh consierva muy amada!, pues consierva eres de una reina, feliz en otro tiempo, ahora infortunada: ¿qué",
+        "Tratan, ¡oh mujer sin ventura!, de matar á tu hijo, al que alejaste de tu palacio."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg, tomo III (incluye Andrómaca)", "url": "https://www.gutenberg.org/ebooks/75775.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg, tomo III (incluye Andrómaca)", "url": "https://www.gutenberg.org/ebooks/75775"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 75775: Obras dramáticas de Eurípides, tomo III, versión directa del griego de Eduardo de Mier y Barbery (Madrid, 1910) (dominio público)", "url": "https://www.gutenberg.org/ebooks/75775"},
+      archivos: {"epub": "libros/euripides-andromaca.epub", "pdf": "libros/euripides-andromaca.pdf"},
+      fuente: {"texto": "Traducción de Eduardo de Mier y Barbery, Madrid, Sucesores de Hernando, tomo III, 1910, pp. 99–154.", "url": "https://hdl.handle.net/11169/7866"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/andromaca"},
+      editorial: {"es": "Edición de Proyecto Fénix, sobre Traducción de Eduardo de Mier y Barbery, Madrid, Sucesores de Hernando, tomo III, 1910, pp. 99–154.", "en": "Proyecto Fénix edition, based on Traducción de Eduardo de Mier y Barbery, Madrid, Sucesores de Hernando, tomo III, 1910, pp. 99–154."},
       parecidos: ["euripides-hipolito", "euripides-ion", "cervantes-el-trato-de-argel"]
     },
     {
@@ -1990,18 +1989,16 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Tragedia de Eurípides sobre un joven criado en el templo de Apolo, en Delfos, sin saber quién es su padre. Creúsa, reina de Atenas, y su esposo Juto llegan a consultar al oráculo porque no tienen hijos. De ese encuentro nacen un malentendido, una trama de sospechas y un reconocimiento que cambia el destino de los tres. La obra trata del origen, la herencia y la relación entre los hombres y los dioses. Se ofrece en la versión directa del griego de Eduardo de Mier."},
       porque: {"es":"Una tragedia que termina bien y que, justamente por eso, sorprende. Sirve a quien se pregunta de dónde viene y a quién pertenece, y a quien duda de la bondad de los dioses: la obra pone esas preguntas en boca de personajes muy humanos, sin respuestas fáciles.","en":"A tragedy that ends well and surprises precisely for that reason. It suits readers who wonder where they come from and to whom they belong, or who doubt the goodness of the gods: the play puts those questions in very human mouths and offers no easy answers."},
-      imagen: {"src": "img/portadas/euripides-ion.jpg", "credito": {"es": "John Collier, «Sacerdotisa de Delfos», 1891", "en": "John Collier, «Priestess of Delphi», 1891"}, "url": "https://commons.wikimedia.org/wiki/File:Priestess_of_Delphi_by_John_Collier_(1891).jpg"},
+      imagen: {"src": "img/portadas/euripides-ion.jpg", "credito": {"es": "John Collier, «Sacerdotisa de Delfos», Londres, 1891. Óleo sobre lienzo. Art Gallery of South Australia, Adelaida, donación del conde de Kintore, 1893, inv. 0.108. Dominio público.", "en": "John Collier, “Priestess of Delphi,” London, 1891. Oil on canvas. Art Gallery of South Australia, Adelaide, Gift of the Earl of Kintore, 1893, accession 0.108. Public domain."}, "url": "https://www.agsa.sa.gov.au/collection-publications/collection/works/priestess-of-delphi/25000/"},
       citas: [
-        "Febo es el padre que me engendró; yo lo alabaré por haberme criado, y este templo, en donde habita y me dispensa sus dones, hará para mí las veces de padre.",
-        "Solo el nombre de esclavo es deshonroso, que en todo lo demás, ningún siervo, siendo bueno, vale menos que los hombres libres.",
-        "Prefiero un amigo sencillo y bueno a otro más sagaz si es malo.",
-        "Más quisiera vivir contento como simple ciudadano, que ser el primero y gozar en compañía de malos amigos, mientras odio a los buenos temiendo que me asesinen.",
-        "Nunca desconfíe el desdichado si honra a los dioses. Al fin, los buenos obtienen justa recompensa, que los malos nunca serán felices."
+        "Ya el sol pasea por la tierra este carro esplendente de cuatro caballos, y los astros huyen por el aire de",
+        "Pero mira al otro cabalgando en caballo alado, que mata a la robusta fiera de tres cuerpos, que arroja",
+        "Hacia todas partes miro y contemplo en los muros de piedra la batalla de los Gigantes."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg, tomo III (incluye Ion)", "url": "https://www.gutenberg.org/ebooks/75775.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg, tomo III (incluye Ion)", "url": "https://www.gutenberg.org/ebooks/75775"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 75775: Obras dramáticas de Eurípides, tomo III, versión directa del griego de Eduardo de Mier y Barbery (Madrid, 1910) (dominio público)", "url": "https://www.gutenberg.org/ebooks/75775"},
+      archivos: {"epub": "libros/euripides-ion.epub", "pdf": "libros/euripides-ion.pdf"},
+      fuente: {"texto": "Traducción de Eduardo de Mier y Barbery, Madrid, Sucesores de Hernando, tomo III, 1910, pp. 5–98.", "url": "https://hdl.handle.net/11169/7866"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/ion-0"},
+      editorial: {"es": "Edición de Proyecto Fénix, sobre Traducción de Eduardo de Mier y Barbery, Madrid, Sucesores de Hernando, tomo III, 1910, pp. 5–98.", "en": "Proyecto Fénix edition, based on Traducción de Eduardo de Mier y Barbery, Madrid, Sucesores de Hernando, tomo III, 1910, pp. 5–98."},
       parecidos: ["euripides-andromaca", "euripides-hipolito", "cervantes-el-trato-de-argel"]
     },
     {
@@ -3394,23 +3391,23 @@ window.FENIX = {
     {
       id: "poe-metzengerstein",
       titulo: "Metzengerstein",
-      autor: "Edgar Allan Poe (trad. anónima)",
+      autor: "Edgar Allan Poe",
       anio: "1832",
       idioma: "es",
       categoria: "novela",
       recomendado: false,
       resumen: {"es": "En la Hungría de una creencia antigua sobre el paso de las almas a otros cuerpos, dos familias nobles, los Berlifitzing y los Metzengerstein, arrastran una enemistad hereditaria. Cuando el joven barón Federico hereda el castillo, su carácter licencioso y vengativo lo lleva a una serie de actos violentos. Un misterioso caballo de tapiz que parece cobrar vida marca desde entonces su suerte. Es el primer cuento publicado de Poe, de ambiente gótico y de corte sobrenatural."},
       porque: {"es":"Para quien quiere conocer los comienzos de Poe y asomarse a su mundo en pocas páginas. Es una lectura de ambiente, de esas que se disfrutan de noche, y muestra cómo el rencor heredado pesa sobre quien lo recibe y termina marcando su destino.","en":"For readers who want to see where Poe began and glimpse his world in a few pages. It is a book of atmosphere, the kind best enjoyed at night, and it shows how an inherited grudge weighs on whoever receives it and ends up shaping his fate."},
-      imagen: {"src": "img/portadas/poe-metzengerstein.jpg", "credito": {"es": "Harry Clarke, «Metzengerstein», 1923", "en": "Harry Clarke, «Metzengerstein», 1923"}, "url": "https://commons.wikimedia.org/wiki/File:Harry_Clarke_Metzengerstein.jpg"},
+      imagen: {"src": "img/portadas/poe-metzengerstein.jpg", "credito": {"es": "Harry Clarke, «Metzengerstein», 1923. Ilustración de Tales of Mystery and Imagination. Obra de dominio público.", "en": "Harry Clarke, “Metzengerstein,” 1923. Illustration for Tales of Mystery and Imagination. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Harry_Clarke_Metzengerstein.jpg"},
       citas: [
-        "El horror y la fatalidad se han reconocido en todos los siglos, y por consecuencia, ¿a qué asignar una fecha a la historia que voy a réferir?",
-        "Federico apenas tenía diez y ocho años, que si en una ciudad no son mucha edad, en soledad, y soledad tan magnífica como la de aquel antiguo señorío, el péndulo vibra con más profunda y más significativa solemnidad.",
-        "Cuánto más intenso es el interés que escita en los sentimientos de la muchedumbre la contemplación de una agonía humana, que la que pueden producir los más espantosos espectáculos de la materia inanimada."
+        "Por lo demás, rara vez son amigos los vecinos demasiado próximos",
+        "El horror y la fatalidad han rondado por el mundo en todas las edades.",
+        "Pero algunos extremos de la superstición húngara lindaban ya con el absurdo."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/Metzengerstein_(1860)"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=Metzengerstein%20%281860%29"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=Metzengerstein%20%281860%29"}],
-      fuente: {"texto": "«Historias estraordinarias», Madrid: Imprenta de Las Novedades, 1860, transcritas en es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/Metzengerstein_(1860)"},
+      archivos: {"epub": "libros/poe-metzengerstein.epub", "pdf": "libros/poe-metzengerstein.pdf"},
+      fuente: {"texto": "Traducción de Proyecto Fénix; Tales of the Grotesque and Arabesque, tomo II, Filadelfia, Lea & Blanchard, 1840, pp. 151–165; ejemplar de la Library of Congress f. 159–173", "url": "https://archive.org/details/talesofgrotesque02poee"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/metzengerstein"},
+      editorial: {"es": "Traducción de Proyecto Fénix, directa del original (Traducción de Proyecto Fénix; Tales of the Grotesque and Arabesque, tomo II, Filadelfia, Lea & Blanchard, 1840, pp. 151–165; ejemplar de la Library of Congress f. 159–173).", "en": "A Proyecto Fénix translation made directly from the original (Traducción de Proyecto Fénix; Tales of the Grotesque and Arabesque, tomo II, Filadelfia, Lea & Blanchard, 1840, pp. 151–165; ejemplar de la Library of Congress f. 159–173)."},
       parecidos: ["poe-el-barril-de-amontillado", "poe-el-escarabajo-de-oro", "poe-el-gato-negro"]
     },
     {
@@ -3599,24 +3596,23 @@ window.FENIX = {
     {
       id: "poe-el-gato-negro",
       titulo: "El gato negro",
-      autor: "Edgar Allan Poe (trad. Manuel Cano y Cueto)",
+      autor: "Edgar Allan Poe",
       anio: "1843",
       idioma: "es",
       categoria: "novela",
       recomendado: false,
       resumen: {"es": "Un hombre condenado a muerte cuenta, la víspera de su ejecución, cómo un carácter antes dulce se fue degradando por la bebida. Su afecto por los animales, y en especial por un gato negro llamado Plutón, se transforma en crueldad. A partir de un primer acto de violencia, la culpa y la obsesión lo arrastran a hechos cada vez más graves. Es un clásico del cuento de terror psicológico."},
       porque: {"es":"Para quien quiere ver el terror desde adentro: lo inquietante no está en un fantasma, sino en lo que el hábito del mal hace con una persona común. Es una lectura corta e incómoda, útil para pensar en cómo se empieza a ceder y cuánto cuesta volver atrás.","en":"For readers who want to see horror from the inside: what unsettles here is not a ghost but what the habit of wrongdoing does to an ordinary person. It is a short, uncomfortable read, useful for thinking about how one begins to give way and how hard it is to turn back."},
-      imagen: {"src": "img/portadas/poe-el-gato-negro.jpg", "credito": {"es": "John Byam Shaw, «El gato negro», hacia 1909", "en": "John Byam Shaw, «The Black Cat», c. 1909"}, "url": "https://commons.wikimedia.org/wiki/File:Poe_black_cat_byam_shaw.JPG"},
+      imagen: {"src": "img/portadas/poe-el-gato-negro.jpg", "credito": {"es": "John Byam Shaw, «El gato negro», 1909. Ilustración de Selected Tales of Mystery, Sidgwick & Jackson, Londres, frente a p. 302. Obra de dominio público.", "en": "John Byam Shaw, “The Black Cat,” 1909. Selected Tales of Mystery, Sidgwick & Jackson, London, facing p. 302. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Poe_black_cat_byam_shaw.JPG"},
       citas: [
-        "¿No tenemos una perpetua inclinación, no obstante la excelencia de nuestro juicio, a violar lo que es Ley, simplemente porque comprendemos que es Ley?",
-        "Con todo, tan seguro como existe mi alma, yo creo que la perversidad es uno de los primitivos impulsos del corazón humano",
-        "Es ese deseo ardiente, insondable del alma de atormentarse a sí misma, de violentar su propia naturaleza, de hacer el mal por amor al mal",
-        "En mi infancia había sido conocido por la docilidad y humanidad de mi carácter."
+        "Para el relato más disparatado y, sin embargo, más doméstico que estoy a punto de escribir, ni espero ni solicito",
+        "Desde niño se me conoció por la docilidad y la humanidad de mi carácter.",
+        "Me casé temprano y tuve la dicha de encontrar en mi mujer un temperamento no muy distinto del mío."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/El_gato_negro_(Cano_y_Cueto_tr.)"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=El%20gato%20negro%20%28Cano%20y%20Cueto%20tr.%29"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=El%20gato%20negro%20%28Cano%20y%20Cueto%20tr.%29"}],
-      fuente: {"texto": "«Historias estraordinarias», Sevilla: Eduardo Perié, 1871, traducción de Manuel Cano y Cueto, transcrita en es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/El_gato_negro_(Cano_y_Cueto_tr.)"},
+      archivos: {"epub": "libros/poe-el-gato-negro.epub", "pdf": "libros/poe-el-gato-negro.pdf"},
+      fuente: {"texto": "Traducción de Proyecto Fénix; Tales, Nueva York, Wiley and Putnam, 1845, pp. 37–46, ejemplar Internet Archive f. 47–56", "url": "https://archive.org/details/tales00poeedgar"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-gato-negro-le-chat-noir"},
+      editorial: {"es": "Traducción de Proyecto Fénix, directa del original (Traducción de Proyecto Fénix; Tales, Nueva York, Wiley and Putnam, 1845, pp. 37–46, ejemplar Internet Archive f. 47–56).", "en": "A Proyecto Fénix translation made directly from the original (Traducción de Proyecto Fénix; Tales, Nueva York, Wiley and Putnam, 1845, pp. 37–46, ejemplar Internet Archive f. 47–56)."},
       parecidos: ["poe-el-barril-de-amontillado", "poe-el-escarabajo-de-oro", "poe-la-carta-robada"]
     },
     {
@@ -3668,46 +3664,45 @@ window.FENIX = {
     {
       id: "poe-la-carta-robada",
       titulo: "La carta robada",
-      autor: "Edgar Allan Poe (trad. Carlos Olivera)",
+      autor: "Edgar Allan Poe",
       anio: "1845",
       idioma: "es",
       categoria: "novela",
       recomendado: false,
       resumen: {"es": "Cuento de detectives de Poe, el tercero con el aficionado parisino C. Auguste Dupin. El prefecto de policía acude a Dupin porque una carta comprometedora ha sido sustraída de las habitaciones reales y, pese a registros minuciosos, no aparece. Dupin aborda el caso por un camino distinto al de la policía, y el relato es un clásico del enigma resuelto por el razonamiento."},
       porque: {"es":"Para quien disfruta de la lógica antes que de la violencia: el caso se resuelve pensando y mirando lo evidente que otros pasan por alto. Es muy corto, ideal para conocer la novela policial en sus orígenes, y deja una lección sobre ponerse en el lugar del otro.","en":"For anyone who prefers logic to violence: the case is solved by thinking and by noticing the obvious thing others overlook. It is very short, ideal for meeting detective fiction at its origins, and it leaves a lesson about putting yourself in the other person's place."},
-      imagen: {"src": "img/portadas/poe-la-carta-robada.jpg", "credito": {"es": "Ilustración para «The Purloined Letter», 1902, autor desconocido", "en": "Illustration for «The Purloined Letter», 1902, unknown artist"}, "url": "https://commons.wikimedia.org/wiki/File:Purloined_Letter_illustration,_1902.jpg"},
+      imagen: {"src": "img/portadas/poe-la-carta-robada.jpg", "credito": {"es": "Autor desconocido, «La carta robada», 1902. Tales and Poems of Edgar Allan Poe, Brampton Society, Nueva York, tomo III, frente a p. 32. Dominio público en el país de publicación.", "en": "Unknown artist, “The Purloined Letter,” 1902. Tales and Poems of Edgar Allan Poe, Brampton Society, New York, vol. III, facing p. 32. Public domain in the country of publication."}, "url": "https://commons.wikimedia.org/wiki/File:Purloined_Letter_illustration,_1902.jpg"},
       citas: [
-        "Cuando deseo saber cuán sabio o cuán estúpido, o cuán bueno o cuán malo es alguno, o cuáles son sus pensamientos en un instante dado, acomodo la expresión de mi rostro, tan cuidadosamente como me es posible, de acuerdo con la expresión del rostro de él, y entonces trato de ver qué pensamientos o sentimientos nacen en mi alma, que igualen o correspondan a la expresión.",
-        "Quizá es precisamente la simplicidad lo que desconcierta a Vd.",
-        "Así es que perpetuamente yerra por ser demasiado profundo, o demasiado superficial en los asuntos que se le confían, y muchos niños de escuela son mejores razonadores que él.",
-        "Es ese monstrum horrendum del hombre de genio sin principios."
+        "Si se trata de algo que requiere reflexión, lo examinaremos mejor a oscuras.",
+        "En París, al comienzo de una noche ventosa del otoño de 18…, gozaba yo del doble lujo de la meditación y de una",
+        "Le dimos una cordial bienvenida, pues aquel hombre tenía casi la mitad de divertido que de despreciable y hacía"
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/La_carta_robada_(Olivera_tr.)"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=La%20carta%20robada%20%28Olivera%20tr.%29"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=La%20carta%20robada%20%28Olivera%20tr.%29"}],
-      fuente: {"texto": "Novelas y cuentos de Edgar Poe, traducción de Carlos Olivera, París, Garnier Hermanos, 1884, transcrita en es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/La_carta_robada_(Olivera_tr.)"},
+      archivos: {"epub": "libros/poe-la-carta-robada.epub", "pdf": "libros/poe-la-carta-robada.pdf"},
+      fuente: {"texto": "Traducción de Proyecto Fénix; Tales, Nueva York, Wiley and Putnam, 1845, pp. 200–218, f. 210–228", "url": "https://archive.org/details/tales00poeedgar"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-carta-robada"},
+      editorial: {"es": "Traducción de Proyecto Fénix, directa del original (Traducción de Proyecto Fénix; Tales, Nueva York, Wiley and Putnam, 1845, pp. 200–218, f. 210–228).", "en": "A Proyecto Fénix translation made directly from the original (Traducción de Proyecto Fénix; Tales, Nueva York, Wiley and Putnam, 1845, pp. 200–218, f. 210–228)."},
       parecidos: ["poe-el-barril-de-amontillado", "poe-el-escarabajo-de-oro", "poe-el-gato-negro"]
     },
     {
       id: "poe-el-barril-de-amontillado",
       titulo: "El barril de amontillado",
-      autor: "Edgar Allan Poe (trad. Manuel Cano y Cueto)",
+      autor: "Edgar Allan Poe",
       anio: "1846",
       idioma: "es",
       categoria: "novela",
       recomendado: false,
       resumen: {"es": "Cuento breve de Poe narrado por Montresor, quien jura vengarse de las ofensas de Fortunato. Aprovecha el tiempo de carnaval para llevar a su rival, aficionado al vino, hasta las catacumbas de su familia con el pretexto de catar un barril de amontillado. El relato avanza con ironía y tensión creciente hacia una venganza cuidadosamente planeada."},
       porque: {"es":"Para quien quiere leer un cuento redondo de tan breve: en pocas páginas, un narrador calmado y un plan frío bastan para helar. Sirve para ver cuánto puede esconder una voz educada, y para estudiar cómo se construye la tensión sin gastar una palabra de más.","en":"For readers who want a story that is round and complete in very few pages: a calm narrator and a cold plan are enough to chill the blood. It shows how much a polite voice can hide, and how tension is built without wasting a single word."},
-      imagen: {"src": "img/portadas/poe-el-barril-de-amontillado.jpg", "credito": {"es": "Harry Clarke, «The Cask of Amontillado», 1919", "en": "Harry Clarke, «The Cask of Amontillado», 1919"}, "url": "https://commons.wikimedia.org/wiki/File:CaskofAmontillado-Clarke.jpg"},
+      imagen: {"src": "img/portadas/poe-el-barril-de-amontillado.jpg", "credito": {"es": "Harry Clarke, «El barril de amontillado», 1919. Ilustración de Tales of Mystery and Imagination, George G. Harrap, Londres. Obra de dominio público.", "en": "Harry Clarke, “The Cask of Amontillado,” 1919. Illustration for Tales of Mystery and Imagination, George G. Harrap, London. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:CaskofAmontillado-Clarke.jpg"},
       citas: [
-        "Soporté cuanto pude las injusticias de Fortunato; pero cuando estas llegaron hasta el insulto, juré vengarme.",
-        "Debía no solo castigar, sino castigar impunemente. Una injuria no se venga cuando el castigo alcanza al desfacedor, ni se venga cuando el vengador no tiene necesidad de hacerse conocer del que ha cometido la injuria.",
-        "Continué, según costumbre, sonriéndole siempre, y él no comprendía que mi sonrisa era la fórmula del pensamiento que yo de su inmolación abrigaba."
+        "Había soportado como mejor pude los mil agravios de Fortunato; pero, cuando se atrevió a insultarme, juré vengarme.",
+        "Ha de entenderse que ni de palabra ni de obra había dado yo a Fortunato motivo para dudar de mi buena voluntad.",
+        "Tenía un punto débil aquel Fortunato, aunque en lo demás era un hombre digno de respeto y aun de temor."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/El_barril_de_amontillado_(Cano_y_Cueto_tr.)"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=El%20barril%20de%20amontillado%20%28Cano%20y%20Cueto%20tr.%29"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=El%20barril%20de%20amontillado%20%28Cano%20y%20Cueto%20tr.%29"}],
-      fuente: {"texto": "Historias extraordinarias, traducción de Manuel Cano y Cueto, Sevilla, Eduardo Perié, 1871, transcrita en es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/El_barril_de_amontillado_(Cano_y_Cueto_tr.)"},
+      archivos: {"epub": "libros/poe-el-barril-de-amontillado.epub", "pdf": "libros/poe-el-barril-de-amontillado.pdf"},
+      fuente: {"texto": "Traducción de Proyecto Fénix; la primera impresión en Godey’s Lady’s Book, vol. XXXIII, noviembre de 1846, pp. 216–218, en la transcripción de la Edgar Allan Poe Society de Baltimore (Text-02b)", "url": "https://www.eapoe.org/works/tales/caska.htm"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-barril-de-amontillado"},
+      editorial: {"es": "Traducción de Proyecto Fénix, directa del original (Traducción de Proyecto Fénix; la primera impresión en Godey’s Lady’s Book, vol. XXXIII, noviembre de 1846, pp. 216–218, en la transcripción de la Edgar Allan Poe Society de Baltimore (Text-02b)).", "en": "A Proyecto Fénix translation made directly from the original (Traducción de Proyecto Fénix; la primera impresión en Godey’s Lady’s Book, vol. XXXIII, noviembre de 1846, pp. 216–218, en la transcripción de la Edgar Allan Poe Society de Baltimore (Text-02b))."},
       parecidos: ["poe-el-escarabajo-de-oro", "poe-el-gato-negro", "poe-la-carta-robada"]
     },
     {
@@ -8246,6 +8241,29 @@ window.FENIX = {
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-muerte-de-ivan-ilich"},
       editorial: {"es": "Traducción íntegra del ruso. Edición al cuidado de Tomás Alcalde.", "en": "A complete translation from Russian. Edited by Tomás Alcalde."},
       parecidos: []
+    },
+    {
+      id: "poe-el-escarabajo-de-oro-y-otros-cuentos",
+      titulo: "El escarabajo de oro y otros cuentos",
+      autor: "Edgar Allan Poe",
+      anio: "Siglo XIX",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Ocho cuentos de Poe, desde el enigma del escarabajo de oro hasta las historias de misterio de Valdemar, el retrato oval, Eleonora y otras cuatro narraciones.", "en": "Eight short stories by Edgar Allan Poe, from the riddle of the gold-bug to the mysteries of Valdemar, the oval portrait, and Eleonora."},
+      porque: {"es": "Permite recorrer los distintos registros de Poe en un solo volumen: la deducción, el relato gótico y la fábula en prosa.", "en": "A single volume that moves from deduction to Gothic fiction and prose fable."},
+      imagen: {"src": "img/portadas/poe-el-escarabajo-de-oro-y-otros-cuentos.jpg", "credito": {"es": "Pieter Holsteyn el Viejo, «Lámina con seis escarabajos», hacia 1620–1662. Gouache sobre papel. Rijksmuseum, Ámsterdam, inv. RP-T-1899-A-4262. Obra de dominio público.", "en": "Pieter Holsteyn I, “Sheet with Six Beetles,” c. 1620–1662. Gouache on paper. Rijksmuseum, Amsterdam, inv. RP-T-1899-A-4262. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Pieter_Holsteyn_-_6_beetles_1600.jpg"},
+      citas: [
+        "Hace muchos años trabé amistad íntima con un tal William Legrand.",
+        "El castillo en que mi criado se había aventurado a entrar por la fuerza, antes que dejarme pasar una noche a la",
+        "Vosotros que leéis aún estáis entre los vivos; pero yo, que escribo, me habré ido hace ya mucho a la región de las sombras.",
+        "Procedo de una estirpe célebre por el vigor de su imaginación y el ardor de sus pasiones."
+      ],
+      archivos: {"epub": "libros/poe-el-escarabajo-de-oro-y-otros-cuentos.epub", "pdf": "libros/poe-el-escarabajo-de-oro-y-otros-cuentos.pdf"},
+      fuente: {"texto": "Testigos ingleses de 1845 y 1846, detallados por cuento en el expediente.", "url": "https://www.eapoe.org/works/tales/goldbgb.htm"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-escarabajo-de-oro"},
+      editorial: {"es": "Ocho relatos completos, traducidos de sus ediciones inglesas del siglo XIX. Edición al cuidado de Tomás Alcalde.", "en": "All eight stories newly translated from nineteenth-century English witnesses. Edited by Tomás Alcalde."},
+      parecidos: ["poe-el-escarabajo-de-oro", "poe-el-barril-de-amontillado", "poe-el-gato-negro"]
     }
   ],
 
@@ -8369,6 +8387,7 @@ window.FENIX = {
     { id: "juan-de-la-cruz-poesias", porque: "el índice solo cruza con las «Poesías» de Juan Ramón Jiménez, otra obra" },
   ],
   distintos: [
+    { ids: ["poe-el-escarabajo-de-oro", "poe-el-escarabajo-de-oro-y-otros-cuentos"], porque: "el cuento solo, en la traducción de Cano y Cueto, y una antología de ocho cuentos de Poe que lo incluye" },
     { ids: ["calderon-la-vida-es-sueno", "calderon-auto-de-la-vida-es-sueno"], porque: "obras distintas: la comedia (1635) y el auto sacramental del mismo título" },
     { ids: ["juan-de-la-cruz-cantico-espiritual", "juan-de-la-cruz-cantico-espiritual-a"], porque: "dos redacciones del autor con texto propio: la de cuarenta canciones (B) y la de Sanlúcar, de treinta y nueve (A)" },
     { ids: ["historia-de-un-alma", "teresa-exclamaciones-del-alma-a-dios"], porque: "dos santas distintas: la autobiografía de santa Teresa de Lisieux y las Exclamaciones de santa Teresa de Jesús" },

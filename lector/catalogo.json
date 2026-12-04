@@ -222,6 +222,26 @@
    "portada": "img/portadas/etica-a-nicomaco.jpg"
   },
   {
+   "id": "euripides-andromaca",
+   "idioma": "es",
+   "titulo": "Andrómaca",
+   "autor": "Eurípides (trad. Eduardo de Mier y Barbery)",
+   "epub": "libros/euripides-andromaca.epub",
+   "bytes": 499075,
+   "sha": "cdad1a2daf3bf002dbea59b93da36a480c60cd70e9d7a343ba43be6d96b92fb0",
+   "portada": "img/portadas/euripides-andromaca.jpg"
+  },
+  {
+   "id": "euripides-ion",
+   "idioma": "es",
+   "titulo": "Ion",
+   "autor": "Eurípides (trad. Eduardo de Mier y Barbery)",
+   "epub": "libros/euripides-ion.epub",
+   "bytes": 436467,
+   "sha": "2744a9460def52ee7257e38207047613b42d30cb6b149f776b6fe84bcf085fd2",
+   "portada": "img/portadas/euripides-ion.jpg"
+  },
+  {
    "id": "jenofonte-apologia-de-socrates",
    "idioma": "es",
    "titulo": "Apología de Sócrates",
@@ -522,6 +542,16 @@
    "portada": "img/portadas/irving-la-leyenda-de-sleepy-hollow.jpg"
   },
   {
+   "id": "poe-metzengerstein",
+   "idioma": "es",
+   "titulo": "Metzengerstein",
+   "autor": "Edgar Allan Poe",
+   "epub": "libros/poe-metzengerstein.epub",
+   "bytes": 457229,
+   "sha": "0bbaec2d92422f904b32fed39d83fbab643aacb5348942e3923e2f5ffc6939b3",
+   "portada": "img/portadas/poe-metzengerstein.jpg"
+  },
+  {
    "id": "pushkin-la-dama-de-pique",
    "idioma": "es",
    "titulo": "La dama de pique",
@@ -562,6 +592,16 @@
    "portada": "img/portadas/dickens-el-cantico-de-navidad.jpg"
   },
   {
+   "id": "poe-el-gato-negro",
+   "idioma": "es",
+   "titulo": "El gato negro",
+   "autor": "Edgar Allan Poe",
+   "epub": "libros/poe-el-gato-negro.epub",
+   "bytes": 423127,
+   "sha": "bb07a01b4611437ad507e6be943078fce1de8e80a6a89eb249b6084b20ac927e",
+   "portada": "img/portadas/poe-el-gato-negro.jpg"
+  },
+  {
    "id": "zorrilla-don-juan-tenorio",
    "idioma": "es",
    "titulo": "Don Juan Tenorio",
@@ -570,6 +610,26 @@
    "bytes": 516292,
    "sha": "59a69c656a589d0a8fb1710b745fdaab333c5490e6b39ff939b5409ae58d2cb3",
    "portada": "img/portadas/zorrilla-don-juan-tenorio.jpg"
+  },
+  {
+   "id": "poe-la-carta-robada",
+   "idioma": "es",
+   "titulo": "La carta robada",
+   "autor": "Edgar Allan Poe",
+   "epub": "libros/poe-la-carta-robada.epub",
+   "bytes": 430518,
+   "sha": "6f6d178f8f8d04c5674241b84610be8f592617183b46f79a66f227130927b79a",
+   "portada": "img/portadas/poe-la-carta-robada.jpg"
+  },
+  {
+   "id": "poe-el-barril-de-amontillado",
+   "idioma": "es",
+   "titulo": "El barril de amontillado",
+   "autor": "Edgar Allan Poe",
+   "epub": "libros/poe-el-barril-de-amontillado.epub",
+   "bytes": 473080,
+   "sha": "22812043d43a54462c3e5daabf031fbbb25a981e9fbf7dc6bc211e2cbed4aae5",
+   "portada": "img/portadas/poe-el-barril-de-amontillado.jpg"
   },
   {
    "id": "fernan-caballero-el-alcazar-de-sevilla",
@@ -1840,6 +1900,16 @@
    "bytes": 421504,
    "sha": "af8b491eac09511d628743d9b3a19e29109ef91b92d34214c1ed59a3de6840b0",
    "portada": "img/portadas/tolstoi-la-muerte-de-ivan-ilich.jpg"
+  },
+  {
+   "id": "poe-el-escarabajo-de-oro-y-otros-cuentos",
+   "idioma": "es",
+   "titulo": "El escarabajo de oro y otros cuentos",
+   "autor": "Edgar Allan Poe",
+   "epub": "libros/poe-el-escarabajo-de-oro-y-otros-cuentos.epub",
+   "bytes": 438179,
+   "sha": "1fb55699eea1d9658744d5744fc6a6ccb188e779a2ce19e4f114a0c51101601a",
+   "portada": "img/portadas/poe-el-escarabajo-de-oro-y-otros-cuentos.jpg"
   },
   {
    "id": "imitacion-de-cristo",

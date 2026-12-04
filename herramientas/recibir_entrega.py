@@ -70,7 +70,10 @@ def desempacar(origen: Path) -> Path:
         return origen
     # Solo el hash del adjunto: con el nombre del libro dos veces más, la ruta pasaba los
     # 260 caracteres de Windows y extractall fallaba (Cocotología, 3-dic-2026).
-    destino = RAIZ / ".entregas" / origen.stem.split("__")[0][:16]
+    # Un correo con varios zip comparte el hash: sin el sufijo, cada zip borraba al anterior
+    # (Poe: «falta ficha.json» en dos de tres, 4-dic-2026).
+    sufijo = hashlib.sha256(origen.name.encode("utf-8")).hexdigest()[:6]
+    destino = RAIZ / ".entregas" / f"{origen.stem.split('__')[0][:16]}-{sufijo}"
     if destino.exists():
         shutil.rmtree(destino)
     with zipfile.ZipFile(origen) as z:
@@ -281,6 +284,12 @@ def instalar_edicion(c: Path, f: dict, listos: list) -> str:
     if mal:
         return "DEVOLVER: sumas que no calzan: " + ", ".join(mal[:5])
     rearmar_si_prosa_como_verso(c, i)
+    # Con «actualiza_portada: false» el paquete no trae cuadro: va el de la ficha (Poe, Ion,
+    # 4-dic-2026, «FALLÓ: ... cuadro.jpg»).
+    previo = RAIZ / "img" / "cuadros" / f"{i}.jpg"
+    if not (c / "cuadro.jpg").exists() and previo.exists():
+        shutil.copyfile(previo, c / "cuadro.jpg")
+    asegurar_cuadro(c, f)
     ruta = RAIZ / "datos.js"
     t = ruta.read_text(encoding="utf-8")
     ini, fin = tramo_ficha(t, i)
