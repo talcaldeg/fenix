@@ -1,0 +1,5 @@
+Edición de la primera impresión de Las paredes oyen, incluida en la Parte primera de las comedias de Juan Ruiz de Alarcón y Mendoza, impresa por Juan González, a costa de Alonso Pérez (Madrid, 1628). Se toma como base el ejemplar conservado en la Biblioteca del Centre de Documentació i Museu de les Arts Escèniques del Institut del Teatre, signatura VIT-158, folios 47 recto a 67 verso. El año 1628 es el de la primera publicación impresa.
+
+Se ofrecen las figuras de la comedia, los tres actos y todas sus acotaciones, sin añadir divisiones en escenas que el impreso no trae. Se conserva la grafía y la puntuación del testigo, con la ese larga transcrita como ese común, las abreviaturas tipográficas inequívocas desarrolladas y los cortes de palabra resueltos. Se omiten titulillos, signaturas de cuaderno y reclamos de página. Se desarrollan los rótulos de los hablantes para facilitar la lectura.
+
+Imagen elegida para la portada: Taller de Diego Velázquez, «La fuente de los Tritones en el jardín de la Isla de Aranjuez», 1657. Museo Nacional del Prado, P001213.

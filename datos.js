@@ -2396,22 +2396,23 @@ window.FENIX = {
       id: "ruiz-de-alarcon-las-paredes-oyen",
       titulo: "Las paredes oyen",
       autor: "Juan Ruiz de Alarcón",
-      anio: "1600",
+      anio: "1628",
       idioma: "es",
       categoria: "teatro",
       recomendado: false,
       resumen: {"es": "Comedia de enredo madrileña del dramaturgo novohispano Juan Ruiz de Alarcón. Don Mendo, galán presumido y murmurador, corteja a la viuda doña Ana y a su prima doña Lucrecia, y habla mal de ambas. Sus palabras son oídas por quienes no debían, y las damas, los criados y sus rivales se las devuelven en una cadena de equívocos. La obra trata de la maledicencia y de la lealtad entre amigos, y se tiene por una de las mejores comedias del Siglo de Oro."},
       porque: {"es":"Sirve a quien quiere conocer a un dramaturgo menos nombrado que Lope o Calderón, pero de gran finura. Tiene una moraleja que no ha envejecido: el que habla mal de los demás termina pagándolo, y se lee con la sonrisa de quien ya vio algo parecido.","en":"Useful for anyone who wants to meet a playwright less often named than his famous contemporaries, yet very fine. Its moral has not aged: whoever speaks ill of others ends up paying for it, and it reads with the smile of someone who has seen the like before."},
-      imagen: {"src": "img/portadas/ruiz-de-alarcon-las-paredes-oyen.jpg", "credito": {"es": "Taller de Diego Velázquez, «La fuente de los Tritones en el jardín de la Isla de Aranjuez», 1657", "en": "Workshop of Diego Velázquez, «The Fountain of the Tritons in the Garden of the Island, Aranjuez», 1657"}, "url": "https://commons.wikimedia.org/wiki/File:Velazquez-talller-fuente_tritones.jpg"},
+      imagen: {"src": "img/portadas/ruiz-de-alarcon-las-paredes-oyen.jpg", "credito": {"es": "Taller de Diego Velázquez, «La fuente de los Tritones en el jardín de la Isla de Aranjuez», 1657. Museo Nacional del Prado, P001213.", "en": "Workshop of Diego Velázquez, The Fountain of the Tritons in the Island Garden, Aranjuez, 1657. Museo Nacional del Prado, P001213."}, "url": "https://commons.wikimedia.org/wiki/File:Velazquez-talller-fuente_tritones.jpg"},
       citas: [
-        "¿Hablas tú tan mal de mí sin que contigo te enojes, y enójaste con quien pudo contarme tus sinrazones? Quien te daña es la verdad de las culpas que te ponen; si pecaste, y yo lo supe, ¿qué importa saber de dónde?",
-        "Pienso que es exceptuado murmurar del que murmura; dicen que el que hurta al ladrón gana perdones.",
-        "Y pues las sé, bien te puedes despedir de mis favores, y a toda ley hablar bien, porque las paredes oyen."
+        "Y ten por cosa segura, que tiene aquel, que murmura, en su lengua su enemigo.",
+        "Y pues las sè, bien te puedes despedir de mis fauores, y a toda ley, hablar bien, porque las paredes oyen.",
+        "Pienso que es exceptuado murmurar del que murmura, Dizen que el que hurta al ladron, gana perdones, señora."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/77445.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/77445"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 77445: edición de Editora Internacional, Buenos Aires, 1924, con ortografía modernizada por el transcriptor (dominio público)", "url": "https://www.gutenberg.org/ebooks/77445"},
+      archivos: {"epub": "libros/ruiz-de-alarcon-las-paredes-oyen.epub", "pdf": "libros/ruiz-de-alarcon-las-paredes-oyen.pdf"},
+      fuente: {"texto": "Juan Ruiz de Alarcón, Parte primera de las comedias, Madrid, Juan González, a costa de Alonso Pérez, 1628, ff. 47r–67v. Institut del Teatre, VIT-158. Transcripción de Proyecto Fénix.", "url": "https://www.cervantesvirtual.com/nd/ark:/59851/bmc9c772"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/las-paredes-oyen"},
+      editorial: {"es": "Transcripción íntegra de la primera edición impresa de 1628. Conserva el reparto, los tres actos, las acotaciones y la grafía del testigo VIT-158.", "en": "Unabridged transcription of the 1628 first printing. Includes the cast, all three acts, and stage directions, preserving the spelling of VIT-158."},
+      lecturaCompleta: true,
       parecidos: ["shakespeare-como-gusteis", "shakespeare-el-mercader-de-venecia", "shakespeare-hamlet"]
     },
     {
@@ -3726,16 +3727,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Novela de costumbres andaluzas de Fernán Caballero, seudónimo de Cecilia Böhl de Faber. Comienza con la llegada a España, en 1836, de un joven médico alemán, que conoce en Villamar a María, hija de un pescador, apodada la Gaviota. La historia sigue sus vidas entre el pueblo y las clases altas de Sevilla y Madrid, con retratos de tipos y costumbres de la época."},
       porque: {"es":"Para quien gusta de la vida de costumbres y de los retratos de gente de pueblo y de salón. Sirve a quienes quieren conocer una voz femenina de la literatura española del siglo XIX, y a quien desea ver cómo cambia una persona cuando cambia de ambiente.","en":"For readers who like novels of manners and portraits of village folk and drawing-room society. It suits those who want to know a woman's voice in nineteenth-century Spanish literature, and anyone curious about how a person changes when her surroundings change."},
-      imagen: {"src": "img/portadas/fernan-caballero-la-gaviota.jpg", "credito": {"es": "Joaquín Sorolla, «Los pescadores con sus redes», 1896", "en": "Joaquín Sorolla, “Fishermen with Their Nets”, 1896"}, "url": "https://commons.wikimedia.org/wiki/File:Joaquín_Sorolla_y_Bastida_-_Los_pescadores_con_sus_redes.jpg"},
+      imagen: {"src": "img/portadas/fernan-caballero-la-gaviota.jpg", "credito": {"es": "Joaquín Sorolla, Los pescadores con sus redes, 1896, óleo sobre lienzo, Galleria Nazionale d’Arte Moderna e Contemporanea, Roma.", "en": "Joaquín Sorolla, Fishermen with Their Nets, 1896, oil on canvas, Galleria Nazionale d’Arte Moderna e Contemporanea, Rome."}, "url": "https://commons.wikimedia.org/wiki/File:Joaqu%C3%ADn_Sorolla_y_Bastida_-_Los_pescadores_con_sus_redes.jpg"},
       citas: [
         "Mi ciencia, mi buena voluntad, mi juventud y mi confianza en Dios.",
-        "las ruinas de un fuerte, obra humana que a nada resiste, a quien servían de base las rocas, obra de Dios, que resiste a todo.",
-        "Se engañan mucho los que creen que la modestia y la humildad se ocultan siempre bajo la librea de la pobreza. No: los remiendos y las casuchas abrigan a veces más orgullo que los palacios."
+        "las ruinas de un fuerte, obra humana que á nada resiste, á quien servian de base las rocas, obra de Dios que resiste á todo.",
+        "los remiendos y las casuchas abrigan á veces mas orgullo que los palacios."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/23600.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/23600"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 23600 (dominio público)", "url": "https://www.gutenberg.org/ebooks/23600"},
+      archivos: {"epub": "libros/fernan-caballero-la-gaviota.epub", "pdf": "libros/fernan-caballero-la-gaviota.pdf"},
+      fuente: {"texto": "La gaviota. Novela de costumbres, por Fernan Caballero. Leipzig, F. A. Brockhaus, 1868, pp. 1–279. Facsímil de la Biblioteca del Harvard College.", "url": "https://commons.wikimedia.org/wiki/File:La_gaviota_(1868).pdf"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-gaviota-0"},
+      editorial: {"es": "Transcripción íntegra del impreso de Leipzig de 1868: dos partes, 31 capítulos y 31 notas. Incluye epígrafes, coplas y colofón.", "en": "Complete transcription of the 1868 Leipzig printing: two parts, 31 chapters, and 31 notes. Includes epigraphs, songs, and the colophon."},
+      lecturaCompleta: true,
       parecidos: ["fernan-caballero-el-alcazar-de-sevilla", "fernan-caballero-lagrimas", "hawthorne-la-letra-escarlata"]
     },
     {
@@ -3787,23 +3789,24 @@ window.FENIX = {
     {
       id: "george-eliot-silas-marner",
       titulo: "Silas Marner",
-      autor: "George Eliot (trad. anónima)",
+      autor: "George Eliot",
       anio: "1861",
       idioma: "es",
       categoria: "novela",
       recomendado: false,
       resumen: {"es": "Silas Marner, un tejedor de pueblo acusado injustamente de un robo, debe abandonar su comunidad y se instala en la aldea de Raveloe, donde vive aislado y dedicado a su telar y a guardar su oro. Dos sucesos inesperados rompen su soledad: el robo de su tesoro y la aparición de una niña huérfana en su casa. La novela retrata la vida rural inglesa y el modo en que el afecto devuelve a un hombre a la comunidad."},
       porque: {"es":"Para quien ha perdido la confianza en la gente y se ha encerrado en su rutina. Es una historia sobria y cálida sobre cómo un cariño inesperado reabre la puerta a una persona endurecida. Se lee sin prisa y se recomienda tanto a jóvenes como a mayores.","en":"For anyone who has lost trust in people and shut themselves into routine. It is a sober, warm story about how unexpected affection reopens the door for a hardened person. It reads without hurry and can be recommended to young and old alike."},
-      imagen: {"src": "img/portadas/george-eliot-silas-marner.jpg", "credito": {"es": "Hugh Thomson, ilustración para «Silas Marner»", "en": "Hugh Thomson, illustration for «Silas Marner»"}, "url": "https://commons.wikimedia.org/wiki/File:Silas_marner_0025.jpg"},
+      imagen: {"src": "img/portadas/george-eliot-silas-marner.jpg", "credito": {"es": "Hugh Thomson, ilustración para «Silas Marner» (Macmillan, 1907).", "en": "Hugh Thomson, illustration for Silas Marner (Macmillan, 1907)."}, "url": "https://commons.wikimedia.org/wiki/File:Silas_marner_0025.jpg"},
       citas: [
-        "Antes su corazón era como un cofrecillo cerrado con llave y que contenía un tesoro; pero ahora el cofrecillo estaba vacío, y la cerradura rota.",
-        "Sólo hubiese podido decir que la niña le había venido en lugar de su dinero: que su oro se había vuelto una criatura.",
-        "Se encariñaba con aquella tierna criatura que le había sido mandada desde las tinieblas adonde se había marchado su oro."
+        "El trabajo de todo hombre, cuando se sigue con constancia, tiende así a convertirse en un fin en sí mismo y a tender un puente sobre los abismos sin amor de su vida.",
+        "En los años en que cada penique tenía su fin no parecía amarlo mucho, porque entonces amaba el fin.",
+        "Un hombre menos cuerdo habría podido creer en tal invención."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/24823.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/24823"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 24823 (dominio público); edición de la Biblioteca de La Nación, Buenos Aires, 1919", "url": "https://www.gutenberg.org/ebooks/24823"},
+      archivos: {"epub": "libros/george-eliot-silas-marner.epub", "pdf": "libros/george-eliot-silas-marner.pdf"},
+      fuente: {"texto": "George Eliot, Silas Marner: The Weaver of Raveloe, Edimburgo y Londres, William Blackwood and Sons, 1861, pp. 1–364. Traducción directa de Proyecto Fénix.", "url": "https://archive.org/details/silasmarnerweave00eliorich"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/silas-marner"},
+      editorial: {"es": "Traducción directa del inglés de Silas Marner según la primera edición de William Blackwood and Sons (1861). Conserva el epígrafe, las dos partes, los veintiún capítulos y la conclusión.", "en": "New Spanish translation of Silas Marner from the first edition published by William Blackwood and Sons (1861), including the epigraph, both parts, all twenty-one chapters and the conclusion."},
+      lecturaCompleta: true,
       parecidos: ["dostoyevski-el-jugador", "fernan-caballero-lagrimas", "hawthorne-la-letra-escarlata"]
     },
     {
@@ -3886,18 +3889,18 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Poema narrativo en dos partes, «El gaucho Martín Fierro» (1872) y «La vuelta de Martín Fierro» (1879), sobre la vida de un paisano de la pampa argentina. Martín Fierro, un hombre trabajador, es llevado a la fuerza a servir en la frontera, pierde su hogar y su vida cambia para siempre; lo cuenta cantando al compás de la guitarra. La segunda parte recoge su regreso, sus encuentros y los consejos que deja a sus hijos. Es el poema nacional argentino y un testimonio de las penurias y la cultura del gaucho."},
       porque: {"es":"Para quien quiere conocer una de las voces fundacionales de la poesía de América y entender el alma del paisano de la pampa. Los versos, hechos para cantarse, se leen mejor en voz alta y se recuerdan solos. Los consejos de la segunda parte siguen hablando de la familia y de la amistad.","en":"For readers who want to know one of the founding voices of Latin American poetry and to understand the soul of the countryman of the pampa. The verses, made to be sung, are best read aloud and stay in the memory on their own. The advice in the second part still speaks about family and friendship."},
-      imagen: {"src": "img/portadas/hernandez-martin-fierro.jpg", "credito": {"es": "Juan León Pallière, «Idilio criollo», c. 1861", "en": "Juan León Pallière, «Creole Idyll», c. 1861"}, "url": "https://commons.wikimedia.org/wiki/File%3AIdilio_criollo_-_Juan_Le%C3%B3n_Palli%C3%A8re.jpg"},
+      imagen: {"src": "img/portadas/hernandez-martin-fierro.jpg", "credito": {"es": "Juan León Pallière, «Idilio criollo», hacia 1861. Museo Nacional de Bellas Artes, Buenos Aires, inv. 7010.", "en": "Juan León Pallière, Creole Idyll, circa 1861. Museo Nacional de Bellas Artes, Buenos Aires, inv. 7010."}, "url": "https://commons.wikimedia.org/wiki/File:Idilio_criollo_-_Juan_Le%C3%B3n_Palli%C3%A8re.jpg"},
       citas: [
-        "Aquí me pongo a cantar / Al compás de la vigüela, / Que el hombre que lo desvela / Una pena extraordinaria / Como la ave solitaria / Con el cantar se consuela.",
-        "Los hermanos sean unidos / porque ésa es la ley primera / tengan unión verdadera / en cualquier tiempo que sea, / porque, si entre ellos pelean, / los devoran los de ajuera.",
-        "Muchas cosas pierde el hombre / que a veces las vuelve a hallar; / pero les debo enseñar, / y es gúeno que lo recuerden: / si la vergüenza se pierde, / jamás se vuelve a encontrar.",
-        "Ave de pico encorvado / le tiene al robo afición; / pero el hombre de razón / no roba jamás un cobre, / pues no es vergüenza ser pobre / y es vergüenza ser ladrón.",
-        "El primer cuidao del hombre / es defender el pellejo. / Lleváte de mi consejo, / fijáte bien en lo que hablo: / el diablo sabe por diablo, / pero más sabe por viejo."
+        "Aquí me pongo á cantar / Al compás de la vigüela, / Que el hombre que lo desvela / Una pena estrordinaria, / Como la ave solitaria / Con el cantar se consuela.",
+        "Los hermanos sean unidos, / Porque esa es la ley primera— / Tengan union verdadera / En cualquier tiempo que sea— / Porque si entre ellos pelean / Los devoran los de ajuera.",
+        "« El primer cuidao del hombre / Es defender el pellejo — / Lleváte de mi consejo, / Fijáte bien en lo que hablo: / El diablo sabe por diablo / Pero mas sabe por viejo. »",
+        "El corazon humano y la moral son los mismos en todos los siglos."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg, El gaucho Martín Fierro", "url": "https://www.gutenberg.org/ebooks/14765.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg, El gaucho Martín Fierro", "url": "https://www.gutenberg.org/ebooks/14765"}, {"formato": "epub", "texto": "Project Gutenberg, La vuelta de Martín Fierro", "url": "https://www.gutenberg.org/ebooks/15066.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg, La vuelta de Martín Fierro", "url": "https://www.gutenberg.org/ebooks/15066"}],
-      fuente: {"texto": "Project Gutenberg, libros n.º 14765 y 15066 (dominio público)", "url": "https://www.gutenberg.org/ebooks/14765"},
+      archivos: {"epub": "libros/hernandez-martin-fierro.epub", "pdf": "libros/hernandez-martin-fierro.pdf"},
+      fuente: {"texto": "José Hernández, El gaucho Martín Fierro (Buenos Aires, Imprenta de La Pampa, 1872) y La vuelta de Martín Fierro (Buenos Aires, Librería del Plata, Imprenta de Pablo E. Coni, primera tirada, 1879). Facsímiles históricos de los dos impresos; dominio público.", "url": "https://commons.wikimedia.org/wiki/File:El_gaucho_Mart%C3%ADn_Fierro_-_Primera_edici%C3%B3n_(1872).pdf", "referencias": [{"texto": "Primera tirada de La vuelta (1879)", "url": "https://commons.wikimedia.org/wiki/File:La_vuelta_de_Mart%C3%ADn_Fierro_-_Primera_edici%C3%B3n_(1879).pdf"}, {"texto": "Segunda tirada (1879), solo restitución de roturas o partes tapadas", "url": "https://commons.wikimedia.org/wiki/File:La_vuelta_de_Martin_Fierro_-_Jose_Hernandez_(2ed).pdf"}]},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/martin-fierro"},
+      editorial: {"es": "Edición íntegra de los dos poemas basada en sus primeras impresiones y cotejada con sus facsímiles (1872 y 1879). Conserva preliminares, diez grabados de la Vuelta, su índice histórico y el apéndice Camino Tras-Andino de la Ida.", "en": "Unabridged edition of both poems, collated against their first printings (1872 and 1879). Includes the original preliminaries, ten illustrations and historical contents of the second part, and the Camino Tras-Andino appendix of the first."},
+      lecturaCompleta: true,
       parecidos: ["dario-cantos-de-vida-y-esperanza", "lope-la-gatomaquia", "cervantes-viaje-al-parnaso"]
     },
     {
@@ -4294,16 +4297,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Colección de trece relatos breves de la escritora madrileña Julia de Asensi, entre ellos «La Noche-Buena», «Sor María», «Cosme y Damián» y «El aeronauta». Son historias de ambiente cotidiano y sentimental, con niños pobres, amores contrariados y vocaciones religiosas, escritas en un tono sencillo y con intención moral. Cada relato se lee por separado."},
       porque: {"es":"Son relatos breves de una escritora española del siglo XIX, con la moraleja a la vista: cumplir lo prometido, obedecer a los padres, entregarse sin esperar nada. Se leen de a uno por noche o en familia. No esperes sutileza; sí finales bien puestos, que dan qué conversar.","en":"These are short tales by a nineteenth-century Spanish woman writer, with the moral in plain sight: keep what you promise, obey your parents, give of yourself without expecting anything back. Read one a night, or share them with the family. Do not expect subtlety; do expect well-placed endings that give you something to talk about."},
-      imagen: {"src": "img/portadas/asensi-novelas-cortas.jpg", "credito": {"es": "Antonio Muñoz Degrain (copia), «Coro de religiosas», 1874", "en": "After Antonio Muñoz Degrain, «Coro de religiosas» (Choir of Nuns), 1874"}, "url": "https://commons.wikimedia.org/wiki/File:Coro_de_religiosas_(Museo_del_Prado).jpg"},
+      imagen: {"src": "img/portadas/asensi-novelas-cortas.jpg", "credito": {"es": "Miguel María Ocal, Coro de religiosas (copia de Antonio Muñoz Degrain), 1874, óleo sobre lienzo, Museo Nacional del Prado, P006488.", "en": "Miguel María Ocal, Coro de religiosas (copy after Antonio Muñoz Degrain), 1874, oil on canvas, Museo Nacional del Prado, P006488."}, "url": "https://commons.wikimedia.org/wiki/File:Coro_de_religiosas_(Museo_del_Prado).jpg"},
       citas: [
-        "Es que hay muchas maneras de volar; vuela el insecto, que se detiene en lo más inmundo, y el águila, que se eleva a la mayor altura.",
-        "Creo que mi alma vale más que mi cuerpo, puesto que ella me quiso, mientras las demás mujeres que me vieron me desdeñaron.",
-        "La vocación no sirve para nada sin la bendición de los padres y la ayuda de la Providencia."
+        "Creo que mi alma vale más que mi cuerpo, puesto que ella me quiso, mientras las demás mujeres que me vieron me desdeñaron",
+        "Usted y yo hemos nacido con alas; pero a usted se las cortaron desde que vino al mundo y no cruzará jamás el espacio",
+        "la vocación no sirve para nada sin la bendición de los padres y la ayuda de la Providencia"
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/Novelas_cortas_(Asensi)"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=Novelas_cortas_%28Asensi%29"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=Novelas_cortas_%28Asensi%29"}],
-      fuente: {"texto": "Transcripción de es.wikisource (dominio público); edición de 1889", "url": "https://es.wikisource.org/wiki/Novelas_cortas_(Asensi)"},
+      archivos: {"epub": "libros/asensi-novelas-cortas.epub", "pdf": "libros/asensi-novelas-cortas.pdf"},
+      fuente: {"texto": "Novelas cortas, Madrid, Dirección y Administración de la Biblioteca Universal, 1889. Tomo CXXV, pp. 3–192. Transcripción de la Biblioteca Virtual Miguel de Cervantes (2004), contrastada con su facsímil digital (2026, incompleto).", "url": "https://www.cervantesvirtual.com/nd/ark:/59851/bmckw5b2"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/novelas-cortas-0"},
+      editorial: {"es": "Los trece relatos de la edición de 1889, con sus divisiones y la carta íntegra de Walter Smith en «El aeronauta».", "en": "The thirteen stories from the 1889 edition, with their subdivisions and Walter Smith’s complete letter in “El aeronauta”."},
+      lecturaCompleta: true,
       parecidos: ["hope-el-prisionero-de-zenda", "pereda-pedro-sanchez", "stevenson-isla-del-tesoro"]
     },
     {
@@ -4559,22 +4563,23 @@ window.FENIX = {
       id: "conscience-la-nina-robada",
       titulo: "La niña robada",
       autor: "Hendrik Conscience",
-      anio: "1919",
+      anio: "1862",
       idioma: "es",
       categoria: "novela",
       recomendado: false,
       resumen: {"es": "Novela romántica flamenca ambientada en una aldea y su castillo. Elena, una niña criada por la viuda de Bruinsteen, sufre el maltrato de su madrastra mientras un secreto antiguo pesa sobre la familia. Catalina, una campesina fiel, y el joven Federico intentan sacar a la luz la verdad. Es una historia de intrigas, afectos y perdón, escrita con el tono sentimental del siglo XIX."},
       porque: {"es":"Es una novela sencilla y de buen corazón, apropiada para quien quiere una lectura limpia y de ritmo pausado. Muestra cómo la fidelidad de la gente humilde puede ayudar a sacar la verdad a flote, y se presta bien para leer en familia.","en":"A simple, warm-hearted novel, fitting for those who want a clean read at an unhurried pace. It shows how the loyalty of humble people can help bring the truth to light, and it lends itself well to reading with the family."},
-      imagen: {"src": "img/portadas/conscience-la-nina-robada.jpg", "credito": {"es": "Jean-François Portaels, «Retrato de Hendrik Conscience», h. 1870", "en": "Jean-François Portaels, «Portrait of Hendrik Conscience», c. 1870"}, "url": "https://commons.wikimedia.org/wiki/File:Hendrik_Conscience.jpg"},
+      imagen: {"src": "img/portadas/conscience-la-nina-robada.jpg", "credito": {"es": "Jean-François Portaels, «Retrato de Hendrik Conscience», hacia 1870. Koninklijk Museum voor Schone Kunsten Antwerpen, inv. 1120.", "en": "Jean-François Portaels, Portrait of Hendrik Conscience, about 1870. Royal Museum of Fine Arts Antwerp, inv. 1120."}, "url": "https://commons.wikimedia.org/wiki/File:Hendrik_Conscience.jpg"},
       citas: [
-        "Por la felicidad de mi hija sería capaz de afrontar mil muertes crueles, pero me falta valor para esta abdicación de mi conciencia, para este suicidio moral.",
-        "Si he vacilado al acercarse esta prueba suprema, era por amor a ti, era por defender el corazón que sigue amándote más allá de la tumba, hasta la apariencia de una mancha.",
-        "¡Es mi madre por el alma, por el corazón! ¡Ah, Federico, qué felices deben ser los hijos que tengan una madre así!"
+        "En una de las comarcas más pintorescas de Limburgo se alza el castillo señorial de Orsdael.",
+        "¿Verdad que el beso de una madre es como un rayo divino que parece bajar del Cielo hasta el alma?",
+        "Hay, pues, en el mundo de las almas, secretos insondables, Helena, secretos cuya explicación recibirás un día."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/22975.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/22975"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 22975 (dominio público); edición de la Biblioteca de La Nación, Buenos Aires, 1919", "url": "https://www.gutenberg.org/ebooks/22975"},
+      archivos: {"epub": "libros/conscience-la-nina-robada.epub", "pdf": "libros/conscience-la-nina-robada.pdf"},
+      fuente: {"texto": "Hendrik Conscience, Moederliefde, Bruselas, J. Lebègue y Cía., s. f. [1912], pp. 5–280. Primera publicación: 1862. Traducción directa de Proyecto Fénix.", "url": "https://www.dbnl.org/tekst/cons001voll33_01/cons001voll33_01_0001.php"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-nina-robada"},
+      editorial: {"es": "Nueva traducción íntegra del neerlandés de Moederliefde, según el impreso de Bruselas catalogado en 1912. Quince capítulos y apéndice con los pies de las ilustraciones históricas.", "en": "New unabridged Spanish translation of Moederliefde from the Dutch Brussels printing dated to 1912: fifteen chapters and an appendix with the historical illustration captions."},
+      lecturaCompleta: true,
       parecidos: ["guiraldes-don-segundo-sombra", "lecomte-du-nouy-incertidumbre", "pardo-bazan-la-sirena-negra"]
     },
     {
@@ -5737,17 +5742,17 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Dieciocho cuentos de Horacio Quiroga, publicados en 1917, que giran en torno al amor, la locura y la muerte, con la selva de Misiones y la ciudad rioplatense de fondo. Una joven recién casada se debilita sin que nadie sepa por qué (El almohadón de pluma); un hombre mordido por una víbora intenta llegar a ayuda por el río (A la deriva); cuatro hermanos con grave discapacidad mental y sus padres viven una tragedia doméstica (La gallina degollada); dos peones de obraje vuelven a Posadas tras meses de trabajo en el monte (Los mensú). Otros relatos cuentan noviazgos, rupturas y obsesiones, con un estilo directo y sin adornos.", "en": "Eighteen stories by Horacio Quiroga, published in 1917, about love, madness and death, set against the jungle of Misiones and the cities of the River Plate. A young bride grows weaker for no apparent reason (The Feather Pillow); a man bitten by a snake tries to reach help by river (Adrift); four brothers with severe mental disability and their parents live through a domestic tragedy (The Decapitated Hen); two lumber-camp laborers return to Posadas after months of work in the forest (The Mensú). Other tales tell of courtships, breakups and obsessions, in a direct style without ornament."},
       porque: {"es": "Para quien quiere entrar en Quiroga y en el mejor cuento rioplatense: relatos cortos y tensos, que se leen cada uno en una sentada. Conviene leerlos de a uno, no de corrido, porque varios dejan a propósito un mal sabor. Ten en cuenta que hay muertes violentas, locura, escenas crudas y un cuento sobre la adicción a la cocaína.", "en": "For readers who want to start with Quiroga and the best of River Plate short fiction: short, tense stories, each read in one sitting. They are best read one at a time rather than straight through, because several leave a bad taste on purpose. Be aware that there are violent deaths, madness, raw scenes and one story about cocaine addiction."},
-      imagen: {"src": "img/portadas/quiroga-cuentos-de-amor-de-locura-y-de-muerte.jpg", "credito": {"es": "Henri Rousseau, «La encantadora de serpientes», 1907", "en": "Henri Rousseau, «The Snake Charmer», 1907"}, "url": "https://commons.wikimedia.org/wiki/File:Henri_Rousseau,_known_as_le_Douanier_-_The_Snake_Charmer_-_Google_Art_Project.jpg"},
+      imagen: {"src": "img/portadas/quiroga-cuentos-de-amor-de-locura-y-de-muerte.jpg", "credito": {"es": "Henri Rousseau, La encantadora de serpientes, 1907, óleo sobre lienzo, Museo d’Orsay, RF 1937 7.", "en": "Henri Rousseau, The Snake Charmer, 1907, oil on canvas, Musée d’Orsay, RF 1937 7."}, "url": "https://commons.wikimedia.org/wiki/File:Henri_Rousseau,_known_as_le_Douanier_-_The_Snake_Charmer_-_Google_Art_Project.jpg"},
       citas: [
         "Su luna de miel fué un largo escalofrío.",
         "El hombre pisó algo blanduzco, y en seguida sintió la mordedura en el pie.",
-        "Tengo en el Salto Oriental dos primos, hoy hombres ya, que a sus doce años, y en consecuencia de profundas lecturas de Julio Verne, dieron en la rica empresa de abandonar su casa para ir a vivir al monte.",
         "Kassim era un hombre enfermizo, joyero de profesión, bien que no tuviera tienda establecida."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/13507.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/13507"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 13507: edición de 1917 (el texto no declara ciudad ni editorial; dominio público)", "url": "https://www.gutenberg.org/ebooks/13507"},
+      archivos: {"epub": "libros/quiroga-cuentos-de-amor-de-locura-y-de-muerte.epub", "pdf": "libros/quiroga-cuentos-de-amor-de-locura-y-de-muerte.pdf"},
+      fuente: {"texto": "Horacio Quiroga, Cuentos de amor de locura y de muerte, Buenos Aires, Sociedad Cooperativa Editorial Limitada «Buenos Aires», 1918, pp. 5–238; índice impreso, p. 239. Primera publicación en 1917. Se contrastó la transcripción de Project Gutenberg con el impreso de 1918 y se restituyeron las variantes comprobadas.", "url": "https://es.wikisource.org/wiki/Archivo:Cuentos_de_amor_de_locura_y_de_muerte_(1918).pdf"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/cuentos-de-amor-de-locura-y-de-muerte"},
+      editorial: {"es": "Los dieciocho cuentos reunidos en el volumen de 1918, entre ellos tres que no figuran en varias ediciones posteriores: «Los ojos sombríos», «El infierno artificial» y «El perro rabioso».", "en": "All eighteen tales from the 1918 volume, including three omitted from several later editions: “Los ojos sombríos”, “El infierno artificial” and “El perro rabioso”."},
+      lecturaCompleta: true,
       parecidos: ["quiroga-cuentos-de-la-selva", "poe-el-gato-negro", "poe-el-barril-de-amontillado"]
     },
     {
@@ -5760,17 +5765,18 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Colección de cuadros de costumbres de Santander y de la Montaña cántabra, publicada por primera vez en 1864 y reunida aquí en el tomo V de las Obras completas de Pereda (Madrid, 1919). Reúne dieciocho piezas breves: el raquero que crece entre los barcos del Muelle de las Naos, la costurera, la noche de Navidad en una casa de labradores, la leva que arranca a los pescadores de sus hogares, los bailes del campo y los retratos de marineros. Pereda cuenta con humor y con cariño la vida de los aldeanos y los marinos, y la contrapone a la afectación de la ciudad. El habla de los personajes va escrita tal como suena en la Montaña.", "en": "A collection of sketches of everyday life in Santander and the mountains of Cantabria, first published in 1864 and gathered here in volume V of Pereda's Complete Works (Madrid, 1919). It brings together eighteen short pieces: the raquero who grows up among the ships of the Muelle de las Naos, the seamstress, Christmas Eve in a farming household, the levy that drags fishermen from their homes, village dances and portraits of sailors. Pereda describes the life of villagers and seamen with humour and affection, and sets it against the affectation of the city. The characters' speech is written as it sounds in the Montaña."},
       porque: {"es": "Para quien disfruta de las estampas de pueblo y del castellano de otro tiempo, con su humor y sus palabras de la tierra. No tiene una trama única: conviene leerlo de a un cuadro por vez, y el habla de los aldeanos, escrita como suena, pide un poco de paciencia al principio. Es una buena puerta de entrada a Pereda antes de sus novelas largas.", "en": "For readers who enjoy village sketches and the Spanish of another age, with its humour and local words. There is no single plot: it is best read one sketch at a time, and the villagers' speech, written as it sounds, asks for a little patience at first. It is a good way into Pereda before his long novels."},
-      imagen: {"src": "img/portadas/pereda-escenas-montanesas.jpg", "credito": {"es": "Darío de Regoyos, «El aguacero. Bahía de Santoña», h. 1880-1885", "en": "Darío de Regoyos, “The downpour. Santoña Bay”, c. 1880-1885"}, "url": "https://commons.wikimedia.org/wiki/File:(Barcelona)_Darío_de_Regoyos_-_The_downpour._Santoña_Bay_-_Museu_Nacional_d'Art_de_Catalunya.jpg"},
+      imagen: {"src": "img/portadas/pereda-escenas-montanesas.jpg", "credito": {"es": "Darío de Regoyos, «El chaparrón. Bahía de Santoña», 1900. Museu Nacional d’Art de Catalunya, inv. 065613-000.", "en": "Darío de Regoyos, “The Downpour. Santoña Bay”, 1900. Museu Nacional d’Art de Catalunya, inv. 065613-000."}, "url": "https://commons.wikimedia.org/wiki/File:Dar%C3%ADo_de_Regoyos_-_The_Downpour._Santo%C3%B1a_Bay_-_Google_Art_Project.jpg"},
       citas: [
         "Las plantas del Norte se marchitan con el sol de los trópicos.",
         "El sencillo aldeano de nuestros campos, tan risueño y expansivo entre los suyos, enmudece y se apena en medio del bullicio de la ciudad.",
-        "Á la desnuda campiña parece que se la ve tiritar de frío; las chimeneas de la barriada lanzan á borbotones el humo que se lleva rápido el helado norte, dejando en cambio algunos copos de nieve.",
+        "A la desnuda campiña parece que se la ve tiritar de frío; las chimeneas de la barriada lanzan a borbotones el humo que se lleva rápido el helado norte, dejando en cambio algunos copos de nieve.",
         "la casa de una persona acomodada de aldea es más espaciosa, y hasta más cómoda, que la mejor de la ciudad."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/12627.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/12627"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 12627: Obras completas de D. José M. de Pereda, tomo V, Madrid, 1919 (dominio público)", "url": "https://www.gutenberg.org/ebooks/12627"},
+      archivos: {"epub": "libros/pereda-escenas-montanesas.epub", "pdf": "libros/pereda-escenas-montanesas.pdf"},
+      fuente: {"texto": "José María de Pereda, Escenas montañesas, Obras completas, tomo V, 2.ª ed., Madrid, Imprenta y Fundición de Tello, 1891. Ejemplar de University of Toronto (Robarts Library).", "url": "https://commons.wikimedia.org/wiki/File:Escenas_monta%C3%B1esas_(IA_escenasmontaesas00pere).pdf"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/escenas-montanesas"},
+      editorial: {"es": "Edición íntegra de la versión revisada por Pereda, publicada por Tello en 1891: advertencia de 1885, 18 cuadros de costumbres, versos y 22 notas. Edición de Proyecto Fénix al cuidado de Tomás Alcalde.", "en": "Complete edition of Pereda’s revised version published by Tello in 1891: the 1885 prefatory note, 18 sketches, verse and 22 notes. Edited by Tomás Alcalde for Proyecto Fénix."},
+      lecturaCompleta: true,
       parecidos: ["pereda-pedro-sanchez", "fernan-caballero-la-gaviota", "galdos-marianela"]
     },
     {

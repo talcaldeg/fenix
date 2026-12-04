@@ -342,6 +342,16 @@
    "portada": "img/portadas/shakespeare-como-gusteis.jpg"
   },
   {
+   "id": "ruiz-de-alarcon-las-paredes-oyen",
+   "idioma": "es",
+   "titulo": "Las paredes oyen",
+   "autor": "Juan Ruiz de Alarcón",
+   "epub": "libros/ruiz-de-alarcon-las-paredes-oyen.epub",
+   "bytes": 488649,
+   "sha": "b2e2167bce43e7c135bd497d123fc31f4ce5f90e14d2a7adbd5e58873030b48e",
+   "portada": "img/portadas/ruiz-de-alarcon-las-paredes-oyen.jpg"
+  },
+  {
    "id": "shakespeare-macbeth",
    "idioma": "es",
    "titulo": "Macbeth",
@@ -822,6 +832,16 @@
    "portada": "img/portadas/poe-el-barril-de-amontillado.jpg"
   },
   {
+   "id": "fernan-caballero-la-gaviota",
+   "idioma": "es",
+   "titulo": "La gaviota",
+   "autor": "Fernán Caballero",
+   "epub": "libros/fernan-caballero-la-gaviota.epub",
+   "bytes": 686748,
+   "sha": "2bedb3d16759707b5868f8a12ff2742ad49d739d6ddd50e3bbdaf1be74dff3c1",
+   "portada": "img/portadas/fernan-caballero-la-gaviota.jpg"
+  },
+  {
    "id": "fernan-caballero-lagrimas",
    "idioma": "es",
    "titulo": "Lágrimas",
@@ -832,6 +852,16 @@
    "portada": "img/portadas/fernan-caballero-lagrimas.jpg"
   },
   {
+   "id": "george-eliot-silas-marner",
+   "idioma": "es",
+   "titulo": "Silas Marner",
+   "autor": "George Eliot",
+   "epub": "libros/george-eliot-silas-marner.epub",
+   "bytes": 735881,
+   "sha": "8b98dcdc88f68366152a9ac7ccfce74e09e845564f162d96e16ea51a29116c4b",
+   "portada": "img/portadas/george-eliot-silas-marner.jpg"
+  },
+  {
    "id": "fernan-caballero-el-alcazar-de-sevilla",
    "idioma": "es",
    "titulo": "El Alcázar de Sevilla",
@@ -840,6 +870,16 @@
    "bytes": 435577,
    "sha": "8fbb15437caaab232d726e57eff724b2cb2b557e3ce6a8f0cc9065c9a63b53b0",
    "portada": "img/portadas/fernan-caballero-el-alcazar-de-sevilla.jpg"
+  },
+  {
+   "id": "hernandez-martin-fierro",
+   "idioma": "es",
+   "titulo": "Martín Fierro",
+   "autor": "José Hernández",
+   "epub": "libros/hernandez-martin-fierro.epub",
+   "bytes": 3059318,
+   "sha": "5c69720d7dd2864eca63887733738c916b36dfdcc59418c9e23d9e8a3ffa70a4",
+   "portada": "img/portadas/hernandez-martin-fierro.jpg"
   },
   {
    "id": "perez-galdos-el-19-de-marzo-y-el-2-de-mayo",
@@ -962,6 +1002,16 @@
    "portada": "img/portadas/galdos-faccioso-mas-frailes-menos.jpg"
   },
   {
+   "id": "asensi-novelas-cortas",
+   "idioma": "es",
+   "titulo": "Novelas cortas",
+   "autor": "Julia de Asensi",
+   "epub": "libros/asensi-novelas-cortas.epub",
+   "bytes": 529873,
+   "sha": "f88cd5fa1c2e93b8d30942776370ee4d40849b098f5dd37188ce5d3805129f0f",
+   "portada": "img/portadas/asensi-novelas-cortas.jpg"
+  },
+  {
    "id": "galdos-de-onate-a-la-granja",
    "idioma": "es",
    "titulo": "De Oñate a La Granja",
@@ -1020,6 +1070,16 @@
    "bytes": 466882,
    "sha": "b97f363dc36097d6a1a5cd7b998f9aaf84247bd0b2f93c3dc4f846382c9d48e8",
    "portada": "img/portadas/pardo-bazan-la-sirena-negra.jpg"
+  },
+  {
+   "id": "conscience-la-nina-robada",
+   "idioma": "es",
+   "titulo": "La niña robada",
+   "autor": "Hendrik Conscience",
+   "epub": "libros/conscience-la-nina-robada.epub",
+   "bytes": 573685,
+   "sha": "32f086400975bca4dcacbe8ddfa40c36eafb9869c426a5d6578eb2117f6000ed",
+   "portada": "img/portadas/conscience-la-nina-robada.jpg"
   },
   {
    "id": "guiraldes-don-segundo-sombra",
@@ -1290,6 +1350,26 @@
    "bytes": 683628,
    "sha": "04ac17061196dc2960d2bbf36016872704eabb5aa86fa7b0f50a6d0a4d8020be",
    "portada": "img/portadas/valera-juanita-la-larga.jpg"
+  },
+  {
+   "id": "quiroga-cuentos-de-amor-de-locura-y-de-muerte",
+   "idioma": "es",
+   "titulo": "Cuentos de amor de locura y de muerte",
+   "autor": "Horacio Quiroga",
+   "epub": "libros/quiroga-cuentos-de-amor-de-locura-y-de-muerte.epub",
+   "bytes": 548027,
+   "sha": "2945f7cd72b0bedd87c87b2491528c33d6aecf041c2f19bd6c02108e02db0eba",
+   "portada": "img/portadas/quiroga-cuentos-de-amor-de-locura-y-de-muerte.jpg"
+  },
+  {
+   "id": "pereda-escenas-montanesas",
+   "idioma": "es",
+   "titulo": "Escenas montañesas",
+   "autor": "José María de Pereda",
+   "epub": "libros/pereda-escenas-montanesas.epub",
+   "bytes": 686489,
+   "sha": "0dfed75e5251822008c5aec4dc89a75d502205e9d012c931d4e35c91f6b2c5f4",
+   "portada": "img/portadas/pereda-escenas-montanesas.jpg"
   },
   {
    "id": "doyle-las-aventuras-de-sherlock-holmes",
