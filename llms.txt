@@ -253,6 +253,8 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [El escarabajo de oro y otros cuentos - Edgar Allan Poe (Siglo XIX)](https://talcaldeg.github.io/fenix/libro/poe-el-escarabajo-de-oro-y-otros-cuentos/) - Ocho cuentos de Poe, desde el enigma del escarabajo de oro hasta las historias de misterio de Valdemar, el retrato oval, Eleonora y otras cuatro narraciones. Descarga gratuita en EPUB y PDF.
 - [Cuento de Navidad - Lucie Delarue-Mardrus (1920–1929)](https://talcaldeg.github.io/fenix/libro/delarue-mardrus-cuento-de-navidad/) - En Nochebuena, Isabelle intenta regalarle a su hijo Edmond un rato de alegría pese a la pobreza y al miedo que han quedado en casa. Descarga gratuita en EPUB y PDF.
 - [Una virgen - Francis Jammes (1919)](https://talcaldeg.github.io/fenix/libro/jammes-una-virgen/) - Tras la muerte de su abuela, Madeleine se queda a vivir con su madre viuda. Descarga gratuita en EPUB y PDF.
+- [El terror de 1824 - Benito Pérez Galdós (1877)](https://talcaldeg.github.io/fenix/libro/perez-galdos-el-terror-de-1824/) - Tras la caída del Trienio Liberal, Galdós retrata los primeros meses de la restauración absolutista de Fernando VII. Descarga gratuita en EPUB y PDF.
+- [La segunda casaca - Benito Pérez Galdós (1876)](https://talcaldeg.github.io/fenix/libro/perez-galdos-la-segunda-casaca/) - En este episodio de la segunda serie, la España de Fernando VII se ve desde dentro de los círculos cortesanos. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 

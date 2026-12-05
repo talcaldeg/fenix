@@ -8603,6 +8603,50 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Traducción en verso libre preparada para Proyecto Fénix. Conserva el orden, los cortes de versos y estrofas, la dedicatoria, la nota de autora y el colofón de la edición de Westminster.", "en": "A free-verse Spanish translation prepared for Proyecto Fénix. It preserves the sequence, line and stanza breaks, dedication, author’s note, and colophon of the Westminster edition."},
       parecidos: ["thompson-canciones-de-hermanas", "newman-the-dream-of-gerontius", "unamuno-el-cristo-de-velazquez"]
+    },
+    {
+      id: "perez-galdos-el-terror-de-1824",
+      titulo: "El terror de 1824",
+      autor: "Benito Pérez Galdós",
+      anio: "1877",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Tras la caída del Trienio Liberal, Galdós retrata los primeros meses de la restauración absolutista de Fernando VII. La persecución política y el proceso de Rafael del Riego trastornan la vida de los personajes. Los acontecimientos públicos se entrelazan con escenas de miedo, sospecha y auxilio cotidiano.", "en": "After the collapse of the Liberal Triennium, Galdós depicts the early months of Ferdinand VII’s absolutist restoration. Political persecution and the trial of Rafael del Riego disrupt his characters’ lives. Public events are interwoven with private scenes of fear, suspicion and ordinary acts of help."},
+      porque: {"es": "Conviene a quienes quieren seguir la segunda serie de los Episodios nacionales más allá de la guerra de Independencia. Sus escenas domésticas muestran el costo humano de una restauración política mejor que una cronología de decretos.", "en": "This is for readers looking to follow the National Episodes beyond the Peninsular War. Its domestic scenes show the human cost of a political restoration more vividly than a chronology of decrees."},
+      imagen: {"src": "img/portadas/perez-galdos-el-terror-de-1824.jpg", "credito": {"es": "Antonio Gisbert, «Fusilamiento de Torrijos y sus compañeros en las playas de Málaga», 1888 (Museo del Prado). Representa un episodio posterior del reinado.", "en": "Antonio Gisbert, “The Execution of Torrijos and His Companions on the Beach at Málaga,” 1888 (Museo del Prado). The painting depicts a later event in the same reign."}, "url": "https://commons.wikimedia.org/wiki/File:Fusilamiento_de_Torrijos_%28Gisbert%29.jpg"},
+      citas: [
+        "La tropa formó al punto, y una nueva aclamación al rey neto alborotó los caseríos.",
+        "Ahora cene usted, que Dios manda a los desgraciados no abandonarse al dolor y dar al cuerpo todo lo que el cuerpo necesita.",
+        "Pertenezco a mi patria, y a una idea, ¿me entiende usted?"
+      ],
+      archivos: {"epub": "libros/perez-galdos-el-terror-de-1824.epub", "pdf": "libros/perez-galdos-el-terror-de-1824.pdf"},
+      fuente: {"texto": "Primera publicación: 1877. Texto de la edición de Obras de Pérez Galdós, Madrid, 1904 (32.000), en la transcripción de Ramón Pajares Box para Project Gutenberg n.º 71861, con ortografía modernizada.", "url": "https://www.gutenberg.org/ebooks/71861"},
+      delibris: null,
+      editorial: {"es": "Se ofrece íntegra la novela en español: 29 capítulos, según la edición indicada en la fuente. La ortografía sigue la modernización de esa transcripción.", "en": "The full Spanish novel in 29 chapters, following the edition identified in the source. Spelling follows the modernized transcription."},
+      parecidos: ["galdos-equipaje-rey-jose", "galdos-memorias-cortesano-1815", "galdos-faccioso-mas-frailes-menos"]
+    },
+    {
+      id: "perez-galdos-la-segunda-casaca",
+      titulo: "La segunda casaca",
+      autor: "Benito Pérez Galdós",
+      anio: "1876",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "En este episodio de la segunda serie, la España de Fernando VII se ve desde dentro de los círculos cortesanos. El narrador recrea los cambios de lealtad y el oportunismo que acompañan a la pugna entre absolutistas y liberales. La intriga política avanza al ritmo de los temores y aspiraciones de quienes necesitan conservar su posición.", "en": "This episode in the second series looks at Ferdinand VII’s Spain from within court circles. Its narrative follows shifting loyalties and the opportunism that accompanies the struggle between absolutists and liberals. Political intrigue moves alongside the fears and ambitions of people intent on keeping their place."},
+      porque: {"es": "Sirve para continuar la segunda serie de los Episodios nacionales. La voz irónica de Galdós muestra cómo una convicción puede convertirse en una conveniencia cuando cambiar de bando ofrece una ventaja.", "en": "It continues the second series of the National Episodes. Galdós’s ironic narrative shows how easily proclaimed convictions can become a matter of convenience when changing sides offers an advantage."},
+      imagen: {"src": "img/portadas/perez-galdos-la-segunda-casaca.jpg", "credito": {"es": "Francisco de Goya, «Retrato de Fernando VII con manto real», 1815 (Museo del Prado).", "en": "Francisco de Goya, “Portrait of Ferdinand VII of Spain in His Robes of State,” 1815 (Museo del Prado)."}, "url": "https://commons.wikimedia.org/wiki/File:Francisco_Goya_-_Portrait_of_Ferdinand_VII_of_Spain_in_his_robes_of_state_%281815%29_-_Prado.jpg"},
+      citas: [
+        "Persiguen a los mentecatos inofensivos, y dejan en libertad a los perversos.",
+        "La justicia sin aplicación no es ni será más que una palabra inútil.",
+        "Yo creí que el pueblo elegido llegaría a la tierra de Canaán; pero no, ya veo que se quedará en mitad del camino."
+      ],
+      archivos: {"epub": "libros/perez-galdos-la-segunda-casaca.epub", "pdf": "libros/perez-galdos-la-segunda-casaca.pdf"},
+      fuente: {"texto": "Primera publicación: 1876. Texto de la edición de Librería de los Sucesores de Hernando, Madrid, 1909 (38.000), en la transcripción de Ramón Pajares Box para Project Gutenberg n.º 71055, con ortografía modernizada.", "url": "https://www.gutenberg.org/ebooks/71055"},
+      delibris: null,
+      editorial: {"es": "Se ofrece íntegra la novela en español: 29 capítulos, según la edición indicada en la fuente. La ortografía sigue la modernización de esa transcripción.", "en": "The full Spanish novel in 29 chapters, following the edition identified in the source. Spelling follows the modernized transcription."},
+      parecidos: ["galdos-equipaje-rey-jose", "galdos-memorias-cortesano-1815", "galdos-faccioso-mas-frailes-menos"]
     }
   ],
 

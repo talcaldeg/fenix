@@ -2582,6 +2582,26 @@
    "portada": "img/portadas/meynell-diez-poemas-1913-1915.jpg"
   },
   {
+   "id": "perez-galdos-el-terror-de-1824",
+   "idioma": "es",
+   "titulo": "El terror de 1824",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/perez-galdos-el-terror-de-1824.epub",
+   "bytes": 721874,
+   "sha": "b4c48a45dd0442fc3d37cfb9ba241f0b9ad0c4b18c1c6b093f5fae96e4254280",
+   "portada": "img/portadas/perez-galdos-el-terror-de-1824.jpg"
+  },
+  {
+   "id": "perez-galdos-la-segunda-casaca",
+   "idioma": "es",
+   "titulo": "La segunda casaca",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/perez-galdos-la-segunda-casaca.epub",
+   "bytes": 690652,
+   "sha": "cd93657c214a50fa7ee7b884c040fea2f228e69d53f5dc55356b315d44d17213",
+   "portada": "img/portadas/perez-galdos-la-segunda-casaca.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
