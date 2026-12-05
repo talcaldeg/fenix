@@ -36,6 +36,10 @@ RESTO = re.compile(r"Project Gutenberg(?:™|-tm)? (?:e-?Book|E-?text|License|Li
                    r"|<(?:header|footer)\b[^>]*id=\"pg-(?:header|footer)\"|by Project Gutenberg|www\.gutenberg\.org/\d|gutenberg\.org/ebooks", re.I)
 CABEZA = re.compile(r'<header\b[^>]*id="pg-header".*?</header>', re.S)
 PIE = re.compile(r'<footer\b[^>]*id="pg-footer".*?</footer>', re.S)
+# Avisos sueltos en el texto (5-dic-2026): el cuadro «improved edition... ebook #N» (Lorna Doone)
+# y la línea «The Project Gutenberg eBook of X, by Y» en un div o p (Chesterton).
+AVISO = re.compile(r'<table\b(?:(?!</table>).)*?gutenberg\.org/ebooks(?:(?!</table>).)*?</table>'
+                   r'|<(div|p)\b[^>]*>\s*The Project Gutenberg eBook of(?:(?!</\1>).)*?</\1>', re.S | re.I)
 TEXTO = {"es": ("Colofón", "Transcripción digital hecha por voluntarios: {}.", "Texto de dominio público."),
          "en": ("Colophon", "Digital transcription by volunteers: {}.", "Public domain text.")}
 ANONIMOS = {"es": "voluntarios anónimos", "en": "anonymous volunteers"}
@@ -105,7 +109,7 @@ def limpiar(epub: Path) -> list:
         m = CABEZA.search(t)
         if m:
             cabeza = m.group(0)
-        t = PIE.sub("", CABEZA.sub("", t))
+        t = AVISO.sub("", PIE.sub("", CABEZA.sub("", t)))
         t = re.sub(r'\s*<meta name="generator"[^>]*/>', "", t)
         t = re.sub(r'\s*<link [^>]*type="image/x-cover"[^>]*/>', "", t)
         # Ebookmaker titula cada archivo «The Project Gutenberg eBook of...» o con la licencia.
