@@ -441,8 +441,38 @@ def maquetar(epub: Path, hoja: tuple):
     return doc
 
 
+IMG_PX = re.compile(r'(<img\b[^>]*?\bstyle=")width:\s*(\d+)px;\s*height:\s*\d+px(")')
+
+
+def imagenes_fluidas(epub: Path) -> int:
+    """Los EPUB de Gutenberg (ebookmaker) fijan cada dibujo en píxeles: `style="width: 600px; height:
+    593px"`. En una hoja A5 (419 pt) el dibujo se sale por la derecha, y si la altura declarada no es
+    la del archivo (600 x 629) sale además deformado (El mago de Oz, 5-dic-2026: 6 páginas cortadas).
+    Pasa a un ancho en % de la caja (600 px = 100 %) y altura automática, que respeta la proporción.
+    Idempotente; no toca un EPUB sin dibujos así."""
+    with zipfile.ZipFile(epub) as z:
+        archivos = {i.filename: (i, z.read(i.filename)) for i in z.infolist()}
+    cambios = 0
+    for n, (it, d) in list(archivos.items()):
+        if n.endswith((".xhtml", ".html", ".htm")):
+            t = d.decode("utf-8")
+            nuevo, k = IMG_PX.subn(lambda m: f"{m.group(1)}width: {min(100, round(int(m.group(2)) / 6))}%; height: auto{m.group(3)}", t)
+            if k:
+                archivos[n] = (it, nuevo.encode("utf-8"))
+                cambios += k
+    if cambios:
+        tmp = epub.with_suffix(".tmp")
+        with zipfile.ZipFile(tmp, "w") as zo:
+            for n, (it, d) in archivos.items():
+                zo.writestr(zipfile.ZipInfo(n, it.date_time), d,
+                            compress_type=zipfile.ZIP_STORED if n == "mimetype" else zipfile.ZIP_DEFLATED)
+        tmp.replace(epub)
+    return cambios
+
+
 def convertir(epub: Path, hoja: tuple | None = None) -> Path:
     arreglar(epub)
+    imagenes_fluidas(epub)
     doc = maquetar(epub, hoja or HOJAS.get(epub.stem, A5))
     pdf = fitz.open("pdf", doc.convert_to_pdf())
     paginas_de_imagen(zipfile.ZipFile(epub), doc, pdf)

@@ -1,0 +1,3 @@
+This edition presents Mark Twain’s complete historical novel in the original English, following both Project Gutenberg volumes (eBooks 2874 and 2875). It retains all seventy-three chapters, the original fictitious editorial frame and the conclusion. Louis de Conte and Jean François Alden are part of Twain’s frame, not the actual author and translator. The historical illustrations and the duplicate title and contents of volume two are not reproduced. The original text is in the public domain. Extraction and formatting were prepared with the assistance of artificial intelligence.
+
+This digital edition of Proyecto Fénix may be freely copied and shared.

@@ -1,0 +1,3 @@
+Esta edición reproduce íntegra la traducción de Cecilio Navarro, publicada en *Dramas de Víctor Hugo* (Barcelona, Daniel Cortezo y C.ª, 1884). Conserva el prólogo de Hugo, el elenco, las acotaciones, los diálogos y la nota del autor. No se incluyen los grabados ni el resto de las obras del volumen. Se modernizaron tildes y se separó el nombre de cada personaje de su parlamento sin cambiar sus palabras.
+
+El texto de Víctor Hugo y su traducción son de dominio público. Esta edición digital de Proyecto Fénix, 2026, se puede copiar y difundir libremente. Se preparó con ayuda de inteligencia artificial y se cotejó con la edición de referencia.

@@ -1,0 +1,3 @@
+This edition reproduces the fourteen books of William Wordsworth’s The Prelude, or Growth of a Poet’s Mind, as first published by Edward Moxon in London in 1850. It follows the transcribed copy of that edition linked in the catalogue record, not one of the earlier manuscript versions. The original publisher’s advertisement and the fourteen historical endnotes are included. Square-bracket numbers in the verse refer to those notes. Historical spellings and verse lineation are kept.
+
+The text was converted to Markdown with the help of artificial intelligence. The historical English text is in the public domain. Proyecto Fénix, 2026.

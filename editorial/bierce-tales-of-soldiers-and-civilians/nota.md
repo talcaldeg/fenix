@@ -1,0 +1,3 @@
+This volume presents the full 1909 author-supervised version of In the Midst of Life: Tales of Soldiers and Civilians, including all twenty-six stories in their original Soldiers and Civilians groups, and Bierce’s 1891 preface. It follows the Project Gutenberg transcription, eBook 13334, of Ambrose Bierce’s Collected Works, volume II. The 1966 facsimile’s title-page artwork and later imprint are not reproduced. The wording of the stories is unchanged; quotation marks are typographic.
+
+The original text is in the public domain. Extraction and formatting were prepared with the assistance of artificial intelligence. This digital edition of Proyecto Fénix may be freely copied and shared.

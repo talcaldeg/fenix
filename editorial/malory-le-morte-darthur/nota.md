@@ -1,0 +1,3 @@
+This edition presents all twenty-one books of Thomas Malory’s English Arthurian romance, including Caxton’s preface and colophon. It follows Alfred W. Pollard’s spelling-modernised, unexpurgated edition of the Caxton text, transcribed in two volumes by Project Gutenberg (eBooks 1251 and 1252). The edition’s duplicate glossary and modern editorial preliminaries have not been included. The obvious VIlI misprint in the chapter number of XII.8 was corrected to VIII. Spelling and wording remain unchanged. Extraction and formatting were prepared with the assistance of artificial intelligence.
+
+The original and Pollard’s edition are in the public domain. This digital edition of Proyecto Fénix may be freely copied and shared.

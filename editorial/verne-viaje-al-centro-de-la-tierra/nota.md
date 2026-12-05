@@ -1,0 +1,3 @@
+Se reproduce la traducción española publicada por la Imprenta de la Biblioteca Universal Económica (Madrid, 1868), firmada «F. N.». La investigadora María Pilar Tresaco identifica estas iniciales como las del traductor Francisco Nacente y Soler (1841–1894). Esta versión, de cuarenta y cinco capítulos, corresponde al texto ampliado de la novela. El texto se tomó de la transcripción de la Biblioteca Virtual Miguel de Cervantes.
+
+Se pasó a Markdown con ayuda de inteligencia artificial. Se normalizó la tipografía de los diálogos. Se conservaron las tablas de cifras y letras como filas de texto, así como las notas y el vocabulario histórico que figuran en el testigo. Texto original y traducción histórica en dominio público.

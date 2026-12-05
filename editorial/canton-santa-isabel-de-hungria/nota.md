@@ -1,0 +1,5 @@
+Esta edición traduce *The Story of Saint Elizabeth of Hungary*, de William Canton, a partir del ejemplar de la New York Public Library con los sellos de Herbert and Daniel (Londres) y Dana Estes and Company (Boston). Ese ejemplar no consigna el año de impresión. Guy D. Canton, hijo del autor, sitúa la aparición de la obra en 1912.
+
+Se conservan el epígrafe, la dedicatoria, los capítulos, la posdata y el índice alfabético del impreso. Las referencias numéricas del índice remiten a las páginas de la edición original. Se reproducen las ocho ilustraciones de Eleanor Fortescue-Brickdale con los pies en castellano, situadas junto al pasaje correspondiente sin dividir los párrafos. La narración distingue en sus propios términos entre crónica, tradición e imaginación del autor.
+
+Traducción preparada con ayuda de inteligencia artificial y cotejada con el texto del ejemplar indicado. El original inglés y sus ilustraciones son de dominio público. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

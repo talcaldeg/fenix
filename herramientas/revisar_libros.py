@@ -43,6 +43,7 @@ import fitz  # PyMuPDF
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import credito_portada  # noqa: E402
 import indice  # noqa: E402
+import marco  # noqa: E402
 import pdfs  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -57,10 +58,14 @@ CURSIVA = re.compile(r"<(?:em|i|cite)\b|font-style:\s*italic")
 from sin_gutenberg import RESTO as MARCA_PG  # noqa: E402  (lo que deja Gutenberg; citarlo como fuente no cae)
 # posesivos y átonos con mayúscula tras minúscula o coma. No cuentan tras dos puntos (saludo de
 # carta), ante otra mayúscula («Su Majestad», «Le Petit Prince»), en «Tu es Petrus» ni en el «Suyo» que firma una carta.
+# Tampoco tras una acotación teatral cerrada con punto («...de los demás.) Vuestra hija»: Benavente, 5-dic-2026).
+# Tampoco tras «, (un diálogo cuya raya el paquete convirtió en «, y donde «Le ruega...» abre la frase: Blest Gana),
+# ni en un apellido con guion («método Le-Roy»: Pereda). La revisión corre solo en libros en español
+# (en inglés, «Lo, how» y «Le-Tchen» no son pronombres; Malory y Verne, 5-dic-2026).
 MAYUSCULA_VIEJA = re.compile(
-    r"(?<=[a-záéíóúüñ,;)] )(?!Tu es Petrus\b)(?:Su|Sus|Suyo|Suya|Suyos|Suyas|Tu|Tus|Tuyo|Tuya|Tuyos|Tuyas|Le|Lo|Te|Os|"
-    r"Contigo|Vuestro|Vuestra|Vuestros|Vuestras)\b(?!\s+(?:[A-ZÁÉÍÓÚÑ]|respetuo|afectísim|atent|bagatele|retour))"
-    r"|(?<=[a-záéíóúñ])(?:Le|Lo|Te|Os)\b")
+    r"(?<=[a-záéíóúüñ,;)] )(?<!\.\) )(?<!«, )(?!Tu es Petrus\b)(?:Su|Sus|Suyo|Suya|Suyos|Suyas|Tu|Tus|Tuyo|Tuya|Tuyos|Tuyas|Le|Lo|Te|Os|"
+    r"Contigo|Vuestro|Vuestra|Vuestros|Vuestras)\b(?!-)(?!\s+(?:[A-ZÁÉÍÓÚÑ]|respetuo|afectísim|atent|bagatele|retour))"
+    r"|(?<=[a-záéíóúñ])(?:Le|Lo|Te|Os)\b(?!-)")
 
 
 def elemento(t: str, m) -> str:
@@ -236,6 +241,7 @@ def revisar_epub(ruta: Path, creditos: dict) -> list:
                   if re.search(r"footnote|\.notas\b", s) and re.search(r"font-style:\s*italic", cuerpo)]
         E += revisar_nav(z, opf_ruta, opf, hrefs, spine)
         pg = [x.rpartition("/")[2] for x in nombres if x.endswith((".xhtml", ".html", ".htm", ".opf", ".ncx"))
+              and x.rpartition("/")[2] != "nota.xhtml"  # la nota de Fénix cita la fuente (sin_gutenberg.es_nota)
               and MARCA_PG.search(z.read(x).decode("utf-8", "replace"))]
         # Edición de Fénix (md_a_epub pone su nota): mayúsculas de Dios según opusdei.org, solo
         # Él, Tú, Ti con mayúscula. Confesiones, Historia de un alma y Preparación seguían con
@@ -244,7 +250,8 @@ def revisar_epub(ruta: Path, creditos: dict) -> list:
         # menos») y con un ejemplo por vuelta costó tres rearmados (4-dic-2026).
         divinas, ej_d = 0, []
         nota = next((x for x in nombres if x.endswith("/nota.xhtml")), None)
-        if nota and "Proyecto Fénix" in z.read(nota).decode("utf-8", "replace"):
+        if (nota and "Proyecto Fénix" in z.read(nota).decode("utf-8", "replace")
+                and not re.search(r"<dc:language[^>]*>\s*en\b", opf)):
             for nombre in nombres:
                 if nombre.endswith((".xhtml", ".html", ".htm")):
                     marcado = z.read(nombre).decode("utf-8", "replace")
@@ -340,7 +347,9 @@ def revisar_pdf(ruta: Path, creditos: dict) -> list:
         return [f"solo {d.page_count} páginas"]
     if (c := falta_credito(ruta, " ".join(d[i].get_text() for i in range(min(6, d.page_count))), creditos)):
         E.append(f"sin el crédito de la portada «{c}» en las primeras páginas (rehacer con epub_a_pdf.py)")
-    paginas = [i + 1 for i in range(d.page_count) if MARCA_PG.search(d[i].get_text())]
+    # La página de la nota de la edición cita la fuente y no cuenta (igual que nota.xhtml en el EPUB).
+    paginas = [i + 1 for i in range(d.page_count) if MARCA_PG.search(d[i].get_text())
+               and not re.match(r"\s*(?:Nota de esta edición|Note on this edition)", d[i].get_text())]
     if paginas:
         E.append(f"encabezado o licencia de Gutenberg en las páginas {paginas[:5]} (rehacer con epub_a_pdf.py)")
     sueltas = [(i + 1, re.sub(r"\s+", " ", p.get_text()[max(0, k - 20):k + 40]))
@@ -413,6 +422,14 @@ def cambiados(desde: str) -> list:
             if p.exists() or p.suffix == ".pdf"]
 
 
+def titulos_portada() -> dict:
+    """{nombre del EPUB: (título, autor, categoría)} de datos.js: con eso se mide el título de la tapa
+    (línea que termina en «of»/«de», o que se sale del marco; 5-dic-2026)."""
+    import portadas
+    return {Path(v["epub"]).stem: (v["titulo"], v["autor"], v["categoria"])
+            for v in portadas.catalogo().values() if v["epub"]}
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("archivos", nargs="*", type=Path)
@@ -441,6 +458,7 @@ def main():
                 print(f"--arreglar {ruta.name}: {n} notas sin cursiva; rehacer su PDF con epub_a_pdf.py")
     errores = 0
     creditos = credito_portada.creditos()
+    titulos = titulos_portada() if any(r.suffix == ".epub" for r in archivos) else {}
     for ruta in sorted(archivos):
         if not ruta.exists() and ruta.suffix == ".pdf" and a.todos is False and not a.archivos:
             E = ["cambió el EPUB y falta su PDF en libros/ de la copia (rehacerlo con epub_a_pdf.py)"]
@@ -448,6 +466,9 @@ def main():
             E = ["no existe"]
         else:
             E = revisar_pdf(ruta, creditos) if ruta.suffix == ".pdf" else revisar_epub(ruta, creditos)
+            if ruta.stem in titulos and ruta.suffix == ".epub":
+                E += [f"portada: {p} (marco.py y rehacer con portadas.py --epub)"
+                      for p in marco.problemas_titulo(*titulos[ruta.stem])]
         for e in E:
             print(f"ERROR {ruta.name}: {e}")
         errores += len(E)

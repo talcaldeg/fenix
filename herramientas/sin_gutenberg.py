@@ -160,9 +160,15 @@ def limpiar(epub: Path) -> list:
     return menciones(epub)
 
 
+def es_nota(n: str) -> bool:
+    """La nota de la edición (nota.xhtml) es de Fénix y cita la fuente («Project Gutenberg eBook 9845»,
+    «transcribed by Project Gutenberg»): citarla como fuente no es un resto (5-dic-2026, 10 libros)."""
+    return n.rsplit("/", 1)[-1] == "nota.xhtml"
+
+
 def tiene_restos(archivos: dict) -> bool:
-    return any(n.endswith((".xhtml", ".html", ".htm", ".opf", ".ncx")) and RESTO.search(d.decode("utf-8", "ignore"))
-               for n, d in archivos.items())
+    return any(n.endswith((".xhtml", ".html", ".htm", ".opf", ".ncx")) and not es_nota(n)
+               and RESTO.search(d.decode("utf-8", "ignore")) for n, d in archivos.items())
 
 
 def menciones(epub: Path) -> list:
@@ -170,7 +176,7 @@ def menciones(epub: Path) -> list:
     out = []
     with zipfile.ZipFile(epub) as z:
         for n in z.namelist():
-            if n.endswith((".xhtml", ".html", ".htm", ".opf", ".ncx")):
+            if n.endswith((".xhtml", ".html", ".htm", ".opf", ".ncx")) and not es_nota(n):
                 t = z.read(n).decode("utf-8", "ignore")
                 for m in RESTO.finditer(t):
                     out.append((n, re.sub(r"\s+", " ", t[max(0, m.start() - 60):m.end() + 40])))

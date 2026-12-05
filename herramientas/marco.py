@@ -15,9 +15,11 @@ saca de ahí la imagen del sitio y la del EPUB.
 import base64
 import html
 import math
+import re
 import subprocess
 import tempfile
 from concurrent.futures import ThreadPoolExecutor
+from functools import lru_cache
 from itertools import combinations
 from pathlib import Path
 
@@ -38,9 +40,13 @@ CODICE = {"lectura", "oracion"}
 _FUENTE = {"bd": "GARABD.TTF", "it": "GARAIT.TTF", "rg": "GARA.TTF"}
 
 
+@lru_cache(maxsize=None)
+def _fuente(estilo, tam):
+    return ImageFont.truetype(str(FUENTES / _FUENTE[estilo]), tam)
+
+
 def _ancho(texto, tam, estilo="bd", espaciado=0.0):
-    f = ImageFont.truetype(str(FUENTES / _FUENTE[estilo]), max(1, round(tam)))
-    return f.getlength(texto) + espaciado * len(texto)
+    return _fuente(estilo, max(1, round(tam))).getlength(texto) + espaciado * len(texto)
 
 
 def _x(t):
@@ -53,6 +59,10 @@ def partir_texto(titulo, autor):
     sub = ""
     if ": " in titulo:
         titulo, sub = titulo.split(": ", 1)
+    elif (o := re.search(r";\s+([Oo]r,\s.*)$", titulo)):
+        # «The Chaplet of Pearls; or, the White and Black Ribaumont»: el título alternativo es subtítulo
+        # (si no, un título de 80 caracteres desbordaba el marco: Healy, 5-dic-2026).
+        titulo, sub = titulo[:o.start()], o.group(1)[0].upper() + o.group(1)[1:]
     elif titulo.endswith(")") and " (" in titulo:
         titulo, sub = titulo[:-1].split(" (", 1)
     partes = []
@@ -70,7 +80,9 @@ def partir_texto(titulo, autor):
 
 # Una línea no termina en estas palabras (queda colgando «DE», «EL», «OF»...).
 FUNCIONALES = {"A", "AL", "CON", "DE", "DEL", "EL", "EN", "LA", "LAS", "LOS", "O", "Y", "UN", "UNA", "POR", "SIN",
-               "SU", "QUE", "THE", "OF", "AND", "IN", "TO", "AN"}
+               "SU", "QUE", "THE", "OF", "AND", "IN", "TO", "AN",
+               "SUS", "MI", "TU", "PARA", "SOBRE", "ENTRE", "LO", "SE", "NI", "ET",
+               "OR", "FOR", "AT", "FROM", "WITH", "ON", "BY", "AS", "IS", "ITS", "HIS", "HER", "THEIR", "OUR", "MY"}
 
 
 def _fea(ls):
@@ -111,14 +123,49 @@ def bloque(texto, tam, ancho, max_lineas, alto_max, estilo="bd", espaciado=0.0, 
     """Achica la letra hasta que el texto quepa en ancho, líneas y alto. Devuelve (lineas, tam).
     Primero busca, achicando hasta un 70 %, un corte sin palabras colgando; si no hay, acepta el feo
     (con 75 % «Visitas al Santísimo Sacramento y a María Santísima» quedaba con «Y A» colgando)."""
-    for aceptar_feo, piso in ((False, 0.70), (True, minimo)):
+    # Una línea que termina en «OF», «THE», «DE» nunca se acepta mientras haya otra salida: antes se
+    # usan más líneas (hasta +2) y se achica la letra hasta la mitad; solo al final se acepta el feo.
+    # Con 70 % y tres líneas, «The Eve of the Reformation» salía con «OF THE» colgando y
+    # «History of the Catholic Church from the Renaissance to the French Revolution» se salía del marco
+    # (5-dic-2026).
+    for aceptar_feo, extra, piso in ((False, 0, 0.70), (False, 1, 0.70), (False, 2, 0.70),
+                                     (False, 0, 0.50), (False, 1, 0.50), (False, 2, 0.50),
+                                     (True, 0, minimo), (True, 2, minimo)):
         t = tam
         while t >= tam * piso:
-            ls = lineas_equilibradas(texto, t, ancho, max_lineas, estilo, espaciado, aceptar_feo)
+            ls = lineas_equilibradas(texto, t, ancho, max_lineas + extra, estilo, espaciado, aceptar_feo)
             if ls and len(ls) * t * interlinea <= alto_max:
                 return ls, t
             t *= 0.95
     return [texto], t
+
+
+def _diseno_titulo(titulo, sub, cod):
+    """Título (y subtítulo) de la tapa: (lineas_titulo, tam, lineas_sub, tam_sub, ancho). Una sola
+    fuente para enredadera, códice y la revisión `problemas_titulo`."""
+    if cod:
+        ls_s, ts = (bloque(sub, 34, 535, 2, 80, "it") if sub else ([], 0))
+        alto_sub = len(ls_s) * ts * 1.15 + (10 if sub else 0)
+        lt, tt = bloque(titulo.upper(), 64, 535, 4, 245 - alto_sub, "bd", 1, 1.12)
+        return lt, tt, ls_s, ts, 535
+    ls_s, ts = (bloque(sub, 38, 700, 2, 90, "it") if sub else ([], 0))
+    alto_sub = len(ls_s) * ts * 1.15 + (14 if sub else 0)
+    lt, tt = bloque(titulo.upper(), 84, 700, 3, 525 - 262 - alto_sub, "bd", 1, 1.08)
+    return lt, tt, ls_s, ts, 700
+
+
+def problemas_titulo(titulo, autor, categoria):
+    """Lo medible de la tapa: líneas del título que terminan en palabra funcional o que se salen del
+    marco. [] si está limpia. Lo usa revisar_libros.py."""
+    t, sub, _ = partir_texto(titulo, autor)
+    lt, tt, ls_s, ts, ancho = _diseno_titulo(t, sub, categoria in CODICE)
+    P = []
+    colgando = [l for l in lt[:-1] if l.split()[-1].strip(",;:").upper() in FUNCIONALES]
+    if colgando:
+        P.append("línea del título que termina en palabra funcional: " + "; ".join(f"«{l}»" for l in colgando))
+    if any(_ancho(l, tt, "bd", 1) > ancho for l in lt) or any(_ancho(l, ts, "it") > ancho for l in ls_s):
+        P.append("el título se sale del marco")
+    return P
 
 
 def _texto(ls, x, y_centro, tam, color, anchor="middle", estilo="bd", espaciado=0.0, interlinea=1.1, alto_ref=None):
@@ -212,9 +259,8 @@ def enredadera(cuadro: Path, titulo, autor, categoria):
     la, ta = bloque(autor.upper(), 32, 720, 1, 40, "rg", 5)
     svg_aut = _texto(la, 500, 225, ta, col, "middle", "rg", 5)
     zona_top, zona_bot = 262, 525
-    ls_s, ts = (bloque(sub, 38, 700, 2, 90, "it") if sub else ([], 0))
+    lt, tt, ls_s, ts, _ = _diseno_titulo(titulo, sub, False)
     alto_sub = len(ls_s) * ts * 1.15 + (14 if sub else 0)
-    lt, tt = bloque(titulo.upper(), 84, 700, 3, zona_bot - zona_top - alto_sub, "bd", 1, 1.08)
     alto_tit = len(lt) * tt * 1.08
     y = (zona_top + zona_bot) / 2 - (alto_tit + alto_sub) / 2
     svg_tit = _texto(lt, 500, y + alto_tit / 2, tt, col, "middle", "bd", 1, 1.08)
@@ -239,9 +285,8 @@ def codice(cuadro: Path, titulo, autor, categoria):
     ventana = f"M140,1380 L140,{y_img+120} Q140,{y_img} 500,{y_img} Q860,{y_img} 860,{y_img+120} L860,1380 Z"
     s = 130 / 64 * 0.7
     # Título a la derecha de la viñeta (x 325 a 860), entre y 140 y 385.
-    ls_s, ts = (bloque(sub, 34, 535, 2, 80, "it") if sub else ([], 0))
+    lt, tt, ls_s, ts, _ = _diseno_titulo(titulo, sub, True)
     alto_sub = len(ls_s) * ts * 1.15 + (10 if sub else 0)
-    lt, tt = bloque(titulo.upper(), 64, 535, 4, 245 - alto_sub, "bd", 1, 1.12)
     alto_tit = len(lt) * tt * 1.12
     total = alto_tit + alto_sub
     y = max(140, min(215 - total / 2, 385 - total))

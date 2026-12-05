@@ -435,6 +435,35 @@ def corregir_paquete(c: Path, pares: list[tuple[str, str]], usados: set) -> None
         (c / "sumas.json").write_text(json.dumps(sj, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
+def corregir_instalado(i: str, pares: list[tuple[str, str]], usados: set) -> None:
+    """Un libro que ya está instalado (ficha en datos.js) no se reinstala: `recibir` lo salta como
+    «ya estaba publicado», y la corrección solo habría tocado el paquete. Se aplica también al
+    libros/<id>.epub y se rehace su PDF (lote 5-dic-2026: «Sus ángeles», «Tus siervos» en 3 libros)."""
+    epub = RAIZ / "libros" / f"{i}.epub"
+    if not epub.exists():
+        return
+    tmp, cambio = epub.with_suffix(".tmp"), False
+    with zipfile.ZipFile(epub) as zi, zipfile.ZipFile(tmp, "w") as zo:
+        for it in zi.infolist():
+            d = zi.read(it.filename)
+            if it.filename.endswith((".xhtml", ".html")):
+                t = d.decode("utf-8")
+                n = t
+                for a_, b_ in pares:
+                    if a_ in n:
+                        print(f"  corregido en libros/{epub.name}/{it.filename}: {a_} -> {b_}")
+                        usados.add(a_)
+                        n = n.replace(a_, b_)
+                cambio |= n != t
+                d = n.encode("utf-8")
+            zo.writestr(it, d, compress_type=zipfile.ZIP_STORED if it.filename == "mimetype" else zipfile.ZIP_DEFLATED)
+    if cambio:
+        tmp.replace(epub)
+        correr(PY, "herramientas/epub_a_pdf.py", epub.relative_to(RAIZ))
+    else:
+        tmp.unlink()
+
+
 def recibir(c: Path, listos: list) -> str:
     """Procesa un paquete ya desempacado, suma su ficha a `listos` y devuelve su línea del resumen."""
     previa = json.loads((c / "ficha.json").read_text(encoding="utf-8")) if (c / "ficha.json").exists() else {}
@@ -576,6 +605,10 @@ def main():
         print(f"\n== {c.name}", flush=True)
         if pares:
             corregir_paquete(c, pares, usados)
+            fj = c / "ficha.json"
+            pj = json.loads(fj.read_text(encoding="utf-8")) if fj.exists() else {}
+            if pj.get("id") and not pj.get("versionDe") and ya_publicado(pj):
+                corregir_instalado(pj["id"], pares, usados)
         try:
             r = recibir(c, listos)
         except (Exception, SystemExit) as e:  # uno que falla no frena a los demás

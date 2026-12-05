@@ -1,0 +1,3 @@
+This edition follows the emended first edition of Anne Brontë’s novel, published by Thomas Cautley Newby in London in 1848 under the name Acton Bell. It includes Gilbert Markham’s opening letter to J. Halford and all 53 chapters across the three volumes. Publisher’s advertisements and edition-specific title pages are omitted. An original error numbering Volume I’s “The Excursion” as Chapter VIII is corrected to VII, as in the contents.
+
+Anne Brontë’s text is in the public domain. This 2026 Proyecto Fénix edition was prepared with the aid of artificial intelligence and checked against the historical Wikisource transcription. It may be freely copied and shared.
