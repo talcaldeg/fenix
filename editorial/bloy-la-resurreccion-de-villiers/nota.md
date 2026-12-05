@@ -1,0 +1,5 @@
+Esta traducción sigue la edición autónoma de *La Résurrection de Villiers de l’Isle-Adam*, publicada en París en 1906 (Librairie E. Lecampion, A. Blaizot, editor). Se reproduce el frontispicio original con la maqueta de Frédéric Brou (fotografía anónima de 1906, en dominio público); la portada utiliza una fotografía posterior del mismo modelo, conservado en el Musée Carnavalet. El aviso de suscripción pertenece al impreso histórico y no tiene vigencia. En el impreso también figuran una justificación de tirada (25 ejemplares en papel del Japón y 1000 en papel vitela) y el colofón de imprenta, que no forman parte del ensayo.
+
+La traducción se preparó con ayuda de inteligencia artificial y se cotejó con la fuente francesa. Se mantuvieron las divisiones, las citas y el registro polémico de Bloy. Sus juicios y los pasajes de las obras que cita se leen en el contexto literario de 1906.
+
+El original de Léon Bloy es de dominio público. Esta traducción se ofrece bajo la licencia CC BY-NC-SA 4.0.
