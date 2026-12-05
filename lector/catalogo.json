@@ -3872,6 +3872,26 @@
    "portada": "img/portadas/wyzewa-una-biografia-inglesa-de-juana-de-arco.jpg"
   },
   {
+   "id": "galdos-cadiz",
+   "idioma": "es",
+   "titulo": "Cádiz",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-cadiz.epub",
+   "bytes": 698897,
+   "sha": "b2eb18871c267b06f12b075d15089a36d3eed73651fae28ab5e8b7f4194217da",
+   "portada": "img/portadas/galdos-cadiz.jpg"
+  },
+  {
+   "id": "galdos-bailen",
+   "idioma": "es",
+   "titulo": "Bailén",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-bailen.epub",
+   "bytes": 688954,
+   "sha": "57f27308988e1043da5f82b8df07a4aa27b8e62148f8d2195a27aa14ac6f34d3",
+   "portada": "img/portadas/galdos-bailen.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",

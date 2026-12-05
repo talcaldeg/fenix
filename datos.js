@@ -14406,6 +14406,50 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Traducción íntegra de un ensayo historiográfico publicado en 1909; no es una edición de la biografía de Andrew Lang. Edición al cuidado de Benjamín Alcalde G.", "en": "Complete translation of a 1909 historiographical essay, not an edition of Andrew Lang’s biography. Edited by Benjamín Alcalde G."},
       parecidos: []
+    },
+    {
+      id: "galdos-cadiz",
+      titulo: "Cádiz",
+      autor: "Benito Pérez Galdós",
+      anio: "1874",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Mientras las fuerzas francesas sitian Cádiz, Gabriel de Araceli encuentra una ciudad en la que se discuten las Cortes, la libertad de imprenta y el futuro de España. Las visitas y disputas privadas se cruzan con los debates públicos. El episodio enlaza la historia parlamentaria con la peripecia de Inés y su familia.", "en": "While French forces besiege Cádiz, Gabriel de Araceli finds a city arguing about the Cortes, freedom of the press and Spain's future. Drawing-room disputes intersect with public debate. The episode connects parliamentary history with the fortunes of Inés and her family."},
+      porque: {"es": "Para seguir el nacimiento de un orden constitucional fuera de los discursos solemnes: en las conversaciones, la calle y las rivalidades familiares. Hace buen contrapunto a los episodios centrados en las campañas militares.", "en": "Read it for the birth of a constitutional order as experienced beyond formal speeches: in conversations, on the street and amid family rivalries. It offers a counterpoint to the episodes centred on military campaigns."},
+      imagen: {"src": "img/portadas/galdos-cadiz.jpg", "credito": {"es": "Salvador Viniegra, «La promulgación de la Constitución de 1812», 1912. Museo de las Cortes de Cádiz", "en": "Salvador Viniegra, “The Proclamation of the Constitution of 1812”, 1912. Museum of the Cortes of Cádiz"}, "url": "https://commons.wikimedia.org/wiki/File:Cortes_de_cadiz.jpg"},
+      citas: [
+        "La patria, señor inglés, es la madre común, que lo mismo cría y agasaja al hijo deforme y feo que al hermoso y robusto.",
+        "Son los patriotas que celebran la victoria de Albuera y la Constitución que se ha leído hoy a las Cortes.",
+        "Oí tales palabras con indignación, pero callé."
+      ],
+      archivos: {"epub": "libros/galdos-cadiz.epub", "pdf": "libros/galdos-cadiz.pdf"},
+      fuente: {"texto": "Primera publicación: 1874. Texto español en la transcripción de Chuck Greif para Project Gutenberg n.º 21906; no se identifica el ejemplar impreso de base.", "url": "https://www.gutenberg.org/ebooks/21906"},
+      delibris: null,
+      editorial: {"es": "Edición digital de Proyecto Fénix de la novela íntegra en 35 capítulos, con texto de la transcripción acreditada en la fuente.", "en": "Proyecto Fénix digital edition of the complete Spanish novel in 35 chapters, based on the credited transcription."},
+      parecidos: ["perez-galdos-trafalgar", "perez-galdos-el-19-de-marzo-y-el-2-de-mayo", "galdos-batalla-arapiles"]
+    },
+    {
+      id: "galdos-bailen",
+      titulo: "Bailén",
+      autor: "Benito Pérez Galdós",
+      anio: "1873",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "En el cuarto de los Episodios nacionales, Gabriel de Araceli recorre la Mancha y Andalucía y acaba en la campaña de Bailén de 1808. La batalla se cruza con su búsqueda de Inés y con los relatos de quienes combaten o sobreviven a su alrededor. Galdós contrapone las maniobras militares, las esperanzas de sus personajes y lo que cuesta una victoria.", "en": "In the fourth National Episode, Gabriel de Araceli crosses La Mancha and Andalusia before joining the Bailén campaign of 1808. The battle intersects with his search for Inés and the stories of the people around him. Galdós contrasts military manoeuvres, private hopes and the cost of victory."},
+      porque: {"es": "Para leer una batalla conocida desde la perspectiva de quien intenta orientarse dentro de ella. Conviene seguir a Gabriel desde los primeros episodios, aunque aquí la campaña forma un arco propio.", "en": "Read it for a famous battle seen through someone still trying to make sense of it. Starting with Gabriel's earlier episodes adds context, but this campaign makes a narrative of its own."},
+      imagen: {"src": "img/portadas/galdos-bailen.jpg", "credito": {"es": "José Casado del Alisal, «La rendición de Bailén», 1864. Museo Nacional del Prado", "en": "José Casado del Alisal, “The Surrender of Bailén”, 1864. Museo Nacional del Prado"}, "url": "https://commons.wikimedia.org/wiki/File:La_Rendici%C3%B3n_de_Bail%C3%A9n_(Casado_del_Alisal).jpg"},
+      citas: [
+        "Tú no estás destinado a ser militar sino en esta ocasión suprema, en que la patria necesita de todos sus hijos, desde el más alto al más bajo.",
+        "Esta proposición cayó sobre mí como un rayo.",
+        "Salía yo de Bailén con un cesto de víveres para unos jefes de artillería, cuando tropecé con Santorcaz"
+      ],
+      archivos: {"epub": "libros/galdos-bailen.epub", "pdf": "libros/galdos-bailen.pdf"},
+      fuente: {"texto": "Primera publicación: 1873. Texto español en la transcripción de Miranda van de Heijning y el equipo de Distributed Proofreaders para Project Gutenberg n.º 14311; no se identifica el ejemplar impreso de base.", "url": "https://www.gutenberg.org/ebooks/14311"},
+      delibris: null,
+      editorial: {"es": "Edición digital de Proyecto Fénix de la novela íntegra en 34 capítulos, con texto de la transcripción acreditada en la fuente. Se corrigió el año que figura al final de la novela (1873, no 1878), cotejado con la edición de 1876.", "en": "Proyecto Fénix digital edition of the complete Spanish novel in 34 chapters, based on the credited transcription. The date at the end of the novel was corrected to 1873 after comparison with the 1876 edition."},
+      parecidos: ["perez-galdos-trafalgar", "perez-galdos-el-19-de-marzo-y-el-2-de-mayo", "galdos-batalla-arapiles"]
     }
   ],
 
