@@ -2542,6 +2542,46 @@
    "portada": "img/portadas/belloc-chesterton-walsh-historia-catolica-y-anticatolica.jpg"
   },
   {
+   "id": "coppee-no-mas-sangre",
+   "idioma": "es",
+   "titulo": "¡No más sangre!",
+   "autor": "François Coppée",
+   "epub": "libros/coppee-no-mas-sangre.epub",
+   "bytes": 441336,
+   "sha": "4dfcb31cbea05b63b78c242f2194246c13502230c9bede77618b473da1a0e3f8",
+   "portada": "img/portadas/coppee-no-mas-sangre.jpg"
+  },
+  {
+   "id": "dierx-las-palabras-del-vencido",
+   "idioma": "es",
+   "titulo": "Las palabras del vencido",
+   "autor": "Léon Dierx",
+   "epub": "libros/dierx-las-palabras-del-vencido.epub",
+   "bytes": 500543,
+   "sha": "8a8a304e0b0c189fdda36fd82c9ab2d30b010f336a44a3e3cd4ef80142356915",
+   "portada": "img/portadas/dierx-las-palabras-del-vencido.jpg"
+  },
+  {
+   "id": "frechette-bandera-fantasma",
+   "idioma": "es",
+   "titulo": "La bandera fantasma",
+   "autor": "Louis Fréchette",
+   "epub": "libros/frechette-bandera-fantasma.epub",
+   "bytes": 261881,
+   "sha": "79748e5256fb19040c09a89979c08b59078f83fe330bf6ed74770ac7d5f3166a",
+   "portada": "img/portadas/frechette-bandera-fantasma.jpg"
+  },
+  {
+   "id": "meynell-diez-poemas-1913-1915",
+   "idioma": "es",
+   "titulo": "Diez poemas, 1913-1915",
+   "autor": "Alice Meynell",
+   "epub": "libros/meynell-diez-poemas-1913-1915.epub",
+   "bytes": 477098,
+   "sha": "47e6fa03fac3f1dbe9e1cf3cea04603a08c976103c14379aa829d566e8f754db",
+   "portada": "img/portadas/meynell-diez-poemas-1913-1915.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
