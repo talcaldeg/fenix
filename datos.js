@@ -3366,17 +3366,16 @@ window.FENIX = {
       recomendado: false,
       resumen: {"es": "Estudio histórico sobre el nacimiento y el desarrollo del teatro en España, desde los primeros ensayos en lengua romance hasta las vísperas de Lope de Vega. Moratín reúne un discurso histórico, un catálogo crítico de piezas dramáticas anteriores a Lope y una selección de obras de autores como Juan del Encina, Lope de Rueda y Juan de Timoneda. Es un texto de referencia para quien quiera conocer cómo se formó la escena que dio lugar al Siglo de Oro."},
       porque: {"es":"Para quien se interesa por el teatro y quiere saber de dónde viene el del Siglo de Oro. Reúne historia, catálogo y textos, de modo que sirve tanto de lectura como de obra de consulta. Conviene a estudiantes de literatura y a aficionados que quieren entender cómo se forma una tradición teatral antes de su época de oro.","en":"For anyone interested in the theatre who wants to know where the drama of the Golden Age came from. It combines history, catalogue and texts, so it works both as reading and as a reference book. It suits literature students and enthusiasts who want to understand how a theatrical tradition forms before its golden age."},
-      imagen: {"src": "img/portadas/moratin-origenes-teatro-espanol.jpg", "credito": {"es": "Pieter Balten, «Representación de una farsa en una feria flamenca», c. 1570", "en": "Pieter Balten, “A Performance of a Farce at a Flemish Fair”, c. 1570"}, "url": "https://commons.wikimedia.org/wiki/File:Boerenkermis_met_een_opvoering_van_de_klucht_‘Een_cluyte_van_Plaeyerwater’_Een_opvoering_van_de_klucht_'Een_cluyte_van_Plaeyerwater'_op_een_Vlaamse_kermis.,_SK-A-2554_(cropped).jpg"},
+      imagen: {"src": "img/portadas/moratin-origenes-teatro-espanol.jpg", "credito": {"es": "Peeter Baltens, «Representación de la farsa “Een cluyte van Plaeyerwater” en una feria flamenca», hacia 1570. Rijksmuseum, SK-A-2554. CC0.", "en": "Peeter Baltens, “A Flemish Kermis with a Performance of the Farce ‘Een cluyte van Plaeyerwater’”, c. 1570. Rijksmuseum, SK-A-2554. CC0."}, "url": "https://commons.wikimedia.org/wiki/File:Boerenkermis_met_een_opvoering_van_de_klucht_%E2%80%98Een_cluyte_van_Plaeyerwater%E2%80%99_Een_opvoering_van_de_klucht_%27Een_cluyte_van_Plaeyerwater%27_op_een_Vlaamse_kermis.%2C_SK-A-2554.jpg"},
       citas: [
         "Un sevillano, hombre del pueblo, sin maestros, sin estudios, aplicado a ganar la vida en un ejercicio mecánico, hizo en la escena española una innovación plausible, y abrió a los autores dramáticos un nuevo camino que no acertaron a seguir.",
-        "Pero si es admirable la fecundidad de su fantasía, que nunca supo sujetar a los preceptos del arte, no es menos de maravillar que improvisando siempre, muchas veces acertó.",
-        "El teatro español que, como ya se ha dicho, empezó en el templo, sujetaba a la ficción escénica los misterios de la Religión.",
-        "Este idioma conservado en las obras estimables de los sabios que florecieron en aquella edad, fue corrompiéndose con mucha rapidez en boca del pueblo"
+        "El teatro español que, como ya se ha dicho, empezó en el templo, sujetaba a la ficción escénica los misterios de la religión."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/Orígenes_del_teatro_español"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=Or%C3%ADgenes%20del%20teatro%20espa%C3%B1ol"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=Or%C3%ADgenes%20del%20teatro%20espa%C3%B1ol"}],
-      fuente: {"texto": "Obras de D. Leandro Fernández de Moratín dadas a luz por la Real Academia de la Historia (Madrid, Aguado, 1830), transcripción de es.wikisource (dominio público)", "url": "https://es.wikisource.org/wiki/Or%C3%ADgenes_del_teatro_espa%C3%B1ol"},
+      archivos: {"epub": "libros/moratin-origenes-teatro-espanol.epub", "pdf": "libros/moratin-origenes-teatro-espanol.pdf"},
+      fuente: {"texto": "París, Librería Europea de Baudry, 1838, Tesoro del teatro español, tomo I, pp. 1-220. Texto de Moratín cotejado con Aguado, 1830.", "url": "https://archive.org/details/tesorodelteatroe01ochouoft"},
       delibris: {"valor": 6, "genero": "Pensamiento", "url": "https://www.delibris.org/es/origenes-del-teatro-espanol"},
+      editorial: {"es": "Edición digital de Proyecto Fénix al cuidado de Tomás Alcalde. Texto histórico de Baudry (1838), con el discurso, sus notas, los 169 asientos del catálogo y la colección de piezas reunida por Moratín, sin el apéndice de Ochoa al Tesoro del teatro español.", "en": "Proyecto Fénix digital edition edited by Tomás Alcalde. Based on Baudry (1838), with the historical discourse, its notes, all 169 catalogue entries and the plays collected by Moratín, excluding Ochoa’s appendix to Tesoro del teatro español."},
+      lecturaCompleta: true,
       parecidos: ["moratin-el-si-de-las-ninas", "moratin-la-derrota-de-los-pedantes", "fernan-caballero-el-alcazar-de-sevilla"]
     },
     {
@@ -14450,6 +14449,48 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Edición digital de Proyecto Fénix de la novela íntegra en 34 capítulos, con texto de la transcripción acreditada en la fuente. Se corrigió el año que figura al final de la novela (1873, no 1878), cotejado con la edición de 1876.", "en": "Proyecto Fénix digital edition of the complete Spanish novel in 34 chapters, based on the credited transcription. The date at the end of the novel was corrected to 1873 after comparison with the 1876 edition."},
       parecidos: ["perez-galdos-trafalgar", "perez-galdos-el-19-de-marzo-y-el-2-de-mayo", "galdos-batalla-arapiles"]
+    },
+    {
+      id: "chesterton-the-superstition-of-divorce",
+      titulo: "The Superstition of Divorce",
+      autor: "G. K. Chesterton",
+      anio: "1920",
+      idioma: "en",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Chesterton interviene en el debate británico de su época sobre el divorcio. A lo largo de nueve capítulos examina el matrimonio como compromiso público, el lugar de la familia frente al Estado y los casos difíciles que se invocan para defender reformas. Discute con partidarios del divorcio, entre ellos Arthur Conan Doyle, y no presenta su réplica como un tratado jurídico.", "en": "Chesterton joins the British debate of his day on divorce. In nine chapters he considers marriage as a public commitment, the family’s place in relation to the state, and the hard cases cited in support of reform. He argues with advocates of divorce, including Arthur Conan Doyle, and does not present his reply as a legal treatise."},
+      porque: {"es": "Para leer una intervención de 1920 sobre qué significa dar la palabra. Tiene más interés en diálogo con las objeciones de su época que como guía sobre matrimonios o leyes de hoy.", "en": "For readers interested in a 1920 argument about what it means to give one’s word. It is best read alongside its period’s objections, not as a guide to marriages or laws today."},
+      imagen: {"src": "img/portadas/chesterton-the-superstition-of-divorce.jpg", "credito": {"es": "William Hogarth, «El contrato matrimonial», de Matrimonio a la moda, ca. 1743", "en": "William Hogarth, “The Marriage Settlement,” from Marriage A-la-Mode, c. 1743"}, "url": "https://commons.wikimedia.org/wiki/File:William_Hogarth_-_Marriage_A-la-Mode_1_The_Marriage_Settlement.jpg"},
+      citas: [
+        "I may be misunderstood if I say, for brevity, that marriage is an affair of honour.",
+        "Men can always be blind to a thing so long as it is big enough.",
+        "THIS is a pamphlet and not a book"
+      ],
+      archivos: {"epub": "libros/chesterton-the-superstition-of-divorce.epub", "pdf": "libros/chesterton-the-superstition-of-divorce.pdf"},
+      fuente: {"texto": "G. K. Chesterton. The Superstition of Divorce (John Lane, 1920), edición original en inglés. Project Gutenberg, n.º 62680 (dominio público).", "url": "https://www.gutenberg.org/ebooks/62680"},
+      delibris: {"valor": 6, "genero": "Pensamiento", "url": "https://www.delibris.org/es/la-supersticion-del-divorcio"},
+      parecidos: ["chesterton-whats-wrong-with-the-world", "chesterton-heretics", "ortodoxia"]
+    },
+    {
+      id: "blackmore-lorna-doone",
+      titulo: "Lorna Doone: A Romance of Exmoor",
+      autor: "R. D. Blackmore",
+      anio: "1869",
+      idioma: "en",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "John Ridd, hijo de agricultores de Exmoor, pierde a su padre a manos de los Doone. Al internarse en el valle donde vive el clan, conoce a Lorna y descubre que lo que quiere para su vida no coincide con lo que su familia espera de él. La rivalidad se agrava cuando la rebelión de Monmouth llega al oeste de Inglaterra.", "en": "John Ridd, a farmer’s son in Exmoor, loses his father at the hands of the Doones. In the valley where the clan lives he meets Lorna and discovers that what he wants differs from what his family expects. The feud worsens as Monmouth’s Rebellion reaches western England."},
+      porque: {"es": "Para leer una novela en que el terreno pesa tanto como el parentesco. John cuenta dónde se crió y por dónde puede avanzar; esas mismas rutas deciden a quién puede ver y a quién puede ayudar.", "en": "Read a novel in which the terrain matters as much as kinship. John tells us where he grew up and which paths he can take; those routes determine whom he can see and whom he can help."},
+      imagen: {"src": "img/portadas/blackmore-lorna-doone.jpg", "credito": {"es": "Detroit Publishing Company, fotocromo de Malmsmead, Exmoor, ca. 1890–1900", "en": "Detroit Publishing Company, photochrom of Malmsmead, Exmoor, c. 1890–1900"}, "url": "https://commons.wikimedia.org/wiki/File:Exmoor,_Malmsmead_Inn_and_bridge,_Doone_Valley,_Lynton_and_Lynmouth,_England-LCCN2002697011.jpg"},
+      citas: [
+        "This work is called a 'romance,' because the incidents, characters, time, and scenery, are alike romantic.",
+        "I sent little Ensie to Blundell’s school",
+        "Of Lorna, of my lifelong darling"
+      ],
+      archivos: {"epub": "libros/blackmore-lorna-doone.epub", "pdf": "libros/blackmore-lorna-doone.pdf"},
+      fuente: {"texto": "Project Gutenberg, n.º 840; texto inglés (dominio público).", "url": "https://www.gutenberg.org/ebooks/840"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/lorna-doone"},
+      parecidos: ["porter-the-scottish-chiefs", "manzoni-los-novios", "hugo-los-miserables"]
     }
   ],
 
@@ -14570,7 +14611,7 @@ window.FENIX = {
 
   // Fichas que herramientas/revisar_duplicados.js confunde pero son obras distintas, con el porqué.
   sinDelibris: [
-    { id: "juan-de-la-cruz-poesias", porque: "el índice solo cruza con las «Poesías» de Juan Ramón Jiménez, otra obra" },
+    { id: "juan-de-la-cruz-poesias", porque: "el índice solo cruza con las «Poesías» de Juan Ramón Jiménez, otra obra" }
   ],
   distintos: [
     { ids: ["belloc-la-iglesia-catolica-y-la-historia", "belloc-chesterton-walsh-historia-catolica-y-anticatolica"], porque: "obras distintas: libro de Belloc solo (Macmillan, 1926) y folleto colectivo de The America Press (c. 1920)" },
