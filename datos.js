@@ -8513,6 +8513,96 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Traducción castellana del volumen histórico de cuatro ensayos, preparada para Proyecto Fénix.", "en": "Spanish translation of the historical volume of four essays, prepared for Proyecto Fénix."},
       parecidos: ["belloc-la-iglesia-catolica-y-la-historia", "newman-the-dream-of-gerontius", "benson-misterio-de-la-natividad"]
+    },
+    {
+      id: "coppee-no-mas-sangre",
+      titulo: "¡No más sangre!",
+      autor: "François Coppée",
+      anio: "1871",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "En el París dividido de 1871, el poeta invoca a Francia como a una madre herida por sus propios hijos. La lleva de las mazmorras a las calles vacías, entre el ruido de la guerra civil. Al final le presta su voz para pedir que se detenga el combate y se reconstruya el país.", "en": "In the divided Paris of 1871, the poet invokes France as a mother wounded by her own children. He leads her through prisons and empty streets amid the sounds of civil war. At the end, he lends her his voice to call for an end to the fighting and for the country to be rebuilt."},
+      porque: {"es": "La elegía acierta cuando deja de hablar de consignas y mira las calles de una ciudad concreta. Su tensión entre la clemencia y el desquite nacional permite leerla también como testimonio de su época.", "en": "The elegy is at its strongest when it turns from slogans to the streets of a specific city. The tension between clemency and national revenge also makes it a revealing document of its time."},
+      imagen: {"src": "img/portadas/coppee-no-mas-sangre.jpg", "credito": {"es": "Eugène Bellangé, «Ruinas de las Tullerías después del incendio de 1871», 1871", "en": "Eugène Bellangé, «Ruins of the Tuileries after the Fire of 1871», 1871"}, "url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Bellang%C3%A9_-_Ruines_des_Tuileries,_apr%C3%A8s_l%27incendie_de_1871_-_P1547_-_Mus%C3%A9e_Carnavalet.jpg"},
+      citas: [
+        "pero yo seré el eco de tu dolor de madre",
+        "pesan el silencio y la muerte.",
+        "¡Basta! Nunca es demasiado tarde.",
+        "¡La paz! ¡Hagan la paz! Y luego, ¡perdón, clemencia!"
+      ],
+      archivos: {"epub": "libros/coppee-no-mas-sangre.epub", "pdf": "libros/coppee-no-mas-sangre.pdf"},
+      fuente: {"texto": "Œuvres complètes, Poésies, tomo I, L. Hébert, París, 1885, pp. 307-311 (dominio público)", "url": "https://fr.wikisource.org/wiki/Plus_de_sang_%21"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana íntegra desde el impreso francés de Œuvres complètes, Poésies, tomo I, L. Hébert, París, 1885, pp. 307-311.", "en": "Complete Spanish translation from the French printed edition: Œuvres complètes, Poésies, tomo I, L. Hébert, París, 1885, pp. 307-311."},
+      parecidos: ["cervantes-viaje-al-parnaso", "dante-la-divina-comedia", "homero-la-iliada"]
+    },
+    {
+      id: "dierx-las-palabras-del-vencido",
+      titulo: "Las palabras del vencido",
+      autor: "Léon Dierx",
+      anio: "1871",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "París se queda en silencio tras el armisticio. Dierx escribe tres poemas enlazados por ese silencio: el primero mira la ciudad desarmada, el segundo da voz al vencido y el tercero lo increpa por seguir cantando el odio.", "en": "Paris falls silent after the armistice. Dierx writes three poems linked by that silence: the first looks at the disarmed city, the second gives voice to the defeated, and the third rebukes the singer for keeping hatred alive."},
+      porque: {"es": "El poema final obliga a releer los dos anteriores: la misma voz que pide perdón ha reclamado venganza. Es un testimonio incómodo y legible de cómo el duelo público puede convertirse en odio.", "en": "The last poem forces a rereading of the first two: the same voice that asks for forgiveness has called for revenge. It is an uncomfortable, readable witness to the way public grief can turn into hatred."},
+      imagen: {"src": "img/portadas/dierx-las-palabras-del-vencido.jpg", "credito": {"es": "Ernest Meissonier, «El sitio de París (1870–1871)», 1884, Musée d’Orsay.", "en": "Ernest Meissonier, “The Siege of Paris (1870–1871)”, 1884, Musée d’Orsay."}, "url": "https://commons.wikimedia.org/wiki/File:Siege_of_Paris.jpg"},
+      citas: [
+        "¡Contempla París, que calla!",
+        "¡Soñabas con la paz universal!",
+        "olvida tú también! ¡Perdonémoslos!",
+        "que en paz se una la humanidad?"
+      ],
+      archivos: {"epub": "libros/dierx-las-palabras-del-vencido.epub", "pdf": "libros/dierx-las-palabras-del-vencido.pdf"},
+      fuente: {"texto": "Œuvres complètes de Léon Dierx, tomo II, París, Alphonse Lemerre, 1896, pp. 3-13 (dominio público)", "url": "https://commons.wikimedia.org/wiki/File:Dierx_-_%C5%92uvres_compl%C3%A8tes,_Lemerre,_II.djvu"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana íntegra de la versión de Œuvres complètes de Léon Dierx, tomo II, París, Alphonse Lemerre, 1896, pp. 3-13.", "en": "Complete Spanish translation of the version found in Œuvres complètes de Léon Dierx, tomo II, París, Alphonse Lemerre, 1896, pp. 3-13."},
+      parecidos: ["homero-la-iliada", "dante-la-divina-comedia", "unamuno-poesias"]
+    },
+    {
+      id: "frechette-bandera-fantasma",
+      titulo: "La bandera fantasma",
+      autor: "Louis Fréchette",
+      anio: "1884",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "El Tratado de París ha cedido el Canadá a los británicos. En un fuerte junto a los rápidos de Sainte-Marie, el comandante Cadot clava al asta la bandera francesa y se niega a arriarla. Cuando se queda solo, le resta cumplir el juramento que hizo ante ella.", "en": "The Treaty of Paris has ceded Canada to the British. At a fort by the Sainte-Marie rapids, Commander Cadot nails the French flag to its staff and refuses to lower it. When he is left alone, he has only one task left: to honor the oath he swore before it."},
+      porque: {"es": "Fréchette convierte el cambio de soberanía en un duelo entre las órdenes que llegan de lejos y la lealtad obstinada de un hombre. El poema empieza con las ruinas del fuerte y termina al devolver al lector a ellas, donde la bandera ya no pertenece del todo a la historia.", "en": "Fréchette turns a change of sovereignty into a contest between distant orders and one man’s stubborn loyalty. The poem begins among the fort’s ruins and returns the reader to them, where the flag no longer entirely belongs to history."},
+      imagen: {"src": "img/portadas/frechette-bandera-fantasma.jpg", "credito": {"es": "William Armstrong, «Desembarco en Sault Ste. Marie, expedición del Río Rojo» (suceso de 1870, acuarela de 1913), Toronto Public Library.", "en": "William Armstrong, “Landing at Sault Ste Marie, Red River Expedition” (event of 1870, painted in 1913), Toronto Public Library."}, "url": "https://commons.wikimedia.org/wiki/File:Landing_at_Sault_Ste_Marie,_Red_River_Expedition_-a.jpg"},
+      citas: [
+        "¡Todo un pasado de gloria escrito con sangre!",
+        "¡Nos habíamos vuelto ingleses como en un sueño!",
+        "El héroe había muerto, envuelto en su juramento."
+      ],
+      archivos: {"epub": "libros/frechette-bandera-fantasma.epub", "pdf": "libros/frechette-bandera-fantasma.pdf"},
+      fuente: {"texto": "Montréal, Typographie de La Patrie, 1884. Facsímil del ejemplar de la Douglas Library, Queen’s University, reproducido por CIHM (07128).", "url": "https://commons.wikimedia.org/wiki/File:Le_drapeau_fant%C3%B4me_(microforme)_-_episode_historique_(IA_cihm_07128).pdf"},
+      delibris: null,
+      editorial: {"es": "Traducción española íntegra de la edición independiente de 1884. Conserva la disposición en verso y reproduce la leyenda benéfica de la portada.", "en": "Complete Spanish translation of the standalone 1884 edition. It retains the verse form and reproduces the original cover’s fundraising notice."},
+      parecidos: ["ercilla-la-araucana", "huidobro-mio-cid-campeador", "dario-cantos-de-vida-y-esperanza"]
+    },
+    {
+      id: "meynell-diez-poemas-1913-1915",
+      titulo: "Diez poemas, 1913-1915",
+      autor: "Alice Meynell",
+      anio: "1915",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "Alice Meynell reúne diez poemas en un pequeño libro impreso durante la Primera Guerra Mundial. Un zorzal canta antes del alba; la luz del verano inglés cae sobre la cosecha mientras los ejércitos mueren al otro lado del mar. Los poemas pasan de la infancia y el recuerdo al libre albedrío, la compasión, la Pascua y la oración.", "en": "Alice Meynell gathers ten poems in a small book printed during the First World War. A thrush sings before dawn; the English summer light falls on the harvest while armies die across the sea. The poems move from childhood and remembrance to free will, compassion, Easter, and prayer."},
+      porque: {"es": "Para quien disfruta de una poesía en la que una voz de pájaro o un cambio de luz bastan para abrir una pregunta difícil. Leídos juntos, los poemas dejan oír distintas respuestas al dolor de la guerra y a los límites de lo que podemos ofrecer por otro.", "en": "For readers who enjoy poetry in which birdsong or a change of light can open a difficult question. Read together, the poems give voice to different responses to wartime grief and to the limits of what we can offer on another person’s behalf."},
+      imagen: {"src": "img/portadas/meynell-diez-poemas-1913-1915.jpg", "credito": {"es": "Samuel Palmer, «Paisaje a la luz de la luna con un río sinuoso», c. 1827", "en": "Samuel Palmer, “A Moonlit Scene with a Winding River,” c. 1827"}, "url": "https://commons.wikimedia.org/wiki/File:Samuel_Palmer_-_A_Moonlit_Scene_with_a_Winding_River_-_Google_Art_Project.jpg"},
+      citas: [
+        "y jardines, jardines, de noche y de día, / jardines e infancia a todo lo largo del camino.",
+        "Y solo, solo, completamente solo, / resucitó detrás de la piedra.",
+        "No puedo comprar, no puedo ganar, / no puedo darle la mitad de mi sueño."
+      ],
+      archivos: {"epub": "libros/meynell-diez-poemas-1913-1915.epub", "pdf": "libros/meynell-diez-poemas-1913-1915.pdf"},
+      fuente: {"texto": "Ten Poems by Alice Meynell, 1913–1915, Westminster, Romney Street Press, 1915. Edición de cincuenta ejemplares, impresa por Francis Meynell y colaboradores en tipos Fell.", "url": "https://archive.org/details/tenpoems1913191500meynrich"},
+      delibris: null,
+      editorial: {"es": "Traducción en verso libre preparada para Proyecto Fénix. Conserva el orden, los cortes de versos y estrofas, la dedicatoria, la nota de autora y el colofón de la edición de Westminster.", "en": "A free-verse Spanish translation prepared for Proyecto Fénix. It preserves the sequence, line and stanza breaks, dedication, author’s note, and colophon of the Westminster edition."},
+      parecidos: ["thompson-canciones-de-hermanas", "newman-the-dream-of-gerontius", "unamuno-el-cristo-de-velazquez"]
     }
   ],
 

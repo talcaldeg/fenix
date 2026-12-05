@@ -345,6 +345,10 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Cuatro soliloquios - Lope de Vega (1612)](https://talcaldeg.github.io/fenix/libro/lope-de-vega-cuatro-soliloquios/) - Cuatro poemas en los que Lope de Vega habla a Cristo crucificado y pasa del dolor por haberlo ofendido a la esperanza de ser perdonado. Descarga gratuita en EPUB y PDF.
 - [Poesías - San Juan de la Cruz (1931)](https://talcaldeg.github.io/fenix/libro/juan-de-la-cruz-poesias/) - Canciones, coplas, glosas y romances de san Juan de la Cruz: de la noche oscura y el diálogo entre el alma y el Esposo a los romances de la Trinidad y del nacimiento de Cristo. Descarga gratuita en EPUB y PDF.
 - [La revuelta de las flores - Sully Prudhomme (1874)](https://talcaldeg.github.io/fenix/libro/sully-prudhomme-la-revuelta-de-las-flores/) - La Rosa se queja de un mundo que todavía cultiva las flores, pero ya no las honra. Descarga gratuita en EPUB y PDF.
+- [¡No más sangre! - François Coppée (1871)](https://talcaldeg.github.io/fenix/libro/coppee-no-mas-sangre/) - En el París dividido de 1871, el poeta invoca a Francia como a una madre herida por sus propios hijos. Descarga gratuita en EPUB y PDF.
+- [Las palabras del vencido - Léon Dierx (1871)](https://talcaldeg.github.io/fenix/libro/dierx-las-palabras-del-vencido/) - París se queda en silencio tras el armisticio. Descarga gratuita en EPUB y PDF.
+- [La bandera fantasma - Louis Fréchette (1884)](https://talcaldeg.github.io/fenix/libro/frechette-bandera-fantasma/) - El Tratado de París ha cedido el Canadá a los británicos. Descarga gratuita en EPUB y PDF.
+- [Diez poemas, 1913-1915 - Alice Meynell (1915)](https://talcaldeg.github.io/fenix/libro/meynell-diez-poemas-1913-1915/) - Alice Meynell reúne diez poemas en un pequeño libro impreso durante la Primera Guerra Mundial. Descarga gratuita en EPUB y PDF.
 
 ## Ensayo e historia
 
