@@ -2442,6 +2442,106 @@
    "portada": "img/portadas/poe-el-escarabajo-de-oro-y-otros-cuentos.jpg"
   },
   {
+   "id": "coppee-el-tesoro",
+   "idioma": "es",
+   "titulo": "El tesoro",
+   "autor": "François Coppée",
+   "epub": "libros/coppee-el-tesoro.epub",
+   "bytes": 418927,
+   "sha": "77bc3d309920204c7f3167fc59428905f841d94b8711c5714e52fede55112fd3",
+   "portada": "img/portadas/coppee-el-tesoro.jpg"
+  },
+  {
+   "id": "delarue-mardrus-cuento-de-navidad",
+   "idioma": "es",
+   "titulo": "Cuento de Navidad",
+   "autor": "Lucie Delarue-Mardrus",
+   "epub": "libros/delarue-mardrus-cuento-de-navidad.epub",
+   "bytes": 461651,
+   "sha": "dedfafca7f9707c7aab0f8d0d91b2b3c1a33698fc3805cb6587527d8767b740e",
+   "portada": "img/portadas/delarue-mardrus-cuento-de-navidad.jpg"
+  },
+  {
+   "id": "huysmans-el-barrio-de-notre-dame",
+   "idioma": "es",
+   "titulo": "El barrio de Notre-Dame",
+   "autor": "J.-K. Huysmans",
+   "epub": "libros/huysmans-el-barrio-de-notre-dame.epub",
+   "bytes": 526596,
+   "sha": "d4ec19865f3eccdae63b6f2c2031c5a0cdd0e44a6a361454c38da1836fdb5d25",
+   "portada": "img/portadas/huysmans-el-barrio-de-notre-dame.jpg"
+  },
+  {
+   "id": "jammes-la-navidad-de-mis-hijos",
+   "idioma": "es",
+   "titulo": "La Navidad de mis hijos",
+   "autor": "Francis Jammes",
+   "epub": "libros/jammes-la-navidad-de-mis-hijos.epub",
+   "bytes": 455643,
+   "sha": "3a627c72027b3de5be0aaa1838e56c8b7b2d72fda9031e729902cbc8b08a68e8",
+   "portada": "img/portadas/jammes-la-navidad-de-mis-hijos.jpg"
+  },
+  {
+   "id": "jammes-una-virgen",
+   "idioma": "es",
+   "titulo": "Una virgen",
+   "autor": "Francis Jammes",
+   "epub": "libros/jammes-una-virgen.epub",
+   "bytes": 389598,
+   "sha": "deb6ae29756242661af883a8516b7356609dd226551b95a3073494116e68285f",
+   "portada": "img/portadas/jammes-una-virgen.jpg"
+  },
+  {
+   "id": "loyola-ante-el-santisimo",
+   "idioma": "es",
+   "titulo": "Ante el Santísimo",
+   "autor": "Madre Mary Loyola",
+   "epub": "libros/loyola-ante-el-santisimo.epub",
+   "bytes": 451315,
+   "sha": "63815e5d6b8b5145259ea3448075ebbbb740a1260372473b051aab796cb716b0",
+   "portada": "img/portadas/loyola-ante-el-santisimo.jpg"
+  },
+  {
+   "id": "meynell-el-color-de-la-vida",
+   "idioma": "es",
+   "titulo": "El color de la vida",
+   "autor": "Alice Meynell",
+   "epub": "libros/meynell-el-color-de-la-vida.epub",
+   "bytes": 515891,
+   "sha": "34d39edd954bee712000acf23ff2c2d94377b67868efb9ae7a9bde851652c533",
+   "portada": "img/portadas/meynell-el-color-de-la-vida.jpg"
+  },
+  {
+   "id": "sully-prudhomme-la-revuelta-de-las-flores",
+   "idioma": "es",
+   "titulo": "La revuelta de las flores",
+   "autor": "Sully Prudhomme",
+   "epub": "libros/sully-prudhomme-la-revuelta-de-las-flores.epub",
+   "bytes": 422699,
+   "sha": "0c05189eb4c9b9fe1b4ea85bd81b1c7e0c6d88fa222ede0d7efe73198aae1bd0",
+   "portada": "img/portadas/sully-prudhomme-la-revuelta-de-las-flores.jpg"
+  },
+  {
+   "id": "bloy-la-resurreccion-de-villiers",
+   "idioma": "es",
+   "titulo": "La resurrección de Villiers de l’Isle-Adam",
+   "autor": "Léon Bloy",
+   "epub": "libros/bloy-la-resurreccion-de-villiers.epub",
+   "bytes": 1053729,
+   "sha": "47fb2ded18cfe0088de2e0cab51bcadc29d0987a50d5422c055d756c35b6510a",
+   "portada": "img/portadas/bloy-la-resurreccion-de-villiers.jpg"
+  },
+  {
+   "id": "belloc-chesterton-walsh-historia-catolica-y-anticatolica",
+   "idioma": "es",
+   "titulo": "Historia católica y anticatólica",
+   "autor": "Hilaire Belloc, G. K. Chesterton y James J. Walsh",
+   "epub": "libros/belloc-chesterton-walsh-historia-catolica-y-anticatolica.epub",
+   "bytes": 480937,
+   "sha": "d5a0d666b1a48d6ef1e57b1c3d0229b8ebb55cb14aec81f5712dfdb1db1ced80",
+   "portada": "img/portadas/belloc-chesterton-walsh-historia-catolica-y-anticatolica.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",

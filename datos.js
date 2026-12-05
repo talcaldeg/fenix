@@ -30,7 +30,7 @@
 //   libre (p. ej. una fotografía CC BY-SA de Commons): aviso dice la licencia.
 
 window.FENIX = {
-  actualizado: "4-dic-2026", // poner la fecha al cambiar el catálogo
+  actualizado: "5-dic-2026", // poner la fecha al cambiar el catálogo
   contacto: {
     // Destino de los formularios (FormSubmit). Cambiarlo aquí si se usa otra casilla.
     formularios: "https://formsubmit.co/ajax/talcaldeg@gmail.com",
@@ -8293,6 +8293,226 @@ window.FENIX = {
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-escarabajo-de-oro"},
       editorial: {"es": "Ocho relatos completos, traducidos de sus ediciones inglesas del siglo XIX. Edición al cuidado de Tomás Alcalde.", "en": "All eight stories newly translated from nineteenth-century English witnesses. Edited by Tomás Alcalde."},
       parecidos: ["poe-el-escarabajo-de-oro", "poe-el-barril-de-amontillado", "poe-el-gato-negro"]
+    },
+    {
+      id: "coppee-el-tesoro",
+      titulo: "El tesoro",
+      autor: "François Coppée",
+      anio: "1879",
+      idioma: "es",
+      categoria: "teatro",
+      recomendado: false,
+      resumen: {"es": "En 1802, tras volver del exilio, el duque Jean de la Roche-Morgan vive casi como un campesino en su castillo arruinado. Un viejo abate y su sobrina Véronique comparten con él la casa y la pobreza. Una historia familiar sobre un tesoro pone a prueba lo que cada uno espera recuperar.", "en": "In 1802, after returning from exile, Duke Jean de la Roche-Morgan lives almost like a peasant in his ruined castle. An old abbé and his niece Véronique share the house and its poverty. A family story about a treasure tests what each of them hopes to recover."},
+      porque: {"es": "Una comedia en verso que reúne ternura, ingenio y una mirada irónica a las glorias heredadas. Uno de los versos del abate volvió a aparecer años después en la polémica entre Paul Groussac y Rubén Darío.", "en": "A verse comedy that brings together tenderness, wit and an ironic view of inherited glory. A line spoken by the abbé resurfaced years later in the literary debate between Paul Groussac and Rubén Darío."},
+      imagen: {"src": "img/portadas/coppee-el-tesoro.jpg", "credito": {"es": "Jean-Baptiste Greuze, «La novia del pueblo», 1761", "en": "Jean-Baptiste Greuze, “The Village Bride”, 1761"}, "url": "https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Greuze_-_The_Village_Agreement.jpg"},
+      citas: [
+        "que a todo derecho en este mundo le acompaña un deber.",
+        "El pan duro sabe mejor cuando se comparte.",
+        "¿A quién podría imitar para ser original?"
+      ],
+      archivos: {"epub": "libros/coppee-el-tesoro.epub", "pdf": "libros/coppee-el-tesoro.pdf"},
+      fuente: {"texto": "Texto de la recopilación Théâtre, 1879–1881, Alphonse Lemerre, pp. 2–49, en la transcripción de Théâtre Classique. Primera edición independiente en 1879.", "url": "https://www.theatre-classique.fr/pages/pdf/COPPEE_TRESOR.pdf"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana preparada para Proyecto Fénix, en verso libre, con las réplicas y acotaciones del original.", "en": "Spanish translation prepared for Proyecto Fénix in free verse, retaining the original dialogue and stage directions."},
+      parecidos: ["benson-misterio-de-la-natividad", "thompson-canciones-de-hermanas", "newman-the-dream-of-gerontius"]
+    },
+    {
+      id: "delarue-mardrus-cuento-de-navidad",
+      titulo: "Cuento de Navidad",
+      autor: "Lucie Delarue-Mardrus",
+      anio: "1920–1929",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "En Nochebuena, Isabelle intenta regalarle a su hijo Edmond un rato de alegría pese a la pobreza y al miedo que han quedado en casa. Le habla de Papá Noel y de un abrigo lleno de estrellas. El niño espera encontrar señales de su visita en el jardín nevado.", "en": "On Christmas Eve, Isabelle tries to give her son Edmond a moment of joy despite the poverty and fear left in their house. She tells him about Father Christmas and his coat covered with stars. The boy hopes to find signs of his visit in the snow-covered garden."},
+      porque: {"es": "Un cuento breve de Navidad que no disimula la dureza de lo que vive una madre. Su final mira la misma escena con los ojos del hijo y descubre en ella otra cosa.", "en": "A short Christmas story that does not hide the harshness of a mother's circumstances. Its ending sees the same scene through the eyes of her child and discovers something else there."},
+      imagen: {"src": "img/portadas/delarue-mardrus-cuento-de-navidad.jpg", "credito": {"es": "Claude Monet, «La urraca», 1868–1869 (Musée d’Orsay)", "en": "Claude Monet, “The Magpie”, 1868–1869 (Musée d’Orsay)"}, "url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg"},
+      citas: [
+        "¡Es tan fuerte una madre que estrecha a su hijo contra el corazón!",
+        "¡A Papá Noel se le cayeron en el jardín las estrellas de su abrigo!",
+        "Pero eran lágrimas de alegría."
+      ],
+      archivos: {"epub": "libros/delarue-mardrus-cuento-de-navidad.epub", "pdf": "libros/delarue-mardrus-cuento-de-navidad.pdf"},
+      fuente: {"texto": "Conte de Noël, folleto francés catalogado por la Bibliothèque nationale de France c. 1920–1929. Testigo de traducción: transcripción íntegra de la Bibliothèque numérique romande.", "url": "https://ebooks-bnr.com/ebooks/html/delarue_mardrus_conte_noel.html"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana preparada para Proyecto Fénix a partir del texto francés de Lucie Delarue-Mardrus.", "en": "Spanish translation prepared for Proyecto Fénix from the French text by Lucie Delarue-Mardrus."},
+      parecidos: ["benson-misterio-de-la-natividad", "thompson-canciones-de-hermanas", "newman-the-dream-of-gerontius"]
+    },
+    {
+      id: "huysmans-el-barrio-de-notre-dame",
+      titulo: "El barrio de Notre-Dame",
+      autor: "J.-K. Huysmans",
+      anio: "1905",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Huysmans recorre la catedral de Notre-Dame y las calles que la rodean en el París de principios del siglo XX. Mira con recelo las restauraciones y busca, en rincones menos visitados, rastros de otros tiempos. El paseo reúne arquitectura, historia, memoria y la ironía de un observador nada complaciente.", "en": "Huysmans walks through Notre-Dame Cathedral and the streets around it in early twentieth-century Paris. Wary of the restorations, he searches for traces of earlier ages in less visited corners. The walk combines architecture, history, memory and the irony of an unsparing observer."},
+      porque: {"es": "Para quien quiera conocer el reverso de una catedral famosa, más allá de sus fachadas. Huysmans se fija tanto en una aldaba o una calleja como en los arbotantes.", "en": "For readers who want to see the other side of a famous cathedral, beyond its facades. Huysmans notices a door-knocker or a narrow lane as readily as a flying buttress."},
+      imagen: {"src": "img/portadas/huysmans-el-barrio-de-notre-dame.jpg", "credito": {"es": "Eugène Béjot, «El quai de l’Archevêché y Notre-Dame», 1923 (Musée Carnavalet; reproducción CC0 de Paris Musées)", "en": "Eugène Béjot, “The Quai de l’Archevêché and Notre-Dame”, 1923 (Musée Carnavalet; CC0 reproduction by Paris Musées)"}, "url": "https://commons.wikimedia.org/wiki/File:Le_quai_de_l%27Archev%C3%AAch%C3%A9_et_Notre-Dame%2C_G.10199%283%29.jpg"},
+      citas: [
+        "Es una basílica invernal.",
+        "Ahí está la gloria de Notre-Dame de París y no en sus alabadas fachadas.",
+        "Un París desconocido yace allí, en ese reverso de la rue du Cloître."
+      ],
+      archivos: {"epub": "libros/huysmans-el-barrio-de-notre-dame.epub", "pdf": "libros/huysmans-el-barrio-de-notre-dame.pdf"},
+      fuente: {"texto": "Le Quartier Notre-Dame, París, Librairie de la Collection des Dix, A. Romagnol, 1905. Texto de la edición autónoma según la transcripción de huysmans.org.", "url": "https://huysmans.org/notre.htm"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana íntegra de la edición autónoma de 1905 preparada para Proyecto Fénix.", "en": "Complete Spanish translation of the standalone 1905 edition prepared for Proyecto Fénix."},
+      parecidos: ["newman-the-dream-of-gerontius", "benson-misterio-de-la-natividad", "thompson-canciones-de-hermanas"]
+    },
+    {
+      id: "jammes-la-navidad-de-mis-hijos",
+      titulo: "La Navidad de mis hijos",
+      autor: "Francis Jammes",
+      anio: "1919",
+      idioma: "es",
+      categoria: "teatro",
+      recomendado: false,
+      resumen: {"es": "En vísperas de Navidad, los hijos del poeta Francis Jammes preguntan cómo fue el nacimiento de Jesús. Un paseo por el pueblo transforma el relato que acaban de oír en una aventura inesperada para el pequeño Peupeu. La obra mezcla diálogo familiar y escenas breves ambientadas en el Béarn.", "en": "On Christmas Eve, the children of the poet Francis Jammes ask what Jesus's birth was like. A walk through the village turns the story they have just heard into an unexpected adventure for little Peupeu. The play blends family dialogue with short scenes set in Béarn."},
+      porque: {"es": "Para leer en familia durante el Adviento. Jammes escucha a los niños con humor y deja que su imaginación cambie lo que los adultos dan por sabido.", "en": "For families to read together during Advent. Jammes listens to children with humour, letting their imagination change what adults take for granted."},
+      imagen: {"src": "img/portadas/jammes-la-navidad-de-mis-hijos.jpg", "credito": {"es": "Gerrit van Honthorst, «Adoración del Niño», hacia 1620", "en": "Gerrit van Honthorst, “Adoration of the Child”, c. 1620"}, "url": "https://commons.wikimedia.org/wiki/File:Gherardo_delle_Notti_o_Gheritt_van_Hontorst_-_Adorazione_del_Bambino_-_Google_Art_Project.jpg"},
+      citas: [
+        "Quiero que sea Navidad ahora mismo",
+        "Son los tres Reyes Sabios y sus caballos jorobados",
+        "Vi al Niño Jesús en la tabla"
+      ],
+      archivos: {"epub": "libros/jammes-la-navidad-de-mis-hijos.epub", "pdf": "libros/jammes-la-navidad-de-mis-hijos.pdf"},
+      fuente: {"texto": "La Noël de mes enfants, Paris, Édouard-Joseph, 1919. Edición histórica digitalizada (dominio público).", "url": "https://archive.org/details/laneldemesenf00jamm"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana preparada para Proyecto Fénix a partir de la edición francesa de 1919.", "en": "Spanish translation prepared for Proyecto Fénix from the 1919 French edition."},
+      parecidos: ["benson-misterio-de-la-natividad", "thompson-canciones-de-hermanas", "newman-the-dream-of-gerontius"]
+    },
+    {
+      id: "jammes-una-virgen",
+      titulo: "Una virgen",
+      autor: "Francis Jammes",
+      anio: "1919",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Tras la muerte de su abuela, Madeleine se queda a vivir con su madre viuda. Los años pasan entre las estaciones del huerto y los recuerdos que guarda un misal de familia. El relato la acompaña cuando la vida que había imaginado se aparta de la que le tocó vivir.", "en": "After her grandmother's death, Madeleine lives with her widowed mother. Years pass through the seasons of the orchard and the memories kept in a family missal. The story follows her as the life she once imagined gives way to the life she must live."},
+      porque: {"es": "Para quien disfrute de los relatos breves en que los objetos cotidianos cargan con la memoria de una familia. El estribillo da a la prosa de Jammes el ritmo de una canción.", "en": "For readers who enjoy short fiction in which ordinary objects hold a family's memories. The recurring refrain gives Jammes's prose the rhythm of a song."},
+      imagen: {"src": "img/portadas/jammes-una-virgen.jpg", "credito": {"es": "Jules Breton, «El canto de la alondra», 1884", "en": "Jules Breton, “The Song of the Lark”, 1884"}, "url": "https://commons.wikimedia.org/wiki/File:Jules_Breton,_le_chant_de_l%27alouette.1884.jpg"},
+      citas: [
+        "Madeleine prefiere las hojas de mayo a las de ese libro.",
+        "Y aun cuando lloramos juntas, no estamos tristes.",
+        "No es fácil nuestra vida, pero nos queremos tanto que somos felices."
+      ],
+      archivos: {"epub": "libros/jammes-una-virgen.epub", "pdf": "libros/jammes-una-virgen.pdf"},
+      fuente: {"texto": "Une vierge, París, Édouard-Joseph, 1919, pp. 9–31. Facsímil y transcripción de la edición histórica.", "url": "https://fr.wikisource.org/wiki/Livre:Jammes_-_Une_vierge,_1919.djvu"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana preparada para Proyecto Fénix a partir de la edición francesa de 1919.", "en": "Spanish translation prepared for Proyecto Fénix from the 1919 French edition."},
+      parecidos: ["thompson-canciones-de-hermanas", "benson-misterio-de-la-natividad", "newman-the-dream-of-gerontius"]
+    },
+    {
+      id: "loyola-ante-el-santisimo",
+      titulo: "Ante el Santísimo",
+      autor: "Madre Mary Loyola",
+      anio: "1904",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Cuarenta meditaciones para la visita al Santísimo Sacramento. La madre Mary Loyola trata asuntos tan distintos como la gratitud, la amistad, la oración en la oscuridad y el duelo. Herbert Thurston, S. J., presenta el libro y recuerda la historia de esta devoción.", "en": "Forty meditations for visits to the Blessed Sacrament. Mother Mary Loyola reflects on gratitude, friendship, prayer in darkness and bereavement. Herbert Thurston, S.J., introduces the book and recalls the history of the devotion."},
+      porque: {"es": "Se puede abrir por la meditación que más sirva en ese momento, sin seguir un orden. Alterna conversación, pasajes bíblicos y versos, y parte a menudo de circunstancias ordinarias.", "en": "Readers can turn to whichever meditation speaks to the occasion, without following a set order. It alternates conversation, Bible passages and verse, often beginning with ordinary circumstances."},
+      imagen: {"src": "img/portadas/loyola-ante-el-santisimo.jpg", "credito": {"es": "Giovanni Battista Tiepolo, «La visión de san Pascual Bailón», 1767–1769 (Museo del Prado)", "en": "Giovanni Battista Tiepolo, “The Vision of Saint Paschal Baylon”, 1767–1769 (Museo del Prado)"}, "url": "https://commons.wikimedia.org/wiki/File:La_visi%C3%B3n_de_san_Pascual_Bail%C3%B3n.jpg"},
+      citas: [
+        "Tu amistad es única en la perfecta franqueza y confianza que admite de ambas partes.",
+        "Solo a un Amigo podemos decirle eso.",
+        "La vida es una escuela, ni más ni menos."
+      ],
+      archivos: {"epub": "libros/loyola-ante-el-santisimo.epub", "pdf": "libros/loyola-ante-el-santisimo.pdf"},
+      fuente: {"texto": "Before the Most Holy (Coram Sanctissimo), St. Louis, B. Herder; Londres, Sands & Co., 1904. Edición de Herbert Thurston, S. J.", "url": "https://www.gutenberg.org/ebooks/76888"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana de la edición de 1904 preparada para Proyecto Fénix.", "en": "Spanish translation of the 1904 edition prepared for Proyecto Fénix."},
+      parecidos: ["newman-the-dream-of-gerontius", "imitacion-de-cristo", "benson-misterio-de-la-natividad"]
+    },
+    {
+      id: "meynell-el-color-de-la-vida",
+      titulo: "El color de la vida",
+      autor: "Alice Meynell",
+      anio: "1897",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Catorce ensayos que parten de una nube, un jardín, el teatro, una mirada o un recuerdo de la infancia. Alice Meynell observa lo que suele pasar inadvertido y discute las convenciones que impiden verlo. Londres, el paisaje y la pintura de Corot vuelven a lo largo del libro.", "en": "Fourteen essays that begin with a cloud, a garden, a performance, a glance or a childhood memory. Alice Meynell notices what usually goes unseen and questions the conventions that keep people from seeing it. London, landscape and Corot's paintings recur throughout the volume."},
+      porque: {"es": "Para quien disfrute de una ensayista capaz de pasar de la hierba de una vereda a una idea sobre la belleza, sin perder de vista la hierba. Sus páginas sobre Eleonora Duse y sobre la lentitud teatral funcionan como dos lecturas que se responden.", "en": "For readers who enjoy an essayist who can go from grass by the pavement to a thought about beauty without losing sight of the grass. Her essays on Eleonora Duse and theatrical slowness speak to each other."},
+      imagen: {"src": "img/portadas/meynell-el-color-de-la-vida.jpg", "credito": {"es": "Camille Corot, «Recuerdo de Mortefontaine», 1864 (Louvre)", "en": "Camille Corot, “Recollection of Mortefontaine”, 1864 (Louvre)"}, "url": "https://commons.wikimedia.org/wiki/File:Souvenir_de_Mortefontaine_-_Jean-Baptiste_Camille_Corot_-_Mus%C3%A9e_du_Louvre_Peintures_MI_692_bis_-_photo_2.jpg"},
+      citas: [
+        "La actuación tiene una técnica, pero no una convención.",
+        "El verso es un vuelo.",
+        "La infancia misma es la Antigüedad, la única Antigüedad de cada hombre."
+      ],
+      archivos: {"epub": "libros/meynell-el-color-de-la-vida.epub", "pdf": "libros/meynell-el-color-de-la-vida.pdf"},
+      fuente: {"texto": "The Colour of Life and Other Essays on Things Seen and Heard, John Lane, 1897. Transcripción de David Price en Project Gutenberg.", "url": "https://www.gutenberg.org/ebooks/1205"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana de los catorce ensayos de la edición John Lane de 1897, preparada para Proyecto Fénix.", "en": "Spanish translation of all fourteen essays from the 1897 John Lane edition, prepared for Proyecto Fénix."},
+      parecidos: ["thompson-canciones-de-hermanas", "newman-the-dream-of-gerontius", "belloc-la-iglesia-catolica-y-la-historia"]
+    },
+    {
+      id: "sully-prudhomme-la-revuelta-de-las-flores",
+      titulo: "La revuelta de las flores",
+      autor: "Sully Prudhomme",
+      anio: "1874",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "La Rosa se queja de un mundo que todavía cultiva las flores, pero ya no las honra. La noticia se extiende por los campos y las flores se rebelan. Esta fábula en verso imagina lo que perderían los hombres si desaparecieran de su vida el color y la belleza que daban por descontados.", "en": "The Rose laments a world that still cultivates flowers but no longer honours them. The news spreads through the fields and the flowers rebel. This verse fable imagines what people would lose if the colour and beauty they take for granted disappeared from their lives."},
+      porque: {"es": "Una manera poco habitual de leer al primer Premio Nobel de Literatura: a través de una fábula en la que discuten las flores. La protesta de la amapola y el desenlace dejan ver su humor y su manera de hablar del arte.", "en": "An unusual way to read the first Nobel laureate in literature: a fable in which flowers argue. The poppy's protest and the ending show his humour and his way of thinking about art."},
+      imagen: {"src": "img/portadas/sully-prudhomme-la-revuelta-de-las-flores.jpg", "credito": {"es": "Claude Monet, «Amapolas», 1873 (Musée d’Orsay)", "en": "Claude Monet, “Poppies”, 1873 (Musée d’Orsay)"}, "url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_037.jpg"},
+      citas: [
+        "¡todavía me cultivan, ya no me honran!",
+        "sin flores la alegría no tiene emblema",
+        "¡La rosa ha vuelto a florecer!"
+      ],
+      archivos: {"epub": "libros/sully-prudhomme-la-revuelta-de-las-flores.epub", "pdf": "libros/sully-prudhomme-la-revuelta-de-las-flores.pdf"},
+      fuente: {"texto": "La Révolte des fleurs, París, Alphonse Lemerre, 1874. Traducción a partir del testigo Lemerre de 1900, pp. 165–183.", "url": "https://fr.wikisource.org/w/index.php?title=La_R%C3%A9volte_des_fleurs&oldid=14446893"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana en verso libre de la obra completa, preparada para Proyecto Fénix.", "en": "Complete Spanish free-verse translation prepared for Proyecto Fénix."},
+      parecidos: ["thompson-canciones-de-hermanas", "newman-the-dream-of-gerontius", "benson-misterio-de-la-natividad"]
+    },
+    {
+      id: "bloy-la-resurreccion-de-villiers",
+      titulo: "La resurrección de Villiers de l’Isle-Adam",
+      autor: "Léon Bloy",
+      anio: "1906",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "En 1906, una maqueta para un monumento al escritor Villiers de l’Isle-Adam le da a Léon Bloy ocasión de evocarlo. Bloy funde recuerdos personales con lecturas de sus libros y una reflexión sobre la imaginación y la fe. El elogio se vuelve invectiva contra la indiferencia de una sociedad que dejó morir pobre al poeta.", "en": "In 1906, a model for a monument to the writer Villiers de l’Isle-Adam prompts Léon Bloy to summon him back to life. Bloy weaves together personal recollections, readings of Villiers's books and reflections on imagination and faith. The tribute turns into an indictment of a society that let the poet die in poverty."},
+      porque: {"es": "Para leer a Bloy como crítico literario, amigo y polemista en un mismo texto. El ensayo también ofrece una puerta de entrada a las ficciones de Villiers, desde *La Eva futura* hasta *Axël*.", "en": "An encounter with Bloy as literary critic, friend and polemicist in the same text. The essay also opens a door into Villiers’s fiction, from *The Future Eve* to *Axël*."},
+      imagen: {"src": "img/portadas/bloy-la-resurreccion-de-villiers.jpg", "credito": {"es": "Frédéric Brou, maqueta del monumento a Villiers de l’Isle-Adam, 1906 (Musée Carnavalet; fotografía CC0 Paris Musées)", "en": "Frédéric Brou, model for the Villiers de l’Isle-Adam monument, 1906 (Musée Carnavalet; CC0 photograph by Paris Musées)"}, "url": "https://commons.wikimedia.org/wiki/File:La_gloire_tirant_Auguste_de_Villiers_de_l%27Isle_Adam_%281838-1889%29_de_son_sommeil_%C3%A9ternel%2C_S3490%282%29.jpg"},
+      citas: [
+        "Los cristianos no creen en la muerte.",
+        "Nunca quiso que se le hablara de «otra patria que el exilio»",
+        "He visto llorar a ese hombre al acordarse de Nuestro Señor Jesucristo, de quien podía creerse separado por cuarenta abismos."
+      ],
+      archivos: {"epub": "libros/bloy-la-resurreccion-de-villiers.epub", "pdf": "libros/bloy-la-resurreccion-de-villiers.pdf"},
+      fuente: {"texto": "La Résurrection de Villiers de l’Isle-Adam, París, Librairie E. Lecampion, A. Blaizot, editor, 1906. Facsímil de la Bibliothèque nationale de France.", "url": "https://gallica.bnf.fr/ark:/12148/bpt6k1138997"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana del impreso autónomo de 1906 para Proyecto Fénix, con el frontispicio original.", "en": "Spanish translation of the standalone 1906 edition for Proyecto Fénix, including the original frontispiece."},
+      parecidos: ["newman-the-dream-of-gerontius", "thompson-canciones-de-hermanas", "benson-misterio-de-la-natividad"]
+    },
+    {
+      id: "belloc-chesterton-walsh-historia-catolica-y-anticatolica",
+      titulo: "Historia católica y anticatólica",
+      autor: "Hilaire Belloc, G. K. Chesterton y James J. Walsh",
+      anio: "c. 1920",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Cuatro ensayos breves sobre la enseñanza y la divulgación de la historia desde una perspectiva católica. Belloc examina los manuales, Chesterton plantea sus tesis para el debate y Walsh aborda errores repetidos y el uso de fuentes de segunda mano. El volumen reproduce completa una publicación de The America Press de comienzos del siglo XX.", "en": "Four short essays on the teaching and popular telling of history from a Catholic perspective. Belloc looks at textbooks, Chesterton sets out theses for debate, and Walsh addresses repeated errors and the use of second-hand sources. The volume reproduces an early twentieth-century America Press publication in full."},
+      porque: {"es": "Una muestra del debate católico de su época sobre cómo se escribe y se enseña la historia. También invita a preguntar qué se conoce por las fuentes y qué se repite por costumbre.", "en": "A sample of the Catholic debate of its time about how history is written and taught. It also asks what is known from sources and what is repeated out of habit."},
+      imagen: {"src": "img/portadas/belloc-chesterton-walsh-historia-catolica-y-anticatolica.jpg", "credito": {"es": "Jan van Eyck, «San Jerónimo en su estudio», hacia 1435 (Detroit Institute of Arts, 25.4)", "en": "Jan van Eyck, “Saint Jerome in His Study”, c. 1435 (Detroit Institute of Arts, 25.4)"}, "url": "https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_-_Saint_Jerome_in_His_Study_DIA.jpg"},
+      citas: [
+        "Los hechos que decidimos contar y el orden en que los contamos determinan el cuadro que presentamos.",
+        "La historia anticatólica confiesa constantemente un error antiguo al lanzar uno nuevo.",
+        "No hablen nunca contra los jesuitas sin conocer por lo menos a uno."
+      ],
+      archivos: {"epub": "libros/belloc-chesterton-walsh-historia-catolica-y-anticatolica.epub", "pdf": "libros/belloc-chesterton-walsh-historia-catolica-y-anticatolica.pdf"},
+      fuente: {"texto": "Catholic and Anti-Catholic History, Nueva York, The America Press, hacia 1920. Impreso catalogado por su primer ensayo y transcripción completa en Pamphlets.info.", "url": "https://archive.org/details/catholictruthinh00belluoft"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana del volumen histórico de cuatro ensayos, preparada para Proyecto Fénix.", "en": "Spanish translation of the historical volume of four essays, prepared for Proyecto Fénix."},
+      parecidos: ["belloc-la-iglesia-catolica-y-la-historia", "newman-the-dream-of-gerontius", "benson-misterio-de-la-natividad"]
     }
   ],
 
@@ -8416,6 +8636,7 @@ window.FENIX = {
     { id: "juan-de-la-cruz-poesias", porque: "el índice solo cruza con las «Poesías» de Juan Ramón Jiménez, otra obra" },
   ],
   distintos: [
+    { ids: ["belloc-la-iglesia-catolica-y-la-historia", "belloc-chesterton-walsh-historia-catolica-y-anticatolica"], porque: "obras distintas: libro de Belloc solo (Macmillan, 1926) y folleto colectivo de The America Press (c. 1920)" },
     { ids: ["poe-el-escarabajo-de-oro", "poe-el-escarabajo-de-oro-y-otros-cuentos"], porque: "el cuento solo, en la traducción de Cano y Cueto, y una antología de ocho cuentos de Poe que lo incluye" },
     { ids: ["calderon-la-vida-es-sueno", "calderon-auto-de-la-vida-es-sueno"], porque: "obras distintas: la comedia (1635) y el auto sacramental del mismo título" },
     { ids: ["juan-de-la-cruz-cantico-espiritual", "juan-de-la-cruz-cantico-espiritual-a"], porque: "dos redacciones del autor con texto propio: la de cuarenta canciones (B) y la de Sanlúcar, de treinta y nueve (A)" },

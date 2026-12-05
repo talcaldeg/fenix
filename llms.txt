@@ -107,6 +107,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [El arte de aprovechar nuestras faltas - Joseph Tissot (1894)](https://talcaldeg.github.io/fenix/libro/tissot-el-arte-de-aprovechar-nuestras-faltas/) - Joseph Tissot reúne enseñanzas de san Francisco de Sales sobre cómo volver a levantarse después de una falta sin quedarse en el desaliento. Descarga gratuita en EPUB y PDF.
 - [El abandono de sí mismo en la Providencia divina - Jean-Pierre de Caussade (atribuido) (1861)](https://talcaldeg.github.io/fenix/libro/caussade-el-abandono-de-si-mismo-en-la-providencia-divina/) - Tratado de espiritualidad sobre la confianza en Dios y la acogida de su voluntad en las ocupaciones y dificultades de cada día. Descarga gratuita en EPUB y PDF.
 - [Cántico espiritual (redacción A) - San Juan de la Cruz (1584)](https://talcaldeg.github.io/fenix/libro/juan-de-la-cruz-cantico-espiritual-a/) - En treinta y nueve canciones, el alma busca al Amado, pregunta por Él a las criaturas y llega a la unión que san Juan de la Cruz llama matrimonio espiritual. Descarga gratuita en EPUB y PDF.
+- [Ante el Santísimo - Madre Mary Loyola (1904)](https://talcaldeg.github.io/fenix/libro/loyola-ante-el-santisimo/) - Cuarenta meditaciones para la visita al Santísimo Sacramento. Descarga gratuita en EPUB y PDF.
 
 ## Novelas
 
@@ -250,6 +251,8 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [¿Cuánta tierra necesita un hombre? - León Tolstói (1886)](https://talcaldeg.github.io/fenix/libro/tolstoi-cuanta-tierra-necesita-un-hombre/) - Pajom, un campesino convencido de que con más tierra resolverá todos sus problemas, acepta una oferta que parece no tener límite. Descarga gratuita en EPUB y PDF.
 - [La muerte de Iván Ilich - León Tolstói (1886)](https://talcaldeg.github.io/fenix/libro/tolstoi-la-muerte-de-ivan-ilich/) - Un juez de carrera ascendente cae gravemente enfermo. Descarga gratuita en EPUB y PDF.
 - [El escarabajo de oro y otros cuentos - Edgar Allan Poe (Siglo XIX)](https://talcaldeg.github.io/fenix/libro/poe-el-escarabajo-de-oro-y-otros-cuentos/) - Ocho cuentos de Poe, desde el enigma del escarabajo de oro hasta las historias de misterio de Valdemar, el retrato oval, Eleonora y otras cuatro narraciones. Descarga gratuita en EPUB y PDF.
+- [Cuento de Navidad - Lucie Delarue-Mardrus (1920–1929)](https://talcaldeg.github.io/fenix/libro/delarue-mardrus-cuento-de-navidad/) - En Nochebuena, Isabelle intenta regalarle a su hijo Edmond un rato de alegría pese a la pobreza y al miedo que han quedado en casa. Descarga gratuita en EPUB y PDF.
+- [Una virgen - Francis Jammes (1919)](https://talcaldeg.github.io/fenix/libro/jammes-una-virgen/) - Tras la muerte de su abuela, Madeleine se queda a vivir con su madre viuda. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 
@@ -307,6 +310,8 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [El laberinto de Creta - Tirso de Molina (1638)](https://talcaldeg.github.io/fenix/libro/tirso-de-molina-el-laberinto-de-creta/) - Atenas debe entregar siete jóvenes al Minotauro. Descarga gratuita en EPUB y PDF.
 - [El colmenero divino - Tirso de Molina (1635)](https://talcaldeg.github.io/fenix/libro/tirso-de-molina-el-colmenero-divino/) - En un valle de pastores, un misterioso labrador quiere devolverle a su Abeja la miel que no puede encontrar en las colmenas del Mundo. Descarga gratuita en EPUB y PDF.
 - [El abanico de Lady Windermere - Oscar Wilde (1893)](https://talcaldeg.github.io/fenix/libro/wilde-el-abanico-de-lady-windermere/) - La noche de su cumpleaños, Lady Windermere sospecha que su marido oculta una relación. Descarga gratuita en EPUB y PDF.
+- [El tesoro - François Coppée (1879)](https://talcaldeg.github.io/fenix/libro/coppee-el-tesoro/) - En 1802, tras volver del exilio, el duque Jean de la Roche-Morgan vive casi como un campesino en su castillo arruinado. Descarga gratuita en EPUB y PDF.
+- [La Navidad de mis hijos - Francis Jammes (1919)](https://talcaldeg.github.io/fenix/libro/jammes-la-navidad-de-mis-hijos/) - En vísperas de Navidad, los hijos del poeta Francis Jammes preguntan cómo fue el nacimiento de Jesús. Descarga gratuita en EPUB y PDF.
 
 ## Poesía
 
@@ -339,6 +344,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Romancero espiritual - Lope de Vega (1720)](https://talcaldeg.github.io/fenix/libro/lope-de-vega-romancero-espiritual/) - Romances de la Navidad y de la Pasión, poemas eucarísticos y un vía crucis ilustrada. Descarga gratuita en EPUB y PDF.
 - [Cuatro soliloquios - Lope de Vega (1612)](https://talcaldeg.github.io/fenix/libro/lope-de-vega-cuatro-soliloquios/) - Cuatro poemas en los que Lope de Vega habla a Cristo crucificado y pasa del dolor por haberlo ofendido a la esperanza de ser perdonado. Descarga gratuita en EPUB y PDF.
 - [Poesías - San Juan de la Cruz (1931)](https://talcaldeg.github.io/fenix/libro/juan-de-la-cruz-poesias/) - Canciones, coplas, glosas y romances de san Juan de la Cruz: de la noche oscura y el diálogo entre el alma y el Esposo a los romances de la Trinidad y del nacimiento de Cristo. Descarga gratuita en EPUB y PDF.
+- [La revuelta de las flores - Sully Prudhomme (1874)](https://talcaldeg.github.io/fenix/libro/sully-prudhomme-la-revuelta-de-las-flores/) - La Rosa se queja de un mundo que todavía cultiva las flores, pero ya no las honra. Descarga gratuita en EPUB y PDF.
 
 ## Ensayo e historia
 
@@ -375,6 +381,10 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Cármides - Platón (trad. Patricio de Azcárate) (siglo IV a. C.)](https://talcaldeg.github.io/fenix/libro/platon-carmides/) - Sócrates vuelve a encontrarse en la palestra con Cármides, a quien todos atribuyen templanza. Descarga gratuita en EPUB y PDF.
 - [Lisis - Platón (trad. Patricio de Azcárate) (siglo IV a. C.)](https://talcaldeg.github.io/fenix/libro/platon-lisis/) - Durante una fiesta en la palestra, Sócrates pregunta a Lisis y Menexenes qué hace que dos personas sean amigas. Descarga gratuita en EPUB y PDF.
 - [Protágoras - Platón (trad. Patricio de Azcárate) (siglo IV a. C.)](https://talcaldeg.github.io/fenix/libro/platon-protagoras/) - Hipócrates quiere aprender con Protágoras. Descarga gratuita en EPUB y PDF.
+- [El barrio de Notre-Dame - J.-K. Huysmans (1905)](https://talcaldeg.github.io/fenix/libro/huysmans-el-barrio-de-notre-dame/) - Huysmans recorre la catedral de Notre-Dame y las calles que la rodean en el París de principios del siglo XX. Descarga gratuita en EPUB y PDF.
+- [El color de la vida - Alice Meynell (1897)](https://talcaldeg.github.io/fenix/libro/meynell-el-color-de-la-vida/) - Catorce ensayos que parten de una nube, un jardín, el teatro, una mirada o un recuerdo de la infancia. Descarga gratuita en EPUB y PDF.
+- [La resurrección de Villiers de l’Isle-Adam - Léon Bloy (1906)](https://talcaldeg.github.io/fenix/libro/bloy-la-resurreccion-de-villiers/) - En 1906, una maqueta para un monumento al escritor Villiers de l’Isle-Adam le da a Léon Bloy ocasión de evocarlo. Descarga gratuita en EPUB y PDF.
+- [Historia católica y anticatólica - Hilaire Belloc, G. K. Chesterton y James J. Walsh (c. 1920)](https://talcaldeg.github.io/fenix/libro/belloc-chesterton-walsh-historia-catolica-y-anticatolica/) - Cuatro ensayos breves sobre la enseñanza y la divulgación de la historia desde una perspectiva católica. Descarga gratuita en EPUB y PDF.
 
 ## Sitio
 
