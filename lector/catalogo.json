@@ -742,6 +742,16 @@
    "portada": "img/portadas/irving-la-leyenda-de-sleepy-hollow.jpg"
   },
   {
+   "id": "moratin-origenes-teatro-espanol",
+   "idioma": "es",
+   "titulo": "Orígenes del teatro español",
+   "autor": "Leandro Fernández de Moratín",
+   "epub": "libros/moratin-origenes-teatro-espanol.epub",
+   "bytes": 786061,
+   "sha": "d88ba70a87e7307af9e152f9cb718f29098bb4382cd1a394ab0df11507f7cca4",
+   "portada": "img/portadas/moratin-origenes-teatro-espanol.jpg"
+  },
+  {
    "id": "poe-metzengerstein",
    "idioma": "es",
    "titulo": "Metzengerstein",
@@ -5800,6 +5810,26 @@
    "bytes": 642906,
    "sha": "a9880b30cc771d4913b738f845dcdccc997976f1103ffd829b5f669f84256452",
    "portada": "img/portadas/hazlitt-lectures-on-the-english-poets.jpg"
+  },
+  {
+   "id": "chesterton-the-superstition-of-divorce",
+   "idioma": "en",
+   "titulo": "The Superstition of Divorce",
+   "autor": "G. K. Chesterton",
+   "epub": "libros/chesterton-the-superstition-of-divorce.epub",
+   "bytes": 444843,
+   "sha": "fcb6c7fbce7f4e913d2ef6c05004fbaf24b368ed2c8a21dfdaae72809426afe8",
+   "portada": "img/portadas/chesterton-the-superstition-of-divorce.jpg"
+  },
+  {
+   "id": "blackmore-lorna-doone",
+   "idioma": "en",
+   "titulo": "Lorna Doone: A Romance of Exmoor",
+   "autor": "R. D. Blackmore",
+   "epub": "libros/blackmore-lorna-doone.epub",
+   "bytes": 841703,
+   "sha": "e3163f9e2d9ae41d03ce9e089a04b1e328afc5c9b0dabf723bf80208fcee518d",
+   "portada": "img/portadas/blackmore-lorna-doone.jpg"
   }
  ]
 }
