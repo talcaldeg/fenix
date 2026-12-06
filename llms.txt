@@ -604,6 +604,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [The Deserted Village - Oliver Goldsmith (1770)](https://talcaldeg.github.io/fenix/libro/goldsmith-the-deserted-village/) - The poet returns in memory to Auburn, its school, preacher and gathering places. Descarga gratuita en EPUB y PDF.
 - [Árboles y otros poemas - Joyce Kilmer (1914)](https://talcaldeg.github.io/fenix/libro/kilmer-arboles-y-otros-poemas/) - Treinta y dos poemas de Joyce Kilmer, desde el soneto a su madre hasta la evocación del novelista Walter Scott. Descarga gratuita en EPUB y PDF.
 - [Versos para niños - John Banister Tabb (1899)](https://talcaldeg.github.io/fenix/libro/tabb-versos-para-ninos/) - Este cuaderno reúne poemas breves de John Banister Tabb. Descarga gratuita en EPUB y PDF.
+- [Breve libro de veinticuatro villancicos - Katharine Tynan (1907)](https://talcaldeg.github.io/fenix/libro/tynan-veinticuatro-villancicos/) - Katharine Tynan reúne veinticuatro poemas de Navidad y de otras fiestas. Descarga gratuita en EPUB y PDF.
 
 ## Ensayo e historia
 

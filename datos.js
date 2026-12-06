@@ -15921,6 +15921,28 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Traducción íntegra del acto único y del reparto del ejemplar revisado, con los parlamentos dispuestos en verso.", "en": "Complete Spanish translation of the single act and cast list of the revised edition, with the dialogue laid out in verse."},
       parecidos: ["benson-misterio-de-la-natividad", "calderon-el-principe-constante", "calderon-el-magico-prodigioso"]
+    },
+    {
+      id: "tynan-veinticuatro-villancicos",
+      titulo: "Breve libro de veinticuatro villancicos",
+      autor: "Katharine Tynan",
+      anio: "1907",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "Katharine Tynan reúne veinticuatro poemas de Navidad y de otras fiestas. Un reyezuelo canta cerca del pesebre, los pastores ven arrodillarse a los animales en la nieve y Orión cuenta lo que vio desde el cielo. El libro va de las canciones de cuna de María al duelo de una madre y al amanecer de Pascua.", "en": "Katharine Tynan gathers twenty-four poems for Christmas and other feasts. A wren sings beside the manger, shepherds watch animals kneel in the snow, and Orion recounts what he saw from the sky. The book moves from Mary's lullabies to a mother's grief and the dawn of Easter."},
+      porque: {"es": "Para leer en voz alta. Los animales tienen sitio en unos poemas en que los hombres cierran sus puertas. Una misma canción de cuna puede sonar a alegría en Belén y a consuelo al cerrar el libro.", "en": "For reading aloud. There is room for the animals in poems where people shut their doors. The same lullaby may sound joyful in Bethlehem and consoling at the close of the book."},
+      imagen: {"src": "img/portadas/tynan-veinticuatro-villancicos.jpg", "credito": {"es": "Giorgione, «La adoración de los pastores», c. 1505-1510. National Gallery of Art, Washington.", "en": "Giorgione, “The Adoration of the Shepherds,” c. 1505–1510. National Gallery of Art, Washington."}, "url": "https://commons.wikimedia.org/wiki/File:Giorgione_-_The_Adoration_of_the_Shepherds_-_Google_Art_Project.jpg"},
+      citas: [
+        "en la tierra, tu reino era un hogar, / un niño, una mujer y un hombre.",
+        "Las estrellas y los ángeles cantan a una / y el cielo está en el establo.",
+        "Por Ti, por Ti, espera una vez más el establo."
+      ],
+      archivos: {"epub": "libros/tynan-veinticuatro-villancicos.epub", "pdf": "libros/tynan-veinticuatro-villancicos.pdf"},
+      fuente: {"texto": "Katharine Tynan, A Little Book of XXIV Carols, Portland, Maine, Thomas B. Mosher, 1907. Facsímil del ejemplar de University of California Libraries.", "url": "https://archive.org/details/littlebookofxxiv00tyna"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana del cuaderno completo de 1907: proemio, veinticuatro poemas y colofón. Conserva versos, estrofas y repeticiones, sin imponer la métrica ni la rima inglesas.", "en": "Spanish translation of the complete 1907 booklet: proem, twenty-four poems, and colophon. It preserves verse lines, stanzas, and refrains without imposing the original metre or rhyme."},
+      parecidos: ["benson-misterio-de-la-natividad", "thompson-canciones-de-hermanas", "newman-the-dream-of-gerontius"]
     }
   ],
 

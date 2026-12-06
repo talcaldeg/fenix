@@ -4112,6 +4112,16 @@
    "portada": "img/portadas/peabody-las-alas.jpg"
   },
   {
+   "id": "tynan-veinticuatro-villancicos",
+   "idioma": "es",
+   "titulo": "Breve libro de veinticuatro villancicos",
+   "autor": "Katharine Tynan",
+   "epub": "libros/tynan-veinticuatro-villancicos.epub",
+   "bytes": 455368,
+   "sha": "f8d27a7ec0035e646b0b79ab86dbb365e904e2a4f667ee5d89ae4bf7bbea1e07",
+   "portada": "img/portadas/tynan-veinticuatro-villancicos.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
