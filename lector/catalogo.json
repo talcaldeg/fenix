@@ -3902,6 +3902,26 @@
    "portada": "img/portadas/galdos-bailen.jpg"
   },
   {
+   "id": "feuillet-el-hada",
+   "idioma": "es",
+   "titulo": "El hada",
+   "autor": "Octave Feuillet",
+   "epub": "libros/feuillet-el-hada.epub",
+   "bytes": 494350,
+   "sha": "a96a447d8ee980c0010e1616652b99c7550d24266cc8c5b60be1e4c7f2479461",
+   "portada": "img/portadas/feuillet-el-hada.jpg"
+  },
+  {
+   "id": "burnett-la-tierra-de-la-flor-azul",
+   "idioma": "es",
+   "titulo": "La tierra de la flor azul",
+   "autor": "Frances Hodgson Burnett",
+   "epub": "libros/burnett-la-tierra-de-la-flor-azul.epub",
+   "bytes": 523909,
+   "sha": "fe0ac131d68750d9455fa550ed08fdb36c2bf17773f1db646027f6deb7626c28",
+   "portada": "img/portadas/burnett-la-tierra-de-la-flor-azul.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",

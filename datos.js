@@ -14491,6 +14491,51 @@ window.FENIX = {
       fuente: {"texto": "Project Gutenberg, n.º 840; texto inglés (dominio público).", "url": "https://www.gutenberg.org/ebooks/840"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/lorna-doone"},
       parecidos: ["porter-the-scottish-chiefs", "manzoni-los-novios", "hugo-los-miserables"]
+    },
+    {
+      id: "feuillet-el-hada",
+      titulo: "El hada",
+      autor: "Octave Feuillet",
+      anio: "1854",
+      idioma: "es",
+      categoria: "teatro",
+      recomendado: false,
+      resumen: {"es": "Un joven conde parisino llega al bosque bretón de Brocéliande para una extraña cita junto a la fuente de Merlín. En lugar del hada que buscaba, encuentra a una señorita de edad, a su criado y un fuego que nadie parece dispuesto a atizar. A lo largo de una sola velada, la conversación, la tormenta y el encargo de visitar a un leñador darán otro sentido a lo que el conde esperaba encontrar.", "en": "A young Parisian count arrives in the Breton forest of Brocéliande for a strange appointment by Merlin’s fountain. Instead of the fairy he is looking for, he finds an elderly lady, her servant, and a fire that nobody seems willing to tend. Over the course of one evening, conversation, the storm, and an errand to visit a woodcutter give new meaning to what the count hoped to find."},
+      porque: {"es": "Una comedia breve para quien disfruta del teatro de equívocos y de las viejas leyendas bretonas. Feuillet deja que el ingenio de sus personajes y un sencillo acto de servicio hagan visible la diferencia entre buscar un prodigio y cambiar de vida.", "en": "A short comedy for readers who enjoy theatrical misunderstandings and old Breton legends. Feuillet lets his characters’ wit and a simple act of service show the difference between seeking a wonder and changing one’s life."},
+      imagen: {"src": "img/portadas/feuillet-el-hada.jpg", "credito": {"es": "Edward Burne-Jones, El encantamiento de Merlín, 1874, Lady Lever Art Gallery", "en": "Edward Burne-Jones, The Beguiling of Merlin, 1874, Lady Lever Art Gallery"}, "url": "https://commons.wikimedia.org/wiki/File:The_Beguiling_of_Merlin_by_Edward_Burne-Jones.jpg"},
+      citas: [
+        "hay una juventud eterna, llamada gracia",
+        "No sé que por haber faltado a un deber quede uno dispensado de todos los demás.",
+        "una sola velada consagrada a agradar al prójimo y a la caridad le ha devuelto ya el apetito y el sueño",
+        "No… Es al ángel."
+      ],
+      archivos: {"epub": "libros/feuillet-el-hada.epub", "pdf": "libros/feuillet-el-hada.pdf"},
+      fuente: {"texto": "Octave Feuillet, «La Fée, Comédie», Revue des Deux Mondes, 15 de abril de 1854, 2.ª serie de la nueva época, t. 6, pp. 375-401; facsímil y transcripción del original de dominio público.", "url": "https://fr.wikisource.org/wiki/La_F%C3%A9e_(Feuillet,_Revue_des_Deux_Mondes)"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del francés sobre el testigo de 1854, con el reparto, las doce escenas, las acotaciones y las tres estrofas de la balada.", "en": "Complete Spanish translation from the 1854 French text, preserving the cast, all twelve scenes, the stage directions, and the three stanzas of the ballad."},
+      parecidos: ["shakespeare-como-gusteis", "calderon-casa-con-dos-puertas", "moratin-el-si-de-las-ninas"]
+    },
+    {
+      id: "burnett-la-tierra-de-la-flor-azul",
+      titulo: "La tierra de la flor azul",
+      autor: "Frances Hodgson Burnett",
+      anio: "1909",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "El rey Amor se cría en un castillo en la montaña, lejos de la miseria y las rencillas de su reino. Al bajar a ocupar el trono, recorre las calles que la corte pretende esconderle y responde con la ley más extraña que ha oído su pueblo: cada persona, hasta el recién nacido, deberá hacer crecer una flor azul.", "en": "King Amor is raised in a mountain castle, far from the misery and quarrels of his kingdom. When he comes down to take the throne, he visits the streets his court tries to keep from him and responds with the strangest law his people have ever heard: everyone, down to the newborn, must grow a blue flower."},
+      porque: {"es": "La autora de El jardín secreto vuelve a imaginar qué puede cambiar cuando alguien aprende a cuidar un pedazo de tierra. Aquí no se trata solo de curar la tristeza de un niño: un reino entero descubre algo que hacer en común, y un niño sin semillas pone a prueba el sentido de la ley.", "en": "The author of The Secret Garden once again asks what can change when someone learns to tend a patch of earth. This time it is not only a child's sadness that is at stake: a whole kingdom finds a thing to do together, and a boy without a single seed puts the meaning of the new law to the test."},
+      imagen: {"src": "img/portadas/burnett-la-tierra-de-la-flor-azul.jpg", "credito": {"es": "Vincent van Gogh, Lirios, 1889, J. Paul Getty Museum", "en": "Vincent van Gogh, Irises, 1889, J. Paul Getty Museum"}, "url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Irises_(1889).jpg"},
+      citas: [
+        "No olvides nunca las estrellas",
+        "No hay tiempo para el odio en el mundo",
+        "tu recompensa será la más dulce, porque tú plantaste sin semillas"
+      ],
+      archivos: {"epub": "libros/burnett-la-tierra-de-la-flor-azul.epub", "pdf": "libros/burnett-la-tierra-de-la-flor-azul.pdf"},
+      fuente: {"texto": "Frances Hodgson Burnett, The Land of the Blue Flower, primera publicación en septiembre de 1909. Traducción del texto de Project Gutenberg n.º 5302, de Juliet Sutherland, Charles Franks y Distributed Proofreaders, cotejado con la sexta impresión (Moffat, Yard and Company, Nueva York, febrero de 1912).", "url": "https://www.gutenberg.org/ebooks/5302"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana íntegra de las dos partes, sin ilustraciones interiores. Conserva las repeticiones que unen el aprendizaje del rey con la ley de la Flor Azul.", "en": "Complete Spanish translation of both parts, without interior illustrations. It retains the repetitions that connect the king's education with the Law of the Blue Flower."},
+      parecidos: ["burnett-el-jardin-secreto", "burnett-la-princesita", "andersen-la-cerillera"]
     }
   ],
 
