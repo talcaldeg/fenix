@@ -4142,6 +4142,16 @@
    "portada": "img/portadas/baring-poemas-1914-1919.jpg"
   },
   {
+   "id": "meynell-los-ninos",
+   "idioma": "es",
+   "titulo": "Los niños",
+   "autor": "Alice Meynell",
+   "epub": "libros/meynell-los-ninos.epub",
+   "bytes": 430258,
+   "sha": "f59e70f82ddda84c3a7509b70d07ab58484b798cc025757fa8f8454b8bfa0ede",
+   "portada": "img/portadas/meynell-los-ninos.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
