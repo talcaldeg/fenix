@@ -3922,6 +3922,166 @@
    "portada": "img/portadas/burnett-la-tierra-de-la-flor-azul.jpg"
   },
   {
+   "id": "stevenson-a-childs-garden-of-verses",
+   "idioma": "en",
+   "titulo": "A Child’s Garden of Verses",
+   "autor": "Robert Louis Stevenson",
+   "epub": "libros/stevenson-a-childs-garden-of-verses.epub",
+   "bytes": 527364,
+   "sha": "0ad1f1e73d455fd6a9e9d59298058389fb571767e5ddbd0e97a35f3d658f98c4",
+   "portada": "img/portadas/stevenson-a-childs-garden-of-verses.jpg"
+  },
+  {
+   "id": "stevenson-st-ives",
+   "idioma": "en",
+   "titulo": "St. Ives",
+   "autor": "Robert Louis Stevenson y Arthur Quiller-Couch",
+   "epub": "libros/stevenson-st-ives.epub",
+   "bytes": 728840,
+   "sha": "909b099f7df1d12e18182ebd273802ee2b87ac569d48248ddaaadb53ca827d09",
+   "portada": "img/portadas/stevenson-st-ives.jpg"
+  },
+  {
+   "id": "stevenson-underwoods",
+   "idioma": "en",
+   "titulo": "Underwoods",
+   "autor": "Robert Louis Stevenson",
+   "epub": "libros/stevenson-underwoods.epub",
+   "bytes": 539044,
+   "sha": "7ed10f2b34d981272ac1d85e330acc1316d47718fdb928940f141f5f5f5802cf",
+   "portada": "img/portadas/stevenson-underwoods.jpg"
+  },
+  {
+   "id": "stevenson-ballads",
+   "idioma": "en",
+   "titulo": "Ballads",
+   "autor": "Robert Louis Stevenson",
+   "epub": "libros/stevenson-ballads.epub",
+   "bytes": 458876,
+   "sha": "3b97c7eb0675320016e9e6c77fdf2627684fd2d525085947656e4ca9ee6906ca",
+   "portada": "img/portadas/stevenson-ballads.jpg"
+  },
+  {
+   "id": "stevenson-songs-of-travel",
+   "idioma": "en",
+   "titulo": "Songs of Travel and Other Verses",
+   "autor": "Robert Louis Stevenson",
+   "epub": "libros/stevenson-songs-of-travel.epub",
+   "bytes": 628771,
+   "sha": "918bfb713ad1000fb96c6d569ced4c897771ea9a5600a5347aa27e68b52a5952",
+   "portada": "img/portadas/stevenson-songs-of-travel.jpg"
+  },
+  {
+   "id": "haggard-pearl-maiden",
+   "idioma": "en",
+   "titulo": "Pearl-Maiden",
+   "autor": "H. Rider Haggard",
+   "epub": "libros/haggard-pearl-maiden.epub",
+   "bytes": 835786,
+   "sha": "ecace85c46beca65a61cfff37984a17e16517e3bc2124c94ecf553e6eaba8304",
+   "portada": "img/portadas/haggard-pearl-maiden.jpg"
+  },
+  {
+   "id": "whittier-snow-bound",
+   "idioma": "en",
+   "titulo": "Snow-Bound: A Winter Idyl",
+   "autor": "John Greenleaf Whittier",
+   "epub": "libros/whittier-snow-bound.epub",
+   "bytes": 501294,
+   "sha": "cb35f0986754c34a32acbfa4b8c8b8b66a9199c54dd99c647b1b391b3ee00564",
+   "portada": "img/portadas/whittier-snow-bound.jpg"
+  },
+  {
+   "id": "lowell-the-vision-of-sir-launfal",
+   "idioma": "en",
+   "titulo": "The Vision of Sir Launfal",
+   "autor": "James Russell Lowell",
+   "epub": "libros/lowell-the-vision-of-sir-launfal.epub",
+   "bytes": 415686,
+   "sha": "abba41a9c569084eef0ae3c02f6d3f9ac06dbfc2a0dab003a843ca7bb329e7da",
+   "portada": "img/portadas/lowell-the-vision-of-sir-launfal.jpg"
+  },
+  {
+   "id": "cowper-the-task",
+   "idioma": "en",
+   "titulo": "The Task",
+   "autor": "William Cowper",
+   "epub": "libros/cowper-the-task.epub",
+   "bytes": 544221,
+   "sha": "58da66ca7530b04ec6ade2fc872e30328cd85858ba3f3a6a38790eff119ce451",
+   "portada": "img/portadas/cowper-the-task.jpg"
+  },
+  {
+   "id": "ingelow-mopsa-the-fairy",
+   "idioma": "en",
+   "titulo": "Mopsa the Fairy",
+   "autor": "Jean Ingelow",
+   "epub": "libros/ingelow-mopsa-the-fairy.epub",
+   "bytes": 588304,
+   "sha": "ffa2a1bdfbfceeece504c027d37611c9a08ed9c34b960577f8f710b5b5d33283",
+   "portada": "img/portadas/ingelow-mopsa-the-fairy.jpg"
+  },
+  {
+   "id": "browne-grannys-wonderful-chair",
+   "idioma": "en",
+   "titulo": "Granny’s Wonderful Chair",
+   "autor": "Frances Browne",
+   "epub": "libros/browne-grannys-wonderful-chair.epub",
+   "bytes": 639745,
+   "sha": "ede787a4a6bf61f91c8172769263fd4bfe16904ea0e052723e030df23a187bb3",
+   "portada": "img/portadas/browne-grannys-wonderful-chair.jpg"
+  },
+  {
+   "id": "de-morgan-the-windfairies-and-other-tales",
+   "idioma": "en",
+   "titulo": "The Windfairies, and Other Tales",
+   "autor": "Mary De Morgan",
+   "epub": "libros/de-morgan-the-windfairies-and-other-tales.epub",
+   "bytes": 545985,
+   "sha": "09aa5f886de79194ba1450cdc285a26753d4518bad9f654c2f7b2612958d089b",
+   "portada": "img/portadas/de-morgan-the-windfairies-and-other-tales.jpg"
+  },
+  {
+   "id": "rossetti-goblin-market-and-other-poems",
+   "idioma": "en",
+   "titulo": "Goblin Market and Other Poems",
+   "autor": "Christina Rossetti",
+   "epub": "libros/rossetti-goblin-market-and-other-poems.epub",
+   "bytes": 439881,
+   "sha": "50c98ef9d8a940b69a8eb8445df47582f323e1b70465ac6e70703c3debce65e6",
+   "portada": "img/portadas/rossetti-goblin-market-and-other-poems.jpg"
+  },
+  {
+   "id": "macdonald-the-golden-key",
+   "idioma": "en",
+   "titulo": "The Golden Key",
+   "autor": "George MacDonald",
+   "epub": "libros/macdonald-the-golden-key.epub",
+   "bytes": 400351,
+   "sha": "02015e3c5c93d585af092b34c1a022b1caf121cf67f8f626eda3ce9f56475258",
+   "portada": "img/portadas/macdonald-the-golden-key.jpg"
+  },
+  {
+   "id": "goldsmith-the-deserted-village",
+   "idioma": "en",
+   "titulo": "The Deserted Village",
+   "autor": "Oliver Goldsmith",
+   "epub": "libros/goldsmith-the-deserted-village.epub",
+   "bytes": 475445,
+   "sha": "aee9b41dea5dada841dee6bbbb103939bf54bec65c3388d4bf274fa4e3c46934",
+   "portada": "img/portadas/goldsmith-the-deserted-village.jpg"
+  },
+  {
+   "id": "ewing-mrs-overtheways-remembrances",
+   "idioma": "en",
+   "titulo": "Mrs. Overtheway’s Remembrances",
+   "autor": "Juliana Horatia Ewing",
+   "epub": "libros/ewing-mrs-overtheways-remembrances.epub",
+   "bytes": 527137,
+   "sha": "59df97410339b316c1ccbe6b0377fe0bd304ec5d351c3a177a7e2757f06c77c0",
+   "portada": "img/portadas/ewing-mrs-overtheways-remembrances.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
@@ -5850,6 +6010,466 @@
    "bytes": 1143126,
    "sha": "956118985c1afd79209a058746b8e17d4d3c600d725699dbd627a82f0125d4b7",
    "portada": "img/portadas/blackmore-lorna-doone.jpg"
+  },
+  {
+   "id": "benson-none-other-gods",
+   "idioma": "en",
+   "titulo": "None Other Gods",
+   "autor": "Robert Hugh Benson",
+   "epub": "libros/benson-none-other-gods.epub",
+   "bytes": 671808,
+   "sha": "850caafe7365fe948f964bdbdd23838835ea8fddf0708492aa55a3bf0c3f982d",
+   "portada": "img/portadas/benson-none-other-gods.jpg"
+  },
+  {
+   "id": "chesterton-magic-a-fantastic-comedy",
+   "idioma": "en",
+   "titulo": "Magic: A Fantastic Comedy",
+   "autor": "G. K. Chesterton",
+   "epub": "libros/chesterton-magic-a-fantastic-comedy.epub",
+   "bytes": 604185,
+   "sha": "3b649f4ceec6e361e72a9532af17a4d314efe75db45aacd48283b4ac189cd513",
+   "portada": "img/portadas/chesterton-magic-a-fantastic-comedy.jpg"
+  },
+  {
+   "id": "chesterton-fancies-versus-fads",
+   "idioma": "en",
+   "titulo": "Fancies Versus Fads",
+   "autor": "G. K. Chesterton",
+   "epub": "libros/chesterton-fancies-versus-fads.epub",
+   "bytes": 628904,
+   "sha": "1ea878c5ef828eb0fe929c7dd86cb2910760c672c129a5b11cd49a2d718e17d3",
+   "portada": "img/portadas/chesterton-fancies-versus-fads.jpg"
+  },
+  {
+   "id": "chesterton-robert-browning",
+   "idioma": "en",
+   "titulo": "Robert Browning",
+   "autor": "G. K. Chesterton",
+   "epub": "libros/chesterton-robert-browning.epub",
+   "bytes": 547985,
+   "sha": "684553a0a3ef7aa9015730b4b30e6faed60503226ef36cc4da6f33a4a2b2c847",
+   "portada": "img/portadas/chesterton-robert-browning.jpg"
+  },
+  {
+   "id": "stevenson-the-master-of-ballantrae-a-winter-s-tale",
+   "idioma": "en",
+   "titulo": "The Master of Ballantrae: A Winter’s Tale",
+   "autor": "Robert Louis Stevenson",
+   "epub": "libros/stevenson-the-master-of-ballantrae-a-winter-s-tale.epub",
+   "bytes": 850143,
+   "sha": "d402de6bde2f136b8120ef4754c4189551747d5737429ec8cf851b10b680aa7b",
+   "portada": "img/portadas/stevenson-the-master-of-ballantrae-a-winter-s-tale.jpg"
+  },
+  {
+   "id": "melville-bartleby-the-scrivener-a-story-of-wall-street",
+   "idioma": "en",
+   "titulo": "Bartleby, the Scrivener: A Story of Wall-Street",
+   "autor": "Herman Melville",
+   "epub": "libros/melville-bartleby-the-scrivener-a-story-of-wall-street.epub",
+   "bytes": 565433,
+   "sha": "d300722c8916118d43afe505d41cee9effae14a620376e32fb0272b4221c4ad5",
+   "portada": "img/portadas/melville-bartleby-the-scrivener-a-story-of-wall-street.jpg"
+  },
+  {
+   "id": "scott-old-mortality",
+   "idioma": "en",
+   "titulo": "Old Mortality",
+   "autor": "Walter Scott",
+   "epub": "libros/scott-old-mortality.epub",
+   "bytes": 2766911,
+   "sha": "32b0c3450b6268db8d11172e2af3b157e826c6afca54f46c61ae082cc44521df",
+   "portada": "img/portadas/scott-old-mortality.jpg"
+  },
+  {
+   "id": "belloc-the-bad-child-s-book-of-beasts",
+   "idioma": "en",
+   "titulo": "The Bad Child's Book of Beasts",
+   "autor": "Hilaire Belloc",
+   "epub": "libros/belloc-the-bad-child-s-book-of-beasts.epub",
+   "bytes": 966901,
+   "sha": "0aebffd346bd23a49016cbefd54cc2c628e1c9f3cc34cf82149156fc14a43255",
+   "portada": "img/portadas/belloc-the-bad-child-s-book-of-beasts.jpg"
+  },
+  {
+   "id": "stevenson-travels-with-a-donkey-in-the-cevennes",
+   "idioma": "en",
+   "titulo": "Travels with a Donkey in the Cévennes",
+   "autor": "Robert Louis Stevenson",
+   "epub": "libros/stevenson-travels-with-a-donkey-in-the-cevennes.epub",
+   "bytes": 704486,
+   "sha": "134f6ba09ffea982629e57dd7913abd3153f8b73c94878bb4bfbd9f930c02f93",
+   "portada": "img/portadas/stevenson-travels-with-a-donkey-in-the-cevennes.jpg"
+  },
+  {
+   "id": "stevenson-the-silverado-squatters",
+   "idioma": "en",
+   "titulo": "The Silverado Squatters",
+   "autor": "Robert Louis Stevenson",
+   "epub": "libros/stevenson-the-silverado-squatters.epub",
+   "bytes": 945167,
+   "sha": "5f70036bb40f94cc2a90c0e2553696eed3e05178b85e4a174a6d6c72568270c9",
+   "portada": "img/portadas/stevenson-the-silverado-squatters.jpg"
+  },
+  {
+   "id": "twain-the-stolen-white-elephant",
+   "idioma": "en",
+   "titulo": "The Stolen White Elephant",
+   "autor": "Mark Twain",
+   "epub": "libros/twain-the-stolen-white-elephant.epub",
+   "bytes": 513575,
+   "sha": "c6f4147719a43504da0ace19f302a849364bc694930cddb9737c617884f6fd72",
+   "portada": "img/portadas/twain-the-stolen-white-elephant.jpg"
+  },
+  {
+   "id": "stevenson-the-merry-men-and-other-tales-and-fables",
+   "idioma": "en",
+   "titulo": "The Merry Men, and Other Tales and Fables",
+   "autor": "Robert Louis Stevenson",
+   "epub": "libros/stevenson-the-merry-men-and-other-tales-and-fables.epub",
+   "bytes": 673356,
+   "sha": "ab0c0150f6ae10b4b198845e99e8312d5c35f9e24171c459a5b89a910eedc988",
+   "portada": "img/portadas/stevenson-the-merry-men-and-other-tales-and-fables.jpg"
+  },
+  {
+   "id": "dickens-barnaby-rudge-a-tale-of-the-riots-of-eighty",
+   "idioma": "en",
+   "titulo": "Barnaby Rudge: A Tale of the Riots of 'Eighty",
+   "autor": "Charles Dickens",
+   "epub": "libros/dickens-barnaby-rudge-a-tale-of-the-riots-of-eighty.epub",
+   "bytes": 57084155,
+   "sha": "e59b1b0a0b2760012886b668f3f5170cd489c863358e6f65e01172fb46fa01af",
+   "portada": "img/portadas/dickens-barnaby-rudge-a-tale-of-the-riots-of-eighty.jpg"
+  },
+  {
+   "id": "melville-redburn-his-first-voyage",
+   "idioma": "en",
+   "titulo": "Redburn: His First Voyage",
+   "autor": "Herman Melville",
+   "epub": "libros/melville-redburn-his-first-voyage.epub",
+   "bytes": 797191,
+   "sha": "8ad54e87205477ee29fbaac09ad9190f6a26238c94281067fa272d583cc36502",
+   "portada": "img/portadas/melville-redburn-his-first-voyage.jpg"
+  },
+  {
+   "id": "scott-redgauntlet-a-tale-of-the-eighteenth-century",
+   "idioma": "en",
+   "titulo": "Redgauntlet: A Tale of the Eighteenth Century",
+   "autor": "Walter Scott",
+   "epub": "libros/scott-redgauntlet-a-tale-of-the-eighteenth-century.epub",
+   "bytes": 896304,
+   "sha": "521a191c2788b5e704436655f9814c889aacd579d2a49cdcb86a74c3163ff81c",
+   "portada": "img/portadas/scott-redgauntlet-a-tale-of-the-eighteenth-century.jpg"
+  },
+  {
+   "id": "dickens-martin-chuzzlewit",
+   "idioma": "en",
+   "titulo": "Martin Chuzzlewit",
+   "autor": "Charles Dickens",
+   "epub": "libros/dickens-martin-chuzzlewit.epub",
+   "bytes": 21045536,
+   "sha": "af3655b6d6ad6fdbe5af0b0870b680af45f215688d9bcad3b9b20515659b10ec",
+   "portada": "img/portadas/dickens-martin-chuzzlewit.jpg"
+  },
+  {
+   "id": "dickens-the-pickwick-papers",
+   "idioma": "en",
+   "titulo": "The Pickwick Papers",
+   "autor": "Charles Dickens",
+   "epub": "libros/dickens-the-pickwick-papers.epub",
+   "bytes": 37219342,
+   "sha": "c3ca3587bbc3202546a5ddabd5418c5d766d0e9ef784c54b0eb7750d181a04f5",
+   "portada": "img/portadas/dickens-the-pickwick-papers.jpg"
+  },
+  {
+   "id": "porter-just-david",
+   "idioma": "en",
+   "titulo": "Just David",
+   "autor": "Eleanor H. Porter",
+   "epub": "libros/porter-just-david.epub",
+   "bytes": 616331,
+   "sha": "e27c0d9769cf9916f6c0d56e7b3ede0ec204c317788a89f476bedbb76c59ab6d",
+   "portada": "img/portadas/porter-just-david.jpg"
+  },
+  {
+   "id": "montgomery-the-blue-castle",
+   "idioma": "en",
+   "titulo": "The Blue Castle",
+   "autor": "L. M. Montgomery",
+   "epub": "libros/montgomery-the-blue-castle.epub",
+   "bytes": 1001281,
+   "sha": "90585cf08005e3e65937b59142ecef09eb2a6b77ff1cf9506286542d6f15ec18",
+   "portada": "img/portadas/montgomery-the-blue-castle.jpg"
+  },
+  {
+   "id": "alcott-a-garland-for-girls",
+   "idioma": "en",
+   "titulo": "A Garland for Girls",
+   "autor": "Louisa May Alcott",
+   "epub": "libros/alcott-a-garland-for-girls.epub",
+   "bytes": 616737,
+   "sha": "ff1ef2a3fdffb04cb8dca8d4e5872e9356765137be303f2fc9afd84b36e53246",
+   "portada": "img/portadas/alcott-a-garland-for-girls.jpg"
+  },
+  {
+   "id": "galdos-7-de-julio",
+   "idioma": "es",
+   "titulo": "7 de julio",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-7-de-julio.epub",
+   "bytes": 689702,
+   "sha": "616113f96a3655f0791aab68886ae880930af47f11034b1735827a7371371b11",
+   "portada": "img/portadas/galdos-7-de-julio.jpg"
+  },
+  {
+   "id": "macdonald-sir-gibbie",
+   "idioma": "en",
+   "titulo": "Sir Gibbie",
+   "autor": "George MacDonald",
+   "epub": "libros/macdonald-sir-gibbie.epub",
+   "bytes": 1131318,
+   "sha": "10e9498b60c9699b7762c59199ee3b170683bbe313923714b0de7b8b5acbf0b5",
+   "portada": "img/portadas/macdonald-sir-gibbie.jpg"
+  },
+  {
+   "id": "montgomery-rilla-of-ingleside",
+   "idioma": "en",
+   "titulo": "Rilla of Ingleside",
+   "autor": "L. M. Montgomery",
+   "epub": "libros/montgomery-rilla-of-ingleside.epub",
+   "bytes": 708907,
+   "sha": "6ce2b315d278bf7433d5489c907e0eb13501335bf9229cb24fb47b8c21d8677c",
+   "portada": "img/portadas/montgomery-rilla-of-ingleside.jpg"
+  },
+  {
+   "id": "montgomery-the-golden-road",
+   "idioma": "en",
+   "titulo": "The Golden Road",
+   "autor": "L. M. Montgomery",
+   "epub": "libros/montgomery-the-golden-road.epub",
+   "bytes": 813885,
+   "sha": "14019a1e7d2ee26723dffef135a77dd3044de4c981e5cb5fc953aec99d868959",
+   "portada": "img/portadas/montgomery-the-golden-road.jpg"
+  },
+  {
+   "id": "galdos-la-novela-en-el-tranvia",
+   "idioma": "es",
+   "titulo": "La novela en el tranvía",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-la-novela-en-el-tranvia.epub",
+   "bytes": 529914,
+   "sha": "a0a1e1ce82bba9a8a4cc4eeb43fc24cfb4ef2abb57ede5b63f0b069e1745891b",
+   "portada": "img/portadas/galdos-la-novela-en-el-tranvia.jpg"
+  },
+  {
+   "id": "alarcon-los-favores-del-mundo",
+   "idioma": "es",
+   "titulo": "Los favores del mundo",
+   "autor": "Juan Ruiz de Alarcón",
+   "epub": "libros/alarcon-los-favores-del-mundo.epub",
+   "bytes": 567487,
+   "sha": "297d8008de1b67843a1a269e82430821ac93e5b2705f6795ab1dc4233ff9b624",
+   "portada": "img/portadas/alarcon-los-favores-del-mundo.jpg"
+  },
+  {
+   "id": "galdos-los-cien-mil-hijos-de-san-luis",
+   "idioma": "es",
+   "titulo": "Los cien mil hijos de San Luis",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-los-cien-mil-hijos-de-san-luis.epub",
+   "bytes": 680923,
+   "sha": "6a74afe2eb88a0b05c83eca401ebf3a7ab39821d3a78191bc8f18e1ada146b36",
+   "portada": "img/portadas/galdos-los-cien-mil-hijos-de-san-luis.jpg"
+  },
+  {
+   "id": "stevenson-the-wrecker",
+   "idioma": "en",
+   "titulo": "The Wrecker",
+   "autor": "Robert Louis Stevenson y Lloyd Osbourne",
+   "epub": "libros/stevenson-the-wrecker.epub",
+   "bytes": 779288,
+   "sha": "1d42cc298f5ab4dfadac3245865028d5134a8f403fe28e694f41addccfe32e15",
+   "portada": "img/portadas/stevenson-the-wrecker.jpg"
+  },
+  {
+   "id": "haggard-the-people-of-the-mist",
+   "idioma": "en",
+   "titulo": "The People of the Mist",
+   "autor": "H. Rider Haggard",
+   "epub": "libros/haggard-the-people-of-the-mist.epub",
+   "bytes": 1143358,
+   "sha": "0762b6563d2e4a3398af90813b95e1386776ba0f319ba4f5b2a948260193f638",
+   "portada": "img/portadas/haggard-the-people-of-the-mist.jpg"
+  },
+  {
+   "id": "haggard-the-wizard",
+   "idioma": "en",
+   "titulo": "The Wizard",
+   "autor": "H. Rider Haggard",
+   "epub": "libros/haggard-the-wizard.epub",
+   "bytes": 706378,
+   "sha": "69fbaeef5557312c6ef812cb8f9151af04aeb8a0105e4e5b834d0fa66288f1a2",
+   "portada": "img/portadas/haggard-the-wizard.jpg"
+  },
+  {
+   "id": "stevenson-island-nights-entertainments",
+   "idioma": "en",
+   "titulo": "Island Nights’ Entertainments",
+   "autor": "Robert Louis Stevenson",
+   "epub": "libros/stevenson-island-nights-entertainments.epub",
+   "bytes": 816831,
+   "sha": "b872acad143e2a6cc6b29fafa50988eab2502c86269eca94afbafad93c788054",
+   "portada": "img/portadas/stevenson-island-nights-entertainments.jpg"
+  },
+  {
+   "id": "haggard-the-brethren",
+   "idioma": "en",
+   "titulo": "The Brethren",
+   "autor": "H. Rider Haggard",
+   "epub": "libros/haggard-the-brethren.epub",
+   "bytes": 885259,
+   "sha": "1533242f113af3898f8cf2d58b30b80c00a6fdabab5340b552d35aaf00b59730",
+   "portada": "img/portadas/haggard-the-brethren.jpg"
+  },
+  {
+   "id": "haggard-the-virgin-of-the-sun",
+   "idioma": "en",
+   "titulo": "The Virgin of the Sun",
+   "autor": "H. Rider Haggard",
+   "epub": "libros/haggard-the-virgin-of-the-sun.epub",
+   "bytes": 671674,
+   "sha": "f6a363266f514eb19625a735db0694c00b8919043399db611083baf2b09d44f1",
+   "portada": "img/portadas/haggard-the-virgin-of-the-sun.jpg"
+  },
+  {
+   "id": "cooper-the-prairie",
+   "idioma": "en",
+   "titulo": "The Prairie",
+   "autor": "James Fenimore Cooper",
+   "epub": "libros/cooper-the-prairie.epub",
+   "bytes": 932841,
+   "sha": "f38aa0715801e94262ecc03226d9e898df82964f6dde8fadcf5bc4f7743ea607",
+   "portada": "img/portadas/cooper-the-prairie.jpg"
+  },
+  {
+   "id": "cooper-the-red-rover",
+   "idioma": "en",
+   "titulo": "The Red Rover",
+   "autor": "James Fenimore Cooper",
+   "epub": "libros/cooper-the-red-rover.epub",
+   "bytes": 936951,
+   "sha": "fe013f48a9506861ac269c1a397e3ddcb920e41bc1e39adc09dba1eadfca0673",
+   "portada": "img/portadas/cooper-the-red-rover.jpg"
+  },
+  {
+   "id": "reid-the-headless-horseman",
+   "idioma": "en",
+   "titulo": "The Headless Horseman",
+   "autor": "Mayne Reid",
+   "epub": "libros/reid-the-headless-horseman.epub",
+   "bytes": 1002461,
+   "sha": "4fd27e95939d8592cb33efb619cc9d3e35d360079f60ddaa96ea3256ed3cd52d",
+   "portada": "img/portadas/reid-the-headless-horseman.jpg"
+  },
+  {
+   "id": "marryat-the-children-of-the-new-forest",
+   "idioma": "en",
+   "titulo": "The Children of the New Forest",
+   "autor": "Frederick Marryat",
+   "epub": "libros/marryat-the-children-of-the-new-forest.epub",
+   "bytes": 761413,
+   "sha": "c8bc87bc91edc8c4f307bc33183c1378af541e14156e164713b8813a5b943038",
+   "portada": "img/portadas/marryat-the-children-of-the-new-forest.jpg"
+  },
+  {
+   "id": "haggard-montezumas-daughter",
+   "idioma": "en",
+   "titulo": "Montezuma’s Daughter",
+   "autor": "H. Rider Haggard",
+   "epub": "libros/haggard-montezumas-daughter.epub",
+   "bytes": 1035604,
+   "sha": "55882b4dc3a6376efc10a3dad3c8aec9e9e84b2102dc73232176b2274e11e628",
+   "portada": "img/portadas/haggard-montezumas-daughter.jpg"
+  },
+  {
+   "id": "longfellow-evangeline",
+   "idioma": "en",
+   "titulo": "Evangeline: A Tale of Acadie",
+   "autor": "Henry Wadsworth Longfellow",
+   "epub": "libros/longfellow-evangeline.epub",
+   "bytes": 580695,
+   "sha": "c0ca0a6fd095e3d4a875f364502f06dda29ef474ae10b1b45c5065362b93635f",
+   "portada": "img/portadas/longfellow-evangeline.jpg"
+  },
+  {
+   "id": "tennyson-idylls-of-the-king",
+   "idioma": "en",
+   "titulo": "Idylls of the King",
+   "autor": "Alfred Tennyson",
+   "epub": "libros/tennyson-idylls-of-the-king.epub",
+   "bytes": 694425,
+   "sha": "7c7b529800dbcea4d2f24467274c498006a6a996fa63204a2f9ebe8c45dd8f60",
+   "portada": "img/portadas/tennyson-idylls-of-the-king.jpg"
+  },
+  {
+   "id": "dana-two-years-before-the-mast",
+   "idioma": "en",
+   "titulo": "Two Years Before the Mast",
+   "autor": "Richard Henry Dana Jr.",
+   "epub": "libros/dana-two-years-before-the-mast.epub",
+   "bytes": 1047380,
+   "sha": "63d3ec16913ebb7132f66bab289558132db6966aab1220cfb3ad543d1a08c440",
+   "portada": "img/portadas/dana-two-years-before-the-mast.jpg"
+  },
+  {
+   "id": "aldrich-the-story-of-a-bad-boy",
+   "idioma": "en",
+   "titulo": "The Story of a Bad Boy",
+   "autor": "Thomas Bailey Aldrich",
+   "epub": "libros/aldrich-the-story-of-a-bad-boy.epub",
+   "bytes": 620492,
+   "sha": "89b75cacfb07714b1e252c556e5c76b1bac425e744a58376c2915b2a1ece2f45",
+   "portada": "img/portadas/aldrich-the-story-of-a-bad-boy.jpg"
+  },
+  {
+   "id": "macaulay-lays-of-ancient-rome",
+   "idioma": "en",
+   "titulo": "Lays of Ancient Rome",
+   "autor": "Thomas Babington Macaulay",
+   "epub": "libros/macaulay-lays-of-ancient-rome.epub",
+   "bytes": 609660,
+   "sha": "01e75ee52786afa35475380def97ad1c49499e6d77f634f2a2c643ac65aafad8",
+   "portada": "img/portadas/macaulay-lays-of-ancient-rome.jpg"
+  },
+  {
+   "id": "morris-the-story-of-the-glittering-plain",
+   "idioma": "en",
+   "titulo": "The Story of the Glittering Plain",
+   "autor": "William Morris",
+   "epub": "libros/morris-the-story-of-the-glittering-plain.epub",
+   "bytes": 627644,
+   "sha": "ba4d2c8aa3c0f75e5aa6146f9cba13fdc3e6ce459bd399b8022647c6c20e458d",
+   "portada": "img/portadas/morris-the-story-of-the-glittering-plain.jpg"
+  },
+  {
+   "id": "thackeray-the-rose-and-the-ring",
+   "idioma": "en",
+   "titulo": "The Rose and the Ring",
+   "autor": "William Makepeace Thackeray",
+   "epub": "libros/thackeray-the-rose-and-the-ring.epub",
+   "bytes": 591778,
+   "sha": "31f53d9092bfca369e9643af7dd2b51f96c74f59bc789c5e8ccbb3595173e3ec",
+   "portada": "img/portadas/thackeray-the-rose-and-the-ring.jpg"
+  },
+  {
+   "id": "pyle-the-wonder-clock",
+   "idioma": "en",
+   "titulo": "The Wonder Clock",
+   "autor": "Howard Pyle",
+   "epub": "libros/pyle-the-wonder-clock.epub",
+   "bytes": 28745333,
+   "sha": "b04cb1ed12d98de0affd0d8ac9ddebd52317e6b56edc65746dab953191ceb63c",
+   "portada": "img/portadas/pyle-the-wonder-clock.jpg"
   }
  ]
 }

@@ -217,6 +217,35 @@ def absorber_indice_suelto(datos: dict, opf: str, base: str, item_nav: str, entr
     return opf, entradas
 
 
+def entradas_de_encabezados(datos: dict, opf: str, base: str, carpeta_nav: str) -> list:
+    """Nav vacío: una entrada por encabezado del cuerpo, del nivel más alto que haya. Gutenberg
+    deja a veces el nav sin entradas y los capítulos en <h5> (La novela en el tranvía, 6-dic-2026:
+    el PDF salía sin marcadores y la guardia lo rechazaba). Si el primer capítulo no tiene
+    encabezado y el segundo se llama «II», se agrega «I» al comienzo de su archivo."""
+    items = dict(re.findall(r'<item\b[^>]*\bid="([^"]+)"[^>]*\bhref="([^"]+)"', opf))
+    items.update({i: h for h, i in re.findall(r'<item\b[^>]*\bhref="([^"]+)"[^>]*\bid="([^"]+)"', opf)})
+    hallados = []
+    for i in re.findall(r'<itemref\b[^>]*idref="([^"]+)"', opf):
+        href = items.get(i, "")
+        if not href or "fenix-" in href or "wrap" in href:
+            continue
+        t = datos.get(base + href, b"").decode("utf-8", "replace")
+        rel = (base + href)[len(carpeta_nav):] if (base + href).startswith(carpeta_nav) else href
+        primero = True
+        for n, ident, texto in re.findall(r'(?s)<h([1-6])\b[^>]*\bid="([^"]+)"[^>]*>(.*?)</h\1>', t):
+            texto = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", texto))).strip()
+            if texto:
+                hallados.append((int(n), rel, ident, texto, primero))
+                primero = False
+    if not hallados:
+        return []
+    tope = min(h[0] for h in hallados)
+    entradas = [(f"{rel}#{ident}", texto, []) for n, rel, ident, texto, _ in hallados if n == tope]
+    if entradas and entradas[0][1] == "II":
+        entradas.insert(0, (entradas[0][0].split("#")[0], "I", []))
+    return entradas
+
+
 def rehacer(epub: Path) -> bool:
     """Rehace el nav.xhtml del EPUB y agrega indice.css. False si ya estaba igual."""
     with zipfile.ZipFile(epub) as z:
@@ -230,10 +259,23 @@ def rehacer(epub: Path) -> bool:
     carpeta_nav = nav_ruta.rpartition("/")[0] + "/" if "/" in nav_ruta else ""
     entradas, idioma, hojas, tipo = leer_nav(datos[nav_ruta].decode("utf-8"))
     opf, entradas = absorber_indice_suelto(datos, opf, base, item_nav, entradas)
+    if not entradas:
+        entradas = entradas_de_encabezados(datos, opf, base, carpeta_nav)
+    # MuPDF arma los marcadores del PDF desde el NCX: si viene vacío, se llena con el nav (el NCX
+    # está en la misma carpeta que el nav en los EPUB de Gutenberg; si no, se deja como está).
+    ncx_cambiado = False
+    for nombre in [n for n in datos if n.endswith(".ncx")]:
+        ncx = datos[nombre].decode("utf-8")
+        if entradas and re.search(r"<navMap>\s*</navMap>", ncx) and nombre.startswith(carpeta_nav):
+            puntos = "".join(
+                f'<navPoint id="np{k}" playOrder="{k}"><navLabel><text>{html.escape(t)}</text></navLabel>'
+                f'<content src="{html.escape(h)}"/></navPoint>' for k, (h, t, _) in enumerate(entradas, 1))
+            datos[nombre] = re.sub(r"<navMap>\s*</navMap>", f"<navMap>{puntos}</navMap>", ncx).encode("utf-8")
+            ncx_cambiado = True
     datos[opf_ruta] = opf.encode("utf-8")
     nuevo_nav = nav_xhtml(entradas, idioma, hojas, tipo).encode("utf-8")
     css_ruta = carpeta_nav + "indice.css"
-    if datos[nav_ruta] == nuevo_nav and datos.get(css_ruta) == CSS.encode("utf-8"):
+    if datos[nav_ruta] == nuevo_nav and datos.get(css_ruta) == CSS.encode("utf-8") and not ncx_cambiado:
         return False
     datos[nav_ruta] = nuevo_nav
     datos[css_ruta] = CSS.encode("utf-8")
