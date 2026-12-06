@@ -4082,6 +4082,26 @@
    "portada": "img/portadas/ewing-mrs-overtheways-remembrances.jpg"
   },
   {
+   "id": "kilmer-arboles-y-otros-poemas",
+   "idioma": "es",
+   "titulo": "Árboles y otros poemas",
+   "autor": "Joyce Kilmer",
+   "epub": "libros/kilmer-arboles-y-otros-poemas.epub",
+   "bytes": 563159,
+   "sha": "467e2041a53d06e9f55af1ad432a551bef2956cc8aff11011ebf711818fe9788",
+   "portada": "img/portadas/kilmer-arboles-y-otros-poemas.jpg"
+  },
+  {
+   "id": "tabb-versos-para-ninos",
+   "idioma": "es",
+   "titulo": "Versos para niños",
+   "autor": "John Banister Tabb",
+   "epub": "libros/tabb-versos-para-ninos.epub",
+   "bytes": 493686,
+   "sha": "f2cc25283dbee070cd630fcc1100dc79fb23b3ac760a42a08fb111f9a879f0a8",
+   "portada": "img/portadas/tabb-versos-para-ninos.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
