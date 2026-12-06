@@ -422,6 +422,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Cádiz - Benito Pérez Galdós (1874)](https://talcaldeg.github.io/fenix/libro/galdos-cadiz/) - Mientras las fuerzas francesas sitian Cádiz, Gabriel de Araceli encuentra una ciudad en la que se discuten las Cortes, la libertad de imprenta y el futuro de España. Descarga gratuita en EPUB y PDF.
 - [Bailén - Benito Pérez Galdós (1873)](https://talcaldeg.github.io/fenix/libro/galdos-bailen/) - En el cuarto de los Episodios nacionales, Gabriel de Araceli recorre la Mancha y Andalucía y acaba en la campaña de Bailén de 1808. Descarga gratuita en EPUB y PDF.
 - [Lorna Doone: A Romance of Exmoor - R. D. Blackmore (1869)](https://talcaldeg.github.io/fenix/libro/blackmore-lorna-doone/) - John Ridd, a farmer’s son in Exmoor, loses his father at the hands of the Doones. Descarga gratuita en EPUB y PDF.
+- [La tierra de la flor azul - Frances Hodgson Burnett (1909)](https://talcaldeg.github.io/fenix/libro/burnett-la-tierra-de-la-flor-azul/) - El rey Amor se cría en un castillo en la montaña, lejos de la miseria y las rencillas de su reino. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 
@@ -499,6 +500,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Haz lo que debes - François Coppée (1871)](https://talcaldeg.github.io/fenix/libro/coppee-haz-lo-que-debes/) - En un puerto francés, Marthe planea emigrar con su hijo Henri tras haber enviudado en la guerra. Descarga gratuita en EPUB y PDF.
 - [Justice - John Galsworthy (1910)](https://talcaldeg.github.io/fenix/libro/galsworthy-justice/) - William Falder alters a cheque to help Ruth Honeywill escape a violent husband. Descarga gratuita en EPUB y PDF.
 - [Quality Street: A Comedy - J. M. Barrie (1901)](https://talcaldeg.github.io/fenix/libro/barrie-quality-street/) - Valentine Brown leaves for the Napoleonic wars and returns ten years later. Descarga gratuita en EPUB y PDF.
+- [El hada - Octave Feuillet (1854)](https://talcaldeg.github.io/fenix/libro/feuillet-el-hada/) - Un joven conde parisino llega al bosque bretón de Brocéliande para una extraña cita junto a la fuente de Merlín. Descarga gratuita en EPUB y PDF.
 
 ## Poesía
 
