@@ -734,6 +734,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Travels with a Donkey in the Cévennes - Robert Louis Stevenson (1879)](https://talcaldeg.github.io/fenix/libro/stevenson-travels-with-a-donkey-in-the-cevennes/) - Stevenson walks through the Cévennes with the donkey Modestine and luggage he can barely manage. Descarga gratuita en EPUB y PDF.
 - [The Silverado Squatters - Robert Louis Stevenson (1883)](https://talcaldeg.github.io/fenix/libro/stevenson-the-silverado-squatters/) - Stevenson and his family spend time in the abandoned buildings of a California mine. Descarga gratuita en EPUB y PDF.
 - [Two Years Before the Mast - Richard Henry Dana Jr. (1840)](https://talcaldeg.github.io/fenix/libro/dana-two-years-before-the-mast/) - Richard Henry Dana leaves his studies for life as a common sailor and travels from Boston to the California coast. Descarga gratuita en EPUB y PDF.
+- [Los niños - Alice Meynell (1897)](https://talcaldeg.github.io/fenix/libro/meynell-los-ninos/) - Alice Meynell mira cómo los niños juegan, dibujan, escriben cartas y aprenden los modales de los mayores. Descarga gratuita en EPUB y PDF.
 
 ## Sitio
 

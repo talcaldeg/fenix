@@ -15988,6 +15988,28 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Traducción íntegra del original inglés de 1920, con dedicatoria y epígrafes. Se conserva el orden de las secciones y se aplican las correcciones de la fe de erratas original.", "en": "Complete translation of the 1920 English original, including its dedication and epigraphs. The order of the sections is preserved and the corrections in the original errata are applied."},
       parecidos: ["thompson-canciones-de-hermanas", "dante-vida-nueva", "dario-cantos-de-vida-y-esperanza"]
+    },
+    {
+      id: "meynell-los-ninos",
+      titulo: "Los niños",
+      autor: "Alice Meynell",
+      anio: "1897",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Alice Meynell mira cómo los niños juegan, dibujan, escriben cartas y aprenden los modales de los mayores. En dieciocho ensayos, compara lo que ellos hacen y ven con las versiones de la infancia que inventa la literatura.", "en": "Alice Meynell watches as children play, draw, write letters and learn adult manners. In eighteen essays, she compares what they do and see with the versions of childhood literature invents."},
+      porque: {"es": "Meynell se toma en serio cosas que los grandes apenas registran: el tiempo interminable de una visita, un acento que da vergüenza o el color de una muñeca junto a un guante. Sus mejores páginas recuerdan lo poco que entendemos de una niñez incluso después de haber vivido la nuestra.", "en": "Meynell takes seriously what adults hardly notice: the endless duration of a visit, an embarrassing accent, or the colour of a wrist next to a glove. Her best pages recall how little we understand of childhood, even after living through our own."},
+      imagen: {"src": "img/portadas/meynell-los-ninos.jpg", "credito": {"es": "Bartolomé Esteban Murillo, «Niños comiendo uvas y melón», hacia 1645, Alte Pinakothek, inv. 605", "en": "Bartolomé Esteban Murillo, Grape and Melon Eaters, c. 1645, Alte Pinakothek, inv. 605"}, "url": "https://commons.wikimedia.org/wiki/File:Bartolom%C3%A9_Esteban_Perez_Murillo_-_Grape_and_Melon_Eaters.jpg"},
+      citas: [
+        "Eres compañero de viaje de un pájaro",
+        "El estilo no siempre es el niño",
+        "El poderoso sentido que tenías de cada lugar hizo que amaras algunos demasiado intensamente para estar en paz"
+      ],
+      archivos: {"epub": "libros/meynell-los-ninos.epub", "pdf": "libros/meynell-los-ninos.pdf"},
+      fuente: {"texto": "Alice Meynell, The Children, John Lane (primera edición de 1897). Base de la traducción: edición John Lane de 1911, transcrita por David Price para Project Gutenberg.", "url": "https://www.gutenberg.org/ebooks/2012"},
+      delibris: null,
+      editorial: {"es": "Traducción de los dieciocho ensayos según la transcripción de la edición de 1911. La dedicatoria de un ejemplar anterior se recoge aparte.", "en": "Translation of the eighteen essays from the transcription of the 1911 edition. The dedication from an earlier copy is given separately."},
+      parecidos: ["burnett-el-jardin-secreto", "burnett-la-princesita", "burnett-el-pequeno-lord-fauntleroy"]
     }
   ],
 
