@@ -16010,6 +16010,28 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Traducción de los dieciocho ensayos según la transcripción de la edición de 1911. La dedicatoria de un ejemplar anterior se recoge aparte.", "en": "Translation of the eighteen essays from the transcription of the 1911 edition. The dedication from an earlier copy is given separately."},
       parecidos: ["burnett-el-jardin-secreto", "burnett-la-princesita", "burnett-el-pequeno-lord-fauntleroy"]
+    },
+    {
+      id: "meynell-maria-madre-de-jesus",
+      titulo: "María, madre de Jesús",
+      autor: "Alice Meynell",
+      anio: "1912",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Alice Meynell reúne primero las palabras de los Evangelios sobre María y sigue su huella en la tradición, la poesía, la pintura y la vida de las iglesias. El recorrido va desde la Anunciación y el Magníficat hasta las obras de Chaucer, Rossetti y Francis Thompson.", "en": "Alice Meynell first gathers the Gospel passages on Mary, then follows her presence in tradition, poetry, painting, and church life. The journey leads from the Annunciation and the Magnificat to Chaucer, Rossetti, and Francis Thompson."},
+      porque: {"es": "Meynell se pregunta por qué una mujer y un niño llegaron a ocupar el lugar central del arte europeo, y qué le enseñó esa imagen, durante siglos, a quien no tenía libros.", "en": "Meynell asks why a woman and a child came to occupy the centre of European art and what their image taught readers without books over the centuries."},
+      imagen: {"src": "img/portadas/meynell-maria-madre-de-jesus.jpg", "credito": {"es": "Robert Anning Bell, La Visitación, frontispicio de la edición de 1912", "en": "Robert Anning Bell, The Visitation, frontispiece to the 1912 edition"}, "url": "https://archive.org/details/marymotherofjes00meynuoft/page/n7/mode/1up", "aviso": {"es": "dominio público, facsímil de la Universidad de Toronto en Internet Archive", "en": "public domain, University of Toronto facsimile on Internet Archive"}},
+      citas: [
+        "Pero María guardaba todas estas cosas y las meditaba en su corazón",
+        "no el juicio, sino la ternura",
+        "Soy la Madre del amor hermoso y de la santa esperanza"
+      ],
+      archivos: {"epub": "libros/meynell-maria-madre-de-jesus.epub", "pdf": "libros/meynell-maria-madre-de-jesus.pdf"},
+      fuente: {"texto": "Alice Meynell, Mary, the Mother of Jesus: An Essay, ilustraciones de Robert Anning Bell, Londres, Philip Lee Warner para la Medici Society, 1912, ejemplar de la Universidad de Toronto.", "url": "https://archive.org/details/marymotherofjes00meynuoft"},
+      delibris: null,
+      editorial: {"es": "Traducción directa de la edición de 1912. Las variantes de las citas bíblicas y el análisis de la poesía se conservan.", "en": "Translated directly from the 1912 edition, preserving the variants in the Bible quotations and the analysis of poetry."},
+      parecidos: ["thompson-canciones-de-hermanas", "nagai-rozario-no-kusari", "escriva-santo-rosario"]
     }
   ],
 
