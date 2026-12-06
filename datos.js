@@ -15966,6 +15966,28 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Traducción castellana íntegra en verso libre desde el impreso francés de Œuvres complètes de Léon Dierx, tomo II, París, Alphonse Lemerre, 1896, pp. 17-39.", "en": "Complete Spanish free-verse translation from Œuvres complètes de Léon Dierx, vol. II (Paris: Alphonse Lemerre, 1896), pp. 17–39."},
       parecidos: ["shakespeare-hamlet", "dante-la-divina-comedia", "rojas-la-celestina"]
+    },
+    {
+      id: "baring-poemas-1914-1919",
+      titulo: "Poemas, 1914-1919",
+      autor: "Maurice Baring",
+      anio: "1920",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "Maurice Baring reunió en 1920 los poemas que escribió al calor de la Gran Guerra y un grupo de versos anteriores a ella. El libro abre con una elegía a Auberon Herbert y pasa del duelo al paisaje, a la música y a la memoria literaria. Junto a los sonetos de viaje y de amor hay sitio para un búho doméstico y un príncipe que atraviesa las leyendas de Occidente.", "en": "In 1920 Maurice Baring collected poems written in the shadow of the Great War alongside work from before it. The book begins with an elegy for Auberon Herbert and moves from grief to landscape, music and literary memory. Alongside the love and travel sonnets are a beloved pet owl and a prince who wanders through Western legend."},
+      porque: {"es": "El libro deja ver qué cambia en una misma voz cuando los amigos ya no vuelven. La primavera y el canto de los pájaros pueden consolar o doler según quién falte para escucharlos.", "en": "The book shows how a single voice changes when friends no longer return. Spring and birdsong may console or hurt depending on who is missing when they are heard."},
+      imagen: {"src": "img/portadas/baring-poemas-1914-1919.jpg", "credito": {"es": "Paul Nash, «Estamos haciendo un mundo nuevo», 1918, Imperial War Museums (ART 1146).", "en": "Paul Nash, “We are Making a New World”, 1918, Imperial War Museums (ART 1146)."}, "url": "https://commons.wikimedia.org/wiki/File:Nash,_Paul_-_We_are_Making_a_New_World_-_Google_Art_Project.jpg"},
+      citas: [
+        "Nos volvemos para hablar y hallamos una silla vacía.",
+        "que la muerte no podía ser sino una cosa pequeña.",
+        "La tarde exhala una bendición suave."
+      ],
+      archivos: {"epub": "libros/baring-poemas-1914-1919.epub", "pdf": "libros/baring-poemas-1914-1919.pdf"},
+      fuente: {"texto": "Maurice Baring, Poems: 1914-1919, Londres, Martin Secker Ltd., 1920. Original inglés de dominio público.", "url": "https://archive.org/details/poems1914191900bari"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del original inglés de 1920, con dedicatoria y epígrafes. Se conserva el orden de las secciones y se aplican las correcciones de la fe de erratas original.", "en": "Complete translation of the 1920 English original, including its dedication and epigraphs. The order of the sections is preserved and the corrections in the original errata are applied."},
+      parecidos: ["thompson-canciones-de-hermanas", "dante-vida-nueva", "dario-cantos-de-vida-y-esperanza"]
     }
   ],
 

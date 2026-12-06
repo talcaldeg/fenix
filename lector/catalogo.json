@@ -4132,6 +4132,16 @@
    "portada": "img/portadas/dierx-el-encuentro.jpg"
   },
   {
+   "id": "baring-poemas-1914-1919",
+   "idioma": "es",
+   "titulo": "Poemas, 1914-1919",
+   "autor": "Maurice Baring",
+   "epub": "libros/baring-poemas-1914-1919.epub",
+   "bytes": 409664,
+   "sha": "340fb05bbe5c280e5e8e383a18f9aa65a4e5c8e96efbac0ead40fe4f72b64067",
+   "portada": "img/portadas/baring-poemas-1914-1919.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
