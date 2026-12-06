@@ -15854,6 +15854,50 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Texto histórico íntegro en inglés procedente del testigo indicado, sin imágenes interiores.", "en": "Complete historical English text from the stated witness, without interior art."},
       parecidos: ["stevenson-isla-del-tesoro", "verne-la-isla-misteriosa", "hope-el-prisionero-de-zenda"]
+    },
+    {
+      id: "kilmer-arboles-y-otros-poemas",
+      titulo: "Árboles y otros poemas",
+      autor: "Joyce Kilmer",
+      anio: "1914",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "Treinta y dos poemas de Joyce Kilmer, desde el soneto a su madre hasta la evocación del novelista Walter Scott. Hay trenes nocturnos, comerciantes, casas vacías, árboles y oraciones. El volumen contiene tanto el célebre «Árboles» como «La casa donde no vive nadie» y el poema narrativo «El cuarto pastor».", "en": "Thirty-two poems by Joyce Kilmer, from a sonnet to his mother to a tribute to the novelist Walter Scott. They range across night trains, shopkeepers, empty houses, trees and prayers. The book includes the celebrated “Trees”, “The House with Nobody in It” and the narrative poem “The Fourth Shepherd”."},
+      porque: {"es": "Para quien disfruta de la poesía que encuentra un tema digno en una tienda, una vía de tren o un árbol. Se presta para leer en voz alta y para comparar el humor, la ternura y la devoción que caben en un mismo poeta.", "en": "For readers who enjoy poetry that can find a worthy subject in a shop, a railway track or a tree. It is rewarding to read aloud and to hear how humour, tenderness and devotion coexist in a single poet."},
+      imagen: {"src": "img/portadas/kilmer-arboles-y-otros-poemas.jpg", "credito": {"es": "Camille Pissarro, La Côte des Bœufs en L’Hermitage, 1877, National Gallery (Londres), NG4197", "en": "Camille Pissarro, The Côte des Bœufs at L’Hermitage, 1877, National Gallery, London, NG4197"}, "url": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_The_C%C3%B4te_des_B%C5%93ufs_at_L%27Hermitage_-_1877_-_National_Gallery_London_3.jpg"},
+      citas: [
+        "pero solo Dios puede hacer un árbol.",
+        "porque no puedo dejar de pensar que la pobre casa vieja tiene el corazón roto.",
+        "Solo cantan aquellos a quienes Dios enmudece."
+      ],
+      archivos: {"epub": "libros/kilmer-arboles-y-otros-poemas.epub", "pdf": "libros/kilmer-arboles-y-otros-poemas.pdf"},
+      fuente: {"texto": "George H. Doran Company, Nueva York, 1914; transcripción electrónica de la edición histórica (original de dominio público).", "url": "https://www.gutenberg.org/ebooks/263"},
+      delibris: null,
+      editorial: {"es": "Nueva traducción castellana del poemario entero de 1914, preparada para Proyecto Fénix.", "en": "A new Spanish translation of the complete 1914 collection, prepared for Proyecto Fénix."},
+      parecidos: ["thompson-canciones-de-hermanas", "newman-the-dream-of-gerontius", "thompson-shelley"]
+    },
+    {
+      id: "tabb-versos-para-ninos",
+      titulo: "Versos para niños",
+      autor: "John Banister Tabb",
+      anio: "1899",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "Este cuaderno reúne poemas breves de John Banister Tabb. Hay animales, juegos de palabras y escenas familiares, junto a versos sobre la oración y la naturaleza. Tabb explica en la nota inicial qué parte del volumen había aparecido antes en revistas y libros.", "en": "This small volume brings together short poems by John Banister Tabb. Animals, wordplay and family scenes share the book with verses on prayer and nature. Tabb’s opening note explains which material had appeared before in magazines and books."},
+      porque: {"es": "Cada poema cabe en una lectura breve, pero la variedad de tonos recompensa leer el cuaderno entero. Las escenas naturales y el ingenio verbal se prestan a la lectura en voz alta.", "en": "Each poem makes for a short reading, but their variety of moods rewards reading the whole book. The glimpses of nature and the wordplay lend themselves to reading aloud."},
+      imagen: {"src": "img/portadas/tabb-versos-para-ninos.jpg", "credito": {"es": "Alberto Durero, «Liebre joven», 1502 (Albertina)", "en": "Albrecht Dürer, “Young Hare”, 1502 (Albertina)"}, "url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Hare%2C_1502_-_Google_Art_Project.jpg"},
+      citas: [
+        "pero exhala el amor que no canta.",
+        "pone en canción sus ensueños",
+        "besar la tierra santa."
+      ],
+      archivos: {"epub": "libros/tabb-versos-para-ninos.epub", "pdf": "libros/tabb-versos-para-ninos.pdf"},
+      fuente: {"texto": "John Banister Tabb, Child Verse: Poems Grave & Gay, Small, Maynard & Company, Boston. Primera edición, noviembre de 1899. Traducción cotejada con el testigo con portada de 1900, transcrito en Project Gutenberg n.º 37810.", "url": "https://archive.org/details/childversepoemsg01tabb"},
+      delibris: null,
+      editorial: {"es": "Traducción completa en verso de los poemas y paratextos del cuaderno.", "en": "Complete Spanish verse translation of the poems and original front matter."},
+      parecidos: ["thompson-canciones-de-hermanas", "newman-the-dream-of-gerontius", "benson-misterio-de-la-natividad"]
     }
   ],
 
