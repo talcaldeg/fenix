@@ -4152,6 +4152,16 @@
    "portada": "img/portadas/meynell-los-ninos.jpg"
   },
   {
+   "id": "meynell-maria-madre-de-jesus",
+   "idioma": "es",
+   "titulo": "María, madre de Jesús",
+   "autor": "Alice Meynell",
+   "epub": "libros/meynell-maria-madre-de-jesus.epub",
+   "bytes": 2184634,
+   "sha": "2aa8ce811ca611769dcfebd28fc2fc4c12156ed70ad0f77a5c9b8d29e898e1f5",
+   "portada": "img/portadas/meynell-maria-madre-de-jesus.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
