@@ -5817,8 +5817,8 @@
    "titulo": "The Superstition of Divorce",
    "autor": "G. K. Chesterton",
    "epub": "libros/chesterton-the-superstition-of-divorce.epub",
-   "bytes": 444843,
-   "sha": "fcb6c7fbce7f4e913d2ef6c05004fbaf24b368ed2c8a21dfdaae72809426afe8",
+   "bytes": 691820,
+   "sha": "db23677c23ec2ae348e17eb09e9211f0d09ea86733c789f853babbd670539938",
    "portada": "img/portadas/chesterton-the-superstition-of-divorce.jpg"
   },
   {
@@ -5827,8 +5827,8 @@
    "titulo": "Lorna Doone: A Romance of Exmoor",
    "autor": "R. D. Blackmore",
    "epub": "libros/blackmore-lorna-doone.epub",
-   "bytes": 841703,
-   "sha": "e3163f9e2d9ae41d03ce9e089a04b1e328afc5c9b0dabf723bf80208fcee518d",
+   "bytes": 1143126,
+   "sha": "956118985c1afd79209a058746b8e17d4d3c600d725699dbd627a82f0125d4b7",
    "portada": "img/portadas/blackmore-lorna-doone.jpg"
   }
  ]
