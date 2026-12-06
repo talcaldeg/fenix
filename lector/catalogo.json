@@ -4102,6 +4102,16 @@
    "portada": "img/portadas/tabb-versos-para-ninos.jpg"
   },
   {
+   "id": "peabody-las-alas",
+   "idioma": "es",
+   "titulo": "Las alas",
+   "autor": "Josephine Preston Peabody",
+   "epub": "libros/peabody-las-alas.epub",
+   "bytes": 400183,
+   "sha": "bd554ee61b25eef59cf33f66f3582964fc7e3e4a02b229b2084fa865ff9fda35",
+   "portada": "img/portadas/peabody-las-alas.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
