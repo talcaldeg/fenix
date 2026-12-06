@@ -15898,6 +15898,29 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Traducción completa en verso de los poemas y paratextos del cuaderno.", "en": "Complete Spanish verse translation of the poems and original front matter."},
       parecidos: ["thompson-canciones-de-hermanas", "newman-the-dream-of-gerontius", "benson-misterio-de-la-natividad"]
+    },
+    {
+      id: "peabody-las-alas",
+      titulo: "Las alas",
+      autor: "Josephine Preston Peabody",
+      anio: "1917",
+      idioma: "es",
+      categoria: "teatro",
+      recomendado: false,
+      resumen: {"es": "En una isla de Northumbria, el monje Cerdic talla en piedra el rostro que ha visto en sueños. Una noche de tormenta, la llegada de Edburga, a quien considera causa de su destierro, parece responder a su oración. El rey se acerca con sus hombres, y cada uno de los tres debe reconsiderar lo que había venido a exigir.", "en": "On an island off Northumbria, the monk Cerdic carves in stone the face he has seen in dreams. On a stormy night, the arrival of Edburga, whom he holds responsible for his exile, seems to answer his prayer. As the king approaches with his men, all three have to reconsider what they came to demand."},
+      porque: {"es": "Peabody escribió para el oído: las gaviotas, los golpes en la puerta y una campana distante sostienen la tensión de una sola escena. La obra le hace una pregunta incómoda a quien cree saber de antemano cómo se presenta la gracia.", "en": "Peabody wrote for the ear: gulls, a knock at the door, and a distant bell sustain the tension of a single scene. The play asks an uncomfortable question of anyone who thinks they know in advance what grace looks like."},
+      imagen: {"src": "img/portadas/peabody-las-alas.jpg", "credito": {"es": "Caspar David Friedrich, El monje a la orilla del mar, 1808–1810, Alte Nationalgalerie, Berlín", "en": "Caspar David Friedrich, The Monk by the Sea, 1808–1810, Alte Nationalgalerie, Berlin"}, "url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Der_M%C3%B6nch_am_Meer.jpg"},
+      citas: [
+        "una señal que alivie el hambre de mi corazón",
+        "Quiero dar; no consiento que me den.",
+        "el amor, la única Semejanza",
+        "Ten piedad de todas las alas rotas."
+      ],
+      archivos: {"epub": "libros/peabody-las-alas.epub", "pdf": "libros/peabody-las-alas.pdf"},
+      fuente: {"texto": "Josephine Preston Peabody, The Wings: A Drama in One Act, Samuel French, edición revisada por la autora, 1917; ejemplar de la Library of Congress digitalizado en Internet Archive.", "url": "https://archive.org/details/wingsdramainonea00peab"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del acto único y del reparto del ejemplar revisado, con los parlamentos dispuestos en verso.", "en": "Complete Spanish translation of the single act and cast list of the revised edition, with the dialogue laid out in verse."},
+      parecidos: ["benson-misterio-de-la-natividad", "calderon-el-principe-constante", "calderon-el-magico-prodigioso"]
     }
   ],
 
