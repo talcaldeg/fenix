@@ -15943,6 +15943,29 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Traducción castellana del cuaderno completo de 1907: proemio, veinticuatro poemas y colofón. Conserva versos, estrofas y repeticiones, sin imponer la métrica ni la rima inglesas.", "en": "Spanish translation of the complete 1907 booklet: proem, twenty-four poems, and colophon. It preserves verse lines, stanzas, and refrains without imposing the original metre or rhyme."},
       parecidos: ["benson-misterio-de-la-natividad", "thompson-canciones-de-hermanas", "newman-the-dream-of-gerontius"]
+    },
+    {
+      id: "dierx-el-encuentro",
+      titulo: "El encuentro",
+      autor: "Léon Dierx",
+      anio: "1875",
+      idioma: "es",
+      categoria: "teatro",
+      recomendado: false,
+      resumen: {"es": "En una fiesta nocturna, Fabien busca a Tullia, la mujer que lo dejó. Ella lo ve primero y pasa de largo. Cuando al fin hablan, la cortesía y las burlas apenas disimulan lo que cada uno espera del otro.", "en": "At a nighttime fête, Fabien looks for Tullia, the woman who left him. She sees him first and walks past. When they finally speak, courtesy and mockery barely conceal what each still wants from the other."},
+      porque: {"es": "Dos voces y un parque casi vacío bastan para mostrar cómo el orgullo convierte el deseo de reconciliarse en un duelo. Dierx deja oír a la vez lo que se dicen los antiguos amantes y lo que apenas se atreven a decirse a sí mismos.", "en": "Two voices and a nearly empty park suffice to show how pride turns the wish to reconcile into a duel. Dierx lets us hear both what the former lovers tell each other and what they scarcely dare tell themselves."},
+      imagen: {"src": "img/portadas/dierx-el-encuentro.jpg", "credito": {"es": "Ludovic Vallée, «El jardín del baile Bullier, de noche», 1902, Musée Carnavalet / Paris Musées (CC0).", "en": "Ludovic Vallée, “The Garden of the Bal Bullier at Night”, 1902, Musée Carnavalet / Paris Musées (CC0)."}, "url": "https://commons.wikimedia.org/wiki/File:Ludovic_Vall%C3%A9e_-_Le_jardin_du_bal_Bullier,_la_nuit_-_P1883_-_Mus%C3%A9e_Carnavalet.jpg"},
+      citas: [
+        "¡El perfume de un fantasma es el único que siento!",
+        "¡Y el miedo al amor hace fríos a los amantes!",
+        "¡Vamos, ríase también, para seguir siendo bella mucho tiempo!",
+        "¡El amor puede perdonar, pero no olvida jamás!"
+      ],
+      archivos: {"epub": "libros/dierx-el-encuentro.epub", "pdf": "libros/dierx-el-encuentro.pdf"},
+      fuente: {"texto": "Œuvres complètes de Léon Dierx, tomo II, París, Alphonse Lemerre, 1896, pp. 17-39 (dominio público)", "url": "https://commons.wikimedia.org/wiki/File:Dierx_-_%C5%92uvres_compl%C3%A8tes,_Lemerre,_II.djvu"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana íntegra en verso libre desde el impreso francés de Œuvres complètes de Léon Dierx, tomo II, París, Alphonse Lemerre, 1896, pp. 17-39.", "en": "Complete Spanish free-verse translation from Œuvres complètes de Léon Dierx, vol. II (Paris: Alphonse Lemerre, 1896), pp. 17–39."},
+      parecidos: ["shakespeare-hamlet", "dante-la-divina-comedia", "rojas-la-celestina"]
     }
   ],
 
