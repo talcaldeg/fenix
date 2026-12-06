@@ -546,6 +546,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Magic: A Fantastic Comedy - G. K. Chesterton (1913)](https://talcaldeg.github.io/fenix/libro/chesterton-magic-a-fantastic-comedy/) - A duke invites a conjurer to a house where a doctor, a clergyman, and several guests debate what could count as a miracle. Descarga gratuita en EPUB y PDF.
 - [Los favores del mundo - Juan Ruiz de Alarcón (1628)](https://talcaldeg.github.io/fenix/libro/alarcon-los-favores-del-mundo/) - En esta comedia, Garci Ruiz se ve enredado entre el favor de un poderoso, su amor por Anarda y los celos de Mauricio. Descarga gratuita en EPUB y PDF.
 - [Las alas - Josephine Preston Peabody (1917)](https://talcaldeg.github.io/fenix/libro/peabody-las-alas/) - En una isla de Northumbria, el monje Cerdic talla en piedra el rostro que ha visto en sueños. Descarga gratuita en EPUB y PDF.
+- [El encuentro - Léon Dierx (1875)](https://talcaldeg.github.io/fenix/libro/dierx-el-encuentro/) - En una fiesta nocturna, Fabien busca a Tullia, la mujer que lo dejó. Descarga gratuita en EPUB y PDF.
 
 ## Poesía
 
