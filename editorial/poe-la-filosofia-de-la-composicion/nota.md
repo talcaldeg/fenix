@@ -1,0 +1,3 @@
+Edgar Allan Poe publicó este ensayo en la entrega de abril de 1846 de *Graham’s Magazine*. Parte de una observación de Dickens sobre cómo se construye una trama y propone mirar el poema desde su desenlace. Su explicación de «El cuervo» presenta la composición como una serie de decisiones; es el relato que hace Poe de su propio trabajo, no un testimonio independiente de cada una de sus etapas.
+
+Los versos citados se traducen aquí para acompañar ese argumento. En la prosa se conserva «Nevermore» cuando Poe se refiere a la palabra inglesa y a sus sonidos; en boca del cuervo se lee «Nunca más». No se reproduce el poema entero, sino los versos que Poe cita en el ensayo. Se conserva la cuenta métrica tal como la explica Poe en el impreso.

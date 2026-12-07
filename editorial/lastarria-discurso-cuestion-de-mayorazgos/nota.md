@@ -1,0 +1,5 @@
+El impreso de Santiago (Imprenta del Progreso, 1850) recoge el discurso que José Victorino Lastarria pronunció el miércoles 7 de agosto ante la Cámara de Diputados. La edición se basa en el ejemplar MC0018248 de la Biblioteca Nacional de Chile, separado de otros discursos y de recopilaciones posteriores.
+
+Se transcribieron la portada y las páginas 3 a 48 del facsímil, hasta el «FIN» impreso. Se conservan los cuatro apartados del orador, las citas y sus indicaciones de lectura, la nómina de once firmantes y la ortografía chilena de la edición, incluida la conjunción «i». Se restablece la continuidad de palabras partidas al cambiar de renglón o página, se regularizan selectivamente la acentuación y las comillas, y no se reproducen las signaturas de pliego, sellos ni anotaciones de biblioteca. Los años abreviados, como «828» y «833», se conservan tal como figuran. Edición preparada con ayuda de inteligencia artificial y cotejada con el facsímil.
+
+El impreso de 1850 pertenece al patrimonio cultural común. Esta edición digital de Proyecto Fénix se puede copiar y difundir libremente.

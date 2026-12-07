@@ -1,0 +1,5 @@
+Charles Dickens publicó este folleto en junio de 1836 con el seudónimo Timothy Sparks. El mes anterior, el 18 de mayo, los Comunes habían rechazado la segunda lectura del proyecto de descanso dominical de sir Andrew Agnew por 75 votos contra 43. Dickens escribe contra aquel proyecto, no contra el descanso ni contra el culto: se fija en quién dispone de un carruaje propio, de un horno en casa y, sobre todo, de tiempo libre.
+
+En la Inglaterra del folleto, varias familias llevaban el asado dominical al horno de una panadería; su cierre no tenía para ellas el mismo efecto que para una casa con cocina y criados. Las «capillas disidentes» eran las de las congregaciones protestantes que no pertenecían a la Iglesia de Inglaterra. En el último pasaje conservamos la formulación de Marcos 2,27 que Dickens pone en boca de Jesús.
+
+Esta versión ofrece la dedicatoria y las tres partes. El facsímil de 1836 no trae la primera página de la parte I ni reproduce los grabados de Phiz. Se ha cotejado el comienzo con la reimpresión de Routledge de 1884 y con la transcripción de la edición de Chapman and Hall de 1905. Se reproduce la portada tipográfica de 1836, sin las láminas.

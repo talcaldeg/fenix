@@ -1,0 +1,9 @@
+La edición se basa en el impreso de Santiago, Imprenta Chilena, calle de Valdivia, n.º 21, octubre de 1847. Reúne 38 artículos de José Joaquín Vallejo (1811–1858), publicados en El Mercurio de Valparaíso, El Semanario de Santiago y El Copiapino, además del prólogo y el índice original. Los 39 capítulos de lectura anteriores al índice comprenden el prólogo y los 38 artículos.
+
+El prólogo no va firmado en 1847 y se reproduce como tal. Se atribuye a Antonio García Reyes (1817–1855) a partir de la reimpresión firmada y el estudio preliminar de Alberto Edwards, Obras de Jotabeche, 1911, pp. 58 y 61 del facsímil y folio LXII de la reimpresión. No se incorporaron el prólogo de Abraham König de 1878 ni texto de esas reediciones al cuerpo de esta edición.
+
+Se respetan el orden de 1847, las fechas, las notas originales, la conjunción «i» y las grafías históricas. Las rayas se adaptan a comillas o puntuación de lectura, se moderniza la acentuación de algunas formas según la pauta de Fénix y se unen los cortes de renglón y página. Lecturas como «facisnadora», «lo poetas», «queban» y «apareciado» se conservan; esta última está partida «apareci-ado» en los dos ejemplares de 1847, p. 192. El primer folio de la carta de noviembre imprime «213» por «113»; el índice final da 113. En títulos repetidos como «Paseos por la tarde» se integran las distinciones de artículo de la fuente en la navegación.
+
+Las crónicas se leen como testimonios literarios del siglo XIX: se preserva el vocabulario valorativo de la época, no como criterio de esta edición. El facsímil de base es MC0001074 de la Biblioteca Nacional de Chile; se usó otro ejemplar de la misma tirada para verificar lecturas puntuales. Se preparó la transcripción con asistencia de inteligencia artificial y se cotejó con las imágenes originales.
+
+El impreso chileno de 1847 pertenece al patrimonio cultural común. Esta edición digital de Proyecto Fénix se puede copiar y difundir libremente.

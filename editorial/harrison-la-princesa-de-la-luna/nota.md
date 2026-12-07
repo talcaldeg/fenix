@@ -1,0 +1,3 @@
+Traducción directa del inglés de *The Moon Princess: A Fairy Tale*, de Edith Ogden Harrison, Chicago, A. C. McClurg & Co., 1905. La edición original lleva ilustraciones de Lucy Fitch Perkins.
+
+Testimonios de trabajo: facsímil del ejemplar de la Library of Congress (https://archive.org/details/moonprincessfair00harr) y transcripción de Project Gutenberg n.º 60042 (https://www.gutenberg.org/ebooks/60042). Se conservan las seis láminas y las once viñetas de los capítulos, además de los adornos del impreso. No se incorporan la cubierta moderna del repositorio ni los anuncios de otros libros posteriores al FIN.
