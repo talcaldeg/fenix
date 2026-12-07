@@ -16150,7 +16150,7 @@ window.FENIX = {
       ],
       archivos: {"epub": "libros/samaniego-fabulas.epub", "pdf": "libros/samaniego-fabulas.pdf"},
       fuente: {"texto": "París, Armand Colin, edición de Miguel de Toro Gómez, 1902; primer tomo Valencia, Benito Monfort, 1781. Original castellano; transcripción de Project Gutenberg (n.º 55206). Dominio público.", "url": "https://www.gutenberg.org/ebooks/55206"},
-      delibris: null,
+      delibris: {"valor":6,"genero":"Literatura","url":"https://www.delibris.org/es/fabulas-5"},
       editorial: {"es": "Edición digital de Proyecto Fénix a partir de París, Armand Colin, edición de Miguel de Toro Gómez, 1902; primer tomo Valencia, Benito Monfort, 1781, sin ilustraciones interiores.", "en": "Proyecto Fénix digital edition based on París, Armand Colin, edición de Miguel de Toro Gómez, 1902; primer tomo Valencia, Benito Monfort, 1781, without interior illustrations."},
       parecidos: ["wilde-el-principe-feliz", "coloma-pilatillo", "dario-cantos-de-vida-y-esperanza"]
     },
@@ -16172,7 +16172,7 @@ window.FENIX = {
       ],
       archivos: {"epub": "libros/sarmiento-recuerdos-de-provincia.epub", "pdf": "libros/sarmiento-recuerdos-de-provincia.pdf"},
       fuente: {"texto": "Santiago de Chile, Imprenta de Julio Belin i Compañía, 1850; facsímil de la Biblioteca Nacional de Chile, MC0070898, cotejado con la transcripción histórica BVMC.", "url": "https://www.memoriachilena.gob.cl/602/w3-article-336397.html"},
-      delibris: null,
+      delibris: {"valor":6,"genero":"Literatura","url":"https://www.delibris.org/es/recuerdos-de-provincia"},
       editorial: {"es": "Primera edición de 1850: portada, prefacio, cuadro genealógico plegado, 23 secciones restantes, cartas, decretos, notas e índice original.", "en": "First edition of 1850: title page, preface, foldout family tree, 23 remaining sections, letters, decrees, notes and original index."},
       parecidos: ["guiraldes-don-segundo-sombra", "unamuno-recuerdos-de-ninez-y-de-mocedad", "alarcon-el-escandalo"]
     },
