@@ -4202,6 +4202,286 @@
    "portada": "img/portadas/yonge-the-daisy-chain-or-aspirations.jpg"
   },
   {
+   "id": "samaniego-fabulas",
+   "idioma": "es",
+   "titulo": "Fábulas",
+   "autor": "Félix María de Samaniego",
+   "epub": "libros/samaniego-fabulas.epub",
+   "bytes": 590365,
+   "sha": "36673aa72b7498de9bb4b1f891dde5382c09f731e4f1ef011d3b2ad03976732a",
+   "portada": "img/portadas/samaniego-fabulas.jpg"
+  },
+  {
+   "id": "sarmiento-recuerdos-de-provincia",
+   "idioma": "es",
+   "titulo": "Recuerdos de provincia",
+   "autor": "Domingo Faustino Sarmiento",
+   "epub": "libros/sarmiento-recuerdos-de-provincia.epub",
+   "bytes": 2135754,
+   "sha": "8edecec1c28e1c95aec17e21145d4f5f1914ba0f079012c03b7fc3004f19d605",
+   "portada": "img/portadas/sarmiento-recuerdos-de-provincia.jpg"
+  },
+  {
+   "id": "burnett-la-limpieza-de-primavera",
+   "idioma": "es",
+   "titulo": "La limpieza de primavera",
+   "autor": "Frances Hodgson Burnett",
+   "epub": "libros/burnett-la-limpieza-de-primavera.epub",
+   "bytes": 386705,
+   "sha": "6051b296a54c74f182365713cbe4a023365c016462c5fb9a8f47672e1969f03c",
+   "portada": "img/portadas/burnett-la-limpieza-de-primavera.jpg"
+  },
+  {
+   "id": "burnett-mi-petirrojo",
+   "idioma": "es",
+   "titulo": "Mi petirrojo",
+   "autor": "Frances Hodgson Burnett",
+   "epub": "libros/burnett-mi-petirrojo.epub",
+   "bytes": 1813341,
+   "sha": "69e3efa1b85b8fdbd913a9a37c711736917f0f2263fc74a454ceb10907c930c9",
+   "portada": "img/portadas/burnett-mi-petirrojo.jpg"
+  },
+  {
+   "id": "benson-the-holy-blissful-martyr",
+   "idioma": "en",
+   "titulo": "The Holy Blissful Martyr, Saint Thomas of Canterbury",
+   "autor": "Robert Hugh Benson",
+   "epub": "libros/benson-the-holy-blissful-martyr.epub",
+   "bytes": 1246526,
+   "sha": "5e7cc041f97b9b1f48ca4d97af3dd7bf42fe3f647279bf19c5f73ad70a26eabc",
+   "portada": "img/portadas/benson-the-holy-blissful-martyr.jpg"
+  },
+  {
+   "id": "lastarria-discurso-sociedad-literaria",
+   "idioma": "es",
+   "titulo": "Discurso de incorporación a la Sociedad Literaria",
+   "autor": "José Victorino Lastarria",
+   "epub": "libros/lastarria-discurso-sociedad-literaria.epub",
+   "bytes": 363305,
+   "sha": "e202549c4c5daaeebb8436e70db01606c506111aa368dc56f1720cecdc6aa3de",
+   "portada": "img/portadas/lastarria-discurso-sociedad-literaria.jpg"
+  },
+  {
+   "id": "freeman-la-puerta-verde",
+   "idioma": "es",
+   "titulo": "La puerta verde",
+   "autor": "Mary Eleanor Wilkins Freeman",
+   "epub": "libros/freeman-la-puerta-verde.epub",
+   "bytes": 460053,
+   "sha": "d964e70795035d119e6a809e74e3fcf6cae0632945cf1bbfb709a1d3819b81b9",
+   "portada": "img/portadas/freeman-la-puerta-verde.jpg"
+  },
+  {
+   "id": "brown-la-muneca-mas-solitaria",
+   "idioma": "es",
+   "titulo": "La muñeca más solitaria",
+   "autor": "Abbie Farwell Brown",
+   "epub": "libros/brown-la-muneca-mas-solitaria.epub",
+   "bytes": 415902,
+   "sha": "4764ffc2e54eabf95793b0098ae9575ec6e3b4730075be92bc29706407248a46",
+   "portada": "img/portadas/brown-la-muneca-mas-solitaria.jpg"
+  },
+  {
+   "id": "egana-memoria-sobre-los-mayorazgos-de-chile",
+   "idioma": "es",
+   "titulo": "Memoria sobre los mayorazgos de Chile",
+   "autor": "Juan Egaña (atribuido)",
+   "epub": "libros/egana-memoria-sobre-los-mayorazgos-de-chile.epub",
+   "bytes": 448453,
+   "sha": "2a70a1d764360e3f46a7f34051424141f0cba0a1099501523d0f1ad1f4100339",
+   "portada": "img/portadas/egana-memoria-sobre-los-mayorazgos-de-chile.jpg"
+  },
+  {
+   "id": "mora-respuesta-sobre-los-mayorazgos-de-chile",
+   "idioma": "es",
+   "titulo": "Respuesta a la Memoria sobre los mayorazgos de Chile",
+   "autor": "José Joaquín de Mora (atribuido)",
+   "epub": "libros/mora-respuesta-sobre-los-mayorazgos-de-chile.epub",
+   "bytes": 405223,
+   "sha": "6992ef7897e101a77d64ab2c0f96b85e043e2e9de5f75ae15d7ad964178d5718",
+   "portada": "img/portadas/mora-respuesta-sobre-los-mayorazgos-de-chile.jpg"
+  },
+  {
+   "id": "lastarria-discurso-cuestion-de-mayorazgos",
+   "idioma": "es",
+   "titulo": "Discurso sobre la cuestión de mayorazgos",
+   "autor": "José Victorino Lastarria",
+   "epub": "libros/lastarria-discurso-cuestion-de-mayorazgos.epub",
+   "bytes": 459254,
+   "sha": "dc1ac34ade4734fffdb0cbfe392d9ce99775bb20c3299a6868562398cd6c42c2",
+   "portada": "img/portadas/lastarria-discurso-cuestion-de-mayorazgos.jpg"
+  },
+  {
+   "id": "bilbao-los-mayorazgos-estan-disueltos",
+   "idioma": "es",
+   "titulo": "Los mayorazgos están disueltos",
+   "autor": "Manuel Bilbao",
+   "epub": "libros/bilbao-los-mayorazgos-estan-disueltos.epub",
+   "bytes": 376960,
+   "sha": "2cfca00c6a784a444f2c60012413b9bc72011ff70680f3d492791a7694a6e249",
+   "portada": "img/portadas/bilbao-los-mayorazgos-estan-disueltos.jpg"
+  },
+  {
+   "id": "harrison-la-princesa-de-la-luna",
+   "idioma": "es",
+   "titulo": "La princesa de la luna",
+   "autor": "Edith Ogden Harrison",
+   "epub": "libros/harrison-la-princesa-de-la-luna.epub",
+   "bytes": 2062529,
+   "sha": "7740d003dc8af22dc6cd06b4f98f75b63cfffd2c220a32ff405ac8ef36d8f4a4",
+   "portada": "img/portadas/harrison-la-princesa-de-la-luna.jpg"
+  },
+  {
+   "id": "poe-la-caida-de-la-casa-usher",
+   "idioma": "es",
+   "titulo": "La caída de la Casa Usher",
+   "autor": "Edgar Allan Poe",
+   "epub": "libros/poe-la-caida-de-la-casa-usher.epub",
+   "bytes": 390519,
+   "sha": "0b097e61a9ba95a3b983f8168b61f2e40c4b1fdd566869b55a5069a335ff640e",
+   "portada": "img/portadas/poe-la-caida-de-la-casa-usher.jpg"
+  },
+  {
+   "id": "lastarria-mocion-reforma-ley-electoral",
+   "idioma": "es",
+   "titulo": "Moción sobre reforma de la ley electoral",
+   "autor": "José Victorino Lastarria",
+   "epub": "libros/lastarria-mocion-reforma-ley-electoral.epub",
+   "bytes": 403361,
+   "sha": "bc597029f2ee48f696d597d5d9cce0b3f8811f0d5986b13215a089e32727b27d",
+   "portada": "img/portadas/lastarria-mocion-reforma-ley-electoral.jpg"
+  },
+  {
+   "id": "lastarria-errazuriz-bases-de-la-reforma",
+   "idioma": "es",
+   "titulo": "Bases de la reforma",
+   "autor": "José Victorino Lastarria y Federico Errázuriz Zañartu",
+   "epub": "libros/lastarria-errazuriz-bases-de-la-reforma.epub",
+   "bytes": 400165,
+   "sha": "99e72cfb3a7b56af9574fd1e613830637c881c12b0eb3d822495e3f7bd5b7258",
+   "portada": "img/portadas/lastarria-errazuriz-bases-de-la-reforma.jpg"
+  },
+  {
+   "id": "mac-iver-discurso-crisis-moral-republica",
+   "idioma": "es",
+   "titulo": "Discurso sobre la crisis moral de la República",
+   "autor": "Enrique Mac-Iver",
+   "epub": "libros/mac-iver-discurso-crisis-moral-republica.epub",
+   "bytes": 366655,
+   "sha": "c1f6336268c2ce09e7b22c6aa4521c72b52ceb6d1227dcd3fbfe05f58a7215c9",
+   "portada": "img/portadas/mac-iver-discurso-crisis-moral-republica.jpg"
+  },
+  {
+   "id": "orrego-luco-la-cuestion-social",
+   "idioma": "es",
+   "titulo": "La cuestión social",
+   "autor": "Augusto Orrego Luco",
+   "epub": "libros/orrego-luco-la-cuestion-social.epub",
+   "bytes": 350856,
+   "sha": "fcd99ef1433726d91f14c3bc56c55ff5568ede702b04d6ff6c460b50c3b887a2",
+   "portada": "img/portadas/orrego-luco-la-cuestion-social.jpg"
+  },
+  {
+   "id": "vicuna-mackenna-el-santa-lucia",
+   "idioma": "es",
+   "titulo": "El Santa Lucía",
+   "autor": "Benjamín Vicuña Mackenna",
+   "epub": "libros/vicuna-mackenna-el-santa-lucia.epub",
+   "bytes": 382171,
+   "sha": "9aa97c71a77cd4ee8e994863a7ff9fb7f40b684b1274868e2f86045dfe426bbd",
+   "portada": "img/portadas/vicuna-mackenna-el-santa-lucia.jpg"
+  },
+  {
+   "id": "poe-la-isla-del-hada",
+   "idioma": "es",
+   "titulo": "La isla del hada",
+   "autor": "Edgar Allan Poe",
+   "epub": "libros/poe-la-isla-del-hada.epub",
+   "bytes": 1397371,
+   "sha": "43396e9283a6f5e3ff0f919fac943a5485a1f8a2ad1a95990fbc0d24fac61b73",
+   "portada": "img/portadas/poe-la-isla-del-hada.jpg"
+  },
+  {
+   "id": "twain-como-contar-una-historia-y-otros-ensayos",
+   "idioma": "es",
+   "titulo": "Cómo contar una historia y otros ensayos",
+   "autor": "Mark Twain",
+   "epub": "libros/twain-como-contar-una-historia-y-otros-ensayos.epub",
+   "bytes": 444859,
+   "sha": "1a899c5b3d168566dbfdb2f64e61e6bfcf5599b068779248c40e3696bb6e57ed",
+   "portada": "img/portadas/twain-como-contar-una-historia-y-otros-ensayos.jpg"
+  },
+  {
+   "id": "dickens-tres-maneras-de-pasar-el-domingo",
+   "idioma": "es",
+   "titulo": "Tres maneras de pasar el domingo",
+   "autor": "Charles Dickens",
+   "epub": "libros/dickens-tres-maneras-de-pasar-el-domingo.epub",
+   "bytes": 330552,
+   "sha": "3b55b4f3ed857164e42d15d67f5e65251daf24159eb27f3224883081a4a03979",
+   "portada": "img/portadas/dickens-tres-maneras-de-pasar-el-domingo.jpg"
+  },
+  {
+   "id": "poe-la-filosofia-de-la-composicion",
+   "idioma": "es",
+   "titulo": "La filosofía de la composición",
+   "autor": "Edgar Allan Poe",
+   "epub": "libros/poe-la-filosofia-de-la-composicion.epub",
+   "bytes": 461059,
+   "sha": "dece24007e90acffbedbf5dbf358e20ee867a9fb634df0eaddfb15647e8e2969",
+   "portada": "img/portadas/poe-la-filosofia-de-la-composicion.jpg"
+  },
+  {
+   "id": "prado-jaraquemada-los-actuales-poseedores-de-mayorazgos-de-chile",
+   "idioma": "es",
+   "titulo": "Los actuales poseedores de mayorazgos de Chile",
+   "autor": "Pedro José Prado Jaraquemada y otros firmantes",
+   "epub": "libros/prado-jaraquemada-los-actuales-poseedores-de-mayorazgos-de-chile.epub",
+   "bytes": 430802,
+   "sha": "f6bf13b609a54ab5bd23e85a71454bb74e73ca79a1d17f1a831a143d491949a2",
+   "portada": "img/portadas/prado-jaraquemada-los-actuales-poseedores-de-mayorazgos-de-chile.jpg"
+  },
+  {
+   "id": "vallejo-coleccion-articulos-jotabeche",
+   "idioma": "es",
+   "titulo": "Colección de los artículos de Jotabeche",
+   "autor": "José Joaquín Vallejo",
+   "epub": "libros/vallejo-coleccion-articulos-jotabeche.epub",
+   "bytes": 621395,
+   "sha": "8061987894e0bfc75015d4f17cea06d805929543d0b0f31d171bbb41c5d6355d",
+   "portada": "img/portadas/vallejo-coleccion-articulos-jotabeche.jpg"
+  },
+  {
+   "id": "lastarria-discurso-academia-bellas-letras",
+   "idioma": "es",
+   "titulo": "Discurso inaugural de la Academia de Bellas Letras",
+   "autor": "José Victorino Lastarria",
+   "epub": "libros/lastarria-discurso-academia-bellas-letras.epub",
+   "bytes": 314639,
+   "sha": "9ebd8da9bc08870a3ac6d486be5cd812dd9bcde11180320c1e86f2d1c40cbd11",
+   "portada": "img/portadas/lastarria-discurso-academia-bellas-letras.jpg"
+  },
+  {
+   "id": "blest-gana-trabajos-literarios-chile",
+   "idioma": "es",
+   "titulo": "De los trabajos literarios en Chile",
+   "autor": "Alberto Blest Gana",
+   "epub": "libros/blest-gana-trabajos-literarios-chile.epub",
+   "bytes": 327730,
+   "sha": "4300df3fceb94ea75a18c0e24290de515a9b567f2c06374196c1dbe24b64e15e",
+   "portada": "img/portadas/blest-gana-trabajos-literarios-chile.jpg"
+  },
+  {
+   "id": "blest-gana-literatura-chilena",
+   "idioma": "es",
+   "titulo": "Literatura chilena. Algunas consideraciones sobre ella",
+   "autor": "Alberto Blest Gana",
+   "epub": "libros/blest-gana-literatura-chilena.epub",
+   "bytes": 513353,
+   "sha": "c0d305f4251c5acef2c8ec8884047bb490a146968eda12c994d59782a7915e7d",
+   "portada": "img/portadas/blest-gana-literatura-chilena.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
