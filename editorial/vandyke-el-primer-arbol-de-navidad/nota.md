@@ -1,0 +1,3 @@
+*El primer árbol de Navidad* sigue la edición independiente de *The First Christmas Tree: A Story of the Forest*, publicada en Nueva York por Charles Scribner’s Sons en 1897. Es una recreación literaria en torno a san Bonifacio. No pretende documentar el origen histórico del árbol de Navidad ni presentar como hechos los episodios de la narración.
+
+Se conservaron los cuatro capítulos, el himno final y las ilustraciones de Howard Pyle de aquella edición. La versión castellana se preparó con ayuda de inteligencia artificial y se revisó contra el impreso. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

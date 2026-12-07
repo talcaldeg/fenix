@@ -1,0 +1,7 @@
+Esta edición presenta una traducción nueva al castellano de *Rodney Stone*, novela publicada en 1896, a partir del texto inglés de la reimpresión de Eveleigh Nash & Grayson (Londres, 1921), en la transcripción digital de David Price. Incluye el prefacio de Arthur Conan Doyle y los veintidós capítulos. No reproduce la portada ni el colofón del impresor de ese ejemplar. Para la portada se eligió «Down we thundered together», frontispicio de Sidney Paget para la edición londinense de Smith, Elder & Co. de 1896, en dominio público.
+
+Se han conservado los topónimos, las medidas británicas y los tratamientos que caracterizan a los personajes. En los combates a puño limpio, «presentarse en la raya» se refiere a volver al punto desde el cual se reanuda la pelea, y «asistentes» a quienes atienden a cada púgil. Los asaltos, el equipo y la atención a las lesiones son los de la época representada en la novela, no los del boxeo actual.
+
+La novela pone en boca de algunos personajes prejuicios antisemitas y presenta estereotipos de clase y de origen. Se conservan como parte de esas voces y del contexto histórico, sin atribuirlos a la edición. La traducción se preparó con ayuda de inteligencia artificial y se cotejó con el original para comprobar la estructura y revisar pasajes de cada capítulo.
+
+El texto original de Arthur Conan Doyle es de dominio público. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

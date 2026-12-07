@@ -1,0 +1,3 @@
+Este cuento de Louisa May Alcott lleva la indicación «Escrito en 1867» en *Proverb Stories*. La traducción sigue la edición londinense de Sampson Low, Marston, Searle, & Rivington (1882), páginas 271 a 285, y se contrastó con el impreso de Roberts Brothers (Boston, 1882). Se ofrece aquí el relato íntegro, no la colección.
+
+Las campanas son personajes y expresan pareceres distintos. Se conservaron el epígrafe, los versos citados y el canto final. La versión se preparó con ayuda de inteligencia artificial y se revisó contra las fuentes indicadas. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

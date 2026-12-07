@@ -1,0 +1,5 @@
+Esta traducción íntegra de *Historia de una vida breve*, de Juliana Horatia Ewing, se basa en la edición ilustrada de Roberts Brothers (Boston, 1887). La obra apareció primero por entregas y se publicó como libro en 1885. Seguimos el texto en libro, que incorpora una quinta carta de Leonard sobre san Martín de Tours. Se conservan los epígrafes y las ilustraciones de Gordon Browne; no se reproducen los anuncios del editor ni las marcas del ejemplar escaneado.
+
+Los grados, tratamientos y voces de la vida de cuartel pertenecen al mundo de la autora. La carta de Leonard sitúa la fiesta de san Martín el 11 de noviembre; el capítulo siguiente pone el oficio del campamento el domingo 10. Se mantienen ambas fechas. Se corrige la referencia bíblica del epígrafe del capítulo XI: el pasaje es de la segunda carta a Timoteo, no de la primera.
+
+Original e ilustraciones de dominio público. La traducción se preparó con ayuda de inteligencia artificial y se revisó contra la fuente. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

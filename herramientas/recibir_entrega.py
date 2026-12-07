@@ -57,6 +57,15 @@ def correr(*args):
         raise RuntimeError(f"{' '.join(str(a) for a in args[1:3])} falló:\n{cola}")
 
 
+def arreglar_notas(epub: Path) -> None:
+    """Quita la cursiva de las notas sin revisar el libro: `revisar_libros.py --arreglar` también
+    revisa y sale con error ante cualquier hallazgo (mayúscula de Dios), antes de rehacer el PDF.
+    La revisión completa va después, sobre el EPUB y el PDF ya hechos."""
+    sys.path.insert(0, str(RAIZ / "herramientas"))
+    from revisar_libros import sin_cursiva_en_notas
+    sin_cursiva_en_notas(epub)
+
+
 def desde_integracion(c: Path):
     """Paquete con `ficha-integracion.json` e `instalar.py` (edición para una ficha con `archivos: {}`,
     con libros/, editorial/<id>/, img/cuadros/ y lecturas/ como en el repo). El instalar.py no se
@@ -91,6 +100,19 @@ def libros_en(c: Path) -> list[Path]:
     return varios or [c]
 
 
+def es_entrega(z: Path) -> bool:
+    """Un .zip es entrega si trae ficha.json, directo o dentro de un zip interno (zip de zips)."""
+    if not zipfile.is_zipfile(z):
+        return False
+    import io
+    with zipfile.ZipFile(z) as zf:
+        nombres = zf.namelist()
+        if any(n.endswith(("ficha.json", "ficha-integracion.json")) for n in nombres):
+            return True
+        return any(zipfile.is_zipfile(io.BytesIO(zf.read(n))) and es_entrega(io.BytesIO(zf.read(n)))
+                   for n in nombres if n.lower().endswith(".zip"))
+
+
 def desempacar(origen: Path) -> Path:
     if origen.is_dir():
         return origen
@@ -104,6 +126,19 @@ def desempacar(origen: Path) -> Path:
         shutil.rmtree(destino)
     with zipfile.ZipFile(origen) as z:
         z.extractall(destino)
+    # Un zip de zips (tandas de Drive: «Undécima A», «5 pendientes de Jaime», 7-dic-2026): cada
+    # zip de adentro se abre en su carpeta, que libros_en recorre como un libro más.
+    for n, interno in enumerate(sorted(destino.glob("*.zip"))):
+        tmp = destino / f"_z{n}"
+        with zipfile.ZipFile(interno) as z:
+            z.extractall(tmp)
+        interno.unlink()
+        hijos = [p for p in tmp.iterdir() if p.is_dir() and p.name != "texto"]
+        if not (tmp / "ficha.json").exists() and len(hijos) == 1:
+            hijos[0].rename(destino / hijos[0].name)
+            shutil.rmtree(tmp)
+        else:
+            tmp.rename(destino / interno.stem[:40])
     # El zip puede traer la carpeta <id>/ adentro o los archivos sueltos.
     hijos = [p for p in destino.iterdir() if p.is_dir() and p.name != "texto"]
     return hijos[0] if not (destino / "ficha.json").exists() and len(hijos) == 1 else destino
@@ -378,7 +413,7 @@ def instalar_edicion(c: Path, f: dict, listos: list) -> str:
                "--cx", im.get("cx", 0.5), "--cy", im.get("cy", 0.5), "--epub")
         correr(PY, "herramientas/exlibris.py", epub.relative_to(RAIZ))
         correr(PY, "herramientas/credito_portada.py", epub.relative_to(RAIZ))
-        correr(PY, "herramientas/revisar_libros.py", "--arreglar", epub.relative_to(RAIZ))
+        arreglar_notas(epub)
         correr(PY, "herramientas/epub_a_pdf.py", epub.relative_to(RAIZ))
         correr(PY, "herramientas/revisar_libros.py", epub.relative_to(RAIZ), pdf.relative_to(RAIZ))
     except RuntimeError as e:
@@ -494,14 +529,26 @@ def recibir(c: Path, listos: list) -> str:
         v["archivos"] = {"epub": f"libros/{epub.name}", "pdf": f"libros/{epub.stem}.pdf"}
         if con_credito(f):
             v["editorial"] = con_credito(f)
+    datos_antes = (RAIZ / "datos.js").read_text(encoding="utf-8")
     agregar_a_datos(f, epub, v)
-    correr(PY, "herramientas/portadas.py", nombre, "--cuadro", c / "cuadro.jpg",
-           "--cx", im.get("cx", 0.5), "--cy", im.get("cy", 0.5), "--epub")
-    correr(PY, "herramientas/exlibris.py", epub.relative_to(RAIZ))
-    correr(PY, "herramientas/credito_portada.py", epub.relative_to(RAIZ))
-    # El EPUB de Gutenberg puede traer notas en cursiva (Ligorio, 25-oct-2026).
-    correr(PY, "herramientas/revisar_libros.py", "--arreglar", epub.relative_to(RAIZ))
-    correr(PY, "herramientas/epub_a_pdf.py", epub.relative_to(RAIZ))
+    pdf = epub.with_suffix(".pdf")
+    try:
+        correr(PY, "herramientas/portadas.py", nombre, "--cuadro", c / "cuadro.jpg",
+               "--cx", im.get("cx", 0.5), "--cy", im.get("cy", 0.5), "--epub")
+        correr(PY, "herramientas/exlibris.py", epub.relative_to(RAIZ))
+        correr(PY, "herramientas/credito_portada.py", epub.relative_to(RAIZ))
+        # El EPUB de Gutenberg puede traer notas en cursiva (Ligorio, 25-oct-2026).
+        arreglar_notas(epub)
+        correr(PY, "herramientas/epub_a_pdf.py", epub.relative_to(RAIZ))
+        correr(PY, "herramientas/revisar_libros.py", epub.relative_to(RAIZ), pdf.relative_to(RAIZ))
+    except RuntimeError as e:
+        # Lote 7-dic-2026: un «Su voluntad» hacía fallar el paso --arreglar (que también revisa)
+        # y el libro quedaba con ficha, EPUB a medias y el PDF de portadas.py, sin ex libris ni
+        # crédito. Ahora se deshace todo y vuelve como DEVOLVER, para repetir con --corregir.
+        (RAIZ / "datos.js").write_text(datos_antes, encoding="utf-8")
+        epub.unlink(missing_ok=True)
+        pdf.unlink(missing_ok=True)
+        return f"DEVOLVER: {e}"
     listos.append(f)
     donde = f"versión {f['idioma']} de {f['versionDe']}" if v else "ficha nueva"
     return f"listo ({donde}): libros/{epub.name}; categoría {f.get('categoria', '-')}"
@@ -521,7 +568,7 @@ def bajar_de_gmail(query: str) -> list[Path]:
         bajados = [Path(r) for r in g.descargar_adjuntos(fila["id"], str(destino), r"\.zip$")]
         # La búsqueda ya no exige el asunto del formulario (Juan mandó la Ilíada como «La Iliada» y
         # el lote no la vio, 20-nov-2026): un .zip es entrega solo si trae ficha.json.
-        if any(zipfile.is_zipfile(z) and any(n.endswith(("ficha.json", "ficha-integracion.json")) for n in zipfile.ZipFile(z).namelist()) for z in bajados):
+        if any(es_entrega(z) for z in bajados):
             rutas += bajados
         else:
             ajenos.append(fila)
@@ -577,7 +624,7 @@ def bajar_de_drive(carpeta: str, dias: int, excluir: str = "") -> list[Path]:
     rutas, ajenos = [], 0
     for _, fila in df.sort_values("modificado").iterrows():
         z = Path(d.descargar(fila["id"], str(destino)))
-        if zipfile.is_zipfile(z) and any(n.endswith(("ficha.json", "ficha-integracion.json")) for n in zipfile.ZipFile(z).namelist()):
+        if es_entrega(z):
             rutas.append(z)
         else:
             ajenos += 1

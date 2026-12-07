@@ -1,0 +1,5 @@
+Esta traducción se hizo a partir de *Le Misanthrope et l’Auvergnat*, comedia de Eugène Labiche, Lubize y Paul Siraudin estrenada en el Teatro del Palais-Royal de París en agosto de 1852 y publicada ese año por Tresse. En la edición se siguió el texto de Libre Théâtre y se comprobó el reparto en el testigo de Wikisource. Para el día del estreno se siguió el 19 de agosto que consta en la ficha de la Biblioteca histórica de la Ville de Paris y en la edición de Tresse de 1872; los dos testimonios de lectura traen el 10.
+
+Se conservan las diecinueve escenas, sus acotaciones, los nombres de los aires y las coplas; estas se tradujeron para la lectura, sin forzar su ajuste a la música. El habla de Machavoine conserva rasgos que la distinguen sin trasladarla a una región hispanohablante. La cubierta reproduce un dibujo de Lhéritier de 1852: Jules Brasseur en el papel de Machavoine.
+
+El original es de dominio público. Traducción de Proyecto Fénix, preparada con ayuda de inteligencia artificial y revisada contra el original, con licencia CC BY-NC-SA 4.0.

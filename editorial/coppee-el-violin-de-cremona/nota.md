@@ -1,0 +1,5 @@
+Esta edición reproduce *El violín de Cremona*, traducción en verso castellano de Francisco Luis de Retes y Francisco Pérez Echevarría, impresa por José Rodríguez en Madrid en 1891. La portada de aquel impreso registra el estreno de la versión castellana en el Teatro de la Alhambra en 1877 y su representación en el Teatro Español, a beneficio de Pedro Delgado, en diciembre de 1891. El original francés, *Le Luthier de Crémone*, se estrenó en la Comédie-Française en 1876.
+
+Se ha corregido el reconocimiento óptico con ayuda de inteligencia artificial y se ha cotejado la lectura con el facsímil. Se conservaron el reparto de ambas funciones, los versos y sus fragmentos repartidos entre personajes, las acotaciones y las catorce escenas. Se actualizaron la ortografía y parte de la puntuación, sin emprender una nueva traducción.
+
+El texto de François Coppée y la traducción de Francisco Luis de Retes y Francisco Pérez Echevarría están en el dominio público. Esta edición digital de Proyecto Fénix, 2026, se puede copiar y difundir libremente.

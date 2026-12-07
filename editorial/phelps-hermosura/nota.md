@@ -1,0 +1,3 @@
+*Loveliness: A Story* apareció en 1899. Para esta traducción se ha seguido la edición de Houghton, Mifflin and Company, Boston y Nueva York, fechada en 1900, con derechos de 1899. Se conservaron los epígrafes, las divisiones del relato y las piezas de escritura que aparecen dentro de él.
+
+Hermosura es el nombre cariñoso del perro de Adah. La voz de la niña conserva algunos de los tropiezos del original al hablar, sin trasladarlos a un dialecto regional. La traducción se preparó con ayuda de inteligencia artificial y se revisó contra el original. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

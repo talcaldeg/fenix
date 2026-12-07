@@ -1,0 +1,3 @@
+*El huevo de la paz* apareció en *Aunt Judy’s Magazine* en 1872. Esta traducción sigue el cuento en la edición de la Society for Promoting Christian Knowledge. El título remite a una representación popular que las familias hacían en Navidad. La propia Ewing sugirió que el nombre quizá se había tomado de un antiguo entretenimiento de Pascua.
+
+Este volumen trae el cuento íntegro. No incluye la pieza teatral que la autora publicó por separado en 1884, ni los otros textos que lo acompañaron en ediciones posteriores. La versión se preparó con ayuda de inteligencia artificial y se revisó contra el original. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

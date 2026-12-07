@@ -4482,6 +4482,336 @@
    "portada": "img/portadas/blest-gana-literatura-chilena.jpg"
   },
   {
+   "id": "keats-lamia-isabella",
+   "idioma": "es",
+   "titulo": "Lamia, Isabella, La víspera de santa Inés y otros poemas",
+   "autor": "John Keats",
+   "epub": "libros/keats-lamia-isabella.epub",
+   "bytes": 507321,
+   "sha": "f55d1a30934462cbd810cc10b8a3e45574ca1f33ff4e71997dc6ace436074697",
+   "portada": "img/portadas/keats-lamia-isabella.jpg"
+  },
+  {
+   "id": "doyle-rodney-stone",
+   "idioma": "es",
+   "titulo": "Rodney Stone",
+   "autor": "Arthur Conan Doyle",
+   "epub": "libros/doyle-rodney-stone.epub",
+   "bytes": 704105,
+   "sha": "a0a4a788c7e3d2482a0d82b6423ee35a768012fc8883ec14a623f6e14a05a282",
+   "portada": "img/portadas/doyle-rodney-stone.jpg"
+  },
+  {
+   "id": "jewett-la-gemela-de-la-reina",
+   "idioma": "es",
+   "titulo": "La gemela de la reina y otros cuentos",
+   "autor": "Sarah Orne Jewett",
+   "epub": "libros/jewett-la-gemela-de-la-reina.epub",
+   "bytes": 561774,
+   "sha": "12c84d0e957ac624a76e8e648b03a2c911eb760eb6ec9e40aba9f49fa1fe97f9",
+   "portada": "img/portadas/jewett-la-gemela-de-la-reina.jpg"
+  },
+  {
+   "id": "brown-el-libro-de-los-santos-y-sus-animales-amigos",
+   "idioma": "es",
+   "titulo": "El libro de los santos y sus animales amigos",
+   "autor": "Abbie Farwell Brown",
+   "epub": "libros/brown-el-libro-de-los-santos-y-sus-animales-amigos.epub",
+   "bytes": 589870,
+   "sha": "8e0d68f0f014bda0c650365f8bfcaf06f0c387321f8b23030c18046f0e286e98",
+   "portada": "img/portadas/brown-el-libro-de-los-santos-y-sus-animales-amigos.jpg"
+  },
+  {
+   "id": "howells-entre-la-sombra-y-la-luz",
+   "idioma": "es",
+   "titulo": "Entre la sombra y la luz",
+   "autor": "William Dean Howells",
+   "epub": "libros/howells-entre-la-sombra-y-la-luz.epub",
+   "bytes": 515053,
+   "sha": "b408ae7d887c468cbf2c026fe355981a9a6ce1b663890168d015e81c95b7329c",
+   "portada": "img/portadas/howells-entre-la-sombra-y-la-luz.jpg"
+  },
+  {
+   "id": "alice-brown-cuentos-de-tiverton",
+   "idioma": "es",
+   "titulo": "Cuentos de Tiverton",
+   "autor": "Alice Brown",
+   "epub": "libros/alice-brown-cuentos-de-tiverton.epub",
+   "bytes": 664846,
+   "sha": "21ec5cbbe0937d62c28f8504a8984016d9971f0a0dbfafe3b5852e0c1a7a0200",
+   "portada": "img/portadas/alice-brown-cuentos-de-tiverton.jpg"
+  },
+  {
+   "id": "brown-guiney-robert-louis-stevenson-un-estudio",
+   "idioma": "es",
+   "titulo": "Robert Louis Stevenson: un estudio",
+   "autor": "Alice Brown y Louise Imogen Guiney",
+   "epub": "libros/brown-guiney-robert-louis-stevenson-un-estudio.epub",
+   "bytes": 509396,
+   "sha": "0b08d3d4d21941ee668ea57b52cc32fa9cdbd906538a700fb669424f173e3907",
+   "portada": "img/portadas/brown-guiney-robert-louis-stevenson-un-estudio.jpg"
+  },
+  {
+   "id": "deland-un-secreto-del-viejo-chester",
+   "idioma": "es",
+   "titulo": "Un secreto del viejo Chester",
+   "autor": "Margaret Deland",
+   "epub": "libros/deland-un-secreto-del-viejo-chester.epub",
+   "bytes": 498167,
+   "sha": "255affacadbe100704f83c507bdd01d572dd89a0de2a0a63c865e8ff2948b307",
+   "portada": "img/portadas/deland-un-secreto-del-viejo-chester.jpg"
+  },
+  {
+   "id": "alice-brown-louise-imogen-guiney",
+   "idioma": "es",
+   "titulo": "Louise Imogen Guiney: un retrato",
+   "autor": "Alice Brown",
+   "epub": "libros/alice-brown-louise-imogen-guiney.epub",
+   "bytes": 607073,
+   "sha": "7945e6bc0e9c3a847588d268463d8195d99514426893dec5758b8d733cddac55",
+   "portada": "img/portadas/alice-brown-louise-imogen-guiney.jpg"
+  },
+  {
+   "id": "labiche-el-misantropo-y-el-auvernes",
+   "idioma": "es",
+   "titulo": "El misántropo y el auvernés",
+   "autor": "Eugène Labiche, Lubize y Paul Siraudin",
+   "epub": "libros/labiche-el-misantropo-y-el-auvernes.epub",
+   "bytes": 389123,
+   "sha": "2b975dfc23e645b9cb1edd9d22e449b6f3463567cbdf40146a0016ca4b410bb5",
+   "portada": "img/portadas/labiche-el-misantropo-y-el-auvernes.jpg"
+  },
+  {
+   "id": "freeman-el-caldero-de-oro",
+   "idioma": "es",
+   "titulo": "El caldero de oro y otros cuentos",
+   "autor": "Mary E. Wilkins Freeman",
+   "epub": "libros/freeman-el-caldero-de-oro.epub",
+   "bytes": 520418,
+   "sha": "4fedfc3832aad3d103217b29b7b419f5f69f5756ad0d759b13667788ab6d445a",
+   "portada": "img/portadas/freeman-el-caldero-de-oro.jpg"
+  },
+  {
+   "id": "labiche-las-secuelas",
+   "idioma": "es",
+   "titulo": "Las consecuencias de un primer matrimonio",
+   "autor": "Eugène Labiche y Marc-Michel",
+   "epub": "libros/labiche-las-secuelas.epub",
+   "bytes": 412095,
+   "sha": "6005f530b36e6c584741a0ea81561202f46fb3b1be68f93a4af534d1b98f8d13",
+   "portada": "img/portadas/labiche-las-secuelas.jpg"
+  },
+  {
+   "id": "benson-la-criba",
+   "idioma": "es",
+   "titulo": "La criba",
+   "autor": "Robert Hugh Benson",
+   "epub": "libros/benson-la-criba.epub",
+   "bytes": 550389,
+   "sha": "78d3a5cbe7b8c9de9e20248f585361089be6c0f56cb009fcebf1e5effe95a6d3",
+   "portada": "img/portadas/benson-la-criba.jpg"
+  },
+  {
+   "id": "jammes-el-poeta-y-el-pajaro",
+   "idioma": "es",
+   "titulo": "El poeta y el pájaro",
+   "autor": "Francis Jammes",
+   "epub": "libros/jammes-el-poeta-y-el-pajaro.epub",
+   "bytes": 354342,
+   "sha": "72f298a228ea77bdf93d57201dd98b5a7bd8a7c303ecefb0063e660ed95bd399",
+   "portada": "img/portadas/jammes-el-poeta-y-el-pajaro.jpg"
+  },
+  {
+   "id": "coppee-el-violin-de-cremona",
+   "idioma": "es",
+   "titulo": "El violín de Cremona",
+   "autor": "François Coppée (trad. Francisco Luis de Retes y Francisco Pérez Echevarría)",
+   "epub": "libros/coppee-el-violin-de-cremona.epub",
+   "bytes": 401926,
+   "sha": "ed547b2f229a26793307d1c8eb4aba5a3f5a1415fdcc2b9dea34667934ae3619",
+   "portada": "img/portadas/coppee-el-violin-de-cremona.jpg"
+  },
+  {
+   "id": "macdonald-stephen-archer",
+   "idioma": "es",
+   "titulo": "Stephen Archer",
+   "autor": "George MacDonald",
+   "epub": "libros/macdonald-stephen-archer.epub",
+   "bytes": 443095,
+   "sha": "891ef71a7520a5fdb776582cf41831267f29103531bd57b40f11031cf083385d",
+   "portada": "img/portadas/macdonald-stephen-archer.jpg"
+  },
+  {
+   "id": "coppee-el-caminante",
+   "idioma": "es",
+   "titulo": "El caminante",
+   "autor": "François Coppée (trad. Ricardo J. Catarineu)",
+   "epub": "libros/coppee-el-caminante.epub",
+   "bytes": 467785,
+   "sha": "ab050d1f5c7e75288f7921e205467a5626459585feb4ab5a98dcc0f0a2efcedb",
+   "portada": "img/portadas/coppee-el-caminante.jpg"
+  },
+  {
+   "id": "freeman-los-jameson",
+   "idioma": "es",
+   "titulo": "Los Jameson",
+   "autor": "Mary E. Wilkins Freeman",
+   "epub": "libros/freeman-los-jameson.epub",
+   "bytes": 526088,
+   "sha": "bcdc3a30d951ec20413d966a377a7a160dc9794c111acbab6ca6f2a00ddb112a",
+   "portada": "img/portadas/freeman-los-jameson.jpg"
+  },
+  {
+   "id": "barrie-un-escandalo-en-tillyloss",
+   "idioma": "es",
+   "titulo": "Un escándalo en Tillyloss",
+   "autor": "J. M. Barrie",
+   "epub": "libros/barrie-un-escandalo-en-tillyloss.epub",
+   "bytes": 443418,
+   "sha": "fb77d64dfc1abbf1e882170098dde3789cff5a9432542293098a7f7f73a57ea8",
+   "portada": "img/portadas/barrie-un-escandalo-en-tillyloss.jpg"
+  },
+  {
+   "id": "jewett-la-navidad-de-betty-leicester",
+   "idioma": "es",
+   "titulo": "La Navidad de Betty Leicester",
+   "autor": "Sarah Orne Jewett",
+   "epub": "libros/jewett-la-navidad-de-betty-leicester.epub",
+   "bytes": 444607,
+   "sha": "05ebfcaeb257fed07c8980a60c475d76b5fd332b791880bc10c2712297145083",
+   "portada": "img/portadas/jewett-la-navidad-de-betty-leicester.jpg"
+  },
+  {
+   "id": "feuillet-la-crisis",
+   "idioma": "es",
+   "titulo": "La crisis: proverbio dramático",
+   "autor": "Octave Feuillet",
+   "epub": "libros/feuillet-la-crisis.epub",
+   "bytes": 476318,
+   "sha": "e5293e8fd5d43fbcf7304fffde54c2a4c299ebc39037f50f45ed5b6b0fbe6127",
+   "portada": "img/portadas/feuillet-la-crisis.jpg"
+  },
+  {
+   "id": "alcott-lo-que-las-campanas-vieron-y-dijeron",
+   "idioma": "es",
+   "titulo": "Lo que las campanas vieron y dijeron",
+   "autor": "Louisa May Alcott",
+   "epub": "libros/alcott-lo-que-las-campanas-vieron-y-dijeron.epub",
+   "bytes": 538989,
+   "sha": "6fb6e6f78cc08f2d673e6e1e12a4e621f36b5ce28205aa4c2c195a2893a51386",
+   "portada": "img/portadas/alcott-lo-que-las-campanas-vieron-y-dijeron.jpg"
+  },
+  {
+   "id": "gatty-las-hadas-madrinas",
+   "idioma": "es",
+   "titulo": "Las hadas madrinas y otros cuentos",
+   "autor": "Margaret Gatty",
+   "epub": "libros/gatty-las-hadas-madrinas.epub",
+   "bytes": 561147,
+   "sha": "7b7cf699236bb2e1f362c3a03cc98f6faf8f22bf518b80af0fd10347fd34047a",
+   "portada": "img/portadas/gatty-las-hadas-madrinas.jpg"
+  },
+  {
+   "id": "phelps-hermosura",
+   "idioma": "es",
+   "titulo": "Hermosura: historia de un perro",
+   "autor": "Elizabeth Stuart Phelps",
+   "epub": "libros/phelps-hermosura.epub",
+   "bytes": 450451,
+   "sha": "5aaf29b843d4f122985ee5293b5c7395451cecdb8aae5396e060e75c9a8cd740",
+   "portada": "img/portadas/phelps-hermosura.jpg"
+  },
+  {
+   "id": "vandyke-el-primer-arbol-de-navidad",
+   "idioma": "es",
+   "titulo": "El primer árbol de Navidad",
+   "autor": "Henry Van Dyke",
+   "epub": "libros/vandyke-el-primer-arbol-de-navidad.epub",
+   "bytes": 1980829,
+   "sha": "ac6d1993fa3b1df921e098606e367471aa4bb40775ab0c06848397f5a909712c",
+   "portada": "img/portadas/vandyke-el-primer-arbol-de-navidad.jpg"
+  },
+  {
+   "id": "ewing-el-huevo-de-la-paz",
+   "idioma": "es",
+   "titulo": "El huevo de la paz",
+   "autor": "Juliana Horatia Ewing",
+   "epub": "libros/ewing-el-huevo-de-la-paz.epub",
+   "bytes": 602196,
+   "sha": "cd023b00b81761e2e1d5eb4bf284da962a7a607cd0951b509b2474a7545bb848",
+   "portada": "img/portadas/ewing-el-huevo-de-la-paz.jpg"
+  },
+  {
+   "id": "ewing-historia-de-una-vida-breve",
+   "idioma": "es",
+   "titulo": "Historia de una vida breve",
+   "autor": "Juliana Horatia Ewing",
+   "epub": "libros/ewing-historia-de-una-vida-breve.epub",
+   "bytes": 1569981,
+   "sha": "9fdfe29327507c2642e5cfb4f319cbc39c3471133d8c2095cd39d3e4a5572124",
+   "portada": "img/portadas/ewing-historia-de-una-vida-breve.jpg"
+  },
+  {
+   "id": "burnett-el-leon-sociable",
+   "idioma": "es",
+   "titulo": "El león sociable",
+   "autor": "Frances Hodgson Burnett",
+   "epub": "libros/burnett-el-leon-sociable.epub",
+   "bytes": 466086,
+   "sha": "a62e8d2dfa7df2956a9875f492b5cb114952c0881dc3a4653a806a661d53592e",
+   "portada": "img/portadas/burnett-el-leon-sociable.jpg"
+  },
+  {
+   "id": "burnett-la-casa-destartalada",
+   "idioma": "es",
+   "titulo": "La casa destartalada",
+   "autor": "Frances Hodgson Burnett",
+   "epub": "libros/burnett-la-casa-destartalada.epub",
+   "bytes": 451592,
+   "sha": "b80d106c2384171b03ef67b4fdd5e4e38744460b5be4dfc88c5859114fcbc787",
+   "portada": "img/portadas/burnett-la-casa-destartalada.jpg"
+  },
+  {
+   "id": "galsworthy-el-pequeno-sueno",
+   "idioma": "es",
+   "titulo": "El pequeño sueño",
+   "autor": "John Galsworthy",
+   "epub": "libros/galsworthy-el-pequeno-sueno.epub",
+   "bytes": 455528,
+   "sha": "b6f252046da83cc667b09dfdb317c8c9f9b112cdfbf61049ffec36b1d3f26b69",
+   "portada": "img/portadas/galsworthy-el-pequeno-sueno.jpg"
+  },
+  {
+   "id": "guiney-patrins",
+   "idioma": "es",
+   "titulo": "Patrins",
+   "autor": "Louise Imogen Guiney",
+   "epub": "libros/guiney-patrins.epub",
+   "bytes": 753201,
+   "sha": "62593208850c2e7cb71b0db8ca9dae0b1c0c3e4c7fba9ed6548db207d22141d4",
+   "portada": "img/portadas/guiney-patrins.jpg"
+  },
+  {
+   "id": "repplier-ensayos-en-miniatura",
+   "idioma": "es",
+   "titulo": "Ensayos en miniatura",
+   "autor": "Agnes Repplier",
+   "epub": "libros/repplier-ensayos-en-miniatura.epub",
+   "bytes": 539429,
+   "sha": "4b115053d1d2bfbaa4bd0f9f5ccb66e4a70014263cd24e456cb5210296a52bb2",
+   "portada": "img/portadas/repplier-ensayos-en-miniatura.jpg"
+  },
+  {
+   "id": "repplier-la-promesa-de-la-campana",
+   "idioma": "es",
+   "titulo": "La promesa de la campana",
+   "autor": "Agnes Repplier",
+   "epub": "libros/repplier-la-promesa-de-la-campana.epub",
+   "bytes": 944718,
+   "sha": "fe85431a552907f585e8ab3480e715982f73519993941160c43c02d7afc86e6e",
+   "portada": "img/portadas/repplier-la-promesa-de-la-campana.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
