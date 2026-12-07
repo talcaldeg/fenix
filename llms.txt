@@ -465,6 +465,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [The Windfairies, and Other Tales - Mary De Morgan (1900)](https://talcaldeg.github.io/fenix/libro/de-morgan-the-windfairies-and-other-tales/) - A miller’s daughter learns to dance with the windfairies. Descarga gratuita en EPUB y PDF.
 - [The Golden Key - George MacDonald (1867)](https://talcaldeg.github.io/fenix/libro/macdonald-the-golden-key/) - Mossy finds a golden key at the foot of a rainbow. Descarga gratuita en EPUB y PDF.
 - [Mrs. Overtheway’s Remembrances - Juliana Horatia Ewing (1869)](https://talcaldeg.github.io/fenix/libro/ewing-mrs-overtheways-remembrances/) - Ida, a girl separated from her father, befriends the elderly woman across the way. Descarga gratuita en EPUB y PDF.
+- [Un hada de Navidad y otros cuentos - John Strange Winter, Mary Louisa Molesworth y Frances Eliza Crompton (s. f.)](https://talcaldeg.github.io/fenix/libro/winter-un-hada-de-navidad-y-otros-cuentos/) - Un muchacho que va a pasar la Navidad lejos de casa se encuentra ante una decisión inesperada; una niña descubre cuánto daño puede hacer una verdad a medias; dos hermanos asan castañas mientras esperan noticias de su madre. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 

@@ -4162,6 +4162,16 @@
    "portada": "img/portadas/meynell-maria-madre-de-jesus.jpg"
   },
   {
+   "id": "winter-un-hada-de-navidad-y-otros-cuentos",
+   "idioma": "es",
+   "titulo": "Un hada de Navidad y otros cuentos",
+   "autor": "John Strange Winter, Mary Louisa Molesworth y Frances Eliza Crompton",
+   "epub": "libros/winter-un-hada-de-navidad-y-otros-cuentos.epub",
+   "bytes": 1241422,
+   "sha": "e484c305cf1b3ed7c87b2a4a321434584d6f55e993d933d176a6bafa90d383ee",
+   "portada": "img/portadas/winter-un-hada-de-navidad-y-otros-cuentos.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",

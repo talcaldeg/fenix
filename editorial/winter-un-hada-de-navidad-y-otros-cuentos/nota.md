@@ -1,0 +1,5 @@
+Esta edición reúne los tres cuentos de *A Christmas Fairy and Other Stories*, publicados en un mismo volumen por Ernest Nister, en Londres, y E. P. Dutton & Co., en Nueva York. La portada no imprime año: al pie figura «878». El ejemplar de la New York Public Library se contrasta con la transcripción de Project Gutenberg. La edición de Henry Altemus Company, de 1900, es un testigo distinto y no es la base de esta traducción.
+
+El primer cuento es de John Strange Winter, seudónimo de Henrietta Eliza Vaughan Stannard; el segundo, de Mary Louisa Molesworth; el tercero, de Frances Eliza Crompton. Se conservan las cuatro partes del segundo cuento y la firma de la carta en el primero. Las palabras inventadas del pequeño Rupert se han recreado en castellano. La traducción se preparó con ayuda de inteligencia artificial. Las ilustraciones, cabeceras, capitulares y portadas históricas del ejemplar de base se reúnen al final. Las letras de las capitulares también se han incorporado al texto.
+
+Originales en dominio público. Traducción de Proyecto Fénix, CC BY-NC-SA 4.0.

@@ -16032,6 +16032,28 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Traducción directa de la edición de 1912. Las variantes de las citas bíblicas y el análisis de la poesía se conservan.", "en": "Translated directly from the 1912 edition, preserving the variants in the Bible quotations and the analysis of poetry."},
       parecidos: ["thompson-canciones-de-hermanas", "nagai-rozario-no-kusari", "escriva-santo-rosario"]
+    },
+    {
+      id: "winter-un-hada-de-navidad-y-otros-cuentos",
+      titulo: "Un hada de Navidad y otros cuentos",
+      autor: "John Strange Winter, Mary Louisa Molesworth y Frances Eliza Crompton",
+      anio: "s. f.",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Un muchacho que va a pasar la Navidad lejos de casa se encuentra ante una decisión inesperada; una niña descubre cuánto daño puede hacer una verdad a medias; dos hermanos asan castañas mientras esperan noticias de su madre.", "en": "A schoolboy who will spend Christmas away from home faces an unexpected choice; a girl discovers the harm a half-truth can do; two siblings roast chestnuts as they wait for news of their mother."},
+      porque: {"es": "Las tres escritoras entienden cuánto puede pesar una decisión pequeña en la vida de un niño. Sus cuentos no les ahorran la vergüenza ni la pérdida a sus personajes, pero les dan el consuelo de una amistad y la oportunidad de enmendarse.", "en": "All three writers understand how much a small decision can weigh in a child's life. Their stories do not spare their characters embarrassment or loss, but offer the consolation of friendship and the chance to make amends."},
+      imagen: {"src": "img/portadas/winter-un-hada-de-navidad-y-otros-cuentos.jpg", "credito": {"es": "Theodor Hildebrandt, Nochebuena, 1840", "en": "Theodor Hildebrandt, Christmas Eve, 1840"}, "url": "https://commons.wikimedia.org/wiki/File:Ferdinand_Theodor_Hildebrandt_-_Weihnachtsabend_(1840).jpg"},
+      citas: [
+        "en este mundo la bondad no se desperdicia nunca",
+        "Aunque las palabras fueran verdad, lo que le hice entender no lo era",
+        "Pues vamos a prometernos, por nuestras palabras de honor, ser amigos como ellas y querernos por siempre y siempre"
+      ],
+      archivos: {"epub": "libros/winter-un-hada-de-navidad-y-otros-cuentos.epub", "pdf": "libros/winter-un-hada-de-navidad-y-otros-cuentos.pdf"},
+      fuente: {"texto": "A Christmas Fairy and Other Stories, Ernest Nister, Londres, y E. P. Dutton & Co., Nueva York, sin año impreso. Ejemplar de la New York Public Library; texto cotejado con la transcripción Project Gutenberg 28306.", "url": "https://archive.org/details/christmasfairyby00wint"},
+      delibris: null,
+      editorial: {"es": "Traducción completa de los tres cuentos. Un apéndice reúne los dibujos, portadas y capitulares del ejemplar Nister y Dutton.", "en": "Complete Spanish translation of all three stories. An appendix collects the illustrations, title pages and decorated initials from the Nister and Dutton copy."},
+      parecidos: ["dickens-el-cantico-de-navidad", "andersen-la-cerillera", "burnett-el-jardin-secreto"]
     }
   ],
 
