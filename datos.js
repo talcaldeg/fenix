@@ -16829,7 +16829,7 @@ window.FENIX = {
       citas: [
         "Lo mejor que podemos hacer, pues, es vestir de nuevo palabras antiguas.",
         "Francisco no soportaba ver a un hermanito en apuros o dolor, y bien lo sabían los animales.",
-        "y estrechaba los lazos de todas las criaturas en una sola hermandad"
+        "Pero ninguna fue más maravillosa que el gran amor del propio Francisco: un amor tan grande y tan vasto que envolvía el mundo entero y estrechaba los lazos de todas las criaturas en una sola hermandad."
       ],
       archivos: {"epub": "libros/brown-el-libro-de-los-santos-y-sus-animales-amigos.epub", "pdf": "libros/brown-el-libro-de-los-santos-y-sus-animales-amigos.pdf"},
       fuente: {"texto": "Abbie Farwell Brown, The Book of Saints and Friendly Beasts, Boston y Nueva York, Houghton, Mifflin and Company, 1900. Original en dominio público.", "url": "https://www.gutenberg.org/ebooks/28990"},
@@ -17448,9 +17448,9 @@ window.FENIX = {
       porque: {"es": "Para leer a una crítica que toma en serio el gusto del lector sin convertirlo en una obligación. A quienes escriben ficción les interesarán sus observaciones sobre la conversación, los personajes y las peripecias.", "en": "For readers who enjoy a critic who takes pleasure in books seriously without making it an obligation. Writers may find her observations on dialogue, character, and incident particularly useful."},
       imagen: {"src": "img/portadas/repplier-ensayos-en-miniatura.jpg", "credito": {"es": "Mary Cassatt, La lectora, 1877. Crystal Bridges Museum of American Art.", "en": "Mary Cassatt, The Reader, 1877. Crystal Bridges Museum of American Art."}, "url": "https://commons.wikimedia.org/wiki/File:Mary_Cassatt_-_The_Reader_-_promised_gift_39_the-reader_-_Crystal_Bridges_Museum_of_American_Art.jpg"},
       citas: [
-        "cuando el ocio y la holgura son indispensables para gozar de veras de los libros",
-        "No es fácil juzgar un libro ligado a recuerdos tan vivos",
-        "la buena novela de peripecias es la que nunca puedo soltar."
+        "En primer lugar, es preciso «mantenerse al día» con una proporción decorosa de la literatura del momento, lo cual significa perpetuo trabajo y prisa, cuando el ocio y la holgura son indispensables para gozar de veras de los libros.",
+        "No es fácil juzgar un libro ligado a recuerdos tan vivos, y quizá sea la asociación con los placeres tempranos lo que dora, para tantos de nosotros, las seductoras páginas de la novela de aventuras.",
+        "En lo que a mí toca, la buena novela de caracteres es la que siempre puedo tomar en las manos; pero la buena novela de peripecias es la que nunca puedo soltar."
       ],
       archivos: {"epub": "libros/repplier-ensayos-en-miniatura.epub", "pdf": "libros/repplier-ensayos-en-miniatura.pdf"},
       fuente: {"texto": "Agnes Repplier, Essays in Miniature, Charles L. Webster & Co., Nueva York, 1892. Primera edición, quince ensayos y cuatro notas; original de dominio público.", "url": "https://www.gutenberg.org/ebooks/74477"},

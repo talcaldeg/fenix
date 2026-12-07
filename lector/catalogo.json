@@ -4567,8 +4567,8 @@
    "titulo": "Louise Imogen Guiney: un retrato",
    "autor": "Alice Brown",
    "epub": "libros/alice-brown-louise-imogen-guiney.epub",
-   "bytes": 607073,
-   "sha": "7945e6bc0e9c3a847588d268463d8195d99514426893dec5758b8d733cddac55",
+   "bytes": 607071,
+   "sha": "89aa971e4b25080593af571c32bcdbb395d4dfe25ee1660a1ba6ffbf5e30b772",
    "portada": "img/portadas/alice-brown-louise-imogen-guiney.jpg"
   },
   {
@@ -4608,7 +4608,7 @@
    "autor": "Robert Hugh Benson",
    "epub": "libros/benson-la-criba.epub",
    "bytes": 550389,
-   "sha": "78d3a5cbe7b8c9de9e20248f585361089be6c0f56cb009fcebf1e5effe95a6d3",
+   "sha": "971bc7c167e607ece13dbb853a1004b0bc4d562d4879da520d2d8233814fa193",
    "portada": "img/portadas/benson-la-criba.jpg"
   },
   {
@@ -4617,8 +4617,8 @@
    "titulo": "El poeta y el pájaro",
    "autor": "Francis Jammes",
    "epub": "libros/jammes-el-poeta-y-el-pajaro.epub",
-   "bytes": 354342,
-   "sha": "72f298a228ea77bdf93d57201dd98b5a7bd8a7c303ecefb0063e660ed95bd399",
+   "bytes": 354341,
+   "sha": "247786ec88394ddd81951ace1d7612e6c6ee4b7e3be0404fd958f002f6549a36",
    "portada": "img/portadas/jammes-el-poeta-y-el-pajaro.jpg"
   },
   {
@@ -4667,8 +4667,8 @@
    "titulo": "Un escándalo en Tillyloss",
    "autor": "J. M. Barrie",
    "epub": "libros/barrie-un-escandalo-en-tillyloss.epub",
-   "bytes": 443418,
-   "sha": "fb77d64dfc1abbf1e882170098dde3789cff5a9432542293098a7f7f73a57ea8",
+   "bytes": 443417,
+   "sha": "b5ccb5ae78cb9d98b51a318026c3e4b45a4d0da57e78f71ae5c79f3337eaf373",
    "portada": "img/portadas/barrie-un-escandalo-en-tillyloss.jpg"
   },
   {
@@ -4728,7 +4728,7 @@
    "autor": "Henry Van Dyke",
    "epub": "libros/vandyke-el-primer-arbol-de-navidad.epub",
    "bytes": 1980829,
-   "sha": "ac6d1993fa3b1df921e098606e367471aa4bb40775ab0c06848397f5a909712c",
+   "sha": "a86f396fd7e23f2f5f8c24998bac648321a1e6a369167c09c5fadf462eb2716b",
    "portada": "img/portadas/vandyke-el-primer-arbol-de-navidad.jpg"
   },
   {
@@ -4787,8 +4787,8 @@
    "titulo": "Patrins",
    "autor": "Louise Imogen Guiney",
    "epub": "libros/guiney-patrins.epub",
-   "bytes": 753201,
-   "sha": "62593208850c2e7cb71b0db8ca9dae0b1c0c3e4c7fba9ed6548db207d22141d4",
+   "bytes": 753199,
+   "sha": "d1ccf6cb5bc23dd9265c7f03c9143a034646e165c3b620a37c8f361393d93e33",
    "portada": "img/portadas/guiney-patrins.jpg"
   },
   {
