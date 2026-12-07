@@ -4381,7 +4381,7 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
   button,input,select,textarea{font:inherit; color:inherit}
   .wrap{max-width:1080px; margin:0 auto; padding:0 16px}
   
-  #oraciones, #editores, #encuadernadores{scroll-margin-top:84px}  /* que la barra fija no tape el título al bajar */
+  #oraciones, #editores, #encuadernadores, #otra-humanidad{scroll-margin-top:84px}  /* que la barra fija no tape el título al bajar */
   .editores{margin-top:44px; padding-top:30px; border-top:1px solid var(--line)}
   /* El formulario va centrado bajo el contenido a todo el ancho (cajas y lista), como el bloque de Standard Ebooks o Gutenberg */
   .editores form.formulario{margin-inline:auto}
@@ -7129,7 +7129,10 @@ function iniciar(){
   // corrido. La clase no se quita: al quitarla, lo de arriba volvía a su tamaño de reserva y movía la página.
   // Se repite cuando terminan de llegar la letra y las imágenes, que cambian el alto de lo de arriba.
   function llegar(id, otraVez = true){
-    const el = $("#" + id), ir = () => el.scrollIntoView();
+    const el = $("#" + id);
+    const ir = () => {
+      if (location.hash === "#" + id) el.scrollIntoView({behavior:"instant", block:"start"});
+    };
     document.documentElement.classList.add("saltando"); ir();
     requestAnimationFrame(() => requestAnimationFrame(ir));
     if (otraVez && document.readyState !== "complete") window.addEventListener("load", () => setTimeout(() => llegar(id, false), 0), { once: true });
