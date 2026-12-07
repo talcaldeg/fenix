@@ -87,7 +87,6 @@ const MAX_MENU = 6;
   if (r.stdout.trim()) process.stdout.write(r.stdout);
 }
 const muestraDe = l => {
-  if (l.leerEnLinea === true) return null;  // con el libro entero en la web, «Hojear» sobra
   const e = (l.archivos || {}).epub;
   const f = e && path.join(RAIZ, "muestras", path.basename(e, ".epub") + ".json");
   return f && fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : null;
@@ -99,7 +98,7 @@ const vista = (l, lang) => {
   const v = (l.versiones || {})[lang];
   if (!v || l.idioma === lang) return l;
   const externos = [...(v.externos || []).map(e => ({ idioma: lang, ...e })), ...(l.externos || []).map(e => ({ idioma: l.idioma, ...e }))];
-  return { ...l, archivos: {}, comprar: [], lecturaCompleta: false, leerEnLinea: false, ...v, idioma: lang, externos, _ruta: `libro/${l.id}/${lang}/`, _base: "../../../" };
+  return { ...l, archivos: {}, comprar: [], lecturaCompleta: false, leerEnLinea: false, licenciaLectura: null, ...v, idioma: lang, externos, _ruta: `libro/${l.id}/${lang}/`, _base: "../../../" };
 };
 // Todas las páginas de libro: la de cada ficha y la de cada versión.
 const PAGINAS = D.libros.flatMap(l => [l, ...Object.keys(l.versiones || {}).map(k => vista(l, k))]);
@@ -107,7 +106,7 @@ const PAGINAS = D.libros.flatMap(l => [l, ...Object.keys(l.versiones || {}).map(
 // Leer en línea: el libro entero, una página por capítulo en libro/<id>/leer/<slug>/, para que quien busca
 // en Google una frase del libro llegue a Fénix (2-dic-2026). Solo fichas con `leerEnLinea: true` y EPUB de
 // md_a_epub.py; el texto sale de herramientas/lectura_html.py (leer/<archivo>.json), que este script corre.
-const CON_LEER = D.libros.filter(l => l.leerEnLinea === true && (l.archivos || {}).epub);
+const CON_LEER = PAGINAS.filter(l => l.leerEnLinea === true && (l.archivos || {}).epub);
 {
   const r = require("child_process").spawnSync("python", [path.join(__dirname, "lectura_html.py"), ...CON_LEER.map(l => l.archivos.epub)], { encoding: "utf8", env: { ...process.env, PYTHONIOENCODING: "utf-8" } });
   if (r.status !== 0){ console.error("herramientas/lectura_html.py falló:\n" + (r.stderr || r.stdout || r.error)); process.exit(1); }
@@ -551,7 +550,7 @@ function paginaLibro(l){
     // Leer en el lector del sitio (lector/): guarda el libro en el teléfono y se lee sin conexión.
     ...(l.idioma === lang && (l.archivos || {}).epub ? [`<a class="btn" href="${B}lector/#fenix=${encodeURIComponent(l.id)}&amp;l=${l.idioma}">${lang === "en" ? "Read here" : "Leer aquí"}</a>`] : []),
     ...(lectura ? [`<a class="btn" href="#texto-completo">${lang === "en" ? "Read full text" : "Leer el texto completo"}</a>`] : []),
-    ...(muestraDe(l) ? [`<a class="btn" href="muestra/">${esc(x.hojear)}</a>`] : []),
+    ...(l.leerEnLinea !== true && muestraDe(l) ? [`<a class="btn" href="muestra/">${esc(x.hojear)}</a>`] : []),
     ...(lecturaDe(l) ? [`<a class="btn" href="#leer-en-linea">${esc(x.leerLinea)}</a>`] : []),
     ...externosEn(l, lang).sort((a, b) => (b.formato === "epub") - (a.formato === "epub")).map(e => `<a class="btn prim" href="${esc(e.url)}" rel="noopener">${e.formato === "web" ? esc(e.escuchar ? x.escuchar : x.enLinea) : esc(x.descargar) + " " + esc(e.formato.toUpperCase())} · ${esc(e.texto)}</a>`),
     ...(l.idioma === lang ? (l.comprar || []) : []).map(c => `<a class="btn" href="${esc(c.url)}" rel="noopener">${esc(x.comprar)} · ${esc(c.texto)}</a>`)
@@ -786,6 +785,7 @@ function paginaCapitulo(l, caps, i){
   const descripcion = recortar(c.descripcion, 158);
   const imagen = l.imagen ? abs(l.imagen.src) : SITIO + "img/compartir.jpg";
   const ant = caps[i - 1], sig = caps[i + 1];
+  const licencia = l.licenciaLectura;
   const descargas = Object.entries(l.archivos || {}).map(([f, u]) => `<a class="btn prim" href="${esc(urlArchivo(u, B))}" data-archivo ${attrArchivo(f, u)}>${esc(x.descargar)} ${f.toUpperCase()}</a>`);
   const ld = { "@context": "https://schema.org", "@type": "Chapter", name: c.titulo, url, inLanguage: lang, position: i + 1,
     author: { "@type": "Person", name: l.autor }, isAccessibleForFree: true, isPartOf: { "@type": "Book", "@id": urlLibro(l) + "#libro", name: l.titulo, url: urlLibro(l) } };
@@ -832,7 +832,7 @@ ${FUENTES}
 <main class="wrap"><article class="lectura">
   <a class="volver" href="../../">← ${esc(l.titulo)}</a>
   <h1>${esc(c.titulo)}</h1>
-  <p class="meta">${esc(l.titulo)} · ${esc(l.autor)}</p>
+  <p class="meta">${esc(l.titulo)} · ${esc(l.autor)}${licencia ? `<br>${esc(licencia.credito)} · <a rel="license" href="${esc(licencia.url)}">${esc(licencia.nombre)}</a>` : ""}</p>
   <div class="texto">
 ${c.html}
   </div>

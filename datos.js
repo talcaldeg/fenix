@@ -15991,6 +15991,8 @@ window.FENIX = {
     },
     {
       id: "meynell-los-ninos",
+      leerEnLinea: true,
+      licenciaLectura: {credito: "Traducción de Proyecto Fénix", nombre: "CC BY-NC-SA 4.0", url: "https://creativecommons.org/licenses/by-nc-sa/4.0/"},
       titulo: "Los niños",
       autor: "Alice Meynell",
       anio: "1897",
