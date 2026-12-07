@@ -4182,6 +4182,16 @@
    "portada": "img/portadas/gaskell-cousin-phillis.jpg"
   },
   {
+   "id": "yonge-the-dove-in-the-eagle-s-nest",
+   "idioma": "en",
+   "titulo": "The Dove in the Eagle’s Nest",
+   "autor": "Charlotte M. Yonge",
+   "epub": "libros/yonge-the-dove-in-the-eagle-s-nest.epub",
+   "bytes": 1775512,
+   "sha": "354fd53c2706316e1aa1f6a5b9828d19f32f5f0a4aedcd2edbc7bd10e237b18a",
+   "portada": "img/portadas/yonge-the-dove-in-the-eagle-s-nest.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
