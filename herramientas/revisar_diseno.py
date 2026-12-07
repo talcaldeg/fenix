@@ -174,6 +174,24 @@ def revisar(raiz, capturas=None):
                         ps.close()
                         if not (-5 <= top <= h * 0.4):
                             fallas.append(f"{w}x{h} #{sec}: el salto deja la sección a {round(top)}px del borde de arriba")
+                # Buscador del hero (él, 7-dic-2026): la lista de sugerencias se veía cortada por el borde del hero
+                # (overflow:hidden) y tapada por la sección siguiente. Cada sugerencia debe verse entera y encima.
+                if vista == "inicio":
+                    pg.fill("#hBuscar", "im")
+                    pg.wait_for_timeout(400)
+                    tapadas = pg.evaluate("""() => {
+                        const ul = document.getElementById('hLista');
+                        if (!ul || ul.hidden || !ul.children.length) return ['la lista no se abrió'];
+                        const r = ul.getBoundingClientRect(), malas = [];
+                        for (const [x, y] of [[r.left + 20, r.bottom - 8], [r.right - 20, r.bottom - 8], [r.left + 20, r.top + 8]]) {
+                            if (y > innerHeight) continue;
+                            const e = document.elementFromPoint(x, y);
+                            if (!e || !ul.contains(e)) malas.push(`(${Math.round(x)},${Math.round(y)}) ${e ? e.tagName.toLowerCase() + '.' + e.className : 'nada'}`);
+                        }
+                        return malas; }""")
+                    pg.fill("#hBuscar", "")
+                    if tapadas:
+                        fallas.append(f"{donde}: la lista de sugerencias del buscador se ve cortada o tapada: {tapadas[:2]}")
                 # Una sola letra (20-nov-2026): todo texto visible va en EB Garamond (var(--letra)); solo el código
                 # (pre, code) va en monoespaciada. Antes convivían 49 reglas en system-ui con la Garamond.
                 if w == VENTANAS[0][0] or w < 760:

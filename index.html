@@ -4625,7 +4625,8 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
   /* Portada: siempre oscura, para empalmar con la noche del fénix (img/inicio-fenix.webp, que saca herramientas/miniaturas.py del JPG). */
   /* Hero (20-nov-2026): negro cálido de la sala (antes #0f0d10, el único color frío de la paleta) y, abajo, el mismo
      filete de latón y sombra de la cornisa: el corte con el papel se lee como el borde de un cuadro, no como un tajo. */
-  .hero{position:relative; overflow:hidden; background:#160e09; color:#f6ecd9; border-bottom:2px solid var(--filete); box-shadow:0 8px 16px -10px rgba(40,20,5,.55); min-height:min(80vh,660px); display:flex; align-items:center; padding:clamp(20px,5vh,64px) 0}
+  /* Sin overflow:hidden: cortaba la lista de sugerencias del buscador. z-index para que la lista quede sobre la sección siguiente (bajo el menú, 20). */
+  .hero{position:relative; z-index:5; overflow-x:clip; overflow-y:visible; background:#160e09; color:#f6ecd9; border-bottom:2px solid var(--filete); box-shadow:0 8px 16px -10px rgba(40,20,5,.55); min-height:min(80vh,660px); display:flex; align-items:center; padding:clamp(20px,5vh,64px) 0}
   .hero .fondo{position:absolute; top:0; right:0; bottom:0; width:min(64%,820px); background:#160e09 url(img/inicio-fenix.webp) center top/cover no-repeat; animation:acercar 2.8s ease-out both}
   .hero .fondo::after{content:""; position:absolute; inset:0; background:linear-gradient(90deg,#160e09 0%,rgba(22,14,9,.8) 18%,rgba(22,14,9,0) 52%), linear-gradient(0deg,#160e09 0%,rgba(22,14,9,0) 28%)}
   .hero .wrap{position:relative; width:100%}
@@ -4641,7 +4642,8 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
   .hero .cifras b{display:block; font:700 30px/1.1 var(--letra); color:#f6ecd9}
   .hero .credito{position:absolute; right:12px; bottom:8px; font:italic 12px/15px var(--letra); font-size-adjust:.46; color:rgba(246,236,217,.55); text-decoration:none}
   .hero .credito:hover{color:#f6ecd9}
-  @keyframes acercar{from{transform:scale(1.07); opacity:.4} to{transform:scale(1); opacity:1}}
+  /* El clip-path compensa la escala para que el acercamiento no se salga del hero (que ya no recorta). */
+  @keyframes acercar{from{transform:scale(1.07); clip-path:inset(3.271%); opacity:.4} to{transform:scale(1); clip-path:inset(0); opacity:1}}
   @keyframes subir{from{transform:translateY(14px); opacity:0} to{transform:none; opacity:1}}
   @media (prefers-reduced-motion: reduce){.hero .fondo, .hero .txt{animation:none}}
   @media (max-width:760px){
