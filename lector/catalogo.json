@@ -4192,6 +4192,16 @@
    "portada": "img/portadas/yonge-the-dove-in-the-eagle-s-nest.jpg"
   },
   {
+   "id": "yonge-the-daisy-chain-or-aspirations",
+   "idioma": "en",
+   "titulo": "The Daisy Chain, or Aspirations",
+   "autor": "Charlotte M. Yonge",
+   "epub": "libros/yonge-the-daisy-chain-or-aspirations.epub",
+   "bytes": 1185494,
+   "sha": "21038ca8bea53aee7e43e68e2f2c8adadf8c04384795cdaae192ccf5749f94cc",
+   "portada": "img/portadas/yonge-the-daisy-chain-or-aspirations.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
