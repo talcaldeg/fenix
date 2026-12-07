@@ -4,6 +4,7 @@
     python herramientas/recibir_entrega.py <paquete.zip | carpeta> [...]
     python herramientas/recibir_entrega.py --gmail
     python herramientas/recibir_entrega.py --gmail "from:jialcalde newer_than:3d"
+    python herramientas/recibir_entrega.py --gmail --drive [--excluir "Clodoveo"]
 
 Recibe varios paquetes de una vez. Con --gmail baja a .entregas/ los .zip de los correos de
 talcaldeg@gmail.com que calcen con la búsqueda (sola: todo .zip de los últimos 14 días, con
@@ -550,6 +551,43 @@ def bajar_de_gmail(query: str) -> list[Path]:
     return rutas
 
 
+# Carpeta «Proyecto Fénix · Entregas por Drive» (compartida con talcaldeg@gmail.com). Los paquetes
+# grandes o en tandas llegan ahí y no como adjunto: el 7-dic-2026 había ~40 .zip que `--gmail` no
+# veía (Jaime, Marcelo, Clodoveo).
+CARPETA_DRIVE = "1n6OQRYxMWaGiZPB1ILuQPz-Tkao5fT03"
+
+
+def bajar_de_drive(carpeta: str, dias: int, excluir: str = "") -> list[Path]:
+    """Baja a .entregas/ los .zip de la carpeta de Drive modificados en los últimos `dias` que
+    traigan ficha.json, en orden de llegada (si un libro llega dos veces, gana el último).
+    `excluir`: regex sobre el nombre del archivo, para dejar tandas fuera de este lote."""
+    sys.path.insert(0, str(next(p / "Drive" for p in RAIZ.parents if (p / "Drive" / "drive_cuentas.py").exists())))
+    from drive_cuentas import abrir  # noqa: E402
+    from datetime import datetime, timedelta, timezone
+    d = abrir("personal")
+    df = d.listar(carpeta, 500)
+    desde = datetime.now(timezone.utc) - timedelta(days=dias)
+    df = df[df["nombre"].str.lower().str.endswith(".zip") & (df["modificado"] >= desde)]
+    if excluir:
+        fuera = df["nombre"].str.contains(excluir, case=False, regex=True)
+        if fuera.any():
+            print(f"Drive: {int(fuera.sum())} .zip excluidos por «{excluir}».")
+        df = df[~fuera]
+    destino = RAIZ / ".entregas"
+    rutas, ajenos = [], 0
+    for _, fila in df.sort_values("modificado").iterrows():
+        z = Path(d.descargar(fila["id"], str(destino)))
+        if zipfile.is_zipfile(z) and any(n.endswith(("ficha.json", "ficha-integracion.json")) for n in zipfile.ZipFile(z).namelist()):
+            rutas.append(z)
+        else:
+            ajenos += 1
+    duenos = ", ".join(sorted(set(df["dueño"]))) or "-"
+    print(f"Drive: {len(rutas)} paquetes de la carpeta de entregas (sube {duenos})"
+          + (f" ({ajenos} .zip sin ficha.json, saltados)." if ajenos else ".")
+          + " Quién es cada uno: el nombre del .zip y el doc «Registro de entregas por Drive».")
+    return rutas
+
+
 def para_revisar(listos: list):
     """Lo único que queda a ojo, sin abrir fichas ni PDF: resumen y porque de cada libro (para
     auditar-teologia) y una sola hoja de contacto con las 3 primeras páginas de cada PDF."""
@@ -584,13 +622,20 @@ def main():
     ap.add_argument("--corregir", action="append", default=[], metavar='"viejo=>nuevo"',
                     help="reemplazo en el texto de los paquetes (md, EPUB armado y sumas) antes de instalarlos; "
                          "repetible. Con el contexto justo para no tocar otro pasaje: \"un mar, Lo menos=>un mar. Lo menos\"")
+    ap.add_argument("--drive", nargs="?", const=CARPETA_DRIVE, metavar="ID_CARPETA",
+                    help="también los .zip de la carpeta de Drive de entregas (sola, «Proyecto Fénix · Entregas por Drive»)")
+    ap.add_argument("--drive-dias", type=int, default=14, help="antigüedad máxima de los .zip de Drive (14)")
+    ap.add_argument("--excluir", default="", metavar="REGEX",
+                    help="deja fuera los .zip de Drive cuyo nombre calce (p. ej. \"Clodoveo\")")
     a = ap.parse_args()
     pares = [tuple(x.split("=>", 1)) for x in a.corregir]
     if any(len(p) != 2 for p in pares):
         ap.error('--corregir va como "viejo=>nuevo"')
-    origenes = [Path(p).resolve() for p in a.paquetes] + (bajar_de_gmail(a.gmail) if a.gmail else [])
+    # Drive va después de Gmail: si un libro llega por los dos, gana el de Drive.
+    origenes = ([Path(p).resolve() for p in a.paquetes] + (bajar_de_gmail(a.gmail) if a.gmail else [])
+                + (bajar_de_drive(a.drive, a.drive_dias, a.excluir) if a.drive else []))
     if not origenes:
-        ap.error("falta un paquete o --gmail")
+        ap.error("falta un paquete, --gmail o --drive")
     # Se desempacan todos antes de revisar: un paquete puede citar a otro del lote en «parecidos».
     carpetas = [libro for o in origenes for libro in libros_en(desempacar(o))]
     # El mismo libro reenviado: vale el último paquete (los adjuntos van en orden de llegada). Con el

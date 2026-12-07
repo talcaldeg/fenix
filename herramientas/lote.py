@@ -1,8 +1,12 @@
 """
 Lote de encuadernadores en dos comandos, para que recibirlo cueste ~6 llamadas y no 30.
 
-    python herramientas/lote.py recibir      copia lote-AAAAMMDD + recibir_entrega.py --gmail en ella
+    python herramientas/lote.py recibir      copia lote-AAAAMMDD + recibir_entrega.py --gmail --drive en ella
     python herramientas/lote.py recibir --corregir "un mar, Lo menos=>un mar. Lo menos"   (repetible)
+    python herramientas/lote.py recibir --excluir "Clodoveo"   deja fuera esos .zip de la carpeta de Drive
+
+Toma los .zip de los correos (14 días) y los de la carpeta «Proyecto Fénix · Entregas por Drive»
+(14 días): el 7-dic-2026 había ~40 paquetes ahí que el lote no vio por no llegar como adjunto.
     python herramientas/lote.py publicar     publica, IndexNow, pide la indexación en Google y cierra
     (--tema <nombre> para otra copia que la del día)
 
@@ -44,12 +48,15 @@ def main():
     ap.add_argument("--tema", default="lote-" + datetime.date.today().strftime("%Y%m%d"))
     ap.add_argument("--corregir", action="append", default=[], metavar='"viejo=>nuevo"',
                     help="pasa a recibir_entrega.py: corrige el texto de los paquetes antes de instalarlos")
+    ap.add_argument("--excluir", default="", metavar="REGEX",
+                    help="pasa a recibir_entrega.py: deja fuera los .zip de Drive cuyo nombre calce")
     a = ap.parse_args()
     os.chdir(RAIZ)  # nunca parado dentro de la copia: Windows no dejaría borrarla al cerrar
     ruta = ruta_de(a.tema)
     if a.accion == "recibir":
         nueva(a.tema)
-        sys.exit(subprocess.run([PY, os.path.join("herramientas", "recibir_entrega.py"), "--gmail",
+        sys.exit(subprocess.run([PY, os.path.join("herramientas", "recibir_entrega.py"), "--gmail", "--drive",
+                                 *(["--excluir", a.excluir] if a.excluir else []),
                                  *[x for p in a.corregir for x in ("--corregir", p)]], cwd=ruta).returncode)
     if not os.path.isdir(ruta):
         sys.exit(f"No existe la copia {ruta}: correr antes `lote.py recibir`.")

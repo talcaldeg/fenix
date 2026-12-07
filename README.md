@@ -157,7 +157,9 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`).
   arma EPUB, portada, exlibris y PDF, agrega la ficha (o la versión en `versiones`), corre
   `gen_estaticos.js` y cierra con una línea por libro; calla la salida de lo que sale bien, y dice
   quién mandó cada correo y si es su primera entrega (lleva bienvenida). El lote entero son dos
-  comandos: `herramientas/lote.py recibir` (copia del día más `recibir_entrega.py --gmail`) y,
+  comandos: `herramientas/lote.py recibir` (copia del día más `recibir_entrega.py --gmail
+  --drive`: también los .zip de 14 días de la carpeta «Proyecto Fénix · Entregas por Drive»;
+  `--excluir "<regex>"` deja fuera de ese lote los de Drive cuyo nombre calce) y,
   tras mirar la hoja de contacto, `herramientas/lote.py publicar` (publica, IndexNow, enlaces de
   Search Console y cierra la copia). Un paquete devuelto por una errata de su texto (p. ej. coma
   por punto, «un mar, Lo menos», que la guardia de mayúsculas de Dios lista entera) se corrige
