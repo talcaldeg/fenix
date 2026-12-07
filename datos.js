@@ -16100,6 +16100,28 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Texto íntegro en inglés, con la introducción de la autora y 25 capítulos. Conserva las ilustraciones de W. J. Hennessy de la edición de 1890.", "en": "Complete English text, including the author’s introduction and all 25 chapters. The illustrations by W. J. Hennessy from the 1890 edition are included."},
       parecidos: ["austen-northanger-abbey", "dickens-los-ladrones-de-londres", "george-eliot-silas-marner"]
+    },
+    {
+      id: "yonge-the-daisy-chain-or-aspirations",
+      titulo: "The Daisy Chain, or Aspirations",
+      autor: "Charlotte M. Yonge",
+      anio: "1856",
+      idioma: "en",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Después de una pérdida familiar, los hermanos May deben acostumbrarse a una vida doméstica distinta. Ethel tiene ambiciones intelectuales y quiere impulsar una escuela en Cocksmoor, mientras las necesidades de su familia la llaman en otra dirección. Los proyectos de los hermanos revelan qué ocurre cuando una aspiración se pone al servicio de alguien concreto.", "en": "Following a family loss, the May siblings have to adapt to a changed household. Ethel has intellectual ambitions and hopes to establish a school at Cocksmoor, while her family’s needs pull her elsewhere. The siblings’ projects reveal what happens when an ambition is put at another person’s service."},
+      porque: {"es": "Es una historia larga de familia para quien valora el crecimiento gradual de los personajes. La cuestión que deja abierta es cómo llevar a la práctica un ideal sin descuidar los deberes inmediatos.", "en": "A long family story for readers who appreciate gradual growth. Its lasting question is how to put an ideal into practice without overlooking immediate duties."},
+      imagen: {"src": "img/portadas/yonge-the-daisy-chain-or-aspirations.jpg", "credito": {"es": "William Mulready, «El último en llegar», 1834–1835. Dominio público.", "en": "William Mulready, The Last In, 1834–1835. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:William_Mulready_%281786-1863%29_-_The_Last_In_-_N00393_-_National_Gallery.jpg"},
+      citas: [
+        "Hush, Ethel, remember what we resolved.",
+        "My boy, do you not know how I forgive you?",
+        "Well, Margaret, he did his duty."
+      ],
+      archivos: {"epub": "libros/yonge-the-daisy-chain-or-aspirations.epub", "pdf": "libros/yonge-the-daisy-chain-or-aspirations.pdf"},
+      fuente: {"texto": "Project Gutenberg n.º 3610; cotejo con la primera edición, John W. Parker and Son, Londres, 1856.", "url": "https://www.gutenberg.org/ebooks/3610"},
+      delibris: null,
+      editorial: {"es": "Texto íntegro en inglés: prefacio y 57 capítulos en dos partes. Cotejado con la edición londinense de 1856. Se restituye el epígrafe de la portadilla. Transcripción de Sandra Laythorpe y David Widger, revisada para esta edición.", "en": "Complete English text: preface and 57 chapters in two parts. Checked against the 1856 London edition, with the title-page epigraph restored. Transcription by Sandra Laythorpe and David Widger, checked for this edition."},
+      parecidos: ["austen-mansfield-park", "austen-sense-and-sensibility", "george-eliot-silas-marner"]
     }
   ],
 
