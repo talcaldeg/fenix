@@ -4172,6 +4172,16 @@
    "portada": "img/portadas/winter-un-hada-de-navidad-y-otros-cuentos.jpg"
   },
   {
+   "id": "gaskell-cousin-phillis",
+   "idioma": "en",
+   "titulo": "Cousin Phillis",
+   "autor": "Elizabeth Gaskell",
+   "epub": "libros/gaskell-cousin-phillis.epub",
+   "bytes": 719401,
+   "sha": "32d611f52eb3c843d85e0604b9dafbb8aea13612bd85bbfa26922cd4c0121f99",
+   "portada": "img/portadas/gaskell-cousin-phillis.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",

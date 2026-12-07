@@ -30,7 +30,7 @@
 //   libre (p. ej. una fotografía CC BY-SA de Commons): aviso dice la licencia.
 
 window.FENIX = {
-  actualizado: "6-dic-2026", // poner la fecha al cambiar el catálogo
+  actualizado: "7-dic-2026", // poner la fecha al cambiar el catálogo
   contacto: {
     // Destino de los formularios (FormSubmit). Cambiarlo aquí si se usa otra casilla.
     formularios: "https://formsubmit.co/ajax/talcaldeg@gmail.com",
@@ -16054,6 +16054,28 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Traducción completa de los tres cuentos. Un apéndice reúne los dibujos, portadas y capitulares del ejemplar Nister y Dutton.", "en": "Complete Spanish translation of all three stories. An appendix collects the illustrations, title pages and decorated initials from the Nister and Dutton copy."},
       parecidos: ["dickens-el-cantico-de-navidad", "andersen-la-cerillera", "burnett-el-jardin-secreto"]
+    },
+    {
+      id: "gaskell-cousin-phillis",
+      titulo: "Cousin Phillis",
+      autor: "Elizabeth Gaskell",
+      anio: "1864",
+      idioma: "en",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "El joven Paul Manning visita la granja donde vive su prima Phillis con sus padres. La llegada de Edward Holdsworth altera la rutina de una familia unida por el trabajo, el estudio y la fe. La historia queda marcada por lo que Paul dice con buena intención y por lo que no alcanza a comprender.", "en": "Young Paul Manning visits the farm where his cousin Phillis lives with her parents. Edward Holdsworth’s arrival alters the routine of a family bound by work, study and faith. What Paul says with good intentions matters almost as much as everything he fails to understand."},
+      porque: {"es": "Una lectura corta para apreciar cuánto puede comunicar un narrador joven sin entenderlo todo. La descripción de la vida rural sostiene un retrato íntimo de la confianza y la decepción.", "en": "A short book that shows how much a young narrator can reveal without fully understanding it. Its rural detail supports an intimate study of trust and disappointment."},
+      imagen: {"src": "img/portadas/gaskell-cousin-phillis.jpg", "credito": {"es": "Thomas Gainsborough, «El abrevadero», antes de 1777", "en": "Thomas Gainsborough, The Watering Place, before 1777"}, "url": "https://commons.wikimedia.org/wiki/File:Thomas_Gainsborough_-_The_Watering_Place_%28before_1777%29.jpg"},
+      citas: [
+        "Rover accompanying us out of a grave sense of duty",
+        "cousin Holman was kindness itself",
+        "Her state of vivid happiness this summer was markedly different to the peaceful serenity of former days."
+      ],
+      archivos: {"epub": "libros/gaskell-cousin-phillis.epub", "pdf": "libros/gaskell-cousin-phillis.pdf"},
+      fuente: {"texto": "Original inglés publicado en The Cornhill Magazine (1863–1864). Transcripción de Project Gutenberg, n.º 4268, cotejada con el volumen londinense de Smith, Elder & Co. (1865).", "url": "https://www.gutenberg.org/ebooks/4268"},
+      delibris: null,
+      editorial: {"es": "Texto íntegro en inglés, con sus cuatro partes. Se conserva la transcripción de la novela y se omite el material añadido en la digitalización.", "en": "Complete text in English, in four parts. The transcription of the novella is preserved; material added during digitization is omitted."},
+      parecidos: ["george-eliot-silas-marner", "austen-persuasion", "austen-sense-and-sensibility"]
     }
   ],
 
