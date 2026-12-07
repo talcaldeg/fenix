@@ -16076,6 +16076,28 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Texto íntegro en inglés, con sus cuatro partes. Se conserva la transcripción de la novela y se omite el material añadido en la digitalización.", "en": "Complete text in English, in four parts. The transcription of the novella is preserved; material added during digitization is omitted."},
       parecidos: ["george-eliot-silas-marner", "austen-persuasion", "austen-sense-and-sensibility"]
+    },
+    {
+      id: "yonge-the-dove-in-the-eagle-s-nest",
+      titulo: "The Dove in the Eagle’s Nest",
+      autor: "Charlotte M. Yonge",
+      anio: "1866",
+      idioma: "en",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Christina, una joven de ciudad, llega a una fortaleza de los señores de Adlerstein. La vida del castillo está marcada por viejas enemistades, por la precariedad de los viajeros y por el poder de quienes controlan los caminos. Con el tiempo, Christina y sus hijos tienen la posibilidad de cambiar la relación de la casa con sus vecinos.", "en": "Christina, a young woman from a town, comes to the mountain stronghold of the lords of Adlerstein. Castle life is shaped by feuds, the insecurity of travellers and the power of those who command the roads. In time, Christina and her sons have a chance to change their household’s relations with its neighbours."},
+      porque: {"es": "Atrae si te gustan las fortalezas y las novelas históricas que no reducen el cambio al triunfo militar. Su interés está en la capacidad de una persona sin poder formal para transformar costumbres.", "en": "An appealing choice if you like castles and historical fiction that does not reduce change to military victory. It follows the ability of a person without formal power to transform a household’s habits."},
+      imagen: {"src": "img/portadas/yonge-the-dove-in-the-eagle-s-nest.jpg", "credito": {"es": "Caspar David Friedrich, «Tumba de Hutten», c. 1823–1824", "en": "Caspar David Friedrich, Hutten’s Grave, c. 1823–1824"}, "url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Huttens_Grab_%28ca._1823-24%29.jpg"},
+      citas: [
+        "Christina felt his kindness, and had full trust in his intentions.",
+        "But, my son, this is no matter for rage or ingratitude.",
+        "I am convinced that it is my duty to strive to ascertain my father’s fate."
+      ],
+      archivos: {"epub": "libros/yonge-the-dove-in-the-eagle-s-nest.epub", "pdf": "libros/yonge-the-dove-in-the-eagle-s-nest.pdf"},
+      fuente: {"texto": "Original inglés (1866). Transcripción de David Price de la edición ilustrada de Macmillan, Londres y Nueva York, 1890, Project Gutenberg n.º 3139.", "url": "https://www.gutenberg.org/ebooks/3139"},
+      delibris: null,
+      editorial: {"es": "Texto íntegro en inglés, con la introducción de la autora y 25 capítulos. Conserva las ilustraciones de W. J. Hennessy de la edición de 1890.", "en": "Complete English text, including the author’s introduction and all 25 chapters. The illustrations by W. J. Hennessy from the 1890 edition are included."},
+      parecidos: ["austen-northanger-abbey", "dickens-los-ladrones-de-londres", "george-eliot-silas-marner"]
     }
   ],
 
