@@ -4,7 +4,9 @@ Android solo deja instalar una versión nueva encima de la vieja si viene firmad
 si se pierde, el APK instalado ya no se puede actualizar (hay que desinstalar y perder lo guardado).
 Por eso vive en dos lados: como secreto de GitHub (LLAVE_APK_P12, LLAVE_APK_CLAVE), que es lo que usa
 la compilación, y de respaldo en este PC, cifrada con DPAPI (solo este usuario de Windows la abre),
-fuera de git, en Desktop\\Personal\\Claude\\fenix_llaves\\.
+fuera de git, en Desktop\\Personal\\Claude\\fenix_llaves\\. Hay una tercera copia, en claro, como
+lector-apk-llave.json en el release pc-2026-12-07 del repo privado talcaldeg/respaldo-pc (mismo JSON que
+aquí se cifra); en un PC nuevo se vuelve a envolver con DPAPI (ver CREDENCIALES.md de la memoria).
 
     python herramientas/llave_apk.py crear        # una sola vez: la crea, la respalda y la sube a GitHub
     python herramientas/llave_apk.py subir        # vuelve a subir el respaldo a GitHub (secretos borrados)
@@ -46,15 +48,32 @@ def _dpapi(datos: bytes, cifrar: bool) -> bytes:
         ctypes.windll.kernel32.LocalFree(salida.pbData)
 
 
-# OPENSSL_CONF de este PC apunta a un openssl.cnf de PostgreSQL que no existe: se usa el de Git.
-_ENV = {**os.environ, "OPENSSL_CONF": r"C:\Program Files\Git\mingw64\etc\ssl\openssl.cnf"}
+# Git para Windows trae openssl en mingw64 (hasta 2.4x) o en ucrt64 (desde 2.5x); se busca en los dos.
+# OPENSSL_CONF del PC viejo apuntaba a un openssl.cnf de PostgreSQL que no existia: se usa el de Git.
+_GIT = Path(os.environ.get("ProgramFiles", r"C:\Program Files")) / "Git"
+_SUBS = ("ucrt64", "mingw64", "usr")
 
 
 def _openssl():
-    o = shutil.which("openssl") or r"C:\Program Files\Git\mingw64\bin\openssl.exe"
-    if not Path(o).exists():
-        sys.exit("No encuentro openssl (viene con Git para Windows).")
-    return o
+    candidatos = [shutil.which("openssl")] + [str(_GIT / s / "bin" / "openssl.exe") for s in _SUBS]
+    for o in candidatos:
+        if o and Path(o).exists():
+            return o
+    sys.exit("No encuentro openssl (viene con Git para Windows: Git/ucrt64/bin o Git/mingw64/bin).")
+
+
+def _env():
+    """Entorno con OPENSSL_CONF: el que trae la variable si existe; si no, el de Git junto al openssl usado."""
+    actual = os.environ.get("OPENSSL_CONF")
+    if actual and Path(actual).exists():
+        return dict(os.environ)
+    o = Path(_openssl())
+    cnfs = [o.parent.parent / "etc" / "ssl" / "openssl.cnf", o.parent.parent / "ssl" / "openssl.cnf"]
+    cnfs += [_GIT / s / "etc" / "ssl" / "openssl.cnf" for s in _SUBS] + [_GIT / "usr" / "ssl" / "openssl.cnf"]
+    for cnf in cnfs:
+        if cnf.exists():
+            return {**os.environ, "OPENSSL_CONF": str(cnf)}
+    return {k: v for k, v in os.environ.items() if k != "OPENSSL_CONF"}
 
 
 def _leer():
@@ -80,9 +99,9 @@ def crear():
         # 30 años: Android no revisa el vencimiento al instalar, pero así ni se plantea.
         subprocess.run([ossl, "req", "-x509", "-newkey", "rsa:4096", "-sha256", "-days", "10950", "-nodes",
                         "-keyout", k, "-out", c, "-subj", "/CN=Proyecto Fenix/O=Proyecto Fenix/C=CL"],
-                       check=True, capture_output=True, env=_ENV)
+                       check=True, capture_output=True, env=_env())
         subprocess.run([ossl, "pkcs12", "-export", "-inkey", k, "-in", c, "-name", "lector",
-                        "-out", p, "-passout", "pass:" + clave], check=True, capture_output=True, env=_ENV)
+                        "-out", p, "-passout", "pass:" + clave], check=True, capture_output=True, env=_env())
         p12 = Path(p).read_bytes()
     CARPETA.mkdir(parents=True, exist_ok=True)
     RESPALDO.write_bytes(_dpapi(json.dumps({"p12": base64.b64encode(p12).decode(), "clave": clave}).encode(), True))
@@ -106,9 +125,9 @@ def ver():
         p = os.path.join(t, "x.p12")
         Path(p).write_bytes(p12)
         r = subprocess.run([_openssl(), "pkcs12", "-in", p, "-nokeys", "-clcerts", "-passin", "pass:" + clave],
-                           check=True, capture_output=True, env=_ENV)
+                           check=True, capture_output=True, env=_env())
         f = subprocess.run([_openssl(), "x509", "-noout", "-fingerprint", "-sha256", "-subject", "-enddate"],
-                           input=r.stdout, check=True, capture_output=True, env=_ENV)
+                           input=r.stdout, check=True, capture_output=True, env=_env())
     print(f.stdout.decode().strip())
 
 
