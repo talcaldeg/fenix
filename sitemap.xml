@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://talcaldeg.github.io/fenix/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://talcaldeg.github.io/fenix/dona/</loc>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://talcaldeg.github.io/fenix/categoria/novela/en/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://talcaldeg.github.io/fenix/categoria/teatro/</loc>
@@ -2910,6 +2910,10 @@
   </url>
   <url>
     <loc>https://talcaldeg.github.io/fenix/libro/winter-un-hada-de-navidad-y-otros-cuentos/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://talcaldeg.github.io/fenix/libro/gaskell-cousin-phillis/</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
