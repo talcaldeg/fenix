@@ -1227,6 +1227,12 @@ def main():
     a.add_argument("--capturas")
     args = a.parse_args()
     fallas = revisar(args.raiz, args.capturas)
+    # Citas cortadas a media frase (él, 7-dic-2026: «...pasar una noche a la», Poe): se ven
+    # solas en la portada, en Citas y en la ficha.
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from citas import cortadas
+    fallas += [f"datos.js:{n} ({i}): cita cortada, {por}: «{c[:70]}»" for n, i, por, c in
+               cortadas(os.path.join(args.raiz, "datos.js"))]
     if fallas:
         print("Diseño roto:\n  " + "\n  ".join(fallas))
         sys.exit(1)

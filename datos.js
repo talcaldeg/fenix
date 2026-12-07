@@ -1969,8 +1969,8 @@ window.FENIX = {
       porque: {"es":"Le conviene al lector que quiere ver cómo se vive la dignidad cuando todo se ha perdido. Andrómaca enseña a resistir sin odio ni bajeza, y el contraste con los celos y la crueldad de los poderosos deja una lección que sigue vigente en cualquier casa o corte.","en":"Worth reading if you want to see how dignity is lived when everything has been lost. Andromache shows how to endure without hatred or meanness, and the contrast with the jealousy and cruelty of the powerful leaves a lesson that holds in any household or court."},
       imagen: {"src": "img/portadas/euripides-andromaca.jpg", "credito": {"es": "Según Frederic, lord Leighton, «Andrómaca en cautiverio» (Andromache in Captivity), 1889. Fotograbado publicado por George Barrie. The Metropolitan Museum of Art, donación de Donato Esposito (2015), inv. 2015.653.1. Imagen de dominio público (CC0). Evoca el cautiverio de Andrómaca tras la caída de Troya, trasfondo de la tragedia, no una escena de la obra.", "en": "After Frederic, Lord Leighton, «Andromache in Captivity», 1889. Photogravure published by George Barrie. The Metropolitan Museum of Art, Gift of Donato Esposito (2015), acc. no. 2015.653.1. Public-domain image (CC0). It evokes Andromache’s captivity after the fall of Troy, the background to the tragedy, rather than a scene from the play."}, "url": "https://www.metmuseum.org/art/collection/search/700927"},
       citas: [
-        "¡Oh señora!, que no temo darte este nombre, habiéndolo pronunciado tantas veces en tu palacio, cuando",
-        "¡Oh consierva muy amada!, pues consierva eres de una reina, feliz en otro tiempo, ahora infortunada: ¿qué",
+        "Ningún mortal puede llamarse feliz hasta su día postrimero y su descenso en los infiernos.",
+        "Paris, en la alta Ilión, al casarse con Helena y hacerla compañera de su tálamo, no llevó á él á una recién desposada, sino á alguna Furia.",
         "Tratan, ¡oh mujer sin ventura!, de matar á tu hijo, al que alejaste de tu palacio."
       ],
       archivos: {"epub": "libros/euripides-andromaca.epub", "pdf": "libros/euripides-andromaca.pdf"},
@@ -1991,7 +1991,7 @@ window.FENIX = {
       porque: {"es":"Una tragedia que termina bien y que, justamente por eso, sorprende. Sirve a quien se pregunta de dónde viene y a quién pertenece, y a quien duda de la bondad de los dioses: la obra pone esas preguntas en boca de personajes muy humanos, sin respuestas fáciles.","en":"A tragedy that ends well and surprises precisely for that reason. It suits readers who wonder where they come from and to whom they belong, or who doubt the goodness of the gods: the play puts those questions in very human mouths and offers no easy answers."},
       imagen: {"src": "img/portadas/euripides-ion.jpg", "credito": {"es": "John Collier, «Sacerdotisa de Delfos», Londres, 1891. Óleo sobre lienzo. Art Gallery of South Australia, Adelaida, donación del conde de Kintore, 1893, inv. 0.108. Dominio público.", "en": "John Collier, “Priestess of Delphi,” London, 1891. Oil on canvas. Art Gallery of South Australia, Adelaide, Gift of the Earl of Kintore, 1893, accession 0.108. Public domain."}, "url": "https://www.agsa.sa.gov.au/collection-publications/collection/works/priestess-of-delphi/25000/"},
       citas: [
-        "Ya el sol pasea por la tierra este carro esplendente de cuatro caballos, y los astros huyen por el aire de",
+        "Ya el sol pasea por la tierra este carro esplendente de cuatro caballos, y los astros huyen por el aire de su fuego a refugiarse en el seno de la sagrada noche;",
         "Pero mira al otro cabalgando en caballo alado, que mata a la robusta fiera de tres cuerpos, que arroja",
         "Hacia todas partes miro y contemplo en los muros de piedra la batalla de los Gigantes."
       ],
@@ -2708,7 +2708,7 @@ window.FENIX = {
       citas: [
         "puesto que de más estima / es la virtud que la sangre.",
         "la virtud consiste en medio,",
-        "para la segunda parte,"
+        "Es tanto lo que de este caballero hay que decir, que lo guardo para la segunda parte, por lo que habéis estimado al Caballero de Gracia en Madrid sus cortesanos."
       ],
       archivos: {"epub": "libros/tirso-de-molina-el-caballero-de-gracia.epub", "pdf": "libros/tirso-de-molina-el-caballero-de-gracia.pdf"},
       fuente: {"texto": "Comedias de Tirso de Molina, t. II, ed. Emilio Cotarelo y Mori, Madrid, Bailly-Baillière, 1907, pp. 358–387.", "url": "https://archive.org/details/comediascolecci02moliuoft/page/358/mode/2up"},
@@ -2932,7 +2932,7 @@ window.FENIX = {
       porque: {"es":"Una obra dura que no pide aplauso para su protagonista, sino reflexión. Sirve para entender cómo una sospecha sin pruebas, unida a la presión social, puede conducir a un hombre a un acto terrible, y por qué esa lógica del qué dirán sigue a la vista.","en":"A harsh play that asks for reflection rather than applause for its protagonist. It helps one understand how an unproven suspicion, joined to social pressure, can lead a man to a terrible act, and why that logic of what others will say is still around us."},
       imagen: {"src": "img/portadas/calderon-el-medico-de-su-honra.jpg", "credito": {"es": "Germán Hernández Amores, «Pedro I de Castilla», 1849. Museo Nacional del Prado, P007072.", "en": "Germán Hernández Amores, Peter I of Castile, 1849. Museo Nacional del Prado, P007072."}, "url": "https://commons.wikimedia.org/wiki/File:Pedro_I_de_Castilla_(Museo_del_Prado).jpg"},
       citas: [
-        "pues no hay virtud / sin experiencia. Perfeto / está el oro en el crisol, / el imán en el acero, / el diamante en el diamante, / los metales en el fuego; / y así, mi honor en sí mismo / se acrisola cuando llego / a vencerme",
+        "Perfeto / está el oro en el crisol, / el imán en el acero, / el diamante en el diamante, / los metales en el fuego; / y así, mi honor en sí mismo / se acrisola cuando llego / a vencerme, pues no fuera / sin experiencias perfeto.",
         "el honor es reservado / lugar donde el alma asiste; / yo no soy rey de las almas",
         "Médico de mi honra / me llamo pues procuro mi deshonra / curar"
       ],
@@ -3004,7 +3004,7 @@ window.FENIX = {
         "considerar nuestra alma, como un castillo todo de un diamante, o muy claro cristal, a donde hay muchos aposentos; ansí como en el cielo hay muchas moradas.",
         "la puerta para entrar en este Castillo es la oración",
         "no está la cosa en pensar mucho, sino en amar mucho, y ansí lo que más os dispertare a amar, eso haced.",
-        "porque Dios es suma verdad, y la humildad es andar en verdad",
+        "A quien más lo entiende, agrada más a la suma verdad, porque anda en ella.",
         "el Señor no mira tanto la grandeza de las obras, como el amor con que se hacen"
       ],
       archivos: {"epub": "libros/teresa-castillo-interior.epub", "pdf": "libros/teresa-castillo-interior.pdf"},
@@ -3688,7 +3688,7 @@ window.FENIX = {
       imagen: {"src": "img/portadas/poe-la-carta-robada.jpg", "credito": {"es": "Autor desconocido, «La carta robada», 1902. Tales and Poems of Edgar Allan Poe, Brampton Society, Nueva York, tomo III, frente a p. 32. Dominio público en el país de publicación.", "en": "Unknown artist, “The Purloined Letter,” 1902. Tales and Poems of Edgar Allan Poe, Brampton Society, New York, vol. III, facing p. 32. Public domain in the country of publication."}, "url": "https://commons.wikimedia.org/wiki/File:Purloined_Letter_illustration,_1902.jpg"},
       citas: [
         "Si se trata de algo que requiere reflexión, lo examinaremos mejor a oscuras.",
-        "En París, al comienzo de una noche ventosa del otoño de 18…, gozaba yo del doble lujo de la meditación y de una",
+        "En París, al comienzo de una noche ventosa del otoño de 18…, gozaba yo del doble lujo de la meditación y de una pipa de espuma de mar, en compañía de mi amigo C. Auguste Dupin.",
         "Le dimos una cordial bienvenida, pues aquel hombre tenía casi la mitad de divertido que de despreciable y hacía"
       ],
       archivos: {"epub": "libros/poe-la-carta-robada.epub", "pdf": "libros/poe-la-carta-robada.pdf"},
@@ -5016,7 +5016,7 @@ window.FENIX = {
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/orgullo-y-prejuicio"},
       parecidos: ["austen-sense-and-sensibility", "austen-emma", "austen-persuasion"],
       versiones: {
-        es: {"titulo": "Orgullo y prejuicio", "autor": "Jane Austen (trad. José Jordán de Urríes y Azara)", "anio": "1813", "resumen": {"es": "La llegada del rico y amable señor Bingley a Netherfield revoluciona a la familia Bennet, que tiene cinco hijas por casar y una madre empeñada en conseguirlo. Elizabeth, la segunda, viva e ingeniosa, se forma un juicio rápido y adverso del orgulloso señor Darcy, amigo de Bingley, y presta oído a las quejas del encantador Wickham. Una carta inesperada la obliga a revisar todo lo que creía saber. Entre bailes, visitas y cartas, los dos protagonistas aprenden a corregir su orgullo y sus prejuicios.", "en": "The arrival of the rich and amiable Mr. Bingley at Netherfield turns the Bennet household upside down: there are five daughters to marry and a mother set on doing it. Elizabeth, the second, lively and witty, quickly forms a poor opinion of proud Mr. Darcy, Bingley's friend, and listens to the grievances of the charming Wickham. An unexpected letter forces her to rethink everything she believed she knew. Through balls, visits and letters, both learn to correct their pride and their prejudices."}, "citas": ["Es verdad universalmente admitida que un soltero poseedor de buena fortuna tiene que necesitar una mujer.", "con facilidad perdonaría su orgullo si no hubiera mortificado el mío", "Pero la vanidad, no el amor, ha sido mi locura.", "Hasta este momento no me he conocido", "Declaro que no hay placer como la lectura."], "fuente": {"texto": "Traducción de José Jordán de Urríes y Azara, Madrid, Calpe, 1924 (Colección Universal, n.os 958 a 963), transcrita en es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/Índice:Orgullo_y_prejuicio_-_Tomo_I_(1924).pdf"}, "imagen": {"src": "img/portadas/austen-pride-and-prejudice-es.jpg", "credito": {"es": "Rprof, «Chatsworth House», fotografía, 2013", "en": "Rprof, «Chatsworth House», photograph, 2013"}, "aviso": {"es": "CC BY-SA 3.0, Wikimedia Commons", "en": "CC BY-SA 3.0, Wikimedia Commons"}, "url": "https://commons.wikimedia.org/wiki/File:Chatsworth_house.jpg"}, "archivos": {"epub": "libros/austen-pride-and-prejudice-es.epub", "pdf": "libros/austen-pride-and-prejudice-es.pdf"}, "editorial": {"es": "Edición digital de Proyecto Fénix sobre la traducción de José Jordán de Urríes y Azara (Calpe, 1924), con el lenguaje puesto al día, erratas corregidas contra el inglés, los nombres como en el original y diálogos entre comillas. Edición al cuidado de Juan Ignacio Alcalde G.", "en": "Proyecto Fénix digital edition of José Jordán de Urríes y Azara's Spanish translation (Calpe, 1924), with its language brought up to date, errors corrected against the English, the original character names and dialogue set in quotation marks. Edited by Juan Ignacio Alcalde G."}}
+        es: {"titulo": "Orgullo y prejuicio", "autor": "Jane Austen (trad. José Jordán de Urríes y Azara)", "anio": "1813", "resumen": {"es": "La llegada del rico y amable señor Bingley a Netherfield revoluciona a la familia Bennet, que tiene cinco hijas por casar y una madre empeñada en conseguirlo. Elizabeth, la segunda, viva e ingeniosa, se forma un juicio rápido y adverso del orgulloso señor Darcy, amigo de Bingley, y presta oído a las quejas del encantador Wickham. Una carta inesperada la obliga a revisar todo lo que creía saber. Entre bailes, visitas y cartas, los dos protagonistas aprenden a corregir su orgullo y sus prejuicios.", "en": "The arrival of the rich and amiable Mr. Bingley at Netherfield turns the Bennet household upside down: there are five daughters to marry and a mother set on doing it. Elizabeth, the second, lively and witty, quickly forms a poor opinion of proud Mr. Darcy, Bingley's friend, and listens to the grievances of the charming Wickham. An unexpected letter forces her to rethink everything she believed she knew. Through balls, visits and letters, both learn to correct their pride and their prejudices."}, "citas": ["Es verdad universalmente admitida que un soltero poseedor de buena fortuna tiene que necesitar una mujer.", "«Es verdad», repuso Elizabeth, «y con facilidad perdonaría su orgullo si no hubiera mortificado el mío».", "Pero la vanidad, no el amor, ha sido mi locura.", "Hasta este momento no me he conocido", "Declaro que no hay placer como la lectura."], "fuente": {"texto": "Traducción de José Jordán de Urríes y Azara, Madrid, Calpe, 1924 (Colección Universal, n.os 958 a 963), transcrita en es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/Índice:Orgullo_y_prejuicio_-_Tomo_I_(1924).pdf"}, "imagen": {"src": "img/portadas/austen-pride-and-prejudice-es.jpg", "credito": {"es": "Rprof, «Chatsworth House», fotografía, 2013", "en": "Rprof, «Chatsworth House», photograph, 2013"}, "aviso": {"es": "CC BY-SA 3.0, Wikimedia Commons", "en": "CC BY-SA 3.0, Wikimedia Commons"}, "url": "https://commons.wikimedia.org/wiki/File:Chatsworth_house.jpg"}, "archivos": {"epub": "libros/austen-pride-and-prejudice-es.epub", "pdf": "libros/austen-pride-and-prejudice-es.pdf"}, "editorial": {"es": "Edición digital de Proyecto Fénix sobre la traducción de José Jordán de Urríes y Azara (Calpe, 1924), con el lenguaje puesto al día, erratas corregidas contra el inglés, los nombres como en el original y diálogos entre comillas. Edición al cuidado de Juan Ignacio Alcalde G.", "en": "Proyecto Fénix digital edition of José Jordán de Urríes y Azara's Spanish translation (Calpe, 1924), with its language brought up to date, errors corrected against the English, the original character names and dialogue set in quotation marks. Edited by Juan Ignacio Alcalde G."}}
       }
     },
     {
@@ -5384,7 +5384,7 @@ window.FENIX = {
       imagen: {"src": "img/portadas/burnett-la-princesita.jpg", "credito": {"es": "Harold Piffard, ilustración para «A Little Princess», 1905", "en": "Harold Piffard, illustration for «A Little Princess», 1905"}, "url": "https://commons.wikimedia.org/wiki/File:Illustration_of_Sara_Crewe_(left)_and_Anne_(right)_in_A_Little_Princess_(Frederick_Warne_%26_Co.,_1905).jpg"},
       citas: [
         "Una princesa debe ser cortés",
-        "Imagino que soy una princesa para tratar de portarme como una",
+        "Si una era princesa, no se dejaba llevar por la rabia.",
         "Le pase lo que le pase, lo que sea, usted sería una princesa igual, y nada podría hacerla otra cosa"
       ],
       archivos: {"epub": "libros/burnett-la-princesita.epub", "pdf": "libros/burnett-la-princesita.pdf"},
@@ -6791,7 +6791,7 @@ window.FENIX = {
       citas: [
         "Aquí trataré de la división de la cocotología",
         "Porque es preciso hacer entrar la poesía entre las ciencias.",
-        "Aquí termina bruscamente el manuscrito de los"
+        "Aquí termina bruscamente el manuscrito de los Apuntes para un tratado de cocotología del ilustre don Fulgencio, y es lástima que este nuestro primer cocotólogo, el primero en orden de tiempo y de preminencia, no haya podido llevar a cabo su proyecto de escribir en definitiva un tratado completo de la nueva ciencia."
       ],
       archivos: {"epub": "libros/unamuno-apuntes-para-un-tratado-de-cocotologia.epub", "pdf": "libros/unamuno-apuntes-para-un-tratado-de-cocotologia.pdf"},
       fuente: {"texto": "Miguel de Unamuno, Amor y pedagogía, Barcelona, Imprenta de Henrich y Cía., 1902, pp. 235–267", "url": "https://archive.org/details/amorypedagogia00unam"},
@@ -6900,7 +6900,7 @@ window.FENIX = {
       imagen: {"src": "img/portadas/dante-la-flor.jpg", "credito": {"es": "Anónimo, Ociosa guía al Amante a la puerta del jardín, Roman de la Rose, siglo XIV, Biblioteca Nacional de Gales, MS 5016D, f. 7r (CC0).", "en": "Anonymous, Idleness leads the Lover to the garden gate, Roman de la Rose, 14th century, National Library of Wales, MS 5016D, f. 7r (CC0)."}, "url": "https://commons.wikimedia.org/wiki/File:Roman_de_la_Rose_f._7r_(Oiseuse_leads_Lover_to_garden_gate).jpg"},
       citas: [
         "El dios de Amor me disparó con su arco",
-        "que Cortesía había plantado",
+        "El dios de Amor me disparó con su arco porque miraba una flor que me agradaba, que Cortesía había plantado en el jardín de Placer.",
         "Muchos saludos, señora, os traigo"
       ],
       archivos: {"epub": "libros/dante-la-flor.epub", "pdf": "libros/dante-la-flor.pdf"},
@@ -7387,9 +7387,9 @@ window.FENIX = {
       imagen: {"src": "img/portadas/wilde-el-principe-feliz.jpg", "credito": {"es": "George Percy Jacomb-Hood, viñeta de apertura de «El príncipe feliz», en The Happy Prince and Other Tales, Londres, David Nutt, 1888, p. 3. Ejemplar de Brigham Young University. Dominio público.", "en": "George Percy Jacomb-Hood, opening vignette for “The Happy Prince,” in The Happy Prince and Other Tales, London, David Nutt, 1888, p. 3. Brigham Young University copy. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Page_03_illustration_of_The_Happy_Prince_and_Other_Tales_(1888).png"},
       citas: [
         "Muy por encima de la ciudad, sobre una alta columna, se alzaba la estatua del Príncipe Feliz.",
-        "«¿Por qué no puedes ser como el Príncipe Feliz?», preguntó una madre sensata a su hijito, que lloraba porque quería la",
+        "«¿Por qué no puedes ser como el Príncipe Feliz?», preguntó una madre sensata a su hijito, que lloraba porque quería la luna.",
         "«Me alegra que haya alguien en el mundo del todo feliz», murmuró un hombre desengañado, al contemplar la maravillosa",
-        "«Parece un ángel», dijeron los niños de la escuela de caridad al salir de la catedral con sus capas de vivo escarlata y"
+        "«Parece un ángel», dijeron los niños de la escuela de caridad al salir de la catedral con sus capas de vivo escarlata y sus delantales blancos y limpios."
       ],
       archivos: {"epub": "libros/wilde-el-principe-feliz.epub", "pdf": "libros/wilde-el-principe-feliz.pdf"},
       fuente: {"texto": "The Happy Prince and Other Tales, David Nutt, Londres, 1888, pp. 3–24, ejemplar Brigham Young University", "url": "https://archive.org/details/happyprinceother02wild"},
@@ -7413,7 +7413,7 @@ window.FENIX = {
         "Hasta aquí hemos considerado la amistad interior de Cristo con el alma.",
         "Hemos visto cómo Cristo está presente en su sacerdote en virtud del «carácter» y de la misión que este recibe.",
         "Hasta aquí hemos considerado la amistad de Jesucristo y las diversas maneras en que nos la ofrece, ya interior, ya",
-        "Durante la semana que acaba de pasar hemos contemplado la tragedia suprema de la historia del mundo, presentada con"
+        "Durante la semana que acaba de pasar hemos contemplado la tragedia suprema de la historia del mundo, presentada con todo el esplendor que permiten el arte litúrgico y el simbolismo."
       ],
       archivos: {"epub": "libros/benson-la-amistad-de-cristo.epub", "pdf": "libros/benson-la-amistad-de-cristo.pdf"},
       fuente: {"texto": "The Friendship of Christ, Longmans, Green, and Co., 1912. Ejemplar Berkeley, Foote Collection.", "url": "https://archive.org/details/TheFriendshipOfChrist"},
@@ -7459,7 +7459,7 @@ window.FENIX = {
       citas: [
         "Me has hecho sin fin: así te ha placido.",
         "Donde el pensamiento no conoce el miedo y la cabeza se mantiene erguida; donde el saber es libre; donde el mundo",
-        "Iba mendigando de puerta en puerta por el camino de la aldea cuando tu carro de oro apareció a lo lejos como un",
+        "Iba mendigando de puerta en puerta por el camino de la aldea cuando tu carro de oro apareció a lo lejos como un sueño espléndido, y me pregunté: «¿Quién será este Rey de todos los reyes?».",
         "Día tras día, oh Señor de mi vida, ¿estaré ante Ti cara a cara?",
         "En un solo saludo a Ti, Dios mío, haz que todos mis sentidos se desplieguen y toquen este mundo a tus pies."
       ],
@@ -7503,9 +7503,9 @@ window.FENIX = {
       porque: {"es": "Zweig narra el descubrimiento de las intenciones adultas desde la mirada de un niño, sin perder de vista lo que cada personaje cree saber.", "en": "Zweig tells the story of a child discovering adult motives, moving between the points of view of the characters."},
       imagen: {"src": "img/portadas/zweig-ardiente-secreto.jpg", "credito": {"es": "Koloman Moser, Semmeringlandschaft mit Viadukt (Paisaje de Semmering con viaducto), 1907. Óleo sobre lienzo. Kunsthaus Zug, Stiftung Sammlung Kamm, inv. K.G 209. Dominio público.", "en": "Koloman Moser, Semmeringlandschaft mit Viadukt (Semmering Landscape with Viaduct), 1907. Oil on canvas. Kunsthaus Zug, Stiftung Sammlung Kamm, inv. K.G 209. Public domain."}, "url": "https://stiftungsammlungkamm.ch/werk/moser-koloman-semmeringlandschaft-mit-viadukt/"},
       citas: [
-        "La locomotora lanzó un grito ronco: habían llegado al Semmering. Durante un",
-        "«¿Qué los ha cambiado tanto?», pensaba el niño, sentado frente a ellos en el",
-        "Esto era lo que había ocurrido: allí hacía ya mucho que lo buscaban y lo"
+        "La locomotora lanzó un grito ronco: habían llegado al Semmering. Durante un minuto, los vagones negros descansaron en la luz plateada de la altura, echaron fuera a unas cuantas personas de colores y se tragaron a otras.",
+        "«¿Qué los ha cambiado tanto?», pensaba el niño, sentado frente a ellos en el coche en marcha.",
+        "Esto era lo que había ocurrido: allí hacía ya mucho que lo buscaban y lo esperaban."
       ],
       archivos: {"epub": "libros/zweig-ardiente-secreto.epub", "pdf": "libros/zweig-ardiente-secreto.pdf"},
       fuente: {"texto": "Brennendes Geheimnis, en Erstes Erlebnis, Insel-Verlag, Leipzig, 1920, transcripción digital alemana.", "url": "https://projekt-gutenberg.org/authors/stefan-zweig/books/erstes-erlebnis/chapter/4/"},
@@ -7570,8 +7570,8 @@ window.FENIX = {
       porque: {"es": "El texto lleva la confianza en la Providencia a lo concreto: las obligaciones del día, la incertidumbre y los trabajos que no elegimos.", "en": "The work applies trust in Providence to daily duties, uncertainty, and difficulties we do not choose."},
       imagen: {"src": "img/portadas/caussade-el-abandono-de-si-mismo-en-la-providencia-divina.jpg", "credito": {"es": "Rembrandt van Rijn, La agonía en el huerto (hacia 1652), aguafuerte y punta seca. Rijksmuseum, RP-P-OB-142. Reproducción de dominio público.", "en": "Rembrandt van Rijn, The Agony in the Garden (c. 1652), etching and drypoint. Rijksmuseum, RP-P-OB-142. Public-domain reproduction."}, "url": "https://www.rijksmuseum.nl/en/collection/object/Agony-in-the-Garden--b93be28ed24fa8bd9eff30694cd7434f"},
       citas: [
-        "Dios habla todavía hoy como hablaba a nuestros padres, cuando no había directores ni método. La",
-        "Hay un tiempo en que el alma vive en Dios, y otro en que Dios vive en el alma. Lo propio de uno de",
+        "Dios habla todavía hoy como hablaba a nuestros padres, cuando no había directores ni método. La fidelidad a la orden de Dios constituía toda la vida espiritual.",
+        "Hay un tiempo en que el alma vive en Dios, y otro en que Dios vive en el alma. Lo propio de uno de estos tiempos es contrario a lo propio del otro.",
         "Hay un género de santidad en que todas las comunicaciones divinas son luminosas y distintas. En la vía"
       ],
       archivos: {"epub": "libros/caussade-el-abandono-de-si-mismo-en-la-providencia-divina.epub", "pdf": "libros/caussade-el-abandono-de-si-mismo-en-la-providencia-divina.pdf"},
@@ -7615,7 +7615,7 @@ window.FENIX = {
       imagen: {"src": "img/portadas/coloma-boy.jpg", "credito": {"es": "Emblema de la Administración de Razón y Fe, en la portada de «Boy», segunda edición, Madrid, 1910 (detalle). Robarts Library, University of Toronto, AEM-7873. Grabado anónimo de dominio público.", "en": "Device of Administración de Razón y Fe, detail from the title page of Boy, second edition, Madrid, 1910. Robarts Library, University of Toronto, AEM-7873. Anonymous public-domain engraving."}, "url": "https://archive.org/details/boycoloma00colo"},
       citas: [
         "En la vida del hombre, solo dos mujeres tienen cabida legítima: su madre y la madre de sus hijos.",
-        "Llegué al baile á las diez y cuarto, cuando comenzaba á excitar la animación la entrada del",
+        "Llegué al baile á las diez y cuarto, cuando comenzaba á excitar la animación la entrada del personaje político en cuyo honor se celebraba.",
         "Sucedía esto en Marzo de 1869, cuando á raíz de la Revolución organizábanse isabelinos y carlistas"
       ],
       archivos: {"epub": "libros/coloma-boy.epub", "pdf": "libros/coloma-boy.pdf"},
@@ -7923,7 +7923,7 @@ window.FENIX = {
       imagen: {"src": "img/portadas/andersen-la-cerillera.jpg", "credito": {"es": "H. C. Henneberg, según Johan Thomas Lundbye, «La niña de las cerillas», 1843. Statens Museum for Kunst, KKS8321a.", "en": "H. C. Henneberg, after Johan Thomas Lundbye, “The Little Match Girl”, 1843. Statens Museum for Kunst, KKS8321a."}, "url": "https://open.smk.dk/artwork/image/KKS8321a"},
       citas: [
         "¡Qué luz tan extraña!",
-        "cuando cae una estrella, un alma sube a Dios",
+        "Su abuela materna, la única persona que había sido buena con ella y que ya había muerto, le había dicho que cuando cae una estrella, un alma sube a Dios.",
         "No había frío, ni hambre, ni miedo: ¡estaban con Dios!"
       ],
       archivos: {"epub": "libros/andersen-la-cerillera.epub", "pdf": "libros/andersen-la-cerillera.pdf"},
@@ -7944,8 +7944,8 @@ window.FENIX = {
       porque: {"es": "Se lee como novela breve y como retrato de una ciudad portuaria. Vale la pena por la voz de la madre y el modo en que Pereda cuenta un desastre desde lo poco que puede ver un solo testigo.", "en": "This short novel is also a portrait of a port city. It is worth reading for the mother's voice and the way Pereda tells the story of a disaster through what one witness can see."},
       imagen: {"src": "img/portadas/pereda-pachin-gonzalez.jpg", "credito": {"es": "Mariano Pedrero, «Los incendios en la noche del 3 al 4 de Noviembre», 1894, Biblioteca Municipal de Santander.", "en": "Mariano Pedrero, “Los incendios en la noche del 3 al 4 de Noviembre”, 1894, Santander Municipal Library."}, "url": "https://commons.wikimedia.org/wiki/File:Noticia_circunstanciada_de_la_explosi%C3%B3n_del_vapor_Cabo_Machichaco_1893,_artwork_by_Mariano_Pedrero,_1894,_collection_of_BMS.jpg"},
       citas: [
-        "para los vivos, si tienen memoria para recordar y corazón para sentir",
-        "como el viento sobre las rocas",
+        "Salió de su casa el día preciso (el de los Difuntos, por más señas), después de oír las tres Misas del párroco de su aldea; día bien triste, ciertamente, para los vivos, si tienen memoria para recordar y corazón para sentir, porque los hay que no sienten ni recuerdan, sobre los cuales pasan esas y otras remembranzas como el viento sobre las rocas.",
+        "Tocante a lo señalado del día, no era posible elegir otro más alegre.",
         "El trabajo que honra y da la paz"
       ],
       archivos: {"epub": "libros/pereda-pachin-gonzalez.epub", "pdf": "libros/pereda-pachin-gonzalez.pdf"},
@@ -8035,7 +8035,7 @@ window.FENIX = {
         "Era una de esas muchachas lindas y encantadoras que nacen, como por un error del destino, en una familia de empleados.",
         "Vestía con sencillez porque no podía engalanarse, pero era desdichada como quien ha descendido de clase.",
         "Sufría sin cesar, sintiéndose nacida para todas las delicadezas y todos los lujos.",
-        "Cuando se sentaba a cenar ante la mesa redonda cubierta con un mantel de hacía tres días, frente a su marido, que"
+        "Porque las mujeres no tienen casta ni linaje: su belleza, su gracia y su encanto les sirven de cuna y familia. Su finura natural, su instinto de elegancia y su flexibilidad de espíritu constituyen su única jerarquía y hacen a las hijas del pueblo iguales a las más grandes damas."
       ],
       archivos: {"epub": "libros/maupassant-el-collar.epub", "pdf": "libros/maupassant-el-collar.pdf"},
       fuente: {"texto": "Contes du jour et de la nuit, Marpon y Flammarion, París, 1885, pp. 73–93 (f. 75–95)", "url": "https://gallica.bnf.fr/ark:/12148/bpt6k1031357"},
@@ -8102,7 +8102,7 @@ window.FENIX = {
       imagen: {"src": "img/portadas/maupassant-la-cuestion-del-latin.jpg", "credito": {"es": "Honoré Daumier, «Robert Macaire, profesor de francés» (Robert Macaire professeur de français), 1840. Litografía. National Gallery of Art, Washington, inv. 2015.143.276. Obra de dominio público.", "en": "Honoré Daumier, “Robert Macaire professeur de français,” 1840. Lithograph. National Gallery of Art, Washington, acc. no. 2015.143.276. Public domain."}, "url": "https://www.nga.gov/artworks/196443-robert-macaire-professeur-de-francais"},
       citas: [
         "Esta cuestión del latín, con que llevan algún tiempo atontándonos, me recuerda una historia, una historia de mi juventud.",
-        "Terminaba mis estudios con un mercader de sopa de una gran ciudad del centro, en la institución Robineau, famosa en",
+        "Terminaba mis estudios con un mercader de sopa de una gran ciudad del centro, en la institución Robineau, famosa en toda la provincia por la solidez de los estudios de latín que allí se hacían.",
         "Desde hacía diez años, la institución Robineau vencía en todos los certámenes al liceo imperial de la ciudad y a todos",
         "Era uno de esos medio viejos, enteramente canosos, cuya edad no hay modo de saber y cuya historia se adivina a primera"
       ],
@@ -8125,7 +8125,7 @@ window.FENIX = {
       imagen: {"src": "img/portadas/maupassant-los-prisioneros.jpg", "credito": {"es": "Alfred Sisley, «Rue Eugène Moussoir en Moret: invierno» (Rue Eugène Moussoir at Moret: Winter), 1891. Óleo sobre lienzo. The Metropolitan Museum of Art, legado de Ralph Friedman, 1992, inv. 1992.366. Imagen CC0. Paisaje elegido para evocar el invierno del cuento.", "en": "Alfred Sisley, “Rue Eugène Moussoir at Moret: Winter,” 1891. Oil on canvas. The Metropolitan Museum of Art, Bequest of Ralph Friedman, 1992, acc. no. 1992.366. CC0 image, chosen to evoke the winter setting."}, "url": "https://www.metmuseum.org/art/collection/search/437686"},
       citas: [
         "Ni un ruido en el bosque, salvo el leve susurro de la nieve al caer sobre los árboles.",
-        "Delante de la puerta de la casa del guarda, una mujer joven, con los brazos desnudos, partía leña a hachazos sobre una",
+        "Delante de la puerta de la casa del guarda, una mujer joven, con los brazos desnudos, partía leña a hachazos sobre una piedra.",
         "Una voz gritó desde dentro de la casa:",
         "«Estamos solas esta noche, Berthine."
       ],
@@ -8149,7 +8149,7 @@ window.FENIX = {
       citas: [
         "Lo conocían a diez leguas a la redonda al tío Toine, al gordo Toine, a Toine-Mi-Coñac, a Antoine Mâcheblé, alias",
         "Había dado fama al caserío hundido en un pliegue del valle que bajaba hacia el mar, pobre aldea campesina de diez casas",
-        "Allí estaban, acurrucadas en aquel barranco cubierto de hierba y tojo, detrás de la curva que había dado nombre a",
+        "Allí estaban, acurrucadas en aquel barranco cubierto de hierba y tojo, detrás de la curva que había dado nombre a Tournevent.",
         "Pero el caserío entero parecía propiedad de Antoine Mâcheblé, alias Quemado, al que también llamaban, con igual"
       ],
       archivos: {"epub": "libros/maupassant-toine.epub", "pdf": "libros/maupassant-toine.pdf"},
@@ -8286,7 +8286,7 @@ window.FENIX = {
       imagen: {"src": "img/portadas/poe-el-escarabajo-de-oro-y-otros-cuentos.jpg", "credito": {"es": "Pieter Holsteyn el Viejo, «Lámina con seis escarabajos», hacia 1620–1662. Gouache sobre papel. Rijksmuseum, Ámsterdam, inv. RP-T-1899-A-4262. Obra de dominio público.", "en": "Pieter Holsteyn I, “Sheet with Six Beetles,” c. 1620–1662. Gouache on paper. Rijksmuseum, Amsterdam, inv. RP-T-1899-A-4262. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Pieter_Holsteyn_-_6_beetles_1600.jpg"},
       citas: [
         "Hace muchos años trabé amistad íntima con un tal William Legrand.",
-        "El castillo en que mi criado se había aventurado a entrar por la fuerza, antes que dejarme pasar una noche a la",
+        "El castillo en que mi criado se había aventurado a entrar por la fuerza, antes que dejarme pasar una noche a la intemperie, herido como estaba de extrema gravedad, era uno de aquellos edificios, mezcla de pesadumbre y grandeza, que desde tan antiguo alzan su ceño entre los Apeninos, no menos en la realidad que en la imaginación de la señora Radcliffe.",
         "Vosotros que leéis aún estáis entre los vivos; pero yo, que escribo, me habré ido hace ya mucho a la región de las sombras.",
         "Procedo de una estirpe célebre por el vigor de su imaginación y el ardor de sus pasiones."
       ],
@@ -8463,7 +8463,7 @@ window.FENIX = {
       imagen: {"src": "img/portadas/sully-prudhomme-la-revuelta-de-las-flores.jpg", "credito": {"es": "Claude Monet, «Amapolas», 1873 (Musée d’Orsay)", "en": "Claude Monet, “Poppies”, 1873 (Musée d’Orsay)"}, "url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_037.jpg"},
       citas: [
         "¡todavía me cultivan, ya no me honran!",
-        "sin flores la alegría no tiene emblema",
+        "Se acabaron las fiestas: sin flores la alegría no tiene emblema; con la floración había huido la sonrisa.",
         "¡La rosa ha vuelto a florecer!"
       ],
       archivos: {"epub": "libros/sully-prudhomme-la-revuelta-de-las-flores.epub", "pdf": "libros/sully-prudhomme-la-revuelta-de-las-flores.pdf"},
@@ -8528,7 +8528,7 @@ window.FENIX = {
       porque: {"es": "La elegía acierta cuando deja de hablar de consignas y mira las calles de una ciudad concreta. Su tensión entre la clemencia y el desquite nacional permite leerla también como testimonio de su época.", "en": "The elegy is at its strongest when it turns from slogans to the streets of a specific city. The tension between clemency and national revenge also makes it a revealing document of its time."},
       imagen: {"src": "img/portadas/coppee-no-mas-sangre.jpg", "credito": {"es": "Eugène Bellangé, «Ruinas de las Tullerías después del incendio de 1871», 1871", "en": "Eugène Bellangé, «Ruins of the Tuileries after the Fire of 1871», 1871"}, "url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Bellang%C3%A9_-_Ruines_des_Tuileries,_apr%C3%A8s_l%27incendie_de_1871_-_P1547_-_Mus%C3%A9e_Carnavalet.jpg"},
       citas: [
-        "pero yo seré el eco de tu dolor de madre",
+        "Sé que toda esperanza de paz es casi una quimera; pero yo seré el eco de tu dolor de madre entre la tormenta del cañón.",
         "pesan el silencio y la muerte.",
         "¡Basta! Nunca es demasiado tarde.",
         "¡La paz! ¡Hagan la paz! Y luego, ¡perdón, clemencia!"
@@ -8704,7 +8704,7 @@ window.FENIX = {
       porque: {"es": "Interesa si quieres leer la primera recepción de Darío como diálogo y no como nota al pie de la historia del modernismo. Las cartas sobre Chile muestran, además, cómo Valera intenta reconstruir una tradición escénica a partir de lo que pudo consultar desde España.", "en": "Read it to encounter the early reception of Darío as a conversation rather than as a footnote to modernismo. The letters on Chile also show Valera trying to reconstruct a theatrical tradition from the sources he could find in Spain."},
       imagen: {"src": "img/portadas/valera-cartas-americanas-primera-serie.jpg", "credito": {"es": "Manuel Alviach, Retrato de Juan Valera, La Ilustración Española y Americana, 1905.", "en": "Manuel Alviach, Portrait of Juan Valera, La Ilustración Española y Americana, 1905."}, "url": "https://commons.wikimedia.org/wiki/File:Juan_Valera_y_Alcal%C3%A1_Galiano%2C_de_Alviach.jpg"},
       citas: [
-        "y de la gratitud que le debo por el benigno prólogo",
+        "Como pobre muestra de la buena amistad que, desde hace años, me une á Ud., y de la gratitud que le debo por el benigno prólogo que escribió para mis novelas, dedico á Ud. este librito, donde van reunidas algunas de mis cartas sobre literatura de la América española.",
         "y mirar sin desdén al teatro de Chile, que es retoño del nuestro.",
         "Es un cuadro simbólico de los dos polos sobre los que rueda el eje de la vida"
       ],
@@ -8832,7 +8832,7 @@ window.FENIX = {
       imagen: {"src": "img/portadas/austen-lady-susan.jpg", "credito": {"es": "Thomas Lawrence, «Retrato de una dama», h. 1790–1795", "en": "Thomas Lawrence, “Portrait of a Lady”, c. 1790–1795"}, "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Lady_LACMA_M.78.90.2.jpg"},
       citas: [
         "Facts are such horrid things!",
-        "where there is a disposition to dislike, a motive will never be wanting",
+        "My having prevented it may perhaps have given his wife an unfavourable impression, but where there is a disposition to dislike, a motive will never be wanting; and as to money matters it has not withheld him from being very useful to me.",
         "I am tired of submitting my will to the caprices of others"
       ],
       archivos: {"epub": "libros/austen-lady-susan.epub", "pdf": "libros/austen-lady-susan.pdf"},
@@ -9461,8 +9461,8 @@ window.FENIX = {
       porque: {"es": "La paciencia del cultivo es una buena medida de lo que está en juego. Dumas pasa de las multitudes y los intereses políticos a un bulbo que dos personas han de cuidar a escondidas.", "en": "The patience required to grow a tulip is a good measure of what is at stake. Dumas moves from crowds and political interests to a bulb that two people must tend in secret."},
       imagen: {"src": "img/portadas/dumas-the-black-tulip.jpg", "credito": {"es": "Ambrosius Bosschaert el Viejo, naturaleza muerta con tulipanes", "en": "Ambrosius Bosschaert the Elder, still life with tulips"}, "url": "https://commons.wikimedia.org/wiki/File:Ambrosius%20Bosschaert%20-%20Tulips%2C%20roses%2C%20a%20bluebell%2C%20Narcissus%20tortuosis%2C%20forget-me-nots%2C%20lily%20of%20the%20valley%20and%20cyclamen%20in%20a%20flask%2C%20on%20a%20ledge%202011%20NYR%2002415%200020%20025447.jpg"},
       citas: [
-        "the city of the Hague, always so lively, so neat, and so trim",
-        "the few explanatory pages which we are about to",
+        "“No, on the contrary, John, we shall at the same time save our lives and regain our popularity.”",
+        "“Poor honest Van Baerle! who knows so much, and yet thinks of nothing but of flowers and of God who made them. You have intrusted him with this fatal secret; it will be his ruin, poor soul!”",
         "public opinion, in its whimsical flights"
       ],
       archivos: {"epub": "libros/dumas-the-black-tulip.epub", "pdf": "libros/dumas-the-black-tulip.pdf"},
@@ -9695,7 +9695,7 @@ window.FENIX = {
       porque: {"es": "Una sátira para quien disfruta seguir cómo se fabrica la respetabilidad. Trollope deja ver la misma inversión desde la mesa familiar, la redacción y el directorio.", "en": "A satire for readers interested in how respectability is manufactured. Trollope follows the same investment from the family table, the newsroom, and the boardroom."},
       imagen: {"src": "img/portadas/trollope-the-way-we-live-now.jpg", "credito": {"es": "William Powell Frith, «La estación de ferrocarril», 1862", "en": "William Powell Frith, “The Railway Station,” 1862"}, "url": "https://commons.wikimedia.org/wiki/File:William_Powell_Frith_The_Railway_Station.jpg"},
       citas: [
-        "the company was fully launched in England, with a body of London directors, of whom Mr. Melmotte was the",
+        "At the end of a fortnight from the date of Mr. Fisker's arrival in London, the company was fully launched in England, with a body of London directors, of whom Mr. Melmotte was the chairman.",
         "I am engaged to Mr. Montague, and I am sure he would not treat me in that way.",
         "People are saying that he has been arrested."
       ],
@@ -10383,7 +10383,7 @@ window.FENIX = {
       imagen: {"src": "img/portadas/verne-an-antarctic-mystery.jpg", "credito": {"es": "George Roux, ilustración de Le Sphinx des glaces", "en": "George Roux, illustration for Le Sphinx des glaces"}, "url": "https://commons.wikimedia.org/wiki/File:%27The%20Sphinx%20of%20the%20Ice%20Fields%27%20by%20George%20Roux%2001.jpg"},
       citas: [
         "No doubt the following narrative will be received with entire incredulity",
-        "the group is inhabited",
+        "Nevertheless, the group is inhabited, and the number of Europeans and Americans who formed the nucleus of the Kerguelen population at the date of the 2nd of August, 1839, had been augmented for two months past by a unit in my person.",
         "Christmas Harbour belongs to the most important islet of the archipelago"
       ],
       archivos: {"epub": "libros/verne-an-antarctic-mystery.epub", "pdf": "libros/verne-an-antarctic-mystery.pdf"},
@@ -10448,7 +10448,7 @@ window.FENIX = {
       citas: [
         "como quien se halla en un país enteramente desconocido.",
         "centro del lujo, de la galantería",
-        "Nada más natural que fuesen las"
+        "Nada más natural que fuesen las grandes vidrieras y los caprichos de las artes suntuarias el especial ornamento de la capital de España, centro del lujo, de la galantería y de los grandes vicios de toda la nación."
       ],
       archivos: {"epub": "libros/pereda-bocetos-al-temple-tipos-trashumantes.epub", "pdf": "libros/pereda-bocetos-al-temple-tipos-trashumantes.pdf"},
       fuente: {"texto": "Madrid, Viuda e Hijos de Manuel Tello, segunda edición, Obras completas, tomo VIII, 1898. Original en castellano transcrito por Project Gutenberg (n.º 72768). Dominio público.", "url": "https://www.gutenberg.org/ebooks/72768"},
@@ -11158,7 +11158,7 @@ window.FENIX = {
       porque: {"es": "Para lectores de novelas góticas que prefieran una casa habitada y llena de historia a una simple sucesión de sobresaltos. La tienda y los pequeños gestos de Phoebe hacen contrapeso al pasado de los Pyncheon.", "en": "For readers who want a lived-in Gothic house with a history rather than a succession of shocks. The shop and Phoebe’s small acts offset the weight of the Pyncheons’ past."},
       imagen: {"src": "img/portadas/hawthorne-the-house-of-the-seven-gables.jpg", "credito": {"es": "Detroit Publishing Company, «The House of the Seven Gables in Salem», ca. 1915", "en": "Detroit Publishing Company, “The House of the Seven Gables in Salem”, ca. 1915"}, "url": "https://commons.wikimedia.org/wiki/File:House_of_the_Seven_Gables_%281915%29.jpg"},
       citas: [
-        "the wrong-doing of one generation lives into the successive ones",
+        "Halfway down a by-street of one of our New England towns stands a rusty wooden house, with seven acutely peaked gables, facing towards various points of the compass, and a huge, clustered chimney in the midst.",
         "“How strangely in earnest you are!” exclaimed Phœbe, looking at him with surprise and perplexity; half alarmed and partly inclined to laugh. “You talk of the lunacy of the Pyncheons; is it contagious?”",
         "“I should scarcely call it an improved state of things,” observed Clifford’s new acquaintance, “to live everywhere and nowhere!”"
       ],
@@ -11308,7 +11308,7 @@ window.FENIX = {
       imagen: {"src": "img/portadas/marti-la-edad-de-oro.jpg", "credito": {"es": "Fotógrafo no identificado, José Martí, retrato del siglo XIX.", "en": "Unidentified photographer, José Martí, nineteenth-century portrait."}, "url": "https://commons.wikimedia.org/wiki/File:Jose-Marti.jpg"},
       citas: [
         "Para los niños es este periódico, y para las niñas, por supuesto.",
-        "porque los niños son los que saben querer",
+        "Para los niños trabajamos, porque los niños son los que saben querer, porque los niños son la esperanza del mundo.",
         "El ser bueno da gusto"
       ],
       archivos: {"epub": "libros/marti-la-edad-de-oro.epub", "pdf": "libros/marti-la-edad-de-oro.pdf"},
@@ -11330,7 +11330,7 @@ window.FENIX = {
       citas: [
         "El Mapocho ofrece en sus márjenes mil delicias",
         "La naturaleza en la primavera allí ostenta",
-        "con la complacencia de una madre tierna"
+        "La naturaleza en la primavera allí ostenta con profusion todos sus primores, i parece que desarrolla ante nuestros ojos su magnífico panorama, con la complacencia de una madre tierna que presenta sonriéndose un dijecillo al hijo de su amor."
       ],
       archivos: {"epub": "libros/lastarria-antano-i-ogano.epub", "pdf": "libros/lastarria-antano-i-ogano.pdf"},
       fuente: {"texto": "Santiago de Chile, Biblioteca Chilena (Leipzig, F. A. Brockhaus), 1885. Original en castellano transcrito por Project Gutenberg (n.º 45945). Dominio público.", "url": "https://www.gutenberg.org/ebooks/45945"},
@@ -11372,7 +11372,7 @@ window.FENIX = {
       citas: [
         "I'm wet, let me in.",
         "Do you suppose I'm going to allow that?",
-        "the poor were never driven from his door"
+        "And Gluck went, and dwelt in the valley, and the poor were never driven from his door: so that his barns became full of corn, and his house of treasure."
       ],
       archivos: {"epub": "libros/ruskin-the-king-of-the-golden-river.epub", "pdf": "libros/ruskin-the-king-of-the-golden-river.pdf"},
       fuente: {"texto": "John Ruskin. The King of the Golden River; or, the Black Brothers: A Legend of Stiria (1851), versión inglesa de Ginn con ilustraciones de Richard Doyle. Project Gutenberg, n.º 33673 (dominio público).", "url": "https://www.gutenberg.org/ebooks/33673"},
@@ -11499,7 +11499,7 @@ window.FENIX = {
       imagen: {"src": "img/portadas/yonge-two-penniless-princesses.jpg", "credito": {"es": "George Washington Wilson, castillo de Edimburgo desde Grassmarket, ca. 1865–1885", "en": "George Washington Wilson, Edinburgh Castle from the Grassmarket, c. 1865–1885"}, "url": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_Grass_Market_-_Original.jpg"},
       citas: [
         "The battlements of a castle were, in disturbed times",
-        "the forgiveness was for him who had caused the waste and blight of a life",
+        "If no one else understood, Lady Drummond did, that the forgiveness was for him who had caused the waste and blight of a life that might have been so noble and so sweet, and who had treacherously prepared a terrible fate for her young innocent sisters.",
         "George Douglas spurred forward to meet them"
       ],
       archivos: {"epub": "libros/yonge-two-penniless-princesses.epub", "pdf": "libros/yonge-two-penniless-princesses.pdf"},
@@ -12270,7 +12270,7 @@ window.FENIX = {
       porque: {"es": "Las discusiones de café se leen con otra gravedad al llegar al juicio de Natalia: los personajes descubren cuánto menos saben de los demás de lo que creían. Es una novela distinta de los Papeles del doctor Angélico.", "en": "The café debates take on a different weight at Natalia’s trial: the characters discover how much less they know about one another than they thought. This is a separate novel from Papeles del doctor Angélico."},
       imagen: {"src": "img/portadas/palacio-valdes-anos-de-juventud-del-doctor-angelico.jpg", "credito": {"es": "Darío de Regoyos, «Hórreo (Asturias)», 1891.", "en": "Darío de Regoyos, “Raised Granary (Asturias),” 1891."}, "url": "https://commons.wikimedia.org/wiki/File:Dar%C3%ADo_de_Regoyos_-_Raised_granary_(Asturias).jpg"},
       citas: [
-        "Todo el mundo era rebelde en el",
+        "Todo el mundo era rebelde en el Café de Madrid: el dueño, los mozos, la clientela.",
         "Yo hubiera preferido conocer en su intimidad",
         "El público no perderá nada con esta sustitución"
       ],
@@ -12334,7 +12334,7 @@ window.FENIX = {
       porque: {"es": "El misterio de la tumba sirve para ver cómo circula una acusación cuando todos se conocen. La novela se toma tanto tiempo con los vecinos como con las pistas.", "en": "The mystery of the grave reveals how an accusation spreads when everyone knows everyone else. The novel gives as much time to the neighbors as to the clues."},
       imagen: {"src": "img/portadas/blackmore-perlycross.jpg", "credito": {"es": "James Leakey, «Paisaje de Devonshire», ca. 1840", "en": "James Leakey, “Devonshire Landscape,” c. 1840"}, "url": "https://commons.wikimedia.org/wiki/File:Devonshire_Landscape_-_James_Leakey_-_25-1999-3.jpg"},
       citas: [
-        "the Rev. Philip Penniloe was Curate-in-charge of Perlycross",
+        "In the year 1835, the Rev. Philip Penniloe was Curate-in-charge of Perlycross, a village in a valley of the Blackdown Range.",
         "The poor Squire’s grave hath been robbed by somebody",
         "Perhaps that disability will be no loss"
       ],
@@ -12421,8 +12421,8 @@ window.FENIX = {
       imagen: {"src": "img/portadas/yonge-the-carbonels.jpg", "credito": {"es": "John Constable, «Iglesia de East Bergholt», 1809", "en": "John Constable, “East Bergholt Church,” 1809"}, "url": "https://commons.wikimedia.org/wiki/File:John_Constable_-_East_Bergholt_Church_-_Google_Art_Project.jpg"},
       citas: [
         "The time was the summer of 1822.",
-        "the people of Uphill were so utterly unused to kindness",
-        "the work they did—by justice, by kindness, by teaching"
+        "These first beginnings were really hard work, and there was a great amount of unpopularity to be encountered, for the people of Uphill were so utterly unused to kindness that they could not believe that anything was done for them from disinterested motives.",
+        "Captain Edmund, and Mary his wife, lie in their quiet graves, but the work they did—by justice, by kindness, by teaching, by example—has gone on growing, and Miss Sophia looks at it, and is thankful, as she still gives her best in love and experience to the young generation who are with her and look up to her for help and counsel."
       ],
       archivos: {"epub": "libros/yonge-the-carbonels.epub", "pdf": "libros/yonge-the-carbonels.pdf"},
       fuente: {"texto": "Project Gutenberg, n.º 21223; texto inglés (dominio público).", "url": "https://www.gutenberg.org/ebooks/21223"},
@@ -12462,7 +12462,7 @@ window.FENIX = {
       porque: {"es": "Para quien disfruta de una historia de viaje en la que las molestias pequeñas terminan siendo lo más memorable. El Támesis sostiene las digresiones sin obligar al narrador a ir siempre derecho.", "en": "For readers who enjoy a travel story in which the small annoyances become the most memorable part. The Thames gives the digressions somewhere to go without making the narrator follow a straight line."},
       imagen: {"src": "img/portadas/jerome-three-men-in-a-boat.jpg", "credito": {"es": "Alfred Sisley, «El Támesis en Hampton Court, principios de octubre», 1874", "en": "Alfred Sisley, “The Thames at Hampton Court, Early October,” 1874"}, "url": "https://commons.wikimedia.org/wiki/File:Alfred_Sisley_The_Thames_at_Hampton_Court,_Early_October_1874.jpg"},
       citas: [
-        "the odour of Burgundy",
+        "It had been a simple, a nutritious diet; but there had been nothing exciting about it, and the odour of Burgundy, and the smell of French sauces, and the sight of clean napkins and long loaves, knocked as a very welcome visitor at the door of our inner man.",
         "we have had a pleasant trip, and my hearty thanks for it to old Father Thames",
         "Out you get!"
       ],
@@ -12960,7 +12960,7 @@ window.FENIX = {
       imagen: {"src": "img/portadas/yonge-the-clever-woman-of-the-family.jpg", "credito": {"es": "Rebecca Solomon, «La joven maestra», 1861", "en": "Rebecca Solomon, “The Young Teacher,” 1861"}, "url": "https://commons.wikimedia.org/wiki/File:The_Young_Teacher_by_Rebecca_Solomon_(1861).jpg"},
       citas: [
         "It is very kind in the dear mother.",
-        "Please, dear, let it stay till the mother has been in",
+        "Please, dear, let it stay till the mother has been in, and pray don’t talk before her of being so very old.",
         "brilliant power can be no snares, but only blessings"
       ],
       archivos: {"epub": "libros/yonge-the-clever-woman-of-the-family.epub", "pdf": "libros/yonge-the-clever-woman-of-the-family.pdf"},
@@ -13024,8 +13024,8 @@ window.FENIX = {
       imagen: {"src": "img/portadas/oliphant-the-doctors-family.jpg", "credito": {"es": "Luke Fildes, «El médico», 1891", "en": "Luke Fildes, “The Doctor,” 1891"}, "url": "https://commons.wikimedia.org/wiki/File:The_Doctor_Luke_Fildes_crop.jpg"},
       citas: [
         "Young Dr Rider lived in the new quarter of Carlingford",
-        "the skeleton in Edward Rider’s cupboard",
-        "when the doctor brought Nettie home"
+        "Perhaps you would prefer to go up-stairs and see for yourself what was the skeleton in Edward Rider's cupboard, rather than have it described to you.",
+        "But when the doctor brought Nettie home, and set her in that easy-chair which her image had possessed so long, he saw few drawbacks at that moment to the felicity of his lot."
       ],
       archivos: {"epub": "libros/oliphant-the-doctors-family.epub", "pdf": "libros/oliphant-the-doctors-family.pdf"},
       fuente: {"texto": "Project Gutenberg, n.º 29890; texto inglés (dominio público).", "url": "https://www.gutenberg.org/ebooks/29890"},
@@ -14097,7 +14097,7 @@ window.FENIX = {
       imagen: {"src": "img/portadas/hardy-under-the-greenwood-tree.jpg", "credito": {"es": "George Heming Mason, «La luna de la cosecha», 1872", "en": "George Heming Mason, “The Harvest Moon,” 1872"}, "url": "https://commons.wikimedia.org/wiki/File:George_Mason_-_The_Harvest_Moon_-_Google_Art_Project.jpg"},
       citas: [
         "To dwellers in a wood almost every species of tree has its voice as well as its feature.",
-        "the whole body of men in the choir emerged from the tranter’s door",
+        "At six o’clock the next day, the whole body of men in the choir emerged from the tranter’s door, and advanced with a firm step down the lane.",
         "and thought of a secret she would never tell."
       ],
       archivos: {"epub": "libros/hardy-under-the-greenwood-tree.epub", "pdf": "libros/hardy-under-the-greenwood-tree.pdf"},
@@ -15439,7 +15439,7 @@ window.FENIX = {
       citas: [
         "The circumstances which I am about to relate to my juvenile readers took place in the year 1647.",
         "But we must now leave the king and retrace history",
-        "for his own amusement"
+        "Since that time to the present day it has continued a royal domain."
       ],
       archivos: {"epub": "libros/marryat-the-children-of-the-new-forest.epub", "pdf": "libros/marryat-the-children-of-the-new-forest.pdf"},
       fuente: {"texto": "Project Gutenberg, n.º 6471; texto original inglés", "url": "https://www.gutenberg.org/ebooks/6471"},
@@ -15458,9 +15458,9 @@ window.FENIX = {
       porque: {"es": "Otomí toma decisiones que Thomas no controla. Ese contrapunto hace interesante el libro, sin que su narrador europeo ni la mezcla de ficción con historia puedan tomarse por una voz indígena o un relato documental. Ten en cuenta que hay una escena en que el Santo Oficio condena a una monja a ser emparedada viva con su hijo, un tópico anticatólico sin base histórica.", "en": "Otomí makes decisions Thomas cannot control. That counterpoint gives the book interest, without making its European narrator or its mixture of fiction and history an Indigenous voice or a documentary account. Bear in mind that the Holy Office condemns a nun to be walled up alive with her child, an anti-Catholic trope with no historical basis."},
       imagen: {"src": "img/portadas/haggard-montezumas-daughter.jpg", "credito": {"es": "Autor desconocido, «La Noche Triste» (biombo de la Conquista de México), segunda mitad del siglo XVII", "en": "Unknown artist, «The Sad Night (Noche Triste)» (Conquest of Mexico screen), second half of the 17th century"}, "url": "https://commons.wikimedia.org/wiki/File:The_Sad_Night_(Noche_Triste)_(Conquest_of_Mexico)_Painting.jpg"},
       citas: [
-        "What cannot be lost, what to me seem of more worth",
-        "the memories of true friendship shown to us far away",
-        "Now the Queen’s wish that I should set down the story of my life"
+        "In truth, what man can look back across a long life and say that there is no God, when he can see the shadow of His hand lying deep upon his tale of years?",
+        "I have seen things that no other Englishman has seen, which are worthy to be recorded; my life has been most strange, many a time it has pleased God to preserve it when all seemed lost, and this perchance He has done that the lesson of it might become known to others.",
+        "The labour, indeed, is great to one unused to such tasks; but why should I fear labour who am so near to the holiday of death?"
       ],
       archivos: {"epub": "libros/haggard-montezumas-daughter.epub", "pdf": "libros/haggard-montezumas-daughter.pdf"},
       fuente: {"texto": "Project Gutenberg, n.º 1848; texto original inglés", "url": "https://www.gutenberg.org/ebooks/1848"},
@@ -15650,7 +15650,7 @@ window.FENIX = {
       porque: {"es": "La lengua arcaizante pide un poco de paciencia y la devuelve en forma de canciones, hospitalidad y conversaciones extrañas. La fantasía plantea una disyuntiva clara: qué cosas vale la pena perder para volver a lo propio.", "en": "The archaizing language asks for some patience and repays it with songs, hospitality and strange encounters. The fantasy asks a clear question: what is worth giving up in order to come home?"},
       imagen: {"src": "img/portadas/morris-the-story-of-the-glittering-plain.jpg", "credito": {"es": "Edward Burne-Jones, «La escalera de oro», 1880", "en": "Edward Burne-Jones, «The Golden Stairs», 1880"}, "url": "https://commons.wikimedia.org/wiki/File:Sir_Edward_Burne-Jones_-_The_golden_stairs_-_1880.jpeg"},
       citas: [
-        "whose name was Hallblithe",
+        "It has been told that there was once a young man of free kindred and whose name was Hallblithe: he was fair, strong, and not untried in battle; he was of the House of the Raven of old time.",
         "She loved him no less",
         "The land lies black"
       ],
@@ -15694,7 +15694,7 @@ window.FENIX = {
       imagen: {"src": "img/portadas/thackeray-the-rose-and-the-ring.jpg", "credito": {"es": "Edward Burne-Jones, «El rey Cophetua y la mendiga», 1884", "en": "Edward Burne-Jones, «King Cophetua and the Beggar Maid», 1884"}, "url": "https://commons.wikimedia.org/wiki/File:Edward_Burne-Jones_-_King_Cophetua_and_the_Beggar_Maid_-_Google_Art_Project.jpg"},
       citas: [
         "It happened that the undersigned spent the last Christmas season",
-        "where he slew ten thousand giants",
+        "‘What! that wicked, brave, delightful Prince Bulbo!’ cries Princess Angelica; ‘so handsome, so accomplished, so witty—the conqueror of Rimbombamento, where he slew ten thousand giants!’",
         "and here ends the Fireside Pantomime."
       ],
       archivos: {"epub": "libros/thackeray-the-rose-and-the-ring.epub", "pdf": "libros/thackeray-the-rose-and-the-ring.pdf"},
@@ -16696,7 +16696,7 @@ window.FENIX = {
       imagen: {"src": "img/portadas/lastarria-discurso-academia-bellas-letras.jpg", "credito": {"es": "Recorte del encabezado original, Revista de Santiago, tomo II, p. 637, 1873. Biblioteca Nacional de Chile, MC0076179, imagen 3.", "en": "Cropped original heading, Revista de Santiago, vol. II, p. 637, 1873. National Library of Chile, MC0076179, image 3."}, "url": "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0076179.pdf"},
       citas: [
         "AFIRMAR LA VERDAD ES QUERER LA JUSTICIA",
-        "cuando no va paralelo el desarrollo material con el intelectual, el progreso claudica",
+        "Estos medios de difundir la verdad necesitan de algo que los hombres de letras jeneralmente no poseen, i que los príncipes de la fortuna solo podrian proporcionar, si comprendieran que cuando no va paralelo el desarrollo material con el intelectual, el progreso claudica, i la sociedad pierde en su marcha el equilibrio que asegura su porvenir.",
         "Mas, nuestra labor no debe limitarse al estrecho horizonte que nos forman los empinados Andes."
       ],
       archivos: {"epub": "libros/lastarria-discurso-academia-bellas-letras.epub", "pdf": "libros/lastarria-discurso-academia-bellas-letras.pdf"},

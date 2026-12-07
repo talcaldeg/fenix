@@ -225,6 +225,12 @@ def revisar(carpeta: Path):
     citas = f.get("citas") or []
     if not 3 <= len(citas) <= 5:
         E.append(f"ficha: trae {len(citas)} citas; van de 3 a 5")
+    # Cada cita se lee sola: frase completa, nunca cortada a un largo fijo (él, 7-dic-2026).
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from citas import cita_cortada
+    for c in citas:
+        if cita_cortada(c):
+            E.append(f"cita cortada ({cita_cortada(c)}): «{c[:70]}»; va la frase entera")
 
     informe = carpeta / "INFORME.md"
     if not informe.exists():
