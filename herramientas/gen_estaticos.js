@@ -551,7 +551,6 @@ function paginaLibro(l){
   const adicional = edicionAdicional(l, lang);
   const botones = [
     ...Object.entries(l.idioma === lang ? (l.archivos || {}) : {}).map(([f, u]) => `<a class="btn prim" href="${esc(urlArchivo(u, B))}" data-archivo ${attrArchivo(f, u)}>${esc(x.descargar)} ${f.toUpperCase()}</a>`),
-    ...(adicional ? [`<a class="btn" href="#traduccion-fenix">${esc(adicional.titulo)} · ${esc(adicional.traductor)}</a>`] : []),
     // Leer en el lector del sitio (lector/): guarda el libro en el teléfono y se lee sin conexión.
     ...(l.idioma === lang && (l.archivos || {}).epub ? [`<a class="btn" href="${B}lector/#fenix=${encodeURIComponent(l.id)}&amp;l=${l.idioma}">${lang === "en" ? "Read here" : "Leer aquí"}</a>`] : []),
     ...(lectura ? [`<a class="btn" href="#texto-completo">${lang === "en" ? "Read full text" : "Leer el texto completo"}</a>`] : []),
@@ -582,10 +581,10 @@ function paginaLibro(l){
         url: urlLibro(l),
         isAccessibleForFree: of.tipo !== "comprar",
         ...(of.tipo === "prop" || of.tipo === "ext" ? { bookFormat: "https://schema.org/EBook", workExample: [
-          ...(adicional ? [{ "@type": "Book", name: l.titulo, bookEdition: adicional.titulo,
+          ...(adicional ? [{ "@type": "Book", name: adicional.titulo,
             author: { "@type": "Person", name: adicional.autor },
-            translator: { "@type": "Organization", name: adicional.traductor }, inLanguage: lang,
-            url: urlLibro(l) + "#traduccion-fenix", bookFormat: "https://schema.org/EBook",
+            translator: { "@type": adicional.traductor === "Proyecto Fénix" ? "Organization" : "Person", name: adicional.traductor }, inLanguage: lang,
+            url: urlLibro(l) + "#otra-edicion", bookFormat: "https://schema.org/EBook",
             isAccessibleForFree: true,
             encoding: Object.entries(adicional.archivos).map(([f,u]) => ({ "@type": "MediaObject", encodingFormat: TIPO_MIME[f], contentUrl: urlArchivo(u, SITIO) }))
           }] : []),
@@ -652,15 +651,7 @@ ${cabecera(lang, B, otraUrl)}
       <p class="meta">${esc(l.autor)} · ${esc(l.anio).replace(/ /g, "\u00a0")} · ${urlCat ? `<a href="${urlCat}">${esc(x.cat[l.categoria])}</a>` : esc(x.cat[l.categoria])}</p>${otra ? `
       <p class="meta">${esc(x.tambien)}: <a href="${otraUrl}" hreflang="${otra.idioma}" lang="${otra.idioma}">${esc(otra.titulo)}</a></p>` : ""}${avisoPreventa(l, lang)}
     </div>
-    <div class="cuerpo">${adicional ? `
-      <section id="traduccion-fenix" aria-labelledby="titulo-traduccion-fenix">
-        <h2 id="titulo-traduccion-fenix">${esc(adicional.titulo)} · ${esc(adicional.traductor)}</h2>
-        <p>${esc(adicional.descripcion)}</p>
-        <div class="botones">${Object.entries(adicional.archivos).map(([f, u]) => `<a class="btn prim" href="${esc(urlArchivo(u, B))}" data-archivo ${attrArchivo(f,u)}>${esc(x.descargar)} ${f.toUpperCase()} · ${esc(adicional.titulo.toLowerCase())}</a>`).join("")}</div>
-        <p class="ayuda">Para leer esta traducción en Lector Fénix, descarga el EPUB e impórtalo como archivo.</p>
-        <blockquote>${esc(adicional.cita)}</blockquote>
-        <p class="meta">${esc(adicional.locus)} · ${esc(adicional.traductor)}</p>
-      </section>` : ""}
+    <div class="cuerpo">
       ${l.porque ? `<h2>${esc(x.porque)}</h2>
       <p>${esc(l.porque[lang] || l.porque.es)}</p>` : ""}
       <h2>${esc(x.resumen)}</h2>
@@ -669,8 +660,13 @@ ${cabecera(lang, B, otraUrl)}
       <ul class="parecidos">${lecturaDe(l).map(c => `<li><a href="leer/${c.slug}/">${esc(c.titulo)}</a></li>`).join("")}</ul>` : ""}${(l.audios || []).length && l.idioma === lang ? `
       <h2>${esc(x.audios)}</h2>
       <ol class="audios">${l.audios.map(a => `<li><a href="${esc(a.url)}" rel="noopener">${esc(a.titulo)}</a></li>`).join("")}</ol>` : ""}
-      ${l.editorial ? `<h2>${esc(x.edFenix)}</h2>\n      <p>${esc(l.editorial[lang] || l.editorial.es)}</p>` : ""}${l.encuadernador && !l.editorial ? `\n      <h2>${esc(x.preparado)}</h2>\n      <p>${esc(l.encuadernador)}</p>` : ""}
-      ${(l.citas || []).length ? `<h2>${esc(x.citas)}${adicional ? " · traducción de fray Luis de Granada" : ""}</h2>\n      ${l.citas.slice(0, 2).map(c => `<blockquote>${esc(c)}</blockquote>`).join("\n      ")}${l.citas.length > 2 ? `\n      <details class="citas"><summary>${esc(x.masCitas.replace("{n}", l.citas.length - 2))}</summary>${l.citas.slice(2).map(c => `<blockquote>${esc(c)}</blockquote>`).join("")}</details>` : ""}` : ""}
+      ${l.editorial ? `<h2>${esc(x.edFenix)}</h2>\n      <p>${esc(l.editorial[lang] || l.editorial.es)}</p>` : ""}${l.encuadernador && !l.editorial ? `\n      <h2>${esc(x.preparado)}</h2>\n      <p>${esc(l.encuadernador)}</p>` : ""}${adicional ? `
+      <details class="citas otra-edicion" id="otra-edicion"><summary>${lang === "en" ? "Another edition" : "Otra edición"}: ${esc(adicional.titulo)}, ${lang === "en" ? "translated by" : "traducción de"} ${esc(adicional.traductor)}</summary>
+        <p>${esc(adicional.descripcion)}</p>
+        <div class="botones">${Object.entries(adicional.archivos).map(([f, u]) => `<a class="btn" href="${esc(urlArchivo(u, B))}" data-archivo ${attrArchivo(f,u)}>${esc(x.descargar)} ${f.toUpperCase()}</a>`).join("")}</div>${adicional.fuente ? `
+        <p class="meta">${esc(x.fuente)}: <a href="${esc(adicional.fuente.url)}" rel="noopener">${esc(adicional.fuente.texto)}</a></p>` : ""}
+      </details>` : ""}
+      ${(l.citas || []).length ? `<h2>${esc(x.citas)}</h2>\n      ${l.citas.slice(0, 2).map(c => `<blockquote>${esc(c)}</blockquote>`).join("\n      ")}${l.citas.length > 2 ? `\n      <details class="citas"><summary>${esc(x.masCitas.replace("{n}", l.citas.length - 2))}</summary>${l.citas.slice(2).map(c => `<blockquote>${esc(c)}</blockquote>`).join("")}</details>` : ""}` : ""}
       <h2>${esc(x.moral)}</h2>
       ${d ? `<p><span class="circ" aria-hidden="true">${[1, 2, 3, 4, 5, 6].map(n => `<i class="${n <= d.valor ? "on" : ""}"></i>`).join("")}</span><strong>${d.valor} ${esc(x.de)} 6</strong>: ${esc(textoDelibris(d, lang))}. <a href="${esc(d.url)}" rel="noopener">${esc(x.verEn)}</a></p>` : `<p>${esc(x.sinDelibris)}</p>`}
       <p class="meta">${esc(x.moralNota)}</p>
@@ -680,7 +676,7 @@ ${cabecera(lang, B, otraUrl)}
       <ul class="parecidos mas-cat">${mas.map(p => `<li><a href="${B}${esc(p._ruta || "libro/" + p.id + "/")}">${esc(p.titulo)}</a> · ${esc(p.autor)}</li>`).join("")}</ul>
       <p class="ver-seccion"><a href="${urlCat}">${esc(x.verSeccion(enCategoria(l.categoria, lang).length))} →</a></p>` : ""}
       <div class="botones"><a class="btn" href="${B}?${lang === "en" ? "l=en&amp;" : ""}abrir=${encodeURIComponent(l.id)}">${esc(x.abrir)}</a><a class="btn" href="${inicio}#biblioteca">${esc(x.verTodo)}</a></div>
-      ${l.fuente || l.imagen ? `<div class="creditos">` : ""}${l.fuente ? `<p class="meta">${esc(x.fuente)}: <a href="${esc(l.fuente.url)}" rel="noopener">${esc(l.fuente.texto)}</a></p>` : ""}
+      ${l.fuente || l.imagen ? `<div class="creditos">` : ""}${l.fuente ? `<p class="meta">${esc(x.fuente)}: ${l.fuente.url ? `<a href="${esc(l.fuente.url)}" rel="noopener">${esc(l.fuente.texto)}</a>` : esc(l.fuente.texto)}</p>` : ""}
       ${l.imagen ? `<p class="meta">${esc(x.portada)}: <a href="${esc(l.imagen.url)}" rel="noopener">${esc(l.imagen.credito[lang] || l.imagen.credito.es)}</a> (${esc(l.imagen.aviso ? (l.imagen.aviso[lang] || l.imagen.aviso.es) : x.dominio)})</p>` : ""}${l.fuente || l.imagen ? `</div>` : ""}${lectura ? "\n      " + bloqueLectura(lectura, lang) : ""}
     </div>
   </div>

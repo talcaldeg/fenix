@@ -518,6 +518,27 @@ def revisar(raiz, capturas=None):
             elif abs(pg.evaluate("document.querySelector('#dlgLibro').scrollTop") - y_a) > 5:
                 fallas.append("parecidos: ← vuelve al libro anterior pero no a donde se dejó")
         pg.close()
+        # Ficha lo más simple (él, Kempis, 7-dic-2026): una obra con dos ediciones en el mismo idioma muestra
+        # arriba un solo juego de descargas (la de Fénix); la otra edición va plegada en «Otra edición».
+        otra_sel = """() => { const r = document.querySelector('#dlgLibro') ? '#dlgLibro ' : '';
+            const fuera = [...document.querySelectorAll(r + 'a[data-archivo]')].filter(a => !a.closest('details.otra-edicion'));
+            const d = document.querySelector(r + 'details.otra-edicion');
+            return [fuera.length, fuera.some(a => /granada/.test(a.href)), !!d, d ? d.open : false]; }"""
+        pg = nav.new_page(viewport={"width": 390, "height": 844})
+        pg.goto(f"{base}#biblioteca")
+        esperar_red(pg)
+        pg.evaluate("""() => { const a = document.createElement('a'); a.className = 'fila'; a.dataset.id = 'imitacion-de-cristo';
+            document.body.append(a); a.click(); }""")
+        pg.wait_for_timeout(500)
+        for donde, (n, granada, hay, abierta) in (("ficha", pg.evaluate(otra_sel)),):
+            if n != 2 or granada or not hay or abierta:
+                fallas.append(f"otra edición ({donde}): Imitación de Cristo debe mostrar solo EPUB y PDF de Fénix arriba y la otra edición plegada (descargas fuera: {n}, Granada fuera: {granada}, plegada: {hay and not abierta})")
+        pg.goto(f"{base}libro/imitacion-de-cristo/")
+        esperar_red(pg)
+        n, granada, hay, abierta = pg.evaluate(otra_sel)
+        if n != 2 or granada or not hay or abierta:
+            fallas.append(f"otra edición (página del libro): solo EPUB y PDF de Fénix arriba y la otra edición plegada (descargas fuera: {n}, Granada fuera: {granada}, plegada: {hay and not abierta})")
+        pg.close()
         # La página estática del libro (la que se abre desde WhatsApp) también lleva Compartir.
         pg = nav.new_page(viewport={"width": 390, "height": 844})
         pg.add_init_script("navigator.share = async d => { window.__compartido = d.url; };")

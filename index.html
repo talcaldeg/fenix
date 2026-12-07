@@ -143,7 +143,7 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
             "@type": "ListItem",
             "position": 11,
             "url": "https://talcaldeg.github.io/fenix/libro/imitacion-de-cristo/",
-            "name": "Imitación de Cristo o menosprecio del mundo"
+            "name": "La imitación de Cristo"
           },
           {
             "@type": "ListItem",
@@ -5101,6 +5101,8 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
   .ficha .sello{display:inline-block; margin:0 0 8px}
   /* Citas: más aire entre una y otra, y solo dos a la vista; el resto tras «Ver más citas». */
   .citas-ficha{margin-top:8px} .citas-ficha blockquote{margin-bottom:18px; line-height:1.55}
+  .otra-edicion summary{cursor:pointer; font:600 14px/1.33 var(--letra); font-size-adjust:.46; color:var(--acento)}
+  .otra-edicion[open] summary{margin-bottom:6px}
   .citas-ficha summary{cursor:pointer; font:600 14px/1.33 var(--letra); font-size-adjust:.46; color:var(--acento); margin-bottom:12px}
   .ayuda{font:14px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted); background:var(--chip); border-radius:10px; padding:10px 12px; margin:0 0 12px}
 
@@ -5348,7 +5350,7 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
     <li><a href="libro/one-with-jesus/en/">One with Jesus: The Life of Identification with Christ</a> - Paul de Jaegher, S.J.</li>
     <li><a href="libro/otro-cristo/">Otro Cristo</a> - Proyecto Fénix</li>
     <li><a href="libro/tardif-jesus-esta-vivo/">Jesús está vivo</a> - P. Emiliano Tardif, M.S.C., y José H. Prado Flores</li>
-    <li><a href="libro/imitacion-de-cristo/">Imitación de Cristo o menosprecio del mundo</a> - Tomás de Kempis (trad. fray Luis de Granada)</li>
+    <li><a href="libro/imitacion-de-cristo/">La imitación de Cristo</a> - Tomás de Kempis</li>
     <li><a href="libro/imitacion-de-cristo/en/">The Imitation of Christ</a> - Thomas à Kempis</li>
     <li><a href="libro/preparacion-para-la-muerte/">Preparación para la muerte</a> - San Alfonso María de Ligorio (trad. Joaquín Roca y Cornet)</li>
     <li><a href="libro/introduccion-a-la-vida-devota/">Introducción a la vida devota</a> - San Francisco de Sales (trad. Francisco de Quevedo)</li>
@@ -7091,6 +7093,16 @@ function iniciar(){
     const dia = new Date(c.dataset.hasta).toLocaleDateString(lang === "en" ? "en-GB" : "es-CL", { day: "numeric", month: "long", timeZone: "America/Santiago" });
     return `<div class="preventa"><strong>${esc(t("x.preventa"))}</strong><p>${esc(t("x.preventaTexto").replace("{d}", dia))}</p><a class="btn prim" href="${esc(a.href)}" target="_blank" rel="noopener">${esc(t("x.preventaBoton"))}</a></div>`;
   }
+  // Una obra con dos ediciones en el mismo idioma: arriba solo la de Fénix (archivos); la otra va
+  // plegada más abajo, para que la ficha tenga un solo juego de botones (él, Kempis, 7-dic-2026).
+  function otraEdicion(l){
+    const e = l.edicionAdicional;
+    if (!e || e.idioma !== lang) return "";
+    const botones = Object.entries(e.archivos || {}).map(([f, url]) => botonArchivo(f, url).replace('class="btn prim"', 'class="btn"')).join("");
+    return `<details class="seccion-ficha otra-edicion"><summary>${esc(lang === "en" ? "Another edition" : "Otra edición")}: ${esc(e.titulo)}, ${esc(lang === "en" ? "translated by" : "traducción de")} ${esc(e.traductor)}</summary>
+      <p style="margin:6px 0 0">${esc(e.descripcion)}</p><div class="descargas">${botones}</div>
+      ${e.fuente ? `<p class="meta" style="margin-top:6px">${esc(t("x.fuente"))}: <a href="${esc(e.fuente.url)}" target="_blank" rel="noopener">${esc(e.fuente.texto)}</a></p>` : ""}</details>`;
+  }
   function abrirFicha(id){
     const l = porId(id); if (!l) return;
     id = l.id; // un id viejo (alias) abre la ficha nueva
@@ -7110,7 +7122,6 @@ function iniciar(){
       <p class="meta">${esc(l.autor)} · ${anioJunto(l.anio)} · ${esc(categoria(l.categoria))}</p>
       ${preventa(l)}
       <div class="descargas">${desc}</div>
-      ${l.edicionAdicional?.idioma === lang ? `<p class="meta"><a class="btn" data-pagina href="${esc(rutaLibro(l))}?edicion=traduccion-fenix#traduccion-fenix">${esc(l.edicionAdicional.titulo)} · ${esc(l.edicionAdicional.traductor)}</a></p>` : ""}
       ${Object.keys(archivosEn(l)).length ? `<p class="ayuda">${esc(t("x.ayuda"))}</p>` : ""}
       <div class="marcas">
         <button class="btn" id="btnLeido">${leidos[id] ? "✓ " + esc(t("x.quitarLeido")) : esc(t("x.marcarLeido"))}</button>
@@ -7123,6 +7134,7 @@ function iniciar(){
       <div class="seccion-ficha"><strong>${esc(t("x.resumen"))}</strong><p style="margin:6px 0 0">${esc(l.resumen[lang] || l.resumen.es)}</p></div>
       ${(l.audios||[]).length && l.idioma === lang ? `<div class="seccion-ficha"><strong>${esc(t("x.audios"))}</strong><ol class="audios">${l.audios.map(a => `<li><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.titulo)}</a></li>`).join("")}</ol></div>` : ""}
       ${l.editorial ? `<div class="seccion-ficha"><strong>${esc(t("x.edFenix"))}</strong><p style="margin:6px 0 0">${esc(l.editorial[lang] || l.editorial.es)}</p></div>` : ""}
+      ${otraEdicion(l)}
       ${l.encuadernador && !l.editorial ? `<div class="seccion-ficha"><strong>${esc(t("x.preparado"))}</strong><p style="margin:6px 0 0">${esc(l.encuadernador)}</p></div>` : ""}
       ${(l.citas||[]).length ? `<div class="seccion-ficha"><strong>${esc(t("x.citas"))}</strong><div class="citas-ficha">${l.citas.slice(0, 2).map(c => `<blockquote>${esc(c)}</blockquote>`).join("")}${l.citas.length > 2 ? `<details><summary>${esc(t("x.masCitas").replace("{n}", l.citas.length - 2))}</summary>${l.citas.slice(2).map(c => `<blockquote>${esc(c)}</blockquote>`).join("")}</details>` : ""}</div></div>` : ""}
       <div class="seccion-ficha"><strong>${esc(t("l.moral"))}</strong><div style="margin-top:8px">${moral(l)}${l.delibris ? `<a class="meta" style="margin:4px 0 0; display:inline-block" href="${esc(l.delibris.url)}" target="_blank" rel="noopener">${esc(t("x.verIn"))} delibris.org</a>` : ""}</div></div>
@@ -7139,7 +7151,7 @@ function iniciar(){
         </form></div>
       <div class="seccion-ficha"><strong>${esc(t("x.parecidos"))}</strong><div class="parecidos">${editorialPrimero((l.parecidos||[]).map(porId).filter(p => p)).filter(p => p && visible(p) && !(history.state && history.state.ficha === id && history.state.de === p.id)).map(parecido).join("")}</div></div>
       <p class="meta" style="margin-top:14px"><a href="${esc(rutaLibro(l))}" data-pagina>${esc(t("x.paginaLibro"))}</a></p>
-      ${l.fuente ? `<p class="meta" style="margin-top:6px">${esc(t("x.fuente"))}: <a href="${esc(l.fuente.url)}" target="_blank" rel="noopener">${esc(l.fuente.texto)}</a></p>` : ""}
+      ${l.fuente ? `<p class="meta" style="margin-top:6px">${esc(t("x.fuente"))}: ${l.fuente.url ? `<a href="${esc(l.fuente.url)}" target="_blank" rel="noopener">${esc(l.fuente.texto)}</a>` : esc(l.fuente.texto)}</p>` : ""}
       ${l.imagen ? `<p class="meta" style="margin-top:6px">${esc(t("x.portada"))}: <a href="${esc(l.imagen.url)}" target="_blank" rel="noopener">${esc(l.imagen.credito[lang] || l.imagen.credito.es)}</a> (${esc(l.imagen.aviso ? (l.imagen.aviso[lang] || l.imagen.aviso.es) : t("x.dominioPublico"))})</p>` : ""}
     </div></div>`;
     $("#btnLeido").onclick = () => { leidos[id] ? delete leidos[id] : leidos[id] = true; almacen.guardar("leidos", leidos); abrirFicha(id); pintarTodo(); };

@@ -467,29 +467,29 @@ window.FENIX = {
     },
     {
       id: "imitacion-de-cristo",
-      titulo: "Imitación de Cristo o menosprecio del mundo",
-      autor: "Tomás de Kempis (trad. fray Luis de Granada)",
+      titulo: "La imitación de Cristo",
+      autor: "Tomás de Kempis",
       anio: "c. 1418",
       idioma: "es",
       categoria: "lectura",
       recomendado: true,
       resumen: {
-        es: "El clásico de la devoción moderna, en cuatro libros: consejos para la vida espiritual, la vida interior, el consuelo interior en diálogo con Cristo y el Santísimo Sacramento. Frases cortas, directas, para leer de a poco y volver a ellas toda la vida. Esta es la traducción de fray Luis de Granada, con su prólogo, transcrita en 2009 de una edición de 1817 con la ortografía modernizada; donde a esa edición le faltaban páginas, se usó la traducción del P. Juan Eusebio Nieremberg, como explica la nota inicial de esta edición.",
-        en: "The classic of the devotio moderna, in four books: counsels for the spiritual life, the interior life, inward consolation in dialogue with Christ, and the Blessed Sacrament. Short, direct sentences, to be read slowly and returned to for a lifetime. This is the Spanish translation by Fray Luis de Granada, with his prologue, transcribed in 2009 from an 1817 edition with modernized spelling; where that edition had missing pages, the translation of Fr. Juan Eusebio Nieremberg is used, as the opening note of this edition explains."
+        es: "El clásico de la devoción moderna, en cuatro libros: consejos para la vida espiritual, la vida interior, el consuelo interior en diálogo con Cristo y el Santísimo Sacramento. Frases cortas, directas, para leer de a poco y volver a ellas toda la vida. Esta es una traducción nueva y completa, directa del latín, con los 114 capítulos.",
+        en: "The classic of the devotio moderna, in four books: counsels for the spiritual life, the interior life, inward consolation in dialogue with Christ, and the Blessed Sacrament. Short, direct sentences, to be read slowly and returned to for a lifetime. This is a new, complete Spanish translation made directly from the Latin, with all 114 chapters."
       },
       porque: {"es":"Para quien busca un libro de cabecera que no se agote: sus frases cortas caben en cinco minutos y dan para pensar todo el día. Sirve en épocas de cansancio o de dispersión, porque devuelve la atención a lo esencial sin discursos largos. Se abre en cualquier página y siempre dice algo.","en":"For anyone looking for a bedside book that never runs dry: its short sentences fit into five minutes and give enough to think about all day. It helps in seasons of tiredness or distraction, because it brings attention back to the essential without long speeches. It can be opened at any page and always has something to say."},
       imagen: { src: "img/portadas/imitacion-de-cristo.jpg", credito: { es: "El Greco, «Cristo con la cruz», c. 1590", en: "El Greco, «Christ Carrying the Cross», c. 1590" }, url: "https://commons.wikimedia.org/wiki/File:El_Greco_-_Christ_Carrying_the_Cross_-_Google_Art_Project.jpg" },
       citas: [
-        "Vanidad de vanidades y todo vanidad, sino amar y servir a sólo Dios.",
-        "Ciertamente el día del juicio no nos preguntarán qué leímos, mas qué hicimos; ni cuan bien hablamos, mas cuán honestamente vivimos.",
-        "Porque el hombre propone, mas Dios dispone; y no es en mano del hombre su camino.",
-        "Estar sin Jesús es grave infierno. Estar con Jesús es dulce paraíso.",
-        "Ponte primero a ti en paz, y después podrás apaciguar a los otros."
+        "Cuando llegue el día del juicio, sin duda no se nos preguntará qué leímos, sino qué hicimos; ni qué bien hablamos, sino con cuánta piedad vivimos.",
+        "Porque el hombre propone y Dios dispone, y el camino del hombre no está en sus manos.",
+        "Estar sin Jesús es un duro infierno y estar con Jesús es un dulce paraíso.",
+        "Mantente primero en paz y entonces podrás poner paz entre otros.",
+        "Dios puede obrar más de lo que el hombre puede entender."
       ],
-      archivos: { epub: "libros/kempis-imitacion-de-cristo-granada.epub", pdf: "libros/kempis-imitacion-de-cristo-granada.pdf" },
-      edicionAdicional: {"idioma": "es", "autor": "Tomás de Kempis", "titulo": "Traducción directa del latín", "traductor": "Proyecto Fénix", "descripcion": "Traducción íntegra de los 114 capítulos, preparada a partir de la edición latina de Michael Joseph Pohl (1904). Se ofrece por separado de la versión de fray Luis de Granada.", "archivos": {"epub": "libros/kempis-imitacion-de-cristo-fenix.epub", "pdf": "libros/kempis-imitacion-de-cristo-fenix.pdf"}, "cita": "Dios puede obrar más de lo que el hombre puede entender.", "locus": "Libro IV, capítulo 18"},
-      fuente: { texto: "Transcripción de 2009 de la edición de 1817, en Internet Archive (dominio público); sin las notas al pie del transcriptor, con nota y portada de Proyecto Fénix", url: "https://archive.org/details/imitacion-de-cristo-de-fray-luis-de-granada" },
-      editorial: { es: "Edición digital de Proyecto Fénix sobre la impresión de 1817, a partir de una transcripción de 2009: sin las notas al pie del transcriptor, con una nota de la edición y portada nueva.", en: "Proyecto Fénix digital edition of the 1817 printing, from a 2009 transcription: without the transcriber's footnotes, with an edition note and a new cover." },
+      archivos: { epub: "libros/kempis-imitacion-de-cristo-fenix.epub", pdf: "libros/kempis-imitacion-de-cristo-fenix.pdf" },
+      edicionAdicional: {"idioma": "es", "autor": "Tomás de Kempis", "titulo": "Imitación de Cristo o menosprecio del mundo", "traductor": "fray Luis de Granada", "descripcion": "La traducción clásica de fray Luis de Granada, con su prólogo, transcrita en 2009 de una edición de 1817 con la ortografía modernizada; donde a esa edición le faltaban páginas se usó la traducción del P. Juan Eusebio Nieremberg, como explica su nota inicial.", "fuente": {"texto": "Transcripción de 2009 de la edición de 1817, en Internet Archive (dominio público)", "url": "https://archive.org/details/imitacion-de-cristo-de-fray-luis-de-granada"}, "archivos": {"epub": "libros/kempis-imitacion-de-cristo-granada.epub", "pdf": "libros/kempis-imitacion-de-cristo-granada.pdf"}},
+      fuente: { texto: "Edición latina de Michael Joseph Pohl, Thomae Hemerken a Kempis Opera omnia, tomo II (Friburgo de Brisgovia, Herder, 1904), cotejada con Bibliotheca Augustana" },
+      editorial: { es: "Traducción de Proyecto Fénix, directa del latín, de los cuatro libros y sus 114 capítulos, con una nota de la edición, las referencias bíblicas entre paréntesis y portada nueva.", en: "Proyecto Fénix translation, made directly from the Latin, of the four books and their 114 chapters, with an edition note, Bible references in parentheses and a new cover." },
       delibris: { valor: 6, genero: "Pensamiento", url: "https://delibris.org/es/imitacion-de-cristo" },
       parecidos: ["marmion-vida-del-alma", "escriva-amigos-de-dios", "para-mi-vivir-es-cristo"],
       versiones: {
@@ -17606,6 +17606,7 @@ window.FENIX = {
     { ids: ["newman-the-dream-of-gerontius", "galsworthy-el-pequeno-sueno"], porque: "autores y obras distintos: el poema de Newman (1865) y la pieza breve de Galsworthy (1911)" },
     { ids: ["tyack-the-cross-in-ritual-architecture-and-art", "macdonald-stephen-archer"], porque: "autores y obras distintos: el estudio de Tyack sobre la cruz (1900) y el cuento de George MacDonald" },
     { ids: ["winter-un-hada-de-navidad-y-otros-cuentos", "freeman-el-caldero-de-oro"], porque: "dos libros de cuentos distintos: la antología de Winter, Molesworth y Crompton, y los cuentos de Mary E. Wilkins Freeman" },
+    { ids: ["imitacion-de-cristo", "moro-tratado-sobre-la-pasion"], porque: "autores distintos: Tomás de Kempis y Tomás Moro" },
     { ids: ["stevenson-isla-del-tesoro", "stevenson-island-nights-entertainments"], porque: "obras distintas: la novela de 1883 y los relatos de los Mares del Sur (1893)" },
     { ids: ["chesterton-the-innocence-of-father-brown", "chesterton-robert-browning"], porque: "obras distintas: cuentos del padre Brown y la biografía de Browning (1903)" },
     { ids: ["chesterton-the-wisdom-of-father-brown", "chesterton-robert-browning"], porque: "obras distintas: cuentos del padre Brown y la biografía de Browning (1903)" },

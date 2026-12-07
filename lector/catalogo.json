@@ -104,11 +104,11 @@
   {
    "id": "imitacion-de-cristo",
    "idioma": "es",
-   "titulo": "Imitación de Cristo o menosprecio del mundo",
-   "autor": "Tomás de Kempis (trad. fray Luis de Granada)",
-   "epub": "libros/kempis-imitacion-de-cristo-granada.epub",
-   "bytes": 583814,
-   "sha": "0b58d89b39acbcd2f3aaf66a49d69a88fb659250e6c9e97bbffeb1851ec0c449",
+   "titulo": "La imitación de Cristo",
+   "autor": "Tomás de Kempis",
+   "epub": "libros/kempis-imitacion-de-cristo-fenix.epub",
+   "bytes": 580323,
+   "sha": "1a1c85291872f5055347aa399b044a9cf3d8883f61b724a38d1a804847fb5b4b",
    "portada": "img/portadas/imitacion-de-cristo.jpg"
   },
   {
