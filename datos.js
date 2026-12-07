@@ -16037,6 +16037,15 @@ window.FENIX = {
     },
     {
       id: "winter-un-hada-de-navidad-y-otros-cuentos",
+      leerEnLinea: true,
+      lecturaIlustrada: true,
+      galeriaLectura: "ilustraciones-del-impreso",
+      licenciaLectura: {credito: "Traducción de Proyecto Fénix", nombre: "CC BY-NC-SA 4.0", url: "https://creativecommons.org/licenses/by-nc-sa/4.0/"},
+      autoresLectura: {
+        "un-hada-de-navidad": "John Strange Winter",
+        "no-era-del-todo-cierto": "Mary Louisa Molesworth",
+        "junto-a-la-chimenea": "Frances Eliza Crompton"
+      },
       titulo: "Un hada de Navidad y otros cuentos",
       autor: "John Strange Winter, Mary Louisa Molesworth y Frances Eliza Crompton",
       anio: "s. f.",
