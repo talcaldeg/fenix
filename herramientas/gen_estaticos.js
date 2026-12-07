@@ -98,7 +98,7 @@ const vista = (l, lang) => {
   const v = (l.versiones || {})[lang];
   if (!v || l.idioma === lang) return l;
   const externos = [...(v.externos || []).map(e => ({ idioma: lang, ...e })), ...(l.externos || []).map(e => ({ idioma: l.idioma, ...e }))];
-  return { ...l, archivos: {}, comprar: [], lecturaCompleta: false, leerEnLinea: false, licenciaLectura: null, ...v, idioma: lang, externos, _ruta: `libro/${l.id}/${lang}/`, _base: "../../../" };
+  return { ...l, archivos: {}, comprar: [], lecturaCompleta: false, leerEnLinea: false, lecturaIlustrada: false, galeriaLectura: null, autoresLectura: null, licenciaLectura: null, ...v, idioma: lang, externos, _ruta: `libro/${l.id}/${lang}/`, _base: "../../../" };
 };
 // Todas las páginas de libro: la de cada ficha y la de cada versión.
 const PAGINAS = D.libros.flatMap(l => [l, ...Object.keys(l.versiones || {}).map(k => vista(l, k))]);
@@ -108,7 +108,12 @@ const PAGINAS = D.libros.flatMap(l => [l, ...Object.keys(l.versiones || {}).map(
 // md_a_epub.py; el texto sale de herramientas/lectura_html.py (leer/<archivo>.json), que este script corre.
 const CON_LEER = PAGINAS.filter(l => l.leerEnLinea === true && (l.archivos || {}).epub);
 {
-  const r = require("child_process").spawnSync("python", [path.join(__dirname, "lectura_html.py"), ...CON_LEER.map(l => l.archivos.epub)], { encoding: "utf8", env: { ...process.env, PYTHONIOENCODING: "utf-8" } });
+  const ilustrados = CON_LEER.filter(l => l.lecturaIlustrada === true);
+  for (const l of ilustrados)
+    if (!l.licenciaLectura?.url || !l.licenciaLectura?.credito || !l.fuente)
+      throw new Error("Lectura ilustrada sin fuente o licencia: " + l.id);
+  const opciones = ilustrados.flatMap(l => ["--ilustrado", l.archivos.epub, l._ruta || `libro/${l.id}/`]);
+  const r = require("child_process").spawnSync("python", [path.join(__dirname, "lectura_html.py"), ...opciones, ...CON_LEER.map(l => l.archivos.epub)], { encoding: "utf8", env: { ...process.env, PYTHONIOENCODING: "utf-8" } });
   if (r.status !== 0){ console.error("herramientas/lectura_html.py falló:\n" + (r.stderr || r.stdout || r.error)); process.exit(1); }
   if (r.stdout.trim()) process.stdout.write(r.stdout);
 }
@@ -774,8 +779,8 @@ ${MEDICION}
 `;
 }
 
-// Leer en línea: un capítulo por página, con el mismo molde liviano de «Hojear» (sin imágenes ni JavaScript
-// propio) pero indexable, con sus notas al final y enlaces al anterior, al siguiente y al índice de la ficha.
+// Leer en línea: un capítulo por página, indexable y sin depender de JavaScript.
+// Las ediciones ilustradas pueden llevar además láminas locales con texto alternativo y pie.
 function paginaCapitulo(l, caps, i){
   const lang = l.idioma, x = TX[lang], c = caps[i];
   const B = (l._base || "../../") + "../../";
@@ -787,8 +792,12 @@ function paginaCapitulo(l, caps, i){
   const ant = caps[i - 1], sig = caps[i + 1];
   const licencia = l.licenciaLectura;
   const descargas = Object.entries(l.archivos || {}).map(([f, u]) => `<a class="btn prim" href="${esc(urlArchivo(u, B))}" data-archivo ${attrArchivo(f, u)}>${esc(x.descargar)} ${f.toUpperCase()}</a>`);
-  const ld = { "@context": "https://schema.org", "@type": "Chapter", name: c.titulo, url, inLanguage: lang, position: i + 1,
-    author: { "@type": "Person", name: l.autor }, isAccessibleForFree: true, isPartOf: { "@type": "Book", "@id": urlLibro(l) + "#libro", name: l.titulo, url: urlLibro(l) } };
+  const ilustrado = Boolean(c.ilustraciones?.length);
+  const galeria = ilustrado && c.slug === l.galeriaLectura;
+  const autorDelCuento = l.autoresLectura?.[c.slug];
+  const autor = autorDelCuento || l.autor;
+  const ld = { "@context": "https://schema.org", "@type": galeria ? "ImageGallery" : "Chapter", name: c.titulo, url, inLanguage: lang, position: i + 1,
+    ...(!galeria ? { author: { "@type": "Person", name: autor } } : {}), isAccessibleForFree: true, isPartOf: { "@type": "Book", "@id": urlLibro(l) + "#libro", name: l.titulo, url: urlLibro(l) } };
   return `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -809,7 +818,7 @@ ${FUENTES}
 <meta property="og:image" content="${esc(imagen)}">
 <!-- Generada por herramientas/gen_estaticos.js desde leer/ (herramientas/lectura_html.py). No editar a mano. -->
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
-<style>${estilo(B)}
+<style>${l.lecturaIlustrada === true ? estilo(B).replace(/^[ \t]+$/gm, "") : estilo(B)}
   .lectura{max-width:680px; margin:0 auto}
   .lectura .volver{display:inline-block; margin:0 0 18px; font:600 15px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none}
   .lectura .meta{margin-bottom:28px}
@@ -819,7 +828,10 @@ ${FUENTES}
   .texto blockquote{font-style:normal; border-left-color:var(--line)}
   .texto .ref{text-decoration:none} .texto sup{line-height:0}
   .texto .notas{margin-top:2.5em; padding-top:1em; border-top:1px solid var(--line); font-size:16px; line-height:1.55; color:var(--muted)}
-  .texto .notas p{margin:0 0 .6em}
+  .texto .notas p{margin:0 0 .6em}${ilustrado ? `
+  .texto figure{margin:2em auto;text-align:center}
+  .texto figure img{display:block;max-width:100%;height:auto;margin:0 auto}
+  .texto figcaption{margin-top:.6em;color:var(--muted);font-size:16px;line-height:1.4}` : ""}
   .pasos{display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-top:36px}
   .pasos a{font:600 15px/1.4 var(--letra); font-size-adjust:.46; text-decoration:none; max-width:48%}
   .pasos .sig{margin-left:auto; text-align:right}
@@ -832,7 +844,7 @@ ${FUENTES}
 <main class="wrap"><article class="lectura">
   <a class="volver" href="../../">← ${esc(l.titulo)}</a>
   <h1>${esc(c.titulo)}</h1>
-  <p class="meta">${esc(l.titulo)} · ${esc(l.autor)}${licencia ? `<br>${esc(licencia.credito)} · <a rel="license" href="${esc(licencia.url)}">${esc(licencia.nombre)}</a>` : ""}</p>
+  <p class="meta">${esc(l.titulo)}${galeria || autorDelCuento ? "" : ` · ${esc(autor)}`}${licencia ? `<br>${esc(licencia.credito)} · <a rel="license" href="${esc(licencia.url)}">${esc(licencia.nombre)}</a>` : ""}</p>
   <div class="texto">
 ${c.html}
   </div>

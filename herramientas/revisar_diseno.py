@@ -44,7 +44,9 @@ LECTURAS = {
     "libro/becquer-rimas/": (76, "Volverán las oscuras golondrinas"),
     "libro/platon-criton/": (2, "Sócrates, nada tengo que decir."),
 }
-ESTATICAS = (LIBRO, DONA, CATEGORIA, *LECTURAS)
+HADA = "libro/winter-un-hada-de-navidad-y-otros-cuentos/"
+GALERIA_HADA = "leer/ilustraciones-del-impreso/"
+ESTATICAS = (LIBRO, DONA, CATEGORIA, *LECTURAS, HADA, HADA + GALERIA_HADA)
 ALTO_BARRA = 80  # px: más que esto es que el menú se partió en dos líneas
 
 
@@ -250,6 +252,16 @@ def revisar(raiz, capturas=None):
                         fallas.append(f"{donde}: texto completo truncado")
                     if pg.locator('meta[name="robots"][content*="noindex"]').count():
                         fallas.append(f"{donde}: texto completo excluido del índice")
+                if vista == HADA:
+                    capitulos = pg.locator("#leer-en-linea + ul a[href^='leer/']")
+                    if capitulos.count() < 4 or not pg.locator(f'a[href="{GALERIA_HADA}"]').is_visible():
+                        fallas.append(f"{donde}: falta el acceso a los tres cuentos y la galería")
+                if vista == HADA + GALERIA_HADA:
+                    figuras = pg.locator(".texto figure")
+                    if figuras.count() != 34 or figuras.locator("img[alt][loading=lazy]").count() != 34 or figuras.locator("figcaption").count() != 34:
+                        fallas.append(f"{donde}: galería incompleta o sin textos alternativos/pies")
+                    elif not figuras.first.locator("img").evaluate("(i) => i.complete && i.naturalWidth > 0"):
+                        fallas.append(f"{donde}: no carga la primera ilustración")
                 if vista == CATEGORIA:
                     n = pg.evaluate("document.querySelectorAll('main ul.lista a.tt[href*=\"libro/\"]').length")
                     if n < 3:
