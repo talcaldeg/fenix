@@ -1719,7 +1719,9 @@
       let grupo = pend.filter((x, j) => cols[j] === c);
       // Las notas ocupan como máximo el 55 % de la página y no bajan de la línea de su última llamada; lo que no
       // cabe se corta con «...» (armar). Nunca queda una llamada sin su nota en su página.
-      const limite = g => { const ys = g.map(x => ubicar(plano, off(x)).y2); return Math.min(alto * 0.55, Math.max(alto * 0.2, alto - Math.max(0, ...ys) - 6)); };
+      // La llamada va en voladita y su borde queda sobre el de la línea: se mide también la letra anterior.
+      const base = x => { const u = ubicar(plano, off(x)), v = off(x) > 0 ? ubicar(plano, off(x) - 1) : u; return Math.max(u.y2, v.c === u.c ? v.y2 : 0); };
+      const limite = g => { const ys = g.map(base); return Math.min(alto * 0.55, Math.max(alto * 0.2, alto - Math.max(0, ...ys) - 6)); };
       let caja = armar(grupo, limite(grupo)), h = medir(caja);
       if (!h) { grupo.forEach(x => pend.splice(pend.indexOf(x), 1)); continue; }
       // El corte se mide con el borde de las letras, pero la línea termina más abajo (el interlineado): con
@@ -1728,7 +1730,15 @@
       for (let extra = 0, intento = 0; ; intento++) {
         let k = primero(plano, u => u.c > c || (u.c === c && u.y2 > alto - h - 2 - extra));
         // Una llamada que cae bajo el corte pasa a la página siguiente con su nota: el corte sube hasta su línea.
-        const fuera = grupo.filter(x => off(x) >= k);
+        let fuera = grupo.filter(x => off(x) >= k);
+        // Antes de mandarla afuera, se prueba dejarla con las notas más cortas, hasta la línea de la última
+        // llamada: subir el corte dejaba líneas en blanco sobre las notas (él, Historia de un alma, 9-dic-2026).
+        if (fuera.length) {
+          const lim = alto - Math.max(0, ...grupo.map(base)) - 6 - extra;
+          const cj = armar(grupo, lim), hj = medir(cj);
+          const kj = primero(plano, u => u.c > c || (u.c === c && u.y2 > alto - hj - 2 - extra));
+          if (hj && hj <= lim + 0.5 && grupo.every(x => off(x) < kj)) { caja = cj; h = hj; k = kj; fuera = []; }
+        }
         if (fuera.length) {
           grupo = grupo.filter(x => off(x) < k);
           const y = ubicar(plano, off(fuera[0])).y;

@@ -791,6 +791,12 @@ PORTADA_Y_NOTAS = """async () => {
     // Un título nunca queda último de su página, sobre las notas (él, Otro Cristo, 3-dic-2026).
     const pe = c.previousElementSibling;
     if (pe && /^H[1-6]$/.test(pe.tagName) && col(pe) === col(c)) fallas.push(`un título queda solo al final de la página, sobre las notas (columna ${col(c)})`);
+    // Sin líneas en blanco sobre las notas (él, Historia de un alma, 9-dic-2026): el texto llega hasta la caja,
+    // salvo fin de capítulo o un título o imagen que pasó entero a la página siguiente.
+    const lh = parseFloat(getComputedStyle(tx).lineHeight) || 28, rp = pe && [...pe.getClientRects()].filter(x => x.height > 1 && Math.floor((x.left - tx.getBoundingClientRect().left + 2) / paso) === col(c)).pop();
+    const notas = c.querySelector('.lx-pie-notas'), arriba = notas ? notas.getBoundingClientRect().top : c.getBoundingClientRect().bottom;
+    if (rp && s && !s.classList.contains('lx-fin') && !s.classList.contains('lx-oculta') && !/^(H[1-6]|ASIDE)$/.test(s.tagName) && !s.querySelector('img, image, h1, h2, h3, h4, h5, h6') && arriba - rp.bottom > 2.5 * lh)
+      fallas.push(`quedan líneas en blanco sobre las notas (columna ${col(c)}, ${Math.round(arriba - rp.bottom)} px)`);
     // Toda nota va en la página de su llamada; si no cabe, cortada con «...» (él, 2-dic-2026).
     if (c.querySelector('.lx-pie-sigue')) fallas.push('una nota sigue en la página siguiente en vez de cortarse con «...»');
     for (const n of c.querySelectorAll('.lx-pie-cortada')) if (!/\\.\\.\\.$/.test(n.textContent)) fallas.push('una nota cortada no termina en «...»');
