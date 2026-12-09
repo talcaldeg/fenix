@@ -5477,8 +5477,8 @@
    "titulo": "Las dos pelucas de la tía Melchora",
    "autor": "Celeste Lassabe de Gassion",
    "epub": "libros/lassabe-las-dos-pelucas.epub",
-   "bytes": 466487,
-   "sha": "b7e4374b8c5a06db32a0c70083b304304317b1f1693895b9bcb691d0bab4bc36",
+   "bytes": 472801,
+   "sha": "b00e82ddb9986ca24837f99ee87f0f8f8e598e05766261a8a8fc2abad6f69124",
    "portada": "img/portadas/lassabe-las-dos-pelucas.jpg"
   },
   {
@@ -5487,8 +5487,8 @@
    "titulo": "El collarcito de ámbar",
    "autor": "Celeste Lassabe de Gassion",
    "epub": "libros/lassabe-el-collarcito-de-ambar.epub",
-   "bytes": 419083,
-   "sha": "1fab1d3902e9b32ec9fa5b4c6433ad85af5cf40f1090c3887511c6fa0c1871e7",
+   "bytes": 459969,
+   "sha": "651c947921542d1a0ed1d2a41c0371f1ab07cd130780259a801060fb099e816e",
    "portada": "img/portadas/lassabe-el-collarcito-de-ambar.jpg"
   },
   {
@@ -5497,8 +5497,8 @@
    "titulo": "Desposados",
    "autor": "Celeste Lassabe de Gassion",
    "epub": "libros/lassabe-desposados.epub",
-   "bytes": 466037,
-   "sha": "1bf672031300bc17dccf1306672489d272c012537c63b76a2bae74f108f5e23b",
+   "bytes": 443110,
+   "sha": "f6686272af0404f5025b6b1e2a7d75a69186b70cfcc4e5442ee3758386d786fb",
    "portada": "img/portadas/lassabe-desposados.jpg"
   },
   {
@@ -5507,8 +5507,8 @@
    "titulo": "La tabaquera",
    "autor": "Celeste Lassabe de Gassion",
    "epub": "libros/lassabe-la-tabaquera.epub",
-   "bytes": 450521,
-   "sha": "8966a1790a8afdda0bab252605eb467f107b5f079aa55c0bdce2da6d1a7f135e",
+   "bytes": 539864,
+   "sha": "b7c6c87527eadec7f425781112cfeddc41a060597984ba877353ebcdb8c54dc4",
    "portada": "img/portadas/lassabe-la-tabaquera.jpg"
   },
   {
@@ -5517,8 +5517,8 @@
    "titulo": "Nuestra primera palabra: La Familia (1890)",
    "autor": "La Redacción de La Familia",
    "epub": "libros/familia-nuestra-primera-palabra.epub",
-   "bytes": 334120,
-   "sha": "965be9b026737deae762a46d2de2df188f35f1ea3c4231a4584e42ee47468e75",
+   "bytes": 622177,
+   "sha": "e5e0c54eaeab14888d47c3a09087934aa1d23477c06cb95aee03937a8f9bd029",
    "portada": "img/portadas/familia-nuestra-primera-palabra.jpg"
   },
   {
@@ -5527,9 +5527,49 @@
    "titulo": "Año cumplido: La Familia (1891)",
    "autor": "La Redacción de La Familia",
    "epub": "libros/familia-ano-cumplido.epub",
-   "bytes": 324275,
-   "sha": "750e6cc7bffe159dac7a3f946b33808733677beaac853e62810ed2c4fab0e36e",
+   "bytes": 469272,
+   "sha": "b83abdffba7da5a857f98dc348cc84a7c976f502847d6b4f87a0fa60f467e42d",
    "portada": "img/portadas/familia-ano-cumplido.jpg"
+  },
+  {
+   "id": "bolivar-discurso-angostura",
+   "idioma": "es",
+   "titulo": "Discurso de Angostura",
+   "autor": "Simón Bolívar",
+   "epub": "libros/bolivar-discurso-angostura.epub",
+   "bytes": 438633,
+   "sha": "ba2596794a15e40f78cd415bf9e424b35153522542026bb13b43cd5665fb568a",
+   "portada": "img/portadas/bolivar-discurso-angostura.jpg"
+  },
+  {
+   "id": "galsworthy-la-huelga",
+   "idioma": "es",
+   "titulo": "La huelga",
+   "autor": "John Galsworthy",
+   "epub": "libros/galsworthy-la-huelga.epub",
+   "bytes": 480432,
+   "sha": "513345333c71cd4505a623547d6314ab0e47a6d1baec3df5dbd5dd8f14d09128",
+   "portada": "img/portadas/galsworthy-la-huelga.jpg"
+  },
+  {
+   "id": "francisco-de-asis-escritos",
+   "idioma": "es",
+   "titulo": "Escritos de san Francisco de Asís",
+   "autor": "Francisco de Asís",
+   "epub": "libros/francisco-de-asis-escritos.epub",
+   "bytes": 460704,
+   "sha": "057c6843221c57b8f19a2e725361d026eee1d0b2b7488dc65be415b529bdd984",
+   "portada": "img/portadas/francisco-de-asis-escritos.jpg"
+  },
+  {
+   "id": "marin-del-solar-elojio-historico-manuel-vicuna",
+   "idioma": "es",
+   "titulo": "Elojio histórico del Ilustrísimo señor don Manuel Vicuña",
+   "autor": "Mercedes Marín del Solar",
+   "epub": "libros/marin-del-solar-elojio-historico-manuel-vicuna.epub",
+   "bytes": 449274,
+   "sha": "86bdc095e5ba1f729a7082d1f20322a91112472182e8d6ac79ce9a4e0028a2ad",
+   "portada": "img/portadas/marin-del-solar-elojio-historico-manuel-vicuna.jpg"
   },
   {
    "id": "imitacion-de-cristo",
@@ -7930,6 +7970,16 @@
    "bytes": 832185,
    "sha": "231a2211779a19eeea8efd839f16c20dca659a1388ade73ee47466e99359a289",
    "portada": "img/portadas/blasco-ibanez-la-reina-calafia.jpg"
+  },
+  {
+   "id": "viedma-memoria-dirigida-al-sr-marquez-de-loreto-virey-y-capitan-general-de-las-provincias-del-rio-de-la-plata",
+   "idioma": "es",
+   "titulo": "Memoria dirigida al Sr. Marquez de Loreto, Virey y Capitan General de las Provincias del Rio de La Plata",
+   "autor": "Francisco de Viedma",
+   "epub": "libros/viedma-memoria-dirigida-al-sr-marquez-de-loreto-virey-y-capitan-general-de-las-provincias-del-rio-de-la-plata.epub",
+   "bytes": 598704,
+   "sha": "9870f9c15ac3d9df5a1acb23ec3112171ab9beb7e8c12046151aac6678e2da38",
+   "portada": "img/portadas/viedma-memoria-dirigida-al-sr-marquez-de-loreto-virey-y-capitan-general-de-las-provincias-del-rio-de-la-plata.jpg"
   }
  ]
 }
