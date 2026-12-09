@@ -19147,7 +19147,7 @@ window.FENIX = {
       ],
       archivos: {"epub": "libros/galsworthy-la-huelga.epub", "pdf": "libros/galsworthy-la-huelga.pdf"},
       fuente: {"texto": "Original inglés completo de John Galsworthy, Strife: A Drama in Three Acts (1909). Texto base Project Gutenberg, n.º 2908; edición de 1909 identificada en el catálogo de la Morgan Library & Museum.", "url": "https://www.gutenberg.org/ebooks/2908"},
-      delibris: null,
+      delibris: {"valor":5,"genero":"Literatura","url":"https://www.delibris.org/es/la-huelga"},
       editorial: {"es": "Traducción castellana nueva e íntegra de la obra dramática, con reparto, acotaciones, tres actos y las dos escenas del acto segundo.", "en": "New complete Spanish translation of the play, preserving its cast, stage directions, three acts and the two scenes of Act II."},
       parecidos: ["galsworthy-justice", "shakespeare-el-mercader-de-venecia", "calderon-el-alcalde-de-zalamea"]
     },
