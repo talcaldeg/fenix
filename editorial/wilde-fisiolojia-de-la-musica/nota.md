@@ -1,0 +1,3 @@
+# Nota a esta edición
+
+Texto cotejado completo entre los encabezados «Fisiolojía de la música» y «Alfredo Napoleon» de la p. 469 y la firma «Eduardo Wilde» en la p. 480. Incluye los siete pasos numerados del pasaje sobre tocar una tecla. Se mantienen cifras del impreso, por ejemplo «5048 vibraciones», así como las grafías históricas, incluidas «Goltschalk» y «mis nervios acústico». Las rayas se reemplazaron por puntos, comas o pausas equivalentes; se excluyen la firma del artículo anterior y el comienzo de La casa paterna. Las afirmaciones fisiológicas y los valores numéricos pertenecen al ensayo de 1873 y no son información médica actual.

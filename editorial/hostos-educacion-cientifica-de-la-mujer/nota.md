@@ -1,0 +1,3 @@
+Los tres textos del debate de 1873 reunidos aquí muestran cómo cambió el argumento de Eugenio María de Hostos: del derecho de las mujeres a una educación científica pasa a un programa de conferencias y luego responde a las objeciones de Luis Rodríguez Velasco. En la carta distingue educar la razón de consagrar a todo el mundo a la ciencia.
+
+Se utilizaron dos facsímiles de la Biblioteca Nacional de Chile. Se conservan el orden de las publicaciones, el programa de estudios, las citas y las grafías históricas. Se utilizó inteligencia artificial como apoyo y se cotejó el resultado con los impresos.

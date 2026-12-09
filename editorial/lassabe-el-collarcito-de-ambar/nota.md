@@ -1,0 +1,3 @@
+# Nota a esta edición
+
+Cuento completo de las pp. 86–87, desde el título y subtítulo hasta la firma «Lodoiska Maapaká», sin el texto siguiente de Cartas japonesas. Se conserva la dicción del impreso y se sustituyen las rayas de diálogo por comillas. La creencia sobre un collar para la dentición es parte de la ficción, no un consejo: no se deben usar estos collares en bebés debido al riesgo de asfixia y estrangulación. Véase la advertencia de la FDA en español: https://www.fda.gov/consumers/articulos-para-el-consumidor-en-espanol/alivie-el-dolor-de-la-denticion-de-los-bebes-y-los-ninos-de-una-manera-segura.

@@ -1,0 +1,3 @@
+# Nota a esta edición
+
+Se cotejaron las siete páginas impresas (394–400), incluidos los pasajes literarios, la lista de etimologías y la firma. «Enero de 1875» se deduce de tres referencias internas; la portada y el catálogo datan el tomo II en 1874. Las versiones castellanas parciales de los sonetos de Shakespeare se reproducen como figuran en la crónica, sin atribuirles un traductor que el impreso no identifica. La traducción francesa que menciona la autora es la de François-Victor Hugo, hijo de Victor Hugo. Las definiciones, opiniones y erratas del original se conservan como testimonio histórico, no como consejo médico ni autoridad lingüística. Se restituye «porvenir» al final de una línea dañada de la p. 400.

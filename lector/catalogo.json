@@ -4822,6 +4822,716 @@
    "portada": "img/portadas/lyall-derrick-vaughan.jpg"
   },
   {
+   "id": "rodriguez-velasco-lijeras-observaciones",
+   "idioma": "es",
+   "titulo": "Lijeras observaciones sobre la educación de la mujer",
+   "autor": "Luis Rodríguez Velasco",
+   "epub": "libros/rodriguez-velasco-lijeras-observaciones.epub",
+   "bytes": 482720,
+   "sha": "cfea9f51a45749731782c94277cb3ab6a7b6b4f8ba18cd0663d7e3ea781942e0",
+   "portada": "img/portadas/rodriguez-velasco-lijeras-observaciones.jpg"
+  },
+  {
+   "id": "rodriguez-velasco-sobre-educacion-mujer",
+   "idioma": "es",
+   "titulo": "Sobre la educación de la mujer",
+   "autor": "Luis Rodríguez Velasco",
+   "epub": "libros/rodriguez-velasco-sobre-educacion-mujer.epub",
+   "bytes": 408071,
+   "sha": "ef083689ba142e9d06208772a1c56317bb88bad57c20b2075d248dd0ad4de169",
+   "portada": "img/portadas/rodriguez-velasco-sobre-educacion-mujer.jpg"
+  },
+  {
+   "id": "undurraga-ensayo-condicion-social-mujer",
+   "idioma": "es",
+   "titulo": "Ensayo sobre la condición social de la mujer en Chile",
+   "autor": "Lucrecia Undurraga Solar",
+   "epub": "libros/undurraga-ensayo-condicion-social-mujer.epub",
+   "bytes": 437931,
+   "sha": "8cd100a253e8763e3b3b4c770592efcde786e8a22ae6ef6f4bd98c0d5a27fa2b",
+   "portada": "img/portadas/undurraga-ensayo-condicion-social-mujer.jpg"
+  },
+  {
+   "id": "undurraga-observaciones-educacion-mujer",
+   "idioma": "es",
+   "titulo": "Algunas observaciones sobre la educación de la mujer",
+   "autor": "Lucrecia Undurraga Solar",
+   "epub": "libros/undurraga-observaciones-educacion-mujer.epub",
+   "bytes": 475233,
+   "sha": "b93cf875ea54cc93b2ae5f196d8d1eaf13bab479795df8d327bc77261a00555b",
+   "portada": "img/portadas/undurraga-observaciones-educacion-mujer.jpg"
+  },
+  {
+   "id": "orrego-luco-la-educacion-de-la-mujer",
+   "idioma": "es",
+   "titulo": "La educación de la mujer",
+   "autor": "Augusto Orrego Luco",
+   "epub": "libros/orrego-luco-la-educacion-de-la-mujer.epub",
+   "bytes": 543507,
+   "sha": "fcf48a622743ee14b6173922a0bea73f73aff32ce9c0ca02d8843666cbd2eb5a",
+   "portada": "img/portadas/orrego-luco-la-educacion-de-la-mujer.jpg"
+  },
+  {
+   "id": "tarrago-a-mi-hermana-ignacia",
+   "idioma": "es",
+   "titulo": "A mi hermana Ignacia",
+   "autor": "Antonia Tarragó González",
+   "epub": "libros/tarrago-a-mi-hermana-ignacia.epub",
+   "bytes": 472359,
+   "sha": "a7fc2f16863dbb5340596564dba59227558705f379ea807d38d2f9828f18d276",
+   "portada": "img/portadas/tarrago-a-mi-hermana-ignacia.jpg"
+  },
+  {
+   "id": "espejo-observaciones-educacion-mujeres",
+   "idioma": "es",
+   "titulo": "Observaciones sobre la educación de las mujeres",
+   "autor": "Juan N. Espejo (J. N. E.)",
+   "epub": "libros/espejo-observaciones-educacion-mujeres.epub",
+   "bytes": 496640,
+   "sha": "a6b81bc1e6d013127b1794c691233a714ceb1d5a5c6b7a6dcf259a3d039a6ca8",
+   "portada": "img/portadas/espejo-observaciones-educacion-mujeres.jpg"
+  },
+  {
+   "id": "hostos-educacion-cientifica-de-la-mujer",
+   "idioma": "es",
+   "titulo": "La educación científica de la mujer",
+   "autor": "Eugenio María de Hostos",
+   "epub": "libros/hostos-educacion-cientifica-de-la-mujer.epub",
+   "bytes": 517170,
+   "sha": "a22166cc0fe887ad76ad49cec3f28fdba5d8d71e641e293ff5d4830feea19bc1",
+   "portada": "img/portadas/hostos-educacion-cientifica-de-la-mujer.jpg"
+  },
+  {
+   "id": "la-mujer-literatura-numero-4",
+   "idioma": "es",
+   "titulo": "Literatura de La Mujer: cuatro poemas del número 4",
+   "autor": "Delfina María Hidalgo, Ercilia Gaete y Rosa Z. González R.",
+   "epub": "libros/la-mujer-literatura-numero-4.epub",
+   "bytes": 407200,
+   "sha": "89858bf79c3f179b52e9fe58a3fb071918cfa89a69f92092428fd6faa5385dac",
+   "portada": "img/portadas/la-mujer-literatura-numero-4.jpg"
+  },
+  {
+   "id": "cueto-la-poesia",
+   "idioma": "es",
+   "titulo": "La poesía",
+   "autor": "Victoria Cueto",
+   "epub": "libros/cueto-la-poesia.epub",
+   "bytes": 582293,
+   "sha": "14fbcd5c3dde2c06156efc7f654f978acbab8a13b9d10ce9949d8dfdd9bb13a4",
+   "portada": "img/portadas/cueto-la-poesia.jpg"
+  },
+  {
+   "id": "anguita-la-mujer-antigua-i-la-mujer-moderna",
+   "idioma": "es",
+   "titulo": "La mujer antigua i la mujer moderna",
+   "autor": "Adela Anguita",
+   "epub": "libros/anguita-la-mujer-antigua-i-la-mujer-moderna.epub",
+   "bytes": 432456,
+   "sha": "59010e736b35ff4f0706e0ccd93e2db8cbac86953689e2a5d134ee4d38546f7c",
+   "portada": "img/portadas/anguita-la-mujer-antigua-i-la-mujer-moderna.jpg"
+  },
+  {
+   "id": "anguita-la-caridad",
+   "idioma": "es",
+   "titulo": "La caridad",
+   "autor": "Adela Anguita",
+   "epub": "libros/anguita-la-caridad.epub",
+   "bytes": 446018,
+   "sha": "66765527b1c9c2da2f2bde51f833ec72b5904b4d74d3867c51b396f8db3a3254",
+   "portada": "img/portadas/anguita-la-caridad.jpg"
+  },
+  {
+   "id": "randolph-la-educacion-moral-antes-que-la-intelectual",
+   "idioma": "es",
+   "titulo": "La educación moral antes que la intelectual",
+   "autor": "María Isabel Randolph (I. R.)",
+   "epub": "libros/randolph-la-educacion-moral-antes-que-la-intelectual.epub",
+   "bytes": 513485,
+   "sha": "34b0db43467cca815273e8c97733a1c1a432d6773efe336629083b50e73f048a",
+   "portada": "img/portadas/randolph-la-educacion-moral-antes-que-la-intelectual.jpg"
+  },
+  {
+   "id": "mery-la-mujer-en-el-siglo-xix",
+   "idioma": "es",
+   "titulo": "La mujer en el siglo XIX",
+   "autor": "Mery",
+   "epub": "libros/mery-la-mujer-en-el-siglo-xix.epub",
+   "bytes": 502456,
+   "sha": "c72a14522db22aa2d3ed3a50200cb5058115c32fe4808fa3eed8a2fe67d20057",
+   "portada": "img/portadas/mery-la-mujer-en-el-siglo-xix.jpg"
+  },
+  {
+   "id": "mery-una-visita-a-la-casa-de-la-providencia",
+   "idioma": "es",
+   "titulo": "Una visita a la Casa de la Providencia",
+   "autor": "Mery",
+   "epub": "libros/mery-una-visita-a-la-casa-de-la-providencia.epub",
+   "bytes": 396232,
+   "sha": "0fb13d6a6880244b03b3b1713d08d9131c7f2dcec7e2f6238605b78c9c3f696c",
+   "portada": "img/portadas/mery-una-visita-a-la-casa-de-la-providencia.jpg"
+  },
+  {
+   "id": "courbis-resena-de-la-fiesta-en-honor-de-pio-ix",
+   "idioma": "es",
+   "titulo": "Reseña de la fiesta del 3 de junio en honor de Pío IX",
+   "autor": "Enriqueta Courbis",
+   "epub": "libros/courbis-resena-de-la-fiesta-en-honor-de-pio-ix.epub",
+   "bytes": 583091,
+   "sha": "a8fdc11be4e1fbe135912aeef097e59d3f12143dee9acbb402d195bcf65bd0a9",
+   "portada": "img/portadas/courbis-resena-de-la-fiesta-en-honor-de-pio-ix.jpg"
+  },
+  {
+   "id": "barros-grez-como-en-santiago",
+   "idioma": "es",
+   "titulo": "Como en Santiago",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-como-en-santiago.epub",
+   "bytes": 390777,
+   "sha": "34ef5b4627d331303429454ce8e5015be447a65fbd754d3af717de04d01ad251",
+   "portada": "img/portadas/barros-grez-como-en-santiago.jpg"
+  },
+  {
+   "id": "barros-grez-la-numeracion-en-la-antigua-india",
+   "idioma": "es",
+   "titulo": "La numeración en la antigua India i entre los Romanos",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-la-numeracion-en-la-antigua-india.epub",
+   "bytes": 4267670,
+   "sha": "7d7115637916969b985522c0e5d7830e8655cf484be01cd1afa19c9983f94ba9",
+   "portada": "img/portadas/barros-grez-la-numeracion-en-la-antigua-india.jpg"
+  },
+  {
+   "id": "barros-grez-la-iglesia-y-el-estado",
+   "idioma": "es",
+   "titulo": "La iglesia y el estado",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-la-iglesia-y-el-estado.epub",
+   "bytes": 408139,
+   "sha": "ecf85dbfd580d53c50ac68cbd8a036313447c72be48c6d8505e87e0bb93f0be9",
+   "portada": "img/portadas/barros-grez-la-iglesia-y-el-estado.jpg"
+  },
+  {
+   "id": "barros-grez-discurso-academia-bellas-letras",
+   "idioma": "es",
+   "titulo": "Discurso de incorporación en la Academia de Bellas Letras",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-discurso-academia-bellas-letras.epub",
+   "bytes": 426263,
+   "sha": "4e82a2d24096d72622ec779b1797ba126b9110f64ae4118452e4d823c356c509",
+   "portada": "img/portadas/barros-grez-discurso-academia-bellas-letras.jpg"
+  },
+  {
+   "id": "barros-grez-la-colejialada",
+   "idioma": "es",
+   "titulo": "La colejialada",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-la-colejialada.epub",
+   "bytes": 515884,
+   "sha": "3d43c90f9a856efdcf048b7d374c087736a71031b482a8a47407d01ea5a90f0e",
+   "portada": "img/portadas/barros-grez-la-colejialada.jpg"
+  },
+  {
+   "id": "barros-grez-el-embustero",
+   "idioma": "es",
+   "titulo": "El embustero",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-el-embustero.epub",
+   "bytes": 507043,
+   "sha": "9bb36de6c4ddf1d81a067ba900d4ddf9d78eb3df888735b8c970becae0a19b0d",
+   "portada": "img/portadas/barros-grez-el-embustero.jpg"
+  },
+  {
+   "id": "velasco-revista-julio-1873",
+   "idioma": "es",
+   "titulo": "Revista de la quincena, 1 de julio de 1873",
+   "autor": "Fanor Velasco",
+   "epub": "libros/velasco-revista-julio-1873.epub",
+   "bytes": 431861,
+   "sha": "ba1f7996ccbb8424643a6b727f4ea7465d71deb6e21d307f676b92b9ad223cb5",
+   "portada": "img/portadas/velasco-revista-julio-1873.jpg"
+  },
+  {
+   "id": "matta-poeta-i-sacerdote",
+   "idioma": "es",
+   "titulo": "Poeta i sacerdote",
+   "autor": "Guillermo Matta",
+   "epub": "libros/matta-poeta-i-sacerdote.epub",
+   "bytes": 370142,
+   "sha": "4b358a7ed54bc7de491c594bae63c30e161044b4f7eb5e88935625d490f7a541",
+   "portada": "img/portadas/matta-poeta-i-sacerdote.jpg"
+  },
+  {
+   "id": "matta-apoteosis-del-sabio",
+   "idioma": "es",
+   "titulo": "Apoteosis del sabio",
+   "autor": "Guillermo Matta",
+   "epub": "libros/matta-apoteosis-del-sabio.epub",
+   "bytes": 430320,
+   "sha": "f3bbafcd427d70f3abc61172c1f3cdb82bd0186b6f4246a97abb8497997acec4",
+   "portada": "img/portadas/matta-apoteosis-del-sabio.jpg"
+  },
+  {
+   "id": "matta-hostia",
+   "idioma": "es",
+   "titulo": "Hostia",
+   "autor": "Guillermo Matta",
+   "epub": "libros/matta-hostia.epub",
+   "bytes": 448603,
+   "sha": "5126a16ac3a4d80b63a5ea508220801675dd62f8383a56c47bda3af8be08405b",
+   "portada": "img/portadas/matta-hostia.jpg"
+  },
+  {
+   "id": "matta-poesia-nacional",
+   "idioma": "es",
+   "titulo": "Poesía nacional",
+   "autor": "Guillermo Matta",
+   "epub": "libros/matta-poesia-nacional.epub",
+   "bytes": 340166,
+   "sha": "10186a26a1ab8a6fb120d38328e545cf1c1e604a27d7760dfe9643920221a234",
+   "portada": "img/portadas/matta-poesia-nacional.jpg"
+  },
+  {
+   "id": "blest-gana-el-bandido",
+   "idioma": "es",
+   "titulo": "El bandido",
+   "autor": "Guillermo Blest Gana",
+   "epub": "libros/blest-gana-el-bandido.epub",
+   "bytes": 389049,
+   "sha": "8c262f6d23c9053d36f35d2299221aa6d43e10007d6d7bc790989567c8467c00",
+   "portada": "img/portadas/blest-gana-el-bandido.jpg"
+  },
+  {
+   "id": "schiller-anillo-de-policrates",
+   "idioma": "es",
+   "titulo": "El anillo de Polícrates",
+   "autor": "Friedrich Schiller; trad. Manuel Antonio Matta",
+   "epub": "libros/schiller-anillo-de-policrates.epub",
+   "bytes": 488161,
+   "sha": "092c36a7df751bda3635752404f46e2370eb1720bf35fe7870f90cf73cda9acd",
+   "portada": "img/portadas/schiller-anillo-de-policrates.jpg"
+  },
+  {
+   "id": "matta-benito-juarez",
+   "idioma": "es",
+   "titulo": "Benito Juárez",
+   "autor": "Guillermo Matta",
+   "epub": "libros/matta-benito-juarez.epub",
+   "bytes": 328604,
+   "sha": "ca13487d8b42ad2134dd07d28a9c745323c9fa5bb4a4ea1073ba57bf4f2bdecd",
+   "portada": "img/portadas/matta-benito-juarez.jpg"
+  },
+  {
+   "id": "gazzoletti-ultimos-momentos-colon",
+   "idioma": "es",
+   "titulo": "Últimos momentos de Cristóbal Colón",
+   "autor": "Antonio Gazzoletti",
+   "epub": "libros/gazzoletti-ultimos-momentos-colon.epub",
+   "bytes": 339531,
+   "sha": "e6f7f448f2f5c196069feef13d6f79b7fbde8b790e575b026ae57d313fa65181",
+   "portada": "img/portadas/gazzoletti-ultimos-momentos-colon.jpg"
+  },
+  {
+   "id": "isaacs-amistad",
+   "idioma": "es",
+   "titulo": "¿Amistad?",
+   "autor": "Jorge Isaacs",
+   "epub": "libros/isaacs-amistad.epub",
+   "bytes": 427014,
+   "sha": "cec2c16ed56e5410318e13257e20c033d999882bda9dbb08b2d8e2d84f771826",
+   "portada": "img/portadas/isaacs-amistad.jpg"
+  },
+  {
+   "id": "arteaga-el-deber",
+   "idioma": "es",
+   "titulo": "El deber",
+   "autor": "Domingo Arteaga Alemparte",
+   "epub": "libros/arteaga-el-deber.epub",
+   "bytes": 388398,
+   "sha": "8f72ea8612627b1b2d393e66a1ff298729bdd1ccf7e7aaba4d5852e7a7d0c6db",
+   "portada": "img/portadas/arteaga-el-deber.jpg"
+  },
+  {
+   "id": "dias-lecho-de-hojas-verdes",
+   "idioma": "es",
+   "titulo": "Lecho de hojas verdes",
+   "autor": "Antônio Gonçalves Dias",
+   "epub": "libros/dias-lecho-de-hojas-verdes.epub",
+   "bytes": 555199,
+   "sha": "77cadb523b1b98678cc973e31dcaca21856e79600396a46578f6fd8549a61af8",
+   "portada": "img/portadas/dias-lecho-de-hojas-verdes.jpg"
+  },
+  {
+   "id": "amunategui-rodulfo-amando-philippi",
+   "idioma": "es",
+   "titulo": "Don Rodulfo Amando Philippi",
+   "autor": "Miguel Luis Amunátegui",
+   "epub": "libros/amunategui-rodulfo-amando-philippi.epub",
+   "bytes": 431898,
+   "sha": "1508b50651e1bc31ec1f763c7e8a2fd9c73656a77fdd2b8da19f02401b8c4466",
+   "portada": "img/portadas/amunategui-rodulfo-amando-philippi.jpg"
+  },
+  {
+   "id": "velasco-la-prensa-diaria",
+   "idioma": "es",
+   "titulo": "La prensa diaria: lo que es i lo que debiera ser",
+   "autor": "Fanor Velasco",
+   "epub": "libros/velasco-la-prensa-diaria.epub",
+   "bytes": 360017,
+   "sha": "663e1529726723c02584c5498c2890ce7c05a91b5d8e52fd046539fa255a068e",
+   "portada": "img/portadas/velasco-la-prensa-diaria.jpg"
+  },
+  {
+   "id": "velasco-revista-14-julio-1872",
+   "idioma": "es",
+   "titulo": "Revista de la quincena, 14 de julio de 1872",
+   "autor": "Fanor Velasco",
+   "epub": "libros/velasco-revista-14-julio-1872.epub",
+   "bytes": 438655,
+   "sha": "758516ae999d85e8fb87f371f898832f74443da095d772e292c49ade0ac9fb3a",
+   "portada": "img/portadas/velasco-revista-14-julio-1872.jpg"
+  },
+  {
+   "id": "orrego-a-rejina",
+   "idioma": "es",
+   "titulo": "A Rejina",
+   "autor": "Rosario Orrego de Uribe",
+   "epub": "libros/orrego-a-rejina.epub",
+   "bytes": 433451,
+   "sha": "a62598e7cec6143e4f1ddada33917b6f56859c18eb1b24cf5ce8ffc1d5f39c0e",
+   "portada": "img/portadas/orrego-a-rejina.jpg"
+  },
+  {
+   "id": "orrego-de-mi-diario-intimo",
+   "idioma": "es",
+   "titulo": "De mi diario íntimo",
+   "autor": "Rosario Orrego de Uribe",
+   "epub": "libros/orrego-de-mi-diario-intimo.epub",
+   "bytes": 438956,
+   "sha": "00223086667705b8d8083f712c9c7c36f1d08b502ac2630b56fe35d20b420e06",
+   "portada": "img/portadas/orrego-de-mi-diario-intimo.jpg"
+  },
+  {
+   "id": "orrego-definicion-del-amor",
+   "idioma": "es",
+   "titulo": "Definición del amor",
+   "autor": "Rosario Orrego de Uribe",
+   "epub": "libros/orrego-definicion-del-amor.epub",
+   "bytes": 477521,
+   "sha": "60e4508c12437edbf88993ba69cc19f281eae4ccfb4885fee012cb64cfb67958",
+   "portada": "img/portadas/orrego-definicion-del-amor.jpg"
+  },
+  {
+   "id": "orrego-a-un-nino-acrobata",
+   "idioma": "es",
+   "titulo": "A un niño acróbata",
+   "autor": "Rosario Orrego de Uribe",
+   "epub": "libros/orrego-a-un-nino-acrobata.epub",
+   "bytes": 435475,
+   "sha": "f6edead959edd18d6b0c20e8d5c2240e882d43731bb69a62f193e9e9883718e0",
+   "portada": "img/portadas/orrego-a-un-nino-acrobata.jpg"
+  },
+  {
+   "id": "chacon-a-rejina-de-dos-anos",
+   "idioma": "es",
+   "titulo": "A Rejina de dos años de edad",
+   "autor": "Jacinto Chacón",
+   "epub": "libros/chacon-a-rejina-de-dos-anos.epub",
+   "bytes": 526439,
+   "sha": "4663aa6b16b3627aca9c28904e5ce8f6759163bf96168ebf60e166987461a761",
+   "portada": "img/portadas/chacon-a-rejina-de-dos-anos.jpg"
+  },
+  {
+   "id": "velasco-los-dos-meses-marzo-1873",
+   "idioma": "es",
+   "titulo": "Los dos meses, 1 de marzo de 1873",
+   "autor": "Fanor Velasco",
+   "epub": "libros/velasco-los-dos-meses-marzo-1873.epub",
+   "bytes": 603022,
+   "sha": "f221e3a6d74424793203ae424bddaec1eec91a28717d5a8ff9f4b53801c24cf6",
+   "portada": "img/portadas/velasco-los-dos-meses-marzo-1873.jpg"
+  },
+  {
+   "id": "velasco-el-presupuesto-de-instruccion",
+   "idioma": "es",
+   "titulo": "El presupuesto de instrucción",
+   "autor": "Fanor Velasco",
+   "epub": "libros/velasco-el-presupuesto-de-instruccion.epub",
+   "bytes": 484963,
+   "sha": "86a926fc4ea8a43570e45f078a074dbd738663e56bfb8b580ce023ba257bf021",
+   "portada": "img/portadas/velasco-el-presupuesto-de-instruccion.jpg"
+  },
+  {
+   "id": "isaacs-la-casa-paterna",
+   "idioma": "es",
+   "titulo": "La casa paterna",
+   "autor": "Jorge Isaacs",
+   "epub": "libros/isaacs-la-casa-paterna.epub",
+   "bytes": 418202,
+   "sha": "e4f78c4d3ebad5c09f97efb84f22b861ad6104488a1df3b3389a919d30ffe640",
+   "portada": "img/portadas/isaacs-la-casa-paterna.jpg"
+  },
+  {
+   "id": "wilde-fisiolojia-de-la-musica",
+   "idioma": "es",
+   "titulo": "Fisiolojía de la música: Alfredo Napoleón",
+   "autor": "Eduardo Wilde",
+   "epub": "libros/wilde-fisiolojia-de-la-musica.epub",
+   "bytes": 450656,
+   "sha": "916993f149f2e48d195d56d2edb63887a4359b00601a7254b0e5c64cccff5fab",
+   "portada": "img/portadas/wilde-fisiolojia-de-la-musica.jpg"
+  },
+  {
+   "id": "orrego-a-santiago",
+   "idioma": "es",
+   "titulo": "A Santiago",
+   "autor": "Rosario Orrego de Uribe",
+   "epub": "libros/orrego-a-santiago.epub",
+   "bytes": 471426,
+   "sha": "59213b9273011ab04ebbc3e13f01d2741190be3af503530581f32e5feebec9bd",
+   "portada": "img/portadas/orrego-a-santiago.jpg"
+  },
+  {
+   "id": "orrego-desaliento",
+   "idioma": "es",
+   "titulo": "Desaliento",
+   "autor": "Rosario Orrego de Uribe",
+   "epub": "libros/orrego-desaliento.epub",
+   "bytes": 548867,
+   "sha": "aec5fdeec6aef00aa501a0c504774ff50c87030216c838264a9004e55657fb28",
+   "portada": "img/portadas/orrego-desaliento.jpg"
+  },
+  {
+   "id": "orrego-una-tumba-y-un-clavel-blanco",
+   "idioma": "es",
+   "titulo": "Una tumba y un clavel blanco",
+   "autor": "Rosario Orrego de Uribe",
+   "epub": "libros/orrego-una-tumba-y-un-clavel-blanco.epub",
+   "bytes": 431850,
+   "sha": "cd6d3441f6d42ff118c060fd0396ae98ed97360b355d651874f337446568bb8b",
+   "portada": "img/portadas/orrego-una-tumba-y-un-clavel-blanco.jpg"
+  },
+  {
+   "id": "orrego-a-la-libertad",
+   "idioma": "es",
+   "titulo": "A la libertad",
+   "autor": "Rosario Orrego de Uribe",
+   "epub": "libros/orrego-a-la-libertad.epub",
+   "bytes": 521511,
+   "sha": "80c368fb8e63598e709b08906e6dc5ce03b4e0ddddcffedb38ea0d6a4e2ee93e",
+   "portada": "img/portadas/orrego-a-la-libertad.jpg"
+  },
+  {
+   "id": "undurraga-el-te",
+   "idioma": "es",
+   "titulo": "El té",
+   "autor": "Lucrecia Undurraga Solar",
+   "epub": "libros/undurraga-el-te.epub",
+   "bytes": 511190,
+   "sha": "074531b1563dbae4b3a58a07aa8bd8175f39624c75ca91be33bbdf15936133ca",
+   "portada": "img/portadas/undurraga-el-te.jpg"
+  },
+  {
+   "id": "orrego-revista-enero-1874",
+   "idioma": "es",
+   "titulo": "Revista de la quincena, comienzos de 1874",
+   "autor": "Rosario Orrego de Uribe",
+   "epub": "libros/orrego-revista-enero-1874.epub",
+   "bytes": 502394,
+   "sha": "18b35daee68734ef52c55e1eeeaa4ce97b7eca46f9b799b20ea397566d43b2fd",
+   "portada": "img/portadas/orrego-revista-enero-1874.jpg"
+  },
+  {
+   "id": "orrego-revista-tomo-ii-pp264-272",
+   "idioma": "es",
+   "titulo": "Revista de la quincena, tomo II, pp. 264–272",
+   "autor": "Rosario Orrego de Uribe",
+   "epub": "libros/orrego-revista-tomo-ii-pp264-272.epub",
+   "bytes": 422831,
+   "sha": "a8f3da193a9d69d5d7a72ab69441af762cb5b4d4a14b3d24b69ec1312fc85a93",
+   "portada": "img/portadas/orrego-revista-tomo-ii-pp264-272.jpg"
+  },
+  {
+   "id": "orrego-revista-enero-1875",
+   "idioma": "es",
+   "titulo": "Revista de la quincena, enero de 1875",
+   "autor": "Rosario Orrego de Uribe",
+   "epub": "libros/orrego-revista-enero-1875.epub",
+   "bytes": 458831,
+   "sha": "3e0ee2b4730b4f5eddcbf6709d90feba4118d4858b4148778424e224e32e9dca",
+   "portada": "img/portadas/orrego-revista-enero-1875.jpg"
+  },
+  {
+   "id": "orrego-prospecto-revista-valparaiso",
+   "idioma": "es",
+   "titulo": "Prospecto de la Revista de Valparaíso",
+   "autor": "Rosario Orrego de Uribe",
+   "epub": "libros/orrego-prospecto-revista-valparaiso.epub",
+   "bytes": 473695,
+   "sha": "66a78c2c30a01632276c2df87c1e6adc9838459d71a2082489a13225e79a5e89",
+   "portada": "img/portadas/orrego-prospecto-revista-valparaiso.jpg"
+  },
+  {
+   "id": "orrego-el-temblor",
+   "idioma": "es",
+   "titulo": "El temblor",
+   "autor": "Rosario Orrego de Uribe",
+   "epub": "libros/orrego-el-temblor.epub",
+   "bytes": 430791,
+   "sha": "02c9ce0123927cdc8fdb357197d65309f9e4562b5cac815c770caf8eca25dc24",
+   "portada": "img/portadas/orrego-el-temblor.jpg"
+  },
+  {
+   "id": "barrie-mi-senora-nicotina",
+   "idioma": "es",
+   "titulo": "Mi señora Nicotina",
+   "autor": "J. M. Barrie",
+   "epub": "libros/barrie-mi-senora-nicotina.epub",
+   "bytes": 5526400,
+   "sha": "408a076436d3b1db5f290d897d0e1ebb9782c788dd79ccf4db84f25c2cca0e1d",
+   "portada": "img/portadas/barrie-mi-senora-nicotina.jpg"
+  },
+  {
+   "id": "undurraga-revista-semanal-junio-02-1877",
+   "idioma": "es",
+   "titulo": "Revista semanal, 2 de junio de 1877",
+   "autor": "Lucrecia Undurraga Solar",
+   "epub": "libros/undurraga-revista-semanal-junio-02-1877.epub",
+   "bytes": 481785,
+   "sha": "e6d3df0a70b77fe2f5dd70993b0f5ba3f8944fada89c20c105e77f32912be590",
+   "portada": "img/portadas/undurraga-revista-semanal-junio-02-1877.jpg"
+  },
+  {
+   "id": "undurraga-revista-semanal-julio-07-1877",
+   "idioma": "es",
+   "titulo": "Revista semanal, 7 de julio de 1877",
+   "autor": "Lucrecia Undurraga Solar",
+   "epub": "libros/undurraga-revista-semanal-julio-07-1877.epub",
+   "bytes": 466715,
+   "sha": "48b68cad370cca3a21ddaea6c85587a57b13aa0e7ddbae021427eca9ffc37f42",
+   "portada": "img/portadas/undurraga-revista-semanal-julio-07-1877.jpg"
+  },
+  {
+   "id": "nercasseau-utilidad-periodicos-literarios",
+   "idioma": "es",
+   "titulo": "Utilidad de los periódicos literarios",
+   "autor": "Enrique Nercasseau y Morán",
+   "epub": "libros/nercasseau-utilidad-periodicos-literarios.epub",
+   "bytes": 403202,
+   "sha": "c2e6a405259b22a463368c2e3921fb8fd35d5fdaa7b36e6bb3eb6ac958cb4f53",
+   "portada": "img/portadas/nercasseau-utilidad-periodicos-literarios.jpg"
+  },
+  {
+   "id": "undurraga-revista-semanal-mayo-26-1877",
+   "idioma": "es",
+   "titulo": "Revista semanal, 26 de mayo de 1877",
+   "autor": "Lucrecia Undurraga Solar",
+   "epub": "libros/undurraga-revista-semanal-mayo-26-1877.epub",
+   "bytes": 483987,
+   "sha": "f6abbc2a3169e013a9657ad1267875e4fa52909deba17fbabd791c874341e7db",
+   "portada": "img/portadas/undurraga-revista-semanal-mayo-26-1877.jpg"
+  },
+  {
+   "id": "revista-valparaiso-1898-al-lector",
+   "idioma": "es",
+   "titulo": "Al lector: Revista de Valparaíso (1898)",
+   "autor": "Los Directores de la Revista de Valparaíso",
+   "epub": "libros/revista-valparaiso-1898-al-lector.epub",
+   "bytes": 460289,
+   "sha": "f4f5db4c31b2e5debd0a09e1e3831a338a7b947f49d696f0eb21df8e37fd16d4",
+   "portada": "img/portadas/revista-valparaiso-1898-al-lector.jpg"
+  },
+  {
+   "id": "revista-valparaiso-1898-nuestra-primera-salida",
+   "idioma": "es",
+   "titulo": "Nuestra primera salida",
+   "autor": "Los Directores de la Revista de Valparaíso",
+   "epub": "libros/revista-valparaiso-1898-nuestra-primera-salida.epub",
+   "bytes": 473512,
+   "sha": "f00ed0fcc0298f862ae13280af710f0f92e543a2501588ba852623d97b3129ad",
+   "portada": "img/portadas/revista-valparaiso-1898-nuestra-primera-salida.jpg"
+  },
+  {
+   "id": "aviles-la-educacion-de-la-mujer",
+   "idioma": "es",
+   "titulo": "La educación de la mujer: Acción Femenina (1922)",
+   "autor": "Isabel Avilés",
+   "epub": "libros/aviles-la-educacion-de-la-mujer.epub",
+   "bytes": 558017,
+   "sha": "8883c5445a20101f373949056d21287d1873fd3d93087f7d22c6d5fb8ab16a01",
+   "portada": "img/portadas/aviles-la-educacion-de-la-mujer.jpg"
+  },
+  {
+   "id": "lisboa-modificacion-intelectual-de-la-mujer",
+   "idioma": "es",
+   "titulo": "Modificación intelectual de la mujer en el orden de los conocimientos",
+   "autor": "Emilia Lisboa",
+   "epub": "libros/lisboa-modificacion-intelectual-de-la-mujer.epub",
+   "bytes": 476880,
+   "sha": "900b871fd2b3e5f5b1cabd18b4899f699d45ef38f70b6e618d89dff6300c116a",
+   "portada": "img/portadas/lisboa-modificacion-intelectual-de-la-mujer.jpg"
+  },
+  {
+   "id": "lassabe-las-dos-pelucas",
+   "idioma": "es",
+   "titulo": "Las dos pelucas de la tía Melchora",
+   "autor": "Celeste Lassabe de Gassion",
+   "epub": "libros/lassabe-las-dos-pelucas.epub",
+   "bytes": 466487,
+   "sha": "b7e4374b8c5a06db32a0c70083b304304317b1f1693895b9bcb691d0bab4bc36",
+   "portada": "img/portadas/lassabe-las-dos-pelucas.jpg"
+  },
+  {
+   "id": "lassabe-el-collarcito-de-ambar",
+   "idioma": "es",
+   "titulo": "El collarcito de ámbar",
+   "autor": "Celeste Lassabe de Gassion",
+   "epub": "libros/lassabe-el-collarcito-de-ambar.epub",
+   "bytes": 419083,
+   "sha": "1fab1d3902e9b32ec9fa5b4c6433ad85af5cf40f1090c3887511c6fa0c1871e7",
+   "portada": "img/portadas/lassabe-el-collarcito-de-ambar.jpg"
+  },
+  {
+   "id": "lassabe-desposados",
+   "idioma": "es",
+   "titulo": "Desposados",
+   "autor": "Celeste Lassabe de Gassion",
+   "epub": "libros/lassabe-desposados.epub",
+   "bytes": 466037,
+   "sha": "1bf672031300bc17dccf1306672489d272c012537c63b76a2bae74f108f5e23b",
+   "portada": "img/portadas/lassabe-desposados.jpg"
+  },
+  {
+   "id": "lassabe-la-tabaquera",
+   "idioma": "es",
+   "titulo": "La tabaquera",
+   "autor": "Celeste Lassabe de Gassion",
+   "epub": "libros/lassabe-la-tabaquera.epub",
+   "bytes": 450521,
+   "sha": "8966a1790a8afdda0bab252605eb467f107b5f079aa55c0bdce2da6d1a7f135e",
+   "portada": "img/portadas/lassabe-la-tabaquera.jpg"
+  },
+  {
+   "id": "familia-nuestra-primera-palabra",
+   "idioma": "es",
+   "titulo": "Nuestra primera palabra: La Familia (1890)",
+   "autor": "La Redacción de La Familia",
+   "epub": "libros/familia-nuestra-primera-palabra.epub",
+   "bytes": 334120,
+   "sha": "965be9b026737deae762a46d2de2df188f35f1ea3c4231a4584e42ee47468e75",
+   "portada": "img/portadas/familia-nuestra-primera-palabra.jpg"
+  },
+  {
+   "id": "familia-ano-cumplido",
+   "idioma": "es",
+   "titulo": "Año cumplido: La Familia (1891)",
+   "autor": "La Redacción de La Familia",
+   "epub": "libros/familia-ano-cumplido.epub",
+   "bytes": 324275,
+   "sha": "750e6cc7bffe159dac7a3f946b33808733677beaac853e62810ed2c4fab0e36e",
+   "portada": "img/portadas/familia-ano-cumplido.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
@@ -7210,6 +7920,16 @@
    "bytes": 28745333,
    "sha": "b04cb1ed12d98de0affd0d8ac9ddebd52317e6b56edc65746dab953191ceb63c",
    "portada": "img/portadas/pyle-the-wonder-clock.jpg"
+  },
+  {
+   "id": "blasco-ibanez-la-reina-calafia",
+   "idioma": "es",
+   "titulo": "La reina Calafia",
+   "autor": "Vicente Blasco Ibáñez",
+   "epub": "libros/blasco-ibanez-la-reina-calafia.epub",
+   "bytes": 832185,
+   "sha": "231a2211779a19eeea8efd839f16c20dca659a1388ade73ee47466e99359a289",
+   "portada": "img/portadas/blasco-ibanez-la-reina-calafia.jpg"
   }
  ]
 }

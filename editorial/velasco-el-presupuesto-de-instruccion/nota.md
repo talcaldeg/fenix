@@ -1,0 +1,3 @@
+# Nota a esta edición
+
+Se cotejó la entrega I, «El presupuesto de instruccion», completa en las pp. [462]–469. El encabezado común «El Estado i la instruccion pública» se conserva con su número I. Se transcriben la firma y las dos notas al pie. Se mantiene la llamada (3) en la p. 466: no figura un texto para esa nota en las ocho páginas de la entrega. Se conservan «suprecion» e «inicitiva» del impreso, se unieron las palabras cortadas al final de línea y se sustituyeron las rayas de un inciso por paréntesis. «Fisiolojía de la música», que empieza tras la firma y una raya, es otra obra y no se incluye.

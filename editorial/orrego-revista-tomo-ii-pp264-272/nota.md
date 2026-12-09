@@ -1,0 +1,3 @@
+# Nota a esta edición
+
+Se cotejó el texto desde el encabezado de la p. 264 hasta la firma en la p. 272. El poema precedente, su fecha (30 de agosto de 1874) y su firma de R. J. Bustamante no forman parte de la crónica, como tampoco la nota de la Redacción y la entrega de *Una perla oriental* que la siguen. Se usa el año del tomo, sin atribuir a la crónica un día. Se mantienen los tres grupos de versos, las líneas de puntos del impreso, los dos versos citados de Espronceda, los diez puntos de la reseña del teatro y la firma. Las rayas de diálogo se sustituyen por comillas para la lectura digital. Los pasajes sobre la censura de comedias y la anécdota de la tertulia se reproducen como documento histórico y literario, no como normas vigentes ni consejo médico.

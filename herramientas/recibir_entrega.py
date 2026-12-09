@@ -34,6 +34,7 @@ import re
 import shutil
 import subprocess
 import sys
+import tempfile
 import urllib.request
 import zipfile
 from datetime import date
@@ -121,14 +122,17 @@ def desempacar(origen: Path) -> Path:
     # Un correo con varios zip comparte el hash: sin el sufijo, cada zip borraba al anterior
     # (Poe: «falta ficha.json» en dos de tres, 4-dic-2026).
     sufijo = hashlib.sha256(origen.name.encode("utf-8")).hexdigest()[:6]
-    destino = RAIZ / ".entregas" / f"{origen.stem.split('__')[0][:16]}-{sufijo}"
+    # Fuera de la copia, en el temporal corto: ids de 156 caracteres («villarino-diario-del-piloto-...»)
+    # dejan <id>/ficha.json en 167 y bajo .sesiones\<tema>\.entregas pasaban los 260 (9-dic-2026).
+    destino = Path(tempfile.gettempdir()) / "fx" / RAIZ.name / f"{origen.stem.split('__')[0][:16]}-{sufijo}"
     if destino.exists():
         shutil.rmtree(destino)
     with zipfile.ZipFile(origen) as z:
         z.extractall(destino)
     # Un zip de zips (tandas de Drive: «Undécima A», «5 pendientes de Jaime», 7-dic-2026): cada
-    # zip de adentro se abre en su carpeta, que libros_en recorre como un libro más.
-    for n, interno in enumerate(sorted(destino.glob("*.zip"))):
+    # zip de adentro se abre en su carpeta, que libros_en recorre como un libro más. Pueden venir
+    # en una subcarpeta («ZIP individuales/», tandas de Clodoveo, 9-dic-2026).
+    for n, interno in enumerate(sorted(destino.rglob("*.zip"))):
         tmp = destino / f"_z{n}"
         with zipfile.ZipFile(interno) as z:
             z.extractall(tmp)
@@ -139,6 +143,8 @@ def desempacar(origen: Path) -> Path:
             shutil.rmtree(tmp)
         else:
             tmp.rename(destino / interno.stem[:40])
+    for d in [p for p in destino.iterdir() if p.is_dir() and not any(p.iterdir())]:
+        d.rmdir()
     # El zip puede traer la carpeta <id>/ adentro o los archivos sueltos.
     hijos = [p for p in destino.iterdir() if p.is_dir() and p.name != "texto"]
     return hijos[0] if not (destino / "ficha.json").exists() and len(hijos) == 1 else destino
@@ -707,8 +713,13 @@ def main():
             r = f"FALLÓ: {e}"
         resumen.append((c.name, r))
     if any(r.startswith("listo") for _, r in resumen):
-        correr("node", "herramientas/revisar_duplicados.js")
-        correr("node", "herramientas/gen_estaticos.js")
+        # Un duplicado no se lleva el resumen ni la hoja de contacto: con todo el lote instalado, el
+        # error cortaba antes de decir qué quedó listo (cuadros repetidos de La Mujer, 9-dic-2026).
+        try:
+            correr("node", "herramientas/revisar_duplicados.js")
+            correr("node", "herramientas/gen_estaticos.js")
+        except RuntimeError as e:
+            print(f"\nDUPLICADOS (arreglar antes de publicar; gen_estaticos no corrió):\n{e}")
     for a_, _ in pares:
         if a_ not in usados:
             print(f"AVISO: --corregir no halló «{a_}» en ningún paquete")

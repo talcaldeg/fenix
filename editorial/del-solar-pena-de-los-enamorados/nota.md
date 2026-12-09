@@ -1,0 +1,3 @@
+# Nota a esta edición
+
+Se reproducen la advertencia, los 31 capítulos, las seis firmas al cierre de cada entrega y las tres referencias a Mariana de la versión publicada en *La Estrella de Chile*, año VII, números 344 a 349, del 10 de mayo al 14 de junio de 1874. La obra es una recreación de la leyenda de la Peña de los Enamorados de Antequera. Se respeta la perspectiva del narrador, sin presentarla como descripción histórica de las tradiciones que retrata. Se conservan grafías de época; las rayas del impreso se representan con comillas o comas según las normas de Proyecto Fénix. Se mantiene la separación de los versos y el texto interno del salmo.
