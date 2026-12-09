@@ -30,7 +30,7 @@
 //   libre (p. ej. una fotografía CC BY-SA de Commons): aviso dice la licencia.
 
 window.FENIX = {
-  actualizado: "7-dic-2026", // poner la fecha al cambiar el catálogo
+  actualizado: "9-dic-2026", // poner la fecha al cambiar el catálogo
   contacto: {
     // Destino de los formularios (FormSubmit). Cambiarlo aquí si se usa otra casilla.
     formularios: "https://formsubmit.co/ajax/talcaldeg@gmail.com",
@@ -17479,6 +17479,29 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Traducción íntegra del ensayo navideño, con sus cuatro láminas originales. Edición al cuidado de Benjamín Alcalde G.", "en": "Complete translation of the Christmas essay, with its four original plates. Edited by Benjamín Alcalde G."},
       parecidos: ["jammes-la-navidad-de-mis-hijos", "huysmans-el-barrio-de-notre-dame", "meynell-el-color-de-la-vida"]
+    },
+    {
+      id: "lyall-derrick-vaughan",
+      titulo: "Derrick Vaughan, novelista",
+      autor: "Edna Lyall",
+      anio: "1889",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Sydney Wharncliffe, abogado y amigo de Derrick Vaughan desde la infancia, se propone desmentir que el novelista haya llegado a la fama de la noche a la mañana. Derrick deja Londres para cuidar a su padre enfermo en Bath, donde escribe en las horas que le deja aquella convivencia. Su hermano gemelo, que vuelve de la guerra rodeado de admiradores, se compromete con Freda Merrifield, la joven a la que Derrick ama. Sydney cuenta lo que hubo detrás del éxito que los salones atribuyen a la suerte.", "en": "Sydney Wharncliffe, a barrister and Derrick Vaughan’s friend since childhood, wants to set the record straight about the novelist’s supposed overnight fame. Derrick leaves London to care for his ailing father in Bath, writing in the hours their life together leaves him. His twin brother returns from war to public admiration and becomes engaged to Freda Merrifield, the young woman Derrick loves. Sydney recounts what lay behind the success that drawing-room society puts down to luck."},
+      porque: {"es": "Quien escriba reconocerá la lucha de Derrick por conseguir un par de horas de trabajo y la mezcla de desaliento y tenacidad con que rehace un manuscrito. Hay también una segunda historia en la voz de Sydney: su admiración es sincera, pero su propio egoísmo le impide entender de inmediato lo que está viendo.", "en": "Anyone who writes will recognise Derrick’s struggle to secure a couple of hours of work and his mixture of discouragement and tenacity as he rebuilds a manuscript. There is a second story in Sydney’s voice: his admiration is sincere, but his own selfishness keeps him from immediately understanding what he sees."},
+      imagen: {"src": "img/portadas/lyall-derrick-vaughan.jpg", "credito": {"es": "Rembrandt, «Cristo y la adúltera», 1644, National Gallery, Londres", "en": "Rembrandt, “The Woman Taken in Adultery,” 1644, National Gallery, London"}, "url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Woman_taken_in_Adultery_(1644).jpg"},
+      citas: [
+        "Tengo la firme convicción de que En pugna fue la novela que lo sostuvo durante aquella época terrible de Ben Rhydding",
+        "A fin de cuentas, ¿cuál de las dos vidas merecía más ser vivida? ¿Cuál era más digna de admiración?",
+        "Y los días en una casa de campo equivalen a semanas en cualquier otro sitio.",
+        "En verdad, la carrera de un escritor es cosa curiosa, y nadie acertaba a explicar exactamente por qué el primer libro había fracasado y el segundo había triunfado."
+      ],
+      archivos: {"epub": "libros/lyall-derrick-vaughan.epub", "pdf": "libros/lyall-derrick-vaughan.pdf"},
+      fuente: {"texto": "Edna Lyall, Derrick Vaughan, Novelist. Londres: Methuen and Co., 1889, tirada del decimoctavo millar, ejemplar de la Universidad de Toronto (dominio público); transcripción de trabajo: PG 1665.", "url": "https://archive.org/details/derrickvaughanno00lyaluoft"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana íntegra y nueva. El cotejo con la edición de 1889 permitió recuperar la dedicatoria a Mary Davies y corregir el epígrafe del último capítulo.", "en": "New, complete Spanish translation. Comparison with the 1889 edition restored the dedication to Mary Davies and corrected the epigraph to the final chapter."},
+      parecidos: ["lyall-a-hardy-norseman", "austen-persuasion", "alcott-mujercitas"]
     }
   ],
 
