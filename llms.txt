@@ -496,6 +496,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Historia de una vida breve - Juliana Horatia Ewing (1885)](https://talcaldeg.github.io/fenix/libro/ewing-historia-de-una-vida-breve/) - Leonard quiere ser soldado, pero un accidente lo deja sin poder realizar sus planes. Descarga gratuita en EPUB y PDF.
 - [El león sociable - Frances Hodgson Burnett (1907)](https://talcaldeg.github.io/fenix/libro/burnett-el-leon-sociable/) - Un león se instala cerca de un pueblo con la esperanza de entrar en sociedad. Descarga gratuita en EPUB y PDF.
 - [La casa destartalada - Frances Hodgson Burnett (1906)](https://talcaldeg.github.io/fenix/libro/burnett-la-casa-destartalada/) - Cuando Cynthia recibe un castillo de muñecas, arrincona la casita vieja que perteneció a su abuela. Descarga gratuita en EPUB y PDF.
+- [Derrick Vaughan, novelista - Edna Lyall (1889)](https://talcaldeg.github.io/fenix/libro/lyall-derrick-vaughan/) - Sydney Wharncliffe, abogado y amigo de Derrick Vaughan desde la infancia, se propone desmentir que el novelista haya llegado a la fama de la noche a la mañana. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 
