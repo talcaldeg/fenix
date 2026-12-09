@@ -4812,6 +4812,16 @@
    "portada": "img/portadas/repplier-la-promesa-de-la-campana.jpg"
   },
   {
+   "id": "lyall-derrick-vaughan",
+   "idioma": "es",
+   "titulo": "Derrick Vaughan, novelista",
+   "autor": "Edna Lyall",
+   "epub": "libros/lyall-derrick-vaughan.epub",
+   "bytes": 434562,
+   "sha": "18aca1dee0e30985c13e8e462b70b34836e3a5e1081f7d672ee3a6f357d14603",
+   "portada": "img/portadas/lyall-derrick-vaughan.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
