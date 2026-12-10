@@ -37,7 +37,7 @@ traducción diga lo que dice el original** sin volverlo erróneo, ambiguo o de o
 ejemplo, que un término técnico, «sustancia», «naturaleza», «persona», «gracia», «mérito»,
 «sacramento», no cambie de sentido). Use el Catecismo local para ubicar la doctrina:
 
-    python "C:\Users\ASISTENTECOMERCIAL01\.claude\skills\auditar-teologia\fuentes\cic.py" "<nº o patrón>"
+    python "C:\Users\A\.claude\skills\auditar-teologia\fuentes\cic.py" "<nº o patrón>"
 
 Si el original dice algo que hoy se lee mal sin contexto (p. ej. una opinión de Agustín que la
 Iglesia no hizo suya), no lo cambie: anótelo en el informe para una posible nota del editor.

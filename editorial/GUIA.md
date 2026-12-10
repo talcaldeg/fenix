@@ -839,7 +839,7 @@ castellano llano.
 - **Citas bíblicas**: Nagai cita la Biblia en japonés antiguo («今日在りて明日炉に投げ入れらるる
   野の草をさえ...»). Toda cita bíblica se identifica (libro, capítulo, versículo) y va con la
   redacción de la Biblia de Navarra, obtenida con `python
-  C:\Users\ASISTENTECOMERCIAL01\Desktop\Personal\Claude\fenix_fuentes\biblia-navarra\navarra.py
+  C:\Users\A\Desktop\Personal\Claude\fenix_fuentes\biblia-navarra\navarra.py
   "Mt 6,30"` (nunca de memoria ni de la web), con «ustedes» y Él, Tú, Ti para Dios. Si Nagai
   abrevia o parafrasea, se traduce lo que él dice y la nota da el lugar con «Cf.». Cada cita
   lleva nota al pie `[^edN]: Mt 6, 30.` (o «Cf. Mt 6, 30.»). Numeración `ed1`, `ed2`... por
