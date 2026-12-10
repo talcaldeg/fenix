@@ -1746,7 +1746,7 @@ window.FENIX = {
       ],
       fuente: { texto: "Edición gratuita de la Oficina de Información del Opus Dei en opusdei.org, con la edición en papel de Ediciones Rialp (obra protegida por derechos de autor)", url: "https://opusdei.org/es-es/article/jesucristo-y-la-iglesia/" },
       delibris: { valor: 6, genero: "Pensamiento", url: "https://delibris.org/es/50-preguntas-sobre-jesus" },
-      parecidos: ["tardif-jesus-esta-vivo", "escriva-es-cristo-que-pasa", "unirse-a-jesus"]
+      parecidos: ["tardif-jesus-esta-vivo", "escriva-es-cristo-que-pasa"]
     },
     {
       id: "santos-evangelios-navarra",
@@ -19168,7 +19168,7 @@ window.FENIX = {
       fuente: {"texto": "El Crepúsculo, t. II, n.º 2, Santiago, 1 de junio de 1844, pp. 57–90. Biblioteca Nacional de Chile, MC0013078.", "url": "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0013078.pdf#page=2"},
       delibris: null,
       editorial: {"es": "Transcripción íntegra del impreso de 1844, con grafías de época y tildación actualizada.", "en": "Complete transcription of the 1844 printing, preserving period spelling with updated accents."},
-      parecidos: ["moro-utopia", "dante-monarquia", "belloc-europe-and-the-faith"]
+      parecidos: ["moro-utopia", "belloc-europe-and-the-faith"]
     },
     {
       id: "blasco-historia-de-teruel",
