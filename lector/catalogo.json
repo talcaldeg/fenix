@@ -5572,6 +5572,16 @@
    "portada": "img/portadas/marin-del-solar-elojio-historico-manuel-vicuna.jpg"
   },
   {
+   "id": "stevenson-virginibus-puerisque",
+   "idioma": "es",
+   "titulo": "Virginibus puerisque y otros ensayos",
+   "autor": "Robert Louis Stevenson",
+   "epub": "libros/stevenson-virginibus-puerisque.epub",
+   "bytes": 608042,
+   "sha": "58be0cf37560c7acd20983e2fd141a5a99c11e292b853abc205b40f27e22227a",
+   "portada": "img/portadas/stevenson-virginibus-puerisque.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",

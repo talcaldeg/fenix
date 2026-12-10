@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://talcaldeg.github.io/fenix/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://talcaldeg.github.io/fenix/dona/</loc>
@@ -46,7 +46,7 @@
   </url>
   <url>
     <loc>https://talcaldeg.github.io/fenix/categoria/ensayo/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://talcaldeg.github.io/fenix/categoria/ensayo/en/</loc>
@@ -3667,5 +3667,9 @@
   <url>
     <loc>https://talcaldeg.github.io/fenix/libro/winter-un-hada-de-navidad-y-otros-cuentos/leer/ilustraciones-del-impreso/</loc>
     <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://talcaldeg.github.io/fenix/libro/stevenson-virginibus-puerisque/</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
 </urlset>

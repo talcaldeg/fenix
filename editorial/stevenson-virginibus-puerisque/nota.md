@@ -1,0 +1,5 @@
+Estos doce ensayos se publicaron en Londres en 1881 en C. Kegan Paul & Co. La traducción parte del texto inglés de Chatto & Windus (1897), transcrito por David Price, y se cotejó con el facsímil de la primera edición. La dedicatoria a William Ernest Henley, que no figura en la transcripción de 1897, se tradujo del impreso de 1881.
+
+Se conservaron la estructura de los ensayos, sus epígrafes y las tres notas de Stevenson; se actualizaron la ortografía y la puntuación al verter la obra al castellano. La traducción fue preparada con ayuda de inteligencia artificial y cotejada contra sus fuentes. Las opiniones sobre costumbres, género e imperio pertenecen a su autor y a su tiempo. Se conserva «Greenville», nombre bajo el que Stevenson se refiere a sir Richard Grenville, capitán del Revenge; el violinista «Neil Gow» figura como Niel Gow en el catálogo de las National Galleries of Scotland.
+
+El texto original de Robert Louis Stevenson es de dominio público. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.
