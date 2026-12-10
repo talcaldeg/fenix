@@ -1,0 +1,3 @@
+Esta edición reproduce el texto castellano de Aureliano de Beruete y Moret publicado en Barcelona por Hijos de J. Thomas, en el número 6 de la serie *El arte en España*, sin fecha en el ejemplar catalogado. El volumen histórico contenía también versiones en francés e inglés; aquí se ofrece la sección castellana íntegra y las 48 láminas en el orden del impreso, con los pies en español y sus números históricos de catálogo.
+
+La preparación contó con ayuda de inteligencia artificial. Se cotejó la secuencia y la integridad de las láminas con la fuente digital y se normalizaron tildes antiguas. El texto y las imágenes históricas reproducidos son de dominio público. Esta edición digital puede copiarse y difundirse libremente.

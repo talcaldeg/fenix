@@ -1,0 +1,3 @@
+Andrés Bello pronunció este discurso el 17 de septiembre de 1843. Se transcribe el discurso íntegro, sin los actos protocolarios que lo rodean en el folleto de época. La fuente de texto es la reproducción de la Universidad de Chile. Se cotejaron la extensión y las lecturas dudosas con el facsímil de la Biblioteca Nacional de Chile. Se regularizaron la separación de palabras y los signos de la versión de lectura. No se añadieron prólogos, modernizaciones sustantivas ni notas de otros editores.
+
+Texto original de dominio público. Esta edición digital de Proyecto Fénix se puede copiar y difundir libremente. Preparada con ayuda de inteligencia artificial.

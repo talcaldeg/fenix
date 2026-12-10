@@ -1,0 +1,3 @@
+En 1844, Francisco Bilbao publicó en El Crepúsculo un ensayo sobre la herencia colonial y la vida pública chilena. Partió de una pregunta: ¿bastaba la independencia política si seguían en pie las viejas formas de autoridad? En educación, propiedad y libertad de cultos encontró sus pruebas. La voz que habla aquí es la de un polemista, no la de un cronista neutral.
+
+Esta edición reproduce el ensayo de junio de 1844, con sus epígrafes, la décima, las dos notas y la firma de Bilbao. Conserva grafías características de la época y regulariza tildes, espacios y puntuación tipográfica. No incorpora la defensa del autor ni notas de reediciones posteriores.
