@@ -5327,29 +5327,6 @@ window.FENIX = {
       parecidos: ["ortodoxia", "lope-de-vega-arte-nuevo-de-hacer-comedias", "chesterton-st-francis-of-assisi"]
     },
     {
-      id: "huidobro-mio-cid-campeador",
-      titulo: "Mío Cid Campeador. Hazaña",
-      autor: "Vicente Huidobro",
-      anio: "1929",
-      idioma: "es",
-      categoria: "novela",
-      recomendado: false,
-      resumen: {"es": "La vida de Rodrigo Díaz de Vivar contada de nuevo por el gran poeta chileno de la vanguardia, desde su concepción en Vivar hasta su victoria después de muerto ante los muros de Valencia. Huidobro llamó a este libro «Hazaña»: una épica en prosa que mezcla la crónica, el Cantar y el romancero con anacronismos, humor y metáforas de vanguardia, donde el joven Rodrigo es «el inventor insuperado del muchacho yankee, del futbolista y del cow-boy» y Babieca es un semidiós. Pasan la afrenta y la venganza, el amor por Jimena, la jura de Santa Gadea, el destierro, la toma de Valencia y la muerte del héroe. La carta del comienzo va dirigida a Douglas Fairbanks, que le había pedido datos sobre el Cid.", "en": "The life of Rodrigo Díaz de Vivar retold by Chile's great avant-garde poet, from his conception in Vivar to his victory after death before the walls of Valencia. Huidobro called this book a «Hazaña» (a «Feat»): a prose epic that blends chronicle, the Cantar and the ballads with anachronisms, humour and avant-garde metaphors, where young Rodrigo is «the unsurpassed inventor of the Yankee boy, the footballer and the cowboy» and Babieca is a demigod. Here are the insult and the revenge, the love for Jimena, the oath at Santa Gadea, the exile, the taking of Valencia and the hero's death. The opening letter is addressed to Douglas Fairbanks, who had asked him for material on the Cid."},
-      porque: {"es": "Para quien conoce el Cid de la escuela y quiere verlo con otros ojos: una épica de vanguardia que trata la fe, la guerra y el amor con ironía y desmesura, en una prosa que se lee rápido y sorprende en cada página. Ten en cuenta que hay escenas sexuales explícitas, lenguaje soez y burlas a lo sagrado y a otros pueblos propias de su tiempo.", "en": "For those who know the Cid from school and want to see him with new eyes: an avant-garde epic that treats faith, war and love with irony and excess, in a prose that reads fast and surprises on every page. Bear in mind that it has explicit sexual scenes, coarse language and mockery of sacred things and of other peoples typical of its time."},
-      imagen: {"src": "img/portadas/huidobro-mio-cid-campeador.jpg", "credito": {"es": "Marcos Hiráldez Acosta, «La jura de Santa Gadea», 1864", "en": "Marcos Hiráldez Acosta, «The Oath at Santa Gadea», 1864"}, "url": "https://commons.wikimedia.org/wiki/File:Jura_de_Santa_Gadea.jpg"},
-      citas: [
-        "Babieca es un semidiós. Pastará sobre el Olimpo hasta el fin de los tiempos.",
-        "El Cid es la fe. Un minuto de duda y el Cid se acaba, se deshace, se convierte en polvo.",
-        "En mi vida entendí de versos, pero ahora que estoy muerto y que paso como entre dos sueños, veo más claro que tú, porque solo entre sueños se ve claro.",
-        "Durante largos años el Cid fue España, España fue el Cid."
-      ],
-      archivos: {"epub": "libros/huidobro-mio-cid-campeador.epub", "pdf": "libros/huidobro-mio-cid-campeador.pdf"},
-      fuente: {"texto": "Primera edición, Madrid, Compañía Ibero-Americana de Publicaciones, 1929, escaneada por la Biblioteca Nacional de Chile en Memoria Chilena (dominio público)", "url": "https://www.memoriachilena.gob.cl/602/w3-article-67184.html"},
-      delibris: null,
-      editorial: {"es": "Edición digital de Proyecto Fénix sobre la primera edición (Madrid, 1929), con ortografía actualizada, diálogos entre comillas y el texto cotejado página por página contra el escaneo. Se omiten las ilustraciones de Ontañón. Edición al cuidado de Tomás Alcalde.", "en": "Proyecto Fénix digital edition based on the first edition (Madrid, 1929), with updated spelling, dialogue in quotation marks and the text checked page by page against the scan. Ontañón's illustrations are omitted. Edited by Tomás Alcalde."},
-      parecidos: ["cervantes-don-quijote", "lope-el-caballero-de-olmedo", "irving-cuentos-de-la-alhambra"]
-    },
-    {
       id: "burnett-el-jardin-secreto",
       titulo: "El jardín secreto",
       autor: "Frances Hodgson Burnett",
@@ -6888,28 +6865,6 @@ window.FENIX = {
       parecidos: ["etica-a-nicomaco", "apologia-de-socrates", "confesiones"]
     },
     {
-      id: "dante-la-flor",
-      titulo: "La flor",
-      autor: "Atribuido a Dante Alighieri",
-      anio: "siglo XIII",
-      idioma: "es",
-      categoria: "poesia",
-      recomendado: false,
-      resumen: {"es": "En 232 sonetos, un Amante trata de alcanzar la flor del jardín. Lo aconsejan Razón, Amigo y la Vieja; se le oponen los guardianes de la fortaleza. Es una recreación italiana medieval del Roman de la Rose, de atribución discutida.", "en": "In 232 sonnets, a Lover tries to reach the flower of the garden. Reason, Friend and the Old Woman offer counsel, and the keepers of the fortress stand in his way. A medieval Italian adaptation of the Roman de la Rose, of disputed authorship."},
-      porque: {"es": "Permite leer al poeta llamado Durante sin dar por resuelta su identidad, y seguir cómo rehízo en sonetos una extensa alegoría francesa.", "en": "Read the poet called Durante without taking his identity for granted, and see how he recast a long French allegory as sonnets."},
-      imagen: {"src": "img/portadas/dante-la-flor.jpg", "credito": {"es": "Anónimo, Ociosa guía al Amante a la puerta del jardín, Roman de la Rose, siglo XIV, Biblioteca Nacional de Gales, MS 5016D, f. 7r (CC0).", "en": "Anonymous, Idleness leads the Lover to the garden gate, Roman de la Rose, 14th century, National Library of Wales, MS 5016D, f. 7r (CC0)."}, "url": "https://commons.wikimedia.org/wiki/File:Roman_de_la_Rose_f._7r_(Oiseuse_leads_Lover_to_garden_gate).jpg"},
-      citas: [
-        "El dios de Amor me disparó con su arco",
-        "El dios de Amor me disparó con su arco porque miraba una flor que me agradaba, que Cortesía había plantado en el jardín de Placer.",
-        "Muchos saludos, señora, os traigo"
-      ],
-      archivos: {"epub": "libros/dante-la-flor.epub", "pdf": "libros/dante-la-flor.pdf"},
-      fuente: {"texto": "Il Fiore, ed. Ernesto Giacomo Parodi, Florencia, R. Bemporad y Figlio, 1922, pp. 3–119.", "url": "https://archive.org/details/ilfioreeildettodamoreparodi"},
-      delibris: null,
-      editorial: {"es": "Traducción de Proyecto Fénix de los 232 sonetos tal como se conservan; las lagunas se señalan. Autoría discutida.", "en": "Proyecto Fénix translation of the 232 sonnets as preserved, with gaps marked. Disputed authorship."},
-      parecidos: ["dante-la-divina-comedia", "confesiones", "ortodoxia"]
-    },
-    {
       id: "dante-dicho-de-amor",
       titulo: "Dicho de amor",
       autor: "Atribuido a Dante Alighieri",
@@ -7173,28 +7128,6 @@ window.FENIX = {
       fuente: {"texto": "Dante Alighieri, Epistole, ed. Ermenegildo Pistelli, en Le opere di Dante, Società Dantesca Italiana, Florencia, Bemporad, 1921.", "url": "https://archive.org/details/leoperedidantebarbi"},
       delibris: null,
       editorial: {"es": "Traducción de Proyecto Fénix del latín, con las trece cartas de Pistelli completas en lo conservado y atribuciones señaladas.", "en": "Proyecto Fénix translation from Latin, preserving the extant text of all thirteen letters in Pistelli and marking disputed attributions."},
-      parecidos: ["dante-la-divina-comedia", "confesiones", "ortodoxia"]
-    },
-    {
-      id: "dante-monarquia",
-      titulo: "Monarquía",
-      autor: "Dante Alighieri",
-      anio: "1313",
-      idioma: "es",
-      categoria: "ensayo",
-      recomendado: false,
-      resumen: {"es": "Dante examina si la humanidad necesita un gobierno universal para alcanzar la paz, qué derecho pudo tener Roma a ejercerlo y de quién recibe el emperador su autoridad. El tratado expone su teoría de los fines distintos del poder temporal y del espiritual, que le valió la condena: el libro fue quemado en 1329 y estuvo en el Índice hasta fines del siglo XIX.", "en": "Dante asks whether humanity needs a universal government to achieve peace, by what right Rome exercised it, and whence the emperor receives his authority. The treatise develops his account of the distinct ends of temporal and spiritual power."},
-      porque: {"es": "Permite leer los argumentos políticos de Dante en sus propios términos, junto a las tensiones entre Iglesia e Imperio que atraviesan la Comedia.", "en": "It gives Dante’s political arguments on their own terms, alongside the tensions between Church and Empire that run through the Comedy."},
-      imagen: {"src": "img/portadas/dante-monarquia.jpg", "credito": {"es": "Arte otoniano, Cristo recibe la catedral de Magdeburgo de manos de Otón I, hacia 962–968. The Metropolitan Museum of Art, 41.100.157 (dominio público).", "en": "Ottonian, Plaque with Christ Receiving Magdeburg Cathedral from Emperor Otto I, c. 962–968. The Metropolitan Museum of Art, 41.100.157 (public domain)."}, "url": "https://www.metmuseum.org/art/collection/search/467730"},
-      citas: [
-        "Deseo no solo henchirme sino dar fruto para el bien común",
-        "El conocimiento de la monarquía temporal es de suma utilidad y se halla muy escondido",
-        "Acometo, ciertamente, una obra ardua y superior a mis fuerzas"
-      ],
-      archivos: {"epub": "libros/dante-monarquia.epub", "pdf": "libros/dante-monarquia.pdf"},
-      fuente: {"texto": "Dante Alighieri, De Monarchia: The Oxford Text, ed. Edward Moore, Oxford, Clarendon Press, 1916, pp. 341–376.", "url": "https://archive.org/details/demonarchiaoxfor00dantuoft"},
-      delibris: null,
-      editorial: {"es": "Traducción de Proyecto Fénix del latín: tres libros íntegros, 45 capítulos según la división de la edición de Oxford.", "en": "Proyecto Fénix translation from Latin: all three books, in the 45 chapters of the Oxford edition."},
       parecidos: ["dante-la-divina-comedia", "confesiones", "ortodoxia"]
     },
     {
@@ -8582,7 +8515,7 @@ window.FENIX = {
       fuente: {"texto": "Montréal, Typographie de La Patrie, 1884. Facsímil del ejemplar de la Douglas Library, Queen’s University, reproducido por CIHM (07128).", "url": "https://commons.wikimedia.org/wiki/File:Le_drapeau_fant%C3%B4me_(microforme)_-_episode_historique_(IA_cihm_07128).pdf"},
       delibris: null,
       editorial: {"es": "Traducción española íntegra de la edición independiente de 1884. Conserva la disposición en verso y reproduce la leyenda benéfica de la portada.", "en": "Complete Spanish translation of the standalone 1884 edition. It retains the verse form and reproduces the original cover’s fundraising notice."},
-      parecidos: ["ercilla-la-araucana", "huidobro-mio-cid-campeador", "dario-cantos-de-vida-y-esperanza"]
+      parecidos: ["ercilla-la-araucana", "dario-cantos-de-vida-y-esperanza"]
     },
     {
       id: "meynell-diez-poemas-1913-1915",
@@ -11787,27 +11720,6 @@ window.FENIX = {
       parecidos: ["shakespeare-hamlet", "calderon-la-vida-es-sueno", "chesterton-heretics"]
     },
     {
-      id: "macdonald-lilith",
-      titulo: "Lilith: A Romance",
-      autor: "George MacDonald",
-      anio: "1895",
-      idioma: "en",
-      categoria: "novela",
-      recomendado: false,
-      resumen: {"es": "El joven señor Vane sigue a un cuervo a través de un espejo de su biblioteca. Encuentra a unos niños amenazados por gigantes y a Lilith, que convierte la promesa de libertad en una forma de dominio. Cada vez que cree haber entendido las reglas de ese mundo, sus decisiones vuelven a poner a prueba lo que entiende por ayudar a otros.", "en": "The young Mr Vane follows a raven through a mirror in his library. He finds children threatened by giants and Lilith, who turns the promise of freedom into a form of control. Whenever he thinks he has understood the rules of the place, his decisions test what he means by helping others."},
-      porque: {"es": "Para quien busca la fantasía más oscura y enigmática de MacDonald. Sus visiones de la muerte y la restauración forman una alegoría literaria, no una explicación doctrinal. Ten en cuenta que hay en el libro una esperanza de salvación final para todos, incluida Lilith, que la Iglesia no enseña (Catecismo, 1033-1035).", "en": "For readers interested in MacDonald’s darker, more enigmatic fantasy. Its visions of death and restoration form a literary allegory, not a statement of doctrine."},
-      imagen: {"src": "img/portadas/macdonald-lilith.jpg", "credito": {"es": "Arthur Hughes, «La dama de Shalott», siglo XIX", "en": "Arthur Hughes, “The Lady of Shalott,” 19th century"}, "url": "https://commons.wikimedia.org/wiki/File:The_Lady_of_Shalott_-_Arthur_Hughes.jpg"},
-      citas: [
-        "One bad apple may grow on the best tree",
-        "What matters it for me? I love them; and love works no evil.",
-        "She alone is free who would make free"
-      ],
-      archivos: {"epub": "libros/macdonald-lilith.epub", "pdf": "libros/macdonald-lilith.pdf"},
-      fuente: {"texto": "George MacDonald. Lilith: A Romance (1895), edición íntegra en inglés. Project Gutenberg, n.º 1640 (dominio público).", "url": "https://www.gutenberg.org/ebooks/1640"},
-      delibris: null,
-      parecidos: ["newman-the-dream-of-gerontius", "wilde-el-ruisenor-y-la-rosa", "chesterton-manalive"]
-    },
-    {
       id: "stowe-uncle-toms-cabin",
       titulo: "Uncle Tom’s Cabin",
       autor: "Harriet Beecher Stowe",
@@ -11849,28 +11761,6 @@ window.FENIX = {
       delibris: {"valor": 5, "genero": "Literatura", "url": "https://www.delibris.org/es/juana-de-arco-7"},
       editorial: {"es": "Edición digital del texto inglés de 1896. Se reúnen los dos tomos y sus 73 capítulos con los preliminares literarios y la conclusión.", "en": "Digital edition of the English text from 1896. The seventy-three chapters across both volumes, the original literary preliminaries, and the conclusion are preserved."},
       parecidos: ["manzoni-los-novios", "wallace-ben-hur", "ercilla-la-araucana"]
-    },
-    {
-      id: "elliott-life-of-father-hecker",
-      titulo: "Life of Father Hecker",
-      autor: "Walter Elliott",
-      anio: "1891",
-      idioma: "en",
-      categoria: "ensayo",
-      recomendado: false,
-      resumen: {"es": "Walter Elliott cuenta la vida de Isaac Thomas Hecker, fundador de los paulistas en Estados Unidos. Sigue al joven neoyorquino por su búsqueda religiosa, su entrada en la Iglesia católica, el trabajo misionero y la formación de una comunidad dedicada a evangelizar en su país. Cita diarios, cartas y recuerdos de sus compañeros.", "en": "Walter Elliott tells the life of Isaac Thomas Hecker, founder of the Paulists in the United States. He follows the young New Yorker through his religious search, his entry into the Catholic Church, his missionary work, and the formation of a community devoted to evangelisation in his own country. The account draws on diaries, letters, and the memories of his companions."},
-      porque: {"es": "Para quien se interesa por la manera en que una vocación personal terminó convirtiéndose en una institución. Elliott fue compañero de Hecker, de modo que el libro conserva la cercanía de un testimonio de primera generación. Ten en cuenta que la traducción francesa de esta biografía desató la controversia del «americanismo»: en la carta Testem benevolentiae (1899), León XIII rechazó algunas ideas difundidas a partir de ella, como restar valor a la obediencia y a la dirección espiritual, aunque no condenó a Hecker en persona.", "en": "For readers interested in how a personal vocation became an institution. Elliott was Hecker’s companion, giving the book the immediacy of a first-generation account."},
-      imagen: {"src": "img/portadas/elliott-life-of-father-hecker.jpg", "credito": {"es": "Anónimo, retrato fotográfico de Isaac Thomas Hecker, ca. 1887", "en": "Anonymous, photograph of Isaac Thomas Hecker, c. 1887"}, "url": "https://commons.wikimedia.org/wiki/File:Hecker3.jpg"},
-      citas: [
-        "May I always be humble, meek, prayerful, open to all men.",
-        "God never proposed to do by His direct action all that might be done in and through the Church.",
-        "This, I take it, was largely the meaning of Father Hecker’s oft-repeated teaching on the work of the Holy Ghost in souls."
-      ],
-      archivos: {"epub": "libros/elliott-life-of-father-hecker.epub", "pdf": "libros/elliott-life-of-father-hecker.pdf"},
-      fuente: {"texto": "Original inglés, The Columbus Press, Nueva York, 1891. Project Gutenberg n.º 18283.", "url": "https://www.gutenberg.org/ebooks/18283"},
-      delibris: null,
-      editorial: {"es": "Edición digital de Proyecto Fénix. La búsqueda religiosa de Isaac Thomas Hecker y los orígenes de los paulistas.", "en": "Proyecto Fénix digital edition. Isaac Thomas Hecker’s religious search and the beginnings of the Paulists."},
-      parecidos: ["confesiones", "buenaventura-leyenda-mayor", "introduccion-a-la-vida-devota"]
     },
     {
       id: "campbell-the-jesuits-1534-1921",
@@ -11937,28 +11827,6 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Edición digital de Proyecto Fénix. Con una memoria biográfica de A. F. Hewit.", "en": "Proyecto Fénix digital edition. With a biographical memoir by A. F. Hewit."},
       parecidos: ["introduccion-a-la-vida-devota", "marmion-vida-del-alma", "confesiones"]
-    },
-    {
-      id: "von-hugel-the-mystical-element-of-religion",
-      titulo: "The Mystical Element of Religion: As Studied in Saint Catherine of Genoa and Her Friends",
-      autor: "Friedrich von Hügel",
-      anio: "1908",
-      idioma: "en",
-      categoria: "ensayo",
-      recomendado: false,
-      resumen: {"es": "En dos volúmenes, Friedrich von Hügel estudia a Catalina de Génova, sus escritos y la comunidad que llevó su memoria y sus enseñanzas. El primero reconstruye las vidas de Catalina y Battista Vernazza y examina los testimonios que las transmiten. El segundo sitúa esa experiencia en discusiones sobre las fuentes literarias, la vida sacramental, la ascética y lo que distingue al misticismo del panteísmo.", "en": "In two volumes, Friedrich von Hügel examines Catherine of Genoa, her writings, and the community that preserved her memory and teachings. The first reconstructs the lives of Catherine and Battista Vernazza and examines the sources that transmit them. The second sets their experience within debates about literary sources, sacramental life, asceticism, and what distinguishes mysticism from pantheism."},
-      porque: {"es": "Para quien quiere ir más allá de una vida edificante y explorar cómo se reconstruye la experiencia mística a partir de testimonios, versiones y lecturas. Conviene empezar por los capítulos biográficos y acudir al segundo volumen cuando interese una cuestión concreta. Ten en cuenta que von Hügel estuvo cerca de los autores modernistas que san Pío X condenó en 1907; este libro no fue condenado, pero su lectura de la religión a partir de la experiencia conviene contrastarla con el Catecismo, y para la doctrina de santa Catalina sobre el purgatorio es mejor ir a su propio Tratado.", "en": "For readers who want to move beyond a devotional biography and explore how mystical experience is reconstructed from testimony, textual versions, and readings. Start with the biographical chapters and turn to the second volume for particular questions."},
-      imagen: {"src": "img/portadas/von-hugel-the-mystical-element-of-religion.jpg", "credito": {"es": "Jasper Francis Cropsey, «La costa de Génova», 1854.", "en": "Jasper Francis Cropsey, “The Coast of Genoa,” 1854."}, "url": "https://commons.wikimedia.org/wiki/File:Jasper_Francis_Cropsey_-_The_Coast_of_Genoa_-_Google_Art_Project.jpg"},
-      citas: [
-        "We have seen how all religiousness is ever called into life by some already existing religion.",
-        "Catherine’s teaching, as we have it, is, at first sight, strangely abstract and impersonal.",
-        "I conclude with three important points of difference and similarity between Catherine and Dionysius."
-      ],
-      archivos: {"epub": "libros/von-hugel-the-mystical-element-of-religion.epub", "pdf": "libros/von-hugel-the-mystical-element-of-religion.pdf"},
-      fuente: {"texto": "Obra original inglesa en dos volúmenes, J. M. Dent / E. P. Dutton, Londres y Nueva York, 1908. Project Gutenberg n.os 50205 y 50206.", "url": "https://www.gutenberg.org/ebooks/50205"},
-      delibris: null,
-      editorial: {"es": "Edición digital de Proyecto Fénix. Introducción, biografías, estudios críticos, tablas e índice de la edición histórica.", "en": "Proyecto Fénix digital edition. Introduction, biographies, critical studies, tables and index from the historical edition."},
-      parecidos: ["confesiones", "chesterton-st-thomas-aquinas", "marmion-vida-del-alma"]
     },
     {
       id: "callejo-musica-y-musicos-portorriquenos",
@@ -12815,28 +12683,6 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Edición digital de Proyecto Fénix. Antología de doctrina, historia, relatos y verso sobre el purgatorio.", "en": "Proyecto Fénix digital edition. An anthology of doctrine, history, stories, and verse on purgatory."},
       parecidos: ["marmion-vida-del-alma", "introduccion-a-la-vida-devota", "confesiones"]
-    },
-    {
-      id: "wishart-a-short-history-of-monks-and-monasteries",
-      titulo: "A Short History of Monks and Monasteries",
-      autor: "Alfred Wesley Wishart",
-      anio: "1900",
-      idioma: "en",
-      categoria: "ensayo",
-      recomendado: false,
-      resumen: {"es": "Wishart recorre la historia del monacato desde los primeros ermitaños y las comunidades de Oriente hasta la Reforma. Describe la organización, las reglas y el lugar de las órdenes en la educación y la vida social. Su lectura, escrita en 1900 desde una perspectiva protestante, distingue entre momentos de renovación y de decadencia.", "en": "Wishart surveys monasticism from its early hermits and Eastern communities to the Reformation. He describes the organisation and rules of religious orders and their place in education and social life. His account, written in 1900 from a Protestant perspective, distinguishes periods of renewal and decline."},
-      porque: {"es": "Para obtener una visión de conjunto antes de entrar en la historia de una orden concreta. Resulta útil como introducción histórica; sus valoraciones de los siglos medievales no son las de una historia actual.", "en": "For a broad view before reading about any particular order. It is useful as a historical introduction; its judgments on the Middle Ages are those of its day, not those of a current history."},
-      imagen: {"src": "img/portadas/wishart-a-short-history-of-monks-and-monasteries.jpg", "credito": {"es": "Eugène Viollet-le-Duc, plano histórico de la abadía de San Galo, siglo XIX", "en": "Eugène Viollet-le-Duc, historical plan of the Abbey of Saint Gall, nineteenth century"}, "url": "https://commons.wikimedia.org/wiki/File:Plan.abbaye.Saint.Gall.png"},
-      citas: [
-        "They had their routine of prayers, of fasts and of labors, like the Christian monks of the middle ages.",
-        "Each monk wore a close fitting tunic and a white goatskin upper garment which was never laid aside at meals or in bed, but only at the Eucharist.",
-        "Here the hermit and the monk of the monastery meet on common ground."
-      ],
-      archivos: {"epub": "libros/wishart-a-short-history-of-monks-and-monasteries.epub", "pdf": "libros/wishart-a-short-history-of-monks-and-monasteries.pdf"},
-      fuente: {"texto": "Original inglés, Albert Brandt, Trenton, 1900. Project Gutenberg n.º 13206.", "url": "https://www.gutenberg.org/ebooks/13206"},
-      delibris: null,
-      editorial: {"es": "Edición digital de Proyecto Fénix. La vida monástica desde sus orígenes hasta la Reforma.", "en": "Proyecto Fénix digital edition. Monastic life from its origins to the Reformation."},
-      parecidos: ["buenaventura-leyenda-mayor", "chesterton-st-thomas-aquinas", "chesterton-st-francis-of-assisi"]
     },
     {
       id: "maccaffrey-history-of-the-catholic-church",
@@ -13868,50 +13714,6 @@ window.FENIX = {
       fuente: {"texto": "Miscelánea impresa por Henry Pepwell, Londres, 1521; edición histórica de Edmund G. Gardner, 1910, íntegra en Project Gutenberg n.º 4544.", "url": "https://www.gutenberg.org/ebooks/4544"},
       delibris: null,
       editorial: {"es": "Edición digital de Proyecto Fénix. Siete tratados místicos ingleses. Edición de Edmund G. Gardner.", "en": "Proyecto Fénix digital edition. Seven early English mystical treatises, edited by Edmund G. Gardner."},
-      parecidos: ["introduccion-a-la-vida-devota", "buenaventura-leyenda-mayor", "marmion-vida-del-alma"]
-    },
-    {
-      id: "underhill-practical-mysticism",
-      titulo: "Practical Mysticism",
-      autor: "Evelyn Underhill",
-      anio: "1914",
-      idioma: "en",
-      categoria: "ensayo",
-      recomendado: false,
-      resumen: {"es": "Escrita al inicio de la Primera Guerra Mundial, esta introducción se pregunta qué significaría contemplar en medio de la vida ordinaria. Underhill empieza por la atención al mundo y pasa al recogimiento, la meditación, el amor, la voluntad y distintas formas de contemplación.", "en": "Written at the start of the First World War, this introduction asks what contemplation might mean in ordinary life. Underhill begins with attention to the world and moves through recollection, meditation, love, will, and different forms of contemplation."},
-      porque: {"es": "Para quien asocia la mística con fenómenos excepcionales: Underhill pone el acento en la atención sostenida y en no confundir impresiones pasajeras con conocimiento espiritual. El prefacio explica por qué decidió publicar en pleno estallido de la guerra. Ten en cuenta que Underhill era anglicana y que aquí presenta la contemplación casi sin hablar de Cristo, de la gracia ni de los sacramentos: no es una guía de oración católica, y para eso conviene acudir a santa Teresa o a san Juan de la Cruz.", "en": "For readers who associate mysticism with exceptional phenomena, Underhill stresses sustained attention and warns against confusing passing impressions with spiritual knowledge. The preface explains why she went ahead with publication as war broke out."},
-      imagen: {"src": "img/portadas/underhill-practical-mysticism.jpg", "credito": {"es": "William Blake, The Ancient of Days, frontispicio de Europe a Prophecy (1794)", "en": "William Blake, The Ancient of Days, frontispiece to Europe a Prophecy (1794)"}, "url": "https://commons.wikimedia.org/wiki/File:Blake_ancient_of_days.jpg"},
-      citas: [
-        "Contemplation does not mean abject surrender to every \"mystical\" impression that comes in.",
-        "You can, if you choose to turn your attention that way, learn to look out of them.",
-        "Even your own emotional life will provide you with the ideas of love, joy, peace, mercy, conflict, desire."
-      ],
-      archivos: {"epub": "libros/underhill-practical-mysticism.epub", "pdf": "libros/underhill-practical-mysticism.pdf"},
-      fuente: {"texto": "Original inglés de 1914; testigo estadounidense E. P. Dutton, Nueva York, 1915, Project Gutenberg n.º 21774.", "url": "https://www.gutenberg.org/ebooks/21774"},
-      delibris: null,
-      editorial: {"es": "Edición digital de Proyecto Fénix. Una introducción a la vida contemplativa para lectores no especialistas.", "en": "Proyecto Fénix digital edition. An introduction to contemplative life for non-specialists."},
-      parecidos: ["introduccion-a-la-vida-devota", "marmion-vida-del-alma", "buenaventura-leyenda-mayor"]
-    },
-    {
-      id: "underhill-the-essentials-of-mysticism",
-      titulo: "The Essentials of Mysticism, and Other Essays",
-      autor: "Evelyn Underhill",
-      anio: "1920",
-      idioma: "en",
-      categoria: "ensayo",
-      recomendado: false,
-      resumen: {"es": "Underhill reúne ensayos sobre qué distingue a la mística, la oración, la creación artística y la vida de una comunidad. La segunda mitad incluye estudios de Plotino, el Espejo de las almas simples, Ángela de Foligno, Juliana de Norwich, Teresa de Lisieux y Lucie-Christine.", "en": "Underhill gathers essays on the nature of mysticism, prayer, artistic creation, and communal life. The second half includes studies of Plotinus, The Mirror of Simple Souls, Angela of Foligno, Julian of Norwich, Thérèse of Lisieux, and Lucie-Christine."},
-      porque: {"es": "Para comparar cómo describe Underhill experiencias y textos de épocas muy distintas. Sus estudios enseñan tanto sobre los autores que lee como sobre la manera en que se estudiaba la mística a principios del siglo XX. Ten en cuenta que Underhill era anglicana y que reúne bajo la palabra «mística» autores muy distintos: Plotino no es cristiano, y el Espejo de las almas simples es obra de Margarita Porete, cuyas tesis rechazó el Concilio de Vienne (1311-1312). Se leen como objeto de estudio, no como guía espiritual.", "en": "For comparing how Underhill describes experiences and texts from very different times. The essays illuminate both the writers she reads and the way mysticism was studied in the early twentieth century."},
-      imagen: {"src": "img/portadas/underhill-the-essentials-of-mysticism.jpg", "credito": {"es": "Anónimo, copia manuscrita del Mirouer des simples âmes de Marguerite Porete, f. 92v–93r, Bibliothèque du Château de Chantilly", "en": "Anonymous, manuscript copy of Marguerite Porete’s Mirouer des simples âmes, fols. 92v–93r, Bibliothèque du Château de Chantilly"}, "url": "https://commons.wikimedia.org/wiki/File:Marguerite_Porete,_Mirouer_des_simples_%C3%A2mes,_Chantilly_BDC_MS0157,_097_f.92v-93r.jpg"},
-      citas: [
-        "Again, on its personal side mysticism is a department of psychology.",
-        "Do we not find expressed there both the individual longing and the corporate responsibility of the mystic?",
-        "So, too, that deep sense of a divine companionship which many ardent souls achieve in prayer is a true if transitory experience of illumination."
-      ],
-      archivos: {"epub": "libros/underhill-the-essentials-of-mysticism.epub", "pdf": "libros/underhill-the-essentials-of-mysticism.pdf"},
-      fuente: {"texto": "Original inglés, E. P. Dutton, Nueva York, 1920; Project Gutenberg n.º 74203.", "url": "https://www.gutenberg.org/ebooks/74203"},
-      delibris: null,
-      editorial: {"es": "Edición digital de Proyecto Fénix. Nueve secciones de ensayos y semblanzas comparadas.", "en": "Proyecto Fénix digital edition. Nine sections of comparative essays and profiles."},
       parecidos: ["introduccion-a-la-vida-devota", "buenaventura-leyenda-mayor", "marmion-vida-del-alma"]
     },
     {
@@ -17900,28 +17702,6 @@ window.FENIX = {
       parecidos: ["moratin-el-si-de-las-ninas", "alcott-mujercitas", "sarmiento-recuerdos-de-provincia"]
     },
     {
-      id: "barros-grez-la-iglesia-y-el-estado",
-      titulo: "La iglesia y el estado",
-      autor: "Daniel Barros Grez",
-      anio: "1883",
-      idioma: "es",
-      categoria: "teatro",
-      recomendado: false,
-      resumen: {"es": "En el pórtico de una catedral, Satanás y Cojuelo intentan impedir el matrimonio de Estado y Libertad. En su lugar preparan la boda de Estado e Iglesia, cuyo desenlace pone a prueba tanto la fe como el uso del poder civil.", "en": "At a cathedral porch, Satan and Cojuelo try to stop the marriage of State and Liberty and arrange a union between Church and State instead."},
-      porque: {"es": "La boda alegórica convierte un debate chileno sobre Iglesia y Estado en una escena en que cada personaje pone a prueba su propio oficio.", "en": "The allegorical wedding turns a Chilean debate about Church and State into a play in which each character is tested."},
-      imagen: {"src": "img/portadas/barros-grez-la-iglesia-y-el-estado.jpg", "credito": {"es": "Cubierta del impreso original de 1883, Biblioteca Nacional de Chile, MC0036293; patrimonio cultural común.", "en": "Original 1883 cover, National Library of Chile, MC0036293; public domain."}, "url": "https://www.memoriachilena.gob.cl/602/w3-article-9688.html"},
-      citas: [
-        "vuestra arma es la mansedumbre",
-        "la voz de la razon",
-        "No os separeis jamas de mi palabra escrita"
-      ],
-      archivos: {"epub": "libros/barros-grez-la-iglesia-y-el-estado.epub", "pdf": "libros/barros-grez-la-iglesia-y-el-estado.pdf"},
-      fuente: {"texto": "Santiago de Chile, Imprenta Cervantes, 1883. Facsímil de Memoria Chilena, Biblioteca Nacional de Chile, MC0036293, 33 hojas", "url": "https://www.memoriachilena.gob.cl/602/w3-article-9688.html"},
-      delibris: null,
-      editorial: {"es": "Original íntegro: reparto, acto único de veintisiete escenas, parlamentos, acotaciones y coros. Se conservan grafías y lecturas del impreso.", "en": "Complete Spanish original with its cast, single act of twenty-seven scenes, stage directions, and choruses."},
-      parecidos: ["moratin-el-si-de-las-ninas", "alcott-mujercitas", "sarmiento-recuerdos-de-provincia"]
-    },
-    {
       id: "barros-grez-discurso-academia-bellas-letras",
       titulo: "Discurso de incorporación en la Academia de Bellas Letras",
       autor: "Daniel Barros Grez",
@@ -18007,28 +17787,6 @@ window.FENIX = {
       fuente: {"texto": "Revista de Santiago, tomo III, número 1, Santiago, Librería Central de Augusto Raymond, 1873, pp. 90–94. Facsímil de Memoria Chilena, Biblioteca Nacional de Chile, MC0072450; entrega íntegra de la crónica", "url": "https://www.memoriachilena.gob.cl/602/w3-article-349403.html"},
       delibris: null,
       editorial: {"es": "Original castellano completo, desde el título y fecha impresos hasta la firma. Se mantiene la grafía histórica.", "en": "Complete Spanish original, including its printed date and signature, with historical spelling retained."},
-      parecidos: ["moratin-el-si-de-las-ninas", "alcott-mujercitas", "sarmiento-recuerdos-de-provincia"]
-    },
-    {
-      id: "matta-poeta-i-sacerdote",
-      titulo: "Poeta i sacerdote",
-      autor: "Guillermo Matta",
-      anio: "1873",
-      idioma: "es",
-      categoria: "poesia",
-      recomendado: false,
-      resumen: {"es": "A partir de El año terrible de Víctor Hugo, Matta imagina una respuesta en verso al sacerdote que llama ateo al poeta. Al Dios que atribuye a la Iglesia, Matta opone una religión natural «sin iglesias i sin rito», propia del deísmo liberal de su tiempo.", "en": "Drawing on Victor Hugo's L'Année terrible, Matta imagines a poet's reply in verse to a priest who calls him an atheist. Against the God he attributes to the Church, Matta sets a natural religion «without churches or rites», typical of the liberal deism of his day."},
-      porque: {"es": "El poema convierte el paisaje en arquitectura religiosa: los astros y los montes son los pilares del templo que imagina.", "en": "Stars and mountains become the pillars of the poet's imagined temple."},
-      imagen: {"src": "img/portadas/matta-poeta-i-sacerdote.jpg", "credito": {"es": "Rembrandt, «Filósofo en meditación», 1632", "en": "Rembrandt, “Philosopher in Meditation”, 1632"}, "url": "https://commons.wikimedia.org/wiki/File:Rembrandt-Philosophe_en_méditation-1632-Louvre.jpg"},
-      citas: [
-        "En ese libro oscuro i luminoso",
-        "Que tiene astros i montes por pilares",
-        "De época aciaga fórmula visible"
-      ],
-      archivos: {"epub": "libros/matta-poeta-i-sacerdote.epub", "pdf": "libros/matta-poeta-i-sacerdote.pdf"},
-      fuente: {"texto": "Revista de Santiago, tomo III, número 1, Santiago, Librería Central de Augusto Raymond, 1872–1873, pp. 661–664. Facsímil de Memoria Chilena, Biblioteca Nacional de Chile, MC0072360; poema completo en pp. 661–664", "url": "https://www.memoriachilena.gob.cl/602/w3-article-349272.html"},
-      delibris: null,
-      editorial: {"es": "Original castellano íntegro; siete secciones, 89 versos y firma. Se conserva la grafía histórica.", "en": "Complete Spanish original: seven sections, eighty-nine lines of verse, and the author's signature."},
       parecidos: ["moratin-el-si-de-las-ninas", "alcott-mujercitas", "sarmiento-recuerdos-de-provincia"]
     },
     {
@@ -19392,7 +19150,6 @@ window.FENIX = {
     { ids: ["bulwer-lytton-the-last-days-of-pompeii", "bulwer-lytton-the-last-of-the-barons"], porque: "dos novelas históricas distintas de Bulwer-Lytton: Pompeya (1834) y los barones de la guerra de las Dos Rosas (1843)" },
     { ids: ["oliphant-the-doctors-family", "oliphant-a-country-gentleman-and-his-family"], porque: "dos novelas distintas de Margaret Oliphant" },
     { ids: ["gasquet-breaking-with-the-past", "gasquet-the-eve-of-the-reformation"], porque: "dos libros distintos del cardenal Gasquet sobre la Reforma inglesa" },
-    { ids: ["underhill-practical-mysticism", "underhill-the-essentials-of-mysticism"], porque: "dos libros distintos de Evelyn Underhill: Practical Mysticism (1914) y The Essentials of Mysticism and Other Essays (1920)" },
     { ids: ["mora-respuesta-sobre-los-mayorazgos-de-chile", "lastarria-discurso-cuestion-de-mayorazgos"], porque: "textos distintos sobre los mayorazgos: la respuesta atribuida a Mora (1828) y el discurso de Lastarria (1850)" },
     { ids: ["mora-respuesta-sobre-los-mayorazgos-de-chile", "prado-jaraquemada-los-actuales-poseedores-de-mayorazgos-de-chile"], porque: "dos alegatos opuestos de la polémica de los mayorazgos: la memoria de los poseedores (1827) y la respuesta atribuida a Mora (1828)" },
     { ids: ["lastarria-mocion-reforma-ley-electoral", "lastarria-errazuriz-bases-de-la-reforma"], porque: "textos distintos: la moción de Lastarria sobre la ley electoral (1849) y el programa Bases de la reforma, con Errázuriz (1850)" },

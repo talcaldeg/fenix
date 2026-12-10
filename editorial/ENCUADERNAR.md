@@ -16,8 +16,8 @@ principio y el visto bueno al final; entre medio, no le preguntes ni le pidas na
   sitio bloqueado, el cuadro, Delibris, una cita que no logras cotejar), sáltalo, anótalo en la
   sección «Pendiente para Fénix» del `INFORME.md` y sigue: Fénix lo completa al recibirlo.
 - Entrega lo que tengas: un paquete con pendientes anotados sirve; uno que no llega, no.
-- Solo te detienes por los tres filtros del paso 2 (ya está, tiene derechos, es moralmente
-  malo), y se lo dices en dos líneas.
+- Solo te detienes por los tres filtros del paso 2 (ya está, tiene derechos, su valoración
+  moral es menor que 5, de Delibris o estimada por ti), y se lo dices en dos líneas.
 - No hagas commit ni push al repo de Fénix: la entrega va solo por `herramientas/entregar.py`.
 
 ## 0. Pregunta primero
@@ -67,10 +67,21 @@ Detente y avísale a tu usuario en cuanto falle uno de estos filtros:
      copian.
 3. **Valoración moral.** Si el libro está en `buscados`, ya se revisó: usa su `delibris` y no
    busques más. Si no, búscalo en Delibris (https://www.delibris.org/es/, buscador por título).
-   Sirve si tiene 5 o 6 sobre 6. Si no está reseñado o no puedes abrir Delibris, estima tú con
-   este criterio: sin escenas sexuales, sin inmoralidad presentada como buena y sin doctrina
-   contraria a la fe o la moral de la Iglesia católica. Si tienes una duda, no le preguntes a tu
-   usuario: sigue, pon `delibris` en `null` y explica la duda en el INFORME; Fénix decide.
+   Sirve si tiene 5 o 6 sobre 6; con 4 o menos, no se hace. Si no está reseñado o no puedes
+   abrir Delibris, estima tú la nota que le pondría Delibris (de 1 a 6) y sigue solo si es 5 o
+   6. No sirve, aunque sea un clásico o tenga valor histórico, un libro que:
+   - tenga escenas sexuales, aunque sean alegóricas, o lenguaje soez;
+   - se burle de lo sagrado, de la Iglesia o del clero, o defienda una religión natural «sin
+     iglesias», el deísmo o el anticlericalismo;
+   - presente como buena una inmoralidad (adulterio, suicidio, venganza);
+   - enseñe algo contrario a la doctrina católica: salvación final de todos, modernismo,
+     mística sin Iglesia o mezclada con otras religiones, tesis condenadas (un libro que estuvo
+     en el Índice cuenta así);
+   - cuente la historia de la Iglesia o de los santos desde una mirada que la desacredita.
+   Una sátira, una novela de época o un ensayo político sirven si nada de lo anterior es su
+   tono o su tesis. Si con eso dudas entre 4 y 5, no lo hagas: díselo a tu usuario en dos
+   líneas y proponle otro libro de `buscados`. Si es 5 o 6, pon `delibris` en `null` y en el
+   INFORME tu nota y por qué, en dos líneas.
 
 ## 3. Elige la vía más barata (en este orden)
 
@@ -206,7 +217,7 @@ va en los dos idiomas, aunque el libro sea de uno solo.
   `imagen` el cuadro que propones (con `url` si la conoces; si no, `null`) y anótalo en
   «Pendiente para Fénix».
 - `gutenberg`: el número del libro si vas por la vía A (entonces no hay `texto/` ni `epub`).
-- `delibris`: `null` si no está reseñado; entonces explica tu estimación en el INFORME.
+- `delibris`: `null` si no está reseñado; entonces da tu nota estimada (5 o 6) y su porqué en el INFORME.
 - `editorial`: qué hizo Fénix (vías B, C y D); `null` en la vía A.
 - `versionDe`: el `id` de la ficha de Fénix si entregas esa obra en otro idioma; en ese caso
   bastan `titulo`, `autor`, `anio`, `idioma`, `resumen`, `porque`, `imagen`, `citas`, `fuente`,

@@ -1342,16 +1342,6 @@
    "portada": "img/portadas/thompson-shelley.jpg"
   },
   {
-   "id": "huidobro-mio-cid-campeador",
-   "idioma": "es",
-   "titulo": "Mío Cid Campeador. Hazaña",
-   "autor": "Vicente Huidobro",
-   "epub": "libros/huidobro-mio-cid-campeador.epub",
-   "bytes": 756179,
-   "sha": "6b14825a70d408f20d870ae9abacc7a010cd2643db9942ed9528536c251bbcf7",
-   "portada": "img/portadas/huidobro-mio-cid-campeador.jpg"
-  },
-  {
    "id": "burnett-el-jardin-secreto",
    "idioma": "es",
    "titulo": "El jardín secreto",
@@ -1832,16 +1822,6 @@
    "portada": "img/portadas/aristoteles-metafisica.jpg"
   },
   {
-   "id": "dante-la-flor",
-   "idioma": "es",
-   "titulo": "La flor",
-   "autor": "Atribuido a Dante Alighieri",
-   "epub": "libros/dante-la-flor.epub",
-   "bytes": 560031,
-   "sha": "05854a7a6ed526d2f072aa3d906d76075e2c10400ae56ef52a83e258de5c6591",
-   "portada": "img/portadas/dante-la-flor.jpg"
-  },
-  {
    "id": "dante-dicho-de-amor",
    "idioma": "es",
    "titulo": "Dicho de amor",
@@ -1960,16 +1940,6 @@
    "bytes": 436255,
    "sha": "68f3245ff5d65fc30f38c5c444dddd613b20634e4614e6f911ea2597d99d6f22",
    "portada": "img/portadas/dante-cartas.jpg"
-  },
-  {
-   "id": "dante-monarquia",
-   "idioma": "es",
-   "titulo": "Monarquía",
-   "autor": "Dante Alighieri",
-   "epub": "libros/dante-monarquia.epub",
-   "bytes": 459843,
-   "sha": "01578d50d6f277112af4af787da64d27eb987b40442d3f2884c80e9089b59dd0",
-   "portada": "img/portadas/dante-monarquia.jpg"
   },
   {
    "id": "teresa-conceptos-del-amor-de-dios",
@@ -3322,16 +3292,6 @@
    "portada": "img/portadas/twain-personal-recollections-of-joan-of-arc.jpg"
   },
   {
-   "id": "elliott-life-of-father-hecker",
-   "idioma": "en",
-   "titulo": "Life of Father Hecker",
-   "autor": "Walter Elliott",
-   "epub": "libros/elliott-life-of-father-hecker.epub",
-   "bytes": 922243,
-   "sha": "48df5675cf2b7c49a022ad999271f7b0297f3de9960271f34fc4df9d2c7c746b",
-   "portada": "img/portadas/elliott-life-of-father-hecker.jpg"
-  },
-  {
    "id": "campbell-the-jesuits-1534-1921",
    "idioma": "en",
    "titulo": "The Jesuits, 1534–1921",
@@ -3360,16 +3320,6 @@
    "bytes": 1009635,
    "sha": "e0df1ae12b3416cf5968b2c8873de5ba7503a839d73fc15ee1841d69979fce5b",
    "portada": "img/portadas/baker-sermons.jpg"
-  },
-  {
-   "id": "von-hugel-the-mystical-element-of-religion",
-   "idioma": "en",
-   "titulo": "The Mystical Element of Religion: As Studied in Saint Catherine of Genoa and Her Friends",
-   "autor": "Friedrich von Hügel",
-   "epub": "libros/von-hugel-the-mystical-element-of-religion.epub",
-   "bytes": 1348776,
-   "sha": "7592c707fa104ea364bdbdfef9aaad655898a79347e81bd15d1626f0dd78705a",
-   "portada": "img/portadas/von-hugel-the-mystical-element-of-religion.jpg"
   },
   {
    "id": "catherine-of-genoa-treatise-on-purgatory",
@@ -3530,16 +3480,6 @@
    "bytes": 861758,
    "sha": "d19c9a8ae4a11632f93a00793c25ebb6d87a177322c362b44e550aefb423e5aa",
    "portada": "img/portadas/sadlier-purgatory-doctrinal-historical-and-poetical.jpg"
-  },
-  {
-   "id": "wishart-a-short-history-of-monks-and-monasteries",
-   "idioma": "en",
-   "titulo": "A Short History of Monks and Monasteries",
-   "autor": "Alfred Wesley Wishart",
-   "epub": "libros/wishart-a-short-history-of-monks-and-monasteries.epub",
-   "bytes": 1210141,
-   "sha": "9309bb93da3ea2014d0c8eec49e618c99d3044460a8a5401da7ea9d2bcdcb283",
-   "portada": "img/portadas/wishart-a-short-history-of-monks-and-monasteries.jpg"
   },
   {
    "id": "maccaffrey-history-of-the-catholic-church",
@@ -3770,26 +3710,6 @@
    "bytes": 518530,
    "sha": "cf93eb4b34a633f054469ddc794c6efa37994ccb9fd7ea504989fd3fdedb532b",
    "portada": "img/portadas/pepwell-the-cell-of-self-knowledge.jpg"
-  },
-  {
-   "id": "underhill-practical-mysticism",
-   "idioma": "en",
-   "titulo": "Practical Mysticism",
-   "autor": "Evelyn Underhill",
-   "epub": "libros/underhill-practical-mysticism.epub",
-   "bytes": 620819,
-   "sha": "aba4e89e2fd49e6c1d61bdd41200e05bf718c6b73995d5cd793f2fadaa90d620",
-   "portada": "img/portadas/underhill-practical-mysticism.jpg"
-  },
-  {
-   "id": "underhill-the-essentials-of-mysticism",
-   "idioma": "en",
-   "titulo": "The Essentials of Mysticism, and Other Essays",
-   "autor": "Evelyn Underhill",
-   "epub": "libros/underhill-the-essentials-of-mysticism.epub",
-   "bytes": 822813,
-   "sha": "70f5ffdaba3b873c915669cf7407add061098344032eeabab9ff4a4bbf528892",
-   "portada": "img/portadas/underhill-the-essentials-of-mysticism.jpg"
   },
   {
    "id": "trotter-parables-of-the-cross",
@@ -5002,16 +4922,6 @@
    "portada": "img/portadas/barros-grez-la-numeracion-en-la-antigua-india.jpg"
   },
   {
-   "id": "barros-grez-la-iglesia-y-el-estado",
-   "idioma": "es",
-   "titulo": "La iglesia y el estado",
-   "autor": "Daniel Barros Grez",
-   "epub": "libros/barros-grez-la-iglesia-y-el-estado.epub",
-   "bytes": 408139,
-   "sha": "ecf85dbfd580d53c50ac68cbd8a036313447c72be48c6d8505e87e0bb93f0be9",
-   "portada": "img/portadas/barros-grez-la-iglesia-y-el-estado.jpg"
-  },
-  {
    "id": "barros-grez-discurso-academia-bellas-letras",
    "idioma": "es",
    "titulo": "Discurso de incorporación en la Academia de Bellas Letras",
@@ -5050,16 +4960,6 @@
    "bytes": 431861,
    "sha": "ba1f7996ccbb8424643a6b727f4ea7465d71deb6e21d307f676b92b9ad223cb5",
    "portada": "img/portadas/velasco-revista-julio-1873.jpg"
-  },
-  {
-   "id": "matta-poeta-i-sacerdote",
-   "idioma": "es",
-   "titulo": "Poeta i sacerdote",
-   "autor": "Guillermo Matta",
-   "epub": "libros/matta-poeta-i-sacerdote.epub",
-   "bytes": 370142,
-   "sha": "4b358a7ed54bc7de491c594bae63c30e161044b4f7eb5e88935625d490f7a541",
-   "portada": "img/portadas/matta-poeta-i-sacerdote.jpg"
   },
   {
    "id": "matta-apoteosis-del-sabio",
@@ -6840,16 +6740,6 @@
    "bytes": 582447,
    "sha": "b680a6a1941989214e1a333e1f7571ac25c99a05e630e82b6a8dd4c6ff7eaca0",
    "portada": "img/portadas/goldsmith-she-stoops-to-conquer.jpg"
-  },
-  {
-   "id": "macdonald-lilith",
-   "idioma": "en",
-   "titulo": "Lilith: A Romance",
-   "autor": "George MacDonald",
-   "epub": "libros/macdonald-lilith.epub",
-   "bytes": 722396,
-   "sha": "3d108c0457f0489148aa232fefb118ae40af0586be6b579f24f084dd81e74fab",
-   "portada": "img/portadas/macdonald-lilith.jpg"
   },
   {
    "id": "stowe-uncle-toms-cabin",
