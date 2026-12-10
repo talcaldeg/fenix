@@ -783,10 +783,11 @@ PORTADA_Y_NOTAS = """async () => {
   for (const c of cajas) {
     if (Math.abs(c.getBoundingClientRect().bottom - tx.getBoundingClientRect().bottom) > 3) { fallas.push('una caja de notas no llega al pie de la página'); break; }
     // Nada de texto bajo la caja en su página (él, 25-nov-2026), ni palabra partida al cortar: la palabra pasa
-    // entera a la página siguiente (él, 2-dic-2026: el guion a mano dejaba «contrar-»).
+    // entera a la página siguiente (él, 2-dic-2026: el guion a mano dejaba «contrar-»), con sus comillas y signos
+    // pegados (él, 10-dic-2026: «insiste: «» con la comilla sola al pie).
     const s = c.nextElementSibling, rs = s && [...s.getClientRects()].find(x => x.height > 1);
     if (rs && Math.floor((rs.left - tx.getBoundingClientRect().left + 2) / paso) === col(c) && rs.top > c.getBoundingClientRect().top) fallas.push(`hay texto bajo la caja de notas (columna ${col(c)})`);
-    if (c.previousElementSibling && c.previousElementSibling.classList.contains('lx-corta') && s && s.classList.contains('lx-sigue') && /[\\p{L}-]$/u.test(c.previousElementSibling.textContent) && /^\\p{L}/u.test(s.textContent))
+    if (c.previousElementSibling && c.previousElementSibling.classList.contains('lx-corta') && s && s.classList.contains('lx-sigue') && /\\S$/u.test(c.previousElementSibling.textContent) && /^\\S/u.test(s.textContent))
       fallas.push(`palabra partida al pie (columna ${col(c)})`);
     // Un título nunca queda último de su página, sobre las notas (él, Otro Cristo, 3-dic-2026).
     const pe = c.previousElementSibling;

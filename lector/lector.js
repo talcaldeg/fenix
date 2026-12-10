@@ -1747,8 +1747,10 @@
         }
         // Se parte el bloque donde cae el carácter k, o se pone la caja antes de él si empieza ahí.
         // Corte dentro de una palabra: la palabra entera pasa a la página siguiente. Con un guion a mano el
-        // corte caía donde no hay sílaba («contrar-», él, 2-dic-2026).
-        while (k > 0 && k < plano.texto.length && /[\p{L}­]/u.test(plano.texto[k - 1]) && /[\p{L}­]/u.test(plano.texto[k])) k--;
+        // corte caía donde no hay sílaba («contrar-», él, 2-dic-2026). La palabra va con sus comillas y signos
+        // pegados: el «» de apertura quedaba solo al pie («insiste: «», Marmion, 10-dic-2026).
+        const pega = ch => ch === " " || /\S/.test(ch);
+        while (k > 0 && k < plano.texto.length && pega(plano.texto[k - 1]) && pega(plano.texto[k])) k--;
         // Un título nunca queda último de su página, sobre las notas: pasa a la siguiente con el texto que
         // encabeza (él, Otro Cristo, 3-dic-2026). Corte justo después de un título o dentro de él: sube a su comienzo.
         for (let vez = 0; vez < 4 && k > 0 && k < plano.texto.length; vez++) {
