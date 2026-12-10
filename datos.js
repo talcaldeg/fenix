@@ -30,7 +30,7 @@
 //   libre (p. ej. una fotografía CC BY-SA de Commons): aviso dice la licencia.
 
 window.FENIX = {
-  actualizado: "9-dic-2026", // poner la fecha al cambiar el catálogo
+  actualizado: "10-dic-2026", // poner la fecha al cambiar el catálogo
   contacto: {
     // Destino de los formularios (FormSubmit). Cambiarlo aquí si se usa otra casilla.
     formularios: "https://formsubmit.co/ajax/talcaldeg@gmail.com",
@@ -19194,6 +19194,28 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Texto íntegro cotejado con el impreso autónomo de 1843: cubierta, quince páginas, epígrafe, cita de la Revista Católica y tres versos.", "en": "Complete text checked against the standalone 1843 printing: cover, fifteen pages, epigraph, quotation from Revista Católica and three lines of verse."},
       parecidos: ["introduccion-a-la-vida-devota", "historia-de-un-alma", "benson-la-amistad-de-cristo"]
+    },
+    {
+      id: "stevenson-virginibus-puerisque",
+      titulo: "Virginibus puerisque y otros ensayos",
+      autor: "Robert Louis Stevenson",
+      anio: "1881",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Doce ensayos sobre el matrimonio, la juventud, el ocio, la muerte, la pintura y los placeres de caminar. Stevenson pasa de las confidencias al retrato satírico y de la anécdota a la reflexión moral. Cierran el volumen dos miradas sobre el encanto y el temor que despiertan la naturaleza y los cambios de la vida urbana.", "en": "Twelve essays on marriage, youth, idleness, death, painting, and the pleasures of walking. Stevenson moves between confidences and comic portraits, and from anecdote to moral reflection. The collection closes with two explorations of the fascination and fear inspired by nature and urban change."},
+      porque: {"es": "Para quien quiera conocer al Stevenson ensayista, su humor vuelve memorables hasta los asuntos más cotidianos. Sus páginas sobre el ocio y el paseo invitan a mirar de otro modo el tiempo ordinario.", "en": "For readers who want to meet Stevenson the essayist, whose humour makes even ordinary matters memorable. The pages on idleness and walking invite a different view of everyday time."},
+      imagen: {"src": "img/portadas/stevenson-virginibus-puerisque.jpg", "credito": {"es": "John Singer Sargent, «Retrato de Robert Louis Stevenson», 1887, Taft Museum of Art. Reproducción de dominio público, Art Renewal Center vía Wikimedia Commons.", "en": "John Singer Sargent, Portrait of Robert Louis Stevenson, 1887, Taft Museum of Art. Public-domain reproduction, Art Renewal Center via Wikimedia Commons."}, "url": "https://commons.wikimedia.org/wiki/File:Robert_Louis_Stevenson_by_Sargent.jpg"},
+      citas: [
+        "No hay deber que tengamos en tan poco como el de ser felices.",
+        "Porque viajar con esperanza es mejor que llegar, y el verdadero éxito es el trabajo.",
+        "Y, sin embargo, lo verdaderamente admirable es más bien la mente que llevamos dentro, que reúne para su deleite estos detalles dispersos"
+      ],
+      archivos: {"epub": "libros/stevenson-virginibus-puerisque.epub", "pdf": "libros/stevenson-virginibus-puerisque.pdf"},
+      fuente: {"texto": "Primera edición, C. Kegan Paul & Co., Londres, 1881 (facsímil de University of California Libraries); testigo textual de Chatto & Windus, 1897, transcrito por David Price.", "url": "https://archive.org/details/buspuerisstevvirginirich"},
+      delibris: null,
+      editorial: {"es": "Traducción directa del inglés revisada frente al impreso de 1881; se restituye la dedicatoria.", "en": "A new translation from English, checked against the 1881 first edition, with its dedication restored."},
+      parecidos: ["chesterton-robert-louis-stevenson", "hazlitt-characters-of-shakespeares-plays", "chesterton-fancies-versus-fads"]
     }
   ],
 

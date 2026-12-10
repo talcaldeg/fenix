@@ -879,6 +879,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Memoria dirigida al Sr. Marquez de Loreto, Virey y Capitan General de las Provincias del Rio de La Plata - Francisco de Viedma (1836)](https://talcaldeg.github.io/fenix/libro/viedma-memoria-dirigida-al-sr-marquez-de-loreto-virey-y-capitan-general-de-las-provincias-del-rio-de-la-plata/) - Viedma expone al virrey los resultados y las dificultades de los asentamientos españoles en la Patagonia, con observaciones sobre su abastecimiento y porvenir. Descarga gratuita en EPUB y PDF.
 - [Discurso de Angostura - Simón Bolívar (1819)](https://talcaldeg.github.io/fenix/libro/bolivar-discurso-angostura/) - Ante el Congreso reunido en Angostura, Simón Bolívar devuelve la autoridad que ejercía y expone sus propuestas de organización para la nueva república. Descarga gratuita en EPUB y PDF.
 - [Elojio histórico del Ilustrísimo señor don Manuel Vicuña - Mercedes Marín del Solar (1843)](https://talcaldeg.github.io/fenix/libro/marin-del-solar-elojio-historico-manuel-vicuna/) - Tras la muerte del primer arzobispo de Santiago, Mercedes Marín del Solar repasa su formación, su labor como misionero y su atención a los heridos de la batalla de Maipú. Descarga gratuita en EPUB y PDF.
+- [Virginibus puerisque y otros ensayos - Robert Louis Stevenson (1881)](https://talcaldeg.github.io/fenix/libro/stevenson-virginibus-puerisque/) - Doce ensayos sobre el matrimonio, la juventud, el ocio, la muerte, la pintura y los placeres de caminar. Descarga gratuita en EPUB y PDF.
 
 ## Sitio
 
