@@ -25310,6 +25310,11 @@ window.FENIX = {
     { id: "juan-de-la-cruz-poesias", porque: "el índice solo cruza con las «Poesías» de Juan Ramón Jiménez, otra obra" }
   ],
   distintos: [
+    { ids: ["bello-discurso-inaugural-universidad-de-chile", "bello-fundacion-instituto-nacional-1813"], porque: "discursos distintos: la inauguración de la Universidad de Chile y la historia de la fundación del Instituto Nacional" },
+    { ids: ["senado-proclama-instituto-nacional-1819", "instituto-nacional-reglamento-1843"], porque: "documentos distintos: la proclama del Senado de 1819 y el reglamento de 1843" },
+    { ids: ["barros-grez-formacion-galerias", "grez-las-bellas-artes-en-chile-1889"], porque: "obras distintas: el proyecto de galerías y museo de Barros Grez, y el estudio de Grez de 1889" },
+    { ids: ["reglamento-academia-pintura-santiago-1849", "contrata-ciccarelli-academia-pintura-1848"], porque: "documentos distintos: el reglamento de la Academia y el contrato de su director" },
+    { ids: ["reglamento-academia-pintura-santiago-1849", "reglamento-observatorio-astronomico-santiago-1864"], porque: "reglamentos de instituciones distintas: la Academia de Pintura y el Observatorio Astronómico" },
     { ids: ["pereda-bocetos-al-temple-tipos-trashumantes", "pereda-tipos-y-paisajes"], porque: "obras distintas de Pereda: Bocetos al temple con Tipos trashumantes, y Tipos y paisajes" },
     { ids: ["thackeray-the-great-hoggarty-diamond", "thackeray-the-history-of-pendennis"], porque: "novelas distintas de Thackeray: Samuel Titmarsh y el gran diamante Hoggarty, y Pendennis" },
     { ids: ["galdos-la-novela-en-el-tranvia", "galdos-realidad-novela-en-cinco-jornadas"], porque: "obras distintas de Galdós: el cuento de 1871 y la novela dialogada de 1889" },
