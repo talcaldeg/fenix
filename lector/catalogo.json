@@ -5962,6 +5962,506 @@
    "portada": "img/portadas/van-dyke-el-cuarto-rey-mago.jpg"
   },
   {
+   "id": "montt-resena-biblioteca-santiago",
+   "idioma": "es",
+   "titulo": "Reseña histórica de la Biblioteca Nacional de Santiago de Chile",
+   "autor": "Luis Montt Montt",
+   "epub": "libros/montt-resena-biblioteca-santiago.epub",
+   "bytes": 1573184,
+   "sha": "b4fe4c95d110d5acf52857f2c91359f5e7d7fba46a447ac4b5383bb482ca1c27",
+   "portada": "img/portadas/montt-resena-biblioteca-santiago.jpg"
+  },
+  {
+   "id": "memorial-profesores-1909",
+   "idioma": "es",
+   "titulo": "Memorial sobre la situación económica de los profesores i personal administrativo de la instrucción secundaria de hombres",
+   "autor": "Comité de Profesores",
+   "epub": "libros/memorial-profesores-1909.epub",
+   "bytes": 1550121,
+   "sha": "dbdc1ce7918877cf9025b911fdddcd018c5cc193df449a77d74f579c3638398d",
+   "portada": "img/portadas/memorial-profesores-1909.jpg"
+  },
+  {
+   "id": "chile-lei-3654-educacion-primaria",
+   "idioma": "es",
+   "titulo": "Lei N.º 3.654 sobre Educación Primaria Obligatoria",
+   "autor": "República de Chile",
+   "epub": "libros/chile-lei-3654-educacion-primaria.epub",
+   "bytes": 391225,
+   "sha": "fe5a76d17106d2b33856c597920bf772781f650675bf8f8d170dd3a90d494990",
+   "portada": "img/portadas/chile-lei-3654-educacion-primaria.jpg"
+  },
+  {
+   "id": "la-union-primera-piedra-biblioteca-nacional",
+   "idioma": "es",
+   "titulo": "La colocación de la primera piedra del palacio de la Biblioteca Nacional",
+   "autor": "La Unión (redacción sin firma)",
+   "epub": "libros/la-union-primera-piedra-biblioteca-nacional.epub",
+   "bytes": 3215631,
+   "sha": "2aca59a5a2257a0436a9992c5918abd7e356cb3cb82eb8033557a23f8d38827a",
+   "portada": "img/portadas/la-union-primera-piedra-biblioteca-nacional.jpg"
+  },
+  {
+   "id": "silva-cruz-asociacion-bibliografica-panamericana",
+   "idioma": "es",
+   "titulo": "La Asociación Bibliográfica Pan-Americana",
+   "autor": "Carlos Silva Cruz",
+   "epub": "libros/silva-cruz-asociacion-bibliografica-panamericana.epub",
+   "bytes": 497539,
+   "sha": "bb8397f8ff0afc4bca9a177e48d6554123c507cda869958a1f4bf4f61d05a067",
+   "portada": "img/portadas/silva-cruz-asociacion-bibliografica-panamericana.jpg"
+  },
+  {
+   "id": "senado-proclama-instituto-nacional-1819",
+   "idioma": "es",
+   "titulo": "El Senado a los padres de familia: proclama sobre el restablecimiento del Instituto Nacional",
+   "autor": "Senado Conservador de Chile",
+   "epub": "libros/senado-proclama-instituto-nacional-1819.epub",
+   "bytes": 411543,
+   "sha": "5e77954db2fde4e8f696a0fdcffd9d2871ec1b2b54d37a4ff757bff6abbc33cf",
+   "portada": "img/portadas/senado-proclama-instituto-nacional-1819.jpg"
+  },
+  {
+   "id": "instituto-nacional-reglamento-1843",
+   "idioma": "es",
+   "titulo": "Reglamento para el Instituto Nacional (1843)",
+   "autor": "Instituto Nacional de Chile",
+   "epub": "libros/instituto-nacional-reglamento-1843.epub",
+   "bytes": 440077,
+   "sha": "caee225dc1124a694b19df18218f0b541a17711090f6351e9be90deeaedc0afe",
+   "portada": "img/portadas/instituto-nacional-reglamento-1843.jpg"
+  },
+  {
+   "id": "bello-fundacion-instituto-nacional-1813",
+   "idioma": "es",
+   "titulo": "La fundación del Instituto Nacional de Chile en 1813: discurso histórico",
+   "autor": "Emilio Bello",
+   "epub": "libros/bello-fundacion-instituto-nacional-1813.epub",
+   "bytes": 582047,
+   "sha": "3740696ea04c65000853c276b97647f47b520ac06b1446cb2b1720031385e336",
+   "portada": "img/portadas/bello-fundacion-instituto-nacional-1813.jpg"
+  },
+  {
+   "id": "velazquez-resena-sociedad-instruccion-primaria",
+   "idioma": "es",
+   "titulo": "Reseña histórica de la Sociedad de Instrucción Primaria de Santiago, 1856–1873",
+   "autor": "Alberto Velázquez",
+   "epub": "libros/velazquez-resena-sociedad-instruccion-primaria.epub",
+   "bytes": 437399,
+   "sha": "178f9c48c2dd458816fdf428a88de6334265524ccf68cfc5403a888984261a1f",
+   "portada": "img/portadas/velazquez-resena-sociedad-instruccion-primaria.jpg"
+  },
+  {
+   "id": "salas-educacion-primaria-obligatoria-1910",
+   "idioma": "es",
+   "titulo": "La educación primaria obligatoria (conferencia de 1910)",
+   "autor": "Darío Salas",
+   "epub": "libros/salas-educacion-primaria-obligatoria-1910.epub",
+   "bytes": 359022,
+   "sha": "1cda6efc7346a882b154aebe88a46eca7c5806eecc5a0c70efe100adcf68fb01",
+   "portada": "img/portadas/salas-educacion-primaria-obligatoria-1910.jpg"
+  },
+  {
+   "id": "blanco-proyecto-museo-bellas-artes",
+   "idioma": "es",
+   "titulo": "Proyecto de un Museo de Bellas Artes",
+   "autor": "José Miguel Blanco",
+   "epub": "libros/blanco-proyecto-museo-bellas-artes.epub",
+   "bytes": 371046,
+   "sha": "db5a1fe38c578c5981ccce289a89320d269514968776615f171deeaa94682dd0",
+   "portada": "img/portadas/blanco-proyecto-museo-bellas-artes.jpg"
+  },
+  {
+   "id": "mackenna-origen-museo-de-copias",
+   "idioma": "es",
+   "titulo": "El origen del «Museo de Copias»",
+   "autor": "Alberto Mackenna Subercaseaux",
+   "epub": "libros/mackenna-origen-museo-de-copias.epub",
+   "bytes": 372551,
+   "sha": "121d61fa5e7269afa2e0fcf419c5be7ab12ea249be1d0c97784f6cc99c58026d",
+   "portada": "img/portadas/mackenna-origen-museo-de-copias.jpg"
+  },
+  {
+   "id": "barros-grez-formacion-galerias",
+   "idioma": "es",
+   "titulo": "De la formación de galerías de Bellas Artes y de un museo de industria y de costumbres nacionales",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-formacion-galerias.epub",
+   "bytes": 410281,
+   "sha": "d631b043f373a36c54606ff797390431adc1405d89891f4ed116d7d2851e8182",
+   "portada": "img/portadas/barros-grez-formacion-galerias.jpg"
+  },
+  {
+   "id": "blanco-dibujo-ensenanza-colegios",
+   "idioma": "es",
+   "titulo": "Dibujo: su enseñanza en los colegios",
+   "autor": "José Miguel Blanco",
+   "epub": "libros/blanco-dibujo-ensenanza-colegios.epub",
+   "bytes": 367753,
+   "sha": "8620f758c3d4d798c05e59878a9813e6b2612a154b58c0b8ef3e24ca36f0cdb7",
+   "portada": "img/portadas/blanco-dibujo-ensenanza-colegios.jpg"
+  },
+  {
+   "id": "arias-memoria-escuela-bellas-artes-1908",
+   "idioma": "es",
+   "titulo": "Memoria histórica de la Escuela de Bellas Artes de Santiago de Chile",
+   "autor": "Virginio Arias Cruz",
+   "epub": "libros/arias-memoria-escuela-bellas-artes-1908.epub",
+   "bytes": 588159,
+   "sha": "7a1cea7cf805e423b7602be2c2c089be1937c483b47443feac4e1ccc3a4473ba",
+   "portada": "img/portadas/arias-memoria-escuela-bellas-artes-1908.jpg"
+  },
+  {
+   "id": "amunategui-apuntes-bellas-artes",
+   "idioma": "es",
+   "titulo": "Apuntes sobre lo que han sido las Bellas Artes en Chile",
+   "autor": "Miguel Luis Amunátegui",
+   "epub": "libros/amunategui-apuntes-bellas-artes.epub",
+   "bytes": 401195,
+   "sha": "8c50b837e900c0780983b09603dad2a213697623d807fdd92194d7e055088cd3",
+   "portada": "img/portadas/amunategui-apuntes-bellas-artes.jpg"
+  },
+  {
+   "id": "subercaseaux-ensenanza-bellas-artes-industriales",
+   "idioma": "es",
+   "titulo": "La enseñanza de las Bellas Artes y de las Artes Industriales",
+   "autor": "Ramón Subercaseaux Vicuña",
+   "epub": "libros/subercaseaux-ensenanza-bellas-artes-industriales.epub",
+   "bytes": 1563015,
+   "sha": "76548b5b034dbc2ceb487dbf0a8c18f1184def18da6353ad865b2b1ff8e2ee5b",
+   "portada": "img/portadas/subercaseaux-ensenanza-bellas-artes-industriales.jpg"
+  },
+  {
+   "id": "lira-bellas-artes-en-chile",
+   "idioma": "es",
+   "titulo": "Las Bellas Artes en Chile (estudio de Pedro Lira)",
+   "autor": "Pedro Lira",
+   "epub": "libros/lira-bellas-artes-en-chile.epub",
+   "bytes": 321689,
+   "sha": "9e2ac2813df727d915bb5b089b32b6f87c49d952e0c464c4cf33f77935c28af4",
+   "portada": "img/portadas/lira-bellas-artes-en-chile.jpg"
+  },
+  {
+   "id": "grez-antonio-smith-historia-paisaje",
+   "idioma": "es",
+   "titulo": "Antonio Smith: historia del paisaje en Chile",
+   "autor": "Vicente Grez",
+   "epub": "libros/grez-antonio-smith-historia-paisaje.epub",
+   "bytes": 513111,
+   "sha": "d389c6ac753f24535df614b5c0cb6b0f70063c4c64e4c8f279ac10240fc70530",
+   "portada": "img/portadas/grez-antonio-smith-historia-paisaje.jpg"
+  },
+  {
+   "id": "gonzalez-ensenanza-del-dibujo-1906",
+   "idioma": "es",
+   "titulo": "La enseñanza del dibujo (conferencia de 1906)",
+   "autor": "Juan Francisco González Escobar",
+   "epub": "libros/gonzalez-ensenanza-del-dibujo-1906.epub",
+   "bytes": 531901,
+   "sha": "a55b2a952fa59c607b467e8cbdd636a0c79d6a6f58be3cad8fc52c9959196eba",
+   "portada": "img/portadas/gonzalez-ensenanza-del-dibujo-1906.jpg"
+  },
+  {
+   "id": "lira-exposicion-pinturas-1867",
+   "idioma": "es",
+   "titulo": "La Exposición de Pinturas de 1867",
+   "autor": "Pedro Lira",
+   "epub": "libros/lira-exposicion-pinturas-1867.epub",
+   "bytes": 437363,
+   "sha": "362147e24609f8129810c57bdb3d7e7aeafaea479e99d974a2b4f07b262e82df",
+   "portada": "img/portadas/lira-exposicion-pinturas-1867.jpg"
+  },
+  {
+   "id": "reglamento-academia-pintura-santiago-1849",
+   "idioma": "es",
+   "titulo": "Reglamento de la Academia de Pintura de Santiago",
+   "autor": "Gobierno de Chile (Manuel Bulnes y Salvador Sanfuentes)",
+   "epub": "libros/reglamento-academia-pintura-santiago-1849.epub",
+   "bytes": 319612,
+   "sha": "db61499f742cf69872bf046350f518c52e73e04ff7d90467b9cc3a0bef5cac93",
+   "portada": "img/portadas/reglamento-academia-pintura-santiago-1849.jpg"
+  },
+  {
+   "id": "reglamento-escuela-artes-oficios-1864",
+   "idioma": "es",
+   "titulo": "Reglamento para la Escuela de Artes i Oficios (1864)",
+   "autor": "Gobierno de Chile (José Joaquín Pérez y Miguel M. Güemes)",
+   "epub": "libros/reglamento-escuela-artes-oficios-1864.epub",
+   "bytes": 699277,
+   "sha": "fc544987a5b429040ee1e14a8da4a4dca9f40723daa81f83aa8604c29388526d",
+   "portada": "img/portadas/reglamento-escuela-artes-oficios-1864.jpg"
+  },
+  {
+   "id": "contrata-ciccarelli-academia-pintura-1848",
+   "idioma": "es",
+   "titulo": "Contrata del director de la Academia de Pintura: Alessandro Ciccarelli",
+   "autor": "Gobierno de Chile (Carlos von Hochkofler) y Alessandro Ciccarelli",
+   "epub": "libros/contrata-ciccarelli-academia-pintura-1848.epub",
+   "bytes": 1789449,
+   "sha": "da1dea5d84c93cccde7fe708786351e5b5253630e8fd46ac0043451b279b3bbc",
+   "portada": "img/portadas/contrata-ciccarelli-academia-pintura-1848.jpg"
+  },
+  {
+   "id": "grez-las-bellas-artes-en-chile-1889",
+   "idioma": "es",
+   "titulo": "Las bellas artes en Chile",
+   "autor": "Vicente Grez",
+   "epub": "libros/grez-las-bellas-artes-en-chile-1889.epub",
+   "bytes": 424525,
+   "sha": "49a84b484f57de5a5e009fa9014beaf9904da7fc67c01f86e654085f9b41f8e6",
+   "portada": "img/portadas/grez-las-bellas-artes-en-chile-1889.jpg"
+  },
+  {
+   "id": "urquieta-jose-gil-de-castro-1934",
+   "idioma": "es",
+   "titulo": "El artista pintor José Gil de Castro",
+   "autor": "Luis Álvarez Urquieta",
+   "epub": "libros/urquieta-jose-gil-de-castro-1934.epub",
+   "bytes": 3974491,
+   "sha": "70548857d1b57f28d3041310f42263ce746b275a9a8641f06274b69b150c4cb8",
+   "portada": "img/portadas/urquieta-jose-gil-de-castro-1934.jpg"
+  },
+  {
+   "id": "pinacoteca-pontificia-guia-1857",
+   "idioma": "es",
+   "titulo": "Guía de la Pinacoteca Pontificia en el Palacio Apostólico Vaticano (1857)",
+   "autor": "Anónimo (Pinacoteca Pontificia)",
+   "epub": "libros/pinacoteca-pontificia-guia-1857.epub",
+   "bytes": 484059,
+   "sha": "92f01aa828699777c47798086f5033ba03bbfe9f499636618f4c7c1ee559e4ae",
+   "portada": "img/portadas/pinacoteca-pontificia-guia-1857.jpg"
+  },
+  {
+   "id": "murillo-educacion-fisica-hijiene-1872",
+   "idioma": "es",
+   "titulo": "De la educación física y de la enseñanza de la hijiene en los liceos i escuelas de la República",
+   "autor": "Adolfo Murillo Sotomayor",
+   "epub": "libros/murillo-educacion-fisica-hijiene-1872.epub",
+   "bytes": 477448,
+   "sha": "f3e7b8f6418c7f3f2cdd383e3dde91aaee5c1e1bc8ad5585cc5dafec10a847ae",
+   "portada": "img/portadas/murillo-educacion-fisica-hijiene-1872.jpg"
+  },
+  {
+   "id": "cifuentes-derecho-electoral-mujer-1897",
+   "idioma": "es",
+   "titulo": "Acerca del derecho electoral de la mujer",
+   "autor": "Abdón Cifuentes Espinosa",
+   "epub": "libros/cifuentes-derecho-electoral-mujer-1897.epub",
+   "bytes": 465424,
+   "sha": "4f6ac08dac36636e2444fabb97b69395149debe7041aa824856784faf12bea26",
+   "portada": "img/portadas/cifuentes-derecho-electoral-mujer-1897.jpg"
+  },
+  {
+   "id": "cifuentes-libertad-irresponsabilidad-prensa-1897",
+   "idioma": "es",
+   "titulo": "La libertad i la irresponsabilidad de la prensa",
+   "autor": "Abdón Cifuentes Espinosa",
+   "epub": "libros/cifuentes-libertad-irresponsabilidad-prensa-1897.epub",
+   "bytes": 433265,
+   "sha": "2b0c4e3692259042ed6606ebc93cb39465cb1f119c6ee477c4265228378acd37",
+   "portada": "img/portadas/cifuentes-libertad-irresponsabilidad-prensa-1897.jpg"
+  },
+  {
+   "id": "barros-el-voto-femenino-1917",
+   "idioma": "es",
+   "titulo": "El voto femenino",
+   "autor": "Martina Barros de Orrego",
+   "epub": "libros/barros-el-voto-femenino-1917.epub",
+   "bytes": 463882,
+   "sha": "58eb95a230803a94716605222c0a023afaf117fbc5221e40dd26ae7dff4053f6",
+   "portada": "img/portadas/barros-el-voto-femenino-1917.jpg"
+  },
+  {
+   "id": "jover-correccion-pruebas-imprenta-1888",
+   "idioma": "es",
+   "titulo": "Instrucción para la lectura y corrección de pruebas de imprenta",
+   "autor": "Rafael Jover",
+   "epub": "libros/jover-correccion-pruebas-imprenta-1888.epub",
+   "bytes": 12318346,
+   "sha": "e932cd1a6b1940273c70206533044c16ba24f54c91147f76c63236e8ef2f08e0",
+   "portada": "img/portadas/jover-correccion-pruebas-imprenta-1888.jpg"
+  },
+  {
+   "id": "zegers-derechos-civiles-mujer-1918",
+   "idioma": "es",
+   "titulo": "Los derechos civiles de la mujer en la legislación chilena",
+   "autor": "Julio Zegers",
+   "epub": "libros/zegers-derechos-civiles-mujer-1918.epub",
+   "bytes": 345906,
+   "sha": "5b2780f50280ca607724c7766c3747c7700239baba4a9e7c43d5cfda1e5baa75",
+   "portada": "img/portadas/zegers-derechos-civiles-mujer-1918.jpg"
+  },
+  {
+   "id": "urquieta-pintura-colonial-1933",
+   "idioma": "es",
+   "titulo": "La pintura en Chile durante el período colonial",
+   "autor": "Luis Álvarez Urquieta",
+   "epub": "libros/urquieta-pintura-colonial-1933.epub",
+   "bytes": 5113387,
+   "sha": "9539a77b0329d592680970a790f257a931fb26daba6a6352916f6dfbb8d13d93",
+   "portada": "img/portadas/urquieta-pintura-colonial-1933.jpg"
+  },
+  {
+   "id": "salas-edwards-futura-accion-politica-mujer-1920",
+   "idioma": "es",
+   "titulo": "La futura acción política de la mujer",
+   "autor": "Ricardo Salas Edwards",
+   "epub": "libros/salas-edwards-futura-accion-politica-mujer-1920.epub",
+   "bytes": 961130,
+   "sha": "d5536313bdbb5554295fd3261ed1bcb7cb594d06f038e3ebbd288eab6d8a0a45",
+   "portada": "img/portadas/salas-edwards-futura-accion-politica-mujer-1920.jpg"
+  },
+  {
+   "id": "vandyke-la-mansion-1911",
+   "idioma": "es",
+   "titulo": "La mansión",
+   "autor": "Henry Van Dyke",
+   "epub": "libros/vandyke-la-mansion-1911.epub",
+   "bytes": 1210057,
+   "sha": "5e7b747aefd645011801588147b53b0f2949f365ed05533817c34028f9e91ddd",
+   "portada": "img/portadas/vandyke-la-mansion-1911.jpg"
+  },
+  {
+   "id": "brown-el-angel-de-navidad-1910",
+   "idioma": "es",
+   "titulo": "El ángel de Navidad",
+   "autor": "Abbie Farwell Brown",
+   "epub": "libros/brown-el-angel-de-navidad-1910.epub",
+   "bytes": 872863,
+   "sha": "cfbf70c7bec3f0c4da322ee558f7798d0979c61868b8cede3e34f4f7eb4a90f8",
+   "portada": "img/portadas/brown-el-angel-de-navidad-1910.jpg"
+  },
+  {
+   "id": "sada-noticia-quinta-normal-1852",
+   "idioma": "es",
+   "titulo": "Noticia sobre la Quinta Normal",
+   "autor": "Luis Sada de Carlo",
+   "epub": "libros/sada-noticia-quinta-normal-1852.epub",
+   "bytes": 6769378,
+   "sha": "b615abbbf2f3968ab8ccc3fb6568b4d6997bbf5d087eaa7117c99805847a5888",
+   "portada": "img/portadas/sada-noticia-quinta-normal-1852.jpg"
+  },
+  {
+   "id": "sada-discurso-sociedad-promotora-agricultura-1851",
+   "idioma": "es",
+   "titulo": "Discurso de inauguración a la apertura de la Sociedad Promotora de Agricultura",
+   "autor": "Luis Sada de Carlo",
+   "epub": "libros/sada-discurso-sociedad-promotora-agricultura-1851.epub",
+   "bytes": 591681,
+   "sha": "7f52f701aa9a351fa3e85c4211d14adb70101a8bf34805c7c476ff3bf7c179e8",
+   "portada": "img/portadas/sada-discurso-sociedad-promotora-agricultura-1851.jpg"
+  },
+  {
+   "id": "correa-vergara-primer-paso-regadio-1914",
+   "idioma": "es",
+   "titulo": "El primer paso: algunos datos sobre regadío",
+   "autor": "Luis Correa Vergara",
+   "epub": "libros/correa-vergara-primer-paso-regadio-1914.epub",
+   "bytes": 1487539,
+   "sha": "df9e0c3b957d270ce0ca3f93a6e8d5c78b2a6052332b3e638b26a932aa24418f",
+   "portada": "img/portadas/correa-vergara-primer-paso-regadio-1914.jpg"
+  },
+  {
+   "id": "programa-prospecto-escuela-agricultura-quinta-normal-1876",
+   "idioma": "es",
+   "titulo": "Programa-prospecto de la Escuela de Agricultura de la Quinta Normal",
+   "autor": "Escuela de Agricultura de la Quinta Normal",
+   "epub": "libros/programa-prospecto-escuela-agricultura-quinta-normal-1876.epub",
+   "bytes": 2211399,
+   "sha": "df46cb05a28f6827e2585b1241006937e6a52443a232ae4a3621e285ff9e4f05",
+   "portada": "img/portadas/programa-prospecto-escuela-agricultura-quinta-normal-1876.jpg"
+  },
+  {
+   "id": "estatutos-sociedad-chilena-agricultura-1838",
+   "idioma": "es",
+   "titulo": "Estatutos provisorios de la Sociedad Chilena de Agricultura",
+   "autor": "Sociedad Chilena de Agricultura",
+   "epub": "libros/estatutos-sociedad-chilena-agricultura-1838.epub",
+   "bytes": 696730,
+   "sha": "4233e3a8547d63ef82e5e0aad33bb1c4a96d043de02427a35e1fde2db9b08c1f",
+   "portada": "img/portadas/estatutos-sociedad-chilena-agricultura-1838.jpg"
+  },
+  {
+   "id": "sna-memoria-1872",
+   "idioma": "es",
+   "titulo": "Memoria de la Sociedad Nacional de Agricultura, 1872",
+   "autor": "Sociedad Nacional de Agricultura",
+   "epub": "libros/sna-memoria-1872.epub",
+   "bytes": 1280465,
+   "sha": "19067f4eabae3fa5ebb23652d3825a4f1e5093e5174a8a02b91562ce2b2d3598",
+   "portada": "img/portadas/sna-memoria-1872.jpg"
+  },
+  {
+   "id": "capital-agricola-republica-1879",
+   "idioma": "es",
+   "titulo": "Capital agrícola de la República",
+   "autor": "Anónimo (estudio para la Sociedad Nacional de Agricultura)",
+   "epub": "libros/capital-agricola-republica-1879.epub",
+   "bytes": 14916646,
+   "sha": "8462b51aefbfa1f657fe7a40d39492d52dc9bd14790df0d1878fb8abf8598e3d",
+   "portada": "img/portadas/capital-agricola-republica-1879.jpg"
+  },
+  {
+   "id": "reglamento-observatorio-astronomico-santiago-1864",
+   "idioma": "es",
+   "titulo": "Reglamento para el Observatorio Astronómico de Santiago",
+   "autor": "Observatorio Astronómico de Santiago de Chile",
+   "epub": "libros/reglamento-observatorio-astronomico-santiago-1864.epub",
+   "bytes": 384917,
+   "sha": "73235832fd21a486852fab68381f454a40c350f313059ac74432b40d4f523b18",
+   "portada": "img/portadas/reglamento-observatorio-astronomico-santiago-1864.jpg"
+  },
+  {
+   "id": "obrecht-memoria-observatorio-1890",
+   "idioma": "es",
+   "titulo": "Memoria sobre el estado actual del Observatorio Nacional de Santiago i proyecto de reorganización",
+   "autor": "Alberto Obrecht",
+   "epub": "libros/obrecht-memoria-observatorio-1890.epub",
+   "bytes": 1132965,
+   "sha": "0b759dfbe06323d189c3419ec4af8aa48a7df1b0e5d60222b8b564a235a4dac9",
+   "portada": "img/portadas/obrecht-memoria-observatorio-1890.jpg"
+  },
+  {
+   "id": "canas-instruccion-pueblo-hermanos-1859",
+   "idioma": "es",
+   "titulo": "Instrucción del pueblo: los Hermanos de las Escuelas Cristianas",
+   "autor": "Blas Cañas",
+   "epub": "libros/canas-instruccion-pueblo-hermanos-1859.epub",
+   "bytes": 490144,
+   "sha": "64065f3664004bc0db6632d973001e9f32fcff39d0072b1ac9a2775aeff152c5",
+   "portada": "img/portadas/canas-instruccion-pueblo-hermanos-1859.jpg"
+  },
+  {
+   "id": "lira-lejislacion-chilena-codificacion-1859",
+   "idioma": "es",
+   "titulo": "Lejislación chilena: codificación de nuestras leyes y trabajos del Código Civil",
+   "autor": "José Bernardo Lira",
+   "epub": "libros/lira-lejislacion-chilena-codificacion-1859.epub",
+   "bytes": 539254,
+   "sha": "190a30b72001c8c8f7db01d06fae2cd492982243d9114e32ade5be7a5ff85c1a",
+   "portada": "img/portadas/lira-lejislacion-chilena-codificacion-1859.jpg"
+  },
+  {
+   "id": "williams-lijera-resena-rio-maullin-1859",
+   "idioma": "es",
+   "titulo": "Lijera reseña del río Maullín, en Chiloé",
+   "autor": "Juan Williams Rebolledo",
+   "epub": "libros/williams-lijera-resena-rio-maullin-1859.epub",
+   "bytes": 4595424,
+   "sha": "693c76ceac24a563cad0226c00df83c8034609615693296c4f6c89525bc5801a",
+   "portada": "img/portadas/williams-lijera-resena-rio-maullin-1859.jpg"
+  },
+  {
+   "id": "guemes-racionalismo-relijion-1859",
+   "idioma": "es",
+   "titulo": "Racionalismo en materia de relijión",
+   "autor": "Miguel María Güemes",
+   "epub": "libros/guemes-racionalismo-relijion-1859.epub",
+   "bytes": 473582,
+   "sha": "0e4f1f14d6c587d24fb9eea25aacb173863f8b99c8a816aaee670f58f077ec39",
+   "portada": "img/portadas/guemes-racionalismo-relijion-1859.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
