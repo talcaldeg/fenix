@@ -57,8 +57,8 @@
    "titulo": "Jesucristo, vida del alma",
    "autor": "Beato Columba Marmion, O.S.B.",
    "epub": "libros/marmion-jesucristo-vida-del-alma.epub",
-   "bytes": 803224,
-   "sha": "1e7315c2c5babd62173dc8263673201e10fe8ce17aa43f3c86b8d9be91202241",
+   "bytes": 803209,
+   "sha": "391209288762c488e5e3c134d5c39e4055df865303da55de6abe56761c7770e4",
    "portada": "img/portadas/marmion-vida-del-alma.jpg"
   },
   {
@@ -67,8 +67,8 @@
    "titulo": "Dejar a esta niña",
    "autor": "Takashi Nagai",
    "epub": "libros/nagai-dejar-a-esta-nina.epub",
-   "bytes": 1873109,
-   "sha": "d5e32f9834319f8ed8877acf0e97debcbfa97f24e9246b777fccfbf4d7398d1e",
+   "bytes": 1873372,
+   "sha": "0c02588e60483e59015ce144cf727f23926953c9289289b4aac2183e68877261",
    "portada": "img/portadas/nagai-kono-ko-wo-nokoshite.jpg"
   },
   {
@@ -157,8 +157,8 @@
    "titulo": "Historia de un alma",
    "autor": "Santa Teresa del Niño Jesús y de la Santa Faz",
    "epub": "libros/teresa-historia-de-un-alma.epub",
-   "bytes": 595898,
-   "sha": "35d0098244bfc7c9f986cf5df6d422a7ddca5efd8653027284a47ce6e8623f0b",
+   "bytes": 595931,
+   "sha": "c120777c014f4941057c14b8d30b24f329a8788043c467db64fdc1f54ffeb376",
    "portada": "img/portadas/historia-de-un-alma.jpg"
   },
   {
@@ -197,8 +197,8 @@
    "titulo": "Hacer sitio a Jesús",
    "autor": "Ricardo Sada Fernández",
    "epub": "libros/sada-hacer-sitio-a-jesus.epub",
-   "bytes": 434802,
-   "sha": "5a002da9f14419d14c1f2114421c5dfda304e997602533d0f4ca59d4849d98fd",
+   "bytes": 434938,
+   "sha": "e68efd8fbe8d4612b46a97e22e8432990545720047583a5b60358818d691083f",
    "portada": "img/portadas/sada-hacer-sitio-a-jesus.jpg"
   },
   {
@@ -587,8 +587,8 @@
    "titulo": "Castillo interior",
    "autor": "Santa Teresa de Jesús",
    "epub": "libros/teresa-castillo-interior.epub",
-   "bytes": 518957,
-   "sha": "822d10916f273301288d91e1645dc4ec0d4ab5dc403f60978dd56c5bf7f89f4b",
+   "bytes": 519414,
+   "sha": "c10edcbbd82c2e253a47a437c20c8b2581bf01a5bb25bcce5c3b409943b175e5",
    "portada": "img/portadas/teresa-castillo-interior.jpg"
   },
   {
@@ -1277,8 +1277,8 @@
    "titulo": "Walden",
    "autor": "Henry David Thoreau",
    "epub": "libros/thoreau-walden-es.epub",
-   "bytes": 890092,
-   "sha": "3a6909ab408b98cf9af280003e49435278006badb42c49e51e08c7cafe9f9748",
+   "bytes": 890589,
+   "sha": "9479dcd64d979176ed87adb542c02e9e443f708f3bd9bb735cf615b1f8f30fbe",
    "portada": "img/portadas/thoreau-walden-es.jpg"
   },
   {
