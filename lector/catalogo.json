@@ -5642,6 +5642,16 @@
    "portada": "img/portadas/freeman-una-ratona-de-iglesia.jpg"
   },
   {
+   "id": "barros-grez-el-caballero-de-sangre",
+   "idioma": "es",
+   "titulo": "El caballero de sangre",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-el-caballero-de-sangre.epub",
+   "bytes": 335410,
+   "sha": "f76cc2ff4d92c4424e1dae8bdb97ba32806efa21d9080b29bd8619c495fe44c5",
+   "portada": "img/portadas/barros-grez-el-caballero-de-sangre.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
@@ -8780,6 +8790,56 @@
    "bytes": 773634,
    "sha": "930792e109eddafa4d838dc1134cd09a3a29b0a065e1b6f4fc837f25e2d26e24",
    "portada": "img/portadas/galdos-mendizabal.jpg"
+  },
+  {
+   "id": "azara-correspondencia-oficial-e-inedita-sobre-la-demarcacion-de-limites-entre-el-paraguay-y-el-brasil",
+   "idioma": "es",
+   "titulo": "Correspondencia oficial e inédita sobre la demarcación de límites entre el Paraguay y el Brasil",
+   "autor": "Félix de Azara",
+   "epub": "libros/azara-correspondencia-oficial-e-inedita-sobre-la-demarcacion-de-limites-entre-el-paraguay-y-el-brasil.epub",
+   "bytes": 686164,
+   "sha": "11b007b543d7a6e922227aa4f180e448fcfe3476b2239ea566fb058486d126c0",
+   "portada": "img/portadas/azara-correspondencia-oficial-e-inedita-sobre-la-demarcacion-de-limites-entre-el-paraguay-y-el-brasil.jpg"
+  },
+  {
+   "id": "espina-la-esfinge-maragata-novela",
+   "idioma": "es",
+   "titulo": "La Esfinge Maragata: Novela",
+   "autor": "Concha Espina",
+   "epub": "libros/espina-la-esfinge-maragata-novela.epub",
+   "bytes": 1209941,
+   "sha": "588fbc83ab562c9a48802c386ccd88beb0575a415f4dbba55223f96f2ade2569",
+   "portada": "img/portadas/espina-la-esfinge-maragata-novela.jpg"
+  },
+  {
+   "id": "dario-parisiana",
+   "idioma": "es",
+   "titulo": "Parisiana",
+   "autor": "Rubén Darío",
+   "epub": "libros/dario-parisiana.epub",
+   "bytes": 3036231,
+   "sha": "2df89638146f12fa8e13c228f196ceed19ce85e54b1b58b07d39c2b4c5bd2a98",
+   "portada": "img/portadas/dario-parisiana.jpg"
+  },
+  {
+   "id": "doblas-memoria-historica-geografica-politica-y-economica-sobre-la-provincia-de-misiones-de-indios-guaranis",
+   "idioma": "es",
+   "titulo": "Memoria histórica, geográfica, política y económica sobre la provincia de Misiones de indios guaranís",
+   "autor": "Gonzalo de Doblas",
+   "epub": "libros/doblas-memoria-historica-geografica-politica-y-economica-sobre-la-provincia-de-misiones-de-indios-guaranis.epub",
+   "bytes": 598660,
+   "sha": "0a5b1ccc3b8864032557f6ce04ebfcdabc644a441416d06d32331b0ba402c634",
+   "portada": "img/portadas/doblas-memoria-historica-geografica-politica-y-economica-sobre-la-provincia-de-misiones-de-indios-guaranis.jpg"
+  },
+  {
+   "id": "fernandez-relacion-historial-de-las-misiones-de-indios-chiquitos-que-en-el-paraguay-tienen-los-padres-de-la-compania-de-jesus",
+   "idioma": "es",
+   "titulo": "Relación historial de las misiones de indios chiquitos que en el Paraguay tienen los padres de la Compañía de Jesús",
+   "autor": "Juan Patricio Fernández",
+   "epub": "libros/fernandez-relacion-historial-de-las-misiones-de-indios-chiquitos-que-en-el-paraguay-tienen-los-padres-de-la-compania-de-jesus.epub",
+   "bytes": 797233,
+   "sha": "46ba7c2ac57cdcd22e666b9dea5481b4ff04f7ad81dac6daf2e0c5966cb5ceb0",
+   "portada": "img/portadas/fernandez-relacion-historial-de-las-misiones-de-indios-chiquitos-que-en-el-paraguay-tienen-los-padres-de-la-compania-de-jesus.jpg"
   }
  ]
 }

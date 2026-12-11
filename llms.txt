@@ -124,6 +124,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Nuestro balneario francés - Charles Dickens (1854)](https://talcaldeg.github.io/fenix/libro/dickens-nuestro-balneario-frances/) - Una llegada desastrosa por mar, un mercado que baja la cuesta como río y un casero tan hospitalario que nadie quiere alojarse en otra parte. Descarga gratuita en EPUB y PDF.
 - [Una visita al asilo de pobres - Charles Dickens (1850)](https://talcaldeg.github.io/fenix/libro/dickens-una-visita-al-asilo-de-pobres/) - Dickens acompaña al encargado de hacer la ronda por un asilo londinense de pobres. Descarga gratuita en EPUB y PDF.
 - [Una ratona de iglesia - Mary Eleanor Wilkins Freeman (1891)](https://talcaldeg.github.io/fenix/libro/freeman-una-ratona-de-iglesia/) - Hetty pierde su techo y pide el empleo de sacristana. Descarga gratuita en EPUB y PDF.
+- [El caballero de sangre - Daniel Barros Grez (1904)](https://talcaldeg.github.io/fenix/libro/barros-grez-el-caballero-de-sangre/) - Un mozo que ha dilapidado su herencia se presenta a pedir la mano de la hija de un hacendado. Descarga gratuita en EPUB y PDF.
 
 ## Novelas
 
@@ -562,6 +563,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [La Incógnita - Benito Pérez Galdós (1889)](https://talcaldeg.github.io/fenix/libro/galdos-la-incognita/) - En sus cartas, Manuel Infante intenta entender un círculo social y una muerte cuya explicación se le escapa, dejando expuestos sus prejuicios de observador. Descarga gratuita en EPUB y PDF.
 - [Los apostólicos - Benito Pérez Galdós (1879)](https://talcaldeg.github.io/fenix/libro/galdos-los-apostolicos/) - Las intrigas del absolutismo del final del reinado de Fernando VII atraviesan el episodio. Descarga gratuita en EPUB y PDF.
 - [Mendizábal - Benito Pérez Galdós (1898)](https://talcaldeg.github.io/fenix/libro/galdos-mendizabal/) - En plena primera guerra carlista, la llegada de Mendizábal al gobierno se ve desde relaciones domésticas y políticas que rara vez coinciden. Descarga gratuita en EPUB y PDF.
+- [La Esfinge Maragata: Novela - Concha Espina (1914)](https://talcaldeg.github.io/fenix/libro/espina-la-esfinge-maragata-novela/) - La región de la Maragatería no es solo paisaje: su economía, sus usos y sus expectativas familiares condicionan lo que los personajes pueden decidir. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 
@@ -959,6 +961,10 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Discurso inaugural de la Universidad de Chile - Andrés Bello (1843)](https://talcaldeg.github.io/fenix/libro/bello-discurso-inaugural-universidad-de-chile/) - Bello expone qué tareas encomienda a la nueva Universidad de Chile en la enseñanza, las ciencias y las letras, y defiende el vínculo entre cultura, religión y libertad. Descarga gratuita en EPUB y PDF.
 - [The Road - Hilaire Belloc (1923)](https://talcaldeg.github.io/fenix/libro/belloc-the-road/) - Belloc describes the origins of roads, the role of materials, and the differences between routes that grow with use and routes planned in advance. Descarga gratuita en EPUB y PDF.
 - [Deberes de buena sociedad - Camilo Fabra (1914)](https://talcaldeg.github.io/fenix/libro/fabra-deberes-de-buena-sociedad/) - Fabra describe cómo debían conducirse las personas en visitas, comidas y reuniones formales, en un manual útil como documento de las costumbres de su época. Descarga gratuita en EPUB y PDF.
+- [Correspondencia oficial e inédita sobre la demarcación de límites entre el Paraguay y el Brasil - Félix de Azara (1836)](https://talcaldeg.github.io/fenix/libro/azara-correspondencia-oficial-e-inedita-sobre-la-demarcacion-de-limites-entre-el-paraguay-y-el-brasil/) - Los documentos de Azara muestran los desacuerdos que surgieron al intentar demarcar en el terreno los límites entre Paraguay y Brasil. Descarga gratuita en EPUB y PDF.
+- [Parisiana - Rubén Darío (1907)](https://talcaldeg.github.io/fenix/libro/dario-parisiana/) - Las crónicas de París observan la vida literaria, el arte y la sociedad desde la mirada de un escritor que se desplaza entre dos continentes. Descarga gratuita en EPUB y PDF.
+- [Memoria histórica, geográfica, política y económica sobre la provincia de Misiones de indios guaranís - Gonzalo de Doblas (1836)](https://talcaldeg.github.io/fenix/libro/doblas-memoria-historica-geografica-politica-y-economica-sobre-la-provincia-de-misiones-de-indios-guaranis/) - Doblas describe las antiguas misiones guaraníes y analiza sus tierras, actividades productivas y formas de gobierno tras la expulsión de los jesuitas. Descarga gratuita en EPUB y PDF.
+- [Relación historial de las misiones de indios chiquitos que en el Paraguay tienen los padres de la Compañía de Jesús - Juan Patricio Fernández (1895)](https://talcaldeg.github.io/fenix/libro/fernandez-relacion-historial-de-las-misiones-de-indios-chiquitos-que-en-el-paraguay-tienen-los-padres-de-la-compania-de-jesus/) - La relación del jesuita Juan Patricio Fernández narra el establecimiento de las misiones chiquitanas y su trato con las comunidades indígenas. Descarga gratuita en EPUB y PDF.
 
 ## Sitio
 
