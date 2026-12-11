@@ -1,0 +1,5 @@
+Remitido de El Mercurio de Valparaíso, 20 de junio de 1871, según la atribución y fecha que registra Benjamín Vicuña Mackenna en Dolores. Homenaje a la mujer chilena, Valparaíso, Imprenta de La Patria, 1883, pp. 60–63 (PDF 62–65). [Facsímil](https://www.museovicunamackenna.gob.cl/sites/www.museovicunamackenna.gob.cl/files/images/articles-25761_archivo_01.pdf#page=62).
+
+Edición íntegra del remitido según el testigo de 1883. «Trabajo para nuestras hijas» es un título editorial; el artículo no lleva encabezado en ese impreso y termina con la firma «Una madre». No incluye la voz del recopilador, ni afirma que se haya consultado el diario original ni que el proyecto se realizara. Se conservan «mui», «hoi», «dirijimos», «recojer», «escojer», «estranjeras», «escepciones», «hai» y «jéneros»; se regularizan tildes y signos, y «nesesitace» y «ezperanza» se enmiendan a «necesitase» y «esperanza». Transcripción asistida y cotejada.
+
+Texto original en dominio público. Transcripción cotejada; aportes editoriales CC BY-NC-SA 4.0.

@@ -25186,6 +25186,28 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Edición íntegra cotejada con las seis páginas del impreso de 1859. Conserva la ortografía chilena de la fuente salvo ocho tildes actualizadas, las cursivas, el cierre y las cuatro proposiciones. Edición al cuidado de Clodoveo.", "en": "Complete edition checked against the six pages of the 1859 printing, retaining the source’s Chilean spelling apart from eight modernized accents, italics, closing statement and four propositions. Edited by Clodoveo."},
       parecidos: ["newman-apologia-pro-vita-sua", "benson-the-religion-of-the-plain-man", "bello-discurso-inaugural-universidad-de-chile"]
+    },
+    {
+      id: "dolores-vicuna-trabajo",
+      titulo: "Trabajo para nuestras hijas",
+      autor: "Dolores Vicuña de Morandé",
+      anio: "1871",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Una madre escribe al diario: no pide limosna, sino trabajo para las jóvenes que cosen y bordan. Propone abrir una tienda que les compre las prendas y les venda materiales, con un margen del cinco por ciento para sostener el negocio.", "en": "A mother writes to the newspaper: she asks for work, not charity, for young women who sew and embroider. She proposes a shop that would buy their garments and sell them materials, with a five-percent markup to keep the shop going."},
+      porque: {"es": "Vicuña no se queda en el ruego: calcula cuántas socias necesita y cuánto debe aportar cada una.", "en": "Vicuña goes beyond an appeal: she sets out how many members the shop needs and how much each should pay."},
+      imagen: {"src": "img/portadas/dolores-vicuna-trabajo.jpg", "credito": {"es": "Eugène Carrière, «Mujeres cosiendo en una mesa», ca. 1894–1896. The Metropolitan Museum of Art, 2013.428. CC0.", "en": "Eugène Carrière, “Women Sewing at a Table,” ca. 1894–1896. The Metropolitan Museum of Art, 2013.428. CC0."}, "url": "https://commons.wikimedia.org/wiki/File:Women_Sewing_at_a_Table_MET_DP302453.jpg"},
+      citas: [
+        "no os vamos a pedir una limosna",
+        "50 centavos mensuales",
+        "el baluarte de la virtud en nuestras hijas."
+      ],
+      archivos: {"epub": "libros/dolores-vicuna-trabajo.epub", "pdf": "libros/dolores-vicuna-trabajo.pdf"},
+      fuente: {"texto": "Remitido de El Mercurio de Valparaíso, 20 de junio de 1871, según la atribución y fecha que registra Benjamín Vicuña Mackenna en Dolores. Homenaje a la mujer chilena, Valparaíso, Imprenta de La Patria, 1883, pp. 60–63 (PDF 62–65).", "url": "https://www.museovicunamackenna.gob.cl/sites/www.museovicunamackenna.gob.cl/files/images/articles-25761_archivo_01.pdf#page=62"},
+      delibris: null,
+      editorial: {"es": "Texto íntegro cotejado.", "en": "Complete text checked against the print source."},
+      parecidos: ["orrego-luco-la-educacion-de-la-mujer", "marco-un-libro-para-las-damas-estudios-acerca-de-la-educacion-de-la-mujer", "orrego-luco-la-cuestion-social"]
     }
   ],
 
