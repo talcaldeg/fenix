@@ -2,13 +2,13 @@
 
 ### Lo que sucede dentro
 
-¿Cómo esperaba María? ¿Cómo rezaba, cómo atendía a lo que Dios iba haciendo en su vida? Es fácil representárnosla siempre ocupada en algo visible. La conocemos envolviendo al Niño en pañales, presentándolo en el Templo, acercándose a Jesús en las bodas de Caná. Trata de mirar por un momento a la mujer que vive todo eso por dentro. En un nacimiento de Pedro Berruguete se puede ver a María pendiente de lo que tiene delante, con una actitud que deja adivinar su recogimiento. Uno quisiera saber qué está pasando en su corazón.
+¿Cómo esperaba María? ¿Cómo rezaba, cómo atendía a lo que Dios iba haciendo en su vida? Es fácil representárnosla siempre ocupada en algo visible. La conocemos envolviendo al Niño en pañales, presentándolo en el Templo, acercándose a Jesús en las bodas de Caná. Trata de mirar por un momento a la mujer que vive todo eso por dentro. En un nacimiento de Pedro Berruguete[^berruguete] se puede ver a María pendiente de lo que tiene delante, con una actitud que deja adivinar su recogimiento. Uno quisiera saber qué está pasando en su corazón.
 
 San Lucas se detiene dos veces en esa actitud de la Virgen. «María guardaba todas estas cosas ponderándolas en su corazón».[^lucas] Las miraba, volvía sobre ellas y las dejaba entrar cada vez más en su vida. Piensa en un cofre muy hermoso. El cofre es ya una belleza, pero su mayor riqueza es aquello que guarda. Así el corazón de María. Estaba lleno de las cosas de Dios y, sobre todo, de Dios mismo.
 
 Eso es lo que el Señor ve en nosotros. Ve de dónde proviene cada acción. Yo puedo haber cumplido perfectamente con algo, y aun así conviene que me pregunte qué movió mi corazón. Cuando los dos corazones coinciden, me interesa lo que te interesa a Ti, Señor, y quiero lo que Tú quieres. La larga preparación para el nacimiento del Salvador culmina en María. Puedo conocer los anuncios de los profetas y, además, aprender de aquella en quien se cumplieron.
 
-La Iglesia pone en el Adviento fiestas de la Virgen que nos ayudan a entrar en ese mundo interior. Celebramos la Inmaculada y, en muchos lugares, a Nuestra Señora de Guadalupe, a la Virgen de Loreto o a la Virgen de la Esperanza. Puedo acudir a ellas con el deseo de que me dejen conocer el asombro de María ante lo que Dios ha hecho. En ese asombro se entiende mejor por qué ella guardaba cada cosa. Le importaba tanto Aquel de quien procedía que quería volver a pensar en ella y hacerla suya.
+La Iglesia pone en el Adviento fiestas de la Virgen que nos ayudan a entrar en ese mundo interior. Celebramos la Inmaculada y, en muchos lugares, a Nuestra Señora de Guadalupe, a la Virgen de Loreto o a la Virgen de la Esperanza. Puedo acudir a ellas con el deseo de que me dejen conocer el asombro de María ante lo que Dios ha hecho. En ese asombro se entiende mejor por qué ella guardaba cada cosa. Le importaba tanto Dios, de quien venía cada una de esas cosas, que quería volver a pensar en ellas y hacerlas suyas.
 
 ### Cuida el cauce principal
 
@@ -58,3 +58,4 @@ María dio a luz al Niño y lo puso en el pesebre. Procura entrar en lo que san 
 [^eucaristia]: Cf. san Juan Pablo II, *Ecclesia de Eucharistia*, n. 55.
 [^greccio]: Cf. Tomás de Celano, *Vida primera de san Francisco*, nn. 84-87.
 [^oracion]: Paráfrasis de la oración a Nuestra Señora de los Brazos Vacíos que el predicador recoge al concluir. Véase la adaptación publicada por el Laicado Dominicano.
+[^berruguete]: N. del E.: Pedro Berruguete (hacia 1450-1503), pintor castellano del paso del gótico al Renacimiento, autor de varias escenas del nacimiento de Jesús y de la adoración de los pastores y los Magos.

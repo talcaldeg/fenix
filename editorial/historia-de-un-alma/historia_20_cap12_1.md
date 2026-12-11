@@ -198,7 +198,7 @@ Paseando un día por el jardín, sostenida por una de sus hermanas, se detuvo an
 
 Y, en su celda, lloró largo rato sin poder articular una sola palabra. Por fin, mirando a su hermana con una expresión toda celestial, añadió:
 
-«Pensaba en Nuestro Señor, en la amable comparación que Él tomó para hacernos creer en su ternura. Toda mi vida, eso es lo que ha hecho por mí: *¡me ha ocultado enteramente bajo sus alas!* No puedo expresar lo que pasó en mi corazón. ¡Ah! El buen Dios hace bien en velarse a mis miradas, en mostrarme raramente y como “*a través de los barrotes*[^145]” los efectos de su misericordia; siento que no podría soportar su dulzura.»
+«Pensaba en Nuestro Señor, en la amable comparación que Él tomó para hacernos creer en su ternura. Toda mi vida, eso es lo que ha hecho por mí: *¡me ha ocultado enteramente bajo sus alas!*[^ed-alas] No puedo expresar lo que pasó en mi corazón. ¡Ah! El buen Dios hace bien en velarse a mis miradas, en mostrarme raramente y como “*a través de los barrotes*[^145]” los efectos de su misericordia; siento que no podría soportar su dulzura.»
 
 * * * * *
 
@@ -231,3 +231,4 @@ Viendo su celda vacía, y sabiendo que nunca volvería a subir a ella, la Madre 
 [^ch6]: N. del E.: no la hemos hallado con estas palabras en los escritos de san Juan de la Cruz; se traduce del francés.
 
 [^ed-c12]: N. del E.: este capítulo no lo escribió santa Teresa. Su relato termina con el capítulo XI; el XII lo redactó el Carmelo de Lisieux después de su muerte, el 30 de septiembre de 1897, para contar sus últimos meses. Por eso habla de ella en tercera persona.
+[^ed-alas]: Cf. Mt 23, 37.

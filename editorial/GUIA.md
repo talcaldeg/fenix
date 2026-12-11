@@ -192,6 +192,24 @@ uno.
     que escribe Fénix (prólogo, hilo entre citas, notas) va en registro formal: sin coloquialismos
     («no la despidamos» → «no la rechacemos»), sin impersonales que esconden al sujeto («así se
     le pidió» → quién lo pidió) y con los términos del Catecismo («pecado mortal»).
+28. **Referencia cultural o geográfica ajena sin explicar** (Nagai, «como el humo del
+    Sakurajima»; el radio como tratamiento; P. Sada, «un nacimiento de Pedro Berruguete»; reporte
+    del 10-dic). Un lugar, obra, artista, objeto o costumbre que un lector chileno no reconoce
+    lleva nota «N. del E.:» breve en su primera aparición. Un poema intercalado en la prosa
+    (tanka, copla) lleva nota que diga qué es y, si es oscuro, qué dice.
+29. **Persona nombrada por primera vez sin presentarla** (Nagai, «su hermana Sasano», muerta
+    antes del libro; reporte del 10-dic). Si el original la da por conocida, la traducción suma lo
+    mínimo para situarla («su hermana menor», «como su hermanita muerta»), cotejado en el original.
+30. **Calco o palabra rara que oscurece la frase** («maquina usurpar», «da grima», «la risa tras
+    la risa», «deja a veces que desear», «egotismo»; reporte del 9 y 10-dic). Se dice como se
+    diría hoy en Chile («pretende ocupar», «da escalofríos», «de tanto reír», «no siempre aprecian
+    como merecen», «hablar de uno mismo»); un antecedente ambiguo («Aquel de quien procedía... en
+    ella») se nombra.
+31. **Forma de época que hoy no se reconoce** (santa Teresa, *Castillo interior*: «contina»,
+    «disbarate», «espiriencia», «Pareceros ha», «ansí a bulto»; reporte del 9-dic). En un autor que
+    escribió en castellano se conserva la forma, pero lleva «N. del E.:» con la de hoy en su primera
+    aparición en el libro; un sustantivo común usado como imagen («castillo») va en minúscula en
+    todo el libro, no a veces con mayúscula.
 
 ## Glosario
 

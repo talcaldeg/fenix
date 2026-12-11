@@ -16,7 +16,7 @@ El hijo empezó pidiendo que su padre le entregara lo que consideraba suyo. Cuan
 
 Quizá te parece que ese movimiento de volver debería bastar una sola vez. Mira cuánto de él hay en un día cualquiera. Quiero hacer mi voluntad, la hago y descubro que me ha dejado bastante pobre. Puedo tardarme en volver porque me da vergüenza haber reincidido. El hijo pródigo se puso en camino con intención de pedir perdón. Ahí tienes una manera muy sencilla de empezar cada vez.
 
-Con frecuencia, en cuanto algo sale mal, buscamos a quién cargarle la culpa. Pierde un equipo y hay que despedir al entrenador. Pregunta por separado a dos personas que han reñido. Qué fácilmente explica cada una lo que la otra hizo mal. El día en que yo pueda decir que soy parte del problema, quizá empiece a arreglar algo. Entre católicos y ortodoxos también ha sido fácil hacer el recuento de las faltas ajenas. Cuánto más nos acercaríamos si cada uno se decidiera a ser más santo y buscara con más sinceridad la ayuda del Espíritu Santo.
+Con frecuencia, en cuanto algo sale mal, buscamos a quién cargarle la culpa. Pierde un equipo y hay que despedir al entrenador. Pregunta por separado a dos personas que han reñido: ¡qué fácilmente explica cada una lo que la otra hizo mal! El día en que yo pueda decir que soy parte del problema, quizá empiece a arreglar algo. Entre católicos y ortodoxos también ha sido fácil hacer el recuento de las faltas ajenas. Cuánto más nos acercaríamos si cada uno se decidiera a ser más santo y buscara con más sinceridad la ayuda del Espíritu Santo.
 
 Si te preocupa el estado del mundo, empieza por ti. A lo mejor puedes revestir de grandes razones lo que en el fondo es una excusa para esperar. Esperas a que se arregle aquella situación o a que el otro cambie de carácter. Tu corazón puede empezar a convertirse mientras todo eso sigue pendiente. Es un bien verdadero que ya está en tu mano pedir y hacer.
 
@@ -48,7 +48,7 @@ Puedes pedir también por quienes están lejos de Él. Tú sabes cuánto cuesta 
 
 El escritor francés Léon Bloy contaba su conversión recordando que su madre lo había confiado a la Virgen desde su nacimiento. Le parecía que María había pasado muchos años llamando a la puerta de su corazón mientras él seguía ocupado en otros asuntos. Al cabo, como si ya hubiera esperado bastante, forzó la puerta y entró en aquella pobre morada. Bloy veía en ello la eficacia de la oración de su madre y la paciencia de María.[^bloy]
 
-Madre mía, si me cuesta dejarte entrar, vuelve a llamar. Y si me encuentras demasiado aferrado a lo mío, ayúdame a abrir de una vez. No permitas que cierre los ojos a una gracia de conversión. Llévame a tu Hijo.
+Madre mía, si me cuesta dejarte entrar, vuelve a llamar. Y si me encuentras demasiado aferrado a lo mío, ayúdame a abrirte la puerta de una vez. No permitas que cierre los ojos a una gracia de conversión. Llévame a tu Hijo.
 
 Quizá lo que te pide el Señor es una rectificación pequeña que conoces desde hace tiempo. Vale la pena hacerla. Endereza esa senda, recibe el perdón y disponte a querer un poco más. Así puede encontrar camino en tu corazón el Rey que viene.
 

@@ -321,7 +321,8 @@ window.FENIX = {
       citas: [
         "¡Dejar a esta niña, y tener que irme muy pronto de este mundo!",
         "Como ha olvidado el olor de su madre, añora al menos el de su padre, y espera a verme dormido para acercarse a escondidas: ¡qué conmovedora es el alma de una criatura!",
-        "Dicen que hasta el árbol seco, mientras no cae, da cobijo en el hueco de su tronco a los pajarillos y los resguarda de la lluvia y del viento."
+        "Dicen que hasta el árbol seco, mientras no cae, da cobijo en el hueco de su tronco a los pajarillos y los resguarda de la lluvia y del viento.",
+        "Si al menos estuviera la otra mitad de los padres, la madre, esta niña renunciaría a su padre y se aferraría a ella; pero esa madre ha muerto, no queda ningún recuerdo con el olor de la madre, y hasta las fotografías con que evocar su rostro se quemaron y no hay ni una."
       ],
       archivos: { epub: "libros/nagai-dejar-a-esta-nina.epub", pdf: "libros/nagai-dejar-a-esta-nina.pdf" },
       editorial: {
