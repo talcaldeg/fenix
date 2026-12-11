@@ -1,0 +1,5 @@
+El ensayo de Benjamín Vicuña Mackenna está fechado en Santiago en agosto de 1872. Esta edición reproduce el texto recogido en *Relaciones históricas*, segunda serie (Rafael Jover, Santiago, 1878), desde la portadilla y la dedicatoria hasta el cierre y las seis notas del autor. Dentro de la tercera nota se conserva íntegra la provisión de 1811 y las peticiones que recoge.
+
+Se conservaron las grafías chilenas de la época. Se actualizaron tildes y puntuación, se unieron cortes de línea y se corrigieron erratas claras del impreso, como «Lo caligrafía», «gótito» y «Epaña». Las apreciaciones y conjeturas biográficas son del autor. Por ejemplo, 1805 es el año de inauguración del palacio de la Moneda; Joaquín Toesca había muerto en 1799, según la [ficha de Memoria Chilena](https://www.memoriachilena.gob.cl/602/w3-article-97975.html). La preparación digital se hizo con ayuda de inteligencia artificial y se revisó contra el facsímil.
+
+El texto de Vicuña Mackenna es de dominio público. Esta edición digital de Proyecto Fénix se puede copiar y difundir libremente.

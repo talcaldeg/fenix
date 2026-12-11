@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morsamor - primeras páginas | Proyecto Fénix</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%236b1d24%22/%3E%3Cg%20fill%3D%22%23e8b04a%22%3E%3Cpath%20d%3D%22M31%2056C24%2052%2015%2051%207%2053L6.5%2046.5%204.5%2045.5%206%2038.5%203.5%2037%205%2029%202.5%2027.5%202.5%207.5C8%2017%2019%2026%2031%2036.5Z%22/%3E%3Cpath%20d%3D%22M33%2056C40%2052%2049%2051%2057%2053L57.5%2046.5%2059.5%2045.5%2058%2038.5%2060.5%2037%2059%2029%2061.5%2027.5%2061.5%207.5C56%2017%2045%2026%2033%2036.5Z%22/%3E%3Cpath%20d%3D%22M32%2038C29.3%2033%2028.9%2027.6%2029.8%2022.8C30.7%2018.4%2033.4%2015.6%2037.2%2016.1L42.6%2018%2037.6%2020.1C36%2023%2035.7%2028%2034.8%2032.8Z%22/%3E%3Cpath%20d%3D%22M31.4%2019.4C28%2017%2026.6%2013.2%2027.7%209.2C28.8%2012.4%2030.6%2014%2033%2015.2Z%22/%3E%3Cpath%20d%3D%22M33.6%2016.4C32.4%2012.8%2033.2%209.4%2035.4%206.8C35.2%2010.2%2036.1%2012.4%2037.5%2014.4Z%22/%3E%3C/g%3E%3Cpath%20d%3D%22M5%2045.2C13%2042.6%2022%2043.4%2030.4%2048.2M4.6%2036.8C11.6%2033.6%2019.6%2034.2%2027.4%2039.2M59%2045.2C51%2042.6%2042%2043.4%2033.6%2048.2M59.4%2036.8C52.4%2033.6%2044.4%2034.2%2036.6%2039.2%22%20fill%3D%22none%22%20stroke%3D%22%236b1d24%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E">
+<!-- PWA:inicio - Instalable como app en el celular (manifest, íconos de herramientas/logo.py y sw.js). Las rutas son relativas a la
+     carpeta del sitio: herramientas/gen_estaticos.js copia el bloque en cada ficha y les antepone su base. -->
+<link rel="manifest" href="../../../manifest.webmanifest">
+<!-- La barra del sistema (hora, batería) toma el color de fondo de la cabecera, en claro y en oscuro, y lo sigue si se
+     fuerza el tema con ◐; revisar_diseno.py lo exige. -->
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#2f1d12">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1e130b">
+<script>(function(){var r=document.documentElement,m=document.querySelectorAll('meta[name="theme-color"]'),orig=[].map.call(m,function(x){return x.content;});
+new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getPropertyValue("--cabecera").trim();m.forEach(function(x,i){x.content=bg||orig[i];});}).observe(r,{attributes:true,attributeFilter:["data-theme"]});})();</script>
+<link rel="apple-touch-icon" href="../../../img/icono-apple-180.png">
+<meta name="apple-mobile-web-app-title" content="Fénix">
+<meta name="mobile-web-app-capable" content="yes">
+<script>if ("serviceWorker" in navigator) addEventListener("load", function(){ navigator.serviceWorker.register(new URL("sw.js", document.querySelector('link[rel="manifest"]').href)).catch(function(){}); });</script>
+<!-- PWA:fin -->
+<meta name="description" content="Lee gratis en línea las primeras páginas de «Morsamor» de Juan Valera, sin descargar nada.">
+<meta name="color-scheme" content="light dark">
+<!-- FUENTES:inicio --><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&display=swap"><!-- FUENTES:fin -->
+<link rel="canonical" href="https://talcaldeg.github.io/fenix/libro/valera-morsamor/muestra/">
+<!-- Fuera del índice de Google (14-nov-2026): es el comienzo del libro, que en las ediciones ajenas ya está
+     en Gutenberg o Wikisource; la página que debe salir en Google es la ficha. follow: sus enlaces sí cuentan. -->
+<meta name="robots" content="noindex, follow">
+<meta property="og:type" content="book">
+<meta property="og:site_name" content="Proyecto Fénix">
+<meta property="og:title" content="Morsamor - primeras páginas">
+<meta property="og:description" content="Lee gratis en línea las primeras páginas de «Morsamor» de Juan Valera, sin descargar nada.">
+<meta property="og:url" content="https://talcaldeg.github.io/fenix/libro/valera-morsamor/muestra/">
+<meta property="og:image" content="https://talcaldeg.github.io/fenix/img/portadas/og/valera-morsamor.jpg">
+<!-- Generada por herramientas/gen_estaticos.js desde muestras/ (herramientas/muestras.py). No editar a mano. -->
+<style>
+  :root{color-scheme:light dark; --bg:#faf6ef; --card:#fffdf8; --line:#e4d8c4; --ink:#2a1f1a; --muted:#6e5d50; --vino:#6b1d24; --oro:#8a5d14; --acento:#6b1d24; --acento-ink:#fff8ec; --chip:#efe4d2}
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#16110f; --card:#231b17; --line:#3a2e27; --ink:#f2e9dc; --muted:#bfae9c; --vino:#d26a72; --oro:#e8b04a; --acento:#e8b04a; --acento-ink:#1d1206; --chip:#2e241e}}
+  :root[data-theme="dark"]{--bg:#16110f; --card:#231b17; --line:#3a2e27; --ink:#f2e9dc; --muted:#bfae9c; --vino:#d26a72; --oro:#e8b04a; --acento:#e8b04a; --acento-ink:#1d1206; --chip:#2e241e}
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--ink); font:17px/1.65 var(--letra)}
+  a{color:var(--vino)}
+  a,button{-webkit-tap-highlight-color:transparent}
+  a:active,button:active{opacity:.7}
+  .wrap{max-width:1040px; margin:0 auto; padding:0 16px}
+  header{border-bottom:1px solid var(--line)}
+  .barra{display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:60px}
+  .marca{display:flex; align-items:center; gap:10px; color:var(--ink); text-decoration:none; font-weight:700; font-size:19px}
+  .pildora{border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:999px; min-height:40px; padding:6px 14px; font:600 15px/1.33 var(--letra); font-size-adjust:.46; cursor:pointer}
+  /* Lupa: abre un buscador que lleva a la biblioteca filtrada (index.html lee ?q=). */
+  .ajustes{display:flex; align-items:center; gap:6px}
+  /* El buscador cuelga de la barra y no de la lupa: en el celular no se sale por la izquierda. */
+  .barra{position:relative} details.buscar{position:static}
+  details.buscar summary{list-style:none; display:inline-flex; align-items:center; justify-content:center; padding:6px 11px}
+  details.buscar summary::-webkit-details-marker{display:none}
+  details.buscar summary svg{width:18px; height:18px}
+  details.buscar form{position:absolute; right:16px; top:calc(100% - 4px); z-index:20; display:flex; gap:8px; width:min(380px,calc(100vw - 32px)); padding:10px; background:var(--card); border:1px solid var(--line); border-radius:12px; box-shadow:0 8px 28px rgba(0,0,0,.18)}
+  details.buscar input{flex:1 1 auto; min-width:0; padding:10px 12px; border:1px solid var(--line); border-radius:10px; background:var(--bg); color:var(--ink); font:16px/1.3 var(--letra); font-size-adjust:.46}
+  details.buscar .btn{min-height:0; padding:10px 14px; font-size:15px; cursor:pointer}
+  main.wrap{padding-top:28px; padding-bottom:48px}
+  /* Escritorio: portada grande y descargas fijas a la izquierda, texto a la derecha. Celular: título, portada, descargas y texto. */
+  .ficha{display:grid; grid-template-columns:320px minmax(0,1fr); grid-template-areas:"lado cabeza" "lado cuerpo"; column-gap:44px; align-items:start}
+  .ficha .lado{grid-area:lado; position:sticky; top:20px} .ficha .cabeza{grid-area:cabeza} .ficha .cuerpo{grid-area:cuerpo; max-width:640px}
+  .ficha .lado .botones{flex-direction:column} .ficha .lado .btn{justify-content:center; text-align:center}
+  @media (max-width:760px){.ficha{grid-template-columns:1fr; grid-template-areas:"cabeza" "lado" "cuerpo"} .ficha .lado{position:static} .ficha img{max-width:150px} .ficha .lado .botones{flex-direction:row}}
+  .ficha img{width:100%; height:auto; aspect-ratio:2/3; object-fit:cover; border-radius:10px; background:var(--chip)}
+  h1{font-size:clamp(28px,5vw,38px); line-height:1.15; margin:0 0 8px}
+  h1 .sub{display:block; margin-top:6px; font:600 16px/1.4 var(--letra); font-size-adjust:.46; color:var(--muted)}
+  h2{font-size:20px; margin:28px 0 8px}
+  .meta{font:15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted); margin:0 0 14px}
+  .botones{display:flex; flex-wrap:wrap; gap:10px; margin:18px 0 8px}
+  .btn{display:inline-flex; align-items:center; min-height:46px; padding:10px 18px; border-radius:10px; font:600 16px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none; border:1px solid var(--line); background:var(--card); color:var(--ink)}
+  .btn.prim{background:var(--acento); color:var(--acento-ink); border-color:transparent}
+  .sello{display:inline-block; margin:0 0 10px; padding:1px 10px; border:1.5px solid var(--oro); border-radius:999px; color:var(--oro); font:700 13px/1.33 var(--letra); font-size-adjust:.46}
+  .sello.exclusivo{background:var(--oro); color:var(--bg); border-color:var(--oro)}
+  .aviso{font:15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted); margin:6px 0 0}
+  .aviso:empty{display:none}
+  .ayuda{font:15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted); background:var(--chip); border-radius:10px; padding:10px 14px; margin:8px 0 0}
+  blockquote{margin:0 0 20px; padding:2px 0 2px 16px; border-left:3px solid var(--oro); font-style:italic; line-height:1.6}
+  details.citas summary{cursor:pointer; font:600 15px/1.33 var(--letra); font-size-adjust:.46; color:var(--vino); margin-bottom:14px}
+  .circ{display:inline-flex; gap:4px; vertical-align:middle; margin-right:8px}
+  .circ i{width:12px; height:12px; border-radius:50%; border:1px solid var(--muted); opacity:.45}
+  .circ i.on{background:var(--oro); border-color:var(--oro); opacity:1}
+  /* Enlaces (28-nov-2026, él: «están muy feos los subrayados»): en la prosa, subrayado fino, separado de la letra y
+     tenue, que toma el color entero al pasar el mouse; en listas de títulos, sin subrayado en reposo. */
+  a{text-decoration-thickness:1px; text-underline-offset:.22em; text-decoration-color:color-mix(in srgb, currentColor 35%, transparent); transition:text-decoration-color .15s}
+  a:hover{text-decoration-color:currentColor}
+  ul.parecidos{list-style:none; padding:0; margin:0 0 8px; border-top:1px solid var(--line)}
+  ul.parecidos li{margin:0; padding:9px 0; border-bottom:1px solid var(--line); color:var(--muted); font-size:16px; line-height:1.4}
+  ul.parecidos a{font-weight:600; font-size:17px; text-decoration:none}
+  ul.parecidos a:hover{text-decoration:underline}
+  p.ver-seccion{margin:10px 0 0}
+  p.ver-seccion a{font:600 16px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none}
+  p.ver-seccion a:hover{text-decoration:underline}
+  .creditos{margin-top:28px; padding-top:14px; border-top:1px solid var(--line)}
+  .creditos .meta{margin:0 0 6px; font-size:14px}
+  .creditos a{color:inherit}
+
+  footer{border-top:1px solid var(--line); padding:40px 0 26px; color:var(--muted); font:14px/1.55 var(--letra); font-size-adjust:.46}
+  footer a.auspicio{display:inline-flex; align-items:center; gap:6px; vertical-align:bottom} footer a.auspicio img{border-radius:4px; flex:none}
+  footer button.enlace{background:none; border:0; padding:0; font:inherit; color:inherit; text-decoration:underline; cursor:pointer}
+  footer .pie-cols{display:grid; grid-template-columns:minmax(0,1.7fr) minmax(0,1fr) minmax(0,1fr); gap:28px 48px; padding-bottom:28px}
+  footer .pie-logo{display:inline-flex; align-items:center; gap:10px; font:600 21px/1.2 var(--letra); text-decoration:none}
+  footer .pie-logo img{flex:none}
+  footer .pie-marca p{margin:12px 0 16px; max-width:38ch}
+  footer .pie-red{display:inline-flex; align-items:center; gap:8px; padding:7px 15px 7px 11px; border:1px solid rgba(233,194,106,.5); border-radius:999px; text-decoration:none; font-weight:500; transition:background .15s}
+  footer .pie-red:hover{background:rgba(233,194,106,.14)}
+  footer .pie-red svg{flex:none}
+  footer .pie-tit{margin:4px 0 12px; font:600 15px/14px var(--letra); font-size-adjust:.46; letter-spacing:.14em; font-variant-caps:all-small-caps; opacity:.7}
+  footer .pie-col ul{list-style:none; margin:0; padding:0; display:grid; gap:7px}
+  /* Ningún enlace del pie va subrayado en reposo (el botón «Instalar como app» y Verum Data lo estaban); solo al pasar. */
+  footer a, footer button.enlace{text-decoration:none} footer a:hover, footer button.enlace:hover{text-decoration:underline}
+  footer .pie-base{display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px 28px; border-top:1px solid rgba(233,194,106,.22); padding-top:18px; font-size:13px}
+  footer .pie-base p{margin:0; opacity:.85} footer .pie-base p:first-child{max-width:68ch}
+  @media (max-width:720px){ footer .pie-cols{grid-template-columns:1fr 1fr; gap:26px 24px} footer .pie-marca{grid-column:1 / -1} }
+  
+  /* Menú de la biblioteca (mismas reglas que index.html): en una fila sobre 960 px y bajo «Menú» en el celular. */
+  nav.menu{display:flex; align-items:center; gap:2px; white-space:nowrap; margin-left:auto}
+  nav.menu a, nav.menu summary{font:15px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none; color:var(--muted); padding:6px 10px; border-radius:8px}
+  nav.menu a:hover, nav.menu summary:hover{color:var(--ink); background:var(--chip)}
+  .mas{position:relative} .mas summary{list-style:none; cursor:pointer} .mas summary::-webkit-details-marker{display:none} .mas summary::after{content:" ▾"; font-size:12px}
+  .mas .sub{position:absolute; right:0; top:calc(100% + 6px); z-index:30; min-width:190px; display:flex; flex-direction:column; gap:2px; padding:6px; background:var(--card); border:1px solid var(--line); border-radius:10px; box-shadow:0 8px 28px rgba(0,0,0,.18)}
+  .ajustes-nav{display:flex; gap:6px; margin-left:10px}
+  a.pildora{display:inline-flex; align-items:center; text-decoration:none}
+  #btnMenu{display:none}
+  @media (max-width:960px){
+    #btnMenu{display:inline-block}
+    nav.menu{display:none; position:absolute; left:0; right:0; top:100%; z-index:25; background:var(--bg); border-bottom:1px solid var(--line); padding:8px 16px 12px; flex-direction:column; align-items:stretch}
+    nav.menu.abierto{display:flex}
+    .mas .sub{position:static; box-shadow:none; border:0; padding:0 0 0 12px; background:transparent}
+    .ajustes-nav{margin:8px 0 0; padding-top:12px; border-top:1px solid var(--line)}
+  }
+  /* Ambiente de biblioteca, igual que index.html (9-nov-2026): papel y tinta, cabecera y pie de nogal, EB Garamond.
+     La paleta y las texturas se toman de index.html (PALETA), para no tener dos copias. */
+  
+  :root{
+    color-scheme: light dark;
+    --bg:#f6f0e1; --bg2:#ede4cf; --card:#fbf7ec; --line:#dccfb3; --ink:#1e2230; --muted:#5a4c3e;
+    --vino:#7a1f2b; --oro:#7a5a14; --acento:#7a1f2b; --acento-ink:#fbf3e2; --chip:#ebe0c8;
+    /* Etiquetas de tarjeta: EPUB lleno, «Recomendado» con filete de --oro y «Edición Fénix» en --ed, cada una de su
+       color, de día y de noche (de noche el EPUB va en pergamino: todo en dorado no dejaba ver cuál era cuál). */
+    --epub:var(--acento); --epub-ink:var(--acento-ink); --ed:#8a3a12;
+    --ok:#2f6b3a; --sombra:0 1px 2px rgba(60,40,20,.12), 0 10px 24px -12px rgba(60,40,20,.35);
+    --c-lectura:#6b1d24; --c-oracion:#2c4a6e; --c-novela:#3f5a2e;
+    --c-teatro:#5a3a6b; --c-poesia:#7a4a1f; --c-ensayo:#3d4a52;
+    --cabecera:#2f1d12; --cabecera-2:#22140b; --en-madera:#d8c6a0; --en-madera-2:#f3e6c4; --laton:#d9a441; --filete:#8a6a2a;
+    --repisa:#6b4226; --repisa-luz:#8f5e39; --repisa-2:#4a2c18; --zocalo:#2f1d12; --zocalo-2:#1f1209;
+    --letra:"EB Garamond",Georgia,"Iowan Old Style","Palatino Linotype",serif;
+    /* Texturas en SVG incrustado (ruido de feTurbulence): grano de papel al ~5 % y veta de madera; no se descarga nada. */
+    --papel:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35  0 0 0 0 .25  0 0 0 0 .12  0 0 0 .11 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+    /* Fondo de página (20-nov-2026): papel verjurado en claro (manchas de tono, fibras a lo largo y puntizones
+       horizontales, como el papel de los libros antiguos) y cuero en oscuro. Tesela de 480 px. Sin corondeles: filetes
+       verticales rectos y parejos cada 160 px se leían como rayas de papel mural, no como papel. */
+    --fondo-papel:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.005' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45  0 0 0 0 .32  0 0 0 0 .15  0 0 0 .16 0'/%3E%3C/filter%3E%3Cfilter id='h'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.025 .5' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .4  0 0 0 0 .3  0 0 0 0 .15  0 0 0 .08 0'/%3E%3C/filter%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35  0 0 0 0 .25  0 0 0 0 .12  0 0 0 .1 0'/%3E%3C/filter%3E%3Cpattern id='v' width='480' height='5' patternUnits='userSpaceOnUse'%3E%3Crect y='4' width='480' height='1' fill='%23705030' fill-opacity='.022'/%3E%3C/pattern%3E%3Crect width='100%25' height='100%25' filter='url(%23h)'/%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3Crect width='100%25' height='100%25' fill='url(%23v)'/%3E%3C/svg%3E");
+    --fondo-cuero:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.006' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .6  0 0 0 0 .42  0 0 0 0 .25  0 0 0 .09 0'/%3E%3C/filter%3E%3Cfilter id='o'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.5' numOctaves='1' seed='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.3 -.62'/%3E%3C/filter%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 .9  0 0 0 0 .75  0 0 0 .08 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23o)' opacity='.55'/%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+    --fondo:var(--fondo-papel); --resplandor:rgba(214,140,40,.24);
+    --papel-osc:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .9  0 0 0 0 .75  0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+    /* Nogal: tabla dibujada por herramientas/madera.py (anillos, poros y tono; empalma por los cuatro lados). Se tiñe
+       con --tinte-* según dónde va y el modo. gen_estaticos.js antepone la base de cada página a url("../../../img/. */
+    --veta:url("../../../img/madera/nogal.webp"); --veta-tam:1200px 200px;
+    --tinte-cab:rgba(30,15,6,.50); --tinte-pie:rgba(22,11,4,.60); --tinte-repisa:rgba(40,20,8,.10);
+    /* Cabecera: arriba se funde con --cabecera (el theme-color de la barra del celular, sin corte) y abajo, una moldura. */
+    --madera-cab:linear-gradient(180deg,var(--cabecera) 0,rgba(0,0,0,0) 14px), linear-gradient(0deg,rgba(255,226,180,.10) 0,rgba(255,226,180,0) 3px),
+                 linear-gradient(var(--tinte-cab),var(--tinte-cab)), var(--veta) 0 0/var(--veta-tam), var(--cabecera);
+    --madera-pie:linear-gradient(180deg,rgba(255,226,180,.08) 0,rgba(0,0,0,0) 4px), linear-gradient(var(--tinte-pie),var(--tinte-pie)),
+                 var(--veta) -300px -60px/var(--veta-tam), var(--zocalo);
+    --grano:var(--papel); --luz:linear-gradient(transparent,transparent);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
+      --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
+    --epub:#d8c6a0; --epub-ink:#1b1206; --ed:var(--vino);
+      --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
+      --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
+      --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
+      --cabecera:#1e130b; --cabecera-2:#140c06; --repisa:#4a2c18; --repisa-luz:#6b4226; --repisa-2:#2e1a0d; --zocalo:#1e130b; --zocalo-2:#120a05;
+      --tinte-cab:rgba(12,6,2,.68); --tinte-pie:rgba(10,5,2,.74); --tinte-repisa:rgba(14,7,3,.18);
+      --grano:var(--papel-osc); --luz:radial-gradient(ellipse 900px 520px at 50% -80px,rgba(217,164,65,.09),transparent 70%);
+      --fondo:var(--fondo-cuero); --resplandor:rgba(232,140,50,.3);
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
+    --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
+    --epub:#d8c6a0; --epub-ink:#1b1206; --ed:var(--vino);
+    --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
+    --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
+    --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
+    --cabecera:#1e130b; --cabecera-2:#140c06; --repisa:#4a2c18; --repisa-luz:#6b4226; --repisa-2:#2e1a0d; --zocalo:#1e130b; --zocalo-2:#120a05;
+      --tinte-cab:rgba(12,6,2,.68); --tinte-pie:rgba(10,5,2,.74); --tinte-repisa:rgba(14,7,3,.18);
+    --grano:var(--papel-osc); --luz:radial-gradient(ellipse 900px 520px at 50% -80px,rgba(217,164,65,.09),transparent 70%);
+    --fondo:var(--fondo-cuero); --resplandor:rgba(232,140,50,.3);
+  }
+  
+  body{font-family:var(--letra); font-size-adjust:.46; font-variant-numeric:oldstyle-nums proportional-nums; font-kerning:normal;
+       background:var(--luz) no-repeat, var(--grano) 0 0/180px 180px repeat, var(--bg)}
+  h1,h2{font-weight:600} h2{font-weight:500}
+  header{background:var(--madera-cab);
+         border-bottom:2px solid var(--filete); box-shadow:0 6px 14px -8px rgba(40,20,5,.55)}
+  header .marca{color:var(--en-madera-2); font-weight:600; font-size:21px}
+  nav.menu a, nav.menu summary{font:500 17px/1.25 var(--letra); font-size-adjust:.46; color:var(--en-madera)}
+  nav.menu a:hover, nav.menu summary:hover{color:#fbf1d8; background:rgba(243,230,196,.10); box-shadow:inset 0 -2px 0 var(--laton)}
+  .mas .sub a{color:var(--muted)} .mas .sub a:hover{color:var(--ink); background:var(--chip); box-shadow:none}
+  header .pildora{font:600 16px/1 var(--letra); font-size-adjust:.46; background:rgba(243,230,196,.06); border-color:rgba(243,230,196,.28); color:var(--en-madera-2)}
+  /* «English» es un enlace dentro de nav.menu: sin esto heredaba el radio de 8 px y la letra de los enlaces del menú
+     y no se veía como la píldora de index.html (9-nov-2026). */
+  header nav.menu a.pildora{border-radius:999px; padding:6px 14px; font:600 16px/1 var(--letra); font-size-adjust:.46; color:var(--en-madera-2)}
+  header nav.menu a.pildora:hover{background:rgba(243,230,196,.06); box-shadow:none; border-color:var(--laton)}
+  header details.buscar summary{color:var(--en-madera-2)}
+  @media (max-width:960px){
+    nav.menu{background:linear-gradient(rgba(0,0,0,.18),rgba(0,0,0,.18)), var(--madera-cab); border-bottom:2px solid var(--filete)}
+    .mas .sub a{color:var(--en-madera)} .mas .sub a:hover{color:#fbf1d8; background:rgba(243,230,196,.10)}
+    .ajustes-nav{border-top-color:rgba(243,230,196,.2)}
+  }
+  .btn{font:600 17px/1.2 var(--letra); font-size-adjust:.46; border-radius:6px}
+  .ficha img{border-radius:2px 5px 5px 2px; box-shadow:0 1px 1px rgba(30,15,5,.25), 0 12px 18px -10px rgba(30,15,5,.55)}
+  footer{background:var(--madera-pie); color:var(--en-madera); border-top:3px solid var(--filete)}
+  footer a, footer nav a{color:#e9c26a}
+  .lectura{max-width:680px; margin:0 auto}
+  .lectura .volver{display:inline-block; margin:0 0 18px; font:600 15px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none}
+  .lectura .meta{margin-bottom:28px}
+  .texto{font-size:19px; line-height:1.75; hyphens:auto; -webkit-hyphens:auto; overflow-wrap:break-word}
+  .texto p{margin:0 0 1em}
+  .texto h2,.texto h3,.texto h4,.texto h5,.texto h6{text-align:center; hyphens:manual; -webkit-hyphens:manual; line-height:1.35; margin:2em 0 1em; font-size:22px}
+  .texto h3,.texto h4,.texto h5,.texto h6{font-size:19px}
+  .texto blockquote{font-style:normal; border-left-color:var(--line)}
+  .texto pre{white-space:pre-wrap; font:inherit}
+  .texto hr{border:0; text-align:center; margin:2em 0} .texto hr::after{content:"⁂"; color:var(--muted)}
+  .texto figure{margin:1.5em 0; text-align:center} .texto figure img{max-width:100%; height:auto; border-radius:6px}
+  .texto figcaption{margin-top:6px; font:italic 15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted)}
+  /* Los dibujos con fondo transparente (El principito) son negros: en modo oscuro van sobre papel claro. */
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .texto figure img{background:#faf6ef; padding:8px}}
+  :root[data-theme="dark"] .texto figure img{background:#faf6ef; padding:8px}
+  .fin{margin-top:40px; padding:20px; border:1px solid var(--line); border-radius:12px; background:var(--card)}
+  .fin p{margin:0; font:16px/1.5 var(--letra); font-size-adjust:.46}
+</style>
+</head>
+<body>
+<header><div class="wrap barra"><a class="marca" href="../../../"><img src="../../../img/favicon.svg" alt="" width="28" height="28">Proyecto Fénix</a><button class="pildora" id="btnTema" type="button" aria-label="Cambiar a modo claro u oscuro" title="Cambiar a modo claro u oscuro">◐</button></div></header>
+<main class="wrap"><article class="lectura">
+  <a class="volver" id="volver" href="../">← Volver a la ficha del libro</a>
+  <h1>Morsamor<span class="sub">Primeras páginas</span></h1>
+  <p class="meta">Juan Valera · 1899</p>
+  <div class="texto">
+<h2>Morsamor:<br> peregrinaciones heroicas y lances de amor y fortuna de Miguel de Zuheros y Tiburcio de Simahonda</h2>
+<h3>Por</h3>
+<h2>Juan Valera</h2>
+<h4>Librería de Fernando Fé</h4>
+<h4>Madrid</h4>
+<h4>1899</h4>
+<hr>
+<hr>
+<h3>Al Excmo. Sr. Conde de Casa Valencia</h3>
+<p>Mi querido primo: Para distraer mis penas egoístas al considerarme tan viejo y tan quebrantado de salud, y mis penas patrióticas al considerar a España tan abatida, he soltado el freno a la imaginación, que no le tuvo nunca muy firme, y la he echado a volar por esos mundos de Dios, para escribir la novela que te dedico.</p>
+<p>Tomando por lo serio algunos preceptos irónicos de don Leandro Fernández de Moratín, en su <i>Lección poética</i>, he puesto en mi libro cuanto se ha presentado a mi memoria de lo que he oído o leído en alabanza de una época muy distinta de la presente, cuando era España la primera nación de Europa. Así he procurado consolarme de que hoy no lo sea, si bien escribiendo la más <i>antimoratinesca</i> de mis composiciones literarias. Bien puedo asegurar que hay en ella</p>
+<p>Cuanto puede hacinar la fantasía,<br> en concebir delirios eminente:<br> magia, blasón, alquimia, teosofía,<br> náutica, bellas artes, oratoria,<br> brahmánica y gentil mitología,<br> sacra, profana, universal historia</p>
+<p>Y otras mil curiosidades.</p>
+<p>Si a pesar de tanta riqueza de ingredientes el pasto espiritual que doy al público resulta desabrido o empalagoso, no te negaré que he de afligirme, pero me servirá de consuelo lo inocente de mi trabajo. Nada más inocente que componer un libro de entretenimiento aunque no entretenga. Con no leerle evitará toda persona discreta el mal que involuntariamente pudiera yo causarle. Yo no trato de enseñar nada ni de probar nada. Si alguien deduce consecuencias o moralejas de la lectura de este libro, él, y no yo, será responsable de ellas. Yo sólo pretendo divertir un rato a quien me lea, dejando a los sabios enseñar y adoctrinar a sus semejantes, y dejando a nuestros hombres políticos la difícil tarea de regenerarnos y de sacarnos del atolladero en que nos hemos metido.</p>
+<p>He de confesarte, sin embargo, que a veces tengo yo pensamientos algo presuntuosos, porque creo que el mejor modo de obtener la regeneración de que tanto se habla, es entretenerse en los ratos de ocio contando cuentos, aunque sean poco divertidos, y no pensar en barcos nuevos, ni en fortificaciones, ni en tener sino muy pocos soldados, hasta que seamos ricos, indispensable condición en el día para ser fuertes. Ser fuertes en el día es cuestión de lujo. Seamos pues débiles e inermes mientras que no podemos ser lujosos. Imitemos a Don Quijote, cuando quiso hacerse pastor después de vencido por el Caballero de la Blanca Luna. Mientras que unos esquilan las ovejas y mientras que otros recogen la leche en colodras y hacen requesones y quesos, aumentando así la riqueza individual, y por consiguiente, la colectiva, nosotros, o al menos yo, incapacitados por la vejez para tan útiles operaciones, empleémonos en tocar la churumbela, el violón u otro instrumento pastoril para que se recreen las ovejas.</p>
+<p>De pacer olvidadas escuchando</p>
+<p>o quizás consolándose de que poco o nada les dejen que pacer los rabadanes. A fin de vivir contentos en esta forzosa Arcadia, recordemos vuestras pasadas glorias, no superadas aún por los pueblos más pujantes y engreídos que hay ahora en el mundo, y compongamos, con dichos recuerdos y con el buen humor que no debe abandonarnos, historias como la que yo te ofrezco, la cual, si no es amena, es por su benigna y candorosa intención, digna de todo aplauso. Date tú el tuyo, defiéndeme con indulgente habilidad de los que me censuren y créeme siempre tu afectísimo amigo y pariente,</p>
+<p>Juan Valera</p>
+<hr>
+<h3>En el claustro</h3>
+<hr>
+<h3>-I-</h3>
+<p>En el primer tercio del siglo XVI, y en un convento de frailes franciscanos, situado no lejos de la ciudad de Sevilla, casi en la margen del Guadalquivir y en soledad amena, vivía un buen religioso profeso, llamado Fray Miguel de Zuheros, probablemente porque era natural de la enriscada y pequeña villa de dicho nombre.</p>
+<p>No era el Padre alto ni bajo, ni delgado ni grueso. Y como no se distinguía tampoco por extremado ascetismo, ni por elocuencia en el púlpito, ni por saber mucho de teología y de cánones, ni por ninguna otra cosa, pasaba sin ser notado entre los treinta y cinco o treinta y seis frailes que había en el convento.</p>
+<p>Hacía más de cuarenta años que había profesado. Y su vida iba deslizándose allí tranquila y silenciosa, sin la menor señal ni indicio de que pudiese dejar rastro de sí en el trillado camino que la llevaba a su término: a una muerte obscura y no llorada ni lamentada de nadie, porque Fray Miguel, aunque no era antipático, no era simpático tampoco, se daba poquísima maña para ganar voluntades y amigos, y, al parecer, ni en el convento ni fuera del convento los tenía.</p>
+<p>En vista de lo expuesto, nadie puede extrañar que hayan caído en el olvido más profundo el nombre y la vida de Fray Miguel.</p>
+<p>Ya verá el curioso lector, si tiene paciencia para leer sin cansarse esta historia, las causas que me mueven a sacar del olvido a tan insignificante personaje.</p>
+<p>Son estas causas de dos clases: unas, particularísimas, que se sabrán cuando esta historia termine; y otras tan generales, que bien pueden declararse desde el principio y que voy a declarar aquí.</p>
+<p>Todo ser humano, considerado exterior y someramente, es indigno de memoria, si no ha logrado por virtud de sus hechos o de sus palabras, habladas o escritas, influir poderosamente en los sucesos de su época, haciendo ruido en el mundo. Los que ni por la acción ni por el pensamiento, revestido de una forma sensible, logran señalarse, pasan como sombras sin dejar rastro ni huella en el sendero de la vida y van a hundirse en olvidada sepultura, sin que nadie deplore su muerte y sin que nadie, al cabo de pocos años, y a veces al cabo de pocos días, se acuerde de que vivieron.</p>
+<p>Y, sin embargo, cuando por cualquier medio o estilo acertamos a penetrar en las profundidades del corazón y en los más apartados y obscuros aposentos del cerebro del personaje al parecer más insignificante, todo suele cambiar de aspecto en la idea que formamos de él, ya que descubrimos allí multitud de pensamientos maravillosos y de soberanas aspiraciones, y un mar tempestuoso de apasionados sentimientos, que ora sean buenos, ora sean malos, si llegan a ser grandes, dan valer e importancia a la persona que los concibe e inspiran hacia ella un interés acaso mayor del que nos han inspirado los más famosos varones al saber sus altas hazañas o al leer sus inmortales escritos.</p>
+<p>Fray Miguel, al empezar este relato y al presentarle yo a mis lectores, no era escritor, ni predicador, ni por nada se distinguía. Cualquiera otro fraile de su mismo convento era más notable que él.</p>
+<p>Antes de entrar en la vida religiosa tampoco había conseguido señalarse. Tenía ya setenta y cinco años cumplidos, y, para todos sus semejantes, no pasaba de ser una de las innumerables unidades que forman la gran suma del linaje humano.</p>
+<p>En el convento se sabía poco y a nadie le importaba saber de la vida pasada de Fray Miguel antes de que fuera fraile.</p>
+<p>Como otros muchos hombres, en aquel largo período de anarquía, discordias y guerras civiles, que precedió al reinado de los Reyes Católicos, había buscado por diversos caminos la notoriedad, el poder y la fortuna, y no había logrado hallarlos.</p>
+<p>Fray Miguel había sido soldado y poeta, que eran las dos profesiones, por las cuales, no siendo clérigo o fraile, podía un hombre del estado llano en aquella edad encumbrarse o darse a conocer al menos.</p>
+<p>Fray Miguel había trabajado en balde. No decidiremos aquí si fue la capacidad o si fue la ventura lo que le faltó en su empresa. Su ambición y sus propósitos no debieron de ser pequeños si los calculamos por la significación del nombre que él como trovador y aventurero de armas tomar había adoptado.</p>
+<p>Fray Miguel se había llamado Morsamor en el siglo.</p>
+<p>Sus versos fueron tan malos o fueron tan infelices que no entraron en ningún Cancionero, aunque en muchos Cancioneros abundan los detestables, tontos o fríos. Sus hazañas, si las hizo, no le dieron riqueza, ni valimiento, ni poder, y no hubo cronista que hablase de ellas en sus narraciones, ni épico callejero que escribiese un mal romance para referirlas y ensalzarlas. Dice el refrán que el lobo, harto de carne, se mete fraile. Morsamor no fue como el lobo. Morsamor no cogió la carne: apenas columbró la sombra. La desilusión, la esperanza perdida, le trajo a la vida monástica.</p>
+<p>En ambos reinos, unidos ya bajo el centro de Isabel y Fernando, había cambiado todo y era menester que Morsamor también cambiase. La paz y el orden con enérgica severidad habían venido a sobreponerse a la confusión y al alboroto que estimulaban tanto la ambición y la codicia. Los falsos antiguos ideales de la Edad Media habían caído por tierra como ídolos quebradizos, desbaratados y rotos bajo los certeros golpes del cetro de hierro de los nuevos soberanos. Morsamor no acertaba a descubrir nuevos ideales: nuevos objetos, término y meta de la ambición humana. A sus ojos sólo quedaba en pie el venerando e indestructible ideal religioso, que se alzaba como elevadísima y solitaria torre en medio de un campo arrasado y lleno de ruinas. Lo único que quedaba como refugio, consuelo y fin de la vida de Morsamor era la religión. Hízose, pues, religioso por no saber qué hacerse. Y ya se comprende que esta manera de hacerse religioso de poco o de nada podía valerle así en la tierra como en el cielo.</p>
+<p>Harto se comprenderá también, se explicará y se justificará por lo dicho, el pobre papel que Fray Miguel de Zuheros hacía entre los demás frailes.</p>
+<p>Sólo Dios sabía lo que guardaba él en el centro del alma. En lo exterior la figura inconsistente de Fray Miguel, sin color, sin energía y sin carácter propio, se esfumaba en el espacio e iba lenta y desabridamente a desaparecer en el tiempo.</p>
+<hr>
+<h3>-II-</h3>
+<p>De vez en cuando, creciendo en importancia y en frecuencia e interrumpiendo la monotonía de la vida claustral, llegaban al convento noticias vagas y confusas que revelaban una pasmosa renovación en la vida social de la recién formada nación española. Los ideales, por susto de cuya ausencia se había refugiado Fray Miguel en el claustro, brotaron entonces en el suelo fecundo de España, le cubrieron todo y vinieron a llamar con estrépito en su celda al desengañado solitario. Mientras que Fray Miguel vivía vida contemplativa y obscura, una vida fecunda en acciones maravillosas se había desenvuelto en toda nuestra Península, salvando sus límites y confines, y derramándose con irresistible expansión por el mundo todo. Los reyes unidos de Aragón y Castilla habían vencido a los portugueses en Toro, vengando la afrenta de Aljubarrota; habían conquistado el hermoso reino de Granada; habían expulsado de Italia a los franceses, enseñoreándose de Nápoles y de Sicilia. Un aventurero genovés había ofrecido llegar a Cipango y al Catay, atravesando con sus naves el nunca surcado y tenebroso mar de Sargaso, y el aventurero había descubierto extensas y hasta entonces incógnitas regiones, donde había ido a plantar la cruz del Redentor y el pendón de Castilla, dejando entrever y haciendo augurar que la tierra en que vivimos es mayor de lo que se pensaba y que todo lo oculto y misterioso que hasta entonces había habido en ella, iba a revelarse y a manifestarse a nuestros ojos y a ser dominado por castellanos y aragoneses.</p>
+<p>En competencia con ellos y movidos por idéntico impulso, los portugueses habían persistido en su casi secular empeño de navegar hasta el extremo Sur de África, de ir más allá navegando, y de llegar a la India y de apoderarse allí del comercio, y de la riqueza de que hasta entonces habían gozado árabes, persas, venecianos y genoveses.</p>
+<p>Iba Fray Miguel enterándose vaga y confusamente de todas estas novedades. Como era poco comunicativo no decía a nadie la impresión que le hacían; pero la impresión era profunda, acrecentando su profundidad y su fuerza, la reconcentración y el sigilo con que en el centro de su alma lo escondía todo.</p>
+<p>Cualquier ser humano, como no sea depravadísimo, tiene el amor de la patria, del pueblo, de la tierra en que ha nacido y de la gente a que pertenece. Este sentimiento es tan natural y tan general que no he de hacer yo el elogio de Fray Miguel porque le tuviese. Me limito a afirmar que le tenía. Los triunfos de su nación, el verla trocada de sociedad desquiciada y anárquica en Potencia temida, influyente y gloriosa, lisonjeaban el orgullo de Fray Miguel y le tenía muy satisfecho y orondo. Por nada del mundo hubiera anhelado él que lo que era no fuese; que de todas las glorias, grandezas y triunfos su nación, resultasen falsedad y sueño vano de la fantasía. Su corazón se alegraba de que fuesen reales; pero al mismo tiempo, por extraña aunque frecuente contradicción de nuestro espíritu, había en el suyo vergüenza y abatimiento de no haber contribuido a la elevación nacional de que se admiraba y se enorgullecía. Ni con sus humildes rezos, ya en el templo solitario, ya en su mezquina celda, había contribuido Fray Miguel a ninguna de las altas empresas que se habían llevado a cabo. Su corazón falto de fe y de esperanza y su mente inclinada y torcida a no prever sino lo peor, no habían podido pedir ni habían pedido al cielo lo inasequible, lo absurdo, lo que no habían concebido ni en sueños, comprendiéndolo sólo al verlo en realidad efectiva. España, pobre, desgarrada por discordias civiles, sin dominio y sin influjo en lo exterior, se había transformado de repente en la primera nación del mundo, y Fray Miguel, que en sus verdes mocedades había aspirado a llenarle de su ama, como trovador y como guerrero, tenía entonces que confesarse asimismo, en amargo vejamen, que ni como devoto fraile, con oraciones y súplicas, había contribuido a tan maravillosa transformación y a tan no prevista ni imaginada grandeza.</p>
+<p>Los nombres gloriosos de navegantes intrépidos, de dichosos e invictos capitanes, de habilísimos políticos, de negociadores que sabían ganar ajenas voluntades e imponer la propia, y de administradores juiciosos y atinados que encontraban recursos sin esquilmar a la nación, todo esto, a par que halagaba el alma de Fray Miguel en lo que tenía de alma española y en lo que era como parte del alma superior y colectiva de su pueblo y de su casta, lastimaba, hería y destrozaba su alma individual, colmándola de amargo abatimiento y de ponzoñosa envidia.</p>
+<p>Durante muchos años, desde que se retiró Fray Miguel al claustro hasta mucho después, el completo menosprecio del mundo, o sea del linaje humano en general y de su pueblo en particular, había estado en perfecta consonancia con el menosprecio de sí mismo que Fray Miguel sentía, de donde resultaba una tranquilidad fúnebre. Fray Miguel había estado, durante muchos años, fúnebremente tranquilo; pero el reciente alto concepto que de su patria había formado y la consideración del valer, de las hazañas y de la gloria de los hombres que habían encumbrado su patria, se contraponían ahora al menosprecio de sí mismo que no podía menos de seguir sintiendo, y esto levantaba en su alma una tempestad de celos y hacía retoñar y reverdecer en ella la antigua ambición de su mocedad, volviendo a ser ambicioso con más de setenta y cinco años cumplidos. Su corazón latía con violencia lleno de extrañas aspiraciones bajo el humilde sayal franciscano. Su corazón se agitaba en la vejez acaso con más poderosas energías que en la juventud. En su juventud había habido siempre algo de vano en todos sus propósitos ambiciosos: había puesto la mira en fines confusos o efímeros y poco elevados: en distinguirse en un torneo o en alguna otra empresa caballeresca atrayendo la atención y conquistando el afecto de alguna dama hermosa, encumbrada y noble. Ahora los fines que se proponían, que buscaban y que alcanzaban los hombres de acción, eran más consistentes, eran más altos y no por eso menos positivos y sustanciales. El mundo, ignorado antes, había venido a revelarse con una grandeza real hasta entonces no percibida y por toda ella iban a extenderse y a triunfar la religión de Cristo y la civilización de Europa, llevadas par los hijos de Iberia hasta las regiones más remotas, ya entre gentes bárbaras y selváticas que separadas del resto del humano linaje no habían seguido su marcha progresiva y hasta habían olvidado la nobleza de su origen común, ya entre los pueblos de Oriente donde persistían y florecían aún la poesía y el saber y el arte de las edades divinas, cuando entendían los hombres que estaban en comunicación y trato con los dioses y con los genios; por todas partes, entre todas las lenguas, tribus y gentes, así entre aquellas, que olvidadas de las primitivas aspiraciones y revelaciones, se habían hundido en una vida casi selvática, como entre aquellas que, combinando y fecundando esas aspiraciones y revelaciones primitivas con los ensueños de una exuberante fantasía, habían creado una portentosa cultura, en cuya ponderación y admiración permanecían inmóviles.</p>
+<p>Si nos figuramos a todo el humano linaje como inmensa hueste que marcha a la conquista de una tierra de promisión, los pueblos selváticos y rudos que hacia el Occidente se habían descubierto, eran como parte de la hueste que se había extraviado en el camino y que no sólo había desistido de la empresa sino que la habían olvidado. Por el contrario, los pueblos que los portugueses habían vuelto a visitar en el Oriente, abriéndose camino por los mares, se diría que, embelesados en el regalo y deleite de encantados jardines y orgullosos de su primitivo saber y del rico florecimiento de la antigua cultura, permanecían aún parados e inertes. Misión providencial de los hijos de Iberia era sin duda sacar a los unos de la abyecta postración en que habían caído y despertar a los otros del sueño secular, del profundísimo letargo en que estaban.</p>
+<p>Esta parte de la misión parecía especialmente confiada a los portugueses. Habían, como el gentil caballero del antiguo cuento de hadas, venciendo mil obstáculos y dificultades, penetrado en los deliciosos jardines y luego en el encantado palacio donde, desde hacía muchos siglos, la hermosísima princesa estaba dormida.</p>
+<p>El modo que los portugueses emplearon para despertarla del sueño, no fue a la verdad tan dulce y tan delicado como el del cuento; pero la realidad tiene sus impurezas y aquellos tiempos eran más rudos que los de ahora. Valga esto para disculpa de los portugueses.</p>
+<p>Como quiera que ello sea, ya las noticias de nuestros triunfos en Italia, ya las vagas y confusas narraciones de los descubrimientos que hacia el Occidente hacían los castellanos de grandes y fértiles islas y de un dilatado continente, habitado todo por tribus salvajes y decaídas que no habían llegado o que habían retrocedido hasta el extremo de no tener animales domésticos, de no ser pastores, de vivir en un estado de humanidad más rudimentario que el de los pueblos errantes de Asia y de África, ya las expediciones, victorias y conquistas de Portugal en la India, que renovaban o eclipsaban las glorias fabulosas del Dios Ditirambo y las hazañas y empresas reales del Macedón Alejandro y que obscurecían las leyendas de los siglos medios, todo entusiasmaba y solevantaba a Fray Miguel de Zuheros; pero lo que más le seducía, lo que ejercía fascinador influjo en su ánimo y le atraía poderosamente, era el éxito de los portugueses en la India.</p>
+<p>Acostumbrado Fray Miguel a disimular sus emociones, a no confiarse a nadie y a no desahogar confesándolo lo que tenía en su pecho, no mostraba en lo exterior ni para cuantos le rodeaban alteración ni cambio.</p>
+<p>Como además fijaba poco la atención y todos le tenían por persona menos notable de lo que era, nadie advertía el cambio imperceptible y lento que en él se había realizado. Fray Miguel estaba más retraído y silencioso que nunca. De sus labios no brotaban sino las indispensables palabras que la necesidad o la cortesía nos obligan a pronunciar en la vida diaria, y no sonaba su voz en más largos discursos que los de las devotas oraciones que rezaba en el coro.</p>
+  </div>
+  <div class="fin">
+    <p>Hasta aquí las primeras páginas. Para seguir leyendo, descarga el libro completo, gratis:</p>
+    <div class="botones"><a class="btn prim" href="../../../libros/valera-morsamor.epub" data-archivo download="valera-morsamor-509718.epub">Descargar EPUB</a><a class="btn prim" href="https://talcaldeg.github.io/fenix-pdf/libros/valera-morsamor.pdf" data-archivo target="_blank" rel="noopener">Descargar PDF</a></div>
+    <p class="ayuda">¿Cuál elegir? El PDF se abre directo en el navegador, en cualquier celular o computador. El EPUB queda en Descargas y se lee con una aplicación de lectura (Google Play Libros en Android, Libros en iPhone, Kindle o Kobo), que deja agrandar la letra.</p>
+  </div>
+</article></main>
+<footer>
+  <div class="wrap pie-cols">
+    <div class="pie-marca"><a class="pie-logo" href="../../../"><img src="../../../img/favicon.svg" alt="" width="34" height="34">Proyecto Fénix</a><p>Biblioteca gratuita de grandes libros de todas las épocas, sin publicidad ni registro.</p><a class="pie-red" href="https://www.instagram.com/proyectofenixcl/" target="_blank" rel="noopener" aria-label="Proyecto Fénix en Instagram"><svg width="18" height="18"viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg>@proyectofenixcl</a></div>
+    <nav class="pie-col" aria-label="Biblioteca"><p class="pie-tit">Biblioteca</p><ul><li><a href="../../../categoria/lectura/">Lectura espiritual</a></li><li><a href="../../../categoria/novela/">Novelas</a></li><li><a href="../../../categoria/teatro/">Teatro</a></li><li><a href="../../../categoria/poesia/">Poesía</a></li><li><a href="../../../categoria/ensayo/">Ensayo e historia</a></li></ul></nav>
+    <nav class="pie-col" aria-label="Proyecto"><p class="pie-tit">Proyecto</p><ul><li><a href="../../../#contacto">Contacto</a></li><li><a href="../../../#error">Avisar un error</a></li><li><a href="../../../dona/">Donar</a></li></ul></nav>
+  </div>
+  <div class="wrap pie-base"><p>Solo publicamos obras de dominio público o con permiso de difusión; las demás se enlazan a donde se pueden leer en línea o comprar.</p><p>Con el auspicio de <a class="auspicio" href="https://verumdata.cl/" target="_blank" rel="noopener"><img src="../../../img/verum-data.svg" alt="" width="18" height="18">Verum Data</a></p></div>
+</footer>
+<script>
+(function(){var r=document.documentElement,k="fenix:tema";try{var g=JSON.parse(localStorage.getItem(k));if(g)r.dataset.theme=g}catch(e){}
+var b=document.querySelector("details.buscar"),n=document.getElementById("menu"),m=document.getElementById("btnMenu"),s=document.getElementById("menuMas");
+function cm(){if(n){n.classList.remove("abierto");m.setAttribute("aria-expanded","false")}}
+if(m)m.addEventListener("click",function(){if(b)b.open=false;m.setAttribute("aria-expanded",n.classList.toggle("abierto"))});
+if(b){b.addEventListener("toggle",function(){if(b.open){cm();setTimeout(function(){b.querySelector("input[name=q]").focus()},0)}})}
+document.addEventListener("click",function(e){if(b&&b.open&&!b.contains(e.target))b.open=false;if(s&&s.open&&!s.contains(e.target))s.open=false;if(n&&n.classList.contains("abierto")&&!n.contains(e.target)&&!m.contains(e.target))cm()});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){if(b)b.open=false;cm()}});
+document.getElementById("btnTema").onclick=function(){var o=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;r.dataset.theme=o?"light":"dark";try{localStorage.setItem(k,JSON.stringify(r.dataset.theme))}catch(e){}};})();
+</script>
+<script>
+// Si se llegó desde la ficha del sitio, Volver regresa ahí (con la biblioteca detrás) en vez de abrir la página suelta.
+document.getElementById("volver").onclick=function(e){try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){e.preventDefault();history.back()}}catch(err){}};
+</script>
+<!-- AVISO_EPUB:inicio - En el celular el EPUB queda en Descargas sin abrirse: este aviso dice con qué aplicación leerlo. El mismo bloque lo pone herramientas/gen_estaticos.js en cada ficha. -->
+<style>
+/* Arriba: abajo lo tapa el mensaje «Descarga completa · Abrir» de Chrome, que es justo el que hay que tocar. */
+.aviso-epub{position:fixed; left:16px; right:16px; top:16px; z-index:1000; max-width:520px; margin:0 auto; display:flex; gap:10px; align-items:flex-start; padding:14px 8px 14px 16px; border:1px solid var(--line); border-left:4px solid var(--acento); border-radius:12px; background:var(--card); color:var(--ink); box-shadow:0 8px 28px rgba(0,0,0,.3); font:15px/1.5 var(--letra); font-size-adjust:.46}
+.aviso-epub p{margin:0; flex:1}
+.aviso-epub a{color:var(--vino); font-weight:600}
+.aviso-epub button{flex:none; width:40px; height:40px; border:0; background:none; color:var(--muted); font-size:24px; line-height:1; cursor:pointer}
+</style>
+<script>
+document.addEventListener("click", function(e){
+  var a = e.target.closest && e.target.closest('a[download][href$=".epub"]');
+  if (!a) return;
+  var ua = navigator.userAgent, android = /Android/.test(ua), ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  if (!android && !ios) return;
+  var en = /^en/.test(document.documentElement.lang), play = "https://play.google.com/store/apps/details?id=com.google.android.apps.books";
+  var html = android
+    ? (en ? 'It does not open by itself: when it finishes, tap <b>Open</b> in the message at the bottom and choose <b>Play Books</b> or your reading app. Missed it? It is in <b>Files › Downloads</b>. No app? <a href="' + play + '" target="_blank" rel="noopener">Install Play Books for free</a>.'
+          : 'No se abre solo: cuando termine de bajar, toca <b>Abrir</b> en el mensaje de abajo y elige <b>Play Libros</b> o tu app de lectura. ¿Se te pasó? Está en <b>Archivos › Descargas</b>. ¿Sin app? <a href="' + play + '" target="_blank" rel="noopener">Instala Play Libros gratis</a>.')
+    : (en ? 'Tap <b>Download</b>. Then open it from Safari\'s downloads (the ↓ arrow), tap Share and choose <b>Books</b>. The PDF, instead, opens straight away.'
+          : 'Toca <b>Descargar</b>. Después ábrelo desde las descargas de Safari (la flecha ↓), toca Compartir y elige <b>Libros</b>. El PDF, en cambio, se abre directo.');
+  var v = document.querySelector(".aviso-epub");
+  if (v) v.remove();
+  v = document.createElement("div");
+  v.className = "aviso-epub"; v.setAttribute("role", "status");
+  v.innerHTML = "<p>" + html + '</p><button type="button" aria-label="' + (en ? "Close" : "Cerrar") + '">×</button>';
+  v.querySelector("button").onclick = function(){ v.remove(); };
+  // Dentro del diálogo abierto (la ficha es modal y tapa todo lo demás).
+  (a.closest("dialog") || document.body).appendChild(v);
+});
+</script>
+<!-- AVISO_EPUB:fin -->
+<!-- MEDICION:inicio - GoatCounter: cuenta visitas y clics de descarga sin cookies ni datos personales. El mismo bloque lo pone herramientas/gen_estaticos.js en cada ficha. -->
+<script>
+window.goatcounter = {path: function(p){ return p + location.hash; }};
+document.addEventListener("click", function(e){
+  var a = e.target.closest && e.target.closest("a.btn[href]");
+  if (!a || !window.goatcounter.count) return;
+  var externo = a.host && a.host !== location.host;
+  if (!a.hasAttribute("download") && !a.hasAttribute("data-archivo") && !externo) return;
+  var libro = (location.hash.match(/libro\/([^/?&]+)/) || location.pathname.match(/libro\/([^/]+)/) || [0, "sin-libro"])[1];
+  goatcounter.count({path: "clic/" + libro + "/" + a.textContent.trim().replace(/\s+/g, " "), title: a.href, event: true});
+});
+</script>
+<script data-goatcounter="https://proyectofenix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<!-- MEDICION:fin -->
+</body>
+</html>

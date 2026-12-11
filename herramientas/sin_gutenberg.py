@@ -36,6 +36,9 @@ RESTO = re.compile(r"Project Gutenberg(?:™|-tm)? (?:e-?Book|E-?text|License|Li
                    r"|<(?:header|footer)\b[^>]*id=\"pg-(?:header|footer)\"|by Project Gutenberg|www\.gutenberg\.org/\d|gutenberg\.org/ebooks", re.I)
 CABEZA = re.compile(r'<header\b[^>]*id="pg-header".*?</header>', re.S)
 PIE = re.compile(r'<footer\b[^>]*id="pg-footer".*?</footer>', re.S)
+# Los EPUB hechos desde RST (Docutils) no traen <footer>: cierran con un <p id="pg-end-line"> o un
+# <div id="pg-end-separator"> «*** END OF THIS PROJECT GUTENBERG EBOOK ***» (The Tory Lover, 11-dic-2026).
+FIN = re.compile(r'<(p|div)\b[^>]*id="pg-end-(?:line|separator)"(?:(?!</\1>).)*?</\1>', re.S)
 # Avisos sueltos en el texto (5-dic-2026): el cuadro «improved edition... ebook #N» (Lorna Doone)
 # y la línea «The Project Gutenberg eBook of X, by Y» en un div o p (Chesterton); también con coma,
 # «The Project Gutenberg eBook, X, by Y» (Darío, Concha Espina, 10-dic-2026).
@@ -86,6 +89,62 @@ def vacio(t: str) -> bool:
     return not re.sub(r"<[^>]+>|\s", "", cuerpo) and "<img" not in cuerpo and "<svg" not in cuerpo
 
 
+# EPUB hecho desde un .txt de Gutenberg: los capítulos vienen como párrafos («Libro Primero: Capítulo I:
+# En que cuenta quién es el Buscón.») y, quitada la licencia, el índice queda vacío y el PDF sin
+# marcadores (Buscón, 11-dic-2026). Esos párrafos pasan a <h2> y llenan el índice.
+CAPITULO = re.compile(r'<p\b([^>]*)>\s*((?:(?:Libro|Parte|Tratado)\s+\w+\s*[:.]\s*)?'
+                      r'(?:Cap[ií]tulo|CAP[IÍ]TULO|Chapter|CHAPTER)\s+[IVXLC\d]+\b(?:(?!</p>).){0,300}?)</p>', re.S)
+# Desde RST: el número romano solo en un párrafo centrado y el título en el siguiente
+# (<p class="center pfirst"><span class="bold large">II</span></p><p class="center pnext">...THE PARTING
+# FEAST...</p>; The Tory Lover, 11-dic-2026). Van juntos a un <h2> con salto de línea.
+ROMANO = re.compile(r'<p\b[^>]*class="center[^"]*"[^>]*>\s*(?:<span[^>]*>)?\s*([IVXLC]+)\.?\s*(?:</span>)?\s*</p>'
+                    r'(?:\s*<p\b[^>]*class="center[^"]*"[^>]*>\s*(?:<span[^>]*>)?([^<]{2,120}?)(?:</span>)?\s*</p>)?', re.S)
+
+
+def titular_capitulos(archivos: dict, opf: str, base: str) -> None:
+    navs = [n for n in archivos if n.endswith(("toc.xhtml", "nav.xhtml"))]
+    ncxs = [n for n in archivos if n.endswith(".ncx")]
+    if any(re.search(r"<li\b", archivos[n].decode("utf-8")) for n in navs):
+        return
+    entradas = []
+    for iid in re.findall(r'<itemref\b[^>]*idref="([^"]+)"', opf):
+        item = re.search(rf'<item\b[^>]*id="{re.escape(iid)}"[^>]*/>', opf)
+        href = item and re.search(r'href="([^"]+)"', item.group(0)).group(1)
+        n = base + href if href else None
+        if n not in archivos or not n.endswith((".xhtml", ".html", ".htm")):
+            continue
+        t = archivos[n].decode("utf-8")
+
+        def a_titulo(m):
+            k = len(entradas) + 1
+            texto = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", m.group(2))).strip()
+            entradas.append((f"{href}#fenix-cap-{k}", html.unescape(texto)))
+            return f'<h2 id="fenix-cap-{k}">{m.group(2).strip()}</h2>'
+        def a_titulo_romano(m):
+            k = len(entradas) + 1
+            num, tit = m.group(1), (m.group(2) or "").strip()
+            entradas.append((f"{href}#fenix-cap-{k}", html.unescape(f"{num}. {tit}" if tit else num)))
+            return f'<h2 id="fenix-cap-{k}">{num}' + (f"<br/>{tit}" if tit else "") + "</h2>"
+        t2 = CAPITULO.sub(a_titulo, t)
+        if t2 == t:
+            t2 = ROMANO.sub(a_titulo_romano, t)
+        if t2 != t:
+            archivos[n] = t2.encode("utf-8")
+    if len(entradas) < 2:
+        return
+    for n in navs:
+        li = "".join(f'\n        <li><a href="{h}">{html.escape(x)}</a></li>' for h, x in entradas)
+        t = re.sub(r"(<nav\b[^>]*epub:type=\"toc\"[^>]*>\s*<ol>).*?(\s*</ol>)", lambda m: m.group(1) + li + m.group(2),
+                   archivos[n].decode("utf-8"), count=1, flags=re.S)
+        archivos[n] = t.encode("utf-8")
+    for n in ncxs:
+        np = "".join(f'\n    <navPoint id="np-{k}" playOrder="{k}"><navLabel><text>{html.escape(x)}</text></navLabel>'
+                     f'<content src="{h}"/></navPoint>' for k, (h, x) in enumerate(entradas, 1))
+        t = re.sub(r"(<navMap>).*?(\s*</navMap>)", lambda m: m.group(1) + np + m.group(2),
+                   archivos[n].decode("utf-8"), count=1, flags=re.S)
+        archivos[n] = t.encode("utf-8")
+
+
 def limpiar(epub: Path) -> list:
     """Limpia el EPUB en su lugar. Devuelve las menciones que quedan (vacío = limpio)."""
     with zipfile.ZipFile(epub) as z:
@@ -110,8 +169,9 @@ def limpiar(epub: Path) -> list:
         m = CABEZA.search(t)
         if m:
             cabeza = m.group(0)
-        t = AVISO.sub("", PIE.sub("", CABEZA.sub("", t)))
+        t = FIN.sub("", AVISO.sub("", PIE.sub("", CABEZA.sub("", t))))
         t = re.sub(r'\s*<meta name="generator"[^>]*/>', "", t)
+        t = re.sub(r'\s*<meta name="PG\.[^"]*"[^>]*/>', "", t)
         t = re.sub(r'\s*<link [^>]*type="image/x-cover"[^>]*/>', "", t)
         # Ebookmaker titula cada archivo «The Project Gutenberg eBook of...» o con la licencia.
         t = re.sub(r"<title>[^<]*gutenberg[^<]*</title>", f"<title>{titulo}</title>", t, flags=re.I)
@@ -149,6 +209,8 @@ def limpiar(epub: Path) -> list:
         t = re.sub(r'(<meta name="dtb:uid" content=")[^"]*(")', rf"\g<1>{uid}\g<2>", t)
         t = re.sub(r'\s*<meta name="dtb:generator"[^>]*/>', "", t)
         archivos[n] = t.encode("utf-8")
+
+    titular_capitulos(archivos, opf, base)
 
     if cabeza and COLOFON not in opf:
         titulo, frase, _ = TEXTO[idioma]

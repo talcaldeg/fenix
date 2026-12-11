@@ -5647,9 +5647,319 @@
    "titulo": "El caballero de sangre",
    "autor": "Daniel Barros Grez",
    "epub": "libros/barros-grez-el-caballero-de-sangre.epub",
-   "bytes": 335410,
-   "sha": "f76cc2ff4d92c4424e1dae8bdb97ba32806efa21d9080b29bd8619c495fe44c5",
+   "bytes": 401096,
+   "sha": "e8a23be39ce9b2f6cc7abb92288929c81f7125834125e23f8f72cc7e61b00945",
    "portada": "img/portadas/barros-grez-el-caballero-de-sangre.jpg"
+  },
+  {
+   "id": "glaspell-al-caer-la-tarde",
+   "idioma": "es",
+   "titulo": "Al caer la tarde",
+   "autor": "Susan Glaspell",
+   "epub": "libros/glaspell-al-caer-la-tarde.epub",
+   "bytes": 327085,
+   "sha": "a0cac4acc21b20b8b0e9d444fbf6c5d50897ee9511c2c04c8db03c513cbdb2dd",
+   "portada": "img/portadas/glaspell-al-caer-la-tarde.jpg"
+  },
+  {
+   "id": "harper-las-dos-propuestas",
+   "idioma": "es",
+   "titulo": "Las dos propuestas",
+   "autor": "Frances Ellen Watkins Harper",
+   "epub": "libros/harper-las-dos-propuestas.epub",
+   "bytes": 409415,
+   "sha": "47c065b0eb1be3c4c8dc2b84657892abfdc5ed96953091d90c8ce4455e6163f1",
+   "portada": "img/portadas/harper-las-dos-propuestas.jpg"
+  },
+  {
+   "id": "hawthorne-el-viejo-vendedor-de-manzanas",
+   "idioma": "es",
+   "titulo": "El viejo vendedor de manzanas",
+   "autor": "Nathaniel Hawthorne",
+   "epub": "libros/hawthorne-el-viejo-vendedor-de-manzanas.epub",
+   "bytes": 462913,
+   "sha": "1e13e92d91880acbdcd0cdc841f5b28a87a7dd64649d3273555c62a89a51f9fa",
+   "portada": "img/portadas/hawthorne-el-viejo-vendedor-de-manzanas.jpg"
+  },
+  {
+   "id": "lillo-los-invalidos",
+   "idioma": "es",
+   "titulo": "Los inválidos",
+   "autor": "Baldomero Lillo",
+   "epub": "libros/lillo-los-invalidos.epub",
+   "bytes": 431120,
+   "sha": "c8e8c504979c6bedf48805604678b5fbba5c569cc6705771ac95f664d6ee9e6b",
+   "portada": "img/portadas/lillo-los-invalidos.jpg"
+  },
+  {
+   "id": "lillo-vispera-de-difuntos",
+   "idioma": "es",
+   "titulo": "Víspera de difuntos",
+   "autor": "Baldomero Lillo",
+   "epub": "libros/lillo-vispera-de-difuntos.epub",
+   "bytes": 331623,
+   "sha": "8a0f91ea525141b6fafe1b0e25d98de8c8961ade1addee57fad354b4ef99095e",
+   "portada": "img/portadas/lillo-vispera-de-difuntos.jpg"
+  },
+  {
+   "id": "machado-una-anecdota-pecuniaria",
+   "idioma": "es",
+   "titulo": "Una anécdota pecuniaria",
+   "autor": "Joaquim Maria Machado de Assis",
+   "epub": "libros/machado-una-anecdota-pecuniaria.epub",
+   "bytes": 428493,
+   "sha": "33a3b41573d6a58245f60659c73b0d99a59c3a235840bd66b378b829329edb36",
+   "portada": "img/portadas/machado-una-anecdota-pecuniaria.jpg"
+  },
+  {
+   "id": "marti-nuestra-america",
+   "idioma": "es",
+   "titulo": "Nuestra América",
+   "autor": "José Martí",
+   "epub": "libros/marti-nuestra-america.epub",
+   "bytes": 459926,
+   "sha": "ed2d866823030ce99cd307428d875acc212016be8cccabada1ae9bec25470150",
+   "portada": "img/portadas/marti-nuestra-america.jpg"
+  },
+  {
+   "id": "maupassant-el-paraguas",
+   "idioma": "es",
+   "titulo": "El paraguas",
+   "autor": "Guy de Maupassant",
+   "epub": "libros/maupassant-el-paraguas.epub",
+   "bytes": 361384,
+   "sha": "8945bd7f5d0ffe4a7f0b77acdbcc65a84dffb58174e86a735784e3aad1a33d50",
+   "portada": "img/portadas/maupassant-el-paraguas.jpg"
+  },
+  {
+   "id": "molesworth-un-reloj-extraordinario",
+   "idioma": "es",
+   "titulo": "Un reloj extraordinario",
+   "autor": "Mary Louisa Molesworth",
+   "epub": "libros/molesworth-un-reloj-extraordinario.epub",
+   "bytes": 423238,
+   "sha": "194c39bc0d1b0678f6c48b0e6b49c86e93719efeb8f491ca9807cbf921b236ca",
+   "portada": "img/portadas/molesworth-un-reloj-extraordinario.jpg"
+  },
+  {
+   "id": "mr-james-una-historia-de-colegio",
+   "idioma": "es",
+   "titulo": "Una historia de colegio",
+   "autor": "M. R. James",
+   "epub": "libros/mr-james-una-historia-de-colegio.epub",
+   "bytes": 329586,
+   "sha": "c87a545d044122d9baaabbec37fa94f597f4670f91884ef5725ae06f3899d507",
+   "portada": "img/portadas/mr-james-una-historia-de-colegio.jpg"
+  },
+  {
+   "id": "vicuna-ciudad-encantada-cesares",
+   "idioma": "es",
+   "titulo": "La ciudad encantada de los Césares",
+   "autor": "Benjamín Vicuña Mackenna",
+   "epub": "libros/vicuna-ciudad-encantada-cesares.epub",
+   "bytes": 515997,
+   "sha": "f1088efb7dd49b5fc9f40a2f75631001b05285bce66d85fda45630cab74f40da",
+   "portada": "img/portadas/vicuna-ciudad-encantada-cesares.jpg"
+  },
+  {
+   "id": "vicuna-orijen-del-nombre-de-chile",
+   "idioma": "es",
+   "titulo": "Del orijen del nombre de Chile",
+   "autor": "Benjamín Vicuña Mackenna",
+   "epub": "libros/vicuna-orijen-del-nombre-de-chile.epub",
+   "bytes": 437154,
+   "sha": "424b4b8fb53837dd89ba3d415946ca2586089e10c1fe33d293b969eafcbefebd",
+   "portada": "img/portadas/vicuna-orijen-del-nombre-de-chile.jpg"
+  },
+  {
+   "id": "henry-james-lo-autentico",
+   "idioma": "es",
+   "titulo": "Lo auténtico",
+   "autor": "Henry James",
+   "epub": "libros/henry-james-lo-autentico.epub",
+   "bytes": 388085,
+   "sha": "6f11185b158503633ccaa9b226915f394311e5454f4c549ee347d8d7b42bb495",
+   "portada": "img/portadas/henry-james-lo-autentico.jpg"
+  },
+  {
+   "id": "lillo-el-ahogado",
+   "idioma": "es",
+   "titulo": "El ahogado",
+   "autor": "Baldomero Lillo",
+   "epub": "libros/lillo-el-ahogado.epub",
+   "bytes": 363156,
+   "sha": "71f130c7ce85bfe1efcb6124001adfe0f6aedc681d0716403d38ad97c5755b01",
+   "portada": "img/portadas/lillo-el-ahogado.jpg"
+  },
+  {
+   "id": "morris-el-francesito-y-sus-terrenos-bajo-el-agua",
+   "idioma": "es",
+   "titulo": "El francesito y sus terrenos bajo el agua",
+   "autor": "George Pope Morris",
+   "epub": "libros/morris-el-francesito-y-sus-terrenos-bajo-el-agua.epub",
+   "bytes": 401515,
+   "sha": "81303a489d72b5c42ec3584f3195bc4d12de18b21c3a452dc3f285b8fcb14119",
+   "portada": "img/portadas/morris-el-francesito-y-sus-terrenos-bajo-el-agua.jpg"
+  },
+  {
+   "id": "nesbit-melisande",
+   "idioma": "es",
+   "titulo": "Melisande o la división larga y corta",
+   "autor": "E. Nesbit",
+   "epub": "libros/nesbit-melisande.epub",
+   "bytes": 436211,
+   "sha": "8f4e5323f123e2fdde25b68faf0cc0657798dd34e1a0bff81ed04d8e43399251",
+   "portada": "img/portadas/nesbit-melisande.jpg"
+  },
+  {
+   "id": "poe-la-esfinge",
+   "idioma": "es",
+   "titulo": "La esfinge",
+   "autor": "Edgar Allan Poe",
+   "epub": "libros/poe-la-esfinge.epub",
+   "bytes": 322607,
+   "sha": "6c2449e8236a62e34f8a19342860bc5b8b6a36a17ca4cb639defcb648fe33cb2",
+   "portada": "img/portadas/poe-la-esfinge.jpg"
+  },
+  {
+   "id": "poe-la-vida-en-la-muerte",
+   "idioma": "es",
+   "titulo": "La vida en la muerte",
+   "autor": "Edgar Allan Poe",
+   "epub": "libros/poe-la-vida-en-la-muerte.epub",
+   "bytes": 436215,
+   "sha": "edb8cd6b6e32f0cb6c2986506212cd11d2119b40d8409edb8e5d463bd182ff6d",
+   "portada": "img/portadas/poe-la-vida-en-la-muerte.jpg"
+  },
+  {
+   "id": "henriquez-proclama-quirino-lemachez",
+   "idioma": "es",
+   "titulo": "Proclama de Quirino Lemáchez",
+   "autor": "Camilo Henríquez",
+   "epub": "libros/henriquez-proclama-quirino-lemachez.epub",
+   "bytes": 435149,
+   "sha": "990012edc37a6c3c80aa7eeacc9ace14d0e082dec760dda750c4bb9556678066",
+   "portada": "img/portadas/henriquez-proclama-quirino-lemachez.jpg"
+  },
+  {
+   "id": "lillo-el-vagabundo",
+   "idioma": "es",
+   "titulo": "El vagabundo",
+   "autor": "Baldomero Lillo",
+   "epub": "libros/lillo-el-vagabundo.epub",
+   "bytes": 333440,
+   "sha": "63af4cfce222b5529dec1046b6a17b79355557ee5f383f21134c63a14dd3f197",
+   "portada": "img/portadas/lillo-el-vagabundo.jpg"
+  },
+  {
+   "id": "maupassant-el-papa-de-simon",
+   "idioma": "es",
+   "titulo": "El papá de Simón",
+   "autor": "Guy de Maupassant",
+   "epub": "libros/maupassant-el-papa-de-simon.epub",
+   "bytes": 379652,
+   "sha": "a0ed575dc640482796884c59193d2aa03756368b35ab5129332e52c3bee4d1e6",
+   "portada": "img/portadas/maupassant-el-papa-de-simon.jpg"
+  },
+  {
+   "id": "pardo-bazan-el-balcon-de-la-princesa",
+   "idioma": "es",
+   "titulo": "El balcón de la princesa",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-el-balcon-de-la-princesa.epub",
+   "bytes": 358611,
+   "sha": "6d6db629f409327081553b0c451776647b2c3ce24d20391f05c07ebfe2627630",
+   "portada": "img/portadas/pardo-bazan-el-balcon-de-la-princesa.jpg"
+  },
+  {
+   "id": "woolf-azul-y-verde",
+   "idioma": "es",
+   "titulo": "Azul y verde",
+   "autor": "Virginia Woolf",
+   "epub": "libros/woolf-azul-y-verde.epub",
+   "bytes": 369891,
+   "sha": "99550328bd25969eeab5547d04fbc68688dc63be074be0456b0b28404ac67bba",
+   "portada": "img/portadas/woolf-azul-y-verde.jpg"
+  },
+  {
+   "id": "woolf-el-cuarteto-de-cuerdas",
+   "idioma": "es",
+   "titulo": "El cuarteto de cuerdas",
+   "autor": "Virginia Woolf",
+   "epub": "libros/woolf-el-cuarteto-de-cuerdas.epub",
+   "bytes": 381659,
+   "sha": "916c4e3aeadf3f584b12e9752dd6ac24b87bcc9edce021dc2bc16c498834704d",
+   "portada": "img/portadas/woolf-el-cuarteto-de-cuerdas.jpg"
+  },
+  {
+   "id": "woolf-la-marca-en-la-pared",
+   "idioma": "es",
+   "titulo": "La marca en la pared",
+   "autor": "Virginia Woolf",
+   "epub": "libros/woolf-la-marca-en-la-pared.epub",
+   "bytes": 331394,
+   "sha": "93dbc9bd6310bdbd8a297acf761d783bea95972c0f1a2540bbaebd0a3f4451c5",
+   "portada": "img/portadas/woolf-la-marca-en-la-pared.jpg"
+  },
+  {
+   "id": "woolf-los-jardines-de-kew",
+   "idioma": "es",
+   "titulo": "Los jardines de Kew",
+   "autor": "Virginia Woolf",
+   "epub": "libros/woolf-los-jardines-de-kew.epub",
+   "bytes": 476701,
+   "sha": "f52b3b0e8b75dafd1e6bdf0ad00a0c0403a8e340928d7724fb730a43eb48f774",
+   "portada": "img/portadas/woolf-los-jardines-de-kew.jpg"
+  },
+  {
+   "id": "woolf-lunes-o-martes",
+   "idioma": "es",
+   "titulo": "Lunes o martes",
+   "autor": "Virginia Woolf",
+   "epub": "libros/woolf-lunes-o-martes.epub",
+   "bytes": 291796,
+   "sha": "c90572eb6da6483506020999897928710674ddfcd85c94404aed1560e3a3c9a1",
+   "portada": "img/portadas/woolf-lunes-o-martes.jpg"
+  },
+  {
+   "id": "woolf-una-novela-no-escrita",
+   "idioma": "es",
+   "titulo": "Una novela no escrita",
+   "autor": "Virginia Woolf",
+   "epub": "libros/woolf-una-novela-no-escrita.epub",
+   "bytes": 539998,
+   "sha": "f0b6ed29d8fe1d7679adfc5af9345a829f136ed806db658f662c1b9bce65eb70",
+   "portada": "img/portadas/woolf-una-novela-no-escrita.jpg"
+  },
+  {
+   "id": "pinuer-relacion-ciudad-incognita",
+   "idioma": "es",
+   "titulo": "Relación sobre una ciudad incógnita al sur de Valdivia",
+   "autor": "Ignacio Pinuer",
+   "epub": "libros/pinuer-relacion-ciudad-incognita.epub",
+   "bytes": 429524,
+   "sha": "1f3df6978e9b899ffcce6533d4719d970ff38a9ffcc61f01f4947f1ab585bbd0",
+   "portada": "img/portadas/pinuer-relacion-ciudad-incognita.jpg"
+  },
+  {
+   "id": "vicuna-el-primer-escultor-chileno",
+   "idioma": "es",
+   "titulo": "El primer escultor chileno",
+   "autor": "Benjamín Vicuña Mackenna",
+   "epub": "libros/vicuna-el-primer-escultor-chileno.epub",
+   "bytes": 483887,
+   "sha": "fbe0296e9676a298ef74fe638cad75993ae0e2b1fe881738a7380ff702820147",
+   "portada": "img/portadas/vicuna-el-primer-escultor-chileno.jpg"
+  },
+  {
+   "id": "van-dyke-el-cuarto-rey-mago",
+   "idioma": "es",
+   "titulo": "El cuarto rey mago",
+   "autor": "Henry Van Dyke",
+   "epub": "libros/van-dyke-el-cuarto-rey-mago.epub",
+   "bytes": 460701,
+   "sha": "d7c90258ba46b8d6f704149ccd58238ff81c6cb2bf08ba60d187690c4a757ad7",
+   "portada": "img/portadas/van-dyke-el-cuarto-rey-mago.jpg"
   },
   {
    "id": "imitacion-de-cristo",
@@ -8087,8 +8397,8 @@
    "titulo": "Historia de Teruel",
    "autor": "Cosme Blasco",
    "epub": "libros/blasco-historia-de-teruel.epub",
-   "bytes": 523894,
-   "sha": "965c0c970427f1502e289bad5620a8b02b080c98a74945f499960f8af9486421",
+   "bytes": 704787,
+   "sha": "a389d1e1ff175804aa9344c02444159b26ad2769f67537004f2e971b25f3fcb6",
    "portada": "img/portadas/blasco-historia-de-teruel.jpg"
   },
   {
@@ -8147,8 +8457,8 @@
    "titulo": "In the Closed Room",
    "autor": "Frances Hodgson Burnett",
    "epub": "libros/burnett-in-the-closed-room.epub",
-   "bytes": 503870,
-   "sha": "b43aa52d4559dd9ce436549fe4770525554a44ed4fd29bb07aa3745d1fb07d6d",
+   "bytes": 455647,
+   "sha": "1e5cbb03f83d6242febe71a1460881579f0ee614234b682351abdf05aee3d41d",
    "portada": "img/portadas/burnett-in-the-closed-room.jpg"
   },
   {
@@ -8157,8 +8467,8 @@
    "titulo": "Little Saint Elizabeth and Other Stories",
    "autor": "Frances Hodgson Burnett",
    "epub": "libros/burnett-little-saint-elizabeth-and-other-stories.epub",
-   "bytes": 580700,
-   "sha": "40106db761fe0bc955b3842d06c04e647eee765c8f05f4cf9f7ad8bc7dcdf5f5",
+   "bytes": 532976,
+   "sha": "2d6de1aed86cc2893156ccf6e0620223b9cad5885339531678297ba27473d2c4",
    "portada": "img/portadas/burnett-little-saint-elizabeth-and-other-stories.jpg"
   },
   {
@@ -8200,16 +8510,6 @@
    "bytes": 950466,
    "sha": "ddd5b842a73de49bd4ae19a8b805b9fa094166b9504e85eb734fb730297485cb",
    "portada": "img/portadas/burnett-the-shuttle.jpg"
-  },
-  {
-   "id": "burnett-the-white-people",
-   "idioma": "en",
-   "titulo": "The White People",
-   "autor": "Frances Hodgson Burnett",
-   "epub": "libros/burnett-the-white-people.epub",
-   "bytes": 512649,
-   "sha": "0a49ea3a469134c2a0a299cacb1af1ccd39ddd6685930e8bf84137b023dcab53",
-   "portada": "img/portadas/burnett-the-white-people.jpg"
   },
   {
    "id": "burnett-two-little-pilgrims-progress-a-story-of-the-city-beautiful",
@@ -8840,6 +9140,1156 @@
    "bytes": 797233,
    "sha": "46ba7c2ac57cdcd22e666b9dea5481b4ff04f7ad81dac6daf2e0c5966cb5ceb0",
    "portada": "img/portadas/fernandez-relacion-historial-de-las-misiones-de-indios-chiquitos-que-en-el-paraguay-tienen-los-padres-de-la-compania-de-jesus.jpg"
+  },
+  {
+   "id": "galdos-misericordia",
+   "idioma": "es",
+   "titulo": "Misericordia",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-misericordia.epub",
+   "bytes": 728457,
+   "sha": "6c8af3fbf15d101055d7980699dfc3f3998d30bda76fe1356b07a339df6581cd",
+   "portada": "img/portadas/galdos-misericordia.jpg"
+  },
+  {
+   "id": "gaskell-an-accursed-race",
+   "idioma": "en",
+   "titulo": "An Accursed Race",
+   "autor": "Elizabeth Cleghorn Gaskell",
+   "epub": "libros/gaskell-an-accursed-race.epub",
+   "bytes": 457578,
+   "sha": "ef9a2455159734c09c2772334118daeb041bc9bbf1b8d553dc109ac9dd3bf79d",
+   "portada": "img/portadas/gaskell-an-accursed-race.jpg"
+  },
+  {
+   "id": "gaskell-the-doom-of-the-griffiths",
+   "idioma": "en",
+   "titulo": "The Doom of the Griffiths",
+   "autor": "Elizabeth Cleghorn Gaskell",
+   "epub": "libros/gaskell-the-doom-of-the-griffiths.epub",
+   "bytes": 475058,
+   "sha": "3fbf7f56569549ea00716565e757b0ce6e1effa3334a917d6b30457708d2b21e",
+   "portada": "img/portadas/gaskell-the-doom-of-the-griffiths.jpg"
+  },
+  {
+   "id": "gomar-americo-vespucio",
+   "idioma": "es",
+   "titulo": "Américo Vespucio",
+   "autor": "G. (Gregorio) Pérez Gomar",
+   "epub": "libros/gomar-americo-vespucio.epub",
+   "bytes": 538794,
+   "sha": "7262733b7f534bda34c245ba3cb289bfbe7cb355c4358cbf776b9d8dbc5ae68d",
+   "portada": "img/portadas/gomar-americo-vespucio.jpg"
+  },
+  {
+   "id": "gonzalez-el-manco-de-lepanto",
+   "idioma": "es",
+   "titulo": "El manco de Lepanto",
+   "autor": "Manuel Fernández y González",
+   "epub": "libros/gonzalez-el-manco-de-lepanto.epub",
+   "bytes": 657630,
+   "sha": "3aee3578ae4ee57f52ead522524790a1278c30425f3cf9501b4827da898dc810",
+   "portada": "img/portadas/gonzalez-el-manco-de-lepanto.jpg"
+  },
+  {
+   "id": "gonzalez-los-hermanos-plantagenet",
+   "idioma": "es",
+   "titulo": "Los hermanos Plantagenet",
+   "autor": "Manuel Fernández y González",
+   "epub": "libros/gonzalez-los-hermanos-plantagenet.epub",
+   "bytes": 744549,
+   "sha": "4f1f79bff405510e925ee5e080ea93dca5c34369bc1eb31f79000560cbc049d8",
+   "portada": "img/portadas/gonzalez-los-hermanos-plantagenet.jpg"
+  },
+  {
+   "id": "gorriti-oasis-en-la-vida",
+   "idioma": "es",
+   "titulo": "Oasis en la vida",
+   "autor": "Juana Manuela Gorriti",
+   "epub": "libros/gorriti-oasis-en-la-vida.epub",
+   "bytes": 473891,
+   "sha": "6de7e48bfa9cc01bc82592f5478871293d0a22b5a2297babee6001e200d15d9a",
+   "portada": "img/portadas/gorriti-oasis-en-la-vida.jpg"
+  },
+  {
+   "id": "guiteras-historia-de-la-conquista-de-la-habana-1762",
+   "idioma": "es",
+   "titulo": "Historia de la Conquista de la Habana (1762)",
+   "autor": "Pedro José Guiteras",
+   "epub": "libros/guiteras-historia-de-la-conquista-de-la-habana-1762.epub",
+   "bytes": 456024,
+   "sha": "9ad87a8e8eb65fef6b307af37cac6cc70d4ae19a1a22b082c6f6d027c3926d1d",
+   "portada": "img/portadas/guiteras-historia-de-la-conquista-de-la-habana-1762.jpg"
+  },
+  {
+   "id": "hamerton-the-intellectual-life",
+   "idioma": "en",
+   "titulo": "The Intellectual Life",
+   "autor": "Philip Gilbert Hamerton",
+   "epub": "libros/hamerton-the-intellectual-life.epub",
+   "bytes": 885668,
+   "sha": "d8160f7d7055706ea931453561972d2b1ff4c8adf54c287020d4038efc1d1e4a",
+   "portada": "img/portadas/hamerton-the-intellectual-life.jpg"
+  },
+  {
+   "id": "jewett-the-life-of-nancy",
+   "idioma": "en",
+   "titulo": "The Life of Nancy",
+   "autor": "Sarah Orne Jewett",
+   "epub": "libros/jewett-the-life-of-nancy.epub",
+   "bytes": 624547,
+   "sha": "3c9e95fc7121dd2d38f8396fb7b5b69a7ef0ea43c5572d63c64b6cb70afc5969",
+   "portada": "img/portadas/jewett-the-life-of-nancy.jpg"
+  },
+  {
+   "id": "labra-la-emancipacion-de-los-esclavos-en-los-estados-unidos",
+   "idioma": "es",
+   "titulo": "La emancipacion de los esclavos en los Estados Unidos",
+   "autor": "Rafael María de Labra",
+   "epub": "libros/labra-la-emancipacion-de-los-esclavos-en-los-estados-unidos.epub",
+   "bytes": 521334,
+   "sha": "bf1eeaf6b19173678b15bad8383370d998f39545eb1ec3e5651fa3a91f666d98",
+   "portada": "img/portadas/labra-la-emancipacion-de-los-esclavos-en-los-estados-unidos.jpg"
+  },
+  {
+   "id": "larra-si-yo-fuera-rico-novela-original",
+   "idioma": "es",
+   "titulo": "Si yo fuera rico! Novela original",
+   "autor": "Luis Mariano de Larra",
+   "epub": "libros/larra-si-yo-fuera-rico-novela-original.epub",
+   "bytes": 1381347,
+   "sha": "8a278d95b2bc72a0bc8eee719ba0ad61d5964181239655a1c9bb866d11a24660",
+   "portada": "img/portadas/larra-si-yo-fuera-rico-novela-original.jpg"
+  },
+  {
+   "id": "larrain-tierra-virgen",
+   "idioma": "es",
+   "titulo": "Tierra virgen",
+   "autor": "Inés Echeverría de Larraín",
+   "epub": "libros/larrain-tierra-virgen.epub",
+   "bytes": 659641,
+   "sha": "c992664b3cc4aa1fe41fc07f09f59322c6c827b1ea15af0372ad0753219be5c7",
+   "portada": "img/portadas/larrain-tierra-virgen.jpg"
+  },
+  {
+   "id": "leon-segunda-parte-de-la-cronica-del-peru-que-trata-del-senorio-de-los-incas-yupanquis-y-de-sus-grandes-hechos-y-gobernacion",
+   "idioma": "es",
+   "titulo": "Segunda parte de la crónica del Perú, que trata del señorio de los Incas Yupanquis y de sus grandes hechos y gobernacion",
+   "autor": "Pedro de Cieza de León",
+   "epub": "libros/leon-segunda-parte-de-la-cronica-del-peru-que-trata-del-senorio-de-los-incas-yupanquis-y-de-sus-grandes-hechos-y-gobernacion.epub",
+   "bytes": 783382,
+   "sha": "099997edd543513917282b0bcb8457d4f878915e8f5044bb4035428f9209b8ed",
+   "portada": "img/portadas/leon-segunda-parte-de-la-cronica-del-peru-que-trata-del-senorio-de-los-incas-yupanquis-y-de-sus-grandes-hechos-y-gobernacion.jpg"
+  },
+  {
+   "id": "macdonald-the-light-princess",
+   "idioma": "en",
+   "titulo": "The Light Princess",
+   "autor": "George MacDonald",
+   "epub": "libros/macdonald-the-light-princess.epub",
+   "bytes": 500609,
+   "sha": "8fede41d1f805f387ec4046d05f9f99591cf71620473b6284ba191ad0f0599c3",
+   "portada": "img/portadas/macdonald-the-light-princess.jpg"
+  },
+  {
+   "id": "madrazo-cordoba",
+   "idioma": "es",
+   "titulo": "Córdoba",
+   "autor": "Pedro de Madrazo",
+   "epub": "libros/madrazo-cordoba.epub",
+   "bytes": 7212234,
+   "sha": "c387bfd69d3852bebc6dd762d331cf90fcfa3a2cb537a4956dbcac0b9b78ad3c",
+   "portada": "img/portadas/madrazo-cordoba.jpg"
+  },
+  {
+   "id": "marco-un-libro-para-las-damas-estudios-acerca-de-la-educacion-de-la-mujer",
+   "idioma": "es",
+   "titulo": "Un libro para las damas: Estudios acerca de la educación de la mujer",
+   "autor": "María del Pilar Sinués de Marco",
+   "epub": "libros/marco-un-libro-para-las-damas-estudios-acerca-de-la-educacion-de-la-mujer.epub",
+   "bytes": 696416,
+   "sha": "7df22fa6903ff20f1cbb5654f1630b52e815ad07ea9c76efd5b413423133f8e6",
+   "portada": "img/portadas/marco-un-libro-para-las-damas-estudios-acerca-de-la-educacion-de-la-mujer.jpg"
+  },
+  {
+   "id": "meredith-an-essay-on-comedy-and-the-uses-of-the-comic-spirit",
+   "idioma": "en",
+   "titulo": "An Essay on Comedy and the Uses of the Comic Spirit",
+   "autor": "George Meredith",
+   "epub": "libros/meredith-an-essay-on-comedy-and-the-uses-of-the-comic-spirit.epub",
+   "bytes": 526890,
+   "sha": "b18a90846c18981c96f05c5dbac2ac3d3ce827ca847d2b7eeb31de888bb85f25",
+   "portada": "img/portadas/meredith-an-essay-on-comedy-and-the-uses-of-the-comic-spirit.jpg"
+  },
+  {
+   "id": "meredith-the-case-of-general-ople-and-lady-camper",
+   "idioma": "en",
+   "titulo": "The Case of General Ople and Lady Camper",
+   "autor": "George Meredith",
+   "epub": "libros/meredith-the-case-of-general-ople-and-lady-camper.epub",
+   "bytes": 615337,
+   "sha": "c7e7b7471e187ec34e4c1363f37a3369da44f440820b52f197cfd8a2fee582d0",
+   "portada": "img/portadas/meredith-the-case-of-general-ople-and-lady-camper.jpg"
+  },
+  {
+   "id": "mitre-rimas",
+   "idioma": "es",
+   "titulo": "Rimas",
+   "autor": "Bartolomé Mitre",
+   "epub": "libros/mitre-rimas.epub",
+   "bytes": 590749,
+   "sha": "9899b467982b22d8c455d662a52ab501003f0f267310ed25b7188ec67e5be2d5",
+   "portada": "img/portadas/mitre-rimas.jpg"
+  },
+  {
+   "id": "morris-child-christopher-and-goldilind-the-fair",
+   "idioma": "en",
+   "titulo": "Child Christopher and Goldilind the Fair",
+   "autor": "William Morris",
+   "epub": "libros/morris-child-christopher-and-goldilind-the-fair.epub",
+   "bytes": 553127,
+   "sha": "97f261b7d57e943e972d6372a7c7efc7bc7dd6bdde4e99ebf1a096138e3897ab",
+   "portada": "img/portadas/morris-child-christopher-and-goldilind-the-fair.jpg"
+  },
+  {
+   "id": "pereda-de-tal-palo-tal-astilla",
+   "idioma": "es",
+   "titulo": "De tal palo, tal astilla",
+   "autor": "José María de Pereda",
+   "epub": "libros/pereda-de-tal-palo-tal-astilla.epub",
+   "bytes": 1120357,
+   "sha": "3026497c82eaa2a177f2aa3ff793fca269a587e182bda96c4b248a0631a26a0c",
+   "portada": "img/portadas/pereda-de-tal-palo-tal-astilla.jpg"
+  },
+  {
+   "id": "pereda-esbozos-y-rasgunos",
+   "idioma": "es",
+   "titulo": "Esbozos y rasguños",
+   "autor": "José María de Pereda",
+   "epub": "libros/pereda-esbozos-y-rasgunos.epub",
+   "bytes": 4572822,
+   "sha": "4af27d0c2241d6df876d4fe01c946f72d06386c56322740c4c0f09c00b770837",
+   "portada": "img/portadas/pereda-esbozos-y-rasgunos.jpg"
+  },
+  {
+   "id": "pereda-la-montalvez",
+   "idioma": "es",
+   "titulo": "La Montálvez",
+   "autor": "José María de Pereda",
+   "epub": "libros/pereda-la-montalvez.epub",
+   "bytes": 691079,
+   "sha": "8813d2384434c0ab4cea25ee17b7eb7ecd143de706268d113539e92bb6ae391b",
+   "portada": "img/portadas/pereda-la-montalvez.jpg"
+  },
+  {
+   "id": "perez-curiosidades-antiguas-sevillanas",
+   "idioma": "es",
+   "titulo": "Curiosidades antiguas sevillanas",
+   "autor": "José Gestoso y Pérez",
+   "epub": "libros/perez-curiosidades-antiguas-sevillanas.epub",
+   "bytes": 1665678,
+   "sha": "462c5b62d86540684241f7c56c311e8a7f955df90cdab8a1515dbe01a5862406",
+   "portada": "img/portadas/perez-curiosidades-antiguas-sevillanas.jpg"
+  },
+  {
+   "id": "quiroga-descripcion-del-rio-paraguay-desde-la-boca-del-xauru-hasta-la-confluencia-del-parana",
+   "idioma": "es",
+   "titulo": "Descripcion del rio Paraguay, desde la boca del Xauru hasta la confluencia del Parana",
+   "autor": "José Quiroga",
+   "epub": "libros/quiroga-descripcion-del-rio-paraguay-desde-la-boca-del-xauru-hasta-la-confluencia-del-parana.epub",
+   "bytes": 514745,
+   "sha": "8842ee90f1729ef5fbcfe47206238f170dc7b36293cac1c6ef7b0d19fc19a7d7",
+   "portada": "img/portadas/quiroga-descripcion-del-rio-paraguay-desde-la-boca-del-xauru-hasta-la-confluencia-del-parana.jpg"
+  },
+  {
+   "id": "reade-christie-johnstone-a-novel",
+   "idioma": "en",
+   "titulo": "Christie Johnstone: A Novel",
+   "autor": "Charles Reade",
+   "epub": "libros/reade-christie-johnstone-a-novel.epub",
+   "bytes": 557095,
+   "sha": "c1f1443f93358e2ff3d64e975981a58150b69746acc70267ce26605ba3b17953",
+   "portada": "img/portadas/reade-christie-johnstone-a-novel.jpg"
+  },
+  {
+   "id": "salaverria-paisajes-argentinos",
+   "idioma": "es",
+   "titulo": "Paisajes Argentinos",
+   "autor": "José María Salaverría",
+   "epub": "libros/salaverria-paisajes-argentinos.epub",
+   "bytes": 803741,
+   "sha": "9c595224375b12e542fc8deee279f29ae3a4623503e4baffeb026d6a4cf9a471",
+   "portada": "img/portadas/salaverria-paisajes-argentinos.jpg"
+  },
+  {
+   "id": "sinues-amor-y-llanto",
+   "idioma": "es",
+   "titulo": "Amor y llanto",
+   "autor": "María del Pilar Sinués",
+   "epub": "libros/sinues-amor-y-llanto.epub",
+   "bytes": 738791,
+   "sha": "a3462c58b135fbf2bbdf3fc7bc3536045ad82cb22a91c0680efa1d7f66a07ecf",
+   "portada": "img/portadas/sinues-amor-y-llanto.jpg"
+  },
+  {
+   "id": "souillac-descripcion-geografica-de-un-nuevo-camino-de-la-gran-cordillera",
+   "idioma": "es",
+   "titulo": "Descripcion Geografica De Un Nuevo Camino De La Gran Cordillera,",
+   "autor": "José Sourryère de Souillac",
+   "epub": "libros/souillac-descripcion-geografica-de-un-nuevo-camino-de-la-gran-cordillera.epub",
+   "bytes": 619388,
+   "sha": "3ba120ac130faf7ddbc5b4198f5e4961eab800959e62938a8835a97ea968a53d",
+   "portada": "img/portadas/souillac-descripcion-geografica-de-un-nuevo-camino-de-la-gran-cordillera.jpg"
+  },
+  {
+   "id": "tavera-consideraciones-sobre-el-origen-del-nombre-de-los-numeros-en-tagalog",
+   "idioma": "es",
+   "titulo": "Consideraciones Sobre el Origen del Nombre de los Números en Tagalog",
+   "autor": "T. H. (Trinidad Hermenegildo) Pardo de Tavera",
+   "epub": "libros/tavera-consideraciones-sobre-el-origen-del-nombre-de-los-numeros-en-tagalog.epub",
+   "bytes": 578418,
+   "sha": "890d2849b8d1583d2d86d91fb2f55c7180c1427c2e74760c2dc3ec137a4fac33",
+   "portada": "img/portadas/tavera-consideraciones-sobre-el-origen-del-nombre-de-los-numeros-en-tagalog.jpg"
+  },
+  {
+   "id": "tavera-etimologia-de-los-nombres-de-razas-de-filipinas",
+   "idioma": "es",
+   "titulo": "Etimología de los Nombres de Razas de Filipinas",
+   "autor": "T. H. (Trinidad Hermenegildo) Pardo de Tavera",
+   "epub": "libros/tavera-etimologia-de-los-nombres-de-razas-de-filipinas.epub",
+   "bytes": 638245,
+   "sha": "ce6cf04a7dd70652d067130a2043cac18c02cd48662ae2b2a8cdc11de26c5b9d",
+   "portada": "img/portadas/tavera-etimologia-de-los-nombres-de-razas-de-filipinas.jpg"
+  },
+  {
+   "id": "thackeray-the-book-of-snobs",
+   "idioma": "en",
+   "titulo": "The Book of Snobs",
+   "autor": "William Makepeace Thackeray",
+   "epub": "libros/thackeray-the-book-of-snobs.epub",
+   "bytes": 716726,
+   "sha": "38aaa4306429be9bc70a3bc60dfde6adc73aa24140f78714d8f34dbd51ee534a",
+   "portada": "img/portadas/thackeray-the-book-of-snobs.jpg"
+  },
+  {
+   "id": "toste-colon-en-puerto-rico",
+   "idioma": "es",
+   "titulo": "Colon en Puerto-Rico",
+   "autor": "Cayetano Coll y Toste",
+   "epub": "libros/toste-colon-en-puerto-rico.epub",
+   "bytes": 1111484,
+   "sha": "4459a9f71c7dd72603ba45d242ccf3349438575e153a2a59663ca993636d6c11",
+   "portada": "img/portadas/toste-colon-en-puerto-rico.jpg"
+  },
+  {
+   "id": "toste-historia-de-la-instruccion-publica-en-puerto-rico-hasta-el-ano-de-1898",
+   "idioma": "es",
+   "titulo": "Historia de la instrucción pública en Puerto Rico hasta el año de 1898",
+   "autor": "Cayetano Coll y Toste",
+   "epub": "libros/toste-historia-de-la-instruccion-publica-en-puerto-rico-hasta-el-ano-de-1898.epub",
+   "bytes": 1161878,
+   "sha": "7548e1c9a8b7b75ab04a990f67069ed949adb836cb35c7312592b99e94614a8e",
+   "portada": "img/portadas/toste-historia-de-la-instruccion-publica-en-puerto-rico-hasta-el-ano-de-1898.jpg"
+  },
+  {
+   "id": "valdes-el-maestrante",
+   "idioma": "es",
+   "titulo": "El maestrante",
+   "autor": "Armando Palacio Valdés",
+   "epub": "libros/valdes-el-maestrante.epub",
+   "bytes": 711626,
+   "sha": "884fd3784d2acfbd3eea9cfbacfda80b0fc9b9b1e9f46b006030c968889d34d6",
+   "portada": "img/portadas/valdes-el-maestrante.jpg"
+  },
+  {
+   "id": "valdes-el-senorito-octavio",
+   "idioma": "es",
+   "titulo": "El señorito Octavio",
+   "autor": "Armando Palacio Valdés",
+   "epub": "libros/valdes-el-senorito-octavio.epub",
+   "bytes": 686484,
+   "sha": "d01877e73af15ad432cae0b215df32a425ebac191cd95a54c2f84fd1287a22bf",
+   "portada": "img/portadas/valdes-el-senorito-octavio.jpg"
+  },
+  {
+   "id": "varela-escritos-politicos-economicos-y-literarios",
+   "idioma": "es",
+   "titulo": "Escritos políticos, económicos y literarios",
+   "autor": "Florencio Varela",
+   "epub": "libros/varela-escritos-politicos-economicos-y-literarios.epub",
+   "bytes": 649060,
+   "sha": "a1691262ca258e22e59532a8fcd25763ec1553a8ee2187111f1250b4d38bf485",
+   "portada": "img/portadas/varela-escritos-politicos-economicos-y-literarios.jpg"
+  },
+  {
+   "id": "verdugo-comentario-del-coronel-francisco-verdugo-de-la-guerra-de-frisia",
+   "idioma": "es",
+   "titulo": "Comentario del coronel Francisco Verdugo, de la guerra de Frisia,",
+   "autor": "Francisco Verdugo",
+   "epub": "libros/verdugo-comentario-del-coronel-francisco-verdugo-de-la-guerra-de-frisia.epub",
+   "bytes": 831388,
+   "sha": "98edefa178cd23a1fbaa7a15c40ad57c3c4b70dcbd2d3185a0a023636415a1a6",
+   "portada": "img/portadas/verdugo-comentario-del-coronel-francisco-verdugo-de-la-guerra-de-frisia.jpg"
+  },
+  {
+   "id": "garcia-diario-de-la-expedicion-de-1822-a-los-campos-del-sud-de-buenos-aires",
+   "idioma": "es",
+   "titulo": "Diario de la expedicion de 1822 a los campos del sud de Buenos Aires",
+   "autor": "Pedro Andrés García",
+   "epub": "libros/garcia-diario-de-la-expedicion-de-1822-a-los-campos-del-sud-de-buenos-aires.epub",
+   "bytes": 719506,
+   "sha": "0863c9aa8675e7ae85f7504e6e17867e2c83d5446836b53b2ad8a4ceafc0d6d7",
+   "portada": "img/portadas/garcia-diario-de-la-expedicion-de-1822-a-los-campos-del-sud-de-buenos-aires.jpg"
+  },
+  {
+   "id": "garcia-diario-de-un-viage-a-salinas-grandes-en-los-campos-del-sud-de-buenos-aires",
+   "idioma": "es",
+   "titulo": "Diario de un viage a Salinas Grandes, en los campos del sud de Buenos Aires",
+   "autor": "Pedro Andrés García",
+   "epub": "libros/garcia-diario-de-un-viage-a-salinas-grandes-en-los-campos-del-sud-de-buenos-aires.epub",
+   "bytes": 547470,
+   "sha": "3c4996e0c389aee28a685502d8f7517a63fad1aa9569ac46c6a5865d6d5af9c0",
+   "portada": "img/portadas/garcia-diario-de-un-viage-a-salinas-grandes-en-los-campos-del-sud-de-buenos-aires.jpg"
+  },
+  {
+   "id": "garcia-nuevo-plan-de-fronteras-de-la-provincia-de-buenos-aires-proyectado-en-1816",
+   "idioma": "es",
+   "titulo": "Nuevo plan de fronteras de la provincia de Buenos Aires, proyectado en 1816",
+   "autor": "Pedro Andrés García",
+   "epub": "libros/garcia-nuevo-plan-de-fronteras-de-la-provincia-de-buenos-aires-proyectado-en-1816.epub",
+   "bytes": 522824,
+   "sha": "bdea3c3da9c0ae2930f42feefa1a223506767abf489d02520361f8b5f7fddd41",
+   "portada": "img/portadas/garcia-nuevo-plan-de-fronteras-de-la-provincia-de-buenos-aires-proyectado-en-1816.jpg"
+  },
+  {
+   "id": "guevara-historia-del-paraguay-rio-de-la-plata-y-tucuman",
+   "idioma": "es",
+   "titulo": "Historia del Paraguay, Río de La Plata y Tucumán",
+   "autor": "José Guevara",
+   "epub": "libros/guevara-historia-del-paraguay-rio-de-la-plata-y-tucuman.epub",
+   "bytes": 699072,
+   "sha": "55588c08a228b7a7101dcfa6fc933ad84a50cf012054cf15ed0e8489e0647a27",
+   "portada": "img/portadas/guevara-historia-del-paraguay-rio-de-la-plata-y-tucuman.jpg"
+  },
+  {
+   "id": "hamerton-human-intercourse",
+   "idioma": "en",
+   "titulo": "Human Intercourse",
+   "autor": "Philip Gilbert Hamerton",
+   "epub": "libros/hamerton-human-intercourse.epub",
+   "bytes": 845419,
+   "sha": "d6993d43b74f66f1269facf223503232a5607253e5cf080a83a7217ad0995646",
+   "portada": "img/portadas/hamerton-human-intercourse.jpg"
+  },
+  {
+   "id": "jewett-old-friends-and-new",
+   "idioma": "en",
+   "titulo": "Old Friends and New",
+   "autor": "Sarah Orne Jewett",
+   "epub": "libros/jewett-old-friends-and-new.epub",
+   "bytes": 631714,
+   "sha": "8694a052a50506e4963f808ae3b3af944e960aa9bbce7f19625e77f9f153c0b0",
+   "portada": "img/portadas/jewett-old-friends-and-new.jpg"
+  },
+  {
+   "id": "jewett-strangers-and-wayfarers",
+   "idioma": "en",
+   "titulo": "Strangers and Wayfarers",
+   "autor": "Sarah Orne Jewett",
+   "epub": "libros/jewett-strangers-and-wayfarers.epub",
+   "bytes": 628687,
+   "sha": "2d33407337433971bbc0c1cd66e1805c26099f9a5cc0fe29c2e2ac5fa0bd71be",
+   "portada": "img/portadas/jewett-strangers-and-wayfarers.jpg"
+  },
+  {
+   "id": "kingsley-glaucus-or-the-wonders-of-the-shore",
+   "idioma": "en",
+   "titulo": "Glaucus; Or, The Wonders of the Shore",
+   "autor": "Charles Kingsley",
+   "epub": "libros/kingsley-glaucus-or-the-wonders-of-the-shore.epub",
+   "bytes": 4471133,
+   "sha": "195814f22961dc723ce0b6ce6d2bcba60f2d756d923ab6e3605399ddd2e2e4c1",
+   "portada": "img/portadas/kingsley-glaucus-or-the-wonders-of-the-shore.jpg"
+  },
+  {
+   "id": "lozano-diario-de-un-viage-a-la-costa-de-la-mar-magallanica",
+   "idioma": "es",
+   "titulo": "Diario de un viage a la costa de la mar Magallanica",
+   "autor": "Pedro Lozano",
+   "epub": "libros/lozano-diario-de-un-viage-a-la-costa-de-la-mar-magallanica.epub",
+   "bytes": 598327,
+   "sha": "fa452778a7fe4884854ca8d57c6fce64ec61f4c1ea6364860079aa5d8ed4e49f",
+   "portada": "img/portadas/lozano-diario-de-un-viage-a-la-costa-de-la-mar-magallanica.jpg"
+  },
+  {
+   "id": "merou-estudios-americanos-primera-serie",
+   "idioma": "es",
+   "titulo": "Estudios americanos (primera serie)",
+   "autor": "Martín García Mérou",
+   "epub": "libros/merou-estudios-americanos-primera-serie.epub",
+   "bytes": 805963,
+   "sha": "15290f77c26864e327397a65feeb7999674626b4b288116edd5c10779eae36ef",
+   "portada": "img/portadas/merou-estudios-americanos-primera-serie.jpg"
+  },
+  {
+   "id": "morris-the-house-of-the-wolfings",
+   "idioma": "en",
+   "titulo": "The House of the Wolfings",
+   "autor": "William Morris",
+   "epub": "libros/morris-the-house-of-the-wolfings.epub",
+   "bytes": 640236,
+   "sha": "918bd08431e0796af96c8bbbba2e6a1c64b8ca5f7f5e993e3075c41202a0604d",
+   "portada": "img/portadas/morris-the-house-of-the-wolfings.jpg"
+  },
+  {
+   "id": "morris-the-roots-of-the-mountains",
+   "idioma": "en",
+   "titulo": "The Roots of the Mountains",
+   "autor": "William Morris",
+   "epub": "libros/morris-the-roots-of-the-mountains.epub",
+   "bytes": 802894,
+   "sha": "76b716ea003db8b1267a4a6934271c65d9f8cb3c79a2a85d4e196ea2f381fae2",
+   "portada": "img/portadas/morris-the-roots-of-the-mountains.jpg"
+  },
+  {
+   "id": "morris-the-sundering-flood",
+   "idioma": "en",
+   "titulo": "The Sundering Flood",
+   "autor": "William Morris",
+   "epub": "libros/morris-the-sundering-flood.epub",
+   "bytes": 761669,
+   "sha": "311f2c22f67fcab27b350d8ffb1cbcb546ee04970172160e3daae1a2ddc64529",
+   "portada": "img/portadas/morris-the-sundering-flood.jpg"
+  },
+  {
+   "id": "pereda-el-buey-suelto-cuadros-edificantes-de-la-vida-de-un-solteron",
+   "idioma": "es",
+   "titulo": "El buey suelto... Cuadros edificantes de la vida de un solterón",
+   "autor": "José María de Pereda",
+   "epub": "libros/pereda-el-buey-suelto-cuadros-edificantes-de-la-vida-de-un-solteron.epub",
+   "bytes": 1174550,
+   "sha": "2b58f71d50320274029b8218a47dd38e3e81e7b53b9a01c3e097e7aa5406c10e",
+   "portada": "img/portadas/pereda-el-buey-suelto-cuadros-edificantes-de-la-vida-de-un-solteron.jpg"
+  },
+  {
+   "id": "pereda-tipos-y-paisajes",
+   "idioma": "es",
+   "titulo": "Tipos y paisajes",
+   "autor": "José María de Pereda",
+   "epub": "libros/pereda-tipos-y-paisajes.epub",
+   "bytes": 2986810,
+   "sha": "31586e67508d696f22f4f9279c7af51e55dc29bc61f4f9e1e0ff01f208fa822d",
+   "portada": "img/portadas/pereda-tipos-y-paisajes.jpg"
+  },
+  {
+   "id": "pineyro-hombres-y-glorias-de-america",
+   "idioma": "es",
+   "titulo": "Hombres y glorias de América",
+   "autor": "Enrique Piñeyro",
+   "epub": "libros/pineyro-hombres-y-glorias-de-america.epub",
+   "bytes": 694554,
+   "sha": "49986bf204538e7ef0a7856989b250d605c69b4d1d4cd84dda1df632c44f7acc",
+   "portada": "img/portadas/pineyro-hombres-y-glorias-de-america.jpg"
+  },
+  {
+   "id": "reade-it-is-never-too-late-to-mend",
+   "idioma": "en",
+   "titulo": "It Is Never Too Late to Mend",
+   "autor": "Charles Reade",
+   "epub": "libros/reade-it-is-never-too-late-to-mend.epub",
+   "bytes": 1151404,
+   "sha": "3d86aa4a06384165537710690dfae5a17ae72f0f492d818728a9b10befee0e9e",
+   "portada": "img/portadas/reade-it-is-never-too-late-to-mend.jpg"
+  },
+  {
+   "id": "rizal-junto-al-pasig",
+   "idioma": "es",
+   "titulo": "Junto Al Pasig",
+   "autor": "José Rizal",
+   "epub": "libros/rizal-junto-al-pasig.epub",
+   "bytes": 572706,
+   "sha": "ee7d9eb7de5812f135bad5eb44dce6df6b292b471b4defc04c3264d5abcefd16",
+   "portada": "img/portadas/rizal-junto-al-pasig.jpg"
+  },
+  {
+   "id": "secall-descripcion-e-historia-del-castillo-de-la-aljaferia",
+   "idioma": "es",
+   "titulo": "Descripcion é historia del castillo de la aljafería",
+   "autor": "Mariano Nougués Secall",
+   "epub": "libros/secall-descripcion-e-historia-del-castillo-de-la-aljaferia.epub",
+   "bytes": 1288221,
+   "sha": "ce5d6f46647a485204679127f68d4f689244ff5e51590bd162c594de2ce7c7ca",
+   "portada": "img/portadas/secall-descripcion-e-historia-del-castillo-de-la-aljaferia.jpg"
+  },
+  {
+   "id": "souillac-itinerario-de-buenos-aires-a-cordoba",
+   "idioma": "es",
+   "titulo": "Itinerario de Buenos Aires a Cordoba",
+   "autor": "José Sourryère de Souillac",
+   "epub": "libros/souillac-itinerario-de-buenos-aires-a-cordoba.epub",
+   "bytes": 517137,
+   "sha": "97b2440db44642816953c4b82345f124bb18e532a154a641399c4c5939aecd83",
+   "portada": "img/portadas/souillac-itinerario-de-buenos-aires-a-cordoba.jpg"
+  },
+  {
+   "id": "tavera-contribucion-para-el-estudio-de-los-antiguos-alfabetos-filipinos",
+   "idioma": "es",
+   "titulo": "Contribucion Para El Estudio de los Antiguos Alfabetos Filipinos",
+   "autor": "T. H. (Trinidad Hermenegildo) Pardo de Tavera",
+   "epub": "libros/tavera-contribucion-para-el-estudio-de-los-antiguos-alfabetos-filipinos.epub",
+   "bytes": 614902,
+   "sha": "dd34631ec2217fb778035f6436ae8448c77930b6f4ce779a78eaad3e9da53536",
+   "portada": "img/portadas/tavera-contribucion-para-el-estudio-de-los-antiguos-alfabetos-filipinos.jpg"
+  },
+  {
+   "id": "thackeray-roundabout-papers",
+   "idioma": "en",
+   "titulo": "Roundabout Papers",
+   "autor": "William Makepeace Thackeray",
+   "epub": "libros/thackeray-roundabout-papers.epub",
+   "bytes": 792898,
+   "sha": "5bf8a5e7e93ab3753b56114a22ab902e26b4c547c298820cc71ed64c250cfbc2",
+   "portada": "img/portadas/thackeray-roundabout-papers.jpg"
+  },
+  {
+   "id": "galdos-nazarin",
+   "idioma": "es",
+   "titulo": "Nazarín",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-nazarin.epub",
+   "bytes": 658382,
+   "sha": "1139c203a080043f916ddb2f1f5bcf34531a990d9c99e386e984f650182a63e4",
+   "portada": "img/portadas/galdos-nazarin.jpg"
+  },
+  {
+   "id": "galdos-realidad-novela-en-cinco-jornadas",
+   "idioma": "es",
+   "titulo": "Realidad: Novela en cinco Jornadas",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-realidad-novela-en-cinco-jornadas.epub",
+   "bytes": 637872,
+   "sha": "a2fad71e868361221608c04503a9fbd0ab978fc032cc3b81c04b7ed639e32d3b",
+   "portada": "img/portadas/galdos-realidad-novela-en-cinco-jornadas.jpg"
+  },
+  {
+   "id": "galdos-torquemada-en-el-purgatorio",
+   "idioma": "es",
+   "titulo": "Torquemada en el purgatorio",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-torquemada-en-el-purgatorio.epub",
+   "bytes": 707720,
+   "sha": "2b6d7fa5135f9fd47b6cdd423a9c35565ac5906408262b29513406ef04d925a8",
+   "portada": "img/portadas/galdos-torquemada-en-el-purgatorio.jpg"
+  },
+  {
+   "id": "galdos-torquemada-en-la-cruz",
+   "idioma": "es",
+   "titulo": "Torquemada en la cruz",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-torquemada-en-la-cruz.epub",
+   "bytes": 705246,
+   "sha": "6ad0611aca1dc152c89be80ff111219f2ba2fb75e9c2c4609be5807bda106de1",
+   "portada": "img/portadas/galdos-torquemada-en-la-cruz.jpg"
+  },
+  {
+   "id": "galdos-torquemada-en-la-hoguera",
+   "idioma": "es",
+   "titulo": "Torquemada en la hoguera",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-torquemada-en-la-hoguera.epub",
+   "bytes": 594851,
+   "sha": "fedd6d9f1fa9257e98f064d20fa2fd08a35d3fcdccfa57b20005416c565e4dbe",
+   "portada": "img/portadas/galdos-torquemada-en-la-hoguera.jpg"
+  },
+  {
+   "id": "galdos-torquemada-y-san-pedro",
+   "idioma": "es",
+   "titulo": "Torquemada y San Pedro",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-torquemada-y-san-pedro.epub",
+   "bytes": 668102,
+   "sha": "0bb47d666b165303fd4b32f33b70192758211713c09c1daf0a9558b122772e12",
+   "portada": "img/portadas/galdos-torquemada-y-san-pedro.jpg"
+  },
+  {
+   "id": "galdos-un-voluntario-realista",
+   "idioma": "es",
+   "titulo": "Un voluntario realista",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-un-voluntario-realista.epub",
+   "bytes": 749332,
+   "sha": "07b3f1a6d20cf49fb15149051646b6f5dce1848259ad9678e3652b9d7b96ac94",
+   "portada": "img/portadas/galdos-un-voluntario-realista.jpg"
+  },
+  {
+   "id": "galdos-vergara",
+   "idioma": "es",
+   "titulo": "Vergara",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-vergara.epub",
+   "bytes": 790323,
+   "sha": "18cb5982dbad06a5660faab4c3becdf8fbf162f45aeaa4c6dabb6420ab3dd5b8",
+   "portada": "img/portadas/galdos-vergara.jpg"
+  },
+  {
+   "id": "galdos-zumalacarregui",
+   "idioma": "es",
+   "titulo": "Zumalacárregui",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-zumalacarregui.epub",
+   "bytes": 806603,
+   "sha": "15ccefe9712c7a2b7b693a41e7fe379fef323067493875c2b6a7f808860cab48",
+   "portada": "img/portadas/galdos-zumalacarregui.jpg"
+  },
+  {
+   "id": "gasset-espana-invertebrada-bosquejo-de-algunos-pensamientos-historicos",
+   "idioma": "es",
+   "titulo": "España invertebrada: Bosquejo de algunos pensamientos históricos",
+   "autor": "José Ortega y Gasset",
+   "epub": "libros/gasset-espana-invertebrada-bosquejo-de-algunos-pensamientos-historicos.epub",
+   "bytes": 617783,
+   "sha": "551d467359dc3ffa8e8d3317a9315946b195b7798654b3d38ee86ee675345dea",
+   "portada": "img/portadas/gasset-espana-invertebrada-bosquejo-de-algunos-pensamientos-historicos.jpg"
+  },
+  {
+   "id": "gasset-meditaciones-del-quijote",
+   "idioma": "es",
+   "titulo": "Meditaciones del Quijote",
+   "autor": "José Ortega y Gasset",
+   "epub": "libros/gasset-meditaciones-del-quijote.epub",
+   "bytes": 645818,
+   "sha": "0f914c67c8ef2af10aad8e7abe29391ce4fc8a7e5a86aaa1fd8361b15d485c1e",
+   "portada": "img/portadas/gasset-meditaciones-del-quijote.jpg"
+  },
+  {
+   "id": "gonzalez-el-cocinero-de-su-majestad-memorias-del-tiempo-de-felipe-iii",
+   "idioma": "es",
+   "titulo": "El cocinero de su majestad: Memorias del tiempo de Felipe III",
+   "autor": "Manuel Fernández y González",
+   "epub": "libros/gonzalez-el-cocinero-de-su-majestad-memorias-del-tiempo-de-felipe-iii.epub",
+   "bytes": 2717571,
+   "sha": "b3a97b7bd33cfe480678fa15a94dc7a50c764756470627d116e69040135c090f",
+   "portada": "img/portadas/gonzalez-el-cocinero-de-su-majestad-memorias-del-tiempo-de-felipe-iii.jpg"
+  },
+  {
+   "id": "gonzalez-historia-de-los-siete-murcielagos-leyenda-arabe",
+   "idioma": "es",
+   "titulo": "Historia de los siete murciélagos, leyenda árabe",
+   "autor": "Manuel Fernández y González",
+   "epub": "libros/gonzalez-historia-de-los-siete-murcielagos-leyenda-arabe.epub",
+   "bytes": 708524,
+   "sha": "b00795b45fadfdc4af090749b9557a42a611262de88c182f4cd7b2b8a6561663",
+   "portada": "img/portadas/gonzalez-historia-de-los-siete-murcielagos-leyenda-arabe.jpg"
+  },
+  {
+   "id": "gonzalez-la-alhambra-leyendas-arabes",
+   "idioma": "es",
+   "titulo": "La alhambra; leyendas árabes",
+   "autor": "Manuel Fernández y González",
+   "epub": "libros/gonzalez-la-alhambra-leyendas-arabes.epub",
+   "bytes": 7447443,
+   "sha": "001a13da1c3ff3c13efe084e9558f46a117c40db7c970065c047624e5ca4efb8",
+   "portada": "img/portadas/gonzalez-la-alhambra-leyendas-arabes.jpg"
+  },
+  {
+   "id": "gonzalez-los-monfies-de-las-alpujarras-novela-original",
+   "idioma": "es",
+   "titulo": "Los monfíes de las Alpujarras: novela original",
+   "autor": "Manuel Fernández y González",
+   "epub": "libros/gonzalez-los-monfies-de-las-alpujarras-novela-original.epub",
+   "bytes": 13780064,
+   "sha": "056b231da37c536669eab15ad22c8ecfa47c395d435995593a4e127b33f0421c",
+   "portada": "img/portadas/gonzalez-los-monfies-de-las-alpujarras-novela-original.jpg"
+  },
+  {
+   "id": "gutierrez-apuntes-biograficos",
+   "idioma": "es",
+   "titulo": "Apuntes biográficos de escritores, oradores y hombres de estado de la República Argentina",
+   "autor": "Juan María Gutiérrez",
+   "epub": "libros/gutierrez-apuntes-biograficos.epub",
+   "bytes": 620425,
+   "sha": "e408a7c7944a7051dc434d68e3c0f20c6d5864c45d769e2dc0beefc37a389e24",
+   "portada": "img/portadas/gutierrez-apuntes-biograficos.jpg"
+  },
+  {
+   "id": "inclan-la-media-noche-vision-estelar-de-un-momento-de-guerra",
+   "idioma": "es",
+   "titulo": "La media noche: visión estelar de un momento de guerra",
+   "autor": "Ramón del Valle-Inclán",
+   "epub": "libros/inclan-la-media-noche-vision-estelar-de-un-momento-de-guerra.epub",
+   "bytes": 707061,
+   "sha": "277c45b100e58bd21a350140c08388d75a955f9eda5ee16e2525306240304cde",
+   "portada": "img/portadas/inclan-la-media-noche-vision-estelar-de-un-momento-de-guerra.jpg"
+  },
+  {
+   "id": "kingsley-town-geology",
+   "idioma": "en",
+   "titulo": "Town Geology",
+   "autor": "Charles Kingsley",
+   "epub": "libros/kingsley-town-geology.epub",
+   "bytes": 529145,
+   "sha": "27ff50ab53331ea344b2629aa4acb0662372b09d8e682d8bca64101349782cb3",
+   "portada": "img/portadas/kingsley-town-geology.jpg"
+  },
+  {
+   "id": "larra-figaro-articulos-selectos",
+   "idioma": "es",
+   "titulo": "Fígaro (Artículos selectos)",
+   "autor": "Mariano José de Larra",
+   "epub": "libros/larra-figaro-articulos-selectos.epub",
+   "bytes": 758040,
+   "sha": "39dc97570c93f353065eaa02a3856e0a17c6864aaadae291b1b95445e69f43a4",
+   "portada": "img/portadas/larra-figaro-articulos-selectos.jpg"
+  },
+  {
+   "id": "lorca-libro-de-poemas",
+   "idioma": "es",
+   "titulo": "Libro de poemas",
+   "autor": "Federico García Lorca",
+   "epub": "libros/lorca-libro-de-poemas.epub",
+   "bytes": 642746,
+   "sha": "9b246d2113910ce57b703adcd99925beee9f2093e753d5149263f8231eb09197",
+   "portada": "img/portadas/lorca-libro-de-poemas.jpg"
+  },
+  {
+   "id": "machado-poesias-completas",
+   "idioma": "es",
+   "titulo": "Poesías completas",
+   "autor": "Antonio Machado",
+   "epub": "libros/machado-poesias-completas.epub",
+   "bytes": 1022732,
+   "sha": "d96a9b2fd90f52a5b828098b074c46e574a13a3b15018b3d1265f0c74d888874",
+   "portada": "img/portadas/machado-poesias-completas.jpg"
+  },
+  {
+   "id": "marti-amistad-funesta-novela",
+   "idioma": "es",
+   "titulo": "Amistad funesta: Novela",
+   "autor": "José Martí",
+   "epub": "libros/marti-amistad-funesta-novela.epub",
+   "bytes": 658403,
+   "sha": "0dcca3d7b5d8df9b737c7b640c3f5b721c4e000cec41a9b06df596b5f52d3b7b",
+   "portada": "img/portadas/marti-amistad-funesta-novela.jpg"
+  },
+  {
+   "id": "mocho-cuentos-de-fray-mocho",
+   "idioma": "es",
+   "titulo": "Cuentos de Fray Mocho",
+   "autor": "José Sixto Álvarez (Fray Mocho)",
+   "epub": "libros/mocho-cuentos-de-fray-mocho.epub",
+   "bytes": 833119,
+   "sha": "8e491b571a608cc38cd1ce7bb309c8e809e770f467379c6fe6a9cdcdab8f6d85",
+   "portada": "img/portadas/mocho-cuentos-de-fray-mocho.jpg"
+  },
+  {
+   "id": "mocho-memorias-de-un-vigilante",
+   "idioma": "es",
+   "titulo": "Memorias de un vigilante",
+   "autor": "José Sixto Álvarez (Fray Mocho)",
+   "epub": "libros/mocho-memorias-de-un-vigilante.epub",
+   "bytes": 566458,
+   "sha": "bb2e0940052cc9161f9588341dc15824043ebd388bd5866e1717a7802233fce4",
+   "portada": "img/portadas/mocho-memorias-de-un-vigilante.jpg"
+  },
+  {
+   "id": "paredes-mitos-supersticiones-y-supervivencias-populares-de-bolivia",
+   "idioma": "es",
+   "titulo": "Mitos, supersticiones y supervivencias populares de Bolivia",
+   "autor": "M. Rigoberto (Manuel Rigoberto) Paredes",
+   "epub": "libros/paredes-mitos-supersticiones-y-supervivencias-populares-de-bolivia.epub",
+   "bytes": 718658,
+   "sha": "2fae60c36e63548663a2c63c611b2737d7eefa67af2f7ed249044f413ed605cb",
+   "portada": "img/portadas/paredes-mitos-supersticiones-y-supervivencias-populares-de-bolivia.jpg"
+  },
+  {
+   "id": "payro-divertidas-aventuras-del-nieto-de-juan-moreira",
+   "idioma": "es",
+   "titulo": "Divertidas aventuras del nieto de Juan Moreira",
+   "autor": "Roberto Jorge Payró",
+   "epub": "libros/payro-divertidas-aventuras-del-nieto-de-juan-moreira.epub",
+   "bytes": 839005,
+   "sha": "61f47dd8b17e22a0948ad2c69770bca03960d852d9290d3e246831fcbbc2c812",
+   "portada": "img/portadas/payro-divertidas-aventuras-del-nieto-de-juan-moreira.jpg"
+  },
+  {
+   "id": "payro-pago-chico",
+   "idioma": "es",
+   "titulo": "Pago Chico",
+   "autor": "Roberto Jorge Payró",
+   "epub": "libros/payro-pago-chico.epub",
+   "bytes": 706803,
+   "sha": "9b6aace6f061d404ec37cee670af329e9437d607c91a0b4d2c47991100e3e58d",
+   "portada": "img/portadas/payro-pago-chico.jpg"
+  },
+  {
+   "id": "saavedra-los-entremeses",
+   "idioma": "es",
+   "titulo": "Los entremeses",
+   "autor": "Miguel de Cervantes Saavedra",
+   "epub": "libros/saavedra-los-entremeses.epub",
+   "bytes": 1132830,
+   "sha": "4823783d3d5405700b78016d021faee06caedb50e9f2744a279c071e7c9d7e5d",
+   "portada": "img/portadas/saavedra-los-entremeses.jpg"
+  },
+  {
+   "id": "sarmiento-educacion-comun-en-el-estado-de-buenos-aires",
+   "idioma": "es",
+   "titulo": "Educación común en el Estado de Buenos-Aires",
+   "autor": "Domingo Faustino Sarmiento",
+   "epub": "libros/sarmiento-educacion-comun-en-el-estado-de-buenos-aires.epub",
+   "bytes": 522393,
+   "sha": "c1d631d346e4e84d56ded8df59e99aa5d113e505af8095c2e3a4f673665ffdde",
+   "portada": "img/portadas/sarmiento-educacion-comun-en-el-estado-de-buenos-aires.jpg"
+  },
+  {
+   "id": "sarmiento-estados-unidos",
+   "idioma": "es",
+   "titulo": "Estados Unidos",
+   "autor": "Domingo Faustino Sarmiento",
+   "epub": "libros/sarmiento-estados-unidos.epub",
+   "bytes": 748103,
+   "sha": "3e99236a72646562f9ddc3d93e9da3625643e71d59701e30b7eebc4249a5baf2",
+   "portada": "img/portadas/sarmiento-estados-unidos.jpg"
+  },
+  {
+   "id": "sarmiento-facundo",
+   "idioma": "es",
+   "titulo": "Facundo",
+   "autor": "Domingo Faustino Sarmiento",
+   "epub": "libros/sarmiento-facundo.epub",
+   "bytes": 900482,
+   "sha": "f6740f831ebaecb20658779201930205c68500acc2b574dd3dc3186a53971ce5",
+   "portada": "img/portadas/sarmiento-facundo.jpg"
+  },
+  {
+   "id": "thackeray-barry-lyndon",
+   "idioma": "en",
+   "titulo": "Barry Lyndon",
+   "autor": "William Makepeace Thackeray",
+   "epub": "libros/thackeray-barry-lyndon.epub",
+   "bytes": 730262,
+   "sha": "c4b8d9734c950d369c1059f16086c70b00642a8dc9325843fa7f10de647e86e8",
+   "portada": "img/portadas/thackeray-barry-lyndon.jpg"
+  },
+  {
+   "id": "thackeray-the-history-of-pendennis",
+   "idioma": "en",
+   "titulo": "The History of Pendennis",
+   "autor": "William Makepeace Thackeray",
+   "epub": "libros/thackeray-the-history-of-pendennis.epub",
+   "bytes": 1395073,
+   "sha": "3fd5984c0a8ed0e275f91fb29070eca30b787e6a217d2c0e931a7a0f12c7a150",
+   "portada": "img/portadas/thackeray-the-history-of-pendennis.jpg"
+  },
+  {
+   "id": "toste-prehistoria-de-puerto-rico",
+   "idioma": "es",
+   "titulo": "Prehistoria de Puerto-Rico",
+   "autor": "Cayetano Coll y Toste",
+   "epub": "libros/toste-prehistoria-de-puerto-rico.epub",
+   "bytes": 2363282,
+   "sha": "5c8aa939c045e4b0d58493d98a2e61d6653f1976f921da259e5a062b94c74226",
+   "portada": "img/portadas/toste-prehistoria-de-puerto-rico.jpg"
+  },
+  {
+   "id": "unamuno-abel-sanchez-una-historia-de-pasion",
+   "idioma": "es",
+   "titulo": "Abel Sánchez: Una Historia de Pasión",
+   "autor": "Miguel de Unamuno",
+   "epub": "libros/unamuno-abel-sanchez-una-historia-de-pasion.epub",
+   "bytes": 477997,
+   "sha": "b673ed62cdc097e641813e192ba62b270c11b93e66579c4bff2bb146c856cab6",
+   "portada": "img/portadas/unamuno-abel-sanchez-una-historia-de-pasion.jpg"
+  },
+  {
+   "id": "unamuno-amor-y-pedagogia",
+   "idioma": "es",
+   "titulo": "Amor y Pedagogía",
+   "autor": "Miguel de Unamuno",
+   "epub": "libros/unamuno-amor-y-pedagogia.epub",
+   "bytes": 649458,
+   "sha": "c31fcc447be19b202fd3299352cc715cd4322ae4e35e2af4be0ab03c6abc3c4f",
+   "portada": "img/portadas/unamuno-amor-y-pedagogia.jpg"
+  },
+  {
+   "id": "unamuno-el-espejo-de-la-muerte",
+   "idioma": "es",
+   "titulo": "El espejo de la muerte",
+   "autor": "Miguel de Unamuno",
+   "epub": "libros/unamuno-el-espejo-de-la-muerte.epub",
+   "bytes": 887041,
+   "sha": "1ab64fdb8a853e35e652919063515814a2a5187f3ec53a7fb8dfb7150231b96f",
+   "portada": "img/portadas/unamuno-el-espejo-de-la-muerte.jpg"
+  },
+  {
+   "id": "unamuno-la-tia-tula-novela",
+   "idioma": "es",
+   "titulo": "La Tía Tula (Novela)",
+   "autor": "Miguel de Unamuno",
+   "epub": "libros/unamuno-la-tia-tula-novela.epub",
+   "bytes": 465728,
+   "sha": "6c7b11dfb29e1de0ad1123297f56424b090042448ca8626c94799837ed7e2022",
+   "portada": "img/portadas/unamuno-la-tia-tula-novela.jpg"
+  },
+  {
+   "id": "unamuno-vida-de-don-quijote-y-sancho",
+   "idioma": "es",
+   "titulo": "Vida de Don Quijote y Sancho",
+   "autor": "Miguel de Unamuno",
+   "epub": "libros/unamuno-vida-de-don-quijote-y-sancho.epub",
+   "bytes": 942640,
+   "sha": "a2d400fb312bd9275378bd83686a037242bfae996184abcb62922e9c586ec8ff",
+   "portada": "img/portadas/unamuno-vida-de-don-quijote-y-sancho.jpg"
+  },
+  {
+   "id": "valdes-aguas-fuertes",
+   "idioma": "es",
+   "titulo": "Aguas fuertes",
+   "autor": "Armando Palacio Valdés",
+   "epub": "libros/valdes-aguas-fuertes.epub",
+   "bytes": 586065,
+   "sha": "0c83c029a7ce3cef09eef926b8ca6feda64c63bc4ccdcb8b1f04b714a635d237",
+   "portada": "img/portadas/valdes-aguas-fuertes.jpg"
+  },
+  {
+   "id": "valdes-el-origen-del-pensamiento",
+   "idioma": "es",
+   "titulo": "El origen del pensamiento",
+   "autor": "Armando Palacio Valdés",
+   "epub": "libros/valdes-el-origen-del-pensamiento.epub",
+   "bytes": 708148,
+   "sha": "7d44ec06d358e2f73dda1242db3d7123005af72550b2254e5ffe317086784f6f",
+   "portada": "img/portadas/valdes-el-origen-del-pensamiento.jpg"
+  },
+  {
+   "id": "valdes-los-majos-de-cadiz",
+   "idioma": "es",
+   "titulo": "Los majos de Cádiz",
+   "autor": "Armando Palacio Valdés",
+   "epub": "libros/valdes-los-majos-de-cadiz.epub",
+   "bytes": 634429,
+   "sha": "208f350b82b57913c109c33abfaf7b219c8819fb80b78c52f4127f96eeab0c57",
+   "portada": "img/portadas/valdes-los-majos-de-cadiz.jpg"
+  },
+  {
+   "id": "valdes-maximina",
+   "idioma": "es",
+   "titulo": "Maximina",
+   "autor": "Armando Palacio Valdés",
+   "epub": "libros/valdes-maximina.epub",
+   "bytes": 2081468,
+   "sha": "85a4ab5f5b27c136f0016cf80358c8d9ea3b4cde517ff4144287b5e41812b88b",
+   "portada": "img/portadas/valdes-maximina.jpg"
+  },
+  {
+   "id": "valdes-tristan-o-el-pesimismo",
+   "idioma": "es",
+   "titulo": "Tristán o el pesimismo",
+   "autor": "Armando Palacio Valdés",
+   "epub": "libros/valdes-tristan-o-el-pesimismo.epub",
+   "bytes": 661946,
+   "sha": "698a09dc4e148f84ecd59d6b3042efb37721245c815a3c4a23b17be8a491f75c",
+   "portada": "img/portadas/valdes-tristan-o-el-pesimismo.jpg"
+  },
+  {
+   "id": "valera-morsamor",
+   "idioma": "es",
+   "titulo": "Morsamor",
+   "autor": "Juan Valera",
+   "epub": "libros/valera-morsamor.epub",
+   "bytes": 618606,
+   "sha": "d08e9953d6327b17683daaded057302fff83102ab07825e7523d2bff382329cc",
+   "portada": "img/portadas/valera-morsamor.jpg"
+  },
+  {
+   "id": "salaverria-el-poema-de-la-pampa-martin-fierro-y-el-criollismo-espanol",
+   "idioma": "es",
+   "titulo": "El poema de la Pampa: \"Martín Fierro\" y el criollismo español",
+   "autor": "José María Salaverría",
+   "epub": "libros/salaverria-el-poema-de-la-pampa-martin-fierro-y-el-criollismo-espanol.epub",
+   "bytes": 737460,
+   "sha": "85e9b76a83641c66e7ef393ebf033da2712b8a6b0f02913edf9fb19c123f823f",
+   "portada": "img/portadas/salaverria-el-poema-de-la-pampa-martin-fierro-y-el-criollismo-espanol.jpg"
+  },
+  {
+   "id": "villarino-diario-reconocimiento-rio-negro-1782",
+   "idioma": "es",
+   "titulo": "Diario del piloto de la Real Armada, D. Basilio Villarino, del reconocimiento, que hizo del Río Negro, en la costa oriental de Patagonia, el año de 1782",
+   "autor": "Basilio Villarino",
+   "epub": "libros/villarino-diario-reconocimiento-rio-negro-1782.epub",
+   "bytes": 669112,
+   "sha": "3174df350063e719b6c6f29ae24c60f4f4a3c3d036d0ca471a95d3e37dbc6318",
+   "portada": "img/portadas/villarino-diario-reconocimiento-rio-negro-1782.jpg"
+  },
+  {
+   "id": "quevedo-historia-de-la-vida-del-buscon-llamado-don-pablos-ejemplo-de-vagabundos-y-espejo-de-tacanos",
+   "idioma": "es",
+   "titulo": "Historia de la vida del Buscón, llamado Don Pablos, ejemplo de vagabundos y espejo de tacaños",
+   "autor": "Francisco de Quevedo",
+   "epub": "libros/quevedo-historia-de-la-vida-del-buscon-llamado-don-pablos-ejemplo-de-vagabundos-y-espejo-de-tacanos.epub",
+   "bytes": 620892,
+   "sha": "9febfd2068d02f71ffff42e89ad91e872884a547ede9fb6d0225893ceec589a2",
+   "portada": "img/portadas/quevedo-historia-de-la-vida-del-buscon-llamado-don-pablos-ejemplo-de-vagabundos-y-espejo-de-tacanos.jpg"
+  },
+  {
+   "id": "ibanez-arroz-y-tartana",
+   "idioma": "es",
+   "titulo": "Arroz y tartana",
+   "autor": "Vicente Blasco Ibáñez",
+   "epub": "libros/ibanez-arroz-y-tartana.epub",
+   "bytes": 704058,
+   "sha": "2aabffc5a0c23f285d2b66effda10a89cc18cb477a127e23a7c122ec6f7a66f1",
+   "portada": "img/portadas/ibanez-arroz-y-tartana.jpg"
+  },
+  {
+   "id": "ibanez-la-barraca",
+   "idioma": "es",
+   "titulo": "La Barraca",
+   "autor": "Vicente Blasco Ibáñez",
+   "epub": "libros/ibanez-la-barraca.epub",
+   "bytes": 671900,
+   "sha": "fe98de9c191c71cf5d9f04f44d0d4255b4341fb8b5e72a3661e13e347f136820",
+   "portada": "img/portadas/ibanez-la-barraca.jpg"
+  },
+  {
+   "id": "ibanez-la-condenada-cuentos",
+   "idioma": "es",
+   "titulo": "La condenada (cuentos)",
+   "autor": "Vicente Blasco Ibáñez",
+   "epub": "libros/ibanez-la-condenada-cuentos.epub",
+   "bytes": 535323,
+   "sha": "b88c1fb319b56d64c10e94267465e78cf37dd3875294d5c3858dc5f8f9162a5d",
+   "portada": "img/portadas/ibanez-la-condenada-cuentos.jpg"
+  },
+  {
+   "id": "ibanez-los-cuatro-jinetes-del-apocalipsis",
+   "idioma": "es",
+   "titulo": "Los cuatro jinetes del apocalipsis",
+   "autor": "Vicente Blasco Ibáñez",
+   "epub": "libros/ibanez-los-cuatro-jinetes-del-apocalipsis.epub",
+   "bytes": 838015,
+   "sha": "bb57b3ab516b47eebe9cdaf0961c2c4d82e73303845b08ad023dc18f5e9be72f",
+   "portada": "img/portadas/ibanez-los-cuatro-jinetes-del-apocalipsis.jpg"
+  },
+  {
+   "id": "ibanez-sangre-y-arena",
+   "idioma": "es",
+   "titulo": "Sangre y arena",
+   "autor": "Vicente Blasco Ibáñez",
+   "epub": "libros/ibanez-sangre-y-arena.epub",
+   "bytes": 853617,
+   "sha": "204d48e1c08e6f1ce03889dfa5f177fbe8843aca7c4106a39a44c14751af7eaf",
+   "portada": "img/portadas/ibanez-sangre-y-arena.jpg"
+  },
+  {
+   "id": "jewett-the-tory-lover",
+   "idioma": "en",
+   "titulo": "The Tory Lover",
+   "autor": "Sarah Orne Jewett",
+   "epub": "libros/jewett-the-tory-lover.epub",
+   "bytes": 1003591,
+   "sha": "3b34b873d9060723d3653f9410623bf23defd07cc2c6559ac9acd87b6a69db05",
+   "portada": "img/portadas/jewett-the-tory-lover.jpg"
   }
  ]
 }

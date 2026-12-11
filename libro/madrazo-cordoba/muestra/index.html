@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Córdoba - primeras páginas | Proyecto Fénix</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%236b1d24%22/%3E%3Cg%20fill%3D%22%23e8b04a%22%3E%3Cpath%20d%3D%22M31%2056C24%2052%2015%2051%207%2053L6.5%2046.5%204.5%2045.5%206%2038.5%203.5%2037%205%2029%202.5%2027.5%202.5%207.5C8%2017%2019%2026%2031%2036.5Z%22/%3E%3Cpath%20d%3D%22M33%2056C40%2052%2049%2051%2057%2053L57.5%2046.5%2059.5%2045.5%2058%2038.5%2060.5%2037%2059%2029%2061.5%2027.5%2061.5%207.5C56%2017%2045%2026%2033%2036.5Z%22/%3E%3Cpath%20d%3D%22M32%2038C29.3%2033%2028.9%2027.6%2029.8%2022.8C30.7%2018.4%2033.4%2015.6%2037.2%2016.1L42.6%2018%2037.6%2020.1C36%2023%2035.7%2028%2034.8%2032.8Z%22/%3E%3Cpath%20d%3D%22M31.4%2019.4C28%2017%2026.6%2013.2%2027.7%209.2C28.8%2012.4%2030.6%2014%2033%2015.2Z%22/%3E%3Cpath%20d%3D%22M33.6%2016.4C32.4%2012.8%2033.2%209.4%2035.4%206.8C35.2%2010.2%2036.1%2012.4%2037.5%2014.4Z%22/%3E%3C/g%3E%3Cpath%20d%3D%22M5%2045.2C13%2042.6%2022%2043.4%2030.4%2048.2M4.6%2036.8C11.6%2033.6%2019.6%2034.2%2027.4%2039.2M59%2045.2C51%2042.6%2042%2043.4%2033.6%2048.2M59.4%2036.8C52.4%2033.6%2044.4%2034.2%2036.6%2039.2%22%20fill%3D%22none%22%20stroke%3D%22%236b1d24%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E">
+<!-- PWA:inicio - Instalable como app en el celular (manifest, íconos de herramientas/logo.py y sw.js). Las rutas son relativas a la
+     carpeta del sitio: herramientas/gen_estaticos.js copia el bloque en cada ficha y les antepone su base. -->
+<link rel="manifest" href="../../../manifest.webmanifest">
+<!-- La barra del sistema (hora, batería) toma el color de fondo de la cabecera, en claro y en oscuro, y lo sigue si se
+     fuerza el tema con ◐; revisar_diseno.py lo exige. -->
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#2f1d12">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1e130b">
+<script>(function(){var r=document.documentElement,m=document.querySelectorAll('meta[name="theme-color"]'),orig=[].map.call(m,function(x){return x.content;});
+new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getPropertyValue("--cabecera").trim();m.forEach(function(x,i){x.content=bg||orig[i];});}).observe(r,{attributes:true,attributeFilter:["data-theme"]});})();</script>
+<link rel="apple-touch-icon" href="../../../img/icono-apple-180.png">
+<meta name="apple-mobile-web-app-title" content="Fénix">
+<meta name="mobile-web-app-capable" content="yes">
+<script>if ("serviceWorker" in navigator) addEventListener("load", function(){ navigator.serviceWorker.register(new URL("sw.js", document.querySelector('link[rel="manifest"]').href)).catch(function(){}); });</script>
+<!-- PWA:fin -->
+<meta name="description" content="Lee gratis en línea las primeras páginas de «Córdoba» de Pedro de Madrazo, sin descargar nada.">
+<meta name="color-scheme" content="light dark">
+<!-- FUENTES:inicio --><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&display=swap"><!-- FUENTES:fin -->
+<link rel="canonical" href="https://talcaldeg.github.io/fenix/libro/madrazo-cordoba/muestra/">
+<!-- Fuera del índice de Google (14-nov-2026): es el comienzo del libro, que en las ediciones ajenas ya está
+     en Gutenberg o Wikisource; la página que debe salir en Google es la ficha. follow: sus enlaces sí cuentan. -->
+<meta name="robots" content="noindex, follow">
+<meta property="og:type" content="book">
+<meta property="og:site_name" content="Proyecto Fénix">
+<meta property="og:title" content="Córdoba - primeras páginas">
+<meta property="og:description" content="Lee gratis en línea las primeras páginas de «Córdoba» de Pedro de Madrazo, sin descargar nada.">
+<meta property="og:url" content="https://talcaldeg.github.io/fenix/libro/madrazo-cordoba/muestra/">
+<meta property="og:image" content="https://talcaldeg.github.io/fenix/img/portadas/og/madrazo-cordoba.jpg">
+<!-- Generada por herramientas/gen_estaticos.js desde muestras/ (herramientas/muestras.py). No editar a mano. -->
+<style>
+  :root{color-scheme:light dark; --bg:#faf6ef; --card:#fffdf8; --line:#e4d8c4; --ink:#2a1f1a; --muted:#6e5d50; --vino:#6b1d24; --oro:#8a5d14; --acento:#6b1d24; --acento-ink:#fff8ec; --chip:#efe4d2}
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#16110f; --card:#231b17; --line:#3a2e27; --ink:#f2e9dc; --muted:#bfae9c; --vino:#d26a72; --oro:#e8b04a; --acento:#e8b04a; --acento-ink:#1d1206; --chip:#2e241e}}
+  :root[data-theme="dark"]{--bg:#16110f; --card:#231b17; --line:#3a2e27; --ink:#f2e9dc; --muted:#bfae9c; --vino:#d26a72; --oro:#e8b04a; --acento:#e8b04a; --acento-ink:#1d1206; --chip:#2e241e}
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--ink); font:17px/1.65 var(--letra)}
+  a{color:var(--vino)}
+  a,button{-webkit-tap-highlight-color:transparent}
+  a:active,button:active{opacity:.7}
+  .wrap{max-width:1040px; margin:0 auto; padding:0 16px}
+  header{border-bottom:1px solid var(--line)}
+  .barra{display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:60px}
+  .marca{display:flex; align-items:center; gap:10px; color:var(--ink); text-decoration:none; font-weight:700; font-size:19px}
+  .pildora{border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:999px; min-height:40px; padding:6px 14px; font:600 15px/1.33 var(--letra); font-size-adjust:.46; cursor:pointer}
+  /* Lupa: abre un buscador que lleva a la biblioteca filtrada (index.html lee ?q=). */
+  .ajustes{display:flex; align-items:center; gap:6px}
+  /* El buscador cuelga de la barra y no de la lupa: en el celular no se sale por la izquierda. */
+  .barra{position:relative} details.buscar{position:static}
+  details.buscar summary{list-style:none; display:inline-flex; align-items:center; justify-content:center; padding:6px 11px}
+  details.buscar summary::-webkit-details-marker{display:none}
+  details.buscar summary svg{width:18px; height:18px}
+  details.buscar form{position:absolute; right:16px; top:calc(100% - 4px); z-index:20; display:flex; gap:8px; width:min(380px,calc(100vw - 32px)); padding:10px; background:var(--card); border:1px solid var(--line); border-radius:12px; box-shadow:0 8px 28px rgba(0,0,0,.18)}
+  details.buscar input{flex:1 1 auto; min-width:0; padding:10px 12px; border:1px solid var(--line); border-radius:10px; background:var(--bg); color:var(--ink); font:16px/1.3 var(--letra); font-size-adjust:.46}
+  details.buscar .btn{min-height:0; padding:10px 14px; font-size:15px; cursor:pointer}
+  main.wrap{padding-top:28px; padding-bottom:48px}
+  /* Escritorio: portada grande y descargas fijas a la izquierda, texto a la derecha. Celular: título, portada, descargas y texto. */
+  .ficha{display:grid; grid-template-columns:320px minmax(0,1fr); grid-template-areas:"lado cabeza" "lado cuerpo"; column-gap:44px; align-items:start}
+  .ficha .lado{grid-area:lado; position:sticky; top:20px} .ficha .cabeza{grid-area:cabeza} .ficha .cuerpo{grid-area:cuerpo; max-width:640px}
+  .ficha .lado .botones{flex-direction:column} .ficha .lado .btn{justify-content:center; text-align:center}
+  @media (max-width:760px){.ficha{grid-template-columns:1fr; grid-template-areas:"cabeza" "lado" "cuerpo"} .ficha .lado{position:static} .ficha img{max-width:150px} .ficha .lado .botones{flex-direction:row}}
+  .ficha img{width:100%; height:auto; aspect-ratio:2/3; object-fit:cover; border-radius:10px; background:var(--chip)}
+  h1{font-size:clamp(28px,5vw,38px); line-height:1.15; margin:0 0 8px}
+  h1 .sub{display:block; margin-top:6px; font:600 16px/1.4 var(--letra); font-size-adjust:.46; color:var(--muted)}
+  h2{font-size:20px; margin:28px 0 8px}
+  .meta{font:15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted); margin:0 0 14px}
+  .botones{display:flex; flex-wrap:wrap; gap:10px; margin:18px 0 8px}
+  .btn{display:inline-flex; align-items:center; min-height:46px; padding:10px 18px; border-radius:10px; font:600 16px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none; border:1px solid var(--line); background:var(--card); color:var(--ink)}
+  .btn.prim{background:var(--acento); color:var(--acento-ink); border-color:transparent}
+  .sello{display:inline-block; margin:0 0 10px; padding:1px 10px; border:1.5px solid var(--oro); border-radius:999px; color:var(--oro); font:700 13px/1.33 var(--letra); font-size-adjust:.46}
+  .sello.exclusivo{background:var(--oro); color:var(--bg); border-color:var(--oro)}
+  .aviso{font:15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted); margin:6px 0 0}
+  .aviso:empty{display:none}
+  .ayuda{font:15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted); background:var(--chip); border-radius:10px; padding:10px 14px; margin:8px 0 0}
+  blockquote{margin:0 0 20px; padding:2px 0 2px 16px; border-left:3px solid var(--oro); font-style:italic; line-height:1.6}
+  details.citas summary{cursor:pointer; font:600 15px/1.33 var(--letra); font-size-adjust:.46; color:var(--vino); margin-bottom:14px}
+  .circ{display:inline-flex; gap:4px; vertical-align:middle; margin-right:8px}
+  .circ i{width:12px; height:12px; border-radius:50%; border:1px solid var(--muted); opacity:.45}
+  .circ i.on{background:var(--oro); border-color:var(--oro); opacity:1}
+  /* Enlaces (28-nov-2026, él: «están muy feos los subrayados»): en la prosa, subrayado fino, separado de la letra y
+     tenue, que toma el color entero al pasar el mouse; en listas de títulos, sin subrayado en reposo. */
+  a{text-decoration-thickness:1px; text-underline-offset:.22em; text-decoration-color:color-mix(in srgb, currentColor 35%, transparent); transition:text-decoration-color .15s}
+  a:hover{text-decoration-color:currentColor}
+  ul.parecidos{list-style:none; padding:0; margin:0 0 8px; border-top:1px solid var(--line)}
+  ul.parecidos li{margin:0; padding:9px 0; border-bottom:1px solid var(--line); color:var(--muted); font-size:16px; line-height:1.4}
+  ul.parecidos a{font-weight:600; font-size:17px; text-decoration:none}
+  ul.parecidos a:hover{text-decoration:underline}
+  p.ver-seccion{margin:10px 0 0}
+  p.ver-seccion a{font:600 16px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none}
+  p.ver-seccion a:hover{text-decoration:underline}
+  .creditos{margin-top:28px; padding-top:14px; border-top:1px solid var(--line)}
+  .creditos .meta{margin:0 0 6px; font-size:14px}
+  .creditos a{color:inherit}
+
+  footer{border-top:1px solid var(--line); padding:40px 0 26px; color:var(--muted); font:14px/1.55 var(--letra); font-size-adjust:.46}
+  footer a.auspicio{display:inline-flex; align-items:center; gap:6px; vertical-align:bottom} footer a.auspicio img{border-radius:4px; flex:none}
+  footer button.enlace{background:none; border:0; padding:0; font:inherit; color:inherit; text-decoration:underline; cursor:pointer}
+  footer .pie-cols{display:grid; grid-template-columns:minmax(0,1.7fr) minmax(0,1fr) minmax(0,1fr); gap:28px 48px; padding-bottom:28px}
+  footer .pie-logo{display:inline-flex; align-items:center; gap:10px; font:600 21px/1.2 var(--letra); text-decoration:none}
+  footer .pie-logo img{flex:none}
+  footer .pie-marca p{margin:12px 0 16px; max-width:38ch}
+  footer .pie-red{display:inline-flex; align-items:center; gap:8px; padding:7px 15px 7px 11px; border:1px solid rgba(233,194,106,.5); border-radius:999px; text-decoration:none; font-weight:500; transition:background .15s}
+  footer .pie-red:hover{background:rgba(233,194,106,.14)}
+  footer .pie-red svg{flex:none}
+  footer .pie-tit{margin:4px 0 12px; font:600 15px/14px var(--letra); font-size-adjust:.46; letter-spacing:.14em; font-variant-caps:all-small-caps; opacity:.7}
+  footer .pie-col ul{list-style:none; margin:0; padding:0; display:grid; gap:7px}
+  /* Ningún enlace del pie va subrayado en reposo (el botón «Instalar como app» y Verum Data lo estaban); solo al pasar. */
+  footer a, footer button.enlace{text-decoration:none} footer a:hover, footer button.enlace:hover{text-decoration:underline}
+  footer .pie-base{display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px 28px; border-top:1px solid rgba(233,194,106,.22); padding-top:18px; font-size:13px}
+  footer .pie-base p{margin:0; opacity:.85} footer .pie-base p:first-child{max-width:68ch}
+  @media (max-width:720px){ footer .pie-cols{grid-template-columns:1fr 1fr; gap:26px 24px} footer .pie-marca{grid-column:1 / -1} }
+  
+  /* Menú de la biblioteca (mismas reglas que index.html): en una fila sobre 960 px y bajo «Menú» en el celular. */
+  nav.menu{display:flex; align-items:center; gap:2px; white-space:nowrap; margin-left:auto}
+  nav.menu a, nav.menu summary{font:15px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none; color:var(--muted); padding:6px 10px; border-radius:8px}
+  nav.menu a:hover, nav.menu summary:hover{color:var(--ink); background:var(--chip)}
+  .mas{position:relative} .mas summary{list-style:none; cursor:pointer} .mas summary::-webkit-details-marker{display:none} .mas summary::after{content:" ▾"; font-size:12px}
+  .mas .sub{position:absolute; right:0; top:calc(100% + 6px); z-index:30; min-width:190px; display:flex; flex-direction:column; gap:2px; padding:6px; background:var(--card); border:1px solid var(--line); border-radius:10px; box-shadow:0 8px 28px rgba(0,0,0,.18)}
+  .ajustes-nav{display:flex; gap:6px; margin-left:10px}
+  a.pildora{display:inline-flex; align-items:center; text-decoration:none}
+  #btnMenu{display:none}
+  @media (max-width:960px){
+    #btnMenu{display:inline-block}
+    nav.menu{display:none; position:absolute; left:0; right:0; top:100%; z-index:25; background:var(--bg); border-bottom:1px solid var(--line); padding:8px 16px 12px; flex-direction:column; align-items:stretch}
+    nav.menu.abierto{display:flex}
+    .mas .sub{position:static; box-shadow:none; border:0; padding:0 0 0 12px; background:transparent}
+    .ajustes-nav{margin:8px 0 0; padding-top:12px; border-top:1px solid var(--line)}
+  }
+  /* Ambiente de biblioteca, igual que index.html (9-nov-2026): papel y tinta, cabecera y pie de nogal, EB Garamond.
+     La paleta y las texturas se toman de index.html (PALETA), para no tener dos copias. */
+  
+  :root{
+    color-scheme: light dark;
+    --bg:#f6f0e1; --bg2:#ede4cf; --card:#fbf7ec; --line:#dccfb3; --ink:#1e2230; --muted:#5a4c3e;
+    --vino:#7a1f2b; --oro:#7a5a14; --acento:#7a1f2b; --acento-ink:#fbf3e2; --chip:#ebe0c8;
+    /* Etiquetas de tarjeta: EPUB lleno, «Recomendado» con filete de --oro y «Edición Fénix» en --ed, cada una de su
+       color, de día y de noche (de noche el EPUB va en pergamino: todo en dorado no dejaba ver cuál era cuál). */
+    --epub:var(--acento); --epub-ink:var(--acento-ink); --ed:#8a3a12;
+    --ok:#2f6b3a; --sombra:0 1px 2px rgba(60,40,20,.12), 0 10px 24px -12px rgba(60,40,20,.35);
+    --c-lectura:#6b1d24; --c-oracion:#2c4a6e; --c-novela:#3f5a2e;
+    --c-teatro:#5a3a6b; --c-poesia:#7a4a1f; --c-ensayo:#3d4a52;
+    --cabecera:#2f1d12; --cabecera-2:#22140b; --en-madera:#d8c6a0; --en-madera-2:#f3e6c4; --laton:#d9a441; --filete:#8a6a2a;
+    --repisa:#6b4226; --repisa-luz:#8f5e39; --repisa-2:#4a2c18; --zocalo:#2f1d12; --zocalo-2:#1f1209;
+    --letra:"EB Garamond",Georgia,"Iowan Old Style","Palatino Linotype",serif;
+    /* Texturas en SVG incrustado (ruido de feTurbulence): grano de papel al ~5 % y veta de madera; no se descarga nada. */
+    --papel:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35  0 0 0 0 .25  0 0 0 0 .12  0 0 0 .11 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+    /* Fondo de página (20-nov-2026): papel verjurado en claro (manchas de tono, fibras a lo largo y puntizones
+       horizontales, como el papel de los libros antiguos) y cuero en oscuro. Tesela de 480 px. Sin corondeles: filetes
+       verticales rectos y parejos cada 160 px se leían como rayas de papel mural, no como papel. */
+    --fondo-papel:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.005' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45  0 0 0 0 .32  0 0 0 0 .15  0 0 0 .16 0'/%3E%3C/filter%3E%3Cfilter id='h'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.025 .5' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .4  0 0 0 0 .3  0 0 0 0 .15  0 0 0 .08 0'/%3E%3C/filter%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35  0 0 0 0 .25  0 0 0 0 .12  0 0 0 .1 0'/%3E%3C/filter%3E%3Cpattern id='v' width='480' height='5' patternUnits='userSpaceOnUse'%3E%3Crect y='4' width='480' height='1' fill='%23705030' fill-opacity='.022'/%3E%3C/pattern%3E%3Crect width='100%25' height='100%25' filter='url(%23h)'/%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3Crect width='100%25' height='100%25' fill='url(%23v)'/%3E%3C/svg%3E");
+    --fondo-cuero:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.006' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .6  0 0 0 0 .42  0 0 0 0 .25  0 0 0 .09 0'/%3E%3C/filter%3E%3Cfilter id='o'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.5' numOctaves='1' seed='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.3 -.62'/%3E%3C/filter%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 .9  0 0 0 0 .75  0 0 0 .08 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23o)' opacity='.55'/%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+    --fondo:var(--fondo-papel); --resplandor:rgba(214,140,40,.24);
+    --papel-osc:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .9  0 0 0 0 .75  0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+    /* Nogal: tabla dibujada por herramientas/madera.py (anillos, poros y tono; empalma por los cuatro lados). Se tiñe
+       con --tinte-* según dónde va y el modo. gen_estaticos.js antepone la base de cada página a url("../../../img/. */
+    --veta:url("../../../img/madera/nogal.webp"); --veta-tam:1200px 200px;
+    --tinte-cab:rgba(30,15,6,.50); --tinte-pie:rgba(22,11,4,.60); --tinte-repisa:rgba(40,20,8,.10);
+    /* Cabecera: arriba se funde con --cabecera (el theme-color de la barra del celular, sin corte) y abajo, una moldura. */
+    --madera-cab:linear-gradient(180deg,var(--cabecera) 0,rgba(0,0,0,0) 14px), linear-gradient(0deg,rgba(255,226,180,.10) 0,rgba(255,226,180,0) 3px),
+                 linear-gradient(var(--tinte-cab),var(--tinte-cab)), var(--veta) 0 0/var(--veta-tam), var(--cabecera);
+    --madera-pie:linear-gradient(180deg,rgba(255,226,180,.08) 0,rgba(0,0,0,0) 4px), linear-gradient(var(--tinte-pie),var(--tinte-pie)),
+                 var(--veta) -300px -60px/var(--veta-tam), var(--zocalo);
+    --grano:var(--papel); --luz:linear-gradient(transparent,transparent);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
+      --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
+    --epub:#d8c6a0; --epub-ink:#1b1206; --ed:var(--vino);
+      --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
+      --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
+      --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
+      --cabecera:#1e130b; --cabecera-2:#140c06; --repisa:#4a2c18; --repisa-luz:#6b4226; --repisa-2:#2e1a0d; --zocalo:#1e130b; --zocalo-2:#120a05;
+      --tinte-cab:rgba(12,6,2,.68); --tinte-pie:rgba(10,5,2,.74); --tinte-repisa:rgba(14,7,3,.18);
+      --grano:var(--papel-osc); --luz:radial-gradient(ellipse 900px 520px at 50% -80px,rgba(217,164,65,.09),transparent 70%);
+      --fondo:var(--fondo-cuero); --resplandor:rgba(232,140,50,.3);
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
+    --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
+    --epub:#d8c6a0; --epub-ink:#1b1206; --ed:var(--vino);
+    --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
+    --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
+    --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
+    --cabecera:#1e130b; --cabecera-2:#140c06; --repisa:#4a2c18; --repisa-luz:#6b4226; --repisa-2:#2e1a0d; --zocalo:#1e130b; --zocalo-2:#120a05;
+      --tinte-cab:rgba(12,6,2,.68); --tinte-pie:rgba(10,5,2,.74); --tinte-repisa:rgba(14,7,3,.18);
+    --grano:var(--papel-osc); --luz:radial-gradient(ellipse 900px 520px at 50% -80px,rgba(217,164,65,.09),transparent 70%);
+    --fondo:var(--fondo-cuero); --resplandor:rgba(232,140,50,.3);
+  }
+  
+  body{font-family:var(--letra); font-size-adjust:.46; font-variant-numeric:oldstyle-nums proportional-nums; font-kerning:normal;
+       background:var(--luz) no-repeat, var(--grano) 0 0/180px 180px repeat, var(--bg)}
+  h1,h2{font-weight:600} h2{font-weight:500}
+  header{background:var(--madera-cab);
+         border-bottom:2px solid var(--filete); box-shadow:0 6px 14px -8px rgba(40,20,5,.55)}
+  header .marca{color:var(--en-madera-2); font-weight:600; font-size:21px}
+  nav.menu a, nav.menu summary{font:500 17px/1.25 var(--letra); font-size-adjust:.46; color:var(--en-madera)}
+  nav.menu a:hover, nav.menu summary:hover{color:#fbf1d8; background:rgba(243,230,196,.10); box-shadow:inset 0 -2px 0 var(--laton)}
+  .mas .sub a{color:var(--muted)} .mas .sub a:hover{color:var(--ink); background:var(--chip); box-shadow:none}
+  header .pildora{font:600 16px/1 var(--letra); font-size-adjust:.46; background:rgba(243,230,196,.06); border-color:rgba(243,230,196,.28); color:var(--en-madera-2)}
+  /* «English» es un enlace dentro de nav.menu: sin esto heredaba el radio de 8 px y la letra de los enlaces del menú
+     y no se veía como la píldora de index.html (9-nov-2026). */
+  header nav.menu a.pildora{border-radius:999px; padding:6px 14px; font:600 16px/1 var(--letra); font-size-adjust:.46; color:var(--en-madera-2)}
+  header nav.menu a.pildora:hover{background:rgba(243,230,196,.06); box-shadow:none; border-color:var(--laton)}
+  header details.buscar summary{color:var(--en-madera-2)}
+  @media (max-width:960px){
+    nav.menu{background:linear-gradient(rgba(0,0,0,.18),rgba(0,0,0,.18)), var(--madera-cab); border-bottom:2px solid var(--filete)}
+    .mas .sub a{color:var(--en-madera)} .mas .sub a:hover{color:#fbf1d8; background:rgba(243,230,196,.10)}
+    .ajustes-nav{border-top-color:rgba(243,230,196,.2)}
+  }
+  .btn{font:600 17px/1.2 var(--letra); font-size-adjust:.46; border-radius:6px}
+  .ficha img{border-radius:2px 5px 5px 2px; box-shadow:0 1px 1px rgba(30,15,5,.25), 0 12px 18px -10px rgba(30,15,5,.55)}
+  footer{background:var(--madera-pie); color:var(--en-madera); border-top:3px solid var(--filete)}
+  footer a, footer nav a{color:#e9c26a}
+  .lectura{max-width:680px; margin:0 auto}
+  .lectura .volver{display:inline-block; margin:0 0 18px; font:600 15px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none}
+  .lectura .meta{margin-bottom:28px}
+  .texto{font-size:19px; line-height:1.75; hyphens:auto; -webkit-hyphens:auto; overflow-wrap:break-word}
+  .texto p{margin:0 0 1em}
+  .texto h2,.texto h3,.texto h4,.texto h5,.texto h6{text-align:center; hyphens:manual; -webkit-hyphens:manual; line-height:1.35; margin:2em 0 1em; font-size:22px}
+  .texto h3,.texto h4,.texto h5,.texto h6{font-size:19px}
+  .texto blockquote{font-style:normal; border-left-color:var(--line)}
+  .texto pre{white-space:pre-wrap; font:inherit}
+  .texto hr{border:0; text-align:center; margin:2em 0} .texto hr::after{content:"⁂"; color:var(--muted)}
+  .texto figure{margin:1.5em 0; text-align:center} .texto figure img{max-width:100%; height:auto; border-radius:6px}
+  .texto figcaption{margin-top:6px; font:italic 15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted)}
+  /* Los dibujos con fondo transparente (El principito) son negros: en modo oscuro van sobre papel claro. */
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .texto figure img{background:#faf6ef; padding:8px}}
+  :root[data-theme="dark"] .texto figure img{background:#faf6ef; padding:8px}
+  .fin{margin-top:40px; padding:20px; border:1px solid var(--line); border-radius:12px; background:var(--card)}
+  .fin p{margin:0; font:16px/1.5 var(--letra); font-size-adjust:.46}
+</style>
+</head>
+<body>
+<header><div class="wrap barra"><a class="marca" href="../../../"><img src="../../../img/favicon.svg" alt="" width="28" height="28">Proyecto Fénix</a><button class="pildora" id="btnTema" type="button" aria-label="Cambiar a modo claro u oscuro" title="Cambiar a modo claro u oscuro">◐</button></div></header>
+<main class="wrap"><article class="lectura">
+  <a class="volver" id="volver" href="../">← Volver a la ficha del libro</a>
+  <h1>Córdoba<span class="sub">Primeras páginas</span></h1>
+  <p class="meta">Pedro de Madrazo · 1855</p>
+  <div class="texto">
+<h2>RECUERDOS Y BELLEZAS<br> <small><small>DE</small></small><br> ESPAÑA.<br> <br> <small>SEVILLA, CÓRDOBA, CÁDIZ.</small></h2>
+<h4>Capitulo primero.<br> <br> <i>Primeras impresiones recibidas en Córdoba.—Ojeada general sobre su historia.</i></h4>
+<p><img src="../../../muestras/img/madrazo-cordoba/8550129977893912130-ill-025.webp" alt="M" width="236" height="329" loading="lazy" decoding="async">EDIABA[B] ya la noche, cuando entramos por primera vez en esa ciudad de Córdoba, á que han comunicado tanto interes la historia y la poesía. Yacía la ciudad sepultada en silencio: apenas se percibia mas que el dulce susurro del viento entre sus frescas arboledas. La luna resplandecia en lo alto del horizonte; pero no alumbraba sino los techos de sus viejos monumentos: sus estrechas y tortuosas calles estaban casi todas cercadas de tinieblas.</p>
+<p>Sentiamos una viva inquietud. Éramos aun niños cuando la leyenda nos habia hecho ver ya con los ojos de la fantasía esa segunda Damasco, sentada bajo la sombra de sus palmeras á orillas de un caudaloso rio. Agolpábanse á la sazon en nuestra frente las ilusiones de la infancia; y temiamos verlas deshojadas por el soplo de la realidad, soplo helado y funesto que pasa sobre nuestra imaginacion como el del cierzo sobre el caliz de las flores.</p>
+<p>No distinguimos por de pronto nada que revelase la mano de los árabes; pero debimos reconocer á poco la antigua ciudad musulmana en lo desigual de sus calles y sus casas, en lo mezquino de sus portales, en la sencillez de sus fachadas. Vimos á trechos asomar por encima de estos, árboles frondosos que subian al parecer desde el fondo de los patios: recordamos que los orientales guardan para el interior la belleza que otros pueblos se complacen en desarrollar en el esterior de sus edificios; y no pudimos menos de concebir la esperanza de descubrir todavía, aunque desfigurada y rota, una ciudad morisca.</p>
+<p>Esperábamos con impaciencia que rayase el alba: no veíamos llegada la hora de penetrar en esos templos donde tantos emires y califas adoraron al Profeta, en esos ricos alcázares donde fueron recibidas tan brillantes embajadas y perpetrados los mas negros crímenes, en esos ensangrentados muros de que colgaron los reyes moros las cabezas de sus enemigos, en esos encantados jardines donde languidecieron de amor tantas sultanas, en esos profundos acueductos, abiertos en las peñas, donde gimió sin ser oida tanta muchedumbre de cautivos.</p>
+<p>Contemplamos en tanto gran parte de la ciudad desde un ajimez de la casa en que viviamos. El espectáculo que á nuestros ojos se presentaba no podia ser mas bello. Alzábanse acá y acullá de entre techos desiguales torres mas ó menos imponentes cuya negra silhueta se destacaba sobre los montes inmediatos ó sobre el azul del cielo. Brillaban á un lado las aguas del Guadalquivir; estendíanse al otro las faldas de Sierra Morena, sobre cuyas cumbres centelleaba una que otra estrella, como el ojo de un cíclope que está para conciliar el sueño. Ligeras nubes, blancas cual la nieve, recorrian el espacio en alas de suaves brisas embalsamadas por las flores: sutiles, transparentes, dejaban ver al través de sí la bóveda del firmamento, y no parecian sino aéreas gasas destinadas á realzar la hermosura de ese estrellado manto de los cielos. Murmullaba debajo de nosotros el follage de los naranjos y los álamos; allá á lo lejos, en el fondo, se distinguia una palmera; mas allá aun, ya fuera de las murallas, masas oscuras que parecian otras tantas arboledas. Ostentaba alli sus ricos dones la naturaleza; aqui sus ricas galas, el arte; y brotaba de todas partes una armonía indefinible que hablaba al corazon, dejaba cautiva el alma y suspensos los sentidos.</p>
+<p>Apoderóse en breve de nosotros una dulce melancolía. Arrojó la historia sobre la ciudad un velo fúnebre; asaltaron nuestra imaginacion tristes recuerdos. Esta ciudad, ahora dormida, nos dijimos, ¡qué de veces no ha dispertado llena de sobresalto al grito de la rebelion y al rumor de los combates! Estalló un dia una guerra encarnizada entre César y Pompeyo. Vino César sobre Córdoba y la ganó: aqui fue donde recibió el homenage de casi todos los pueblos de la Bética, aqui donde vió rendido á sus plantas á su enemigo Varron, aqui donde terminó en medio de los aplausos de todo un reino la primera y la mas gloriosa de todas sus campañas. Retoñaron algun tiempo despues las discordias civiles. Ocupó Sexto Pompeyo la ciudad y César se vió obligado á cercarla. Era de un carácter benigno y generoso este soldado; mas, creyendo ver en este hecho una defeccion, cegó de cólera. Levantó el sitio apenas supo que Pompeyo habia salido de la ciudad, le derrotó en Munda, bajó de nuevo á Córdoba, y pasó á cuantos le opusieron la menor resistencia por el filo de la espada. ¡Qué dias aquellos tan aciagos! Estaban divididos los cordobeses en cesarianos y pompeyanos: los pompeyanos querian morir bajo las ruinas de la ciudad antes que entregarse á César; los cesarianos conspiraban sin tregua contra los pompeyanos; rompieron en un momento dado los dos bandos; y perecieron no solo los principales cesarianos, sino hasta sus hogares y sus hijos. Subian aun al cielo los vapores de la sangre y las llamaradas del incendio, cuando entró César para consumar la obra. La ley del talion fue aplicada en todo su rigor; el espíritu de venganza quedó completamente satisfecho. Murieron bajo el hierro del vencedor mas de veinte mil partidarios de Pompeyo; fueron echados los demas de sus albergues; condenados muchos á andar errantes por la tierra llevando en su frente el sello del proscrito. ¡César! ¡César! no era esta la mision que te habia confiado tu destino. ¿Cómo pudiste en un instante de ira venir á cubrir de luto una ciudad á que antes y despues consagraste tus recuerdos? ¿cómo no supiste acallar aqui tus pasiones, tú que acostumbrabas á levantar entre tus brazos al vencido, tú que no tuviste corazon para ver la cabeza de Pompeyo y dejar de verter sobre ella una lágrima de compasion y de ternura? ¡César! ¡César! hemos creido ver aun tu sombra airada pasando sobre esta ciudad de Córdoba: perdónanos si llevados por la fuerza del sentimiento hemos recordado con placer que fuiste á espirar bajo el puñal de Bruto.</p>
+<p>¡Ah! fuiste indudablemente bien desgraciada, ó Córdoba. No habia caido aun la república en manos de los emperadores, cuando eras ya colonia y viste cubierto de monumentos tu recinto; de quintas, tu campiña. Viriato pasó junto á tus muros y no tuviste que sentir el peso de sus armas. Metelo dió en tu seno sus espléndidos banquetes: César, el mismo César, te coronó de gloria. Mas ¡cuán pasagera fue tu dicha para el dolor y la amargura que hubiste de devorar en medio de las tinieblas y el silencio! Casto Longino, gobernador en nombre de César, te arrancó tu libertad y tus tesoros: sufriste, lloraste; y cuando no pudiste ya con tus pesares, no encontraste otro medio para salvarte de su codicia que lanzarte al campo de batalla. Vino á poco el mismo César á herirte de muerte; cuatro siglos despues, los vándalos, ese terrible azote enviado por la mano de Dios para regenerar la embrutecida Europa. Te mostraste poderosa contra Agila, cuyo hijo anegaste en la sangre de sus tropas: fiera, romana siempre, llegaste entonces á reconquistar tus leyes municipales, á hacerte libre, á emanciparte, sola y sin mas que tus propias fuerzas, del imperio godo. Mas ¡cuán en breve tuviste tambien pendiente sobre tí el cetro asolador de Leovigildo! Destruyeron el hierro y el fuego tus soberbios monumentos: fueron tus mejores hijos sepultados en el fondo de tus ruinas. Cayó sobre tí la mas horrible tiranía; y ni libertad tuviste para quejarte de tus infortunios. Fuiste el sepulcro de tu pueblo, el monte en que sentaron sus trofeos tus implacables enemigos.</p>
+<p>Cayó Córdoba en poder de los árabes poco despues de la batalla del Guadalete. Anocheció libre y amaneció cautiva. Fue asaltada de noche por las tropas de Mugueith; y cuando al dispertar se vió por todas partes cercada de invasores, no pudo hacer mas que doblar humildemente la cabeza y sufrir la ley de los vencidos. Corte á poco de los emires que gobernaban la España en nombre de los califas de Damasco, no tardó en recibir animacion y vida de las gloriosas espediciones militares dirigidas contra las fronteras de las Galias; mas no tardó tampoco en estar amenazada por esas funestas guerras de tribu á tribu que socavaron desde un principio los cimientos de este nuevo imperio sujeto á las banderas del Profeta. Vivió pronto no ya en medio de la animacion, sino en una agitacion febril alimentada sin cesar por odios y ambiciones personales: hoy vió entronizar á un emir, mañana le vió deponer por una muchedumbre insensata ó por una soldadesca ébria; precipitóse todos los dias mas á la anarquía y estuvo próxima á una completa ruina. Recobró aliento al entrar por sus puertas el jóven Abd-el-rhaman, último resto de la familia ommyada; mas hasta bajo esos mismos ommyadas tuvo dias de luto y de amargura. Encendióse sobre el sepulcro de Abd-el-rhaman una guerra fratricida que retoñó por mucho tiempo al fin de cada reinado y engendró los mas horrendos crímenes; subió pocos años despues al trono el vengativo el Hakem que tomó el terror por sistema de gobierno, y sumergió de nuevo esta ciudad en la sangre de sus hijos. El Hakem, sobre todo, fue para ella fatal: creó con objeto de oprimir á sus súbditos una milicia permanente, recargó de una manera escesiva los tributos, y sublevó contra sí los ánimos del pueblo. Irritado este, se arrojó á la calle y desahogó su ira contra los recaudadores. Súpolo el Hakem, rugió de cólera, y mandó empalar públicamente en una de las orillas del rio á diez de los rebeldes. Exaltado el pueblo á la vista de tan bárbaro espectáculo, no pudo ya contener sus ímpetus: lanzóse como un tigre sobre los soldados de la nueva guardia, descuartizó á cuantos pretendieron oponerle resistencia, se dirigió al alcázar, prorumpió en alaridos y amenazas, protestó enérgica y fieramente contra la tiranía de sus reyes. El hijo del emir, los altos funcionarios de palacio, cuantos rodeaban á el Hakem le suplicaban con instancia que les permitiese salir para aplacar el tumulto con palabras de paz y de concordia; pero el Hakem, sediento ya de sangre, no quiso escuchar mas que la voz de sus pasiones. Acometió de improviso la desarmada muchedumbre, alanceó, mató, desgarró las mal heridas victimas bajo los pies de sus caballos, mandó clavar vivos en las orillas del rio á trescientos prisioneros.</p>
+<p>No estuvo contento aun: los fugitivos se habian retirado al arrabal: entregó por tres dias el arrabal á merced de sus soldados. No haya perdón, dijo, ni aun para las casas que han servido de asilo al delincuente; casas, hombres, mugeres, ancianos, niños, todo pereció por el fuego ó por la espada. Cansado ya de destruir, pregonó al cuarto dia un indulto: ¡oh! la sangre hierve en las venas al considerar tan grande ultraje. ¡Un indulto despues de cuatro dias de saqueo y de esterminio! ¡y qué indulto! Desterróse en él para siempre á centenares de familias, condenóse á mas de quince mil hombres á andar errantes y desnudos por las costas de Africa. ¡Pobres proscritos! Los hubo que tuvieron que ir á buscar un albergue en el Egipto, conquistando á fuerza de armas la ciudad de Alejandría. ¡Cuántos entre estos no perecieron en el camino de hambre y de fatiga! Las tribus que se internaron por España no hallaron descanso ni tregua á sus dolores hasta que, compadecida Toledo de tan amargas desventuras, les abrió sus puertas y les dió un lugar en su recinto. ¡Pobres proscritos! La muerte de sus hijos, la usurpacion de cuanto habian poseido, el incendio de las casas en que habian abierto por primera vez sus ojos á la luz del mundo, no eran aun bastantes para acibarar su vida: faltaba la emigracion, el desconsuelo de deber abandonar para siempre el suelo de su patria. Faltaba aun mas: faltaba que anduviesen de pueblo en pueblo mendigando un asilo y no encontrasen por mucho tiempo un corazon sensible; faltaba que debiesen los mas regar con nueva sangre el pais en que pretendian fijar su residencia; faltaba que echados de este por un gobernador de Egipto, tuviesen que armarse en corso y piratear por los mares de la Grecia hasta haber dado con una isla poco menos que desierta, donde pudiesen levantar sin necesidad de lucha sus míseras tiendas de campaña; faltaba que perseguidos hasta en aquella isla por la mano del destino, se viesen obligados á rechazar por dos veces las fuerzas del imperio griego y á sucumbir por fin á una dura servidumbre. Terrible, terrible fue su suerte: ¡ay! ¡y no hubo quien la vengara! Tú, Córdoba, te anonadaste y no hiciste mas que verter un llanto inútil. ¿Cómo no te alzaste y heriste la frente del malvado? ¿cómo no hallaste en medio de tu furor armas con que reducir á polvo á los impíos que abrieron con mano airada tu palpitante seno? Esperaste en Dios y venciste: confiaste tu venganza en la Providencia y la Providencia te la dió cumplida. Veo aun á el Hakem cruzando á pasos descompuestos los salones de su alcázar, lleno el corazon de pesares y de remordimientos. Las sombras de sus víctimas le siguen sin cesar y le precipitan á los mas violentos arrebatos de demencia. ¡Sangre! ¡sangre! grita á cada momento: sacadme de ese mar de sangre, esclama. Toda mi generacion está manchada con la que yo he vertido. Huid, huid de mí; dejadme solo con mis espectros y mi sangre hasta que esta sangre me ahogue. Desesperado, abatido, cae despues en una profunda melancolía: no puede ya con sus recuerdos, no puede ya con su dolor: vedle exhalando su último suspiro. Ha muerto, y no suena en todo el palacio ni un gemido; no hay quien derrame una lágrima siquiera. Todo es silencio en torno del cadáver: apenas hay quien se atreva á mirarle, y hasta sus mismos hijos se cubren el rostro por no verle. Solo el pueblo llora; pero llora de gozo, de gratitud al cielo por verse libre ya del monstruo que acuchilló á sus hijos. ¡Regocijaos, vosotros tambien, pobres proscritos!</p>
+<p>Dias de tanto horror no se borrarán jamas de la memoria de los hombres. Buscamos en vano el lugar en que estuvo situado el arrabal; no quedan ya ni escombros. Brota aun sangre de tu profunda herida, desventurada Córdoba: ¿cómo en siglos mas felices no encontraste quien la cicatrizase? Recuerdo tiempos para tí dichosos, dias llenos para tí de magestad y gloria. Cien años despues ¿no tuviste aun en el trono de los califas á ese magnánimo Abd-el-rhaman III, que despues de haber llevado sus armas vencedoras al interior de Castilla, al Africa, al Egipto, construyó junto á tus muros los palacios de Medina Azarah y te arrulló al melodioso son de los sublimes cantos que inspiró á tus poetas? ¿No viste á poco brillar de nuevo la estrella de Augusto en la frente del generoso el Hakem, de ese el Hakem II de quien dijeron los árabes que habia logrado convertir en rejas de arar tus armas, en pacíficos labradores tus guerreros? ¿No viste entonces cubrirse de flores tu campiña; de numerosos rebaños, las cumbres de tus cerros; de una rica vegetacion, las faldas de tus colinas pintorescas; de sabios, tus alcázares dorados; de peregrinos, tu mezquita djehma; de oro, tus robustas arcas? Sucedió á Hakem el débil Hescham II; mas ¿no fue bajo el reinado de este que salió de entre la muchedumbre de tus soldados ese intrépido Almanzor, terror de los ejércitos cristianos, héroe que hizo morder el polvo de la tierra á cuantos se atrevieron á medir con él su lanza, varon tan celoso de su dignidad, que al sentirse herido en Calatañazor y al creer segura su derrota, rasgó los vendajes que detenian su sangre para morir sobre el campo de batalla? ¿Cuándo arrojó mas vivos resplandores el astro de tu fortuna y de tu gloria? Las ciudades del norte y del oriente de España te enviaron sus mas hermosas cautivas y espléndidos tesoros; Santiago de Compostela te mandó enormes campanas que sirvieron de lámparas para tus mezquitas; el Africa coronó tus sienes con las mejores palmas del Desierto. Fuiste la reina de las naciones, fuiste la luz del mundo. La ciencia tuvo en tí su templo; el arte, su logia; la industria, su taller; la poesía, su palenque. No solo los pueblos que adoraban al Profeta, la Italia, hasta la Grecia te cedieron en tributo sus mas grandes sabios. Los mas bellos monumentos de Europa estaban dentro de tu recinto; las mejores calzadas conducian á tus soberbios muros; los mas vistosos campos se estendian á tus pies como una alfombra. Huertas deleitosas, jardines encantadores matizaban la sierra donde estás sentada; bullian donde quiera entre los pomposos ramajes de tus árboles aguas cristalinas bajadas de lo alto de los cerros, estraidas de las mas hondas concavidades de la tierra. El Guadalquivir te traía aun en alas de sus ligeros buques los frutos de la feraz Sevilla; las opulentas regiones del Tarteso te regalaban aun el oro de sus fecundas minas. Una nacion entera estaba humillada á tus plantas y obedecia al menor de tus caprichos. Oía tu grito de guerra, y se lanzaba como un leon á la pelea; ordenabas la paz, y volvia al cinto su formidable espada. Ese mismo Almanzor, cuya imaginacion embargaban sin cesar sus espediciones militares, apenas sabia guardar para otra que para tí los laureles que recogia entre la polvareda del combate: te acariciaba al volver de sus audaces correrías como un cazador á su perro de caza, como un soldado á su corcel de guerra. Córdoba, Córdoba, ¿cómo no se cerraron entonces tus heridas?</p>
+<p>¡Ah! con razon, con sobrada razon guardas silencio, desdichada Córdoba. No ignoramos quién era ese Almanzor. Sabemos bien que si te elevó á la cumbre de tu grandeza, fue tambien el primero en motivar tu caida. Almanzor no era tu califa; no era mas que un hadjib, un valido de tu soberano. ¿Qué hacia Hescham en tanto que él tenia aterrada la Península con el ronco fragor de sus batallas? Tu infortunado rey vivia en una eterna infancia ageno de los negocios del gobierno: no ejercia su imperio sino sobre las flores de su jardin, sobre el corazon de sus esclavas. Muerto Almanzor, tuvo que entregarse en brazos de otro hadjib; murió este segundo hadjib, y tuvo que entregarse en brazos de un tercero. Pertenecieron los tres á una familia; pero no todos le fueron igualmente fieles. Almanzor, celoso de la autoridad omnímoda que ejercia sobre la España Arabe, le distrajo de los negocios del gobierno, aunque no intentó nunca usurparle el trono á que hubiera podido subir llevado sobre el escudo de los ejércitos que habia conducido á la victoria; Abd-el-melek, hijo primogénito de Almanzor, siguió guardándole la lealtad jurada; Abd-el-rhaman Anasir, hermano de Abd-el-melek, le movió á impulso de su propia ambicion á que le declarara sucesor al trono. ¡Declaracion fatal, terriblemente fatal para tí, ciudad desventurada, sobre cuya cabeza fue desde entonces amontonando el Señor todo género de males: la guerra, el crímen, el hambre, la anarquía!</p>
+<p>Duerme, duerme, ciudad: duerme tranquila tu tranquilo sueño. No quieras oir otra vez tus espantosos infortunios: no quieras recordar de nuevo tan sangrienta historia. Se estremecen de horror hasta los que la leen en el silencio de sus corazones: ¿qué no sufrirías tú que tienes aun impresa en tu cuerpo la roja huella de los que á la sazon le precipitaron al fondo de un abismo? La declaracion de Hescham armó á Mohammad su primo; y Mohammad y Abd-el-rhaman se batieron bajo tus murallas. Vencedor Mohammad, hizo morir en una cruz á su enemigo, encerró secretamente á Hescham, le dió por muerto á los ojos de tus hijos, y empuñó al fin teñidas en sangre sus manos el cetro de tus califas. Quiso desarmar á los berberiscos; y estalló una rebelion en que tu pueblo tuvo ya que tomar parte contra tan odiosos africanos. Salieron estos vencidos, abandonaron tus hogares; mas para volver pronto á desgarrar tu seno con sus armas y las armas de Castilla. Te ocuparon por segunda vez despues de haber derrotado á Mohammad en la batalla de Jabalquinto; y no te dejaron ya sin haber antes devastado y saqueado tus palacios de Medina Azarah. Mohammad, acompañado de un ejército cristiano que le enviaron los condes de Barcelona, invadió de nuevo el trono de tus antiguos reyes; mas para corto, para muy corto tiempo. Vencido á poco en un combate que tuvo con los berberiscos, falto del apoyo de sus aliados, enemistado con tus hijos, te puso al borde de un precipicio, del que solo pudo arrancarte la mano de su hadjib sacando del ignorado encierro á Hescham, tu legítimo califa. Mohammad vió alzarse ante sí á su primo Hescham como una sombra: quiso conjurar su enojo con humildes súplicas, pero inútilmente. Fue decapitado, entregado su cuerpo á la muchedumbre, llevada su cabeza sobre la punta de una lanza al audaz Soleyman, á quien Hescham trató de dar con esto ejemplo. Tuviste entonces restablecida la legitimidad sobre tu trono; mas ¿qué podias esperar de ese cobarde Hescham, que nunca aspiró mas aliento que el de sus jardines, ni conoció mas placeres que los de su serrallo? Estás condenada á languidecer y á morir; de tu suelo no brotan ya sino la ambicion y el odio para prolongar el horrible dolor de tu agonía. Duerme, duerme, ciudad: duerme tranquila tu tranquilo sueño.</p>
+<p>Hescham no supo hacer mas que acelerar tu ruina. Tenía en todo el reino un solo hombre capaz de sostener su vacilante trono; y le entregó por meras sospechas de traicion al hacha del verdugo. Cercado por todas partes de berberiscos que devastaban sin cesar la Andalucía, se anonadó, y no pudo dar nunca un paso mas allá de tus murallas. Te vió con dolor abatida, devorada por el hambre, consumida por la peste; pero no fue capaz ni aun de procurarte pan teñido con la sangre de tus hijos. No se sintió con fuerzas ni aun para salvarte del poder de Soleyman, que cayó al fin sobre tí y vengó en tí las afrentas recibidas por sus feroces africanos. Afeminado, débil, dejó que su enemigo te tomara por asalto; desapareció á la hora del peligro tras los soldados que habian de velar por tu defensa; y te abandonó medio moribunda al furor de los que venian dispuestos á acabar contigo. No pereciste aun; mas ¿quién podia creer que no hubiese llegado ya tu última hora? Dueño de tí Soleyman, «robad, saquead, dijo á sus tropas: ahogad la voz en la garganta de los que os ultrajaron.» Por tres dias tuviste hundida en tu seno la lanza de los bereberes; por tres dias te viste condenada á asordar el aire con inútiles gemidos. Desencadenado contra tí el odio profundo de una raza que fue en todos tiempos el azote de tu pueblo, sola, aislada, no encontraste por eco de tus lamentos sino un contínuo grito de venganza, y llegaste hasta á perder la voz para quejarte de tus acerbos males.</p>
+<p>Soleyman no se contentó ya con ser el general de tus ejercitos: levantó de las oscuras gradas del trono la espada de tus reyes. Orgulloso, intolerante, destituyó de sus destinos á los árabes y te sujetó por completo al dominio de sus soldados. Ejerció sobre tí una tiranía insoportable: te injurió, te oprimió, arrojó con desden sobre tu frente los restos de tu antiguo imperio. No contaba con simpatías, no contaba con mas apoyo que el de sus propias armas; mas estas armas eran fuertes en la pelea, él bravo y fiero como uno de esos leones del Desierto. Se hacia dificil quebrantar su poder, romper su lanza. En otro tiempo tú misma hubieras bastado á quebrantarlo; mas ¿cómo podias entonces tener fuerzas ni aun para levantar al cielo tus suplicantes brazos?</p>
+<p>Hayran, hadjib que fue de Hescham, fue entonces el único que concibió la esperanza de salvarte. Habia sido herido en el asalto del Alcázar y recogido por un desgraciado que se compadeció de él y le ocultó en su casa. Cicatrizado apenas su cuerpo, no pudo mirar con indiferencia la suerte de su patria: salió de España, pasó al Africa, conjuró al valí de Ceuta Aly ben Hamud á que viniera con su ejército á rasgar las ataduras que te unian ya al sepulcro. El interes que tenia por tu pueblo le inspiró elocuencia para traer consigo al esforzado Aly. Entró; dirigióse al punto contra Soleyman que, temiendo esperar al enemigo en tu recinto, abandonó tus muros; le halló, luchó con él, y no paró hasta presentarle herido y maniatado al valí, que no pudo verle sin afearle sus hechos y cortarle la cabeza con su cimitarra. No pudo ser mas rápido ni mas eficaz el ausilio del hadjib; mas ¿qué podia sobrevenir que no fuese para tí un nuevo motivo de dolor y de amargura? Saludaste gozosa á Hayran y á ben Hamud, los aclamaste como tus libertadores: ¡ay! y no pasaron tres años sin que debieses ver á Hayran muerto por la mano de Aly, á Aly ahogado en un baño por los servidores del último califa. ¡Pobre Hayran! habia sido él quien habia entronizado principalmente al valí, él quien mas habia procurado arrancarte del borde de la tumba; y obtuvo en premio la muerte. Temeroso ben Hamud de su influencia, le alejó de sí apenas hubo tomado posesion del trono, le incitó á la rebelion, salió contra él, y no sintió temblar su espada al ir á sumergirla en el pecho de su antiguo aliado.</p>
+  </div>
+  <div class="fin">
+    <p>Hasta aquí las primeras páginas. Para seguir leyendo, descarga el libro completo, gratis:</p>
+    <div class="botones"><a class="btn prim" href="../../../libros/madrazo-cordoba.epub" data-archivo download="madrazo-cordoba-5f223a.epub">Descargar EPUB</a><a class="btn prim" href="https://talcaldeg.github.io/fenix-pdf/libros/madrazo-cordoba.pdf" data-archivo target="_blank" rel="noopener">Descargar PDF</a></div>
+    <p class="ayuda">¿Cuál elegir? El PDF se abre directo en el navegador, en cualquier celular o computador. El EPUB queda en Descargas y se lee con una aplicación de lectura (Google Play Libros en Android, Libros en iPhone, Kindle o Kobo), que deja agrandar la letra.</p>
+  </div>
+</article></main>
+<footer>
+  <div class="wrap pie-cols">
+    <div class="pie-marca"><a class="pie-logo" href="../../../"><img src="../../../img/favicon.svg" alt="" width="34" height="34">Proyecto Fénix</a><p>Biblioteca gratuita de grandes libros de todas las épocas, sin publicidad ni registro.</p><a class="pie-red" href="https://www.instagram.com/proyectofenixcl/" target="_blank" rel="noopener" aria-label="Proyecto Fénix en Instagram"><svg width="18" height="18"viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg>@proyectofenixcl</a></div>
+    <nav class="pie-col" aria-label="Biblioteca"><p class="pie-tit">Biblioteca</p><ul><li><a href="../../../categoria/lectura/">Lectura espiritual</a></li><li><a href="../../../categoria/novela/">Novelas</a></li><li><a href="../../../categoria/teatro/">Teatro</a></li><li><a href="../../../categoria/poesia/">Poesía</a></li><li><a href="../../../categoria/ensayo/">Ensayo e historia</a></li></ul></nav>
+    <nav class="pie-col" aria-label="Proyecto"><p class="pie-tit">Proyecto</p><ul><li><a href="../../../#contacto">Contacto</a></li><li><a href="../../../#error">Avisar un error</a></li><li><a href="../../../dona/">Donar</a></li></ul></nav>
+  </div>
+  <div class="wrap pie-base"><p>Solo publicamos obras de dominio público o con permiso de difusión; las demás se enlazan a donde se pueden leer en línea o comprar.</p><p>Con el auspicio de <a class="auspicio" href="https://verumdata.cl/" target="_blank" rel="noopener"><img src="../../../img/verum-data.svg" alt="" width="18" height="18">Verum Data</a></p></div>
+</footer>
+<script>
+(function(){var r=document.documentElement,k="fenix:tema";try{var g=JSON.parse(localStorage.getItem(k));if(g)r.dataset.theme=g}catch(e){}
+var b=document.querySelector("details.buscar"),n=document.getElementById("menu"),m=document.getElementById("btnMenu"),s=document.getElementById("menuMas");
+function cm(){if(n){n.classList.remove("abierto");m.setAttribute("aria-expanded","false")}}
+if(m)m.addEventListener("click",function(){if(b)b.open=false;m.setAttribute("aria-expanded",n.classList.toggle("abierto"))});
+if(b){b.addEventListener("toggle",function(){if(b.open){cm();setTimeout(function(){b.querySelector("input[name=q]").focus()},0)}})}
+document.addEventListener("click",function(e){if(b&&b.open&&!b.contains(e.target))b.open=false;if(s&&s.open&&!s.contains(e.target))s.open=false;if(n&&n.classList.contains("abierto")&&!n.contains(e.target)&&!m.contains(e.target))cm()});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){if(b)b.open=false;cm()}});
+document.getElementById("btnTema").onclick=function(){var o=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;r.dataset.theme=o?"light":"dark";try{localStorage.setItem(k,JSON.stringify(r.dataset.theme))}catch(e){}};})();
+</script>
+<script>
+// Si se llegó desde la ficha del sitio, Volver regresa ahí (con la biblioteca detrás) en vez de abrir la página suelta.
+document.getElementById("volver").onclick=function(e){try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){e.preventDefault();history.back()}}catch(err){}};
+</script>
+<!-- AVISO_EPUB:inicio - En el celular el EPUB queda en Descargas sin abrirse: este aviso dice con qué aplicación leerlo. El mismo bloque lo pone herramientas/gen_estaticos.js en cada ficha. -->
+<style>
+/* Arriba: abajo lo tapa el mensaje «Descarga completa · Abrir» de Chrome, que es justo el que hay que tocar. */
+.aviso-epub{position:fixed; left:16px; right:16px; top:16px; z-index:1000; max-width:520px; margin:0 auto; display:flex; gap:10px; align-items:flex-start; padding:14px 8px 14px 16px; border:1px solid var(--line); border-left:4px solid var(--acento); border-radius:12px; background:var(--card); color:var(--ink); box-shadow:0 8px 28px rgba(0,0,0,.3); font:15px/1.5 var(--letra); font-size-adjust:.46}
+.aviso-epub p{margin:0; flex:1}
+.aviso-epub a{color:var(--vino); font-weight:600}
+.aviso-epub button{flex:none; width:40px; height:40px; border:0; background:none; color:var(--muted); font-size:24px; line-height:1; cursor:pointer}
+</style>
+<script>
+document.addEventListener("click", function(e){
+  var a = e.target.closest && e.target.closest('a[download][href$=".epub"]');
+  if (!a) return;
+  var ua = navigator.userAgent, android = /Android/.test(ua), ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  if (!android && !ios) return;
+  var en = /^en/.test(document.documentElement.lang), play = "https://play.google.com/store/apps/details?id=com.google.android.apps.books";
+  var html = android
+    ? (en ? 'It does not open by itself: when it finishes, tap <b>Open</b> in the message at the bottom and choose <b>Play Books</b> or your reading app. Missed it? It is in <b>Files › Downloads</b>. No app? <a href="' + play + '" target="_blank" rel="noopener">Install Play Books for free</a>.'
+          : 'No se abre solo: cuando termine de bajar, toca <b>Abrir</b> en el mensaje de abajo y elige <b>Play Libros</b> o tu app de lectura. ¿Se te pasó? Está en <b>Archivos › Descargas</b>. ¿Sin app? <a href="' + play + '" target="_blank" rel="noopener">Instala Play Libros gratis</a>.')
+    : (en ? 'Tap <b>Download</b>. Then open it from Safari\'s downloads (the ↓ arrow), tap Share and choose <b>Books</b>. The PDF, instead, opens straight away.'
+          : 'Toca <b>Descargar</b>. Después ábrelo desde las descargas de Safari (la flecha ↓), toca Compartir y elige <b>Libros</b>. El PDF, en cambio, se abre directo.');
+  var v = document.querySelector(".aviso-epub");
+  if (v) v.remove();
+  v = document.createElement("div");
+  v.className = "aviso-epub"; v.setAttribute("role", "status");
+  v.innerHTML = "<p>" + html + '</p><button type="button" aria-label="' + (en ? "Close" : "Cerrar") + '">×</button>';
+  v.querySelector("button").onclick = function(){ v.remove(); };
+  // Dentro del diálogo abierto (la ficha es modal y tapa todo lo demás).
+  (a.closest("dialog") || document.body).appendChild(v);
+});
+</script>
+<!-- AVISO_EPUB:fin -->
+<!-- MEDICION:inicio - GoatCounter: cuenta visitas y clics de descarga sin cookies ni datos personales. El mismo bloque lo pone herramientas/gen_estaticos.js en cada ficha. -->
+<script>
+window.goatcounter = {path: function(p){ return p + location.hash; }};
+document.addEventListener("click", function(e){
+  var a = e.target.closest && e.target.closest("a.btn[href]");
+  if (!a || !window.goatcounter.count) return;
+  var externo = a.host && a.host !== location.host;
+  if (!a.hasAttribute("download") && !a.hasAttribute("data-archivo") && !externo) return;
+  var libro = (location.hash.match(/libro\/([^/?&]+)/) || location.pathname.match(/libro\/([^/]+)/) || [0, "sin-libro"])[1];
+  goatcounter.count({path: "clic/" + libro + "/" + a.textContent.trim().replace(/\s+/g, " "), title: a.href, event: true});
+});
+</script>
+<script data-goatcounter="https://proyectofenix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<!-- MEDICION:fin -->
+</body>
+</html>

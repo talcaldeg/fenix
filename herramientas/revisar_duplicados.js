@@ -34,12 +34,26 @@ function distancia(a, b){
 }
 // Mismo autor si comparten un nombre (con una letra de diferencia: Platón/Plato, Agustín/Augustine no).
 // El nombre de pila suelto no basta: «Antonio X» y «Antonio Y» daban falsos duplicados (10-dic-2026).
-// Si los dos tienen apellido, la coincidencia tiene que estar fuera de la primera palabra de ambos.
+// Se compara el apellido (última palabra) de cada persona del autor: un segundo nombre (Manuel/Manuela)
+// o un nombre de pila que es apellido de otro (James J. Walsh / M. R. James) daban falsos duplicados
+// (11-dic-2026). Quien firma con una sola palabra (Platón) se busca en todo el nombre del otro; las
+// iniciales cuentan como palabra (M. R. James no es «James»). «Fernández y González» es un solo apellido.
+function personas(s){
+  const trozos = String(s || "").replace(/\([^)]*\)/g, " ").split(/,|;|&|\s+(?:y|and|e|et)\s+/i)
+    .map(p => p.trim()).filter(Boolean);
+  const unidas = [];
+  for (const t of trozos){
+    if (unidas.length && !/\s/.test(t)) unidas[unidas.length - 1] += " " + t; else unidas.push(t);
+  }
+  return unidas.map(t => ({ sola: !/\s/.test(t), ws: palabras(t).filter(w => w.length >= 4) })).filter(p => p.ws.length);
+}
 function mismoAutor(a, b){
-  const xa = palabras(a).filter(w => w.length >= 4), xb = palabras(b).filter(w => w.length >= 4);
   const igual = (x, y) => x === y || (Math.min(x.length, y.length) >= 5 && distancia(x, y) <= 1);
-  const pila = xa.length > 1 && xb.length > 1;
-  return xa.some((x, i) => xb.some((y, j) => igual(x, y) && !(pila && i === 0 && j === 0)));
+  const apellido = p => p.ws[p.ws.length - 1];
+  return personas(a).some(pa => personas(b).some(pb =>
+    (pa.sola || pb.sola)
+      ? pa.ws.some(x => pb.ws.some(y => igual(x, y)))
+      : igual(apellido(pa), apellido(pb))));
 }
 function parecidoTitulo(a, b){
   const ra = raices(a), rb = raices(b);

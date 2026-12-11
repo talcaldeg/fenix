@@ -1,0 +1,3 @@
+Ignacio Pinuer fechó en Valdivia, el 3 de enero de 1774, una relación sobre una supuesta ciudad de españoles al sur. Reunió testimonios de distintos interlocutores indígenas, comparó las descripciones y dejó por escrito por qué les dio crédito. El informe no prueba que existiera la ciudad: permite leer de primera mano cómo se construyó esa noticia.
+
+Se transcribe completo el documento tal como lo publicó Pedro de Angelis en Buenos Aires en 1836. Incluye encabezamiento, fecha y firma. El título breve de esta edición identifica la pieza; su encabezamiento original abre el texto. Los juicios y denominaciones coloniales del autor se conservan con su contexto histórico.

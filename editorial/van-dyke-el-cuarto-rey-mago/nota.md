@@ -1,0 +1,3 @@
+Esta traducción parte del texto inglés de Henry Van Dyke digitalizado en Project Gutenberg, núm. 10679. Se cotejó el orden y el contenido con un ejemplar ilustrado de *The Story of the Other Wise Man* (Nueva York: Harper & Brothers, 1896; copyright de 1895), digitalizado en el núm. 19608. Se conserva la lectura de la fuente base cuando difiere del impreso de cotejo. Esta edición traduce la introducción, su epígrafe, los cinco capítulos y las cuatro estrofas del canto del primer capítulo. No reproduce las láminas de la edición de contraste.
+
+La traducción se preparó con ayuda de inteligencia artificial y se revisó contra el original. El texto inglés de Henry Van Dyke es de dominio público. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.
