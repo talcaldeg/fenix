@@ -6462,6 +6462,16 @@
    "portada": "img/portadas/guemes-racionalismo-relijion-1859.jpg"
   },
   {
+   "id": "dolores-vicuna-trabajo",
+   "idioma": "es",
+   "titulo": "Trabajo para nuestras hijas",
+   "autor": "Dolores Vicuña de Morandé",
+   "epub": "libros/dolores-vicuna-trabajo.epub",
+   "bytes": 415543,
+   "sha": "41d5c12bf54c332492a9198b00bb93a432ddf8c3e267044ff75391cde3626174",
+   "portada": "img/portadas/dolores-vicuna-trabajo.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
