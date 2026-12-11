@@ -37,9 +37,10 @@ RESTO = re.compile(r"Project Gutenberg(?:™|-tm)? (?:e-?Book|E-?text|License|Li
 CABEZA = re.compile(r'<header\b[^>]*id="pg-header".*?</header>', re.S)
 PIE = re.compile(r'<footer\b[^>]*id="pg-footer".*?</footer>', re.S)
 # Avisos sueltos en el texto (5-dic-2026): el cuadro «improved edition... ebook #N» (Lorna Doone)
-# y la línea «The Project Gutenberg eBook of X, by Y» en un div o p (Chesterton).
+# y la línea «The Project Gutenberg eBook of X, by Y» en un div o p (Chesterton); también con coma,
+# «The Project Gutenberg eBook, X, by Y» (Darío, Concha Espina, 10-dic-2026).
 AVISO = re.compile(r'<table\b(?:(?!</table>).)*?gutenberg\.org/ebooks(?:(?!</table>).)*?</table>'
-                   r'|<(div|p)\b[^>]*>\s*The Project Gutenberg eBook of(?:(?!</\1>).)*?</\1>', re.S | re.I)
+                   r'|<(div|p)\b[^>]*>\s*The Project Gutenberg eBook(?: of|,)(?:(?!</\1>).)*?</\1>', re.S | re.I)
 TEXTO = {"es": ("Colofón", "Transcripción digital hecha por voluntarios: {}.", "Texto de dominio público."),
          "en": ("Colophon", "Digital transcription by volunteers: {}.", "Public domain text.")}
 ANONIMOS = {"es": "voluntarios anónimos", "en": "anonymous volunteers"}

@@ -128,8 +128,12 @@ def bloque(texto, tam, ancho, max_lineas, alto_max, estilo="bd", espaciado=0.0, 
     # Con 70 % y tres líneas, «The Eve of the Reformation» salía con «OF THE» colgando y
     # «History of the Catholic Church from the Renaissance to the French Revolution» se salía del marco
     # (5-dic-2026).
+    # Títulos de 15 a 20 palabras («Memoria histórica, geográfica, política y económica sobre la
+    # provincia de Misiones...») no tenían corte limpio en 5 líneas: antes del feo, una línea más y
+    # la letra hasta el mínimo (10-dic-2026).
     for aceptar_feo, extra, piso in ((False, 0, 0.70), (False, 1, 0.70), (False, 2, 0.70),
                                      (False, 0, 0.50), (False, 1, 0.50), (False, 2, 0.50),
+                                     (False, 2, minimo), (False, 3, minimo),
                                      (True, 0, minimo), (True, 2, minimo)):
         t = tam
         while t >= tam * piso:

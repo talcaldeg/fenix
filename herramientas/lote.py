@@ -8,6 +8,8 @@ Lote de encuadernadores en dos comandos, para que recibirlo cueste ~6 llamadas y
 Toma los .zip de los correos (14 días) y los de la carpeta «Proyecto Fénix · Entregas por Drive»
 (14 días): el 7-dic-2026 había ~40 paquetes ahí que el lote no vio por no llegar como adjunto.
     python herramientas/lote.py publicar     publica, IndexNow, pide la indexación en Google y cierra
+    python herramientas/lote.py publicar --sin-indexar   lote grande: solo IndexNow y sitemap (él, 10-dic-2026:
+    Google limita las solicitudes y no deja indexar tantas)
     (--tema <nombre> para otra copia que la del día)
 
 Entre uno y otro queda solo lo que no se mide: mirar la hoja de contacto y auditar-teologia sobre
@@ -50,6 +52,8 @@ def main():
                     help="pasa a recibir_entrega.py: corrige el texto de los paquetes antes de instalarlos")
     ap.add_argument("--excluir", default="", metavar="REGEX",
                     help="pasa a recibir_entrega.py: deja fuera los .zip de Drive cuyo nombre calce")
+    ap.add_argument("--sin-indexar", action="store_true",
+                    help="publicar sin pedir la indexación en Google (lote grande): IndexNow y sitemap bastan")
     a = ap.parse_args()
     os.chdir(RAIZ)  # nunca parado dentro de la copia: Windows no dejaría borrarla al cerrar
     ruta = ruta_de(a.tema)
@@ -63,7 +67,9 @@ def main():
     ids, paginas = nuevos(ruta)
     publicar(a.tema, "Entrega de encuadernadores: " + (", ".join(ids) or "ajustes"))
     subprocess.run(["node", os.path.join("herramientas", "indexnow.js")], cwd=ruta)
-    if paginas:
+    if paginas and a.sin_indexar:
+        print(f"\nSin solicitar indexación en Google ({len(paginas)} páginas nuevas): IndexNow y sitemap.")
+    elif paginas:
         ingresos = next(p / "ingresos" for p in __import__("pathlib").Path(RAIZ).parents if (p / "ingresos").is_dir())
         # Aprieta «Solicitar indexación» con Chrome invisible (sesión guardada); sin clics de nadie.
         print("\nSearch Console (solicitar indexación):")

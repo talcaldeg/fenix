@@ -29,7 +29,9 @@ estar al día. Cada ERROR es un defecto que ya llegó publicado:
 Termina con «Libros listos» o con la lista de errores (código 1).
 """
 import argparse
+import hashlib
 import html
+import json
 import re
 import subprocess
 import sys
@@ -48,6 +50,7 @@ import pdfs  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
 LIBROS = RAIZ / "libros"
+CACHE = Path.home() / ".cache" / "fenix" / "revisar_libros.json"  # fuera del repo: la comparten las copias
 DEFORMACION = 0.02
 PAGINA_ENTERA = 0.4  # una imagen que ocupa más de esta fracción de la página es «de página entera»
 ESCALA_FONDO = 0.1
@@ -430,6 +433,21 @@ def titulos_portada() -> dict:
             for v in portadas.catalogo().values() if v["epub"]}
 
 
+def guardia() -> str:
+    """Huella de las herramientas que deciden el veredicto: si cambia una, se revisa todo de nuevo."""
+    h = hashlib.sha1()
+    for n in ("revisar_libros.py", "marco.py", "credito_portada.py", "indice.py", "sin_gutenberg.py"):
+        h.update((RAIZ / "herramientas" / n).read_bytes())
+    return h.hexdigest()
+
+
+def huella(ruta: Path, extra) -> str:
+    """Contenido del archivo + lo de datos.js que la revisión usa + la versión de la guardia."""
+    h = hashlib.sha1(ruta.read_bytes())
+    h.update(json.dumps(extra, ensure_ascii=False, sort_keys=True, default=str).encode("utf-8"))
+    return h.hexdigest()
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("archivos", nargs="*", type=Path)
@@ -459,19 +477,40 @@ def main():
     errores = 0
     creditos = credito_portada.creditos()
     titulos = titulos_portada() if any(r.suffix == ".epub" for r in archivos) else {}
+    # Lo ya aprobado no se vuelve a revisar (él, 10-dic-2026): caché por huella, compartida entre
+    # copias; un archivo, su crédito o título en datos.js, o la guardia que cambie se revisa de nuevo.
+    version, aprobados = guardia(), {}
+    if CACHE.exists():
+        try:
+            aprobados = json.loads(CACHE.read_text(encoding="utf-8"))
+        except ValueError:
+            aprobados = {}
+    if aprobados.get("guardia") != version:
+        aprobados = {"guardia": version}
+    ya = 0
     for ruta in sorted(archivos):
+        clave = None
         if not ruta.exists() and ruta.suffix == ".pdf" and a.todos is False and not a.archivos:
             E = ["cambió el EPUB y falta su PDF en libros/ de la copia (rehacerlo con epub_a_pdf.py)"]
         elif not ruta.exists():
             E = ["no existe"]
+        elif aprobados.get(clave := huella(ruta, [creditos.get(ruta.stem), titulos.get(ruta.stem)])) == ruta.name:
+            ya += 1
+            continue
         else:
             E = revisar_pdf(ruta, creditos) if ruta.suffix == ".pdf" else revisar_epub(ruta, creditos)
             if ruta.stem in titulos and ruta.suffix == ".epub":
                 E += [f"portada: {p} (marco.py y rehacer con portadas.py --epub)"
                       for p in marco.problemas_titulo(*titulos[ruta.stem])]
+            if not E and not a.arreglar:
+                aprobados[clave] = ruta.name
         for e in E:
             print(f"ERROR {ruta.name}: {e}")
         errores += len(E)
+    CACHE.parent.mkdir(parents=True, exist_ok=True)
+    CACHE.write_text(json.dumps(aprobados, ensure_ascii=False), encoding="utf-8")
+    if ya:
+        print(f"{ya} archivos ya aprobados antes, sin cambios (caché {CACHE}).")
     if errores:
         sys.exit(f"{errores} errores en {len(archivos)} archivos.")
     print(f"Libros listos ({len(archivos)} archivos).")

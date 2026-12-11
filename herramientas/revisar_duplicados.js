@@ -33,9 +33,13 @@ function distancia(a, b){
   return d[a.length][b.length];
 }
 // Mismo autor si comparten un nombre (con una letra de diferencia: Platón/Plato, Agustín/Augustine no).
+// El nombre de pila suelto no basta: «Antonio X» y «Antonio Y» daban falsos duplicados (10-dic-2026).
+// Si los dos tienen apellido, la coincidencia tiene que estar fuera de la primera palabra de ambos.
 function mismoAutor(a, b){
   const xa = palabras(a).filter(w => w.length >= 4), xb = palabras(b).filter(w => w.length >= 4);
-  return xa.some(x => xb.some(y => x === y || (Math.min(x.length, y.length) >= 5 && distancia(x, y) <= 1)));
+  const igual = (x, y) => x === y || (Math.min(x.length, y.length) >= 5 && distancia(x, y) <= 1);
+  const pila = xa.length > 1 && xb.length > 1;
+  return xa.some((x, i) => xb.some((y, j) => igual(x, y) && !(pila && i === 0 && j === 0)));
 }
 function parecidoTitulo(a, b){
   const ra = raices(a), rb = raices(b);

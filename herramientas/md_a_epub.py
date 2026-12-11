@@ -404,8 +404,9 @@ if __name__ == "__main__":
         "derechos", "Traducción de Proyecto Fénix, CC BY-NC-SA 4.0")
     o.serie = o.serie if o.serie is not None else viejo.get("serie", "")
     o.tomo = (o.tomo if o.tomo is not None else viejo.get("tomo", "")) if o.serie else ""
-    # Una traduccion ajena nunca lleva la portadilla por defecto (Mujercitas, 9-nov-2026)
-    if o.sin_traduccion and "Proyecto Fénix" in o.subtitulo:
+    # Una traduccion ajena nunca lleva la portadilla por defecto (Mujercitas, 9-nov-2026). Una obra
+    # escrita en castellano si puede decir «Edición de Proyecto Fénix» (Barros Grez, 10-dic-2026).
+    if o.sin_traduccion and "Traducción de Proyecto Fénix" in o.subtitulo:
         a.error("--sin-traduccion exige --subtitulo con el traductor real, p. ej. "
                 "\"Traducción de <nombre>, <editorial>, <año>\" (el del content.opf viejo)")
     armar(o.carpeta, o.salida, o.titulo, o.autor, o.subtitulo, o.original, o.idioma, o.editor,
