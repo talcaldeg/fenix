@@ -1,0 +1,5 @@
+Luis Montt escribió esta reseña para el Congreso Internacional de Bibliotecarios celebrado en París en 1900. El folleto publicado en esa ciudad por H. Welter en 1901 indica al final que Henry Martin la tradujo del español. La presente versión es una nueva traducción castellana de ese impreso francés; no se presenta como el manuscrito español de Montt recuperado.
+
+En el anejo de *Mapocho* por el sesquicentenario de la Biblioteca Nacional (1963, pp. 118-120), figura otra versión castellana de la misma obra, con el mismo desarrollo y cifras, pero sin explicación de su procedencia en esas páginas. Se utilizó para el cotejo bibliográfico, no como texto base. La nueva traducción se hizo con ayuda de inteligencia artificial y se revisó contra las seis páginas de texto del impreso de 1901, incluido el cuadro de dieciséis partidas y las cinco secciones finales.
+
+El texto de Luis Montt (1848-1909) y la traducción francesa de Henry Martin (1852-1927) son de dominio público. Traducción castellana de Proyecto Fénix con licencia CC BY-NC-SA 4.0.

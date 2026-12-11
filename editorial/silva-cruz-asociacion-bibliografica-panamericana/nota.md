@@ -1,0 +1,5 @@
+Esta edición reproduce la ponencia de Carlos Silva Cruz en su castellano original, impresa en Santiago de Chile por la Imprenta Universitaria en 1915. Incluye su portada y las tres secciones hasta el cierre de noviembre de 1915. Darío Salas leyó la ponencia en representación de su autor en el Segundo Congreso Científico Panamericano, celebrado en Washington. El folleto original también contiene una traducción inglesa de Ricardo E. Latcham; ni esa versión ni su nota de traducción se incluyen aquí.
+
+La transcripción se preparó con ayuda de inteligencia artificial y se cotejó página a página con el ejemplar MC0077507 de la Biblioteca Nacional de Chile. Se reunieron las palabras cortadas al fin de línea, se ajustaron tildes y signos tipográficos y se conservó el vocabulario del original. Las cifras y porcentajes se reproducen tal como aparecen en el impreso, sin recalcularlos.
+
+El texto de Carlos Silva Cruz forma parte del patrimonio cultural común. Los aportes editoriales nuevos de esta edición digital de Proyecto Fénix (2026) se distribuyen bajo licencia CC BY-NC-SA 4.0.

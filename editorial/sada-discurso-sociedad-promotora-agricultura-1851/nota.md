@@ -1,0 +1,5 @@
+Esta edición reproduce íntegro el folleto *Discurso de inauguración a la apertura de la Sociedad Promotora de Agricultura*, impreso en Santiago por la Imprenta de los Tribunales en mayo de 1851. Incluye la portada original, el discurso y los treinta y tres artículos de los estatutos. La portada firma «Luis Sada di Carlo»; la ficha usa la forma «Luis Sada de Carlo», que sigue la Biblioteca Nacional de Chile.
+
+La transcripción se preparó con ayuda de inteligencia artificial y se revisó contra el ejemplar MC0030538 de la Biblioteca Nacional. Se regularizaron las tildes y las grafías, sin cambiar el vocabulario, la conjunción «i» ni las expresiones del original. En el artículo 6, la primera disposición aparece integrada en el encabezado, sin letra A; la edición conserva esa presentación.
+
+El texto de Luis Sada de Carlo, fallecido en 1889, es de dominio público. Esta edición digital de Proyecto Fénix, 2026, se puede copiar y difundir libremente. Los aportes editoriales se ofrecen con licencia CC BY-NC-SA 4.0.

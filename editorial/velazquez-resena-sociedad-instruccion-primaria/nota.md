@@ -1,0 +1,5 @@
+Alberto Velázquez publicó esta reseña en Santiago en 1873, diecisiete años después de la fundación de la Sociedad de Instrucción Primaria. La dedicó a José Ignacio Vergara, entonces presidente de la institución. Su relato sigue la fundación de escuelas gratuitas, las formas de enseñanza, las donaciones y los gastos cotidianos.
+
+Para la transcripción se utilizó la reimpresión incluida en *La Sociedad de Instrucción Primaria de Santiago de Chile: su vida, su obra, 1856–1936* (Santiago, Casa Nacional del Niño, 1937), que conserva la portadilla fechada en 1873. El [facsímil de la Biblioteca Nacional de Chile](https://www.memoriachilena.gob.cl/602/w3-article-74388.html) comprende la portadilla, la dedicatoria y el cuerpo que termina en la página 365. Esta edición no incorpora los discursos ni las demás piezas de la recopilación.
+
+Se unieron las palabras partidas al final de los renglones y se regularizaron tildes y signos cuando facilitaban la lectura, sin reescribir el relato. Las cifras y los saldos se conservaron tal como aparecen en el testigo, incluso cuando un saldo impreso no coincide con la resta entre entradas y salidas.

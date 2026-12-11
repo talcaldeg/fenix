@@ -1,0 +1,5 @@
+Se reproduce el impreso de Luis Sada de Carlo publicado en Santiago por la Imprenta de Julio Belin i Ca. en octubre de 1852. La apertura lo identifica como extractado del Monitor de las Escuelas Primarias del 15 de octubre de 1852. El texto lleva la firma «Luis Sada» y la fecha «Yungai, 9 de Setiembre 1852». El ejemplar de la Biblioteca Nacional de Chile, MC0069883, es un volumen que reúne varios impresos: esta edición incluye solo las siete páginas de la Noticia y su colofón.
+
+Se preparó con ayuda de inteligencia artificial, segmentando las columnas para el reconocimiento óptico y cotejando la lectura con la imagen. Se conservan la conjunción «i», la grafía histórica de los nombres y la terminología agrícola del impreso; se regularizan las tildes, las divisiones por salto de línea y la separación de palabras. El apéndice reproduce las ocho caras para consultar su disposición y comprobar los nombres y cifras de los cuadros.
+
+El original, de 1852, es de dominio público. Los aportes editoriales de esta edición digital de Proyecto Fénix se ofrecen bajo licencia CC BY-NC-SA 4.0.

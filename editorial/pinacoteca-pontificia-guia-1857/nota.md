@@ -1,0 +1,5 @@
+Esta guía se tradujo íntegramente del italiano de *Indicazione della Pinacoteca Pontificia nel Palazzo Apostolico Vaticano*, Roma, Tipografía Salviucci, 1857. Se usó el ejemplar digitalizado por Google y difundido por Documentos de Arte de Chile, de la Universidad Alberto Hurtado. El original no nombra autor y la Biblioteca Casanatense lo cataloga por su título. La marca con el nombre del canónigo Stefano Dominici, bajo la fecha de la portada del ejemplar digitalizado, no se tomó como firma de autor.
+
+Se conservan el orden de las cinco salas, las 42 entradas y sus notas en palmos romanos arquitectónicos y onzas de la misma escala, sin pasar las dimensiones a medidas modernas. Se mantienen las atribuciones, nombres y materiales tal como los dio el catálogo de 1857, aun donde difieren de los actuales o discrepan entre el cuerpo y la nota. Se han identificado por separado las dos citas de Dante; se incluye también el latín del epígrafe de la primera sala.
+
+El original de 1857 es de dominio público. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0, preparada con ayuda de inteligencia artificial y revisada contra el impreso.

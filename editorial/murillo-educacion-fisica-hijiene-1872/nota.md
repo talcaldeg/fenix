@@ -1,0 +1,5 @@
+Esta edición reproduce el informe que Adolfo Murillo presentó a la Facultad de Medicina y publicó en Santiago en 1872, según el [ejemplar de la Biblioteca Nacional de Chile](https://www.memoriachilena.gob.cl/602/w3-article-9249.html). Incluye la anteportada, la relación de obras del autor, la portada, el informe con sus cinco notas y las nueve series del programa de ejercicios.
+
+El texto se preparó con ayuda de inteligencia artificial y se cotejó por páginas con el facsímil. Se conservan las grafías históricas, entre ellas la conjunción «i» y los términos «hijiene» y «jimnástica». Se regularizaron cinco tildes conforme al criterio editorial de Fénix, se unieron los cortes de línea y se sustituyeron las rayas que separaban indicaciones por puntos o espacios, sin alterar su orden ni convertirlas en una rutina actual.
+
+Los juicios sanitarios, la pedagogía y los ejercicios con aparatos pertenecen al siglo XIX. Se reproducen como documento histórico, no como orientación médica ni de entrenamiento. El impreso y su cubierta original están en el dominio público. El trabajo editorial de Proyecto Fénix se ofrece con licencia CC BY-NC-SA 4.0.

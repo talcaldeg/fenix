@@ -1,0 +1,5 @@
+Esta edición reproduce la proclama de 1819 según las páginas 153 a 157 del *Centenario del Instituto Nacional: 1813-1913*, impreso en Santiago por la Imprenta, Litografía i Encuadernación Barcelona en 1913, y conservado por la Biblioteca Nacional de Chile. La firman Francisco Antonio Pérez y José María Villarreal. El volumen conmemorativo es el testigo utilizado: no se presenta como el impreso original de 1819.
+
+Se unieron los cortes de línea del impreso y se adaptó la acentuación a la ortografía actual sin cambiar las palabras. Se mantuvieron el título de la proclama en la ficha, el encabezado de la alocución, las ocho notas del impreso y ambas firmas. La transcripción se preparó con ayuda de inteligencia artificial y se cotejó por página contra el facsímil.
+
+El texto castellano del Senado Conservador de Chile es de dominio público. Esta edición digital de Proyecto Fénix, 2026, se puede copiar y difundir libremente en lo correspondiente al dominio público. La aportación editorial nueva se ofrece con licencia CC BY-NC-SA 4.0.

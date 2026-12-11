@@ -1,0 +1,5 @@
+Esta edición reproduce el discurso de incorporación de Blas Cañas a la Facultad de Teología de la Universidad de Chile del 3 de noviembre de 1859, según su publicación en los *Anales de la Universidad de Chile*, tomo XVI, noviembre de 1859, pp. 1049 a 1057. La ficha usa un título abreviado; en el cuerpo se conserva la cabecera histórica completa, que empieza «Instrucción popular».
+
+El texto se preparó con ayuda de inteligencia artificial y se cotejó en las nueve páginas del facsímil de Biodiversity Heritage Library. Se actualizaron las grafías, la acentuación y la puntuación; se conservaron los giros, las cifras, las citas que Cañas toma del *Monitor de las Escuelas* y la división tipográfica después del homenaje a Francisco Puente. El número 136 al pie de la p. 1055 es una signatura de pliego, no una nota. La cubierta reproduce la parte inicial de la primera página del discurso, sin el artículo precedente.
+
+Se presenta como testimonio de los debates sobre la educación chilena del siglo XIX. El texto de Blas Cañas y el impreso original son de dominio público. Esta edición digital de Proyecto Fénix, 2026, se puede copiar y difundir libremente.

@@ -1,0 +1,5 @@
+Se reproduce el texto castellano de la *Memoria sobre el estado actual del Observatorio Nacional de Santiago i proyecto de reorganización* de Alberto Obrecht, publicada en Santiago en 1890 por la Imprenta Nacional. Se sigue el ejemplar de la Biblioteca Nacional de Chile, MC0062070. La memoria lleva fecha de 24 de noviembre de 1889, y su nota final se publicó con el impreso de 1890.
+
+La transcripción digital, preparada con ayuda de inteligencia artificial, se revisó contra las imágenes del impreso. Se actualizaron la ortografía y la presentación sin modificar las propuestas del autor. Se mantienen los apartados, cifras y firmas, y se conservan los dos cuadros de la página 14 como facsímiles y texto accesible. El sello permanece en las imágenes del ejemplar, no forma parte de la memoria.
+
+Es un documento de historia de la astronomía y no una guía contemporánea de observación. El texto de Alberto Obrecht es de dominio público. Esta edición digital de Proyecto Fénix, 2026, se puede copiar y difundir libremente.

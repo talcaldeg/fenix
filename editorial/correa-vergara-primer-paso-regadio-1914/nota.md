@@ -1,0 +1,5 @@
+Esta edición reproduce *El primer paso: algunos datos sobre regadío*, de Luis Correa Vergara, impreso por la Imprenta Cervantes en Santiago de Chile en 1914. La portada indica que el trabajo se publicó en el Boletín de la Sociedad Nacional de Agricultura. El ensayo se cierra con la fecha «Diciembre de 1914» y con un cuadro del terreno agrícola chileno de 1912-1913.
+
+Se actualizaron la ortografía y la acentuación sin cambiar el contenido. Se conservaron las notas del autor, la dedicatoria, los términos de época y las cifras impresas, incluso cuando sus sumas no coinciden. Los cinco cuadros se ofrecen en facsímil y en transcripción para facilitar su lectura. Las cifras, las divisiones territoriales y la legislación que se describen corresponden al contexto histórico de la obra; no son orientación técnica ni jurídica vigente.
+
+El texto de Luis Correa Vergara es de dominio público. Esta edición digital de Proyecto Fénix, 2026, se preparó con ayuda de inteligencia artificial y se revisó contra el facsímil de la Biblioteca Nacional de Chile. Se puede copiar y difundir libremente.

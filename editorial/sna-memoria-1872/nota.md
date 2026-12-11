@@ -1,0 +1,5 @@
+Esta edición reproduce la *Memoria de la Sociedad Nacional de Agricultura* impresa en Santiago en 1872. Conserva las tres fechas del impreso: hasta el 30 de junio de 1872 en la portada, Santiago, 10 de junio de 1872 en el encabezamiento y hasta el 31 de mayo en la cuenta de fondos. Firman Domingo Bezanilla, presidente, y J. Abelardo Núñez, secretario.
+
+Se actualizan la ortografía y la acentuación, sin corregir las fechas ni las voces y los nombres históricos. Se reproducen el balance de entradas y gastos y sus cifras junto a las imágenes de los cuadros. Las referencias a políticas de colonización y al episodio de fiebre aftosa documentan las actividades de la Sociedad en su época; no constituyen recomendaciones actuales. «Razas vacunas» se refiere al ganado bovino.
+
+El texto de la Sociedad Nacional de Agricultura es de dominio público. Esta edición digital de Proyecto Fénix, 2026, se preparó con ayuda de inteligencia artificial y se revisó contra el facsímil de la Biblioteca Nacional de Chile. Se puede copiar y difundir libremente.

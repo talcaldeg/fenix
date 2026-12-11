@@ -1,0 +1,5 @@
+Se reproduce la *Lei N.º 3.654 sobre Educación Primaria Obligatoria*, promulgada y publicada en el *Diario Oficial* n.º 12,755 el 26 de agosto de 1920. El texto base es la reimpresión de la Dirección Jeneral de Educación Primaria, Santiago de Chile, Imprenta Lagunas & Co., 1921, conservada por la Biblioteca Nacional de Chile (MC0018131). Contiene el artículo único preliminar, los 108 artículos numerados, el artículo final y las firmas.
+
+La transcripción se preparó con asistencia de inteligencia artificial y se cotejó con el facsímil y con la publicación original del *Diario Oficial* conservada por la Biblioteca del Congreso Nacional. Se conservan las grafías de 1921 y se actualizan tildes mecánicas. En el artículo 107 se mantiene la remisión al artículo 105 tal como la imprime la edición de 1921; el *Diario Oficial* de 1920 dice «artículo 103». Se trata de un documento histórico, no del texto refundido de 1930 ni de legislación vigente.
+
+El original pertenece al patrimonio cultural común. Las aportaciones editoriales a esta edición digital, preparada para Proyecto Fénix en 2026, se ofrecen bajo licencia CC BY-NC-SA 4.0.
