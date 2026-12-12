@@ -1,0 +1,5 @@
+Dolores. Homenaje a la mujer chilena, recopilado por Benjamín Vicuña Mackenna, Valparaíso, Imprenta de La Patria, 1883, sección III, n.º I, pp. [103]–104 (PDF 104–105). Carta fechada en Santiago el 1.º de diciembre de 1879. [Facsímil](https://www.museovicunamackenna.gob.cl/sites/www.museovicunamackenna.gob.cl/files/images/articles-25761_archivo_01.pdf#page=104).
+
+Se reproduce la nota firmada por Dolores Vicuña de Morandé como secretaria, con fecha y destinatario. No van la introducción a la sección III ni la nota II, que pertenece a otra autora. La carta agradece el apoyo al Asilo de la Patria, destinado a los hijos varones, y pide otro apoyo para alojar hasta veinte huérfanas. No afirma que el dinero haya sido otorgado. Se conserva «sea desoída», aunque el contexto muestra confianza en la respuesta, y las grafías «recojido», «jenerosa» y «ausilio». Se corrige «se haya todavía incompleta» por «se halla todavía incompleta». Transcripción asistida y cotejada.
+
+Texto original en dominio público. Transcripción cotejada; aportes editoriales CC BY-NC-SA 4.0.

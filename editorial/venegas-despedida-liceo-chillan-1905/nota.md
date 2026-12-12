@@ -1,0 +1,5 @@
+Alejandro Venegas leyó este discurso ante los alumnos de los cursos superiores del Liceo de Chillán el 22 de mayo de 1905. Lo imprimió la Imprenta Talca ese mismo año. El ejemplar de la Biblioteca Nacional de Chile, MC0057551, conserva su cubierta verde y la portada interior.
+
+La transcripción, preparada con ayuda de inteligencia artificial, se cotejó con las diez caras del facsímil. Incluye la portada y el discurso completo, con sus separadores, la estrofa de tres versos, el pasaje que Venegas atribuye a Luis de Leon y la fecha final. La cubierta repite los datos de la portada; se reproduce como imagen, sin duplicar el texto. Se conservan la ortografía histórica y lecturas impresas como «ilumidada» y «la convulsiones». Se unieron los cortes de renglón y se añadió un punto tras «mártires» donde el original comienza una nueva cita sin puntuación de cierre. Se actualizaron las tildes de dos demostrativos. La cifra de la página 6 pertenece a la argumentación del discurso, no a la edición.
+
+La Biblioteca Nacional de Chile clasifica el impreso como patrimonio cultural común. Esta edición digital de Proyecto Fénix, 2026, se puede copiar y difundir libremente.

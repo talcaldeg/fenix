@@ -1,0 +1,3 @@
+Esta edición reproduce la comunicación de Rodulfo A. Philippi publicada en octubre de 1862, pp. 407–414 de los *Anales de la Universidad de Chile*, tomo XXI. Se cotejó con el [ejemplar del Natural History Museum conservado por Biodiversity Heritage Library](https://www.biodiversitylibrary.org/item/202916).
+
+Se mantienen las grafías del período, las diagnosis latinas, las fracciones y los nombres impresos. Por ejemplo, la cabecera y nota dicen *Polyagros*, pero la primera entrada dice *Polyagrus*. La cifra adicional de la entrada 14 se deja como aparece en el impreso. La clasificación es histórica.

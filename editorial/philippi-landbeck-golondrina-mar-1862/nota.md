@@ -1,0 +1,5 @@
+La comunicación «Descripcion de una nueva golondrina de mar» se publicó en el tomo XXI de los *Anales de la Universidad de Chile*, noviembre de 1862, páginas 440 a 442. Se mantiene la denominación científica que figura en el impreso, *Sterna atrofasciata* Ph. et L., sin presentar esta edición histórica como actualización taxonómica.
+
+La transcripción, preparada con ayuda de inteligencia artificial, fue cotejada con el facsímil. Se respetan las grafías y las formas gramaticales del impreso; se reúnen las palabras cortadas al final de línea y se sustituyen por un espacio las rayas tipográficas que siguen a un punto. En «fué» se actualiza la tilde. En el cuadro de dimensiones se desarrollan las abreviaturas y las marcas de repetición; los signos en las columnas de medida que indican una unidad sin cantidad se omiten en la lectura lineal. Se conserva al lado el facsímil del cuadro.
+
+La obra de Rodulfo A. Philippi y Luis Landbeck es de dominio público. Esta edición digital de Proyecto Fénix, 2026, se puede copiar y difundir libremente.

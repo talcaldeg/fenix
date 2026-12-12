@@ -1,0 +1,3 @@
+El Boletín de Instrucción Pública publicó juntos estos dos oficios en agosto de 1862. El rector Andrés Bello comunica al decano un proyecto presentado por Santiago Prado; el decano Lorenzo Sazie le responde con su propuesta. El impreso no fecha el segundo oficio.
+
+Los subtítulos de los oficios y la presentación de la cita en bloque son editoriales. Se mantienen las grafías de época y las erratas visibles del testigo. En la lista de Sazie, «id.» remite al renglón precedente. Para Farmacia, el primero de los oficios enumera «3, 4, 5 i 8». Son propuestas curriculares históricas, no reglamentos vigentes ni instrucciones médicas.

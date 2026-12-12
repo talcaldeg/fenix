@@ -1,0 +1,5 @@
+Alejandro Reyes leyó este discurso el 14 de agosto de 1862 al incorporarse a la Facultad de Leyes i Ciencias Políticas de la Universidad de Chile. Se publicó en los *Anales de la Universidad de Chile*, tomo XXI, páginas 122 a 129.
+
+La transcripción, preparada con ayuda de inteligencia artificial, fue cotejada con el impreso. Mantiene las grafías históricas, las citas y las cuatro notas, cuyas llamadas se distinguen aquí con numeración consecutiva. El testigo imprime «reliquentes» en la cita latina y ofrece variantes del nombre y título de D’Aguesseau. En la primera referencia francesa imprime «1653»; el texto francés de *L’indépendance de l’avocat* está encabezado «Premier discours prononcé en 1693» en la edición de las *Œuvres complètes*. No se reemplazaron las citas castellanas por traducciones nuevas. Se adaptan las comillas de bloque, las rayas de enlace y los cortes de línea; una tilde antigua en «fué» se actualiza como «fue».
+
+La edición presenta un discurso histórico, no asesoría profesional ni normativa actual. La obra de Alejandro Reyes Cotapos es de dominio público. Esta edición digital de Proyecto Fénix, 2026, se puede copiar y difundir libremente.

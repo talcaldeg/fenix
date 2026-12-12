@@ -1,0 +1,5 @@
+Este texto reproduce el discurso de José Ducci Kallens publicado en la sección «Crónica estudiantil» de *Juventud*, revista de la Federación de Estudiantes, año I, núm. 4, noviembre de 1911, pp. 239 a 240. Se cotejó con el [ejemplar de la Biblioteca Nacional de Chile, MC0075453](https://www.memoriachilena.gob.cl/602/w3-article-604908.html). La portada y el sumario generales del número se consultaron como referencia, pero no son parte del discurso.
+
+Se conserva el retrato original y su leyenda «Don José Ducci Kallens». El impreso no acredita fotógrafo. Se mantiene la grafía histórica del texto, incluidas «hoi», «jeneracion» y la conjunción «i». Se reúnen las palabras partidas al final de renglón y se retiran las tildes antiguas de dos apariciones de «fué». El año entre paréntesis en la ficha identifica la edición y no consta en la cabecera del artículo.
+
+La nota es un testimonio histórico del movimiento estudiantil. El texto, el retrato y su impreso se reproducen según el ejemplar que la Biblioteca Nacional clasifica como patrimonio cultural común.

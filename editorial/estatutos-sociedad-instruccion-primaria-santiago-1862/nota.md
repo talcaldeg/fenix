@@ -1,0 +1,3 @@
+El *Boletín de Instrucción Pública* imprimió estos estatutos junto con el decreto que los aprobó el 27 de agosto de 1862. Esta edición reproduce el testigo de los *Anales de la Universidad de Chile*, tomo XXI, pp. 190–192, conservado por la [Biodiversity Heritage Library](https://www.biodiversitylibrary.org/item/202916).
+
+La [transcripción de la Biblioteca del Congreso Nacional](https://www.bcn.cl/leychile/navegar?idNorma=288014) tiene algunas variantes y se consultó solo para el cotejo. Se mantienen las lecturas del impreso, incluidos los usos ortográficos de época. El documento se presenta como testimonio histórico, no como normativa vigente, asesoría jurídica ni solicitud de aportes.

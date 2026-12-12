@@ -1,0 +1,5 @@
+El Mercurio de Valparaíso, 1871, según Dolores. Homenaje a la mujer chilena, Imprenta de La Patria, Valparaíso, 1883, sección IV, n.os I y II, pp. [123]–128 (PDF 124–129). [Facsímil](https://www.museovicunamackenna.gob.cl/sites/www.museovicunamackenna.gob.cl/files/images/articles-25761_archivo_01.pdf#page=124).
+
+Título editorial para dos remitidos íntegros. El primero firma «V. D. M.» y el segundo «Padre de once hijo.», en singular. En el primero se regularizan tildes y signos, conservando las grafías de época; en el segundo se preservan las formas orales y su puntuación. La compilación fecha el primer escrito el 28 de marzo de 1871. Para el segundo, la p. 64 dice 12 de mayo y el pie en p. 128 dice 14 de mayo de 1871; se deja la fecha del pie en el cuerpo y se registra la discrepancia. No se consultaron los diarios originales. No se añade unidad de tiempo al salario mínimo propuesto en la primera carta. Transcripción asistida y cotejada.
+
+Texto original en dominio público. Transcripción cotejada; aportes editoriales CC BY-NC-SA 4.0.

@@ -1,0 +1,5 @@
+Estas reglas de evaluación de trabajos fueron acordadas por la Facultad de Ciencias Físicas i Matemáticas de la Universidad de Chile. El rector Andrés Bello las remitió al decano de Humanidades en oficio fechado en Santiago el 12 de setiembre de 1862. El impreso está en el *Boletin de Instruccion Pública* de los *Anales de la Universidad de Chile*, tomo XXI, páginas 321 y 322.
+
+La transcripción, preparada con ayuda de inteligencia artificial, fue cotejada con las dos páginas del original. Mantiene los diez artículos y el oficio con su saludo, firma y destinatario. Conserva la ortografía histórica y las cursivas significativas; las comillas repetidas del impreso se sustituyen por un bloque de cita, y las rayas de enlace por espacios o saltos de párrafo. Se excluyen las dos piezas vecinas.
+
+La edición documenta el procedimiento universitario de 1862 y no debe leerse como normativa vigente. El impreso es de dominio público. Esta edición digital de Proyecto Fénix, 2026, se puede copiar y difundir libremente.

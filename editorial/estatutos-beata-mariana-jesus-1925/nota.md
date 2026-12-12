@@ -1,0 +1,3 @@
+Se transcriben los Estatutos publicados en Valparaíso en 1925, según el [facsímil MC0073907 de la Biblioteca Nacional de Chile](https://www.memoriachilena.gob.cl/602/w3-article-548288.html). El testigo tiene portada, licencia, cinco páginas de estatutos y cuatro hojas con casilleros mensuales en blanco. Esta edición incluye la portada y licencia como texto y los 24 artículos, sin reproducir guardas, marcas del ejemplar ni las planillas vacías.
+
+Los requisitos y prestaciones se recogen como testimonio histórico de una asociación de socorro mutuo. No se presentan como normas laborales ni servicios vigentes.

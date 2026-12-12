@@ -1,0 +1,5 @@
+Dolores. Homenaje a la mujer chilena, recopilación de Benjamín Vicuña Mackenna, Valparaíso, Imprenta de La Patria, 1883, pp. 50–53 (PDF 52–55). La carta de remisión está fechada en Santiago el 27 de diciembre de 1877. [Facsímil](https://www.museovicunamackenna.gob.cl/sites/www.museovicunamackenna.gob.cl/files/images/articles-25761_archivo_01.pdf#page=52).
+
+La carta «Al editor de El Ferrocarril» y la propuesta que presenta forman una sola edición; ambas cierran con V. D. M. La invitación era para el 1.º de enero de 1878 y no se afirma que se llevara a cabo: el recopilador declara no conocer su suerte. Se conservan las condiciones de acceso y exclusión como parte de un documento histórico, no como recomendaciones. Se regularizan tildes y signos, manteniendo «jenerosa», «jeneral», «Hoi», «dirijimos» e «indijente». En la reimpresión de Santiago, Imprenta Cervantes, 1904, p. 51, aparecen «generosa» y «este acto brilla»; se sigue la impresión de 1883 («jenerosa», «este astro brilla»). Transcripción asistida y cotejada.
+
+Texto original en dominio público. Transcripción cotejada; aportes editoriales CC BY-NC-SA 4.0.

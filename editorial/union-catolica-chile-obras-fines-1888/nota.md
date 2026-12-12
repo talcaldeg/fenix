@@ -1,0 +1,5 @@
+Este folleto institucional de la Unión Católica de Chile se imprimió en Santiago en 1888, en la Imprenta de la Unión de Enrique del Campo. Se reproduce el texto castellano de la portada y de las páginas [3]-11 del ejemplar MC0074611 de la Biblioteca Nacional de Chile. Los sellos, las anotaciones manuscritas y el código de barras pertenecen al ejemplar, no a la edición original.
+
+Se conservan el orden de los párrafos, las mayúsculas, las cursivas y grafías del impreso como «prógimo», «ocaciones», «expecial» y «espedito». Se unen las palabras partidas por el salto de línea; se adaptan los separadores tipográficos del encabezado interior y se escribe «solo» por «sólo» como ajuste editorial. Las tres llamadas bíblicas son de esta edición.
+
+El folleto presenta las escuelas, círculos y publicaciones de la asociación y recurre al lenguaje exhortativo de una campaña de aportes de 1888. Su lenguaje sobre la recompensa espiritual pertenece a esa exhortación y no debe leerse como una afirmación de que la salvación pueda comprarse. La reproducción conserva la exhortación en su contexto y no constituye una petición de donativos actual.

@@ -1,0 +1,5 @@
+Este catálogo registra lo que presentó en 1902 la Escuela Nocturna de Dibujo Ornamental i de Artes Decorativas para Obreros, dirigida por Cosme San Martín. La portada interior da como pie de imprenta: Santiago, Imprenta Mejía, Nataniel 65, 1902. Una cara preliminar del ejemplar lleva una marca de otra imprenta; no corresponde al pie de imprenta de este título.
+
+La transcripción, preparada con ayuda de inteligencia artificial, se cotejó con las doce caras del ejemplar de la Biblioteca Nacional de Chile. Después de la portada se conserva la cabecera del catálogo y sus 79 asientos, atribuidos a las alumnas y los alumnos según el orden original. No hay prólogo narrativo. Se unieron los cortes de línea y se cambiaron por espacio las rayas tipográficas entre el número y el asiento, y entre los dos títulos del asiento 2. Se respeta la grafía del impreso en los nombres y las descripciones. Se reproducen el friso inicial, la viñeta que precede a la sección de hombres y el ornamento de cierre.
+
+La Biblioteca Nacional de Chile clasifica el impreso como patrimonio cultural común. Esta edición digital de Proyecto Fénix, 2026, se puede copiar y difundir libremente.

@@ -6472,6 +6472,736 @@
    "portada": "img/portadas/dolores-vicuna-trabajo.jpg"
   },
   {
+   "id": "mutuo-socorro-agricultura-chile-1859",
+   "idioma": "es",
+   "titulo": "La agricultura en Chile (El Mutuo Socorro)",
+   "autor": "El Mutuo Socorro (editorial anónimo)",
+   "epub": "libros/mutuo-socorro-agricultura-chile-1859.epub",
+   "bytes": 400993,
+   "sha": "3df47c2a362d11bee044f210390a9d5bcfa509b014c6055042b74bec6dac56de",
+   "portada": "img/portadas/mutuo-socorro-agricultura-chile-1859.jpg"
+  },
+  {
+   "id": "bello-memoria-estudios-universitarios-1857",
+   "idioma": "es",
+   "titulo": "Memoria del Rector de la Universidad de Chile sobre los estudios de 1857",
+   "autor": "Andrés Bello",
+   "epub": "libros/bello-memoria-estudios-universitarios-1857.epub",
+   "bytes": 476952,
+   "sha": "e4142db6cb75c8e95cf4f388181e774a8db8ade686aa9d3b2d614f470ff1bd9a",
+   "portada": "img/portadas/bello-memoria-estudios-universitarios-1857.jpg"
+  },
+  {
+   "id": "gorostiaga-plan-estudios-astronomia-1858",
+   "idioma": "es",
+   "titulo": "Proyecto de un plan de estudios para un curso de astronomía en Chile",
+   "autor": "Luis Gorostiaga",
+   "epub": "libros/gorostiaga-plan-estudios-astronomia-1858.epub",
+   "bytes": 342169,
+   "sha": "c9aaf93ec9bf270111efb07a5ac9ee2bb356496f922f1c597596a398d70f750c",
+   "portada": "img/portadas/gorostiaga-plan-estudios-astronomia-1858.jpg"
+  },
+  {
+   "id": "philippi-landbeck-pato-peru-1862",
+   "idioma": "es",
+   "titulo": "Descripción de una nueva especie de pato del Perú",
+   "autor": "Rodulfo A. Philippi y Luis Landbeck",
+   "epub": "libros/philippi-landbeck-pato-peru-1862.epub",
+   "bytes": 536145,
+   "sha": "44f6bb69e5e88dbdc654d58b191798f8e6d969c90619f678349c040b2ac2cbc0",
+   "portada": "img/portadas/philippi-landbeck-pato-peru-1862.jpg"
+  },
+  {
+   "id": "philippi-landbeck-golondrina-mar-1862",
+   "idioma": "es",
+   "titulo": "Descripción de una nueva golondrina de mar",
+   "autor": "Rodulfo A. Philippi y Luis Landbeck",
+   "epub": "libros/philippi-landbeck-golondrina-mar-1862.epub",
+   "bytes": 608282,
+   "sha": "18b3fa20ee935a409deebdafe210d7efd1f60089acdb098c347dd0c3df5c7864",
+   "portada": "img/portadas/philippi-landbeck-golondrina-mar-1862.jpg"
+  },
+  {
+   "id": "philippi-plantas-maule-chillan-1862",
+   "idioma": "es",
+   "titulo": "Descripción de unas plantas nuevas recojidas en Maule i Chillán",
+   "autor": "Rodulfo A. Philippi",
+   "epub": "libros/philippi-plantas-maule-chillan-1862.epub",
+   "bytes": 389627,
+   "sha": "3f8d41eb90c7deebf83170aca8d29d6ae0860ff78185624ab20b86d2d3889d86",
+   "portada": "img/portadas/philippi-plantas-maule-chillan-1862.jpg"
+  },
+  {
+   "id": "campbell-temblores-serena-1862",
+   "idioma": "es",
+   "titulo": "Temblores observados en la Serena desde agosto de 1859 hasta noviembre de 1860",
+   "autor": "Campbell",
+   "epub": "libros/campbell-temblores-serena-1862.epub",
+   "bytes": 374203,
+   "sha": "d92b68dcf671ccbfd6227f3bdb2387bfc08dc37ccdd34d164b5c6ea2865741e3",
+   "portada": "img/portadas/campbell-temblores-serena-1862.jpg"
+  },
+  {
+   "id": "philippi-insectos-magallanes-1862",
+   "idioma": "es",
+   "titulo": "Sobre algunos insectos de Magallanes",
+   "autor": "Rodulfo A. Philippi",
+   "epub": "libros/philippi-insectos-magallanes-1862.epub",
+   "bytes": 354366,
+   "sha": "711a88dfb90cbbcb79b167904fcf1ec23a7b082c2995fc6e3b813dd7ab18045c",
+   "portada": "img/portadas/philippi-insectos-magallanes-1862.jpg"
+  },
+  {
+   "id": "reglas-facultad-matematicas-apreciar-trabajos-1862",
+   "idioma": "es",
+   "titulo": "Reglas de la Facultad de Matemáticas para apreciar los trabajos",
+   "autor": "Facultad de Ciencias Físicas i Matemáticas de la Universidad de Chile",
+   "epub": "libros/reglas-facultad-matematicas-apreciar-trabajos-1862.epub",
+   "bytes": 465421,
+   "sha": "03a069ea402145167b96beba3da8d0894ea04a8ff8a6df9c112da832543e1bd3",
+   "portada": "img/portadas/reglas-facultad-matematicas-apreciar-trabajos-1862.jpg"
+  },
+  {
+   "id": "briseno-trabajos-facultad-humanidades-1862",
+   "idioma": "es",
+   "titulo": "Trabajos de la Facultad de Humanidades en el año último (1862)",
+   "autor": "Ramón Briseño",
+   "epub": "libros/briseno-trabajos-facultad-humanidades-1862.epub",
+   "bytes": 466435,
+   "sha": "09ed8c42abc8349ca9593945f44381da8e33fcbeb933b6f0684d21810e2e4ac5",
+   "portada": "img/portadas/briseno-trabajos-facultad-humanidades-1862.jpg"
+  },
+  {
+   "id": "domeyko-trabajos-ciencias-fisicas-matematicas-1861",
+   "idioma": "es",
+   "titulo": "Razón de los trabajos de la Facultad de Ciencias Físicas i Matemáticas en 1861",
+   "autor": "Ignacio Domeyko",
+   "epub": "libros/domeyko-trabajos-ciencias-fisicas-matematicas-1861.epub",
+   "bytes": 491323,
+   "sha": "099be1573e7225273af997211435f737805d58897600be797ca69cb1eda536ac",
+   "portada": "img/portadas/domeyko-trabajos-ciencias-fisicas-matematicas-1861.jpg"
+  },
+  {
+   "id": "errazuriz-libertad-imprenta-1862",
+   "idioma": "es",
+   "titulo": "Desarrollo del derecho de la libertad de imprenta en Chile",
+   "autor": "Federico Errázuriz Zañartu",
+   "epub": "libros/errazuriz-libertad-imprenta-1862.epub",
+   "bytes": 380245,
+   "sha": "577fa99e38b3a54f03daddbbd0629cd33f9e5832d7419b504f8b60130260d2dc",
+   "portada": "img/portadas/errazuriz-libertad-imprenta-1862.jpg"
+  },
+  {
+   "id": "estatutos-colejio-abogados-santiago-1862",
+   "idioma": "es",
+   "titulo": "Estatutos del Colejio de Abogados de Santiago",
+   "autor": "Colejio de Abogados de Santiago",
+   "epub": "libros/estatutos-colejio-abogados-santiago-1862.epub",
+   "bytes": 473047,
+   "sha": "3aed2bfbf78b5238c2722029787fc20bcadc6a09ea5a8c217056b44698807787",
+   "portada": "img/portadas/estatutos-colejio-abogados-santiago-1862.jpg"
+  },
+  {
+   "id": "bello-sazie-plan-estudios-medicina-1862",
+   "idioma": "es",
+   "titulo": "Proyecto de plan de estudios para la Facultad de Medicina (1862)",
+   "autor": "Andrés Bello y Lorenzo Sazie",
+   "epub": "libros/bello-sazie-plan-estudios-medicina-1862.epub",
+   "bytes": 341278,
+   "sha": "062af4ac186197812a17310aae0543f7868934a4981771541a59cdbee290b5b1",
+   "portada": "img/portadas/bello-sazie-plan-estudios-medicina-1862.jpg"
+  },
+  {
+   "id": "reyes-abogacia-noble-profesion-1862",
+   "idioma": "es",
+   "titulo": "Abogacía: lo que es esta noble profesión",
+   "autor": "Alejandro Reyes Cotapos",
+   "epub": "libros/reyes-abogacia-noble-profesion-1862.epub",
+   "bytes": 464675,
+   "sha": "95644e032615ae6bb0e4c118589c834adb7e3c23f6fe61c730112858ba928a7e",
+   "portada": "img/portadas/reyes-abogacia-noble-profesion-1862.jpg"
+  },
+  {
+   "id": "lira-discurso-alumnos-premiados-1858",
+   "idioma": "es",
+   "titulo": "Discurso a los alumnos premiados del Instituto Nacional (1858)",
+   "autor": "José Bernardo Lira",
+   "epub": "libros/lira-discurso-alumnos-premiados-1858.epub",
+   "bytes": 1220194,
+   "sha": "988500a6106beda067455416b1ca00c24dc5a71a2ea5119d31fff53fc2249742",
+   "portada": "img/portadas/lira-discurso-alumnos-premiados-1858.jpg"
+  },
+  {
+   "id": "estrella-chile-certamenes-literarios-1873",
+   "idioma": "es",
+   "titulo": "Certámenes literarios de La Estrella de Chile (1873)",
+   "autor": "La Estrella de Chile (redacción sin firma)",
+   "epub": "libros/estrella-chile-certamenes-literarios-1873.epub",
+   "bytes": 782573,
+   "sha": "fddcc47daf1587be3476dd67657b649201d293bf8828b930065bea5fecf258f0",
+   "portada": "img/portadas/estrella-chile-certamenes-literarios-1873.jpg"
+  },
+  {
+   "id": "cifuentes-reforma-eleccion-presidencial-1917",
+   "idioma": "es",
+   "titulo": "La reforma del sistema de elección presidencial",
+   "autor": "Abdón Cifuentes Espinosa",
+   "epub": "libros/cifuentes-reforma-eleccion-presidencial-1917.epub",
+   "bytes": 491575,
+   "sha": "41fa4c15f2c5611758a1fd87efe60821a3474852091f64cd0b47f5e937e02f9c",
+   "portada": "img/portadas/cifuentes-reforma-eleccion-presidencial-1917.jpg"
+  },
+  {
+   "id": "tadea-inundacion-mapocho-1783",
+   "idioma": "es",
+   "titulo": "Relación de la inundación del Mapocho en 1783",
+   "autor": "Sor Tadea de San Joaquín",
+   "epub": "libros/tadea-inundacion-mapocho-1783.epub",
+   "bytes": 2300690,
+   "sha": "058b39cad0c8a494056cc0a2be017a1150a60f5cde1db61a97a91f21e18ffd27",
+   "portada": "img/portadas/tadea-inundacion-mapocho-1783.jpg"
+  },
+  {
+   "id": "estatutos-provisorios-union-catolica-chile-1883",
+   "idioma": "es",
+   "titulo": "Estatutos provisorios de la Unión Católica de Chile",
+   "autor": "Unión Católica de Chile",
+   "epub": "libros/estatutos-provisorios-union-catolica-chile-1883.epub",
+   "bytes": 416693,
+   "sha": "c953cdfd20c8a24c984057a4da01bb8992383f810774d93d5ac7f82acdc3050c",
+   "portada": "img/portadas/estatutos-provisorios-union-catolica-chile-1883.jpg"
+  },
+  {
+   "id": "programa-bachillerazgo-humanidades-1862",
+   "idioma": "es",
+   "titulo": "Programa del Bachillerazgo en la Facultad de Filosofía i Humanidades (1862)",
+   "autor": "Facultad de Filosofía i Humanidades de la Universidad de Chile",
+   "epub": "libros/programa-bachillerazgo-humanidades-1862.epub",
+   "bytes": 441444,
+   "sha": "7b8ecb9770089438ce7fca9bafa8a51b0f4676438d1fc91c9a836bfb1fd937a9",
+   "portada": "img/portadas/programa-bachillerazgo-humanidades-1862.jpg"
+  },
+  {
+   "id": "estatutos-beata-mariana-jesus-1925",
+   "idioma": "es",
+   "titulo": "Estatutos de la Sociedad de la Beata Mariana de Jesús para empleadas de casas particulares",
+   "autor": "Sociedad de la Beata Mariana de Jesús",
+   "epub": "libros/estatutos-beata-mariana-jesus-1925.epub",
+   "bytes": 398025,
+   "sha": "3e914e899b9776cc64d83379fa9555c6ac477e7f32707af76a4d05d7b5286aab",
+   "portada": "img/portadas/estatutos-beata-mariana-jesus-1925.jpg"
+  },
+  {
+   "id": "union-catolica-chile-obras-fines-1888",
+   "idioma": "es",
+   "titulo": "La Unión Católica de Chile: lo que es, sus obras, sus fines, sus proyectos",
+   "autor": "Unión Católica de Chile",
+   "epub": "libros/union-catolica-chile-obras-fines-1888.epub",
+   "bytes": 471974,
+   "sha": "2041e88ff68a3bc282eb5781b11170d960fee5fa37bda8c5a7aa6faa837011f9",
+   "portada": "img/portadas/union-catolica-chile-obras-fines-1888.jpg"
+  },
+  {
+   "id": "estatutos-asociacion-catolica-obreros-santiago-1878",
+   "idioma": "es",
+   "titulo": "Estatutos de la Asociación Católica de Obreros establecida en Santiago",
+   "autor": "Asociación Católica de Obreros (Santiago, Chile)",
+   "epub": "libros/estatutos-asociacion-catolica-obreros-santiago-1878.epub",
+   "bytes": 403378,
+   "sha": "7b418224375806e9ca78109f2cf2552a12504e88dea6953297b7ee9e8c8bc793",
+   "portada": "img/portadas/estatutos-asociacion-catolica-obreros-santiago-1878.jpg"
+  },
+  {
+   "id": "venegas-despedida-liceo-chillan-1905",
+   "idioma": "es",
+   "titulo": "Discurso de despedida a los alumnos del Liceo de Chillán (1905)",
+   "autor": "Alejandro Venegas",
+   "epub": "libros/venegas-despedida-liceo-chillan-1905.epub",
+   "bytes": 392613,
+   "sha": "a71c5324aaf90ae6841d4dff9db6df78bfb0c98a2d8db9b71dd6745434d5b118",
+   "portada": "img/portadas/venegas-despedida-liceo-chillan-1905.jpg"
+  },
+  {
+   "id": "quezada-discurso-federacion-estudiantes-1911",
+   "idioma": "es",
+   "titulo": "Discurso de don Alejandro Quezada (1911)",
+   "autor": "Alejandro Quezada Ramos",
+   "epub": "libros/quezada-discurso-federacion-estudiantes-1911.epub",
+   "bytes": 573789,
+   "sha": "d1f24c30f93fb613fa567784caf9475a3d6db6028dc9ac93e6059ba5bb388c5c",
+   "portada": "img/portadas/quezada-discurso-federacion-estudiantes-1911.jpg"
+  },
+  {
+   "id": "ducci-discurso-federacion-estudiantes-1911",
+   "idioma": "es",
+   "titulo": "Discurso de don José Ducci (1911)",
+   "autor": "José Ducci Kallens",
+   "epub": "libros/ducci-discurso-federacion-estudiantes-1911.epub",
+   "bytes": 620565,
+   "sha": "f8c73a5f1636bd2a973cdacf51f3eeb676f198e6b867a8ceeaf8fa585eac6877",
+   "portada": "img/portadas/ducci-discurso-federacion-estudiantes-1911.jpg"
+  },
+  {
+   "id": "asilo-patria-memoria-1880",
+   "idioma": "es",
+   "titulo": "Asilo de la Patria: memoria del primer aniversario (1880)",
+   "autor": "Asilo de la Patria (Chile); Ramón Anjel Jara",
+   "epub": "libros/asilo-patria-memoria-1880.epub",
+   "bytes": 389042,
+   "sha": "49f54446c79eb10a36f5be68ad9f2e97d79571fc85ccd1789a4f248a79460b44",
+   "portada": "img/portadas/asilo-patria-memoria-1880.jpg"
+  },
+  {
+   "id": "escuela-nocturna-dibujo-ornamental-esposicion-1902",
+   "idioma": "es",
+   "titulo": "Esposición Internacional de Enseñanza: Escuela nocturna de dibujo ornamental i de artes decorativas para obreros (1902)",
+   "autor": "Escuela Nocturna de Dibujo Ornamental i de Artes Decorativas para Obreros",
+   "epub": "libros/escuela-nocturna-dibujo-ornamental-esposicion-1902.epub",
+   "bytes": 452239,
+   "sha": "389d98d9441eca9e6e28423c3417d8b40fded81e180566f3ac58ebf57cc0f131",
+   "portada": "img/portadas/escuela-nocturna-dibujo-ornamental-esposicion-1902.jpg"
+  },
+  {
+   "id": "estatutos-sociedad-instruccion-primaria-santiago-1862",
+   "idioma": "es",
+   "titulo": "Estatutos de la Sociedad de Instrucción Primaria de Santiago (1862)",
+   "autor": "Sociedad de Instrucción Primaria de Santiago",
+   "epub": "libros/estatutos-sociedad-instruccion-primaria-santiago-1862.epub",
+   "bytes": 345100,
+   "sha": "862257ac93c01d955b5031024cee4c505d5d7a92e9108b31ac3c23ea83619a77",
+   "portada": "img/portadas/estatutos-sociedad-instruccion-primaria-santiago-1862.jpg"
+  },
+  {
+   "id": "allendes-matematicas-ciencias-exactas-1859",
+   "idioma": "es",
+   "titulo": "Matemáticas o ciencias exactas: su marcha i progresos en Chile",
+   "autor": "Eulogio Allendes",
+   "epub": "libros/allendes-matematicas-ciencias-exactas-1859.epub",
+   "bytes": 486693,
+   "sha": "8fe8a3de25add466f4607a6ff387b0d2bc0092c78354f5e0f421136c03c7b0d8",
+   "portada": "img/portadas/allendes-matematicas-ciencias-exactas-1859.jpg"
+  },
+  {
+   "id": "vidal-ercilla",
+   "idioma": "es",
+   "titulo": "Ercilla i el descubrimiento de Chiloé",
+   "autor": "Francisco Vidal Gormáz",
+   "epub": "libros/vidal-ercilla.epub",
+   "bytes": 411138,
+   "sha": "687dbccbab805729dfd49bc242dfd961cc4b8d74d76703874b1f1a5d4951b1bd",
+   "portada": "img/portadas/vidal-ercilla.jpg"
+  },
+  {
+   "id": "kautz-rainier",
+   "idioma": "es",
+   "titulo": "Ascenso al monte Rainier",
+   "autor": "August Valentine Kautz",
+   "epub": "libros/kautz-rainier.epub",
+   "bytes": 424034,
+   "sha": "83d286048299f415fee5668188ea64b9475dfae4181cb3e086e7726f264d3832",
+   "portada": "img/portadas/kautz-rainier.jpg"
+  },
+  {
+   "id": "stillman-fuller",
+   "idioma": "es",
+   "titulo": "El viejo Fuller",
+   "autor": "John D. B. Stillman",
+   "epub": "libros/stillman-fuller.epub",
+   "bytes": 390901,
+   "sha": "8806938ea3ca4f9598e68ce0a386fd83b684ae9cc6612ba0f13e001f12200bd3",
+   "portada": "img/portadas/stillman-fuller.jpg"
+  },
+  {
+   "id": "stoddard-mensaje",
+   "idioma": "es",
+   "titulo": "El mensaje de la ola",
+   "autor": "Charles Warren Stoddard",
+   "epub": "libros/stoddard-mensaje.epub",
+   "bytes": 448006,
+   "sha": "5e30e5ba265875d14bb80c947e4a887f522cfbf674a1163ba41159797c7bd174",
+   "portada": "img/portadas/stoddard-mensaje.jpg"
+  },
+  {
+   "id": "sill-misterio",
+   "idioma": "es",
+   "titulo": "El misterio de amarte",
+   "autor": "Edward Rowland Sill",
+   "epub": "libros/sill-misterio.epub",
+   "bytes": 399262,
+   "sha": "96a6e0b2da1730399656bcafb5342f1cbd2cd235ff10a69b6e184c44121e07a1",
+   "portada": "img/portadas/sill-misterio.jpg"
+  },
+  {
+   "id": "avery-belleza",
+   "idioma": "es",
+   "titulo": "El nacimiento de la belleza",
+   "autor": "Benjamin Parke Avery",
+   "epub": "libros/avery-belleza.epub",
+   "bytes": 412664,
+   "sha": "f3f0a4e31b296bcae427de815e635ba8261ab71c6da4460b9078382ccbfa22fa",
+   "portada": "img/portadas/avery-belleza.jpg"
+  },
+  {
+   "id": "royce-fin-poesia",
+   "idioma": "es",
+   "titulo": "El fin de la poesía",
+   "autor": "Josiah Royce",
+   "epub": "libros/royce-fin-poesia.epub",
+   "bytes": 422217,
+   "sha": "ccff76e4419cdbb5216ac8c7351b047bc22fe7896d9667b342e551ff52f42e31",
+   "portada": "img/portadas/royce-fin-poesia.jpg"
+  },
+  {
+   "id": "miller-sombras",
+   "idioma": "es",
+   "titulo": "Sombras de la llanura",
+   "autor": "Joaquin Miller",
+   "epub": "libros/miller-sombras.epub",
+   "bytes": 444337,
+   "sha": "3c37225fd0d018bcdc1d96a18cb55f9febf5b2acdffd7315570ac7dba6ab34da",
+   "portada": "img/portadas/miller-sombras.jpg"
+  },
+  {
+   "id": "miller-pioneros",
+   "idioma": "es",
+   "titulo": "Pioneros del Pacífico",
+   "autor": "Joaquin Miller",
+   "epub": "libros/miller-pioneros.epub",
+   "bytes": 409615,
+   "sha": "92aca9f950bcde72386c333bd7f69a1a5c49be6666c48604d90f839b9967c7c0",
+   "portada": "img/portadas/miller-pioneros.jpg"
+  },
+  {
+   "id": "vicuna-protectora",
+   "idioma": "es",
+   "titulo": "La Sociedad Protectora de Santiago",
+   "autor": "Benjamín Vicuña Mackenna",
+   "epub": "libros/vicuna-protectora.epub",
+   "bytes": 523522,
+   "sha": "48fddbbcb5c466612e12d2b5914a9346827e68538a2a8b947c46e3f135da4abe",
+   "portada": "img/portadas/vicuna-protectora.jpg"
+  },
+  {
+   "id": "barros-grez-hacendado-escuelas",
+   "idioma": "es",
+   "titulo": "El Hacendado i las Escuelas",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-hacendado-escuelas.epub",
+   "bytes": 393709,
+   "sha": "f0e005679dce8d2bf639866e71ca71bbadad62cfdd83fa30c8897d3e5e3bb099",
+   "portada": "img/portadas/barros-grez-hacendado-escuelas.jpg"
+  },
+  {
+   "id": "dawson-historia-inquilina",
+   "idioma": "es",
+   "titulo": "Historia de una inquilina",
+   "autor": "Emma Frances Dawson",
+   "epub": "libros/dawson-historia-inquilina.epub",
+   "bytes": 487482,
+   "sha": "c0e97993d75d37980241a0dbbd4ff34aa6b9fe5308ca8ff07615dba66285ddc0",
+   "portada": "img/portadas/dawson-historia-inquilina.jpg"
+  },
+  {
+   "id": "diaz-garces-noche-mala",
+   "idioma": "es",
+   "titulo": "Noche mala",
+   "autor": "Joaquín Díaz Garcés",
+   "epub": "libros/diaz-garces-noche-mala.epub",
+   "bytes": 404662,
+   "sha": "bb084a7b2336982845a30711414dcf355c621ca8bd0c10822594938bd98cb6ab",
+   "portada": "img/portadas/diaz-garces-noche-mala.jpg"
+  },
+  {
+   "id": "diaz-garces-riqueza-cobre",
+   "idioma": "es",
+   "titulo": "La riqueza del cobre",
+   "autor": "Joaquín Díaz Garcés",
+   "epub": "libros/diaz-garces-riqueza-cobre.epub",
+   "bytes": 457126,
+   "sha": "baa50a2a157233374b23b1f86f341cdc19a5daba51045200df591338ec44cd24",
+   "portada": "img/portadas/diaz-garces-riqueza-cobre.jpg"
+  },
+  {
+   "id": "diaz-garces-feria-popular",
+   "idioma": "es",
+   "titulo": "La Feria Popular",
+   "autor": "Joaquín Díaz Garcés",
+   "epub": "libros/diaz-garces-feria-popular.epub",
+   "bytes": 419214,
+   "sha": "c8a0e5283f156cba5e142e208afde0df190ef2eeee01b64e3368b278f774430a",
+   "portada": "img/portadas/diaz-garces-feria-popular.jpg"
+  },
+  {
+   "id": "dolores-vicuna-jenerosa-sociedad",
+   "idioma": "es",
+   "titulo": "A la jenerosa y culta sociedad de Santiago",
+   "autor": "Dolores Vicuña de Morandé",
+   "epub": "libros/dolores-vicuna-jenerosa-sociedad.epub",
+   "bytes": 393053,
+   "sha": "5157b32a56d3a117f26fe421e88f83e09996199956c8379be2d06d2af01f9d4a",
+   "portada": "img/portadas/dolores-vicuna-jenerosa-sociedad.jpg"
+  },
+  {
+   "id": "barros-grez-avispa-abejas",
+   "idioma": "es",
+   "titulo": "La Avispa i las Abejas",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-avispa-abejas.epub",
+   "bytes": 552587,
+   "sha": "c77dc41c6bd5f67ce02a080f3a0dc0f0d962a56486e68821e666837f85c8add6",
+   "portada": "img/portadas/barros-grez-avispa-abejas.jpg"
+  },
+  {
+   "id": "dolores-vicuna-nota-asilo",
+   "idioma": "es",
+   "titulo": "Nota sobre un asilo de huérfanos de la guerra",
+   "autor": "Dolores Vicuña de Morandé",
+   "epub": "libros/dolores-vicuna-nota-asilo.epub",
+   "bytes": 385449,
+   "sha": "5b68dc6d2f94fe6ec445b995bc9df5bd5cc68d07eb7fcb22cdad8c923b894e36",
+   "portada": "img/portadas/dolores-vicuna-nota-asilo.jpg"
+  },
+  {
+   "id": "barros-grez-amor-propio",
+   "idioma": "es",
+   "titulo": "El amor propio de un Insensato",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-amor-propio.epub",
+   "bytes": 400157,
+   "sha": "b5ca5eb483f24e62eff6194ba5536c10e87106682446f48f7c79879106e9006c",
+   "portada": "img/portadas/barros-grez-amor-propio.jpg"
+  },
+  {
+   "id": "barros-grez-vengativo",
+   "idioma": "es",
+   "titulo": "El Vengativo",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-vengativo.epub",
+   "bytes": 470254,
+   "sha": "e5b7f045a2d3a7fc1e3187f96b75cfe4327e3409397c98e1e5c622c601351c55",
+   "portada": "img/portadas/barros-grez-vengativo.jpg"
+  },
+  {
+   "id": "dolores-vicuna-tono-jovenes",
+   "idioma": "es",
+   "titulo": "La independencia y el tono de las jóvenes de Santiago",
+   "autor": "Dolores Vicuña de Morandé",
+   "epub": "libros/dolores-vicuna-tono-jovenes.epub",
+   "bytes": 396311,
+   "sha": "2d82c58fa56c74671876f70412a133d139438e99e4556f1e478e66a28bc1bf3d",
+   "portada": "img/portadas/dolores-vicuna-tono-jovenes.jpg"
+  },
+  {
+   "id": "dolores-vicuna-campesinos",
+   "idioma": "es",
+   "titulo": "Dos cartas sobre la suerte de los campesinos en Chile",
+   "autor": "Dolores Vicuña de Morandé",
+   "epub": "libros/dolores-vicuna-campesinos.epub",
+   "bytes": 456745,
+   "sha": "101da24858bb321848c43407284847ac2ae6d3f0daf9ecf00e1181bbdf2d4867",
+   "portada": "img/portadas/dolores-vicuna-campesinos.jpg"
+  },
+  {
+   "id": "diaz-garces-guarda-faro",
+   "idioma": "es",
+   "titulo": "El guarda Faro",
+   "autor": "Joaquín Díaz Garcés",
+   "epub": "libros/diaz-garces-guarda-faro.epub",
+   "bytes": 396036,
+   "sha": "0bac581240a7032725dccc1aa11af7875510d04969cdcaf8d4604415f17ade31",
+   "portada": "img/portadas/diaz-garces-guarda-faro.jpg"
+  },
+  {
+   "id": "barros-grez-zorzal-cazador",
+   "idioma": "es",
+   "titulo": "El Zorzal i Cazador",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-zorzal-cazador.epub",
+   "bytes": 462983,
+   "sha": "a08232b6b2e0c11affe18148e6db7e6eb57abfffab553b6cb3bb2e6a903fb057",
+   "portada": "img/portadas/barros-grez-zorzal-cazador.jpg"
+  },
+  {
+   "id": "grahame-portillo-hadas",
+   "idioma": "es",
+   "titulo": "El portillo de las hadas",
+   "autor": "Kenneth Grahame",
+   "epub": "libros/grahame-portillo-hadas.epub",
+   "bytes": 461344,
+   "sha": "c533198fc81a171f1f6ea7db6f3de79de824ad729cf4a02046c136a7c7ab2089",
+   "portada": "img/portadas/grahame-portillo-hadas.jpg"
+  },
+  {
+   "id": "grahame-saber-barato",
+   "idioma": "es",
+   "titulo": "El saber barato",
+   "autor": "Kenneth Grahame",
+   "epub": "libros/grahame-saber-barato.epub",
+   "bytes": 502395,
+   "sha": "46b938edec4bd81863149be395a18f8045d410f91ef3fa780e22ba90caafb5c3",
+   "portada": "img/portadas/grahame-saber-barato.jpg"
+  },
+  {
+   "id": "grahame-encuentro-otono",
+   "idioma": "es",
+   "titulo": "Un encuentro de otoño",
+   "autor": "Kenneth Grahame",
+   "epub": "libros/grahame-encuentro-otono.epub",
+   "bytes": 539245,
+   "sha": "a2eb2e16f5ea470d477b1042e2924293dad6d865c966de885036149f0994006c",
+   "portada": "img/portadas/grahame-encuentro-otono.jpg"
+  },
+  {
+   "id": "diaz-garces-figura-antano",
+   "idioma": "es",
+   "titulo": "Una figura de antaño",
+   "autor": "Joaquín Díaz Garcés",
+   "epub": "libros/diaz-garces-figura-antano.epub",
+   "bytes": 386820,
+   "sha": "c4e5df762cd22412f49cb7457de4781caaf046d6bc9db46cd3bcbc6a03e79145",
+   "portada": "img/portadas/diaz-garces-figura-antano.jpg"
+  },
+  {
+   "id": "hidalgo-a-una-mariposa",
+   "idioma": "es",
+   "titulo": "A una mariposa",
+   "autor": "Delfina María Hidalgo",
+   "epub": "libros/hidalgo-a-una-mariposa.epub",
+   "bytes": 434670,
+   "sha": "2c8982290e1c64a05f63440ce7519c34be10bc73f2ff5a639fc4cd05dd23f40c",
+   "portada": "img/portadas/hidalgo-a-una-mariposa.jpg"
+  },
+  {
+   "id": "gonzalez-alma-mujer",
+   "idioma": "es",
+   "titulo": "El alma de la mujer",
+   "autor": "Rosa Z. González R.",
+   "epub": "libros/gonzalez-alma-mujer.epub",
+   "bytes": 411450,
+   "sha": "cba6f3fa59ca2b0a7f66cc6e57f4839c458ec3c80ce3a29da9d4e227b78d758c",
+   "portada": "img/portadas/gonzalez-alma-mujer.jpg"
+  },
+  {
+   "id": "lillo-quilapan",
+   "idioma": "es",
+   "titulo": "Quilapán",
+   "autor": "Baldomero Lillo",
+   "epub": "libros/lillo-quilapan.epub",
+   "bytes": 398287,
+   "sha": "f3b9f64445a0fda720d8a52a9a58ce14c789792761873532e51d67037dee5446",
+   "portada": "img/portadas/lillo-quilapan.jpg"
+  },
+  {
+   "id": "wells-la-tentacion-de-harringay",
+   "idioma": "es",
+   "titulo": "La tentación de Harringay",
+   "autor": "H. G. Wells",
+   "epub": "libros/wells-la-tentacion-de-harringay.epub",
+   "bytes": 363905,
+   "sha": "37583fb5797a1890496c4d6f9fc2fc5a30627522f99f0ba6b8e5edde57602985",
+   "portada": "img/portadas/wells-la-tentacion-de-harringay.jpg"
+  },
+  {
+   "id": "london-un-bistec",
+   "idioma": "es",
+   "titulo": "Un bistec",
+   "autor": "Jack London",
+   "epub": "libros/london-un-bistec.epub",
+   "bytes": 317220,
+   "sha": "aad691c832dab179c005658a105d86c16052cf160a02165d27239a6dee3c740b",
+   "portada": "img/portadas/london-un-bistec.jpg"
+  },
+  {
+   "id": "poe-el-angel-de-lo-insolito",
+   "idioma": "es",
+   "titulo": "El ángel de lo insólito",
+   "autor": "Edgar Allan Poe",
+   "epub": "libros/poe-el-angel-de-lo-insolito.epub",
+   "bytes": 341025,
+   "sha": "b9bf256d0fc90fcab23eed3c65d1e9378f58b24f06534930b405f0edf2712a83",
+   "portada": "img/portadas/poe-el-angel-de-lo-insolito.jpg"
+  },
+  {
+   "id": "mansfield-la-mosca",
+   "idioma": "es",
+   "titulo": "La mosca",
+   "autor": "Katherine Mansfield",
+   "epub": "libros/mansfield-la-mosca.epub",
+   "bytes": 393306,
+   "sha": "fd918b6297e87c2fc92165ed8169afbef7f7fa670c7c7bde93d710c16c435ea0",
+   "portada": "img/portadas/mansfield-la-mosca.jpg"
+  },
+  {
+   "id": "gonzalez-amiga-pt",
+   "idioma": "es",
+   "titulo": "A mi amiga P. T.",
+   "autor": "Rosa Z. González R.",
+   "epub": "libros/gonzalez-amiga-pt.epub",
+   "bytes": 364539,
+   "sha": "aeda9a64030edee9e52fae6bdeed074948b8a48f6c3c2528d61bddd46c73ee9b",
+   "portada": "img/portadas/gonzalez-amiga-pt.jpg"
+  },
+  {
+   "id": "anguita-amiga-muerte-padre",
+   "idioma": "es",
+   "titulo": "A una amiga en la muerte de su padre",
+   "autor": "Adela Anguita",
+   "epub": "libros/anguita-amiga-muerte-padre.epub",
+   "bytes": 423924,
+   "sha": "2d903e29894dc5276ccd5263fd7b7a09b5ad074f3866efa37484085db91620a9",
+   "portada": "img/portadas/anguita-amiga-muerte-padre.jpg"
+  },
+  {
+   "id": "bello-silva-agricultura-zona-torrida",
+   "idioma": "es",
+   "titulo": "Silva a la agricultura de la zona tórrida",
+   "autor": "Andrés Bello",
+   "epub": "libros/bello-silva-agricultura-zona-torrida.epub",
+   "bytes": 377604,
+   "sha": "33c7ddcd756e0fec1357d65a383fe37ec951fd821bc38e2f2d7c95ce6829ae9a",
+   "portada": "img/portadas/bello-silva-agricultura-zona-torrida.jpg"
+  },
+  {
+   "id": "quiller-guardianes-lampara",
+   "idioma": "es",
+   "titulo": "Los guardianes de la lámpara",
+   "autor": "Arthur Quiller-Couch",
+   "epub": "libros/quiller-guardianes-lampara.epub",
+   "bytes": 545008,
+   "sha": "c6edc737a6bb3bdc5a69f24da1bc5cadad0ee5a7463fbce05275e8aa3133416f",
+   "portada": "img/portadas/quiller-guardianes-lampara.jpg"
+  },
+  {
+   "id": "barros-grez-jupiter-metis",
+   "idioma": "es",
+   "titulo": "Júpiter i Métis",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-jupiter-metis.epub",
+   "bytes": 481319,
+   "sha": "f010b186b33db79c52353d9f986633d972b4d771e6ee9c955970231ba462c86a",
+   "portada": "img/portadas/barros-grez-jupiter-metis.jpg"
+  },
+  {
+   "id": "barros-grez-hortencia-rosa",
+   "idioma": "es",
+   "titulo": "La Hortencia i la Rosa",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-hortencia-rosa.epub",
+   "bytes": 501026,
+   "sha": "f6ddd2b530068c55f9ce682e0bc0051c9d354a7540ef3ee6dc3dce9be54e5baf",
+   "portada": "img/portadas/barros-grez-hortencia-rosa.jpg"
+  },
+  {
+   "id": "barros-grez-nino-madre",
+   "idioma": "es",
+   "titulo": "El Niño i la Madre",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-nino-madre.epub",
+   "bytes": 418290,
+   "sha": "0eabc2ab49525cc0879d3c2145ee6eddf22508d3b706eb83d4571657011c287e",
+   "portada": "img/portadas/barros-grez-nino-madre.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
@@ -10800,6 +11530,396 @@
    "bytes": 1003591,
    "sha": "3b34b873d9060723d3653f9410623bf23defd07cc2c6559ac9acd87b6a69db05",
    "portada": "img/portadas/jewett-the-tory-lover.jpg"
+  },
+  {
+   "id": "rodo-parabolas",
+   "idioma": "es",
+   "titulo": "Parábolas",
+   "autor": "José Enrique Rodó",
+   "epub": "libros/rodo-parabolas.epub",
+   "bytes": 885336,
+   "sha": "2c8897c711b791f1f3152fa84d8382abbca844eca4e134311380aa74b6d759ad",
+   "portada": "img/portadas/rodo-parabolas.jpg"
+  },
+  {
+   "id": "brau-rafael-cordero-elogio-postumo",
+   "idioma": "es",
+   "titulo": "Rafael Cordero: Elogio Póstumo",
+   "autor": "Salvador Brau",
+   "epub": "libros/brau-rafael-cordero-elogio-postumo.epub",
+   "bytes": 505859,
+   "sha": "aa0ef2fd923574bf72232f7b7b7bbaaa83df2c5739c311bd71f6380d797a3ab8",
+   "portada": "img/portadas/brau-rafael-cordero-elogio-postumo.jpg"
+  },
+  {
+   "id": "gonzalez-amparo-memorias-de-un-loco",
+   "idioma": "es",
+   "titulo": "Amparo (Memorias de un loco)",
+   "autor": "Manuel Fernández y González",
+   "epub": "libros/gonzalez-amparo-memorias-de-un-loco.epub",
+   "bytes": 495769,
+   "sha": "be08442a4a47137b0da6346a654b743991438c564666918d2ca4a188ca6266ed",
+   "portada": "img/portadas/gonzalez-amparo-memorias-de-un-loco.jpg"
+  },
+  {
+   "id": "gonzalez-el-infierno-del-amor-leyenda-fantastica",
+   "idioma": "es",
+   "titulo": "El infierno del amor: leyenda fantastica",
+   "autor": "Manuel Fernández y González",
+   "epub": "libros/gonzalez-el-infierno-del-amor-leyenda-fantastica.epub",
+   "bytes": 457782,
+   "sha": "07c399dff8bb96e535248e6844063587ae7c2e8ee7e400ce8500f33eaa576f1b",
+   "portada": "img/portadas/gonzalez-el-infierno-del-amor-leyenda-fantastica.jpg"
+  },
+  {
+   "id": "lorca-romancero-gitano",
+   "idioma": "es",
+   "titulo": "Romancero gitano",
+   "autor": "Federico García Lorca",
+   "epub": "libros/lorca-romancero-gitano.epub",
+   "bytes": 551232,
+   "sha": "3c955b37c828b7cc2b280e4c4cb9fc979c15a7c93be8c7c5b2595385c1101a4d",
+   "portada": "img/portadas/lorca-romancero-gitano.jpg"
+  },
+  {
+   "id": "rizal-filipinas-dentro-de-cien-anos-estudio-politico-social",
+   "idioma": "es",
+   "titulo": "Filipinas Dentro De Cien Años (Estudio Politico-Social)",
+   "autor": "José Rizal",
+   "epub": "libros/rizal-filipinas-dentro-de-cien-anos-estudio-politico-social.epub",
+   "bytes": 584476,
+   "sha": "5e0f94ce5498253a92617abccc5b2a7fc57cb96de111ed059905ef18f649253e",
+   "portada": "img/portadas/rizal-filipinas-dentro-de-cien-anos-estudio-politico-social.jpg"
+  },
+  {
+   "id": "sardou-la-tosca-drama-tragico-en-cuatro-actos-divididos-en-cinco-cuadros",
+   "idioma": "es",
+   "titulo": "La Tosca: Drama trágico en cuatro actos divididos en cinco cuadros",
+   "autor": "Victorien Sardou",
+   "epub": "libros/sardou-la-tosca-drama-tragico-en-cuatro-actos-divididos-en-cinco-cuadros.epub",
+   "bytes": 714125,
+   "sha": "dc026146c3f9e97aed4c7b191a368be7c9202e7d016c1050790e70441684f775",
+   "portada": "img/portadas/sardou-la-tosca-drama-tragico-en-cuatro-actos-divididos-en-cinco-cuadros.jpg"
+  },
+  {
+   "id": "valera-algo-de-todo",
+   "idioma": "es",
+   "titulo": "Algo de todo",
+   "autor": "Juan Valera",
+   "epub": "libros/valera-algo-de-todo.epub",
+   "bytes": 559845,
+   "sha": "6950231a5c3d8fc5e942c957bb8f477625a081253c4514fe0f16bc5794b5a6b4",
+   "portada": "img/portadas/valera-algo-de-todo.jpg"
+  },
+  {
+   "id": "valera-cuentos-y-dialogos",
+   "idioma": "es",
+   "titulo": "Cuentos y diálogos",
+   "autor": "Juan Valera",
+   "epub": "libros/valera-cuentos-y-dialogos.epub",
+   "bytes": 590777,
+   "sha": "19867a65530993fc4afee61c9699380a1168d8af3538b5453b07f1bb82dc870a",
+   "portada": "img/portadas/valera-cuentos-y-dialogos.jpg"
+  },
+  {
+   "id": "valera-el-superhombre-y-otras-novedades",
+   "idioma": "es",
+   "titulo": "El Superhombre y otras novedades",
+   "autor": "Juan Valera",
+   "epub": "libros/valera-el-superhombre-y-otras-novedades.epub",
+   "bytes": 683941,
+   "sha": "f741a00c35e11ed5888d06d3a527eb22930b0855e2461aa0c8ab9c9c6f5f2a14",
+   "portada": "img/portadas/valera-el-superhombre-y-otras-novedades.jpg"
+  },
+  {
+   "id": "gaspar-el-anacronopete-viaje-a-china-metempsicosis",
+   "idioma": "es",
+   "titulo": "El anacronópete; Viaje a China; Metempsicosis",
+   "autor": "Enrique Gaspar",
+   "epub": "libros/gaspar-el-anacronopete-viaje-a-china-metempsicosis.epub",
+   "bytes": 5670987,
+   "sha": "8edbbc40da692741562fead0efe90776c4716513afa5f4ff7a0f52ddf6fb58c7",
+   "portada": "img/portadas/gaspar-el-anacronopete-viaje-a-china-metempsicosis.jpg"
+  },
+  {
+   "id": "milan-libro-intitulado-el-cortesano-libro-de-motes-de-damas-y-caballeros",
+   "idioma": "es",
+   "titulo": "Libro intitulado El cortesano. Libro de motes de damas y caballeros",
+   "autor": "Luis Milán",
+   "epub": "libros/milan-libro-intitulado-el-cortesano-libro-de-motes-de-damas-y-caballeros.epub",
+   "bytes": 1100380,
+   "sha": "3bc0bed6077531ac61c9ae0fbfcc98f5e2d9b7a8b855a75cc3f489ac06092697",
+   "portada": "img/portadas/milan-libro-intitulado-el-cortesano-libro-de-motes-de-damas-y-caballeros.jpg"
+  },
+  {
+   "id": "palacio-monja-y-casada-virgen-y-martir",
+   "idioma": "es",
+   "titulo": "Monja y casada, vírgen y mártir",
+   "autor": "Vicente Riva Palacio",
+   "epub": "libros/palacio-monja-y-casada-virgen-y-martir.epub",
+   "bytes": 1863524,
+   "sha": "a7db4756dbdd241a6ee450e11639e38329c0d2f9b63b6dac608433c97b8d0793",
+   "portada": "img/portadas/palacio-monja-y-casada-virgen-y-martir.jpg"
+  },
+  {
+   "id": "payro-el-casamiento-de-laucha",
+   "idioma": "es",
+   "titulo": "El casamiento de Laucha",
+   "autor": "Roberto Jorge Payró",
+   "epub": "libros/payro-el-casamiento-de-laucha.epub",
+   "bytes": 1196250,
+   "sha": "8f45c7d6041b374e0216eec00f7b47924c9a6052fcdad0e5992ae34d22721b70",
+   "portada": "img/portadas/payro-el-casamiento-de-laucha.jpg"
+  },
+  {
+   "id": "picon-cuentos-de-mi-tiempo",
+   "idioma": "es",
+   "titulo": "Cuentos de mi tiempo",
+   "autor": "Jacinto Octavio Picón",
+   "epub": "libros/picon-cuentos-de-mi-tiempo.epub",
+   "bytes": 602689,
+   "sha": "c2adb50153512cdf848a9f61fb9e4ff886735507610191f3852081a33f2f90db",
+   "portada": "img/portadas/picon-cuentos-de-mi-tiempo.jpg"
+  },
+  {
+   "id": "picon-el-enemigo",
+   "idioma": "es",
+   "titulo": "El enemigo",
+   "autor": "Jacinto Octavio Picón",
+   "epub": "libros/picon-el-enemigo.epub",
+   "bytes": 805751,
+   "sha": "24973ed2fba9ddaa57854a8fe88fd855d95fdbb1bdfd2236cb98409352e7a2f7",
+   "portada": "img/portadas/picon-el-enemigo.jpg"
+  },
+  {
+   "id": "picon-lazaro-casi-novela",
+   "idioma": "es",
+   "titulo": "Lázaro: casi novela",
+   "autor": "Jacinto Octavio Picón",
+   "epub": "libros/picon-lazaro-casi-novela.epub",
+   "bytes": 614192,
+   "sha": "b9d7c9ad40df28af0cbbf33cf9daa04a9b09e8d60ec28034639a5fe7652a8af7",
+   "portada": "img/portadas/picon-lazaro-casi-novela.jpg"
+  },
+  {
+   "id": "picon-tres-mujeres-la-recompensa-prueba-de-un-alma-amores-romanticos",
+   "idioma": "es",
+   "titulo": "Tres mujeres: La recompensa, Prueba de un alma, Amores románticos",
+   "autor": "Jacinto Octavio Picón",
+   "epub": "libros/picon-tres-mujeres-la-recompensa-prueba-de-un-alma-amores-romanticos.epub",
+   "bytes": 517328,
+   "sha": "74580a190a113cb927fc27198519c4434e11855d2953cdf7c75287f8e14e8b28",
+   "portada": "img/portadas/picon-tres-mujeres-la-recompensa-prueba-de-un-alma-amores-romanticos.jpg"
+  },
+  {
+   "id": "valdes-la-fe",
+   "idioma": "es",
+   "titulo": "La Fe",
+   "autor": "Armando Palacio Valdés",
+   "epub": "libros/valdes-la-fe.epub",
+   "bytes": 635627,
+   "sha": "db46dd60bb570f24b13922b277a604a59a07b4fbcc7130581e12b596fe2aab5e",
+   "portada": "img/portadas/valdes-la-fe.jpg"
+  },
+  {
+   "id": "valdes-riverita",
+   "idioma": "es",
+   "titulo": "Riverita",
+   "autor": "Armando Palacio Valdés",
+   "epub": "libros/valdes-riverita.epub",
+   "bytes": 760290,
+   "sha": "a934caada47782b06855087e7fc50020228ae42c5fc8331569594db15e70ee09",
+   "portada": "img/portadas/valdes-riverita.jpg"
+  },
+  {
+   "id": "valera-pasarse-de-listo",
+   "idioma": "es",
+   "titulo": "Pasarse de listo",
+   "autor": "Juan Valera",
+   "epub": "libros/valera-pasarse-de-listo.epub",
+   "bytes": 614314,
+   "sha": "d25cac8faa66636eaa6f7a60da7d62215ebce5022e9371c983603cba28ef6a93",
+   "portada": "img/portadas/valera-pasarse-de-listo.jpg"
+  },
+  {
+   "id": "arniches-la-senorita-de-trevelez",
+   "idioma": "es",
+   "titulo": "La señorita de Trevélez",
+   "autor": "Carlos Arniches",
+   "epub": "libros/arniches-la-senorita-de-trevelez.epub",
+   "bytes": 513469,
+   "sha": "056ee47fd6bf001ebaa3cfadec3fd1b4817e902f0b6d18986f20c8e8d82295a4",
+   "portada": "img/portadas/arniches-la-senorita-de-trevelez.jpg"
+  },
+  {
+   "id": "ibanez-el-prestamo-de-la-difunta",
+   "idioma": "es",
+   "titulo": "El préstamo de la difunta",
+   "autor": "Vicente Blasco Ibáñez",
+   "epub": "libros/ibanez-el-prestamo-de-la-difunta.epub",
+   "bytes": 645991,
+   "sha": "87145c52fa26f8b5bcac1de537f9227370095554306b9a7daf7d1c48175ed2b4",
+   "portada": "img/portadas/ibanez-el-prestamo-de-la-difunta.jpg"
+  },
+  {
+   "id": "ibanez-entre-naranjos",
+   "idioma": "es",
+   "titulo": "Entre naranjos",
+   "autor": "Vicente Blasco Ibáñez",
+   "epub": "libros/ibanez-entre-naranjos.epub",
+   "bytes": 832632,
+   "sha": "19a057a0cc9d63c7a4cc9e6080141199d272ca1c315bc1c048d4b61509058810",
+   "portada": "img/portadas/ibanez-entre-naranjos.jpg"
+  },
+  {
+   "id": "lugones-el-imperio-jesuitico",
+   "idioma": "es",
+   "titulo": "El imperio jesuítico",
+   "autor": "Leopoldo Lugones",
+   "epub": "libros/lugones-el-imperio-jesuitico.epub",
+   "bytes": 3942822,
+   "sha": "6a501427ca87c6bf9703a0326256f4bac3c8f6dc1b7c898ddd447f7cc03b1a44",
+   "portada": "img/portadas/lugones-el-imperio-jesuitico.jpg"
+  },
+  {
+   "id": "lugones-las-fuerzas-extranas",
+   "idioma": "es",
+   "titulo": "Las Fuerzas Extrañas",
+   "autor": "Leopoldo Lugones",
+   "epub": "libros/lugones-las-fuerzas-extranas.epub",
+   "bytes": 1113306,
+   "sha": "907a30feb1cdb112fe56f7bfbe419ec8c568dc5fba0bf3c9ff7ae6cf2e609277",
+   "portada": "img/portadas/lugones-las-fuerzas-extranas.jpg"
+  },
+  {
+   "id": "burnett-the-white-people",
+   "idioma": "en",
+   "titulo": "The White People",
+   "autor": "Frances Hodgson Burnett",
+   "epub": "libros/burnett-the-white-people.epub",
+   "bytes": 488084,
+   "sha": "692971cc3f54808f8eae16112b88d1c28bc4efb0e5612ee12772f55c909037ae",
+   "portada": "img/portadas/burnett-the-white-people.jpg"
+  },
+  {
+   "id": "meredith-the-ordeal-of-richard-feverel-a-history-of-a-father-and-son",
+   "idioma": "en",
+   "titulo": "The Ordeal of Richard Feverel: A History of a Father and Son",
+   "autor": "George Meredith",
+   "epub": "libros/meredith-the-ordeal-of-richard-feverel-a-history-of-a-father-and-son.epub",
+   "bytes": 984528,
+   "sha": "f52474b50738965e947099956d89e3f5225190c0a90f744df6e7b0a0348d7b68",
+   "portada": "img/portadas/meredith-the-ordeal-of-richard-feverel-a-history-of-a-father-and-son.jpg"
+  },
+  {
+   "id": "morris-a-dream-of-john-ball-and-a-king-s-lesson",
+   "idioma": "en",
+   "titulo": "A Dream of John Ball; and, A King's Lesson",
+   "autor": "William Morris",
+   "epub": "libros/morris-a-dream-of-john-ball-and-a-king-s-lesson.epub",
+   "bytes": 592640,
+   "sha": "e78affe0e46df3b530105fa0596b2abe63d5386fd457890ffa4c41ada4640c2b",
+   "portada": "img/portadas/morris-a-dream-of-john-ball-and-a-king-s-lesson.jpg"
+  },
+  {
+   "id": "morris-hopes-and-fears-for-art",
+   "idioma": "en",
+   "titulo": "Hopes and Fears for Art",
+   "autor": "William Morris",
+   "epub": "libros/morris-hopes-and-fears-for-art.epub",
+   "bytes": 679875,
+   "sha": "87b2901eacd268da57c91e8ea3413326c226d822e1a01b2835a0369a52697310",
+   "portada": "img/portadas/morris-hopes-and-fears-for-art.jpg"
+  },
+  {
+   "id": "morris-the-defence-of-guenevere-and-other-poems",
+   "idioma": "en",
+   "titulo": "The Defence of Guenevere and Other Poems",
+   "autor": "William Morris",
+   "epub": "libros/morris-the-defence-of-guenevere-and-other-poems.epub",
+   "bytes": 767302,
+   "sha": "7e4df9896ca2337c4dbff203c6e10e6fb132cc5f15507bfb9f8d5a33069ef840",
+   "portada": "img/portadas/morris-the-defence-of-guenevere-and-other-poems.jpg"
+  },
+  {
+   "id": "morris-the-water-of-the-wondrous-isles",
+   "idioma": "en",
+   "titulo": "The Water of the Wondrous Isles",
+   "autor": "William Morris",
+   "epub": "libros/morris-the-water-of-the-wondrous-isles.epub",
+   "bytes": 899733,
+   "sha": "0a5aae9f93d6295c3835ef13db37f0ddca508dcad3f0c94be59a565ea927e184",
+   "portada": "img/portadas/morris-the-water-of-the-wondrous-isles.jpg"
+  },
+  {
+   "id": "morris-the-well-at-the-world-s-end-a-tale",
+   "idioma": "en",
+   "titulo": "The Well at the World's End: A Tale",
+   "autor": "William Morris",
+   "epub": "libros/morris-the-well-at-the-world-s-end-a-tale.epub",
+   "bytes": 1004102,
+   "sha": "01c6f122c51f3fa2ed582bcb8946107c06e64dc4036f38128b1f0c7e65695dc0",
+   "portada": "img/portadas/morris-the-well-at-the-world-s-end-a-tale.jpg"
+  },
+  {
+   "id": "morris-the-wood-beyond-the-world",
+   "idioma": "en",
+   "titulo": "The Wood Beyond the World",
+   "autor": "William Morris",
+   "epub": "libros/morris-the-wood-beyond-the-world.epub",
+   "bytes": 649645,
+   "sha": "89ad0dd7e86770beab8ec6aa43f3237596f848024f5840741c196ce76a83d64e",
+   "portada": "img/portadas/morris-the-wood-beyond-the-world.jpg"
+  },
+  {
+   "id": "reade-peg-woffington",
+   "idioma": "en",
+   "titulo": "Peg Woffington",
+   "autor": "Charles Reade",
+   "epub": "libros/reade-peg-woffington.epub",
+   "bytes": 530278,
+   "sha": "54d5a75b262397e705d105faa4b5695e95fa622b515d5f5c43d02ac8093d0365",
+   "portada": "img/portadas/reade-peg-woffington.jpg"
+  },
+  {
+   "id": "groussac-del-plata-al-niagara",
+   "idioma": "es",
+   "titulo": "Del Plata al Niagara",
+   "autor": "Paul Groussac",
+   "epub": "libros/groussac-del-plata-al-niagara.epub",
+   "bytes": 860264,
+   "sha": "6d75db2f00517dffd28f54c642e58501d61910e73d524d08fd4477efe46f3097",
+   "portada": "img/portadas/groussac-del-plata-al-niagara.jpg"
+  },
+  {
+   "id": "inclan-romance-de-lobos-comedia-barbara",
+   "idioma": "es",
+   "titulo": "Romance de lobos, comedia barbara",
+   "autor": "Ramón del Valle-Inclán",
+   "epub": "libros/inclan-romance-de-lobos-comedia-barbara.epub",
+   "bytes": 672189,
+   "sha": "bbfb62bf19332eaef475913b6094c9314687d8ad266a38213ad25d8ec056b442",
+   "portada": "img/portadas/inclan-romance-de-lobos-comedia-barbara.jpg"
+  },
+  {
+   "id": "laboulaye-paris-en-america",
+   "idioma": "es",
+   "titulo": "Paris en América",
+   "autor": "Édouard Laboulaye",
+   "epub": "libros/laboulaye-paris-en-america.epub",
+   "bytes": 716459,
+   "sha": "f1b1d41e382685232f231f1d87419def0833f32dc5955ed2b0c915c75146ed14",
+   "portada": "img/portadas/laboulaye-paris-en-america.jpg"
+  },
+  {
+   "id": "viana-ranchos-costumbres-del-campo",
+   "idioma": "es",
+   "titulo": "Ranchos (Costumbres del Campo)",
+   "autor": "Javier de Viana",
+   "epub": "libros/viana-ranchos-costumbres-del-campo.epub",
+   "bytes": 542543,
+   "sha": "4cfce8d0bcbc7a7c7d151a409702dd5af5a5e5bbc86c012fd8ddda1018ce9fda",
+   "portada": "img/portadas/viana-ranchos-costumbres-del-campo.jpg"
   }
  ]
 }

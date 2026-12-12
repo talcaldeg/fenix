@@ -1,0 +1,5 @@
+Esta edición reproduce la carta de Abdón Cifuentes a Alberto Cumming publicada en la *Revista Chilena*, tomo II, año I, núm. 8 (1917), pp. 240 a 242. Se trabajó con el [ejemplar de la Biblioteca Nacional de Chile, MC0070751](https://www.memoriachilena.gob.cl/602/w3-article-334020.html). El PDF empieza en una anteportada de la revista; la carta propiamente tal ocupa las tres caras siguientes. La primera se identifica como p. 240 por el registro bibliográfico y la foliación consecutiva. El 2 al pie de la p. 241 no es una nota de la carta.
+
+Se reúnen las palabras partidas al final de renglón y los dos pasajes que continúan en otro folio. Se conservan el destinatario, el saludo, todos los párrafos, la despedida y la firma. Se retiran las tildes de tres «sólo» y un «éste», y el inciso entre rayas se pone entre paréntesis. La cubierta y las dos imágenes reproducen recortes de la carta original.
+
+La carta expone una propuesta de 1917 en el contexto del sistema electoral de entonces. No describe las reglas actuales ni da orientación electoral. La Biblioteca Nacional identifica el documento como patrimonio cultural común.
