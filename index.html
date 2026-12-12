@@ -10586,7 +10586,7 @@ function iniciar(){
     return `${l.porque ? `<div class="seccion-ficha"><strong>${esc(t("x.porque"))}</strong><p style="margin:6px 0 0">${esc(l.porque[lang] || l.porque.es)}</p></div>` : ""}
       ${l.resumen ? `<div class="seccion-ficha"><strong>${esc(t("x.resumen"))}</strong><p style="margin:6px 0 0">${esc(l.resumen[lang] || l.resumen.es)}</p></div>` : ""}
       ${(l.audios||[]).length && l.idioma === lang ? `<div class="seccion-ficha"><strong>${esc(t("x.audios"))}</strong><ol class="audios">${l.audios.map(a => `<li><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.titulo)}</a></li>`).join("")}</ol></div>` : ""}
-      ${typeof l.editorial === "object" ? `<div class="seccion-ficha"><strong>${esc(t("x.edFenix"))}</strong><p style="margin:6px 0 0">${esc(l.editorial[lang] || l.editorial.es)}</p></div>` : ""}
+      ${l.editorial && typeof l.editorial === "object" ? `<div class="seccion-ficha"><strong>${esc(t("x.edFenix"))}</strong><p style="margin:6px 0 0">${esc(l.editorial[lang] || l.editorial.es)}</p></div>` : ""}
       ${otraEdicion(l)}
       ${l.encuadernador && !l.editorial ? `<div class="seccion-ficha"><strong>${esc(t("x.preparado"))}</strong><p style="margin:6px 0 0">${esc(l.encuadernador)}</p></div>` : ""}
       ${(l.citas||[]).length ? `<div class="seccion-ficha"><strong>${esc(t("x.citas"))}</strong><div class="citas-ficha">${l.citas.slice(0, 2).map(c => `<blockquote>${esc(c)}</blockquote>`).join("")}${l.citas.length > 2 ? `<details><summary>${esc(t("x.masCitas").replace("{n}", l.citas.length - 2))}</summary>${l.citas.slice(2).map(c => `<blockquote>${esc(c)}</blockquote>`).join("")}</details>` : ""}</div></div>` : ""}`;
@@ -10753,7 +10753,7 @@ function iniciar(){
       ${miniatura(l, "medio", 72, 108)}
       <div><h3><a href="${esc(rutaLibro(l))}" style="color:inherit; text-decoration:none">${esc(l.titulo)}</a></h3>
         <div class="meta" style="margin:0">${esc(l.autor)} · ${anioJunto(l.anio)} · ${esc(categoria(l.categoria))}</div>
-        ${typeof l.editorial === "object" ? `<p><strong>${esc(t("x.queHicimos"))}:</strong> ${esc(l.editorial[lang] || l.editorial.es)}</p>` : ""}
+        ${l.editorial && typeof l.editorial === "object" ? `<p><strong>${esc(t("x.queHicimos"))}:</strong> ${esc(l.editorial[lang] || l.editorial.es)}</p>` : ""}
         <span class="btn">${esc(t("x.verLibro"))}</span></div></article>`).join("");
   }
 

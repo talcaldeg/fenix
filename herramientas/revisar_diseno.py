@@ -155,7 +155,7 @@ def revisar_textos_aparte(nav, base, raiz):
         if pesadas:
             fallas.append(f"textos aparte: la biblioteca pide datos.js o textos de fichas al cargar: {pesadas[:3]}")
         con_largos = pg.evaluate("""() => (window.FENIX.libros.find(l => l.resumen || l.porque || l.fuente
-            || (l.imagen || {}).credito || typeof l.editorial === 'object') || {}).id || ''""")
+            || (l.imagen || {}).credito || (l.editorial && typeof l.editorial === 'object')) || {}).id || ''""")
         if con_largos:
             fallas.append(f"textos aparte: datos-lista.js trae textos largos (p. ej. {con_largos}); van en fichas/")
         pg.goto(f"{base}?abrir={lid}")
