@@ -128,9 +128,58 @@ function revisarDuplicados(D){
   return problemas;
 }
 
-module.exports = { revisarDuplicados };
+// Una obra contiene a otra (Martín Fierro con «El gaucho» y «La vuelta»; unas «Poesías completas» y
+// un libro suelto de ellas): mismo autor y el título corto de una aparece en el título de la otra, o
+// en su resumen junto a una palabra que diga que la reúne.
+const REUNE = /\b(reune|reunen|incluye|incluyen|contiene|contienen|recoge|recogen|comprende|integra|partes|tomos|completas|completos|includes|contains|collects|complete|parts|volumes)\b/;
+const tituloCorto = t => plegar(String(t || "").split(/[:(\[]/)[0]).replace(/^(el|la|los|las|lo|un|una|the|a|an) /, "").replace(/[^a-z0-9]+/g, " ").trim();
+// Título de recopilación («Poesías completas», «Obras escogidas», «Antología»): contiene a cualquier
+// otra obra suelta del mismo autor aunque su resumen no la nombre.
+const RECOPILACION = /\b(completas|completos|escogidas|selectas|antologia|obras|collected|complete|selected|works|anthology)\b/;
+// La recopilación exige el mismo autor escrito igual: por apellido, «Juana Inés de la Cruz» calzaba
+// con san Juan de la Cruz y Ramón de la Cruz (11-dic-2026).
+function contiene(l, titulo, autor){
+  if (plegar(l.autor).trim() === plegar(autor).trim() && RECOPILACION.test(tituloCorto(l.titulo))
+      && !RECOPILACION.test(tituloCorto(titulo))) return true;
+  const t = tituloCorto(titulo);
+  if (palabras(t).length < 2 && t.length < 10) return false;  // «Rimas», «Poemas»: demasiado corto para decidir
+  if (tituloCorto(l.titulo) !== t && (" " + tituloCorto(l.titulo) + " ").includes(" " + t + " ")) return true;
+  // Solo el resumen: la fuente nombra ediciones de obras completas («... Viaje al Parnaso») y marcaba
+  // obras que no se contienen (El trato de Argel, 11-dic-2026).
+  const r = l.resumen || {}, txt = plegar([r.es, r.en].join(" ")).replace(/[^a-z0-9]+/g, " ");
+  return (" " + txt + " ").includes(" " + t + " ") && REUNE.test(txt);
+}
 
-if (require.main === module){
+// Una ficha nueva (el ficha.json de un paquete) contra todo datos.js, antes de armar su EPUB y su PDF
+// (lote 11-dic-2026: los duplicados se descubrían con el lote entero armado). Devuelve los problemas.
+function revisarFicha(D, f){
+  const problemas = [];
+  const distintos = new Set((D.distintos || []).map(d => [d.ids[0], d.ids[1]].sort().join("|")));
+  for (const l of D.libros){
+    if (l.id === f.id || l.id === f.versionDe || distintos.has([l.id, f.id].sort().join("|"))) continue;
+    const motivos = [];
+    if (f.delibris && l.delibris && sinWww(f.delibris.url) === sinWww(l.delibris.url)) motivos.push("la misma ficha de Delibris");
+    for (const fb of formas(l)){
+      if (!mismoAutor(f.autor, fb.autor)) continue;
+      if (parecidoTitulo(f.titulo, fb.titulo) >= 0.5) motivos.push(`mismo autor y título parecido («${f.titulo}» / «${fb.titulo}»)`);
+      else if (contiene(l, f.titulo, f.autor) || contiene(f, fb.titulo, fb.autor)) motivos.push(`una obra contiene a la otra («${f.titulo}» / «${fb.titulo}»)`);
+    }
+    if (motivos.length) problemas.push(`posible duplicado de ${l.id}: ${[...new Set(motivos)].join("; ")}. Si es la misma obra, va como versión o no entra; si son distintas, declararlo en FENIX.distintos`);
+  }
+  return problemas;
+}
+const sinWww = u => String(u || "").replace(/^https?:\/\/(www\.)?/, "");
+
+module.exports = { revisarDuplicados, revisarFicha };
+
+if (require.main === module && process.argv.includes("--ficha")){
+  // node herramientas/revisar_duplicados.js --ficha <ficha.json>  →  JSON con la lista de problemas
+  const fs = require("fs"), path = require("path");
+  global.window = {};
+  eval(fs.readFileSync(path.join(__dirname, "..", "datos.js"), "utf8"));
+  const f = JSON.parse(fs.readFileSync(process.argv[process.argv.indexOf("--ficha") + 1], "utf8"));
+  console.log(JSON.stringify(revisarFicha(window.FENIX, f)));
+} else if (require.main === module){
   const fs = require("fs"), path = require("path");
   global.window = {};
   eval(fs.readFileSync(path.join(__dirname, "..", "datos.js"), "utf8"));

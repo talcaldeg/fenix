@@ -212,10 +212,13 @@ va en los dos idiomas, aunque el libro sea de uno solo.
   no cabría en el envío: `https://commons.wikimedia.org/wiki/Special:FilePath/<archivo>?width=1600`.
   `cx` y `cy` (0 a 1) dicen dónde centrar el recorte a 2:3. El marco de la portada tapa además
   cerca de un 15 % arriba y abajo de ese recorte: si el rostro o la figura principal queda en esa
-  franja (un cuadro casi 2:3 con la cabeza pegada al borde), elige otro. **Si no puedes abrir
-  Commons o bajar el cuadro, no se lo pidas a tu usuario:** deja fuera `cuadro.jpg`, pon en
-  `imagen` el cuadro que propones (con `url` si la conoces; si no, `null`) y anótalo en
-  «Pendiente para Fénix».
+  franja (un cuadro casi 2:3 con la cabeza pegada al borde), elige otro. **`imagen.url` es
+  obligatoria siempre**: la página del cuadro en Commons
+  (`https://commons.wikimedia.org/wiki/File:<archivo>`); sin ella la revisión da ERROR y el
+  paquete vuelve. Si no puedes abrir Commons o bajar el cuadro, no se lo pidas a tu usuario:
+  deja fuera `cuadro.jpg`, pon igual la `url` del cuadro que propones (búscala por su nombre de
+  archivo, que sale en cualquier buscador) y anótalo en «Pendiente para Fénix»: Fénix lo baja
+  desde esa `url` al recibir el paquete.
 - `gutenberg`: el número del libro si vas por la vía A (entonces no hay `texto/` ni `epub`).
 - `delibris`: `null` si no está reseñado; entonces da tu nota estimada (5 o 6) y su porqué en el INFORME.
 - `editorial`: qué hizo Fénix (vías B, C y D); `null` en la vía A.

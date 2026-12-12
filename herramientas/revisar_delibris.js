@@ -63,9 +63,33 @@ function revisarDelibris(D){
   return { problemas, arreglos };
 }
 
-module.exports = { revisarDelibris };
+// Una ficha que todavía no está en datos.js (el ficha.json de un paquete), antes de armar su EPUB y
+// su PDF: lote 11-dic-2026, libros con valor 4 o con delibris null estando en el índice se armaban
+// enteros y recién gen_estaticos los frenaba. Devuelve { devolver, delibris }: `devolver` con el
+// motivo si Delibris lo valora bajo 5; `delibris` con lo que trae el índice si difiere de la ficha.
+function delibrisDe(D, f){
+  const dir = path.join(RAIZ, "delibris");
+  if (f.versionDe || !fs.existsSync(path.join(dir, "_meta.json"))) return { devolver: null, delibris: null };
+  if ((D.sinDelibris || []).some(x => x.id === f.id)) return { devolver: null, delibris: null };
+  const trozo = k => fs.existsSync(path.join(dir, `${k}.json`)) ? JSON.parse(fs.readFileSync(path.join(dir, `${k}.json`), "utf8")) : [];
+  const lista = trozo(claveDelibris(f.titulo));
+  const x = f.delibris
+    ? lista.find(x => sinWww(x.u) === sinWww(f.delibris.url))
+    : lista.find(x => corto(x.t) === corto(f.titulo) && cruzan(x.a, [f.autor]));
+  const d = x ? { valor: x.v, genero: x.g, url: x.u } : f.delibris;
+  const devolver = d && d.valor < 5 ? `Delibris lo valora ${d.valor}/6 (${d.url}); Fénix solo publica 5 o 6` : null;
+  return { devolver, delibris: x && (!f.delibris || f.delibris.valor !== x.v) ? d : null };
+}
 
-if (require.main === module){
+module.exports = { revisarDelibris, delibrisDe };
+
+if (require.main === module && process.argv.includes("--ficha")){
+  // node herramientas/revisar_delibris.js --ficha <ficha.json>  →  JSON { devolver, delibris }
+  global.window = {};
+  eval(fs.readFileSync(path.join(RAIZ, "datos.js"), "utf8"));
+  const f = JSON.parse(fs.readFileSync(process.argv[process.argv.indexOf("--ficha") + 1], "utf8"));
+  console.log(JSON.stringify(delibrisDe(window.FENIX, f)));
+} else if (require.main === module){
   const ruta = path.join(RAIZ, "datos.js");
   global.window = {};
   eval(fs.readFileSync(ruta, "utf8"));

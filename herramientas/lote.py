@@ -7,6 +7,9 @@ Lote de encuadernadores en dos comandos, para que recibirlo cueste ~6 llamadas y
 
 Toma los .zip de los correos (14 días) y los de la carpeta «Proyecto Fénix · Entregas por Drive»
 (14 días): el 7-dic-2026 había ~40 paquetes ahí que el lote no vio por no llegar como adjunto.
+Si un id llega por los dos lados, vale el envío más reciente. Cada paquete pasa duplicados (también
+la obra que contiene a otra) y Delibris antes de armar EPUB y PDF, y el cuadro se baja solo de
+imagen.url: el lote del 11-dic-2026 costó ~70 llamadas por arreglar eso a mano.
     python herramientas/lote.py publicar     publica, IndexNow, pide la indexación en Google y cierra
     python herramientas/lote.py publicar --sin-indexar   lote grande: solo IndexNow y sitemap (él, 10-dic-2026:
     Google limita las solicitudes y no deja indexar tantas)

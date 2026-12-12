@@ -15,7 +15,10 @@ y una hoja de contacto de sus primeras páginas: lo que queda es mirarla, audita
 sesion.py publicar.
 
 1. Descomprime en .entregas/<nombre>/ y corre herramientas/revisar_entrega.py (se detiene si hay
-   errores).
+   errores). Si un id llega por correo y por Drive, vale el envío más reciente.
+1b. Antes de armar nada: revisar_duplicados.js --ficha (también la obra que contiene a otra) y
+   revisar_delibris.js --ficha (valor bajo 5 = DEVOLVER; si el índice lo valora, lo completa), y el
+   cuadro se baja de imagen.url (Commons, ?width=1600) si falta, es chico o no calza.
 2. Arma el EPUB en libros/<id>.epub: vía A, baja el de Project Gutenberg y le quita encabezado,
    licencia y marca (sin_gutenberg.py); vías B, C y D, copia
    texto/ a editorial/<id>/ y lo arma con md_a_epub.py.
@@ -271,18 +274,47 @@ def agregar_a_datos(f: dict, epub: Path, v: dict | None = None):
     ruta.write_text("\n".join(lineas), encoding="utf-8")
 
 
+def bajar_cuadro(cuadro: Path, archivo: str) -> None:
+    """Deja en `cuadro` el de Commons (miniatura de 1600 px) si falta, no es imagen, es chico o su
+    proporción no calza con la del archivo de Commons (otro cuadro u otro recorte). Lote 11-dic-2026:
+    paquetes sin cuadro.jpg o con uno ajeno a su url se arreglaban a mano, uno por uno."""
+    import io
+    import urllib.parse
+    from PIL import Image
+    archivo = urllib.parse.quote(urllib.parse.unquote(archivo).replace(" ", "_"))
+    baja = f"https://commons.wikimedia.org/wiki/Special:FilePath/{archivo}?width=1600"
+    req = urllib.request.Request(baja, headers={"User-Agent": "ProyectoFenix/1.0 (talcaldeg.github.io/fenix)"})
+    try:
+        nuevo = Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=120).read()))
+    except OSError as e:
+        if cuadro.exists():
+            return  # sin red o Commons caído: queda el del paquete
+        raise RuntimeError(f"no se pudo bajar el cuadro de {baja} ({e})")
+    motivo = None
+    try:
+        with Image.open(cuadro) as viejo:
+            w, h = viejo.size
+        if w < 1200 and h < 1800 and nuevo.width > w:
+            motivo = f"el del paquete mide {w}x{h}"
+        elif abs(w / h - nuevo.width / nuevo.height) > 0.03 * nuevo.width / nuevo.height:
+            motivo = f"el del paquete ({w}x{h}) no calza con la proporción del de Commons"
+    except FileNotFoundError:
+        motivo = "el paquete no trae cuadro.jpg"
+    except OSError:
+        motivo = "cuadro.jpg no es una imagen"
+    if motivo:
+        print(f"Cuadro bajado de Commons ({motivo}): {urllib.parse.unquote(archivo)}")
+        nuevo.convert("RGB").save(cuadro, "JPEG", quality=90)
+
+
 def asegurar_cuadro(c: Path, f: dict) -> dict:
     """El cuadro es lo único que el encuadernador puede dejar pendiente: se baja de imagen.url o,
     sin cuadro elegido, se detiene antes de tocar datos.js para completarlo en la carpeta."""
     im = f.get("imagen") or {}
     cuadro = c / "cuadro.jpg"
-    url = im.get("url") or ""
-    if not cuadro.exists() and "commons.wikimedia.org" in url and "File:" in url:
-        archivo = url.split("File:", 1)[1].split("#")[0]
-        baja = f"https://commons.wikimedia.org/wiki/Special:FilePath/{archivo}?width=1600"
-        print("Bajando el cuadro", baja)
-        req = urllib.request.Request(baja, headers={"User-Agent": "Proyecto Fenix"})
-        cuadro.write_bytes(urllib.request.urlopen(req, timeout=120).read())
+    m = re.search(r"commons\.wikimedia\.org/wiki/(?:File|Archivo):([^#?]+)", im.get("url") or "")
+    if m:
+        bajar_cuadro(cuadro, m.group(1))
     falta = [k for k in ("credito", "url") if not im.get(k)]
     if not cuadro.exists() or falta:
         sys.exit(f"Falta el cuadro de la portada ({', '.join(falta) or 'cuadro.jpg'}): elígelo, "
@@ -506,6 +538,28 @@ def corregir_instalado(i: str, pares: list[tuple[str, str]], usados: set) -> Non
         tmp.unlink()
 
 
+def antes_de_armar(c: Path, f: dict) -> str | None:
+    """Duplicados (también la obra que contiene a otra) y Delibris contra datos.js, antes de gastar
+    EPUB, portada y PDF: el lote del 11-dic-2026 los descubrió con todo armado. Si el índice de
+    Delibris trae la valoración que la ficha no tenía, se completa en `f`."""
+    def node(script):
+        r = subprocess.run(["node", f"herramientas/{script}", "--ficha", str(c / "ficha.json")], cwd=RAIZ,
+                           capture_output=True, text=True, encoding="utf-8", errors="replace")
+        if r.returncode:
+            raise RuntimeError(f"{script} --ficha falló: {r.stderr.strip()[-400:]}")
+        return json.loads(r.stdout)
+    dup = node("revisar_duplicados.js")
+    if dup:
+        return "; ".join(dup)
+    d = node("revisar_delibris.js")
+    if d["devolver"]:
+        return d["devolver"]
+    if d["delibris"]:
+        print(f"Delibris (del índice): {d['delibris']['valor']}/6 {d['delibris']['url']}")
+        f["delibris"] = d["delibris"]
+    return None
+
+
 def recibir(c: Path, listos: list) -> str:
     """Procesa un paquete ya desempacado, suma su ficha a `listos` y devuelve su línea del resumen."""
     previa = json.loads((c / "ficha.json").read_text(encoding="utf-8")) if (c / "ficha.json").exists() else {}
@@ -525,6 +579,8 @@ def recibir(c: Path, listos: list) -> str:
         print("AVISO:", a)
     if E:
         return "DEVOLVER: " + "; ".join(E)
+    if (motivo := antes_de_armar(c, f)):
+        return "DEVOLVER: " + motivo
     im = asegurar_cuadro(c, f)
     nombre = f["id"]
     epub = armar_epub(c, f, nombre)
@@ -560,7 +616,8 @@ def recibir(c: Path, listos: list) -> str:
     return f"listo ({donde}): libros/{epub.name}; categoría {f.get('categoria', '-')}"
 
 
-def bajar_de_gmail(query: str) -> list[Path]:
+def bajar_de_gmail(query: str) -> list[tuple]:
+    """(fecha, .zip, "correo") de cada adjunto que es entrega."""
     # Claude\Gmail, al lado de fenix\ (vale desde la carpeta principal y desde una copia de sesión).
     sys.path.insert(0, str(next(p / "Gmail" for p in RAIZ.parents if (p / "Gmail").is_dir())))
     from gmail_cuentas import abrir  # noqa: E402
@@ -575,7 +632,7 @@ def bajar_de_gmail(query: str) -> list[Path]:
         # La búsqueda ya no exige el asunto del formulario (Juan mandó la Ilíada como «La Iliada» y
         # el lote no la vio, 20-nov-2026): un .zip es entrega solo si trae ficha.json.
         if any(es_entrega(z) for z in bajados):
-            rutas += bajados
+            rutas += [(fila["fecha"], z, "correo") for z in bajados]
         else:
             ajenos.append(fila)
     df = df.drop([f.name for f in ajenos])
@@ -610,9 +667,9 @@ def bajar_de_gmail(query: str) -> list[Path]:
 CARPETA_DRIVE = "1n6OQRYxMWaGiZPB1ILuQPz-Tkao5fT03"
 
 
-def bajar_de_drive(carpeta: str, dias: int, excluir: str = "") -> list[Path]:
+def bajar_de_drive(carpeta: str, dias: int, excluir: str = "") -> list[tuple]:
     """Baja a .entregas/ los .zip de la carpeta de Drive modificados en los últimos `dias` que
-    traigan ficha.json, en orden de llegada (si un libro llega dos veces, gana el último).
+    traigan ficha.json; devuelve (fecha, .zip, "Drive") de cada uno.
     `excluir`: regex sobre el nombre del archivo, para dejar tandas fuera de este lote."""
     sys.path.insert(0, str(next(p / "Drive" for p in RAIZ.parents if (p / "Drive" / "drive_cuentas.py").exists())))
     from drive_cuentas import abrir  # noqa: E402
@@ -631,7 +688,7 @@ def bajar_de_drive(carpeta: str, dias: int, excluir: str = "") -> list[Path]:
     for _, fila in df.sort_values("modificado").iterrows():
         z = Path(d.descargar(fila["id"], str(destino)))
         if es_entrega(z):
-            rutas.append(z)
+            rutas.append((fila["modificado"], z, "Drive"))
         else:
             ajenos += 1
     duenos = ", ".join(sorted(set(df["dueño"]))) or "-"
@@ -684,19 +741,34 @@ def main():
     pares = [tuple(x.split("=>", 1)) for x in a.corregir]
     if any(len(p) != 2 for p in pares):
         ap.error('--corregir va como "viejo=>nuevo"')
-    # Drive va después de Gmail: si un libro llega por los dos, gana el de Drive.
-    origenes = ([Path(p).resolve() for p in a.paquetes] + (bajar_de_gmail(a.gmail) if a.gmail else [])
-                + (bajar_de_drive(a.drive, a.drive_dias, a.excluir) if a.drive else []))
+    # Correo y Drive juntos, en orden de llegada por fecha: si un libro llega por los dos, vale el
+    # envío más reciente, venga de donde venga (antes ganaba siempre Drive, aunque fuera el viejo,
+    # y los dos se instalaban uno sobre otro: lote 11-dic-2026).
+    bajados = ((bajar_de_gmail(a.gmail) if a.gmail else [])
+               + (bajar_de_drive(a.drive, a.drive_dias, a.excluir) if a.drive else []))
+    import pandas as pd
+    bajados = [(x[0] if pd.notna(x[0]) else None, *x[1:]) for x in bajados]
+    bajados.sort(key=lambda x: x[0].timestamp() if x[0] is not None else 0)
+    origenes = [(None, Path(p).resolve(), "carpeta") for p in a.paquetes] + bajados
     if not origenes:
         ap.error("falta un paquete, --gmail o --drive")
     # Se desempacan todos antes de revisar: un paquete puede citar a otro del lote en «parecidos».
-    carpetas = [libro for o in origenes for libro in libros_en(desempacar(o))]
-    # El mismo libro reenviado: vale el último paquete (los adjuntos van en orden de llegada). Con el
-    # primero ganaba la versión vieja (Flaubert: la de Luis Bello sobre la traducción nueva, 4-dic-2026).
+    carpetas, llegada = [], {}
+    for fecha, o, de in origenes:
+        for libro in libros_en(desempacar(o)):
+            if libro in llegada:  # el mismo .zip por correo y por Drive cae en la misma carpeta
+                carpetas.remove(libro)
+            carpetas.append(libro)
+            llegada[libro] = f"{de} {fecha:%d-%m %H:%M}" if fecha else de
+    # El mismo libro reenviado: vale el último paquete. Con el primero ganaba la versión vieja
+    # (Flaubert: la de Luis Bello sobre la traducción nueva, 4-dic-2026).
     ultimo = {}
     for c in carpetas:
         if (c / "ficha.json").exists():
-            ultimo[json.loads((c / "ficha.json").read_text(encoding="utf-8")).get("id")] = c
+            i = json.loads((c / "ficha.json").read_text(encoding="utf-8")).get("id")
+            if i in ultimo:
+                print(f"Repetido {i}: vale el de {llegada[c]}, se descarta el de {llegada[ultimo[i]]}")
+            ultimo[i] = c
     carpetas = [c for c in carpetas if not (c / "ficha.json").exists() or c in ultimo.values()]
     resumen, listos, usados = [], [], set()
     for c in carpetas:

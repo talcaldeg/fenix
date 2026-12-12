@@ -65,6 +65,44 @@ def ids_fenix():
     return set(re.findall(r'^\s*id:\s*"([^"]+)"', t, re.M)) | set(re.findall(r'^\s*"([a-z0-9-]+)":\s*\{\s*id:', t, re.M))
 
 
+def porques_repetidos(f: dict, carpeta: Path):
+    """(idioma, dónde) por cada «porque» de la ficha idéntico (sin contar espacios ni mayúsculas) al
+    de otra ficha o versión de datos.js, o al de otro paquete del mismo lote."""
+    mio = f.get("porque") if isinstance(f.get("porque"), dict) else {}
+    norm = lambda s: re.sub(r"\s+", " ", s or "").strip().lower()  # noqa: E731
+    otros = []
+    datos = RAIZ / "datos.js"
+    if datos.exists():
+        id_ = None
+        for ln in datos.read_text(encoding="utf-8").splitlines():
+            m = re.match(r'\s*"?id"?: "([^"]+)"', ln)
+            if m:
+                id_ = m.group(1)
+            m = re.match(r'\s*"?porque"?: (\{.*\}),?\s*$', ln)
+            if m and id_ != f.get("id"):
+                try:
+                    otros.append((id_, json.loads(m.group(1))))
+                except json.JSONDecodeError:
+                    pass
+    padre = carpeta.resolve().parent
+    for d in (padre, *padre.parent.iterdir()):
+        for p in (d.iterdir() if d.is_dir() else []):
+            fj = p / "ficha.json"
+            if p.resolve() != carpeta.resolve() and fj.exists():
+                try:
+                    o = json.loads(fj.read_text(encoding="utf-8"))
+                except (json.JSONDecodeError, UnicodeDecodeError):
+                    continue
+                if o.get("id") != f.get("id") and isinstance(o.get("porque"), dict):
+                    otros.append((f"{o.get('id')} (paquete del lote)", o["porque"]))
+    for k in ("es", "en"):
+        if not norm(mio.get(k)):
+            continue
+        otro = next((i for i, p in otros if isinstance(p, dict) and norm(p.get(k)) == norm(mio[k])), None)
+        if otro:
+            yield k, otro
+
+
 def plano(s):
     """Texto comparable: sin marcas de Markdown, comillas unificadas, espacios simples, minúsculas."""
     s = re.sub(r"\[\^[^\]]+\]", "", s)
@@ -199,13 +237,20 @@ def revisar(carpeta: Path):
                 if p not in ids and p not in lote:
                     E.append(f"ficha: el parecido {p} no existe en datos.js ni en el lote")
 
-    # El cuadro depende de llegar a Wikimedia Commons, que algunos agentes tienen bloqueado: lo que
-    # falte no frena la entrega, queda como pendiente y lo completa recibir_entrega.py.
+    # «porque» copiado de otra ficha: el lote del 11-dic-2026 trajo fichas con el «porque» de otra
+    # obra del mismo autor, y salían publicadas así.
+    for k, otro in porques_repetidos(f, carpeta):
+        E.append(f"ficha: «porque.{k}» es idéntico al de {otro}; escribe uno propio de esta obra")
+
+    # El cuadro depende de llegar a Wikimedia Commons, que algunos agentes tienen bloqueado: cuadro.jpg
+    # y el crédito pueden quedar pendientes, pero la url no: con ella recibir_entrega.py baja el cuadro
+    # solo (lote 11-dic-2026: paquetes sin url obligaron a buscar cada cuadro a mano).
     im = f.get("imagen") or {}
     if not isinstance(im.get("credito"), dict) or not all(im["credito"].get(k) for k in ("es", "en")):
         A.append("pendiente para Fénix: «imagen.credito» (es y en)")
-    if "commons.wikimedia.org" not in (im.get("url") or ""):
-        A.append("pendiente para Fénix: «imagen.url», la página del cuadro en Wikimedia Commons")
+    if not re.search(r"commons\.wikimedia\.org/wiki/(File|Archivo):", im.get("url") or ""):
+        E.append("ficha: «imagen.url» debe ser la página del cuadro en Wikimedia Commons "
+                 "(https://commons.wikimedia.org/wiki/File:...), aunque no hayas podido bajar cuadro.jpg")
     for k in ("cx", "cy"):
         if not isinstance(im.get(k, 0.5), (int, float)) or not 0 <= im.get(k, 0.5) <= 1:
             E.append(f"ficha: «imagen.{k}» va de 0 a 1")
