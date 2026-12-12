@@ -104,7 +104,9 @@ def integrar(ruta):
             sys.exit("Choque con lo que otra sesión ya publicó en: " + ", ".join(propios)
                      + f"\nResolverlo a mano en {ruta} (git rebase origin/main) y volver a publicar.")
         for f in choques:  # en un rebase, --ours es main
-            git("checkout", "--ours", "--", f, cwd=ruta)
+            # sw.js es código de la sesión con una sola línea generada (VERSION, que generar() reescribe): se
+            # queda el de la sesión. Tomando main se perdió el cambio de caché de datos-livianos (12-dic-2026).
+            git("checkout", "--theirs" if f == "sw.js" else "--ours", "--", f, cwd=ruta)
             git("add", "--", f, cwd=ruta)
         env = dict(os.environ, GIT_EDITOR="true")
         r = subprocess.run(["git", "rebase", "--continue"], cwd=ruta, capture_output=True, text=True,
