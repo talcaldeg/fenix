@@ -1,0 +1,3 @@
+La carta apareció como «Las literatas. Carta á Eduarda», en el *Almanaque de Galicia para 1866*, año tercero, impreso por Soto Freire en Lugo en 1865, páginas 56–58. El año 1865 es el de la impresión y 1866 el indicado en el título del almanaque.
+
+Se incluyen la carta de Nicanora, su despedida y el remate firmado por Rosalía Castro de Murguía. La edición se preparó con asistencia de inteligencia artificial a partir del cotejo del facsímil con una transcripción pública. Se han adaptado abreviaturas, puntuación y acentuación a la lectura actual y se corregieron lecturas de la transcripción frente al impreso. No se incluye la pieza que sigue en la p. 58. El original es de dominio público.

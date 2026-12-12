@@ -30,7 +30,7 @@
 //   libre (p. ej. una fotografía CC BY-SA de Commons): aviso dice la licencia.
 
 window.FENIX = {
-  actualizado: "11-dic-2026", // poner la fecha al cambiar el catálogo
+  actualizado: "12-dic-2026", // poner la fecha al cambiar el catálogo
   contacto: {
     // Destino de los formularios (FormSubmit). Cambiarlo aquí si se usa otra casilla.
     formularios: "https://formsubmit.co/ajax/talcaldeg@gmail.com",
@@ -27722,6 +27722,446 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Discurso completo según la transcripción de la Universidad de Oviedo. Incluye el saludo y la exhortación final sobre la ética. Edición al cuidado de Clodoveo.", "en": "The complete address as transcribed by the University of Oviedo, including the opening salutation and the final appeal for the study of ethics. Edited by Clodoveo."},
       parecidos: ["bello-discurso-inaugural-universidad-de-chile", "hostos-educacion-cientifica-de-la-mujer", "lastarria-discurso-sociedad-literaria"]
+    },
+    {
+      id: "castro-a-mi-madre",
+      titulo: "A mi madre: versos",
+      autor: "Rosalía de Castro",
+      anio: "1863",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "Cuatro poemas que Rosalía dedica a su madre. Las estaciones, las campanas y el sueño le dan forma al duelo y al recuerdo de los cuidados recibidos.", "en": "Four poems dedicated to Rosalía’s mother. Seasons, bells, and dreams give form to grief and to the memory of her mother’s care."},
+      porque: {"es": "No hay un solo tono para el duelo en estos versos: el amor filial pasa de la memoria de un regazo a una pesadilla y al regreso a un cuarto vacío.", "en": "No single tone holds all this grief: a mother’s lap is recalled, then a nightmare, then a return to an empty room."},
+      imagen: {"src": "img/portadas/castro-a-mi-madre.jpg", "credito": {"es": "James McNeill Whistler, Retrato de la madre del artista (1871), Musée d’Orsay, París, RF 699. Dominio público, Wikimedia Commons.", "en": "James McNeill Whistler, Portrait of the Artist’s Mother (1871), Musée d’Orsay, Paris, RF 699. Public domain, Wikimedia Commons."}, "url": "https://commons.wikimedia.org/wiki/File:Whistlers_Mother_high_res.jpg"},
+      citas: [
+        "Mas siempre cual vaga sombra\nAtropellándose en pos,\nNinguno de cuantos fueron,\nUn débil rastro dejó.",
+        "Yo tuve una dulce madre,\nConcediéramela el cielo,\nMas tierna, que la ternura,\nMas ángel, que mi ángel bueno.",
+        "Ya pasó la estacion de los calores,\nY lleno el rostro de áspera fiereza\nSobre los restos de las mustias flores,\nAsoma el crudo invierno su cabeza."
+      ],
+      archivos: {"epub": "libros/castro-a-mi-madre.epub", "pdf": "libros/castro-a-mi-madre.pdf"},
+      fuente: {"texto": "Vigo, Imprenta de D. Juan Compañel, 1863. Primera edición. Cuatro composiciones, firma y nota de tirada. Facsímil reproducido en Wikimedia Commons y transcripción de Wikisource contrastada con el impreso.", "url": "https://es.wikisource.org/wiki/A_mi_madre_(Rosal%C3%ADa_de_Castro)"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/mi-madre"},
+      editorial: {"es": "Ciclo completo de la edición de 1863. Incluye la firma y el aviso de la tirada de cincuenta ejemplares, no material de ediciones conmemorativas. Edición al cuidado de Clodoveo.", "en": "Complete cycle from the 1863 edition, with the signature and fifty-copy limitation, excluding material from commemorative editions. Edited by Clodoveo."},
+      parecidos: ["unamuno-poesias", "dario-cantos-de-vida-y-esperanza", "dario-azul"]
+    },
+    {
+      id: "castro-caballero-botas-azules",
+      titulo: "El caballero de las botas azules",
+      autor: "Rosalía de Castro",
+      anio: "1867",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Un duque de botas azules deslumbra a Madrid con sus extravagancias. Rosalía de Castro convierte el revuelo en una sátira de la vanidad, las convenciones literarias y el negocio de escribir.", "en": "A duke in blue boots dazzles Madrid with his eccentricities. Rosalía de Castro turns the commotion into a satire of vanity, literary conventions, and the business of writing."},
+      porque: {"es": "Empieza como un diálogo con una musa y termina poniendo patas arriba a lectores, editores y autores. En medio hay tertulias, disfraces y hasta un menú satírico.", "en": "It opens with a dialogue with a muse and ends by upending the world of readers, publishers, and writers. In between are salons, disguises, and even a satirical menu."},
+      imagen: {"src": "img/portadas/castro-caballero-botas-azules.jpg", "credito": {"es": "Modesto Brocos Gómez, Retrato de Rosalía de Castro (1880), dominio público; reproducción de Wikimedia Commons.", "en": "Modesto Brocos Gómez, Portrait of Rosalía de Castro (1880), public domain; Wikimedia Commons reproduction."}, "url": "https://commons.wikimedia.org/wiki/File:Rosalia_de_Castro-retrato.jpg"},
+      citas: [
+        "Gustar de lo nuevo no es despreciar lo viejo.",
+        "No hay función sin tarasca,\nni novela sin amores.",
+        "Eran libros del tamaño de tres pulgadas, encuadernados en terciopelo y con broches de oro."
+      ],
+      archivos: {"epub": "libros/castro-caballero-botas-azules.epub", "pdf": "libros/castro-caballero-botas-azules.pdf"},
+      fuente: {"texto": "Lugo, Imprenta de Soto Freire, 1867. Texto histórico de partida en Wikisource, contrastado con el impreso de 1867 digitalizado por la Real Academia Galega. Incluye las cuatro epístolas del capítulo VIII.", "url": "https://es.wikisource.org/wiki/El_caballero_de_las_botas_azules"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-caballero-de-las-botas-azules"},
+      editorial: {"es": "Reúne el diálogo preliminar «Un hombre y una musa» y los veinticuatro capítulos del cuento extraño. Edición al cuidado de Clodoveo.", "en": "Includes the opening dialogue “A Man and a Muse” and all twenty-four chapters of the strange tale. Edited by Clodoveo."},
+      parecidos: ["cervantes-don-quijote", "galdos-la-estafeta-romantica", "pereda-escenas-montanesas"]
+    },
+    {
+      id: "castro-domingo-ramos",
+      titulo: "El Domingo de Ramos: costumbres gallegas",
+      autor: "Rosalía de Castro",
+      anio: "1881",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Rosalía de Castro recuerda el Domingo de Ramos en Galicia: los ramos de los niños, el olor de los laureles en la iglesia y la palma que se regalaba a la novia en Vedra y Ponte Vea.", "en": "Rosalía de Castro recalls Palm Sunday in Galicia: children’s branches, the scent of laurel in church, and the palm that suitors gave their sweethearts in Vedra and Ponte Vea."},
+      porque: {"es": "La crónica mira una fiesta conocida desde los gestos de un pueblo. Contrasta las palmas, raras en Galicia, con las ramas de olivo y laurel que llenaban las iglesias.", "en": "The chronicle looks at a familiar feast through the habits of a village, contrasting palms, rare in Galicia, with the olive and laurel branches that filled its churches."},
+      imagen: {"src": "img/portadas/castro-domingo-ramos.jpg", "credito": {"es": "Duccio di Buoninsegna, Entrada en Jerusalén, reverso de la Maestà (1308–1311), Museo dell’Opera del Duomo, Siena. Dominio público, Wikimedia Commons.", "en": "Duccio di Buoninsegna, Entry into Jerusalem, reverse of the Maestà (1308–1311), Museo dell’Opera del Duomo, Siena. Public domain, Wikimedia Commons."}, "url": "https://commons.wikimedia.org/wiki/File:Maesta.Duccio._detail.jpg"},
+      citas: [
+        "Recuerdos hay en la trabajosa existencia del hombre, que son para él, como dia primaveral en medio del invierno, ó rayo de luna, cuando en oscura noche del estío rompe por entre las nubes iluminando de repente las hojas inmóviles de los árboles y el arroyo que pasa murmurando entre la sombra.",
+        "Olivos y laureles sufren con tal motivo inopinadas desnudeces, y siéntense de todas suertes maltratados y heridos de la manera brusca y despiadada con que el ladron trata lo que no es suyo.",
+        "Pocas palmas se ven ese dia en nuestros templos, elevándose como dorado penacho sobre la masa oscura de aquellas apiñadas copas de olivos y laureles, porque, escasean en esta tierra del castaño y el roble, y las pocas que existen son comunmente respetadas, como desamparadas extranjeras á las cuales hay que rodear de cuidados, para hacerles más llevadera la ausencia de la patria."
+      ],
+      archivos: {"epub": "libros/castro-domingo-ramos.epub", "pdf": "libros/castro-domingo-ramos.pdf"},
+      fuente: {"texto": "Madrid, Imprenta y Librería de Moya y Plaza, 1881, pp. 149–160 del impreso El primer loco. Cotejo de las doce caras con la transcripción de Wikisource.", "url": "https://es.wikisource.org/wiki/El_Domingo_de_Ramos"},
+      delibris: null,
+      editorial: {"es": "Crónica íntegra en tres secciones, independiente de la novela El primer loco. Edición al cuidado de Clodoveo.", "en": "Complete chronicle in three sections, distinct from the novel El primer loco. Edited by Clodoveo."},
+      parecidos: ["cervantes-don-quijote", "pereda-escenas-montanesas", "galdos-la-estafeta-romantica"]
+    },
+    {
+      id: "castro-el-primer-loco",
+      titulo: "El primer loco: cuento extraño",
+      autor: "Rosalía de Castro",
+      anio: "1881",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Luis lleva a su amigo Pedro a un antiguo monasterio y le cuenta la pérdida de Berenice. Entre recuerdos de amor, duelo y superstición, Pedro intenta distinguir lo que su amigo vio de lo que creyó ver.", "en": "Luis takes his friend Pedro to an old monastery and tells him how he lost Berenice. Amid memories of love, grief, and superstition, Pedro struggles to separate what his friend saw from what he believed he saw."},
+      porque: {"es": "La novela nunca deja del todo solo al narrador de su desgracia: Pedro lo escucha, le discute y pone a prueba su relato.", "en": "The novel never leaves its troubled storyteller entirely alone: Pedro listens, challenges him, and tests his account."},
+      imagen: {"src": "img/portadas/castro-el-primer-loco.jpg", "credito": {"es": "Caspar David Friedrich, Abadía en el robledal, 1809–1810, Alte Nationalgalerie, Berlín. Dominio público; Wikimedia Commons.", "en": "Caspar David Friedrich, The Abbey in the Oakwood, 1809–1810, Alte Nationalgalerie, Berlin. Public domain; Wikimedia Commons."}, "url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Abtei_im_Eichwald_-_Google_Art_Project.jpg"},
+      citas: [
+        "Brevísimos eran los renglones, pero de sobra compendiosos.",
+        "Al oír semejante pregunta empecé a temblar y permanecí mudo.",
+        "La vida del pobre demente fue breve, y dulces sus postrimerías."
+      ],
+      archivos: {"epub": "libros/castro-el-primer-loco.epub", "pdf": "libros/castro-el-primer-loco.pdf"},
+      fuente: {"texto": "Madrid, Imprenta y Librería de Moya y Plaza, 1881, pp. 5–148. Transcripción de Wikisource cotejada con el facsímil de la Biblioteca Nacional de España. No incluye la crónica que comienza en la p. 149.", "url": "https://es.wikisource.org/wiki/El_primer_loco"},
+      delibris: {"valor": 5, "genero": "Literatura", "url": "https://www.delibris.org/es/el-primer-loco"},
+      editorial: {"es": "Cuerpo de la novela en cuatro secciones, con la nota original de la p. 89 y la data final de Lestrobe. Edición al cuidado de Clodoveo.", "en": "The novel in four sections, with the original note on p. 89 and the closing dateline from Lestrobe. Edited by Clodoveo."},
+      parecidos: ["cervantes-don-quijote", "galdos-marianela", "pereda-penas-arriba"]
+    },
+    {
+      id: "castro-las-literatas",
+      titulo: "Las literatas: carta a Eduarda",
+      autor: "Rosalía de Castro",
+      anio: "1865",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Nicanora escribe a Eduarda para advertirle qué le espera si publica: burlas, sospechas y hasta que le atribuyan sus páginas al marido. Rosalía de Castro convierte esa advertencia en una sátira.", "en": "Nicanora writes to warn Eduarda what will happen if she publishes: ridicule, suspicion, and even credit for her work going to her husband. Rosalía de Castro turns the warning into satire."},
+      porque: {"es": "La carta pasa de un barbero que pretende publicar una novela a una escritora a la que ni siquiera creen autora de sus libros. La nota final añade otro giro: Rosalía finge haber encontrado la carta.", "en": "The letter moves from a barber eager to publish a novel to a woman whose books no one believes she wrote. The signed postscript adds a twist: Rosalía pretends she found the letter."},
+      imagen: {"src": "img/portadas/castro-las-literatas.jpg", "credito": {"es": "Johannes Vermeer, Mujer escribiendo (hacia 1665), National Gallery of Art, Washington (1962.10.1), reproducción CC0.", "en": "Johannes Vermeer, A Lady Writing (c. 1665), National Gallery of Art, Washington (1962.10.1), CC0 reproduction."}, "url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer,_A_Lady_Writing,_c._1665,_NGA_46437.jpg"},
+      citas: [
+        "Las musas se han desencadenado.",
+        "¡De tal modo le cargan pecados que no ha cometido!",
+        "Paseándome un día por las afueras de la ciudad, hallé una pequeña cartera que contenía esta carta."
+      ],
+      archivos: {"epub": "libros/castro-las-literatas.epub", "pdf": "libros/castro-las-literatas.pdf"},
+      fuente: {"texto": "Almanaque de Galicia para 1866, año III, Lugo, Imprenta de Soto Freire, impreso en 1865, pp. 56–58. Facsímil de la Biblioteca de Galicia; transcripción de Wikisource contrastada con las tres caras.", "url": "https://es.wikisource.org/wiki/Las_literatas"},
+      delibris: null,
+      editorial: {"es": "Carta completa y nota final firmada. El almanaque corresponde a 1866 y lleva pie de imprenta de 1865. Edición al cuidado de Clodoveo.", "en": "Complete letter and its signed postscript. The almanac is for 1866 and was printed in 1865. Edited by Clodoveo."},
+      parecidos: ["cervantes-don-quijote", "galdos-la-estafeta-romantica", "pereda-escenas-montanesas"]
+    },
+    {
+      id: "ferran-la-pereza",
+      titulo: "La pereza: colección de cantares",
+      autor: "Augusto Ferrán y Forniés",
+      anio: "1871",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "Una composición inicial y 141 cantares de Augusto Ferrán. La voz breve de la copla pasa por la memoria, el cansancio, el amor y el paso de los días. Los versos de apertura distinguen una «pereza activa», el descanso que piensa y sueña.", "en": "An opening poem and 141 songs by Augusto Ferrán. The short forms turn to memory, weariness, love, and passing days, opening with praise of an “active idleness”, a rest that thinks and dreams."},
+      porque: {"es": "Alterna coplas de tres y cuatro versos con seguidillas. Las notas conservan ejemplos populares que ayudan a oír de dónde vienen esos ritmos.", "en": "Three- and four-line songs alternate with seguidillas. The historical notes retain folk examples that help readers hear where those rhythms come from."},
+      imagen: {"src": "img/portadas/ferran-la-pereza.jpg", "credito": {"es": "Jean-Honoré Fragonard, Joven leyendo, hacia 1769. National Gallery of Art, Washington, 1961.16.1; reproducción CC0.", "en": "Jean-Honoré Fragonard, Young Girl Reading, c. 1769. National Gallery of Art, Washington, 1961.16.1; CC0 reproduction."}, "url": "https://commons.wikimedia.org/wiki/File:Jean_Honor%C3%A9_Fragonard,_Young_Girl_Reading,_c._1769,_NGA_46303.jpg"},
+      citas: [
+        "Hay una pereza activa\nque mientras descansa piensa,\nque calla porque se vence,\nque duerme pero que sueña.",
+        "Es tanta la confusión\nque oculto dentro del pecho,\nque ya no sé mis pesares\ndistinguir de los ajenos.",
+        "El amor que el egoísta\ntiene a su propia persona,\nes como el humo del fuego,\nque no calienta y ahoga."
+      ],
+      archivos: {"epub": "libros/ferran-la-pereza.epub", "pdf": "libros/ferran-la-pereza.pdf"},
+      fuente: {"texto": "La pereza, publicada en 1871. Sección de las Obras completas, Madrid, La España Moderna, [1893], transcrita por la Biblioteca Virtual Miguel de Cervantes. Citas comprobadas en la composición inicial y los cantares I y CXL.", "url": "https://www.cervantesvirtual.com/obra-visor/obras-completas--2/html/fee6bb1c-82b1-11df-acc7-002185ce6064_4.html"},
+      delibris: null,
+      editorial: {"es": "Cuerpo íntegro de la sección titulada La pereza, con sus notas 2 y 3. No repite La soledad ni la reseña de Bécquer. Edición al cuidado de Clodoveo.", "en": "Complete text of the section entitled La pereza, including notes 2 and 3. Does not repeat La soledad or Bécquer’s review. Edited by Clodoveo."},
+      parecidos: ["unamuno-poesias", "dario-cantos-de-vida-y-esperanza", "dario-azul"]
+    },
+    {
+      id: "baro-cuentos-hogar-1883",
+      titulo: "Cuentos del hogar",
+      autor: "Teodoro Baró",
+      anio: "1883",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Dieciocho piezas para lectores jóvenes: un recuerdo en verso del hogar, animales parlantes, niños curiosos y un viento que discute con una montaña y el mar.", "en": "Eighteen pieces for young readers: a memory of home in verse, talking animals, inquisitive children, and a wind that argues with a mountain and the sea."},
+      porque: {"es": "Baró pasa de los diálogos entre animales a las travesuras de niños, e intercala versos que a veces rematan el cuento contando algo más.", "en": "Baró moves from talking animals to children getting into mischief, and works in verses that sometimes tell a little more than the end of the tale."},
+      imagen: {"src": "img/portadas/baro-cuentos-hogar-1883.jpg", "credito": {"es": "Judith Leyster, Dos niños con un gato, Rijksmuseum (SK-C-1846). Dominio público.", "en": "Judith Leyster, Two Children with a Cat, Rijksmuseum (SK-C-1846). Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Judith_Leyster_-_Twee_kinderen_met_een_kat_-_SK-C-1846_-_Rijksmuseum.jpg"},
+      citas: [
+        "Don Narices era un perro honrado.",
+        "Inés besó repetidas veces con efusión a su hija.",
+        "El viento despertó aterido en la cima de la montaña más alta de la tierra, siempre cubierta de nieve."
+      ],
+      archivos: {"epub": "libros/baro-cuentos-hogar-1883.epub", "pdf": "libros/baro-cuentos-hogar-1883.pdf"},
+      fuente: {"texto": "Barcelona, Librería de Juan y Antonio Bastinos, 1883. Biblioteca Virtual Miguel de Cervantes, ark:/59851/bmc2f7n0, fondo Carmen Bravo Villasante.", "url": "https://www.cervantesvirtual.com/obra/cuentos-del-hogar--0/"},
+      delibris: null,
+      editorial: {"es": "Dieciocho piezas, con versos y cuatro secciones internas. Texto de Baró, no del libro homónimo de Antonio de Trueba. La cubierta es nueva; no se reproducen los grabados interiores. Edición al cuidado de Clodoveo.", "en": "Eighteen pieces, with verses and four internal sections. This is Baró, not Antonio de Trueba’s book of the same name. The cover is new; the interior engravings are not reproduced. Edited by Clodoveo."},
+      parecidos: ["pereda-escenas-montanesas", "cervantes-don-quijote", "galdos-marianela"]
+    },
+    {
+      id: "barrantes-baladas-espanolas-1865",
+      titulo: "Baladas españolas",
+      autor: "Vicente Barrantes",
+      anio: "1865",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Treinta y seis baladas de Vicente Barrantes que cruzan leyendas, romances históricos, escenas de costumbres y poesía amorosa. La edición de 1865 conserva los prólogos, notas y el artículo crítico que cierra el libro.", "en": "Thirty-six ballads by Vicente Barrantes that bring together legends, historical romances, scenes of everyday life, and love poetry. This 1865 edition also includes the prefaces, notes, and concluding critical essay."},
+      porque: {"es": "El autor declara qué tomó de Goethe, Victor Hugo o Walter Scott. En «El ciprés del Buen Retiro», hace que un árbol recuerde en voz alta las culpas del palacio.", "en": "Barrantes openly discusses what he borrowed from Goethe, Victor Hugo, and Walter Scott. In “El ciprés del Buen Retiro,” a tree recalls the palace’s sins aloud."},
+      imagen: {"src": "img/portadas/barrantes-baladas-espanolas-1865.jpg", "credito": {"es": "Cristóbal Férriz Sicilia, Estanque del Retiro (1880), Museo Nacional del Prado. Dominio público.", "en": "Cristóbal Férriz Sicilia, Pond of the Retiro (1880), Museo Nacional del Prado. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Estanque_del_Retiro_F%C3%A9rriz.jpg"},
+      citas: [
+        "Si vale poco la ofrenda, la engrandece la intención.",
+        "Este libro es un adiós a la poesía, y nada más.",
+        "Necesitaba el autor cantar, y para que alguno le escuche ha pedido a las literaturas estranjeras de prestado una fórmula y un género."
+      ],
+      archivos: {"epub": "libros/barrantes-baladas-espanolas-1865.epub", "pdf": "libros/barrantes-baladas-espanolas-1865.pdf"},
+      fuente: {"texto": "Madrid, edición del autor, Imprenta de Prudencio Cuartero, 1865. Biblioteca Virtual Miguel de Cervantes, ark:/59851/bmchm550, ejemplar de la Universidad de Barcelona.", "url": "https://www.cervantesvirtual.com/obra/baladas-espanolas--0/"},
+      delibris: null,
+      editorial: {"es": "Segunda edición, con el prólogo de Luis de Eguilaz y el artículo de Agustín Bonnat. Treinta y seis baladas, notas e índice del impreso. Edición al cuidado de Clodoveo.", "en": "Second edition, with Luis de Eguilaz’s preface and Agustín Bonnat’s essay. Thirty-six ballads, notes, and the print index. Edited by Clodoveo."},
+      parecidos: ["trueba-narraciones-populares", "ferran-la-soledad", "ferran-la-pereza"]
+    },
+    {
+      id: "trueba-cuentos-hogar",
+      titulo: "Cuentos del hogar",
+      autor: "Antonio de Trueba",
+      anio: "1916",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Once relatos de Antonio de Trueba sobre la vida familiar, las costumbres de aldea y los vínculos con la tierra. El volumen cierra con una semblanza del autor escrita por Lucien Louis-Lande y traducida por Trueba.", "en": "Eleven stories by Antonio de Trueba about family life, village customs, and attachment to home. The volume closes with Lucien Louis-Lande’s portrait of the author, translated by Trueba."},
+      porque: {"es": "Trueba alterna el humor de pueblo con escenas de pérdida y esperanza. El apéndice permite leer al autor desde afuera y ver en qué no está de acuerdo con su biógrafo.", "en": "Trueba alternates village humor with scenes of loss and hope. The appendix provides an outside view of the author and shows where he disagrees with his biographer."},
+      imagen: {"src": "img/portadas/trueba-cuentos-hogar.jpg", "credito": {"es": "Darío de Regoyos, Los almendros en flor (1902), Museo Carmen Thyssen. Dominio público, Wikimedia Commons.", "en": "Darío de Regoyos, Almond Trees in Blossom (1902), Museo Carmen Thyssen. Public domain, Wikimedia Commons."}, "url": "https://commons.wikimedia.org/wiki/File:Dar%C3%ADo_de_Regoyos_-_Los_almendros_en_flor_(1902).jpg"},
+      citas: [
+        "Eran frecuentes mis escapatorias de la villa a la aldea natal, adonde me estaban siempre llamando la familia, los amigos, los recuerdos de la niñez y mi afición a la vida campesina.",
+        "Era el rector o párroco de Cegama lo más bendito y glorioso que había bajo la capa del cielo.",
+        "El estudio con que me ha honrado la Revue des Deux Mondes me ahorra, con grandes ventajas, el trabajo de una autobiografía, en que, naturalmente, la modestia (¡no faltaba más que yo no me calificase de modesto!) había de excluir todo juicio de mis merecimientos como hombre y como escritor."
+      ],
+      archivos: {"epub": "libros/trueba-cuentos-hogar.epub", "pdf": "libros/trueba-cuentos-hogar.pdf"},
+      fuente: {"texto": "Madrid, Librería de Antonio Rubiños, 1916. Biblioteca Virtual Miguel de Cervantes, ark:/59851/bmchh6f9. Apéndice: estudio de Lucien Louis-Lande (1847–1880), traducido y anotado por Antonio de Trueba.", "url": "https://www.letrasgalegas.org/obra/cuentos-del-hogar--1/"},
+      delibris: null,
+      editorial: {"es": "Edición completa del volumen de Trueba de 1916; no es el libro homónimo de Teodoro Baró. Conserva las notas y la atribución del apéndice. Edición al cuidado de Clodoveo.", "en": "Complete 1916 Trueba volume, distinct from Teodoro Baró’s book of the same name. Retains the notes and the appendix credit. Edited by Clodoveo."},
+      parecidos: ["pereda-escenas-montanesas", "galdos-marianela", "cervantes-don-quijote"]
+    },
+    {
+      id: "trueba-narraciones-populares",
+      titulo: "Narraciones populares",
+      autor: "Antonio de Trueba",
+      anio: "1874",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Catorce narraciones de Antonio de Trueba que reelaboran cuentos y leyendas de tradición oral. Hay curas, animales, vecinos y santos convertidos en personajes de relatos de humor y enseñanza.", "en": "Fourteen narratives by Antonio de Trueba reworking orally transmitted stories and legends. Priests, animals, villagers, and saints become characters in tales of humor and moral instruction."},
+      porque: {"es": "La dedicatoria cuenta por qué el autor eligió el nombre «narraciones» y qué se permitió cambiar al llevar a la página los cuentos que había oído.", "en": "The dedication explains why Trueba chose to call these pieces “narratives” and what liberties he took in turning the stories he had heard into written tales."},
+      imagen: {"src": "img/portadas/trueba-narraciones-populares.jpg", "credito": {"es": "Joaquín Agrasot, Viejo leyendo un libro. Dominio público, Wikimedia Commons.", "en": "Joaquín Agrasot, Old Man Reading a Book. Public domain, Wikimedia Commons."}, "url": "https://commons.wikimedia.org/wiki/File:Viejo_leyendo_un_libro_-_Joaqu%C3%ADn_Agrasot.jpg"},
+      citas: [
+        "Las campanas de Barajas se hacían astillas a fuerza de repicar.",
+        "El recibimiento que hicieron a los dos viajeros desconocidos no pudo ser más afectuoso.",
+        "Allá, sobre las cumbres de Ordunte, se ponía oscuro, oscuro el cielo, brillaba el relámpago y rugía la tempestad."
+      ],
+      archivos: {"epub": "libros/trueba-narraciones-populares.epub", "pdf": "libros/trueba-narraciones-populares.pdf"},
+      fuente: {"texto": "Madrid, A. Jubera, 1874. Biblioteca Virtual Miguel de Cervantes, ark:/59851/bmcr7886; ejemplar de la Biblioteca General de la Universidad de Alicante, FL FA/044.", "url": "https://www.letrasgalegas.org/obra/narraciones-populares--0/"},
+      delibris: null,
+      editorial: {"es": "Dedicatoria a Eduardo Bustillo, catorce relatos y seis notas originales. Distinta de Cuentos populares y Nuevos cuentos populares. Edición al cuidado de Clodoveo.", "en": "Dedication to Eduardo Bustillo, fourteen tales, and six original notes. Distinct from Cuentos populares and Nuevos cuentos populares. Edited by Clodoveo."},
+      parecidos: ["pereda-escenas-montanesas", "cervantes-don-quijote", "galdos-marianela"]
+    },
+    {
+      id: "trueba-pravia-fabulas-educacion-1850",
+      titulo: "Fábulas de la educación",
+      autor: "Antonio de Trueba y Carlos de Pravia",
+      anio: "1850",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Cincuenta y seis fábulas en verso de Antonio de Trueba y Carlos de Pravia. Abre con un prólogo sobre Esopo y mezcla historias originales con versiones o imitaciones acreditadas de otros fabulistas.", "en": "Fifty-six verse fables by Antonio de Trueba and Carlos de Pravia. A preface about Aesop leads into original stories alongside credited translations and imitations of other fabulists."},
+      porque: {"es": "En «Dime con quién andas», un gorrión aprende a cantar con los ruiseñores y a graznar con los cuervos. En «Suerte común», un mendigo y un rey se quejan con el mismo estribillo.", "en": "In one fable, a sparrow learns to sing with nightingales and to caw with crows. In another, a beggar and a king complain in the very same refrain."},
+      imagen: {"src": "img/portadas/trueba-pravia-fabulas-educacion-1850.jpg", "credito": {"es": "J. J. Grandville, La chauve-souris et les deux belettes, Fables de La Fontaine, H. Fournier, 1838-1840. Bibliothèque nationale de France, dominio público.", "en": "J. J. Grandville, The Bat and the Two Weasels, La Fontaine’s Fables, H. Fournier, 1838-1840. Bibliothèque nationale de France, public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Grandville_-_Fables_de_La_Fontaine_-_02-05_._La_Chauve-souris_et_les_Deux_Belettes.jpg"},
+      citas: [
+        "El dar consejos con saber profundo es la cosa más fácil de este mundo.",
+        "Yo siempre por cierto tuve que en la humildad hay ventaja: el que más sube más baja y el que más baja más sube.",
+        "Criticar, cualquiera sabe, pintar, ya es cosa distinta."
+      ],
+      archivos: {"epub": "libros/trueba-pravia-fabulas-educacion-1850.epub", "pdf": "libros/trueba-pravia-fabulas-educacion-1850.pdf"},
+      fuente: {"texto": "Madrid, Imprenta del Colegio de Sordo-Mudos, 1850. Biblioteca Nacional de España, ejemplar 1000600287, facsímil Biblioteca Virtual Miguel de Cervantes, ark:/59851/bmcd79v4.", "url": "https://www.cervantesvirtual.com/obra/fabulas-de-la-educacion--0/"},
+      delibris: null,
+      editorial: {"es": "Primera edición, con las fábulas I a LVI, las firmas impresas T./P., tres notas e índice. La portada acredita a ambos autores. Edición al cuidado de Clodoveo.", "en": "First edition, containing fables I through LVI, printed T./P. signatures, three notes, and the index. Both writers receive title-page credit. Edited by Clodoveo."},
+      parecidos: ["trueba-narraciones-populares", "baro-cuentos-hogar-1883", "perrault-cuentos-de-hadas-baro-1883"]
+    },
+    {
+      id: "caballero-el-ex-voto-1863",
+      titulo: "El ex-voto",
+      autor: "Fernán Caballero (Cecilia Böhl de Faber)",
+      anio: "1863",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Dos viajeros ingleses recorren Andalucía y observan la fiesta de la Cruz. Fernán Caballero contrapone sus interpretaciones a las historias y creencias que oyen en el camino.", "en": "Two English travelers tour Andalusia and observe the Festival of the Cross. Fernán Caballero contrasts their interpretations with the stories and beliefs they encounter along the way."},
+      porque: {"es": "El patio en fiesta y el lenguaje que los niños atribuyen a cada pájaro permiten ver a la autora escuchando a sus personajes, antes de entrar en la discusión de los viajeros.", "en": "The festive courtyard and the language children ascribe to every bird show the author listening to her characters before the travelers begin their debate."},
+      imagen: {"src": "img/portadas/caballero-el-ex-voto-1863.jpg", "credito": {"es": "José Domínguez Bécquer, La cruz de mayo. Dominio público, Wikimedia Commons.", "en": "José Domínguez Bécquer, The May Cross. Public domain, Wikimedia Commons."}, "url": "https://commons.wikimedia.org/wiki/File:La_cruz_de_mayo,_Jos%C3%A9_Dom%C3%ADnguez_B%C3%A9cquer.jpg"},
+      citas: [
+        "En este patio todo florecía, embalsamaba, volaba o cantaba.",
+        "La voluntad inglesa es una fuerza motriz de incalculables caballos normandos.",
+        "La posada estaba en lugar desierto, la noche tempestuosa, el camino solitario."
+      ],
+      archivos: {"epub": "libros/caballero-el-ex-voto-1863.epub", "pdf": "libros/caballero-el-ex-voto-1863.pdf"},
+      fuente: {"texto": "Madrid, Imprenta del Establecimiento de Mellado, 1863. Biblioteca Virtual Miguel de Cervantes, ark:/59851/bmcbg2k7.", "url": "https://www.cervantesvirtual.com/obra/el-ex-voto--0/"},
+      delibris: null,
+      editorial: {"es": "Relación autónoma con epígrafe, cuatro capítulos, cinco notas, nota final y advertencia editorial que cita a Donoso Cortés. Edición al cuidado de Clodoveo.", "en": "Standalone tale with an epigraph, four chapters, five notes, a concluding note, and an editorial notice quoting Donoso Cortés. Edited by Clodoveo."},
+      parecidos: ["caballero-servilon-liberalito-1863", "fernan-caballero-cuentos-adivinanzas-refranes", "trueba-narraciones-populares"]
+    },
+    {
+      id: "caballero-estrella-vandalia-pobre-dolores-1880",
+      titulo: "La estrella de Vandalia y ¡Pobre Dolores!",
+      autor: "Fernán Caballero",
+      anio: "1880",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Dos relatos de Fernán Caballero reunidos en la edición madrileña de 1880. El primero sigue a Gracia y Raimundo en Carmona; el segundo acompaña a Dolores desde una infancia marcada por la orfandad en la villa costera de Rota. Los relatos conservan coplas, leyendas, devociones y voces andaluzas.", "en": "Two stories by Fernán Caballero, collected in the 1880 Madrid edition. The first follows Gracia and Raimundo in Carmona; the second follows Dolores from an orphaned childhood in the coastal town of Rota. Both preserve Andalusian songs, legends, religious customs, and speech."},
+      porque: {"es": "Leídos juntos, los relatos permiten comparar dos paisajes muy distintos: la Carmona que mira desde lo alto y la Rota que vive junto al mar. Una misma autora muestra cómo el habla y las obligaciones de cada comunidad entran en la vida de sus personajes.", "en": "Read together, the stories let readers compare hilltop Carmona with seaside Rota. The same author shows how each community's speech and obligations shape the lives of her characters."},
+      imagen: {"src": "img/portadas/caballero-estrella-vandalia-pobre-dolores-1880.jpg", "credito": {"es": "«Fernán Caballero», retrato dibujado por Félix Badillo y Rodrigo y grabado por Arturo Carretero; publicado en La Ilustración Católica, siglo XIX. Digitalización en Wikimedia Commons (dominio público); no es la portada de 1880.", "en": "Fernán Caballero, drawn by Félix Badillo y Rodrigo and engraved by Arturo Carretero; published in La Ilustración Católica in the nineteenth century. Public-domain scan via Wikimedia Commons; not the 1880 title page."}, "url": "https://commons.wikimedia.org/wiki/File:Fern%C3%A1n_Caballero,_La_Ilustraci%C3%B3n_Cat%C3%B3lica.jpg"},
+      citas: [
+        "En obras que pertenecen al arte, condenado está lo que no tiene condiciones artísticas.",
+        "Todo en la ciudad es antiguo, bello y digno.",
+        "No he de hacer por miedo lo que no haga por cariño, Lorenzo."
+      ],
+      archivos: {"epub": "libros/caballero-estrella-vandalia-pobre-dolores-1880.epub", "pdf": "libros/caballero-estrella-vandalia-pobre-dolores-1880.pdf"},
+      fuente: {"texto": "Madrid, Establecimiento Tipográfico de Miguel Guijarro, 1880; testigo HTML completo de la Biblioteca Virtual Miguel de Cervantes, Alicante, 1999 (ark:/59851/bmcpr7r1). Citas: prólogo de J. F. Pacheco, § I_1_; La estrella, cap. I, § I_3_; ¡Pobre Dolores!, cap. VIII, § I_30_.", "url": "https://www.cervantesvirtual.com/obra/la-estrella-de-vandalia-pobre-dolores--0/"},
+      delibris: null,
+      editorial: {"es": "Edición conjunta de los dos relatos. Conserva el prólogo firmado por Joaquín Francisco Pacheco, la dedicatoria de Fernán Caballero a Dolores Tamariz, los versos y epígrafes, y las 36 notas históricas enlazadas. Edición al cuidado de Clodoveo.", "en": "Joint edition of both stories. It preserves Joaquín Francisco Pacheco's signed preface, Fernán Caballero's dedication to Dolores Tamariz, the verse and epigraphs, and all 36 linked historical notes. Edited by Clodoveo."},
+      parecidos: ["fernan-caballero-la-gaviota", "fernan-caballero-lagrimas", "pereda-escenas-montanesas"]
+    },
+    {
+      id: "caballero-sermon-bajo-naranjos-1863",
+      titulo: "Un sermón bajo naranjos",
+      autor: "Antoine de Latour; traducción y presentación de Fernán Caballero",
+      anio: "1863",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Antoine de Latour lleva a sus lectoras al Patio de los Naranjos de la catedral de Sevilla para oír un sermón dirigido a los niños del hospicio. Fernán Caballero presenta y traduce su crónica.", "en": "Antoine de Latour takes his readers into the orange-tree courtyard of Seville Cathedral to hear a sermon for children from the local orphanage. Fernán Caballero introduces and translates his account."},
+      porque: {"es": "La crónica permite ver cómo se reúne la gente: entran los niños cantando y, al terminar, el púlpito queda vacío mientras se alejan las mismas voces.", "en": "The account lets you watch the crowd gather: the children arrive singing, and the pulpit is empty when their voices fade again."},
+      imagen: {"src": "img/portadas/caballero-sermon-bajo-naranjos-1863.jpg", "credito": {"es": "Saint-Ange Henri Louis Desmaisons, La Giralda desde el Patio de los Naranjos, según François Liger. Grabado de 1812, Museo de Bellas Artes de Sevilla. Dominio público.", "en": "Saint-Ange Henri Louis Desmaisons, The Giralda from the Orange Tree Courtyard, after François Liger. 1812 engraving, Museum of Fine Arts of Seville. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:La_Giralda_desde_el_Patio_de_los_Naranjos,_Fran%C3%A7ois_Liger.jpg"},
+      citas: [
+        "Lleváis, señora, a veces a vuestras jóvenes lectoras al gran mundo y la sociedad; permitidme que yo las conduzca a oír un sermón.",
+        "Pero ya suenan a lo lejos voces infantiles.",
+        "Cuando nos pusimos de pie, el púlpito estaba vacío, y los niños emprendían la vuelta a sus Hospicios en el mismo orden, y con los mismos cantos que traían a la venida."
+      ],
+      archivos: {"epub": "libros/caballero-sermon-bajo-naranjos-1863.epub", "pdf": "libros/caballero-sermon-bajo-naranjos-1863.pdf"},
+      fuente: {"texto": "Madrid, Imprenta del Establecimiento de Mellado, 1863, pp. 119-129. BVMC ark:/59851/bmck0711. Presentación y traducción del francés por Fernán Caballero.", "url": "https://cervantesvirtual.com/obra/un-sermon-bajo-naranjos--0/"},
+      delibris: null,
+      editorial: {"es": "La introducción firmada por Fernán Caballero atribuye el artículo a Antoine de Latour y declara que lo traduce. Se conservan ambas piezas y la nota histórica. Edición al cuidado de Clodoveo.", "en": "Fernán Caballero’s signed introduction credits the article to Antoine de Latour and identifies herself as its translator. Both pieces and the historical note are retained. Edited by Clodoveo."},
+      parecidos: ["caballero-el-ex-voto-1863", "caballero-servilon-liberalito-1863", "fernan-caballero-cuentos-adivinanzas-refranes"]
+    },
+    {
+      id: "caballero-servilon-liberalito-1863",
+      titulo: "Un servilón y un liberalito, o Tres almas de Dios",
+      autor: "Fernán Caballero (Cecilia Böhl de Faber)",
+      anio: "1863",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "En el viejo castillo de El Puerto de Santa María, Leopoldo Ardaz, un joven liberal, encuentra refugio entre tres personas que ven el mundo de otra manera. La política y la fe dividen a los personajes, mientras Margarita les complica la vida con sus intervenciones.", "en": "In an old castle in El Puerto de Santa María, young liberal Leopoldo Ardaz finds refuge among three people who see the world differently. Politics and faith divide the characters, while Margarita’s interventions complicate their lives."},
+      porque: {"es": "La casa del castillo hace de contrapunto a los grandes debates: la fe y la política se discuten al lado del gazpacho que Doña Liberata está preparando cuando aparece el desconocido.", "en": "Life in the castle is a counterpoint to the big debates: faith and politics matter, but so does the gazpacho Doña Liberata is making when the stranger arrives."},
+      imagen: {"src": "img/portadas/caballero-servilon-liberalito-1863.jpg", "credito": {"es": "José Aparicio e Inglada, Desembarco de Fernando VII en el Puerto de Santa María. Museo Nacional del Romanticismo, dominio público.", "en": "José Aparicio e Inglada, Landing of Ferdinand VII at El Puerto de Santa María. National Museum of Romanticism, public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Fernandovii_puertosantamaria.jpg"},
+      citas: [
+        "Las cejas de Doña Liberata, que habían emprendido su descenso, se remontaron instantáneamente.",
+        "Las estrellas, que están más altas que la luna, brillaban alegremente, cual si alcanzasen a ver a su Criador.",
+        "Ni son todos los que están, ni están todos los que son."
+      ],
+      archivos: {"epub": "libros/caballero-servilon-liberalito-1863.epub", "pdf": "libros/caballero-servilon-liberalito-1863.pdf"},
+      fuente: {"texto": "Biblioteca Virtual Miguel de Cervantes, ark:/59851/bmc9k479: transcripción institucional basada en Madrid, Imprenta del Establecimiento de Mellado, 1863. Se contrasta con el facsímil de Mellado de 1857; no se presenta como facsímil de 1863.", "url": "https://www.cervantesvirtual.com/obra/un-servilon-y-un-liberalito-o-tres-almas-de-dios-novela--0/"},
+      delibris: null,
+      editorial: {"es": "Incluye el prólogo de Antonio Aparisi y Guijarro, ocho capítulos, seis notas y el epílogo. No se agregan otras obras del ejemplar de 1857. La BVMC publicó su propio EPUB en 2022, también basado en Mellado 1863. Esta edición es una reconstrucción propia con cotejo de 1857, no una copia de ese paquete. El informe deja constancia de las cinco enmiendas de lectura y dos reparaciones de puntuación frente a la transcripción institucional. Edición al cuidado de Clodoveo.", "en": "Includes Antonio Aparisi y Guijarro’s preface, eight chapters, six notes, and the epilogue. Other works from the 1857 bound volume are not included. The Miguel de Cervantes Virtual Library published its own EPUB in 2022, also based on the 1863 Mellado edition. This is a separate reconstruction checked against the 1857 printing, not a copy of that package. The report records five textual emendations and two punctuation repairs against the institutional transcription. Edited by Clodoveo."},
+      parecidos: ["fernan-caballero-clemencia", "fernan-caballero-la-gaviota", "trueba-narraciones-populares"]
+    },
+    {
+      id: "fernan-caballero-cuentos-adivinanzas-refranes",
+      titulo: "Cuentos, adivinanzas y refranes populares",
+      autor: "Fernán Caballero (Cecilia Böhl de Faber)",
+      anio: "1921",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Colección de tradición oral reunida por Fernán Caballero: cuentos de encantamiento y religiosos, oraciones y coplas, refranes y adivinanzas con sus soluciones.", "en": "An oral tradition collection by Fernán Caballero: fairy and religious tales, prayers and verses, proverbs, and riddles with their solutions."},
+      porque: {"es": "Se puede leer como colección de cuentos o jugar a resolver las 200 adivinas infantiles y los 138 acertijos populares antes de mirar las respuestas.", "en": "Read it as a story collection, or try the 200 children’s riddles and 138 popular puzzles before checking the solutions."},
+      imagen: {"src": "img/portadas/fernan-caballero-cuentos-adivinanzas-refranes.jpg", "credito": {"es": "Bartolomé Esteban Murillo, Niños jugando a los dados, Alte Pinakothek, Múnich. Dominio público.", "en": "Bartolomé Esteban Murillo, Young Boys Playing Dice, Alte Pinakothek, Munich. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Dados_Murillo_Munich_01.jpg"},
+      citas: [
+        "Había vez y vez una hormiguita tan primorosa, tan concertada, tan hacendosa, que era un encanto.",
+        "Una mano lava la otra, y las dos la cara.",
+        "Lo que no se empieza no se acaba."
+      ],
+      archivos: {"epub": "libros/fernan-caballero-cuentos-adivinanzas-refranes.epub", "pdf": "libros/fernan-caballero-cuentos-adivinanzas-refranes.pdf"},
+      fuente: {"texto": "Madrid, Sáenz de Jubera Hermanos, [1921], Biblioteca Virtual Miguel de Cervantes ark:/59851/bmc3f553. Laguna de las pp. 289-291 suplida con Leipzig, F. A. Brockhaus, 1878, pp. 255-258.", "url": "https://www.cervantesvirtual.com/obra/cuentos-adivinanzas-y-refranes-populares--0/"},
+      delibris: null,
+      editorial: {"es": "Edición de lectura. Se reconstruye la laguna de la transcripción de [1921] mediante el impreso de Leipzig de 1878 y se distinguen las fuentes. Edición al cuidado de Clodoveo.", "en": "Reading edition. A gap in the [1921] transcription is restored from the 1878 Leipzig printing, with the two sources identified. Edited by Clodoveo."},
+      parecidos: ["baro-cuentos-hogar-1883", "perrault-cuentos-de-hadas-baro-1883", "trueba-pravia-fabulas-educacion-1850"]
+    },
+    {
+      id: "caballero-matrimonio-bien-avenido-1863",
+      titulo: "Matrimonio bien avenido, la mujer junto al marido",
+      autor: "Fernán Caballero",
+      anio: "1863",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Narcisa y Jacinta viajan de Sevilla a Cádiz para sorprender a sus maridos en Carnaval. En doce escenas, el disfraz y las cartas cruzadas ponen a prueba el refrán del título.", "en": "Narcisa and Jacinta travel from Seville to Cádiz to surprise their husbands during Carnival. In twelve scenes, disguises and crossed letters put the title proverb to the test."},
+      porque: {"es": "La comedia sirve para elogiar el matrimonio: al ponerse la careta, las dos mujeres pueden oír lo que sus maridos no les dirían a cara descubierta.", "en": "Comedy here works in praise of marriage: behind their masks, the two women hear what their husbands would not say to their faces."},
+      imagen: {"src": "img/portadas/caballero-matrimonio-bien-avenido-1863.jpg", "credito": {"es": "Jean Laurent, El puerto de Cádiz visto desde la estación de ferrocarril, segunda mitad del siglo XIX. Fotografía de contexto, dominio público.", "en": "Jean Laurent, Port of Cádiz from the railway station, second half of the nineteenth century. Contextual photograph, public domain."}, "url": "https://commons.wikimedia.org/wiki/File:PuertoCadizsXIX.jpg"},
+      citas: [
+        "Matrimonio bien avenido, la mujer junto al marido.",
+        "Hija mía, las que como nosotras se casan con militares, tienen que llorar ausencias.",
+        "No, no; es porque adoptamos desde luego la dulce regla que encierra el proverbio de vuestras madres."
+      ],
+      archivos: {"epub": "libros/caballero-matrimonio-bien-avenido-1863.epub", "pdf": "libros/caballero-matrimonio-bien-avenido-1863.pdf"},
+      fuente: {"texto": "Madrid, Imprenta del Establecimiento de Mellado, 1863. BVMC ark:/59851/bmc6q1v5. Proverbio en acción, doce escenas.", "url": "https://www.cervantesvirtual.com/obra/matrimonio-bien-avenido-la-mujer-junto-al-marido--0/"},
+      delibris: null,
+      editorial: {"es": "Proverbio en acción completo. Distingue las acotaciones, las intervenciones y los versos; se reproduce solo la pieza, no el volumen que la contiene. Edición al cuidado de Clodoveo.", "en": "The full dramatic proverb distinguishes stage directions, dialogue and verse. It does not reproduce the volume in which it appeared. Edited by Clodoveo."},
+      parecidos: ["caballero-promesa-soldado-1863", "caballero-el-ex-voto-1863", "caballero-servilon-liberalito-1863"]
+    },
+    {
+      id: "castro-angel-y-mujer",
+      titulo: "Ángel y mujer",
+      autor: "Rosalía de Castro",
+      anio: "1865",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "En una noche quieta, un ángel encuentra a una joven inquieta y la acompaña de la angustia al descanso. Rosalía de Castro alterna sus voces con un breve cierre narrativo.", "en": "On a quiet night, an angel finds a troubled young woman and guides her from distress to rest. Rosalía de Castro alternates their voices and closes with a brief narration."},
+      porque: {"es": "Se puede leer en dos voces. El paisaje nocturno cambia con la conversación: el aire, el agua y las alas hacen visible el paso del temor al consuelo.", "en": "The poem can be read in two voices. As they speak, air, water and wings make the passage from fear to consolation visible."},
+      imagen: {"src": "img/portadas/castro-angel-y-mujer.jpg", "credito": {"es": "Fra Angelico, La Anunciación, Museo Nacional del Prado, P000015. Reproducción de dominio público, Wikimedia Commons.", "en": "Fra Angelico, The Annunciation, Museo Nacional del Prado, P000015. Public domain reproduction, Wikimedia Commons."}, "url": "https://commons.wikimedia.org/wiki/File:LaAnunciacion.FraAngelico.jpg"},
+      citas: [
+        "Todo duerme... del aire, el soplo blando\ncallado va, con temeroso vuelo\nel aroma esparciendo de las rosas;\nbrilla la luna, y sueñan con el cielo\nlos niños que reposan, contemplando\nflores, luz y pintadas mariposas.",
+        "¡Tú, fuente límpida y pura,\nbuscar sin paz ni reposo\nal áspid más venenoso\nbajo la peña más dura!",
+        "Y limpia y sin pecado\npoco después la niña se dormía,\nque cariñoso el ángel,\ncon sus alas de nácar la cubría."
+      ],
+      archivos: {"epub": "libros/castro-angel-y-mujer.epub", "pdf": "libros/castro-angel-y-mujer.pdf"},
+      fuente: {"texto": "Almanaque de Galicia para 1866, año III, Lugo, Imprenta de Soto Freire, impreso en 1865, pp. 73–77. El impreso titula la pieza «Poesía». Facsímil Galiciana y transcripción Wikisource cotejada.", "url": "https://commons.wikimedia.org/wiki/File:Almanaque_de_Galicia_para_uso_de_la_juventud_elegante_y_de_buen_tono,_1866.pdf"},
+      delibris: null,
+      editorial: {"es": "Poema completo, con cinco turnos, epílogo en cuatro versos y firma original. No es una recreación de la escena de la cubierta. Edición al cuidado de Clodoveo.", "en": "Complete poem, with five turns of speech, a four-line epilogue, and the original signature. It does not retell the scene shown on the cover. Edited by Clodoveo."},
+      parecidos: ["unamuno-poesias", "dario-cantos-de-vida-y-esperanza", "dario-azul"]
+    },
+    {
+      id: "perrault-cuentos-de-hadas-baro-1883",
+      titulo: "Cuentos de hadas",
+      autor: "Charles Perrault",
+      anio: "1883",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Once cuentos de Perrault en la versión castellana de Teodoro Baró, con sus moralejas en verso y La dicha, un cuento original del traductor.", "en": "Eleven tales by Perrault in Teodoro Baró’s Spanish translation, with their verse morals and La dicha, a tale by the translator."},
+      porque: {"es": "Justo al lado de Caperucita y Cenicienta aparecen Maese Zapirón y Meñiquín, los nombres que Baró usó para el Gato con Botas y Pulgarcito.", "en": "Alongside Red Riding Hood and Cinderella are Maese Zapirón and Meñiquín, Baró’s names for Puss in Boots and Little Thumbling."},
+      imagen: {"src": "img/portadas/perrault-cuentos-de-hadas-baro-1883.jpg", "credito": {"es": "Detalle del grabado de la introducción, p. [5] de la edición Bastinos (Barcelona, 1883). Autoría individual no determinada; la portada del volumen acredita a Vicente Urrabieta y Julián Bastinos.", "en": "Detail from the opening engraving in the introduction, p. [5] of the Bastinos edition (Barcelona, 1883). Individual attribution undetermined; the title page credits Vicente Urrabieta and Julián Bastinos."}, "url": "https://commons.wikimedia.org/wiki/File:Cuentos_de_hadas_(1883).pdf"},
+      citas: [
+        "En aquel momento golpearon con tanta fuerza la puerta, que Barba Azul se detuvo.",
+        "Y al decir estas palabras, el malvado lobo arrojose sobre Caperucita roja y se la comió.",
+        "¿En qué consiste la dicha?"
+      ],
+      archivos: {"epub": "libros/perrault-cuentos-de-hadas-baro-1883.epub", "pdf": "libros/perrault-cuentos-de-hadas-baro-1883.pdf"},
+      fuente: {"texto": "Barcelona, Librería de Juan y Antonio Bastinos, 1883. Biblioteca Nacional de España, 2/33324; Biblioteca Virtual Miguel de Cervantes, ark:/59851/bmctb124.", "url": "https://www.cervantesvirtual.com/obra/cuentos-de-hadas--0/"},
+      delibris: null,
+      editorial: {"es": "Traducción histórica de Teodoro Baró (1842-1916); también autor de La dicha. Introducción en verso atribuida a Baró, once traducciones, catorce moralejas, nota de los editores e índice. Texto sin láminas interiores. La cubierta usa un detalle del grabado introductorio, de atribución individual no determinada. Edición al cuidado de Clodoveo.", "en": "Historical translation by Teodoro Baró (1842-1916), also the author of La dicha. Verse introduction attributed to Baró, eleven translations, fourteen morals, the original publishers’ note, and the index. Text without interior plates. The cover uses a detail from the introduction’s engraving, of undetermined individual attribution. Edited by Clodoveo."},
+      parecidos: ["baro-cuentos-hogar-1883", "cervantes-don-quijote", "galdos-marianela"]
+    },
+    {
+      id: "bennett-el-as-de-las-cinco-ciudades",
+      titulo: "El as de las Cinco Ciudades",
+      autor: "Arnold Bennett",
+      anio: "1911",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Denry Machin, hijo de una costurera, crece en una ciudad alfarera de Inglaterra. Una invitación a un baile le abre puertas que sus vecinos daban por cerradas. Entre alquileres, periódicos y partidos de fútbol, convierte cada contratiempo en una ocasión para reinventarse.", "en": "Denry Machin, the son of a seamstress, grows up in an English pottery town. An invitation to a ball opens doors his neighbours thought firmly shut. From rent collecting and newspapers to football, he turns each setback into a chance to reinvent himself."},
+      porque: {"es": "Para quien disfruta de la comedia de costumbres y de un narrador que no se deja impresionar por nadie. Bennett observa con cariño y malicia cómo un pueblo industrial decide a quién admira.", "en": "For readers who enjoy a comedy of manners with a narrator who is not easily impressed. Bennett watches with affection and mischief as an industrial town decides whom to admire."},
+      imagen: {"src": "img/portadas/bennett-el-as-de-las-cinco-ciudades.jpg", "credito": {"es": "Samuel Williamson, «Vista de la fábrica de cerámica de Wedgwood en Etruria», 1838, Walker Art Gallery (WAG 7633)", "en": "Samuel Williamson, ‘View of Wedgwood’s Pottery at Etruria’, 1838, Walker Art Gallery (WAG 7633)"}, "url": "https://commons.wikimedia.org/wiki/File:Samuel_Williamson_(1792-1840)_-_View_of_Wedgwood%27s_Pottery_at_Etruria_-_WAG_7633_-_Walker_Art_Gallery.jpg"},
+      citas: [
+        "Debió el triunfo más a la osadía que al saber, y más al azar que a un plan.",
+        "«No hay como el chocolate para recobrar las fuerzas».",
+        "A ojos de su madre, Denry era culpable hasta que probaba su inocencia."
+      ],
+      archivos: {"epub": "libros/bennett-el-as-de-las-cinco-ciudades.epub", "pdf": "libros/bennett-el-as-de-las-cinco-ciudades.pdf"},
+      fuente: {"texto": "The Card: A Story of Adventure in the Five Towns, texto digital de la edición británica de Methuen; primera publicación: 1911. Original de dominio público.", "url": "https://www.gutenberg.org/ebooks/12986"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana directa del original inglés.", "en": "Spanish translation from the English original."},
+      parecidos: ["bennett-the-old-wives-tale", "dickens-the-pickwick-papers", "trollope-the-way-we-live-now"]
     }
   ],
 

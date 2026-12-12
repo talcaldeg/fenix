@@ -7242,6 +7242,206 @@
    "portada": "img/portadas/jovellanos-oracion-literatura-ciencias-1797.jpg"
   },
   {
+   "id": "castro-a-mi-madre",
+   "idioma": "es",
+   "titulo": "A mi madre: versos",
+   "autor": "Rosalía de Castro",
+   "epub": "libros/castro-a-mi-madre.epub",
+   "bytes": 366396,
+   "sha": "46cc3a04db981c231530edec0d1b38e19d07f1a5592c6f5922db48013ce40af8",
+   "portada": "img/portadas/castro-a-mi-madre.jpg"
+  },
+  {
+   "id": "castro-caballero-botas-azules",
+   "idioma": "es",
+   "titulo": "El caballero de las botas azules",
+   "autor": "Rosalía de Castro",
+   "epub": "libros/castro-caballero-botas-azules.epub",
+   "bytes": 619179,
+   "sha": "5d76f783efc77e95e7fe56c0774ef4e8abcd991c9b390676c69d685d03b5de9a",
+   "portada": "img/portadas/castro-caballero-botas-azules.jpg"
+  },
+  {
+   "id": "castro-domingo-ramos",
+   "idioma": "es",
+   "titulo": "El Domingo de Ramos: costumbres gallegas",
+   "autor": "Rosalía de Castro",
+   "epub": "libros/castro-domingo-ramos.epub",
+   "bytes": 482523,
+   "sha": "92b9d4f1c2e17814a25754577182df111798d8dea1839d3220977d732003a6d5",
+   "portada": "img/portadas/castro-domingo-ramos.jpg"
+  },
+  {
+   "id": "castro-el-primer-loco",
+   "idioma": "es",
+   "titulo": "El primer loco: cuento extraño",
+   "autor": "Rosalía de Castro",
+   "epub": "libros/castro-el-primer-loco.epub",
+   "bytes": 472632,
+   "sha": "b71ad297134f2b6d552a86b48aa072fb629d4c894b40502e406d7ed46416f01b",
+   "portada": "img/portadas/castro-el-primer-loco.jpg"
+  },
+  {
+   "id": "castro-las-literatas",
+   "idioma": "es",
+   "titulo": "Las literatas: carta a Eduarda",
+   "autor": "Rosalía de Castro",
+   "epub": "libros/castro-las-literatas.epub",
+   "bytes": 366200,
+   "sha": "cf34fa29e8897e4e62ddcc61faf2d97e266115d1c2d0e0e30cc7e55f7c4de60f",
+   "portada": "img/portadas/castro-las-literatas.jpg"
+  },
+  {
+   "id": "ferran-la-pereza",
+   "idioma": "es",
+   "titulo": "La pereza: colección de cantares",
+   "autor": "Augusto Ferrán y Forniés",
+   "epub": "libros/ferran-la-pereza.epub",
+   "bytes": 402198,
+   "sha": "1012a3c8599d3b7ea09281ba1cbfd4f473eaec7370ff06a17c131848dfdca996",
+   "portada": "img/portadas/ferran-la-pereza.jpg"
+  },
+  {
+   "id": "baro-cuentos-hogar-1883",
+   "idioma": "es",
+   "titulo": "Cuentos del hogar",
+   "autor": "Teodoro Baró",
+   "epub": "libros/baro-cuentos-hogar-1883.epub",
+   "bytes": 406334,
+   "sha": "005b96d1928968d630945841a2501fb7a13bc4e1b217f72a8e105c240967acf0",
+   "portada": "img/portadas/baro-cuentos-hogar-1883.jpg"
+  },
+  {
+   "id": "barrantes-baladas-espanolas-1865",
+   "idioma": "es",
+   "titulo": "Baladas españolas",
+   "autor": "Vicente Barrantes",
+   "epub": "libros/barrantes-baladas-espanolas-1865.epub",
+   "bytes": 448164,
+   "sha": "43998da8a37bda97d4e47b447eb217594e07f64eb781af80589d88ca4ac23355",
+   "portada": "img/portadas/barrantes-baladas-espanolas-1865.jpg"
+  },
+  {
+   "id": "trueba-cuentos-hogar",
+   "idioma": "es",
+   "titulo": "Cuentos del hogar",
+   "autor": "Antonio de Trueba",
+   "epub": "libros/trueba-cuentos-hogar.epub",
+   "bytes": 607472,
+   "sha": "1f98043cf13399d40b43c3550e44eb717089123026f5d1fc971698e3ea75448b",
+   "portada": "img/portadas/trueba-cuentos-hogar.jpg"
+  },
+  {
+   "id": "trueba-narraciones-populares",
+   "idioma": "es",
+   "titulo": "Narraciones populares",
+   "autor": "Antonio de Trueba",
+   "epub": "libros/trueba-narraciones-populares.epub",
+   "bytes": 485122,
+   "sha": "8b59361a83a04bfdf08c1d58f66e0cdb57df3c088281a9841385ad1b547c71d3",
+   "portada": "img/portadas/trueba-narraciones-populares.jpg"
+  },
+  {
+   "id": "trueba-pravia-fabulas-educacion-1850",
+   "idioma": "es",
+   "titulo": "Fábulas de la educación",
+   "autor": "Antonio de Trueba y Carlos de Pravia",
+   "epub": "libros/trueba-pravia-fabulas-educacion-1850.epub",
+   "bytes": 531524,
+   "sha": "f8574f07e5c8c04d2576bc57c500b512d4dfe4444e8431f1c496de74baa6a357",
+   "portada": "img/portadas/trueba-pravia-fabulas-educacion-1850.jpg"
+  },
+  {
+   "id": "caballero-el-ex-voto-1863",
+   "idioma": "es",
+   "titulo": "El ex-voto",
+   "autor": "Fernán Caballero (Cecilia Böhl de Faber)",
+   "epub": "libros/caballero-el-ex-voto-1863.epub",
+   "bytes": 477165,
+   "sha": "f7575cf1b78b83d70f92e67ac11f160900b6b318ff29a7605906e08626085bcc",
+   "portada": "img/portadas/caballero-el-ex-voto-1863.jpg"
+  },
+  {
+   "id": "caballero-estrella-vandalia-pobre-dolores-1880",
+   "idioma": "es",
+   "titulo": "La estrella de Vandalia y ¡Pobre Dolores!",
+   "autor": "Fernán Caballero",
+   "epub": "libros/caballero-estrella-vandalia-pobre-dolores-1880.epub",
+   "bytes": 607847,
+   "sha": "71d631086fa0aef24a145fcc99dd54d2977b9341efa855d166f4e30aacd62b5b",
+   "portada": "img/portadas/caballero-estrella-vandalia-pobre-dolores-1880.jpg"
+  },
+  {
+   "id": "caballero-sermon-bajo-naranjos-1863",
+   "idioma": "es",
+   "titulo": "Un sermón bajo naranjos",
+   "autor": "Antoine de Latour; traducción y presentación de Fernán Caballero",
+   "epub": "libros/caballero-sermon-bajo-naranjos-1863.epub",
+   "bytes": 418998,
+   "sha": "22b2f0e19bc51510b45810832d2a8293ca7f64763f0e8cc5dedebb0ab3c9a038",
+   "portada": "img/portadas/caballero-sermon-bajo-naranjos-1863.jpg"
+  },
+  {
+   "id": "caballero-servilon-liberalito-1863",
+   "idioma": "es",
+   "titulo": "Un servilón y un liberalito, o Tres almas de Dios",
+   "autor": "Fernán Caballero (Cecilia Böhl de Faber)",
+   "epub": "libros/caballero-servilon-liberalito-1863.epub",
+   "bytes": 467069,
+   "sha": "6e3a6351a22b4e76fefb8b102809302a661eeddd6bdbae935c4f5a914d4bf617",
+   "portada": "img/portadas/caballero-servilon-liberalito-1863.jpg"
+  },
+  {
+   "id": "fernan-caballero-cuentos-adivinanzas-refranes",
+   "idioma": "es",
+   "titulo": "Cuentos, adivinanzas y refranes populares",
+   "autor": "Fernán Caballero (Cecilia Böhl de Faber)",
+   "epub": "libros/fernan-caballero-cuentos-adivinanzas-refranes.epub",
+   "bytes": 466124,
+   "sha": "322cdb64b8a7e0f544dfc29ebc2fbc6094a9bcd7f600fc2453d4e332171cd176",
+   "portada": "img/portadas/fernan-caballero-cuentos-adivinanzas-refranes.jpg"
+  },
+  {
+   "id": "caballero-matrimonio-bien-avenido-1863",
+   "idioma": "es",
+   "titulo": "Matrimonio bien avenido, la mujer junto al marido",
+   "autor": "Fernán Caballero",
+   "epub": "libros/caballero-matrimonio-bien-avenido-1863.epub",
+   "bytes": 339141,
+   "sha": "6bfd62364531aa448b1f98afcb6f0f8b010dda9df6216c3b84af46ff0952aad5",
+   "portada": "img/portadas/caballero-matrimonio-bien-avenido-1863.jpg"
+  },
+  {
+   "id": "castro-angel-y-mujer",
+   "idioma": "es",
+   "titulo": "Ángel y mujer",
+   "autor": "Rosalía de Castro",
+   "epub": "libros/castro-angel-y-mujer.epub",
+   "bytes": 415131,
+   "sha": "6aac373254375be1baae074980c79600295d8f91876ad9a4f3f812e502898638",
+   "portada": "img/portadas/castro-angel-y-mujer.jpg"
+  },
+  {
+   "id": "perrault-cuentos-de-hadas-baro-1883",
+   "idioma": "es",
+   "titulo": "Cuentos de hadas",
+   "autor": "Charles Perrault",
+   "epub": "libros/perrault-cuentos-de-hadas-baro-1883.epub",
+   "bytes": 448359,
+   "sha": "d5f4b27ba26fa76616dc7c8b884f42fa00a4f7b7a7a8924179504f88e87f5961",
+   "portada": "img/portadas/perrault-cuentos-de-hadas-baro-1883.jpg"
+  },
+  {
+   "id": "bennett-el-as-de-las-cinco-ciudades",
+   "idioma": "es",
+   "titulo": "El as de las Cinco Ciudades",
+   "autor": "Arnold Bennett",
+   "epub": "libros/bennett-el-as-de-las-cinco-ciudades.epub",
+   "bytes": 578217,
+   "sha": "e71f9d637bbdb51b21ceac32c31380158ab7ec66575442d669f569b81e07d083",
+   "portada": "img/portadas/bennett-el-as-de-las-cinco-ciudades.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",

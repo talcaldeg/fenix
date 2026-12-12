@@ -1,0 +1,3 @@
+Esta edición reproduce el cuerpo de la novela *El primer loco: cuento extraño*, publicada en Madrid por la Imprenta y Librería de Moya y Plaza en 1881. Contiene las cuatro secciones de las páginas 5–148; excluye «El Domingo de Ramos», la crónica independiente que empieza en la p. 149.
+
+Se preparó con asistencia de inteligencia artificial. Se contrastó la transcripción de Wikisource con el facsímil de la Biblioteca Nacional de España. Se preservaron el cantar gallego y su nota original, omitida en el testigo digital de lectura, y la data final de Lestrobe. Los nombres, tratamientos y juicios de los personajes pertenecen a la ficción decimonónica. El texto de Rosalía de Castro es de dominio público.

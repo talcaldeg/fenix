@@ -1,0 +1,3 @@
+El texto reproduce las tres secciones de «El Domingo de Ramos», impreso en Madrid en 1881 en las páginas 149–160 del volumen *El primer loco*, como una crónica distinta de la novela. Se cotejó el facsímil de la Biblioteca Nacional de España reproducido en Wikimedia Commons con la transcripción de Wikisource.
+
+Se recompusieron las palabras y párrafos divididos entre páginas y se corrigieron tres divergencias de la transcripción respecto del impreso, sin alterar el relato. Se conservaron el título, los números de sección y los tres pasajes en cursiva. Se preparó con asistencia de inteligencia artificial y revisión editorial. El original de Rosalía de Castro es de dominio público.

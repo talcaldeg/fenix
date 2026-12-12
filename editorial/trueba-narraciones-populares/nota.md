@@ -1,0 +1,3 @@
+Se reproduce el volumen de *Narraciones populares* de Antonio de Trueba publicado por A. Jubera en Madrid en 1874, según la edición digital de la Biblioteca Virtual Miguel de Cervantes. Conserva la dedicatoria a Eduardo Bustillo, catorce narraciones y las seis notas. No es el mismo libro que *Cuentos populares* ni que *Nuevos cuentos populares*.
+
+Los santos y personajes religiosos aparecen en relatos de tradición popular, no en un tratado de doctrina. Se conservaron las secuencias y rótulos del testigo, incluso cuando hay un salto o una repetición. Se preparó con asistencia de inteligencia artificial y cotejo del texto histórico. La obra original es de dominio público.

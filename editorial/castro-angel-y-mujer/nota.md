@@ -1,0 +1,3 @@
+En el *Almanaque de Galicia para 1866*, impreso en Lugo por Soto Freire en 1865, este diálogo aparece bajo el sencillo encabezamiento «Poesía» (pp. 73–77). Se usa para la ficha el título de referencia *Ángel y mujer*.
+
+Se conserva el poema completo, incluido el cierre narrativo y la firma impresa de Rosalía Castro de Murguía. No se incluye el artículo de numismática que le sigue en la misma página. La preparación combina la transcripción de lectura, el contraste con el facsímil y asistencia de inteligencia artificial. Se han corregido dos variantes según las páginas 74 y 75 del impreso: «de pérfido enemigo» y «al áspid». Se mantiene la ortografía de lectura; no es una transcripción diplomática. El original de Rosalía de Castro es de dominio público.
