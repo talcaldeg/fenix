@@ -27634,6 +27634,94 @@ window.FENIX = {
       fuente: {"texto": "Original en español. Transcripción de Project Gutenberg n.º 53798, EPUB3. Autor y colaboradores históricos: Viana, Javier de, 1868-1926. Edición de Claudio García, 1920; obra íntegra aunque el impreso figure en las Obras de Javier de Viana. Lectura EPUB3 comprobada: 36 documentos y 43 recursos.", "url": "https://www.gutenberg.org/ebooks/53798"},
       delibris: null,
       parecidos: ["companeros-de-camino", "trabajar-bien-trabajar-por-amor", "quo-vadis"]
+    },
+    {
+      id: "bello-teoria-ritmo-metro-antiguos-1866",
+      titulo: "Teoría del ritmo i metro de los antiguos, segun don Juan María Maury (1866)",
+      autor: "Andrés Bello",
+      anio: "1866",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Andrés Bello rebate la teoría de Juan María Maury según la cual el acento gobierna toda versificación. Distingue el acento de la duración de las sílabas, compara las cadencias del hexámetro griego y latino y vuelve a leer un diálogo de san Agustín para poner a prueba la tesis de Maury.", "en": "Andrés Bello challenges Juan María Maury’s theory that accent governs all verse. He distinguishes accent from syllable length, compares the cadences of Greek and Latin hexameters, and rereads a dialogue by Augustine to test Maury’s claim."},
+      porque: {"es": "El ensayo permite oír la diferencia que discute. Bello imprime los mismos versos latinos con dos acentuaciones y reproduce el diálogo en que un maestro cambia la duración de una sílaba para que su discípulo juzgue cómo suena el verso.", "en": "The essay lets readers hear the difference it argues over. Bello prints the same Latin lines with two accent patterns and reproduces a dialogue in which a teacher changes a syllable’s length and asks his pupil to judge how the line sounds."},
+      imagen: {"src": "img/portadas/bello-teoria-ritmo-metro-antiguos-1866.jpg", "credito": {"es": "Cabecera del artículo en los Anales de la Universidad de Chile, marzo de 1866. Ejemplar de la Biblioteca del Natural History Museum, Londres; digitalizado para Biodiversity Heritage Library (202412). Dominio público.", "en": "Opening heading from Anales de la Universidad de Chile, March 1866. Natural History Museum Library, London; digitized for the Biodiversity Heritage Library (202412). Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Anales_de_la_Universidad_de_Chile_(IA_analesdelauniver2818univ).pdf"},
+      citas: [
+        "Ahora bien, la acentuacion del exámetro griego es absolutamente diversa de la del exámetro latino.",
+        "Maury imajina que todos los idiomas han sido vaciados en un mismo molde, i nada es mas contrario a la naturaleza del lenguaje i a lo que nos revela su análisis.",
+        "El acento tuvo sin duda cierta influencia en la versificacion latina, pero no la que supone Maury."
+      ],
+      archivos: {"epub": "libros/bello-teoria-ritmo-metro-antiguos-1866.epub", "pdf": "libros/bello-teoria-ritmo-metro-antiguos-1866.pdf"},
+      fuente: {"texto": "Anales de la Universidad de Chile, t. XXVIII, n.º 3, marzo de 1866, pp. [181] a 192. Ejemplar BHL 202412; folios reproducidos en las caras 187 a 198 del PDF. Citas en pp. 182, 186 y 192, respectivamente.", "url": "https://archive.org/details/analesdelauniver2818univ/page/181/mode/2up"},
+      delibris: null,
+      editorial: {"es": "Artículo póstumo íntegro en castellano, cotejado página por página. Conserva las dos notas impresas, los versos con sus marcas de acentuación latina y castellana, y los ejemplos griegos en la transliteración del original. Cubierta a partir de la cabecera impresa del artículo. Edición al cuidado de Clodoveo.", "en": "Complete posthumous Spanish article, checked page by page against the scan. It retains both printed notes, verse samples with their Latin and Spanish stress marks, and Greek examples in the source’s transliteration. The cover is based on the printed opening heading. Edited by Clodoveo."},
+      parecidos: ["bello-alocucion-poesia", "lope-de-vega-arte-nuevo-de-hacer-comedias", "lope-la-gatomaquia"]
+    },
+    {
+      id: "stevenson-pueblo-montana",
+      titulo: "Un pueblo de montaña en Francia",
+      autor: "Robert Louis Stevenson",
+      anio: "1896",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Antes de viajar con su burra, Stevenson se demora en Le Monastier: escucha los bolillos de las encajeras, conversa en las tabernas y acompaña al encargado de Caminos y Puentes. Se conservan sus cinco dibujos.", "en": "Before setting out with his donkey, Stevenson lingers in Le Monastier to hear the lacemakers, talk at the wine shops, and accompany the local roads officer. This edition includes his five drawings."},
+      porque: {"es": "Un giro de la moda inglesa pone fin a los bailes de un pueblo francés; Stevenson se pregunta cómo están unidas las dos cosas.", "en": "A change in English fashion puts an end to dancing in a French village, and Stevenson wonders how those two things are linked."},
+      imagen: {"src": "img/portadas/stevenson-pueblo-montana.jpg", "credito": {"es": "Robert Louis Stevenson, Panorama desde la casa de Morel, en Le Monastier, publicado en 1896.", "en": "Robert Louis Stevenson, Panorama from Morel’s at Le Monastier, published in 1896."}, "url": "https://commons.wikimedia.org/wiki/File:Stevenson_-_A_Mountain_Town_in_France_(1896).djvu"},
+      citas: [
+        "El camino, que va hacia el Vivarais, atraviesa el pueblo de punta a punta por una sola calle estrecha; allí se ve la fuente en que las mujeres llenan sus cántaros, y también algunas casas antiguas con puertas y frontones tallados y hierros de adorno.",
+        "La marea de la prosperidad subió y bajó, como les pasó a nuestros mineros del norte, y no dejó a nadie más rico.",
+        "Aplaza la partida una y otra vez, hora tras hora; y yo he visto que, en una de esas esperas, se le ponía el sol."
+      ],
+      archivos: {"epub": "libros/stevenson-pueblo-montana.epub", "pdf": "libros/stevenson-pueblo-montana.pdf"},
+      fuente: {"texto": "A Mountain Town in France: A Fragment, John Lane / The Bodley Head, Nueva York y Londres, 1896, pp. [15]–46 (PDF 21–52), más los cinco dibujos y el aviso editorial. Biblioteca de la Universidad de California, IA mountaintowninfr00stevrich.", "url": "https://archive.org/details/mountaintowninfr00stevrich/page/n20/mode/2up"},
+      delibris: null,
+      editorial: {"es": "Primera edición separada de 1896, íntegra con sus cinco dibujos.", "en": "The complete first separate edition of 1896 with its five drawings."},
+      parecidos: []
+    },
+    {
+      id: "sarmiento-lectura-bibliotecas-populares",
+      titulo: "Lectura sobre bibliotecas populares",
+      autor: "Domingo Faustino Sarmiento",
+      anio: "1883",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Sarmiento examina los préstamos de una biblioteca popular de Buenos Aires, compara el acceso a los libros en varios países y propone un esfuerzo americano para traducirlos y distribuirlos.", "en": "Sarmiento examines a Buenos Aires lending library’s records, compares access to books across countries and proposes an American effort to translate and distribute them."},
+      porque: {"es": "Antes de que existiera internet, Sarmiento imaginó llamar por teléfono para que una biblioteca enviara un libro a domicilio. El discurso explica qué hacía tan difícil conseguirlo.", "en": "Before the internet, Sarmiento imagined calling a library to have a book sent to one’s home. This lecture explains what made that so difficult."},
+      imagen: {"src": "img/portadas/sarmiento-lectura-bibliotecas-populares.jpg", "credito": {"es": "Portada tipográfica del impreso de 1883, Academia Argentina de Letras.", "en": "Title page of the 1883 printing, Academia Argentina de Letras."}, "url": "https://commons.wikimedia.org/wiki/File:Lectura_sobre_bibliotecas_populares_-_Domingo_F._Sarmiento-.pdf"},
+      citas: [
+        "Un municipio es un organismo vivo, con sentimientos y alma.",
+        "Una Biblioteca es una institucion y no un anexo.",
+        "Hemos de ir a la provision de libros estimulando la traduccion, pues la emigracion que nos trae brazos e industria, no nos trae libros en nuestro idioma."
+      ],
+      archivos: {"epub": "libros/sarmiento-lectura-bibliotecas-populares.epub", "pdf": "libros/sarmiento-lectura-bibliotecas-populares.pdf"},
+      fuente: {"texto": "Asociación Bernardino Rivadavia, Buenos Aires, Establecimiento Tipográfico de El Nacional, 1883. Portada PDF 1, texto completo pp./PDF 3–50, facsímil de la Academia Argentina de Letras.", "url": "https://commons.wikimedia.org/wiki/File:Lectura_sobre_bibliotecas_populares_-_Domingo_F._Sarmiento-.pdf"},
+      delibris: null,
+      editorial: {"es": "Primera edición íntegra con notas y tablas de pedidos.", "en": "Complete first edition with notes and readership figures."},
+      parecidos: []
+    },
+    {
+      id: "jovellanos-oracion-literatura-ciencias-1797",
+      titulo: "Oración sobre la necesidad de unir el estudio de la literatura al de las ciencias (1797)",
+      autor: "Gaspar Melchor de Jovellanos",
+      anio: "1797",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Jovellanos explica a los alumnos del Real Instituto Asturiano por qué las ciencias no bastan para educar el juicio. Las buenas letras, sostiene, enseñan a distinguir lo bien dicho y a poner los conocimientos al servicio de otros.", "en": "Jovellanos explains to the students of the Royal Asturian Institute why science alone cannot educate their judgment. Literature, he argues, teaches them to discern good writing and to put their knowledge at the service of others."},
+      porque: {"es": "Jovellanos compara el buen gusto con el tacto: sirve para reconocer defectos y bellezas en un escrito del mismo modo que la mano distingue la aspereza de la suavidad.", "en": "Jovellanos compares taste to touch: it finds flaws and beauties in writing just as the hand distinguishes roughness from smoothness."},
+      imagen: {"src": "img/portadas/jovellanos-oracion-literatura-ciencias-1797.jpg", "credito": {"es": "Francisco de Goya y Lucientes, Gaspar Melchor de Jovellanos, 1798. Óleo sobre lienzo. Museo Nacional del Prado, P003236. Reproducción en Wikimedia Commons, PD-Art.", "en": "Francisco de Goya y Lucientes, Gaspar Melchor de Jovellanos, 1798. Oil on canvas. Museo Nacional del Prado, P003236. Wikimedia Commons reproduction, PD-Art."}, "url": "https://commons.wikimedia.org/wiki/File:Retrato_de_Jovellanos.jpg"},
+      citas: [
+        "Si las ciencias esclarecen el espíritu, la literatura le adorna; si aquellas le enriquecen, esta pule y avalora sus tesoros; las ciencias rectifican el juicio y le dan exactitud y firmeza; la literatura le da discernimiento y gusto, y le hermosea y perfecciona.",
+        "¿Y de qué servirá que atesoréis muchas verdades, si no las sabéis comunicar?",
+        "Ahora bien; para comunicar la verdad es menester persuadirla, y para persuadirla hacerla amable."
+      ],
+      archivos: {"epub": "libros/jovellanos-oracion-literatura-ciencias-1797.epub", "pdf": "libros/jovellanos-oracion-literatura-ciencias-1797.pdf"},
+      fuente: {"texto": "Real Instituto Asturiano, Gijón, abril de 1797. Texto de Obras Completas de Jovellanos, Universidad de Oviedo, ficha 13-391-01. Citas: bloques de lectura 8, 21 y 22 después de «Señores:».", "url": "https://www.unioviedo.es/jovellanos/index.php/publicaciones/oracion-sobre-la-necesidad-de-unir-el-estudio-de-la-literatura-al-de-las-ciencias/"},
+      delibris: null,
+      editorial: {"es": "Discurso completo según la transcripción de la Universidad de Oviedo. Incluye el saludo y la exhortación final sobre la ética. Edición al cuidado de Clodoveo.", "en": "The complete address as transcribed by the University of Oviedo, including the opening salutation and the final appeal for the study of ethics. Edited by Clodoveo."},
+      parecidos: ["bello-discurso-inaugural-universidad-de-chile", "hostos-educacion-cientifica-de-la-mujer", "lastarria-discurso-sociedad-literaria"]
     }
   ],
 

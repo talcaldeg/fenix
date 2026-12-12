@@ -291,10 +291,16 @@ def bajar_cuadro(cuadro: Path, archivo: str) -> None:
             return  # sin red o Commons caído: queda el del paquete
         raise RuntimeError(f"no se pudo bajar el cuadro de {baja} ({e})")
     motivo = None
+    # Un PDF, DjVu o TIFF de Commons es un libro escaneado: su miniatura es la primera página (en
+    # blanco o la tapa), no la lámina que el encuadernador recortó. Si el paquete trae una imagen,
+    # vale esa (Stevenson y Bello, lote 11-dic-2026: portadas en blanco y de papel jaspeado).
+    varias_paginas = urllib.parse.unquote(archivo).lower().endswith((".pdf", ".djvu", ".tif", ".tiff"))
     try:
         with Image.open(cuadro) as viejo:
             w, h = viejo.size
-        if w < 1200 and h < 1800 and nuevo.width > w:
+        if varias_paginas:
+            pass
+        elif w < 1200 and h < 1800 and nuevo.width > w:
             motivo = f"el del paquete mide {w}x{h}"
         elif abs(w / h - nuevo.width / nuevo.height) > 0.03 * nuevo.width / nuevo.height:
             motivo = f"el del paquete ({w}x{h}) no calza con la proporción del de Commons"
