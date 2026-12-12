@@ -179,6 +179,35 @@ def revisar_textos_aparte(nav, base, raiz):
     return fallas
 
 
+def revisar_citas_rapidas(nav, base):
+    """Abrir #citas no congela un celular lento (12-dic-2026): con CPU x4, la sección Citas no deja una tarea larga de
+    más de ~1 s (desordenarCitas era cuadrático y la dejaba pegada 5,6 s) y termina pintando todas las citas que anuncia."""
+    fallas = []
+    ctx = nav.new_context(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True, service_workers="block")
+    pg = ctx.new_page()
+    pg.add_init_script("""window.__largas = []; new PerformanceObserver(l => { for (const e of l.getEntries())
+        __largas.push([e.startTime, e.duration]); }).observe({ type: 'longtask', buffered: true });""")
+    ctx.new_cdp_session(pg).send("Emulation.setCPUThrottlingRate", {"rate": 4})
+    try:
+        pg.goto(f"{base}#inicio")
+        esperar_red(pg)
+        pg.wait_for_timeout(1500)
+        t0 = pg.evaluate("performance.now()")
+        pg.evaluate("location.hash = '#citas'")
+        pg.wait_for_function("() => document.querySelectorAll('#listaCitas .cita').length > 0", timeout=60000)
+        pg.wait_for_timeout(4000)
+        peor = pg.evaluate(f"Math.round(Math.max(0, ...__largas.filter(([t]) => t >= {t0}).map(([, d]) => d)))")
+        if peor > 1000:
+            fallas.append(f"citas: abrir #citas con CPU x4 deja una tarea larga de {peor} ms (máximo ~1.000)")
+        n, cuenta = pg.evaluate("[document.querySelectorAll('#listaCitas .cita').length, document.querySelector('#cCuenta').textContent]")
+        if not re.match(rf"{n}\D", cuenta.replace(".", "")):
+            fallas.append(f"citas: se pintaron {n} citas y la cuenta dice «{cuenta}»")
+    except Exception as e:
+        fallas.append(f"citas: no se pudo medir ({str(e).splitlines()[0]})")
+    ctx.close()
+    return fallas
+
+
 def revisar(raiz, capturas=None):
     try:
         from playwright.sync_api import sync_playwright
@@ -1113,6 +1142,7 @@ def revisar_lector(nav, base, raiz):
     fallas += [f"lector sin conexión: error de JavaScript: {e}" for e in errores]
     ctx.close()
     fallas += revisar_textos_aparte(nav, base, raiz)
+    fallas += revisar_citas_rapidas(nav, base)
     for w, h in [(390, 844), (360, 740)]:
         fallas += revisar_paginas(nav, base, libro, w, h)
     fallas += revisar_notas_largas(nav, base, 390, 844)

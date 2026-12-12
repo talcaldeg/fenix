@@ -10708,26 +10708,44 @@ function iniciar(){
   // Sección Citas: orden al azar en cada visita (con semilla fija mientras dura la página, para que
   // el orden no salte al escribir en el buscador) y nunca dos citas seguidas del mismo libro, si se
   // puede. En cada paso se sortea el libro, pesado por las citas que le quedan, entre los que no son
-  // el anterior y no dejan el resto imposible de intercalar.
+  // el anterior; si un libro tiene más de la mitad de lo que queda, sale él (si no, el resto ya no se
+  // puede intercalar). Lineal o casi (12-dic-2026): el sorteo va por un árbol de Fenwick y el libro mayor
+  // por cubetas de largo; la versión que recorría todos los libros en cada paso congelaba 5,6 s el
+  // celular (CPU x4) al abrir #citas.
   const semillaCitas = (Math.random() * 2 ** 32) >>> 0;
   function desordenarCitas(xs){
     let s = semillaCitas;
     const azar = () => { s = (s + 0x6D2B79F5) >>> 0; let x = Math.imul(s ^ (s >>> 15), 1 | s); x ^= x + Math.imul(x ^ (x >>> 7), 61 | x); return ((x ^ (x >>> 14)) >>> 0) / 4294967296; };
     const g = new Map(); xs.forEach(x => { if (!g.has(x.l)) g.set(x.l, []); g.get(x.l).push(x); });
-    const grupos = [...g.values()];
+    const grupos = [...g.values()], G = grupos.length;
     grupos.forEach(a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(azar() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } });
-    const r = []; let previo = null, quedan = xs.length;
+    // Fenwick: peso[] suma las citas que le quedan a cada libro; buscar(t) da el libro donde cae el tiro t.
+    const peso = new Float64Array(G + 1);
+    const sumar = (i, d) => { for (i++; i <= G; i += i & -i) peso[i] += d; };
+    const buscar = t => { let i = 0; for (let k = 1 << 31 - Math.clz32(G || 1); k; k >>= 1) if (i + k <= G && peso[i + k] <= t) { t -= peso[i + k]; i += k; } return Math.min(i, G - 1); };
+    grupos.forEach((a, i) => sumar(i, a.length));
+    // porLargo[n]: libros a los que les quedan n citas; «mayor» solo baja, así que recorrerlo es lineal.
+    let mayor = Math.max(0, ...grupos.map(a => a.length));
+    const porLargo = Array.from({ length: mayor + 1 }, () => new Set());
+    grupos.forEach((a, i) => porLargo[a.length].add(i));
+    const r = []; let previo = -1, quedan = xs.length;
     while (quedan) {
-      const vivos = grupos.filter(a => a.length);
-      // Tras sacar uno de «a», el resto (quedan - 1) se puede intercalar si ningún libro pasa de la mitad
-      // (y «a», que queda como anterior, tampoco puede abrir lo que sigue).
-      const sirve = a => vivos.every(b => { const n = b === a ? b.length - 1 : b.length; return b === a ? 2 * n <= quedan - 1 : 2 * n <= quedan; });
-      let cand = vivos.filter(a => a !== previo && sirve(a));
-      if (!cand.length) cand = vivos.filter(a => a !== previo);
-      if (!cand.length) cand = vivos;
-      let tiro = azar() * cand.reduce((m, a) => m + a.length, 0), elegido = cand[cand.length - 1];
-      for (const a of cand) { tiro -= a.length; if (tiro < 0) { elegido = a; break; } }
-      r.push(elegido.pop()); previo = elegido; quedan--;
+      while (mayor && !porLargo[mayor].size) mayor--;
+      const forzado = 2 * mayor > quedan ? porLargo[mayor].values().next().value : -1;
+      let elegido;
+      if (forzado >= 0 && forzado !== previo) elegido = forzado;
+      else {
+        // El anterior queda fuera del sorteo, salvo que sea el único con citas.
+        const fuera = previo >= 0 && quedan > grupos[previo].length ? grupos[previo].length : 0;
+        if (fuera) sumar(previo, -fuera);
+        elegido = buscar(azar() * (quedan - fuera));
+        if (fuera) sumar(previo, fuera);
+      }
+      const a = grupos[elegido];
+      porLargo[a.length].delete(elegido); sumar(elegido, -1);
+      r.push(a.pop());
+      if (a.length) porLargo[a.length].add(elegido);
+      previo = elegido; quedan--;
     }
     return r;
   }
@@ -10738,10 +10756,19 @@ function iniciar(){
     const q = sin($("#cBuscar").value.trim()), cat = $("#cCategoria").value;
     const cs = desordenarCitas(citas().filter(({ c, l }) => (!cat || l.categoria === cat) && (!q || sin(c + " " + l.titulo + " " + l.autor).includes(q))));
     $("#cCuenta").textContent = cs.length === 1 ? t("cit.cuenta1") : t("cit.cuenta").replace("{n}", cs.length);
-    $("#listaCitas").innerHTML = cs.map(({ c, l }) => `<a class="cita" role="listitem" href="${esc(rutaLibro(l))}">${miniatura(l)}
-      <blockquote>${esc(c)}<cite>${esc(l.autor)}, ${esc(l.titulo)}</cite></blockquote></a>`).join("");
+    // Por tramos (12-dic-2026): las primeras al tiro y el resto en cuadros siguientes, para que miles de
+    // citas no congelen el celular; escribir en el buscador corta los tramos de la búsqueda anterior.
+    const html = ({ c, l }) => `<a class="cita" role="listitem" href="${esc(rutaLibro(l))}">${miniatura(l)}
+      <blockquote>${esc(c)}<cite>${esc(l.autor)}, ${esc(l.titulo)}</cite></blockquote></a>`;
+    const lista = $("#listaCitas"), turno = ++turnoCitas;
+    lista.innerHTML = cs.slice(0, 40).map(html).join("");
+    const seguir = desde => { if (turno !== turnoCitas || desde >= cs.length) return;
+      lista.insertAdjacentHTML("beforeend", cs.slice(desde, desde + 200).map(html).join(""));
+      setTimeout(() => seguir(desde + 200)); };
+    setTimeout(() => seguir(40));
     $("#cVacio").hidden = cs.length > 0;
   }
+  let turnoCitas = 0;
   ["#cBuscar","#cCategoria"].forEach(s => $(s).addEventListener("input", pintarCitas));
   $("#cLimpiar").addEventListener("click", () => { $("#cBuscar").value = $("#cCategoria").value = ""; pintarCitas(); });
 
