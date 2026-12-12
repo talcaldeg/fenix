@@ -3717,8 +3717,8 @@
    "titulo": "Parables of the Cross",
    "autor": "I. Lilias Trotter",
    "epub": "libros/trotter-parables-of-the-cross.epub",
-   "bytes": 3391485,
-   "sha": "b9575f228c3cfa30815fb0820c006d3c1aadb2ebed69afeb91707663e4533cc7",
+   "bytes": 3391461,
+   "sha": "18c9d60ec2eb55fb90d7170cbd3304c69a6be88181cde1865057b889ee28d3f9",
    "portada": "img/portadas/trotter-parables-of-the-cross.jpg"
   },
   {
@@ -7857,8 +7857,8 @@
    "titulo": "The Chimes",
    "autor": "Charles Dickens",
    "epub": "libros/dickens-the-chimes.epub",
-   "bytes": 499629,
-   "sha": "9e4bf30d0593c98ce55ec43ca4f52bda8151607467a89ba34c83773067edbb64",
+   "bytes": 499608,
+   "sha": "9c637eae5a0e2df8977609915b1f88d0e9238abe657f940da71e9bba59dc8a0c",
    "portada": "img/portadas/dickens-the-chimes.jpg"
   },
   {
@@ -8077,8 +8077,8 @@
    "titulo": "Doctor Marigold",
    "autor": "Charles Dickens",
    "epub": "libros/dickens-doctor-marigold.epub",
-   "bytes": 477851,
-   "sha": "3078cc5488275884380c6fe827f5feb823f64deb632b7a9c03a345b1781ffffd",
+   "bytes": 477826,
+   "sha": "71fbbd9816ce5a61d3ef20fb9c4551613d28531f230a3d787a7a997d02f04a40",
    "portada": "img/portadas/dickens-doctor-marigold.jpg"
   },
   {
@@ -8087,8 +8087,8 @@
    "titulo": "The Holly-Tree",
    "autor": "Charles Dickens",
    "epub": "libros/dickens-the-holly-tree.epub",
-   "bytes": 589801,
-   "sha": "0a1c2cea625e287468bca9611d784373e983b669683b203fbfdd55ae5bc67b6c",
+   "bytes": 589775,
+   "sha": "8a941b871bd9be5d1773798a6a57ff01a043dd3f98670c9604a9ec2919946e4f",
    "portada": "img/portadas/dickens-the-holly-tree.jpg"
   },
   {
@@ -8107,8 +8107,8 @@
    "titulo": "Lizzie Leigh",
    "autor": "Elizabeth Gaskell",
    "epub": "libros/gaskell-lizzie-leigh.epub",
-   "bytes": 501036,
-   "sha": "f1263ed08a6efd1524de0c05cef5325b26ec42acb35ce565e039b7447d35e71c",
+   "bytes": 501010,
+   "sha": "88f67449191b4a55857140e01b888958af5a558e2c7338285c7f9b186281ea92",
    "portada": "img/portadas/gaskell-lizzie-leigh.jpg"
   },
   {
@@ -8337,8 +8337,8 @@
    "titulo": "The History of Samuel Titmarsh and the Great Hoggarty Diamond",
    "autor": "William Makepeace Thackeray",
    "epub": "libros/thackeray-the-great-hoggarty-diamond.epub",
-   "bytes": 624992,
-   "sha": "524835ae9a3933e359a1a546f1e2c5d66d5ff61325d6935f2c2f9a9b82fa6177",
+   "bytes": 624965,
+   "sha": "0622c80e30483822580b16025069099cc42179d88fbf41078a5fd5ef48237dac",
    "portada": "img/portadas/thackeray-the-great-hoggarty-diamond.jpg"
   },
   {
@@ -8397,8 +8397,8 @@
    "titulo": "Sesame and Lilies",
    "autor": "John Ruskin",
    "epub": "libros/ruskin-sesame-and-lilies.epub",
-   "bytes": 595298,
-   "sha": "e6fae6a17dfb549000abfb6ee823000480eb11efbbe6f3e6cbfec1a944df93ea",
+   "bytes": 595276,
+   "sha": "f1523d34e4b5e8e846eb8f30d88e8160cc5d831505770beebe8fe712579c17d8",
    "portada": "img/portadas/ruskin-sesame-and-lilies.jpg"
   },
   {
@@ -8487,8 +8487,8 @@
    "titulo": "Rasselas, Prince of Abyssinia",
    "autor": "Samuel Johnson",
    "epub": "libros/johnson-rasselas.epub",
-   "bytes": 938434,
-   "sha": "132f13320159a99ed946f50a3532b42c763aca24dfe47e493e3c46b1eda56b02",
+   "bytes": 938416,
+   "sha": "7a14d7c63d60b06986f17786ca48b7bc2fa68986d70ae4b4c304633502213905",
    "portada": "img/portadas/johnson-rasselas.jpg"
   },
   {
@@ -8917,8 +8917,8 @@
    "titulo": "A Cathedral Courtship",
    "autor": "Kate Douglas Wiggin",
    "epub": "libros/wiggin-a-cathedral-courtship.epub",
-   "bytes": 499757,
-   "sha": "35948aed0387f807d3fccb1bfde54cab544810dd4e80f70fe13f39b3e1222d84",
+   "bytes": 499738,
+   "sha": "c7a9ef03c8ccbc426edfe9b66c84dd4b253eb883da4e2f5d9b8ab667dc9d9810",
    "portada": "img/portadas/wiggin-a-cathedral-courtship.jpg"
   },
   {
@@ -9137,8 +9137,8 @@
    "titulo": "Lectures on the English Poets",
    "autor": "William Hazlitt",
    "epub": "libros/hazlitt-lectures-on-the-english-poets.epub",
-   "bytes": 642906,
-   "sha": "a9880b30cc771d4913b738f845dcdccc997976f1103ffd829b5f669f84256452",
+   "bytes": 642882,
+   "sha": "3121fa820095aea5cba53c921d35c3885b44523f8f8547aa78eb1cd93d4df4b8",
    "portada": "img/portadas/hazlitt-lectures-on-the-english-poets.jpg"
   },
   {
@@ -9247,8 +9247,8 @@
    "titulo": "Travels with a Donkey in the Cévennes",
    "autor": "Robert Louis Stevenson",
    "epub": "libros/stevenson-travels-with-a-donkey-in-the-cevennes.epub",
-   "bytes": 704486,
-   "sha": "134f6ba09ffea982629e57dd7913abd3153f8b73c94878bb4bfbd9f930c02f93",
+   "bytes": 704462,
+   "sha": "85fc6cf14b41b5bef00dbbc413c96e30302483c571963614497ff07a2a711b71",
    "portada": "img/portadas/stevenson-travels-with-a-donkey-in-the-cevennes.jpg"
   },
   {
@@ -9257,8 +9257,8 @@
    "titulo": "The Silverado Squatters",
    "autor": "Robert Louis Stevenson",
    "epub": "libros/stevenson-the-silverado-squatters.epub",
-   "bytes": 945167,
-   "sha": "5f70036bb40f94cc2a90c0e2553696eed3e05178b85e4a174a6d6c72568270c9",
+   "bytes": 945147,
+   "sha": "294b60c6c671504b456aa13eb4e161af134b569c8d20a346ab8c12bb0465d430",
    "portada": "img/portadas/stevenson-the-silverado-squatters.jpg"
   },
   {
@@ -9377,8 +9377,8 @@
    "titulo": "Sir Gibbie",
    "autor": "George MacDonald",
    "epub": "libros/macdonald-sir-gibbie.epub",
-   "bytes": 1131318,
-   "sha": "10e9498b60c9699b7762c59199ee3b170683bbe313923714b0de7b8b5acbf0b5",
+   "bytes": 1131286,
+   "sha": "a0ff3e906a2c653d76ea94f269648c248b2eb36a7a0d1768f034aa2718b58222",
    "portada": "img/portadas/macdonald-sir-gibbie.jpg"
   },
   {
@@ -9597,8 +9597,8 @@
    "titulo": "The Story of the Glittering Plain",
    "autor": "William Morris",
    "epub": "libros/morris-the-story-of-the-glittering-plain.epub",
-   "bytes": 627644,
-   "sha": "ba4d2c8aa3c0f75e5aa6146f9cba13fdc3e6ce459bd399b8022647c6c20e458d",
+   "bytes": 627621,
+   "sha": "a7fed6b99616f9d7f3ca02406d111819509251d76450229fdd422d9ecf86d3a8",
    "portada": "img/portadas/morris-the-story-of-the-glittering-plain.jpg"
   },
   {
@@ -10597,8 +10597,8 @@
    "titulo": "An Essay on Comedy and the Uses of the Comic Spirit",
    "autor": "George Meredith",
    "epub": "libros/meredith-an-essay-on-comedy-and-the-uses-of-the-comic-spirit.epub",
-   "bytes": 526890,
-   "sha": "b18a90846c18981c96f05c5dbac2ac3d3ce827ca847d2b7eeb31de888bb85f25",
+   "bytes": 526866,
+   "sha": "47113f3feaee1bec61da13e49c7657e5bf8f9e5891f36f18968b887462031395",
    "portada": "img/portadas/meredith-an-essay-on-comedy-and-the-uses-of-the-comic-spirit.jpg"
   },
   {
@@ -10887,8 +10887,8 @@
    "titulo": "Glaucus; Or, The Wonders of the Shore",
    "autor": "Charles Kingsley",
    "epub": "libros/kingsley-glaucus-or-the-wonders-of-the-shore.epub",
-   "bytes": 4471133,
-   "sha": "195814f22961dc723ce0b6ce6d2bcba60f2d756d923ab6e3605399ddd2e2e4c1",
+   "bytes": 4471106,
+   "sha": "e271cff7f29f89b4f06d40f54555bb8b18cd7ac4b6f82438b1905734e201c487",
    "portada": "img/portadas/kingsley-glaucus-or-the-wonders-of-the-shore.jpg"
   },
   {
@@ -10917,8 +10917,8 @@
    "titulo": "The House of the Wolfings",
    "autor": "William Morris",
    "epub": "libros/morris-the-house-of-the-wolfings.epub",
-   "bytes": 640236,
-   "sha": "918bd08431e0796af96c8bbbba2e6a1c64b8ca5f7f5e993e3075c41202a0604d",
+   "bytes": 640209,
+   "sha": "a4465b0b451702eeed0588789654004d6fb7c98d89c00a0cea8e938c357910ef",
    "portada": "img/portadas/morris-the-house-of-the-wolfings.jpg"
   },
   {
@@ -10927,8 +10927,8 @@
    "titulo": "The Roots of the Mountains",
    "autor": "William Morris",
    "epub": "libros/morris-the-roots-of-the-mountains.epub",
-   "bytes": 802894,
-   "sha": "76b716ea003db8b1267a4a6934271c65d9f8cb3c79a2a85d4e196ea2f381fae2",
+   "bytes": 802875,
+   "sha": "0f97e3933959bbeb38c38b2c748eda43ddead7655b7814404dc171228cc9efd1",
    "portada": "img/portadas/morris-the-roots-of-the-mountains.jpg"
   },
   {
@@ -11207,8 +11207,8 @@
    "titulo": "Town Geology",
    "autor": "Charles Kingsley",
    "epub": "libros/kingsley-town-geology.epub",
-   "bytes": 529145,
-   "sha": "27ff50ab53331ea344b2629aa4acb0662372b09d8e682d8bca64101349782cb3",
+   "bytes": 529118,
+   "sha": "87f3dd3b279e15404dc9186417c6ab902f1b77fd616d3311b8f68ee40acc2eb3",
    "portada": "img/portadas/kingsley-town-geology.jpg"
   },
   {
@@ -11867,8 +11867,8 @@
    "titulo": "Hopes and Fears for Art",
    "autor": "William Morris",
    "epub": "libros/morris-hopes-and-fears-for-art.epub",
-   "bytes": 679875,
-   "sha": "87b2901eacd268da57c91e8ea3413326c226d822e1a01b2835a0369a52697310",
+   "bytes": 679853,
+   "sha": "e7613ea2cce3cd239dc57266447961d8f4c1514b4b583a81759faf23c07e3c66",
    "portada": "img/portadas/morris-hopes-and-fears-for-art.jpg"
   },
   {
@@ -11907,8 +11907,8 @@
    "titulo": "The Wood Beyond the World",
    "autor": "William Morris",
    "epub": "libros/morris-the-wood-beyond-the-world.epub",
-   "bytes": 649645,
-   "sha": "89ad0dd7e86770beab8ec6aa43f3237596f848024f5840741c196ce76a83d64e",
+   "bytes": 649624,
+   "sha": "92a2b42abd39e83177bb77368827a1f3cfd7261894594a6e9ba7cf1b1e9f4f34",
    "portada": "img/portadas/morris-the-wood-beyond-the-world.jpg"
   },
   {
