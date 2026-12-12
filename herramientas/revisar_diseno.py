@@ -133,6 +133,52 @@ def letras_fuente(raiz):
     return fallas
 
 
+def revisar_textos_aparte(nav, base, raiz):
+    """Catálogo liviano (12-dic-2026): index.html carga datos-lista.js, nunca datos.js, y al abrir no pide ni trae
+    los textos largos; la ficha pide los suyos (fichas/<id>.json) y los muestra con sus parecidos y créditos; y la
+    ficha ya abierta se ve sin señal (lo guardado por el service worker)."""
+    fallas = []
+    lid = LIBRO.split("/")[1]
+    with open(os.path.join(raiz, "fichas", lid + ".json"), encoding="utf-8") as f:
+        resumen = json.load(f)["resumen"]["es"][:60]
+    ctx = nav.new_context(viewport={"width": 390, "height": 844})
+    pg = ctx.new_page()
+    pedidas, errores = [], []
+    pg.on("request", lambda r: pedidas.append(r.url))
+    pg.on("pageerror", lambda e: errores.append(str(e)))
+    ver_ficha = f"""() => {{ const t = document.querySelector('#fichaTextos'); return !!t && t.innerText.includes({json.dumps(resumen)})
+        && !!document.querySelector('#fichaParecidos .parecido .de') && !!document.querySelector('#fichaCreditos a'); }}"""
+    try:
+        pg.goto(f"{base}#biblioteca")
+        esperar_red(pg)
+        pesadas = [u for u in pedidas if re.search(r"/datos\.js(\?|$)|/fichas/[^_/][^/]*\.json", u)]
+        if pesadas:
+            fallas.append(f"textos aparte: la biblioteca pide datos.js o textos de fichas al cargar: {pesadas[:3]}")
+        con_largos = pg.evaluate("""() => (window.FENIX.libros.find(l => l.resumen || l.porque || l.fuente
+            || (l.imagen || {}).credito || typeof l.editorial === 'object') || {}).id || ''""")
+        if con_largos:
+            fallas.append(f"textos aparte: datos-lista.js trae textos largos (p. ej. {con_largos}); van en fichas/")
+        pg.goto(f"{base}?abrir={lid}")
+        try:
+            pg.wait_for_function(ver_ficha, timeout=15000)
+        except Exception:
+            fallas.append(f"textos aparte: la ficha de {lid} no muestra su resumen, parecidos con su oración o el crédito de la portada")
+        pg.wait_for_function(f"async () => {{ await navigator.serviceWorker.ready; return !!(await caches.match(new URL('fichas/{lid}.json', location.href).href)); }}",
+                             timeout=60000, polling=500)
+        ctx.new_cdp_session(pg).send("Network.clearBrowserCache")
+        ctx.set_offline(True)
+        pg.goto(f"{base}?abrir={lid}")
+        try:
+            pg.wait_for_function(ver_ficha, timeout=15000)
+        except Exception:
+            fallas.append(f"textos aparte: sin señal, la ficha de {lid} ya abierta no muestra sus textos")
+    except Exception as e:
+        fallas.append(f"textos aparte: no se pudo revisar ({str(e).splitlines()[0]})")
+    fallas += [f"textos aparte: error de JavaScript: {e}" for e in errores]
+    ctx.close()
+    return fallas
+
+
 def revisar(raiz, capturas=None):
     try:
         from playwright.sync_api import sync_playwright
@@ -437,7 +483,8 @@ def revisar(raiz, capturas=None):
                 const m = (a.getAttribute('href') || '').match(/libro\\/([^/]+)\\//); const o = m && window.FENIX.libros.find(x => x.id === m[1]);
                 return !!(o && (((o.versiones || {})[lang] || {}).editorial || (o.idioma === lang && o.editorial))); }"""
             pg.evaluate("location.hash = '#inicio'")
-            pg.wait_for_function("(() => { const d = document.querySelector('#citaDia'); return d && (d.hidden || d.getAttribute('href')); })()", timeout=5000)
+            # Las citas llegan aparte (fichas/_citas.json): se espera la cita pintada, salvo un idioma sin citas.
+            pg.wait_for_function("(() => { const d = document.querySelector('#citaDia'); return d && (document.querySelector('#navCitas').hidden ? true : !d.hidden && d.getAttribute('href')); })()", timeout=15000)
             dia = pg.evaluate(f"() => {{ const ed = {ed_js}; const d = document.querySelector('#citaDia'); return d.hidden || ed(d); }}")
             # Un idioma sin citas de la editorial esconde «Citas» del menú en vez de mostrarla vacía.
             sin_citas = pg.evaluate("document.querySelector('#navCitas').hidden")
@@ -1065,6 +1112,7 @@ def revisar_lector(nav, base, raiz):
         fallas.append(f"lector sin conexión: no abre ({str(e).splitlines()[0]})")
     fallas += [f"lector sin conexión: error de JavaScript: {e}" for e in errores]
     ctx.close()
+    fallas += revisar_textos_aparte(nav, base, raiz)
     for w, h in [(390, 844), (360, 740)]:
         fallas += revisar_paginas(nav, base, libro, w, h)
     fallas += revisar_notas_largas(nav, base, 390, 844)

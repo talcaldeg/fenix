@@ -1281,6 +1281,71 @@ if (fs.existsSync(path.join(RAIZ, "comentarios"))) fs.rmSync(path.join(RAIZ, "co
   escribirSiCambia("lector/catalogo.json", JSON.stringify({ formato: 1, libros }, null, 1) + "\n");
 }
 
+// ---------- datos-lista.js y fichas/ ----------
+// datos.js (3,3 MB) sigue siendo lo único que se edita a mano. index.html carga datos-lista.js, con lo que piden la
+// lista, la búsqueda y la portada (~1/4 del peso); los textos largos van aparte y se piden al usarlos:
+// fichas/<id>.json al abrir la ficha (con la primera oración del resumen de sus parecidos, en `de`), y
+// fichas/_citas.json y fichas/_editorial.json para la cita del día, la sección Citas y la Editorial (12-dic-2026).
+{
+  const fresco = (() => { const w = {}; new Function("window", leer("datos.js"))(w); return w.FENIX; })();
+  const LARGOS = ["resumen", "porque", "fuente", "citas", "editorial"];
+  const IMAGEN_LARGA = ["credito", "url", "aviso"];
+  // Separa una ficha (o una versión) en lo liviano y lo largo.
+  const partir = f => {
+    const liviano = { ...f }, largo = {};
+    for (const k of LARGOS) if (k in f) { largo[k] = f[k]; delete liviano[k]; }
+    // Un campo vacío en una versión («editorial»: null en la inglesa de One with Jesus) tapa el de la ficha
+    // (enIdioma): se deja vacío también acá, si no, la marca de la ficha en español pasaba a la versión.
+    if ("citas" in f) liviano.nCitas = (f.citas || []).length;
+    if ("editorial" in f) liviano.editorial = f.editorial ? 1 : f.editorial;
+    if (f.imagen) {
+      liviano.imagen = { src: f.imagen.src };
+      const img = {}; for (const k of IMAGEN_LARGA) if (k in f.imagen) img[k] = f.imagen[k];
+      if (Object.keys(img).length) largo.imagen = img;
+    }
+    return { liviano, largo };
+  };
+  const enLengua = (l, lg) => { const v = (l.versiones || {})[lg]; return v && l.idioma !== lg ? { ...l, ...v } : l; };
+  const primeraOracion = r => (r.match(/^.+?\.(?=\s|$)/) || [r])[0];
+  const porIdFresco = new Map(fresco.libros.map(l => [l.id, l]));
+  const resolver = id => porIdFresco.get(((fresco.alias || {})[id] || {}).id || id);
+  const fichas = {}, citasEd = {}, textoEd = {};
+  const libros = fresco.libros.map(l => {
+    const { liviano, largo } = partir(l);
+    const versiones = {};
+    for (const [lg, v] of Object.entries(l.versiones || {})) {
+      const p = partir(v); versiones[lg] = p.liviano;
+      if (Object.keys(p.largo).length) (largo.versiones = largo.versiones || {})[lg] = p.largo;
+    }
+    if (l.versiones) liviano.versiones = versiones;
+    const de = {};
+    for (const pid of new Set([...(l.parecidos || []), ...Object.values(l.versiones || {}).flatMap(v => v.parecidos || [])])) {
+      const p = resolver(pid); if (!p) continue;
+      const d = {};
+      for (const lg of ["es", "en"]) { const r = enLengua(p, lg).resumen; const t = r && (r[lg] || r.es); if (t) d[lg] = primeraOracion(t); }
+      de[p.id] = d;
+    }
+    if (Object.keys(de).length) largo.de = de;
+    fichas[l.id] = largo;
+    // Citas y «qué hicimos» de la editorial: de la ficha y de cada versión.
+    const conEd = [l, ...Object.values(l.versiones || {})].some(f => f.editorial);
+    if (conEd) {
+      const tomar = k => { const o = {}; if (l[k]) o[k] = l[k]; for (const [lg, v] of Object.entries(l.versiones || {})) if (v[k]) ((o.versiones = o.versiones || {})[lg] = {})[k] = v[k]; return o; };
+      const c = tomar("citas"), e = tomar("editorial");
+      if (Object.keys(c).length) citasEd[l.id] = c;
+      if (Object.keys(e).length) textoEd[l.id] = e;
+    }
+    return liviano;
+  });
+  escribirSiCambia("datos-lista.js", "// Generado por herramientas/gen_estaticos.js desde datos.js (sin los textos largos, que van en fichas/). No editar a mano.\n"
+    + "window.FENIX = " + JSON.stringify({ ...fresco, libros }) + ";\n");
+  for (const [id, f] of Object.entries(fichas)) escribirSiCambia(`fichas/${id}.json`, JSON.stringify(f) + "\n");
+  escribirSiCambia("fichas/_citas.json", JSON.stringify(citasEd) + "\n");
+  escribirSiCambia("fichas/_editorial.json", JSON.stringify(textoEd) + "\n");
+  for (const f of fs.readdirSync(path.join(RAIZ, "fichas")))
+    if (!f.startsWith("_") && !fichas[f.replace(/\.json$/, "")]) { fs.rmSync(path.join(RAIZ, "fichas", f)); console.log("borrada fichas/" + f); }
+}
+
 // ---------- sw.js ----------
 // La VERSION sale de index.html, datos.js, img/ y lector/: si cambian, el navegador instala el service worker
 // nuevo y este borra la caché vieja, así la app instalada no se queda con el catálogo anterior.

@@ -9943,7 +9943,7 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
 </script>
 
 <!-- defer: el HTML (y el hero del inicio) se pinta sin esperar al catálogo; el código de abajo corre cuando datos.js ya cargó. -->
-<script src="datos.js" defer></script>
+<script src="datos-lista.js" defer></script>
 <script>
 // Corre con el DOM listo y después de un primer pintado (el hero del inicio ya visible), no antes.
 // requestAnimationFrame no corre en una pestaña en segundo plano: ahí parte por el setTimeout.
@@ -10130,6 +10130,25 @@ function iniciar(){
     return indiceId.get(id);
   };
   const porId = id => { const a = (D.alias || {})[id]; const l = libroPorId(a ? a.id : id); return l && enIdioma(l); };
+  // Textos largos (12-dic-2026): datos-lista.js trae solo lo que piden la lista, la búsqueda y la portada; resumen,
+  // porque, citas, fuente, «qué hicimos» y crédito de la portada llegan de fichas/<id>.json al abrir la ficha, y
+  // las citas y textos de la editorial, de fichas/_citas.json y fichas/_editorial.json (gen_estaticos.js). Se suman
+  // a la ficha de D.libros y a sus versiones, así el resto del código lee l.resumen como antes.
+  const pedidos = {}, textosListos = new Set();
+  const pedirTextos = ruta => pedidos[ruta] || (pedidos[ruta] = fetch(RAIZ_SITIO + ruta)
+    .then(r => { if (!r.ok) throw new Error(ruta + ": " + r.status); return r.json(); })
+    .catch(e => { delete pedidos[ruta]; throw e; }));
+  const sumar = (f, x) => { const { imagen, versiones, ...resto } = x; Object.assign(f, resto); if (imagen && f.imagen) f.imagen = { ...f.imagen, ...imagen }; return versiones; };
+  const sumarTextos = (id, x) => {
+    const l = libroPorId(id); if (!l) return;
+    for (const [lg, v] of Object.entries(sumar(l, x) || {})) if ((l.versiones || {})[lg]) sumar(l.versiones[lg], v);
+  };
+  const textosFicha = id => textosListos.has(id) ? Promise.resolve()
+    : pedirTextos("fichas/" + encodeURIComponent(id) + ".json").then(x => { sumarTextos(id, x); textosListos.add(id); });
+  const textosDe = nombre => textosListos.has("_" + nombre) ? Promise.resolve()
+    : pedirTextos("fichas/_" + nombre + ".json").then(m => { for (const id in m) sumarTextos(id, m[id]); textosListos.add("_" + nombre); });
+  // Pinta con lo que hay y vuelve a pintar cuando llegan los textos (sin señal y sin nada guardado, queda como está).
+  const conTextos = (nombre, pintar) => { pintar(); if (!textosListos.has("_" + nombre)) textosDe(nombre).then(pintar, () => {}); };
   const categoria = c => t("cat." + c);
   // Cada sitio (ES o EN) muestra solo lo de su idioma: archivos y enlaces van en el idioma del libro
   // salvo que el enlace diga otro; un libro sin nada en el idioma de la página no aparece.
@@ -10179,8 +10198,8 @@ function iniciar(){
     ? `<img class="mini ${esc(l.categoria)}" src="${esc(webp(cuadro(l.imagen.src), tam))}" alt="" loading="lazy" decoding="async" width="${w}" height="${h}">`
     : `<span class="mini ${esc(l.categoria)}" aria-hidden="true"></span>`;
   function portada(l){
-    if (l.imagen && !/^https?:/.test(l.imagen.src)) return `<div class="portada marco ${esc(l.categoria)}" role="img" aria-label="${esc(l.titulo)} · ${esc(l.autor)} · ${esc(l.imagen.credito[lang] || l.imagen.credito.es)}"><img class="fondo" src="${esc(webp(l.imagen.src, "medio"))}" alt="" loading="lazy" decoding="async" width="360" height="540"></div>`;
-    if (l.imagen) return `<div class="portada img ${esc(l.categoria)}" style="background-image:url('${esc(l.imagen.src)}')" role="img" aria-label="${esc(l.titulo)} · ${esc(l.imagen.credito[lang] || l.imagen.credito.es)}"><div class="t">${esc(l.titulo)}</div><div class="a">${esc(l.autor)}</div></div>`;
+    if (l.imagen && !/^https?:/.test(l.imagen.src)) return `<div class="portada marco ${esc(l.categoria)}" role="img" aria-label="${esc(l.titulo)} · ${esc(l.autor)}${l.imagen.credito ? " · " + esc(l.imagen.credito[lang] || l.imagen.credito.es) : ""}"><img class="fondo" src="${esc(webp(l.imagen.src, "medio"))}" alt="" loading="lazy" decoding="async" width="360" height="540"></div>`;
+    if (l.imagen) return `<div class="portada img ${esc(l.categoria)}" style="background-image:url('${esc(l.imagen.src)}')" role="img" aria-label="${esc(l.titulo)}${l.imagen.credito ? " · " + esc(l.imagen.credito[lang] || l.imagen.credito.es) : ""}"><div class="t">${esc(l.titulo)}</div><div class="a">${esc(l.autor)}</div></div>`;
     return `<div class="portada ${esc(l.categoria)}"><div class="t">${esc(l.titulo)}</div><div class="f">✠</div><div class="a">${esc(l.autor)}</div></div>`;
   }
   const etqExclusivo = l => l.id === D.exclusivoFenix ? `<span class="etq solo-fenix">${esc(t("exc.etq"))}</span>` : "";
@@ -10239,9 +10258,9 @@ function iniciar(){
       <span class="n" aria-hidden="true">${d.valor}/6</span><span class="txt" aria-hidden="true">${esc(txt)}</span></span>`;
   }
   // Tarjeta de un libro parecido: portada, título, autor y de qué trata (primera oración del resumen).
-  function parecido(p){
-    const r = (p.resumen && (p.resumen[lang] || p.resumen.es)) || "";
-    const de = (r.match(/^.+?\.(?=\s|$)/) || [r])[0];
+  // La primera oración la trae fichas/<id>.json del libro abierto (`de`), sin pedir la ficha de cada parecido.
+  function parecido(p, desc){
+    const de = (desc && desc[p.id] && desc[p.id][lang]) || "";
     return `<a class="parecido" href="${esc(rutaLibro(p))}">${miniatura(p)}
       <span><span class="tt" style="display:block">${esc(p.titulo)}</span><span class="au" style="display:block">${esc(p.autor)} · ${esc(categoria(p.categoria))}</span>${de ? `<span class="de">${esc(de)}</span>` : ""}</span></a>`;
   }
@@ -10346,7 +10365,7 @@ function iniciar(){
     $("#bloqueSello").hidden = !selloF.length;
     $("#recomendados").innerHTML = ediciones.map(tarjeta).join("");
     $("#bloqueEdFenix").hidden = !ediciones.length;
-    pintarExclusivo();
+    conTextos("citas", pintarExclusivo);  // su cita viene en fichas/_citas.json
     pintarNovedades();
   }
   // Novedades: los 4 últimos que llegaron con EPUB, del más nuevo al más viejo, con la Editorial Fénix primero
@@ -10391,7 +10410,7 @@ function iniciar(){
     const ls = libros();
     $(".hero .fondo").setAttribute("aria-label", lang === "es" ? "Ave fénix que renace de sus cenizas" : t("hero.imagen"));
     $("#cLibros").textContent = ls.length;
-    $("#cCitas").textContent = ls.filter(l => l.idioma === lang).reduce((n, l) => n + (l.citas || []).length, 0);  // las de todas las fichas
+    $("#cCitas").textContent = ls.filter(l => l.idioma === lang).reduce((n, l) => n + (l.nCitas || 0), 0);  // las de todas las fichas (nCitas: datos-lista.js)
     // Cada acceso con un cuadro distinto: no se repite una imagen ya usada en otro.
     const usadas = new Set();
     const fondo = l => { if (!l || !l.imagen) return ""; usadas.add(l.imagen.src); return ` style="background-image:url('${esc(webp(cuadro(l.imagen.src), "medio"))}')"`; };
@@ -10403,7 +10422,7 @@ function iniciar(){
     });
     const propias = ls.filter(l => l.editorial);
     // Con 5 categorías, Citas ocupa la celda que deja el acceso ancho de la Editorial (grilla de 4 y de 2 sin hueco).
-    if (propias.some(l => (l.citas || []).length)) cats.push(`<a class="acceso poesia" href="#citas"${fondo(conImagen(propias.filter(l => (l.citas || []).length)))}><b>${esc(t("nav.citas"))}</b><span>${esc(t("acc.citas"))}</span></a>`);
+    if (propias.some(l => l.nCitas)) cats.push(`<a class="acceso poesia" href="#citas"${fondo(conImagen(propias.filter(l => l.nCitas)))}><b>${esc(t("nav.citas"))}</b><span>${esc(t("acc.citas"))}</span></a>`);
     cats.push(propias.length
       ? `<a class="acceso oracion ancho" href="#editorial"${fondo(conImagen(propias))}><b>${esc(t("nav.editorial"))}</b><span>${esc(t("acc.editorial"))}</span></a>`
       : "");
@@ -10503,13 +10522,7 @@ function iniciar(){
         <button class="btn" id="btnCorregir">✎ ${esc(t("x.corregir"))}</button>
         <span class="aviso" id="avisoFicha" role="status"></span>
       </div>
-      ${l.porque ? `<div class="seccion-ficha"><strong>${esc(t("x.porque"))}</strong><p style="margin:6px 0 0">${esc(l.porque[lang] || l.porque.es)}</p></div>` : ""}
-      <div class="seccion-ficha"><strong>${esc(t("x.resumen"))}</strong><p style="margin:6px 0 0">${esc(l.resumen[lang] || l.resumen.es)}</p></div>
-      ${(l.audios||[]).length && l.idioma === lang ? `<div class="seccion-ficha"><strong>${esc(t("x.audios"))}</strong><ol class="audios">${l.audios.map(a => `<li><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.titulo)}</a></li>`).join("")}</ol></div>` : ""}
-      ${l.editorial ? `<div class="seccion-ficha"><strong>${esc(t("x.edFenix"))}</strong><p style="margin:6px 0 0">${esc(l.editorial[lang] || l.editorial.es)}</p></div>` : ""}
-      ${otraEdicion(l)}
-      ${l.encuadernador && !l.editorial ? `<div class="seccion-ficha"><strong>${esc(t("x.preparado"))}</strong><p style="margin:6px 0 0">${esc(l.encuadernador)}</p></div>` : ""}
-      ${(l.citas||[]).length ? `<div class="seccion-ficha"><strong>${esc(t("x.citas"))}</strong><div class="citas-ficha">${l.citas.slice(0, 2).map(c => `<blockquote>${esc(c)}</blockquote>`).join("")}${l.citas.length > 2 ? `<details><summary>${esc(t("x.masCitas").replace("{n}", l.citas.length - 2))}</summary>${l.citas.slice(2).map(c => `<blockquote>${esc(c)}</blockquote>`).join("")}</details>` : ""}</div></div>` : ""}
+      <div id="fichaTextos">${textosFichaHTML(l)}</div>
       <div class="seccion-ficha"><strong>${esc(t("l.moral"))}</strong><div style="margin-top:8px">${moral(l)}${l.delibris ? `<a class="meta" style="margin:4px 0 0; display:inline-block" href="${esc(l.delibris.url)}" target="_blank" rel="noopener">${esc(t("x.verIn"))} delibris.org</a>` : ""}</div></div>
       <div class="seccion-ficha"><strong>${esc(t("x.comentarios"))}</strong>
         <ul class="comentarios" id="listaComentarios" aria-live="polite"><li class="meta vacio">${esc(t("x.cargandoCom"))}</li></ul>
@@ -10522,10 +10535,9 @@ function iniciar(){
           <p class="meta" style="margin:0">${esc(t("x.comentarioNota"))}</p>
           <p class="estado" role="status"></p>
         </form></div>
-      <div class="seccion-ficha"><strong>${esc(t("x.parecidos"))}</strong><div class="parecidos">${editorialPrimero((l.parecidos||[]).map(porId).filter(p => p)).filter(p => p && visible(p) && !(history.state && history.state.ficha === id && history.state.de === p.id)).map(parecido).join("")}</div></div>
+      <div class="seccion-ficha"><strong>${esc(t("x.parecidos"))}</strong><div class="parecidos" id="fichaParecidos">${parecidosHTML(l, id)}</div></div>
       <p class="meta" style="margin-top:14px"><a href="${esc(rutaLibro(l))}" data-pagina>${esc(t("x.paginaLibro"))}</a></p>
-      ${l.fuente ? `<p class="meta" style="margin-top:6px">${esc(t("x.fuente"))}: ${l.fuente.url ? `<a href="${esc(l.fuente.url)}" target="_blank" rel="noopener">${esc(l.fuente.texto)}</a>` : esc(l.fuente.texto)}</p>` : ""}
-      ${l.imagen ? `<p class="meta" style="margin-top:6px">${esc(t("x.portada"))}: <a href="${esc(l.imagen.url)}" target="_blank" rel="noopener">${esc(l.imagen.credito[lang] || l.imagen.credito.es)}</a> (${esc(l.imagen.aviso ? (l.imagen.aviso[lang] || l.imagen.aviso.es) : t("x.dominioPublico"))})</p>` : ""}
+      <div id="fichaCreditos">${creditosHTML(l)}</div>
     </div></div>`;
     $("#btnLeido").onclick = () => { leidos[id] ? delete leidos[id] : leidos[id] = true; almacen.guardar("leidos", leidos); abrirFicha(id); pintarTodo(); };
     $("#btnFav").onclick = () => { favoritos[id] ? delete favoritos[id] : favoritos[id] = true; almacen.guardar("favoritos", favoritos); abrirFicha(id); pintarTodo(); };
@@ -10558,6 +10570,34 @@ function iniciar(){
     dlg.dataset.id = id;
     if (!dlg.open) dlg.showModal();
     if (otra) dlg.scrollTop = (s && s.ficha === id && s.scroll) || 0;
+    // Los textos largos llegan aparte (fichas/<id>.json): la ficha se pinta al tiro y se completa al llegar,
+    // sin rehacerla entera (los comentarios ya pedidos y lo escrito en el formulario quedan).
+    if (!textosListos.has(id)) textosFicha(id).then(() => {
+      if (!dlg.open || dlg.dataset.id !== id) return;
+      const x = porId(id);
+      $("#fichaTextos").innerHTML = textosFichaHTML(x);
+      $("#fichaParecidos").innerHTML = parecidosHTML(x, id);
+      $("#fichaCreditos").innerHTML = creditosHTML(x);
+      const etq = (portada(x).match(/aria-label="([^"]*)"/) || [])[1], caja = $("#fichaCuerpo .ficha > .portada");
+      if (etq && caja) caja.setAttribute("aria-label", etq.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">"));
+    }, () => {});
+  }
+  function textosFichaHTML(l){
+    return `${l.porque ? `<div class="seccion-ficha"><strong>${esc(t("x.porque"))}</strong><p style="margin:6px 0 0">${esc(l.porque[lang] || l.porque.es)}</p></div>` : ""}
+      ${l.resumen ? `<div class="seccion-ficha"><strong>${esc(t("x.resumen"))}</strong><p style="margin:6px 0 0">${esc(l.resumen[lang] || l.resumen.es)}</p></div>` : ""}
+      ${(l.audios||[]).length && l.idioma === lang ? `<div class="seccion-ficha"><strong>${esc(t("x.audios"))}</strong><ol class="audios">${l.audios.map(a => `<li><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.titulo)}</a></li>`).join("")}</ol></div>` : ""}
+      ${typeof l.editorial === "object" ? `<div class="seccion-ficha"><strong>${esc(t("x.edFenix"))}</strong><p style="margin:6px 0 0">${esc(l.editorial[lang] || l.editorial.es)}</p></div>` : ""}
+      ${otraEdicion(l)}
+      ${l.encuadernador && !l.editorial ? `<div class="seccion-ficha"><strong>${esc(t("x.preparado"))}</strong><p style="margin:6px 0 0">${esc(l.encuadernador)}</p></div>` : ""}
+      ${(l.citas||[]).length ? `<div class="seccion-ficha"><strong>${esc(t("x.citas"))}</strong><div class="citas-ficha">${l.citas.slice(0, 2).map(c => `<blockquote>${esc(c)}</blockquote>`).join("")}${l.citas.length > 2 ? `<details><summary>${esc(t("x.masCitas").replace("{n}", l.citas.length - 2))}</summary>${l.citas.slice(2).map(c => `<blockquote>${esc(c)}</blockquote>`).join("")}</details>` : ""}</div></div>` : ""}`;
+  }
+  // Declaraciones de función: abrirFicha puede correr antes de llegar a estas líneas (?abrir= al cargar).
+  function parecidosHTML(l, id){
+    return editorialPrimero((l.parecidos||[]).map(porId).filter(p => p)).filter(p => p && visible(p) && !(history.state && history.state.ficha === id && history.state.de === p.id)).map(p => parecido(p, l.de)).join("");
+  }
+  function creditosHTML(l){
+    return `${l.fuente ? `<p class="meta" style="margin-top:6px">${esc(t("x.fuente"))}: ${l.fuente.url ? `<a href="${esc(l.fuente.url)}" target="_blank" rel="noopener">${esc(l.fuente.texto)}</a>` : esc(l.fuente.texto)}</p>` : ""}
+      ${l.imagen && l.imagen.credito ? `<p class="meta" style="margin-top:6px">${esc(t("x.portada"))}: <a href="${esc(l.imagen.url)}" target="_blank" rel="noopener">${esc(l.imagen.credito[lang] || l.imagen.credito.es)}</a> (${esc(l.imagen.aviso ? (l.imagen.aviso[lang] || l.imagen.aviso.es) : t("x.dominioPublico"))})</p>` : ""}`;
   }
   $("#volverFicha").onclick = () => history.back();
   // Al cerrar la ficha, la barra vuelve a la vista de antes: se retrocede lo que avanzaron las fichas
@@ -10713,7 +10753,7 @@ function iniciar(){
       ${miniatura(l, "medio", 72, 108)}
       <div><h3><a href="${esc(rutaLibro(l))}" style="color:inherit; text-decoration:none">${esc(l.titulo)}</a></h3>
         <div class="meta" style="margin:0">${esc(l.autor)} · ${anioJunto(l.anio)} · ${esc(categoria(l.categoria))}</div>
-        <p><strong>${esc(t("x.queHicimos"))}:</strong> ${esc(l.editorial[lang] || l.editorial.es)}</p>
+        ${typeof l.editorial === "object" ? `<p><strong>${esc(t("x.queHicimos"))}:</strong> ${esc(l.editorial[lang] || l.editorial.es)}</p>` : ""}
         <span class="btn">${esc(t("x.verLibro"))}</span></div></article>`).join("");
   }
 
@@ -10978,8 +11018,8 @@ function iniciar(){
   // Cada vista se arma recién cuando se abre (y una vez por idioma): pintar todo al cargar dejaba
   // miles de elementos y bajaba las imágenes de vistas que nadie abrió.
   const PINTORES = {
-    inicio: [pintarInicio, pintarMios, pintarRecomendados, pintarCitaDia], biblioteca: [pintarCatalogo],
-    editorial: [pintarEditorial, pintarBuscados], oraciones: [pintarOraciones], citas: [pintarCitas], error: [llenarSelectLibros]
+    inicio: [pintarInicio, pintarMios, pintarRecomendados, () => conTextos("citas", pintarCitaDia)], biblioteca: [pintarCatalogo],
+    editorial: [() => conTextos("editorial", pintarEditorial), pintarBuscados], oraciones: [pintarOraciones], citas: [() => conTextos("citas", pintarCitas)], error: [llenarSelectLibros]
   };
   let pintadas = new Set();
   function pintarVista(v){ if (pintadas.has(v)) return; pintadas.add(v); (PINTORES[v] || []).forEach(f => f()); }
@@ -10987,7 +11027,7 @@ function iniciar(){
   function pintarTodo(){
     pintadas = new Set();
     $("#navEditorial").hidden = !libros().some(l => l.editorial);
-    $("#navCitas").hidden = !citas().length;
+    $("#navCitas").hidden = !libros().some(l => l.idioma === lang && l.editorial && l.nCitas);
     if (ultimaVista) pintarVista(ultimaVista);
   }
   aplicarIdioma();

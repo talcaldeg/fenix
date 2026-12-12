@@ -62,7 +62,11 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`).
   IA (que no ejecutan JavaScript) no ven nada. El script deja una página estática por libro en
   `libro/<id>/` (en el idioma del libro, con datos estructurados `Book`), `sitemap.xml`,
   `llms.txt`, el JSON-LD de la portada y, dentro de `<noscript>`, un enlace a cada libro desde la
-  portada. Después de publicar, `node herramientas/indexnow.js` avisa a Bing (y por él a ChatGPT
+  portada. También arma lo que carga `index.html`: `datos-lista.js` (el catálogo sin los textos
+  largos, ~1/4 del peso) y `fichas/<id>.json` (resumen, porque, citas, fuente, «qué hicimos» y
+  crédito de la portada, que la ficha pide al abrirse), más `fichas/_citas.json` y
+  `fichas/_editorial.json` para la cita del día, Citas y Editorial. `datos.js` sigue siendo lo
+  único que se edita a mano; los demás scripts lo leen a él. Después de publicar, `node herramientas/indexnow.js` avisa a Bing (y por él a ChatGPT
   y Copilot) de las páginas con fecha de hoy; `--todas` manda el sitemap entero. El `robots.txt` y la señal de contenido para IA
   (`Content-Signal: search=yes,ai-input=yes,ai-train=yes`, igual que verumdata.cl) viven en la
   raíz del repo `talcaldeg.github.io`, que también apunta a este sitemap.
