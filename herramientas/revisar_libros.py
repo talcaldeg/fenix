@@ -59,6 +59,7 @@ EXLIBRIS = "fenix-exlibris.xhtml"
 NOTA = re.compile(r'<(\w+)\b[^>]*(?:epub:type="(?:footnote|endnote|rearnote)"|class="(?:[^"]* )?footnote(?: [^"]*)?")[^>]*>')
 CURSIVA = re.compile(r"<(?:em|i|cite)\b|font-style:\s*italic")
 from sin_gutenberg import RESTO as MARCA_PG  # noqa: E402  (lo que deja Gutenberg; citarlo como fuente no cae)
+from sin_gutenberg import CORREO  # noqa: E402  (ningún libro lleva correos; él, 12-dic-2026)
 # posesivos y átonos con mayúscula tras minúscula o coma. No cuentan tras dos puntos (saludo de
 # carta), ante otra mayúscula («Su Majestad», «Le Petit Prince»), en «Tu es Petrus» ni en el «Suyo» que firma una carta.
 # Tampoco tras una acotación teatral cerrada con punto («...de los demás.) Vuestra hija»: Benavente, 5-dic-2026).
@@ -209,6 +210,8 @@ def revisar_epub(ruta: Path, creditos: dict) -> list:
             # Llamadas y notas de pareja: un `[^edl1]` en el sumario salía literal y dos tramos con
             # la misma etiqueta repetían el id de la llamada (Marmion, 15-nov-2026).
             pag = nombre.rpartition("/")[2]
+            if (c := CORREO.search(t)):
+                E.append(f"{pag}: correo «{c.group(0)}» en el texto (correr sin_gutenberg.py y rehacer el PDF)")
             if (lit := re.search(r"\[\^", t)):
                 E.append(f"{pag}: nota sin convertir «{re.sub(r'\s+', ' ', t[max(0, lit.start() - 20):lit.start() + 40])}»")
             # Enlace Markdown crudo: «[La gitanilla](https://...)» se veía con la URL entera en las
@@ -359,6 +362,8 @@ def revisar_pdf(ruta: Path, creditos: dict) -> list:
                for i, p in enumerate(d) if (k := p.get_text().find("[^")) >= 0]
     if sueltas:
         E.append(f"nota sin convertir («[^» literal) en las páginas {[n for n, _ in sueltas[:5]]}, p. ej. «{sueltas[0][1]}» (corregir el fuente y rearmar con md_a_epub.py)")
+    if (correos := [i + 1 for i, p in enumerate(d) if CORREO.search(p.get_text())]):
+        E.append(f"correo en las páginas {correos[:5]} (correr sin_gutenberg.py y rehacer con epub_a_pdf.py)")
     if (urls := [i + 1 for i, p in enumerate(d) if re.search(r"\]\s*\(\s*https?:", p.get_text())]):
         E.append(f"enlace Markdown con URL a la vista en las páginas {urls[:5]} (dejar solo el texto en el fuente y rearmar)")
     deformadas = []

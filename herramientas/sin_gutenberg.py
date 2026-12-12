@@ -13,6 +13,9 @@ legal en inglés). Qué hace:
   generador, y deja dc:rights en «Dominio público» / «Public domain».
 - Agrega al final fenix-colofon.xhtml con los voluntarios que transcribieron el texto (los
   «Credits» del encabezado, sin el nombre de Gutenberg).
+- Quita los correos de los transcriptores («by David Price, email ccx074@pglaf.org», «R. W. Jones
+  <rwj@...>», «(my e-mail address is ...)»): ningún libro lleva correos (él, 12-dic-2026, 21
+  libros). Esto corre aunque el EPUB ya no tenga restos de Gutenberg.
 - Idempotente: un EPUB sin restos de Gutenberg (RESTO) no se reescribe, solo se revisa. Así una
   traducción o edición propia que cita Gutenberg como fuente (dc:source, nota.xhtml) conserva su
   fuente, su licencia y su identificador: correrlo sobre Fauntleroy le ponía «Dominio público» a
@@ -44,7 +47,22 @@ FIN = re.compile(r'<(p|div)\b[^>]*id="pg-end-(?:line|separator)"(?:(?!</\1>).)*?
 # «The Project Gutenberg eBook, X, by Y» (Darío, Concha Espina, 10-dic-2026).
 AVISO = re.compile(r'<table\b(?:(?!</table>).)*?gutenberg\.org/ebooks(?:(?!</table>).)*?</table>'
                    r'|<(div|p)\b[^>]*>\s*The Project Gutenberg eBook(?: of|,)(?:(?!</\1>).)*?</\1>', re.S | re.I)
-TEXTO = {"es": ("Colofón", "Transcripción digital hecha por voluntarios: {}.", "Texto de dominio público."),
+CORREO = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
+_C = CORREO.pattern
+SIN_CORREO = [
+    re.compile(r"\s*\((?:my )?e-?mail(?: address)?(?: is)?:?\s*" + _C + r"\)", re.I),  # (my e-mail address is x)
+    re.compile(r",?\s*e-?mail(?: address)?:?\s*" + _C, re.I),                         # David Price, email x
+    re.compile(r"\s*(?:&lt;|<|\()\s*(?:mailto:)?" + _C + r"\s*(?:&gt;|>|\))"),         # Jones <x>, Bookworm (x)
+]
+
+
+def sin_correos(t: str) -> str:
+    for rx in SIN_CORREO:
+        t = rx.sub("", t)
+    return t
+
+
+TEXTO = {"es":("Colofón", "Transcripción digital hecha por voluntarios: {}.", "Texto de dominio público."),
          "en": ("Colophon", "Digital transcription by volunteers: {}.", "Public domain text.")}
 ANONIMOS = {"es": "voluntarios anónimos", "en": "anonymous volunteers"}
 
@@ -149,8 +167,17 @@ def limpiar(epub: Path) -> list:
     """Limpia el EPUB en su lugar. Devuelve las menciones que quedan (vacío = limpio)."""
     with zipfile.ZipFile(epub) as z:
         archivos = {i.filename: z.read(i.filename) for i in z.infolist()}
+    correos = False
+    for n in list(archivos):
+        if n.endswith((".xhtml", ".html", ".htm", ".opf", ".ncx")):
+            t = archivos[n].decode("utf-8")
+            if CORREO.search(t):
+                archivos[n] = sin_correos(t).encode("utf-8")
+                correos = True
     if not tiene_restos(archivos):
-        return []
+        if correos:
+            escribir(epub, archivos)
+        return menciones(epub)
     opf_ruta = re.search(r'full-path="([^"]+)"', archivos["META-INF/container.xml"].decode("utf-8")).group(1)
     base = opf_ruta.rsplit("/", 1)[0] + "/" if "/" in opf_ruta else ""
     opf = archivos[opf_ruta].decode("utf-8")
@@ -219,12 +246,15 @@ def limpiar(epub: Path) -> list:
                           'media-type="application/xhtml+xml"/>\n  </manifest>', 1)
         opf = opf.replace("</spine>", '  <itemref idref="fenix-colofon"/>\n  </spine>', 1)
     archivos[opf_ruta] = opf.encode("utf-8")
+    escribir(epub, archivos)
+    return menciones(epub)
 
+
+def escribir(epub: Path, archivos: dict) -> None:
     with zipfile.ZipFile(epub, "w") as z:
         z.writestr(zipfile.ZipInfo("mimetype"), archivos.pop("mimetype"), compress_type=zipfile.ZIP_STORED)
         for n, d in archivos.items():
             z.writestr(n, d, compress_type=zipfile.ZIP_DEFLATED)
-    return menciones(epub)
 
 
 def es_nota(n: str) -> bool:
@@ -247,6 +277,10 @@ def menciones(epub: Path) -> list:
                 t = z.read(n).decode("utf-8", "ignore")
                 for m in RESTO.finditer(t):
                     out.append((n, re.sub(r"\s+", " ", t[max(0, m.start() - 60):m.end() + 40])))
+            if n.endswith((".xhtml", ".html", ".htm", ".opf", ".ncx")):
+                t = z.read(n).decode("utf-8", "ignore")
+                for m in CORREO.finditer(t):
+                    out.append((n, "correo " + re.sub(r"\s+", " ", t[max(0, m.start() - 60):m.end() + 20])))
     return out
 
 

@@ -210,6 +210,10 @@ uno.
     escribió en castellano se conserva la forma, pero lleva «N. del E.:» con la de hoy en su primera
     aparición en el libro; un sustantivo común usado como imagen («castillo») va en minúscula en
     todo el libro, no a veces con mayúscula.
+32. **Correos en el libro** («by David Price, email ccx074@pglaf.org», «R. W. Jones
+    <rwj@freeshell.org>»; 21 libros de Gutenberg y LibriVox, 12-dic-2026). Ningún libro lleva
+    direcciones de correo, tampoco del transcriptor: se deja su nombre y se quita el correo.
+    `sin_gutenberg.py` los saca y `revisar_libros.py` rechaza el EPUB o PDF que traiga uno.
 
 ## Glosario
 
