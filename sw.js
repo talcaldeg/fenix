@@ -1,8 +1,8 @@
 // Service worker de Fénix: deja el sitio instalable como app en el celular y legible sin señal.
 //
-// - Páginas, datos.js y demás texto: primero la red (así nadie se queda con una ficha vieja); si no
+// - Páginas y demás texto: primero la red (así nadie se queda con una ficha vieja); si no
 //   hay señal o tarda más de 4 s, lo guardado de la última visita.
-// - Imágenes e índice de Delibris: lo guardado al tiro y se refresca por detrás.
+// - Imágenes e índice de Delibris y datos.js: lo guardado al tiro y se refresca por detrás.
 // - libros/ (EPUB y PDF) no se guarda: se descarga al teléfono, y duplicarlo llenaría la memoria.
 // - Lo de otros sitios (GoatCounter, Delibris) pasa directo.
 // VERSION la reescribe herramientas/gen_estaticos.js cuando cambian index.html, datos.js, img/ o lector/: el
@@ -76,7 +76,9 @@ self.addEventListener("fetch", e => {
   if (ruta.startsWith("libros/") || ruta === "sw.js") return;
   // El índice de Delibris cambia pocas veces: como las imágenes, lo guardado al tiro (en el catálogo
   // mundial cada trozo esperaba la revalidación con GitHub, ~0,4 s).
-  const primeroGuardado = ruta.startsWith("img/") || ruta.startsWith("delibris/");
+  // datos.js (3 MB, ~1 MB por la red) también: con poca señal la biblioteca esperaba hasta 4 s cada visita. Es seguro
+  // porque VERSION cambia con datos.js: el sw.js nuevo se instala con el catálogo nuevo ya guardado (12-dic-2026).
+  const primeroGuardado = ruta.startsWith("img/") || ruta.startsWith("delibris/") || ruta === "datos.js";
   // El lector (menos su catálogo) abre siempre con lo guardado, sin esperar a la red: con una rayita de
   // señal, redPrimero demoraba hasta 4 s por archivo. Se renueva entero cuando cambia la VERSION.
   const lector = ruta.startsWith("lector/") && ruta !== "lector/catalogo.json";

@@ -10122,7 +10122,14 @@ function iniciar(){
     const externos = [...(v.externos || []).map(e => ({ idioma: lang, ...e })), ...(l.externos || []).map(e => ({ idioma: l.idioma, ...e }))];
     return { ...l, archivos: {}, comprar: [], lecturaCompleta: false, ...v, idioma: lang, externos };
   };
-  const porId = id => { const a = (D.alias || {})[id]; const l = D.libros.find(x => x.id === (a ? a.id : id)); return l && enIdioma(l); };
+  // Índice por id: buscar con find() en los 1.239 libros por cada fila de la biblioteca era recorrerlos 1,5 millones
+  // de veces. Se rehace si cambia el largo del catálogo.
+  let indiceId = null;
+  const libroPorId = id => {
+    if (!indiceId || indiceId.n !== D.libros.length){ indiceId = new Map(D.libros.map(x => [x.id, x])); indiceId.n = D.libros.length; }
+    return indiceId.get(id);
+  };
+  const porId = id => { const a = (D.alias || {})[id]; const l = libroPorId(a ? a.id : id); return l && enIdioma(l); };
   const categoria = c => t("cat." + c);
   // Cada sitio (ES o EN) muestra solo lo de su idioma: archivos y enlaces van en el idioma del libro
   // salvo que el enlace diga otro; un libro sin nada en el idioma de la página no aparece.
@@ -10158,7 +10165,7 @@ function iniciar(){
   // Desde la raíz del sitio, fijada al cargar: con la ficha abierta la URL ya es libro/<id>/ (pushState)
   // y una ruta relativa se duplicaba (libro/<id>/libro/<id>/) al compartir y en los enlaces de la ficha.
   const RAIZ_SITIO = new URL(".", document.baseURI).pathname;
-  const rutaLibro = l => { const o = D.libros.find(x => x.id === l.id); return RAIZ_SITIO + "libro/" + l.id + "/" + (o && o.idioma !== lang && (o.versiones || {})[lang] ? lang + "/" : ""); };
+  const rutaLibro = l => { const o = libroPorId(l.id); return RAIZ_SITIO + "libro/" + l.id + "/" + (o && o.idioma !== lang && (o.versiones || {})[lang] ? lang + "/" : ""); };
   // Citas en el idioma de la página: las de un libro en otro idioma no se muestran.
   // Citas (portada y sección Citas): solo de los libros de la Editorial Fénix (él, 28-nov-2026).
   const citas = () => libros().filter(l => l.idioma === lang && l.editorial).flatMap(l => (l.citas || []).map(c => ({ c, l })));
@@ -10271,6 +10278,7 @@ function iniciar(){
     if (!cacheBusqueda.has(k)) cacheBusqueda.set(k, (l.titulo + " " + l.autor).toLowerCase().normalize("NFD").replace(/\p{Diacritic}/gu, ""));
     return cacheBusqueda.get(k);
   }
+  let turnoCatalogo = 0;
   function pintarCatalogo(){
     const lista = ordenar(filtrar());
     // Lo que no tiene EPUB queda plegado al final; se abre solo si se busca, se filtra por otro formato o no hay nada con EPUB.
@@ -10279,11 +10287,44 @@ function iniciar(){
     const abierto = !con.length || $("#fBuscar").value.trim() || ["pdf", "web", "comprar"].includes($("#fFormato").value);
     // En cuadros, las mismas listas van como tarjetas con la portada grande (las del inicio), sin cabecera.
     const cuadros = vistaBib === "cuadros";
-    const bloque = xs => cuadros ? `<div class="grilla">${xs.map(tarjeta).join("")}</div>` : xs.map(fila).join("");
+    const pieza = cuadros ? tarjeta : fila;
+    // Rendimiento (12-dic-2026): con 1.239 libros, armar la lista entera de una vez congelaba el celular ~1,5 s al
+    // abrir la biblioteca y en cada búsqueda. Va la primera pantalla al tiro y el resto por tramos, cediendo el
+    // hilo entre uno y otro; lo plegado «sin EPUB» se arma recién al abrirlo. Cada pintado nuevo corta al anterior.
+    const turno = ++turnoCatalogo;
+    const PRIMERO = 40, TRAMO = 100;
+    const bloque = xs => cuadros ? `<div class="grilla">${xs.slice(0, PRIMERO).map(pieza).join("")}</div>` : xs.slice(0, PRIMERO).map(pieza).join("");
+    // Mientras quedan tramos, #catalogo lleva data-pintando (lo espera revisar_diseno.py antes de contar filas).
+    const cat = $("#catalogo");
+    let pendientes = 0;
+    const seguir = (xs, cont) => {
+      let i = PRIMERO;
+      pendientes++; cat.dataset.pintando = "";
+      const paso = () => {
+        if (turno !== turnoCatalogo) return;
+        if (i >= xs.length){ if (!--pendientes) delete cat.dataset.pintando; return; }
+        cont.insertAdjacentHTML("beforeend", xs.slice(i, i += TRAMO).map(pieza).join(""));
+        setTimeout(paso, 0);
+      };
+      setTimeout(paso, 0);
+    };
+    delete cat.dataset.pintando;
     const cab = cuadros ? "" : cabecera();
     $("#catalogo").classList.toggle("cuadros", cuadros);
     $("#catalogo").innerHTML = !lista.length ? "" : (con.length ? cab + bloque(con) : "")
-      + (sin.length ? `<details class="sin-epub-grupo"${abierto ? " open" : ""}><summary>${esc(t("x.sinEpub").replace("{n}", sin.length))}</summary>${con.length ? "" : cab}<div role="list">${bloque(sin)}</div></details>` : "");
+      + (sin.length ? `<details class="sin-epub-grupo"${abierto ? " open" : ""}><summary>${esc(t("x.sinEpub").replace("{n}", sin.length))}</summary>${con.length ? "" : cab}<div role="list">${abierto ? bloque(sin) : ""}</div></details>` : "");
+    const contDe = raiz => cuadros ? raiz.querySelector(":scope > .grilla") : raiz;
+    if (con.length > PRIMERO) seguir(con, contDe($("#catalogo")));
+    const grupo = $("#catalogo > .sin-epub-grupo");
+    if (grupo){
+      const caja = grupo.querySelector(':scope > [role="list"]');
+      if (abierto){ if (sin.length > PRIMERO) seguir(sin, contDe(caja)); }
+      else grupo.addEventListener("toggle", () => {
+        if (!grupo.open || caja.firstChild || turno !== turnoCatalogo) return;
+        caja.innerHTML = bloque(sin);
+        if (sin.length > PRIMERO) seguir(sin, contDe(caja));
+      });
+    }
     $("#catalogo").hidden = !lista.length;
     $("#sinResultados").hidden = lista.length > 0;
     $("#fCuenta").textContent = !lista.length ? "" : lista.length === 1 ? t("bib.cuenta1") : t("bib.cuenta").replace("{n}", lista.length);

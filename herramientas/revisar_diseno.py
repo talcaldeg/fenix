@@ -454,16 +454,25 @@ def revisar(raiz, capturas=None):
             pg.wait_for_selector("#catalogo .fila[data-id]", timeout=5000)
             # Lista o cuadros (él, 23-nov-2026): el botón «Cuadros» pasa las mismas filas, en el mismo
             # orden, a tarjetas con portada; «Lista» las devuelve.
-            r = pg.evaluate("""() => { const ids = s => [...document.querySelectorAll('#catalogo ' + s)].map(e => e.dataset.id);
+            # La lista se pinta por tramos (12-dic-2026): se cuenta cuando #catalogo ya no lleva data-pintando, y la
+            # primera pantalla tiene que estar al tiro (no se espera la lista entera para ver libros).
+            r = pg.evaluate("""async () => { const ids = s => [...document.querySelectorAll('#catalogo ' + s)].map(e => e.dataset.id);
+                const listo = async () => { for (let i = 0; i < 200 && document.querySelector('#catalogo[data-pintando]'); i++) await new Promise(ok => setTimeout(ok, 50)); };
+                await listo();
                 const filas = ids('.fila[data-id]');
                 document.querySelector('#vistaBib [data-vista="cuadros"]').click();
+                const alTiro = ids('.grilla > .libro[data-id]').length;
+                await listo();
                 const cuadros = ids('.grilla > .libro[data-id]');
                 const portadas = document.querySelectorAll('#catalogo .grilla > .libro .portada').length;
                 document.querySelector('#vistaBib [data-vista="lista"]').click();
-                return { filas: filas.join(), cuadros: cuadros.join(), portadas, n: cuadros.length,
+                await listo();
+                return { filas: filas.join(), cuadros: cuadros.join(), portadas, n: cuadros.length, alTiro,
                          vuelta: ids('.fila[data-id]').join() === filas.join() }; }""")
             if not r["n"] or r["cuadros"] != r["filas"] or r["portadas"] != r["n"] or not r["vuelta"]:
                 fallas.append(f"biblioteca{sufijo}: la vista en cuadros no muestra los mismos libros con portada, o no vuelve a lista")
+            if r["alTiro"] < min(r["n"], 12):
+                fallas.append(f"biblioteca{sufijo}: la primera pantalla de libros no aparece al tiro ({r['alTiro']} de {r['n']})")
             pg.close()
         # Como Netflix (4-nov-2026): lo abierto para leer va a «Seguir leyendo» y lo marcado a «Tus favoritos»
         # en la portada; la ficha abierta desde otra no repite en Parecidos el libro del que se vino.
