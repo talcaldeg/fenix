@@ -707,6 +707,12 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Navidad en Red Butte - Lucy Maud Montgomery (1909)](https://talcaldeg.github.io/fenix/libro/montgomery-navidad-en-red-butte/) - La cosecha ha sido mala en Red Butte y las medias de Navidad podrían quedar vacías. Descarga gratuita en EPUB y PDF.
 - [El oído bueno del capitán Eli - Frank R. Stockton (1895)](https://talcaldeg.github.io/fenix/libro/stockton-el-oido-bueno-del-capitan-eli/) - Dos capitanes retirados buscan la manera de celebrar la Navidad con una niña del pueblo. Descarga gratuita en EPUB y PDF.
 - [Donde creció el árbol de Navidad - Mary E. Wilkins Freeman (1888)](https://talcaldeg.github.io/fenix/libro/wilkins-freeman-donde-crecio-el-arbol-de-navidad/) - En una escuela de pueblo, Earl asegura que los árboles de Navidad crecen en el monte con los regalos ya puestos. Descarga gratuita en EPUB y PDF.
+- [El collar de la princesa Fiorimonde - Mary De Morgan (1880)](https://talcaldeg.github.io/fenix/libro/de-morgan-el-collar-de-la-princesa-fiorimonde/) - Para no casarse y conservar su hermosura, Fiorimonde convierte a sus pretendientes en cuentas de un collar. Descarga gratuita en EPUB y PDF.
+- [El pan del descontento - Mary De Morgan (1880)](https://talcaldeg.github.io/fenix/libro/de-morgan-el-pan-del-descontento/) - Un duende promete que el pan del pueblo saldrá siempre perfecto. Descarga gratuita en EPUB y PDF.
+- [Un remedio de Navidad - Emilie Poulsson (1890)](https://talcaldeg.github.io/fenix/libro/poulsson-un-remedio-de-navidad/) - Papá Noel tiene juguetes de sobra, pero hay una media para la que no encuentra nada que el niño no pueda romper. Descarga gratuita en EPUB y PDF.
+- [La princesa sabia - Mary De Morgan (1880)](https://talcaldeg.github.io/fenix/libro/de-morgan-la-princesa-sabia/) - La princesa Fernanda aprende todas las lenguas y las ciencias. Descarga gratuita en EPUB y PDF.
+- [Historia maravillosa de un gran barquichuelo - Pierre Frondaie (1913)](https://talcaldeg.github.io/fenix/libro/frondaie-historia-maravillosa-del-barquichuelo/) - Un marino bretón recuerda el naufragio que estuvo a punto de costarle la vida en 1698. Descarga gratuita en EPUB y PDF.
+- [Un vaso de agua fría - Edith Wharton (1899)](https://talcaldeg.github.io/fenix/libro/wharton-un-vaso-de-agua-fria/) - Un empleado de banca neoyorquino tiene una noche para decidir si huye. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 
@@ -927,6 +933,9 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [La pereza: colección de cantares - Augusto Ferrán y Forniés (1871)](https://talcaldeg.github.io/fenix/libro/ferran-la-pereza/) - Una composición inicial y 141 cantares de Augusto Ferrán. Descarga gratuita en EPUB y PDF.
 - [Ángel y mujer - Rosalía de Castro (1865)](https://talcaldeg.github.io/fenix/libro/castro-angel-y-mujer/) - En una noche quieta, un ángel encuentra a una joven inquieta y la acompaña de la angustia al descanso. Descarga gratuita en EPUB y PDF.
 - [Reglas de urbanidad (1849) - Carlos Mestre i Marzal (1849)](https://talcaldeg.github.io/fenix/libro/mestre-reglas-de-urbanidad/) - Manual de urbanidad para niños, publicado en Santiago en 1849. Descarga gratuita en EPUB y PDF.
+- [La rama de los duendes - Helen Gray Cone (1895)](https://talcaldeg.github.io/fenix/libro/cone-la-rama-de-los-duendes/) - En la víspera de Navidad, un muchacho educado en la abstinencia encuentra en el bosque a una doncella que le pide que le alcance una rama de muérdago. Descarga gratuita en EPUB y PDF.
+- [Breve canción - Lily Íñiguez Matte ([1928?])](https://talcaldeg.github.io/fenix/libro/iniguez-breve-cancion/) - Un jardín de infancia, la sombra de los cipreses y una patria que la poeta siente suya sin haberla visto. Descarga gratuita en EPUB y PDF.
+- [La Pascua y el Año Nuevo: versos de las conductoras - Adolfo Reyes (1890–1901)](https://talcaldeg.github.io/fenix/libro/reyes-pascua-ano-nuevo-conductoras/) - Las conductoras de tranvía porteñas y santiaguinas se preparan para la Pascua y el Año Nuevo. Descarga gratuita en EPUB y PDF.
 
 ## Ensayo e historia
 
@@ -1309,6 +1318,14 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [La Noche Buena en Santiago - La Unión (redacción sin firma) (1888)](https://talcaldeg.github.io/fenix/libro/la-union-noche-buena-en-santiago/) - En 1888 vuelven las fondas de Navidad a la Alameda tras dos años de prohibición. Descarga gratuita en EPUB y PDF.
 - [Tratado de los buenos modales y la buena crianza - Jonathan Swift (1801)](https://talcaldeg.github.io/fenix/libro/swift-buenos-modales/) - Para Swift, el mejor educado es quien incomoda a menos personas. Descarga gratuita en EPUB y PDF.
 - [Los grandes cometas históricos de Chile - Benjamín Vicuña Mackenna (1882)](https://talcaldeg.github.io/fenix/libro/vicuna-mackenna-los-grandes-cometas-historicos-de-chile/) - El cometa de 1882 lleva a Vicuña Mackenna a recorrer apariciones registradas en Chile, leer a Lacunza, citar a observadores y poetas y preguntar quién vio primero al viajero celeste. Descarga gratuita en EPUB y PDF.
+- [Pasando… (diciembre de 1913) - Joaquín Díaz Garcés (1913)](https://talcaldeg.github.io/fenix/libro/diaz-garces-pasando-diciembre-1913/) - La visita de Theodore Roosevelt es el pretexto para que Ángel Pino se burle de la política exterior, el pavimento, los impuestos, los hoteles y los automóviles a plazos en el Chile de 1913. Descarga gratuita en EPUB y PDF.
+- [De Valparaíso a Trieste - Enrique López Maquieira (1913)](https://talcaldeg.github.io/fenix/libro/lopez-maquieira-de-valparaiso-a-trieste/) - En 1913, el ministro chileno en Viena explicó el contrato para unir Trieste y Arica por vapor. Descarga gratuita en EPUB y PDF.
+- [«La Cachetona» de Yáñez - Manuel Magallanes Moure (1913)](https://talcaldeg.github.io/fenix/libro/magallanes-moure-la-cachetona-de-yanez/) - Después del estreno de una comedia chilena, Magallanes Moure le escribe a una amiga para disentir del retrato de dos familias: las elegantes Valdemar y las ridiculizadas Vallecas. Descarga gratuita en EPUB y PDF.
+- [Día de Pascua - Roberto Orihuela Salas (1913)](https://talcaldeg.github.io/fenix/libro/orihuela-dia-de-pascua/) - En la Navidad santiaguina de 1913, los niños pegaban la nariz a vidrieras llenas de aeroplanos, locomotoras y juguetes de cuerda. Descarga gratuita en EPUB y PDF.
+- [La casa de Huérfanos - Anónimo (Pacífico Magazine) (1913)](https://talcaldeg.github.io/fenix/libro/pacifico-magazine-la-casa-de-huerfanos/) - Una visita de 1913 a la Casa de Huérfanos de Santiago recorre sus patios, aulas y talleres, guiada por sor María de Jesús. Descarga gratuita en EPUB y PDF.
+- [¿A qué se parece Valparaíso? - Egidio Poblete (1902)](https://talcaldeg.github.io/fenix/libro/poblete-a-que-se-parece-valparaiso/) - Cada visitante cree que Valparaíso se parece al puerto que conoce. Descarga gratuita en EPUB y PDF.
+- [Navidad (1901) - Egidio Poblete (1901)](https://talcaldeg.github.io/fenix/libro/poblete-navidad-1901/) - Las campanas despiertan a Tita, que tiene dieciocho meses. Descarga gratuita en EPUB y PDF.
+- [Un observatorio que no observa - Egidio Poblete (1901)](https://talcaldeg.github.io/fenix/libro/poblete-observatorio/) - Un cometa se deja ver sobre Santiago, pero el Observatorio no dice una palabra. Descarga gratuita en EPUB y PDF.
 
 ## Sitio
 
