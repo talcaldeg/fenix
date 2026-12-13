@@ -5872,6 +5872,16 @@
    "portada": "img/portadas/pardo-bazan-el-balcon-de-la-princesa.jpg"
   },
   {
+   "id": "woolf-al-faro",
+   "idioma": "es",
+   "titulo": "Al faro",
+   "autor": "Virginia Woolf",
+   "epub": "libros/woolf-al-faro.epub",
+   "bytes": 614241,
+   "sha": "6dce54d5f25f320dec8cb08c56a8ce7a0eaf33842bd8719c8bd17d7e9c6d3dfa",
+   "portada": "img/portadas/woolf-al-faro.jpg"
+  },
+  {
    "id": "woolf-azul-y-verde",
    "idioma": "es",
    "titulo": "Azul y verde",
