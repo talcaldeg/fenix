@@ -2,6 +2,96 @@
  "formato": 1,
  "libros": [
   {
+   "id": "dilke-santuarios-muerte-amor",
+   "idioma": "es",
+   "titulo": "El santuario de la Muerte y El santuario del Amor",
+   "autor": "Lady Dilke",
+   "epub": "libros/dilke-santuarios-muerte-amor.epub",
+   "bytes": 1124945,
+   "sha": "e9536c3c3a7c63c575c26bba5bb2f56488fbca52afb6b097b7de46a8c6d2b5c2",
+   "portada": "img/portadas/dilke-santuarios-muerte-amor.jpg"
+  },
+  {
+   "id": "hawthorne-salon-fantasia",
+   "idioma": "es",
+   "titulo": "El salón de la fantasía",
+   "autor": "Nathaniel Hawthorne",
+   "epub": "libros/hawthorne-salon-fantasia.epub",
+   "bytes": 1680154,
+   "sha": "c5e860038c7f6168f5bb05b3b50c3aecbffbe2a00162b5de875f89600ae1663f",
+   "portada": "img/portadas/hawthorne-salon-fantasia.jpg"
+  },
+  {
+   "id": "fitzgerald-un-tipo-impresentable",
+   "idioma": "es",
+   "titulo": "Un tipo impresentable",
+   "autor": "F. Scott Fitzgerald",
+   "epub": "libros/fitzgerald-un-tipo-impresentable.epub",
+   "bytes": 492137,
+   "sha": "bd01e4d8cc8212c9a6645b53864131908de9d0e492a9eac4412966e77623fc4c",
+   "portada": "img/portadas/fitzgerald-un-tipo-impresentable.jpg"
+  },
+  {
+   "id": "kafka-la-condena",
+   "idioma": "es",
+   "titulo": "La condena",
+   "autor": "Franz Kafka",
+   "epub": "libros/kafka-la-condena.epub",
+   "bytes": 367547,
+   "sha": "f59cba9a5c4d526142e04f3c0551495acbf706bb704c783aa0a20ca8b92fe565",
+   "portada": "img/portadas/kafka-la-condena.jpg"
+  },
+  {
+   "id": "kafka-la-metamorfosis",
+   "idioma": "es",
+   "titulo": "La metamorfosis",
+   "autor": "Franz Kafka",
+   "epub": "libros/kafka-la-metamorfosis.epub",
+   "bytes": 455045,
+   "sha": "e62234ea4708003cf634e51599628a823a48f43b6f79f8eb1861a10053c26272",
+   "portada": "img/portadas/kafka-la-metamorfosis.jpg"
+  },
+  {
+   "id": "balmaceda-camino-sol",
+   "idioma": "es",
+   "titulo": "Camino del sol",
+   "autor": "Pedro Balmaceda Toro",
+   "epub": "libros/balmaceda-camino-sol.epub",
+   "bytes": 835089,
+   "sha": "ebcf152f496f96c28a3fde18ec1cfc591f88122e3c5ef9bb08a30d9a8acac6a9",
+   "portada": "img/portadas/balmaceda-camino-sol.jpg"
+  },
+  {
+   "id": "balmaceda-marcha-nupcial",
+   "idioma": "es",
+   "titulo": "La marcha nupcial",
+   "autor": "Pedro Balmaceda Toro",
+   "epub": "libros/balmaceda-marcha-nupcial.epub",
+   "bytes": 794146,
+   "sha": "44bdc4c03b28c37bb1e2621a73d29c15c576dda317f40193f2416533d5503f40",
+   "portada": "img/portadas/balmaceda-marcha-nupcial.jpg"
+  },
+  {
+   "id": "zigzag-conventillos-valparaiso",
+   "idioma": "es",
+   "titulo": "Cómo se vive en los conventillos de Valparaíso",
+   "autor": "Zig-Zag (crónica sin firma)",
+   "epub": "libros/zigzag-conventillos-valparaiso.epub",
+   "bytes": 1084822,
+   "sha": "9355f2da2f3aa9bbf687bc56ee36bb8a2d6cb035c0cdf2f60133c459c6c800bc",
+   "portada": "img/portadas/zigzag-conventillos-valparaiso.jpg"
+  },
+  {
+   "id": "zigzag-san-eugenio-1911",
+   "idioma": "es",
+   "titulo": "Inauguración de la población San Eugenio",
+   "autor": "Zig-Zag (reportaje anónimo)",
+   "epub": "libros/zigzag-san-eugenio-1911.epub",
+   "bytes": 1082698,
+   "sha": "e33c448597f2c6d61b2d14a159c1d09115d5da567710e8bb03ecd5599f0efc29",
+   "portada": "img/portadas/zigzag-san-eugenio-1911.jpg"
+  },
+  {
    "id": "ribadeneyra-flos-sanctorum",
    "idioma": "es",
    "titulo": "Flos sanctorum",

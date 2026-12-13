@@ -774,6 +774,13 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Madame Pélagie - Kate Chopin (1893)](https://talcaldeg.github.io/fenix/libro/chopin-madame-pelagie/) - Pélagie y Pauline llevan treinta años ahorrando para reconstruir la casa familiar en Luisiana. Descarga gratuita en EPUB y PDF.
 - [La Diana de Daunt - Edith Wharton (1909)](https://talcaldeg.github.io/fenix/libro/wharton-diana-de-daunt/) - Humphrey Neave ha pasado la vida reuniendo pequeñas piezas de arte. Descarga gratuita en EPUB y PDF.
 - [Junto a las colmenas - Arthur Quiller-Couch (1891)](https://talcaldeg.github.io/fenix/libro/quiller-couch-junto-a-las-colmenas/) - En Gantick, un recién llegado sorprende a su vecino susurrando a las colmenas. Descarga gratuita en EPUB y PDF.
+- [El santuario de la Muerte y El santuario del Amor - Lady Dilke (1901)](https://talcaldeg.github.io/fenix/libro/dilke-santuarios-muerte-amor/) - Dos muchachas se ponen en camino en busca de respuestas. Descarga gratuita en EPUB y PDF.
+- [El salón de la fantasía - Nathaniel Hawthorne (1843)](https://talcaldeg.github.io/fenix/libro/hawthorne-salon-fantasia/) - Un viajero entra en un salón poblado por poetas, hombres de negocios, inventores y reformadores. Descarga gratuita en EPUB y PDF.
+- [Un tipo impresentable - F. Scott Fitzgerald (1924)](https://talcaldeg.github.io/fenix/libro/fitzgerald-un-tipo-impresentable/) - En vísperas de su boda, Fifi se refugia en la casa de sus tías de Long Island. Descarga gratuita en EPUB y PDF.
+- [La condena - Franz Kafka (1913)](https://talcaldeg.github.io/fenix/libro/kafka-la-condena/) - Un joven comerciante acaba de escribirle a un amigo de infancia. Descarga gratuita en EPUB y PDF.
+- [La metamorfosis - Franz Kafka (1915)](https://talcaldeg.github.io/fenix/libro/kafka-la-metamorfosis/) - Una mañana, Gregor Samsa despierta convertido en una criatura que no reconoce. Descarga gratuita en EPUB y PDF.
+- [Camino del sol - Pedro Balmaceda Toro (1889)](https://talcaldeg.github.io/fenix/libro/balmaceda-camino-sol/) - Desde la habitación de un hotel, el narrador observa cómo el sol transforma la ciudad y las figuras que lo rodean. Descarga gratuita en EPUB y PDF.
+- [La marcha nupcial - Pedro Balmaceda Toro (1889)](https://talcaldeg.github.io/fenix/libro/balmaceda-marcha-nupcial/) - Una boda en los Sagrados Corazones vista desde los coches, las bancas de la capilla y los preparativos para el baile. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 
@@ -1455,6 +1462,8 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [La exposición de Valenzuela Llanos en el Palacio de Bellas Artes - José Backhaus Martin (1915)](https://talcaldeg.github.io/fenix/libro/backhaus-exposicion-de-valenzuela-llanos/) - Al recorrer la retrospectiva de Alberto Valenzuela Llanos en 1915, José Backhaus sigue veinticinco años de trabajo, desde una puesta de sol en los Andes hasta los paisajes hechos tras su estadía en Europa. Descarga gratuita en EPUB y PDF.
 - [A nuestros lectores (Pacífico Magazine, marzo de 1915) - Dirección de Pacífico Magazine (1915)](https://talcaldeg.github.io/fenix/libro/pacifico-magazine-a-nuestros-lectores-1915/) - La dirección de Pacífico Magazine explica en marzo de 1915 cómo el costo del papel y la tinta, y los retrasos del correo europeo, afectaban la revista. Descarga gratuita en EPUB y PDF.
 - [Comida de familia (Pacífico Magazine, 1917) - Redacción de Pacífico Magazine (1917)](https://talcaldeg.github.io/fenix/libro/pacifico-magazine-comida-de-familia/) - Una revista chilena propone en 1917 una comida de octubre para unas ocho personas. Descarga gratuita en EPUB y PDF.
+- [Cómo se vive en los conventillos de Valparaíso - Zig-Zag (crónica sin firma) (1918)](https://talcaldeg.github.io/fenix/libro/zigzag-conventillos-valparaiso/) - Los cronistas de Zig-Zag y un fotógrafo dejan atrás las calles centrales de Valparaíso y suben a un conventillo porteño. Descarga gratuita en EPUB y PDF.
+- [Inauguración de la población San Eugenio - Zig-Zag (reportaje anónimo) (1911)](https://talcaldeg.github.io/fenix/libro/zigzag-san-eugenio-1911/) - Zig-Zag fotografió la inauguración de la población San Eugenio y publicó cómo se distribuían las viviendas, cuánto costaban y a qué plazos se pagaban. Descarga gratuita en EPUB y PDF.
 
 ## Sitio
 
