@@ -713,6 +713,11 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [La princesa sabia - Mary De Morgan (1880)](https://talcaldeg.github.io/fenix/libro/de-morgan-la-princesa-sabia/) - La princesa Fernanda aprende todas las lenguas y las ciencias. Descarga gratuita en EPUB y PDF.
 - [Historia maravillosa de un gran barquichuelo - Pierre Frondaie (1913)](https://talcaldeg.github.io/fenix/libro/frondaie-historia-maravillosa-del-barquichuelo/) - Un marino bretón recuerda el naufragio que estuvo a punto de costarle la vida en 1698. Descarga gratuita en EPUB y PDF.
 - [Un vaso de agua fría - Edith Wharton (1899)](https://talcaldeg.github.io/fenix/libro/wharton-un-vaso-de-agua-fria/) - Un empleado de banca neoyorquino tiene una noche para decidir si huye. Descarga gratuita en EPUB y PDF.
+- [El fardo del buhonero - Mary De Morgan (1880)](https://talcaldeg.github.io/fenix/libro/de-morgan-el-fardo-del-buhonero/) - Un buhonero, un burro, un cuervo y un acentor se ofrecen favores a cambio de monedas que ninguno tiene. Descarga gratuita en EPUB y PDF.
+- [Escaleras al cielo - Juliana Horatia Ewing (1877)](https://talcaldeg.github.io/fenix/libro/ewing-escaleras-al-cielo/) - Fray Benito recibe un lirio que nadie conoce en el Valle Verde. Descarga gratuita en EPUB y PDF.
+- [Los relojes de diente de león - Juliana Horatia Ewing (1876)](https://talcaldeg.github.io/fenix/libro/ewing-los-relojes-de-diente-de-leon/) - Peter Paul y sus hermanas soplan dientes de león para saber la hora. Descarga gratuita en EPUB y PDF.
+- [Una carta de Navidad - Stephen Leacock (1910)](https://talcaldeg.github.io/fenix/libro/leacock-una-carta-de-navidad/) - Un caballero se niega a cubrirse con la alfombra y hacerse pasar por oso, aun en Navidad. Descarga gratuita en EPUB y PDF.
+- [El frasco de menta de la señorita Calista - Lucy Maud Montgomery (1900)](https://talcaldeg.github.io/fenix/libro/montgomery-el-frasco-de-menta/) - Una granjera, un muchacho al que todos culpan y un frasco de esencia de menta. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 
@@ -815,6 +820,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [La Tosca: Drama trágico en cuatro actos divididos en cinco cuadros - Victorien Sardou (1904)](https://talcaldeg.github.io/fenix/libro/sardou-la-tosca-drama-tragico-en-cuatro-actos-divididos-en-cinco-cuadros/) - En la Roma de 1800, la cantante Tosca intenta salvar al pintor Cavaradossi de la policía de Scarpia, que se aprovecha de su afecto. Descarga gratuita en EPUB y PDF.
 - [La señorita de Trevélez - Carlos Arniches (1916)](https://talcaldeg.github.io/fenix/libro/arniches-la-senorita-de-trevelez/) - Los socios del Guasa-Club quieren divertirse a costa de Numeriano Galán y de Florita de Trevélez. Descarga gratuita en EPUB y PDF.
 - [Romance de lobos, comedia barbara - Ramón del Valle-Inclán (1908)](https://talcaldeg.github.io/fenix/libro/inclan-romance-de-lobos-comedia-barbara/) - La ruina de don Juan Manuel Montenegro y la codicia de sus hijos dan forma a el desenlace de las Comedias bárbaras, que alterna violencia familiar y remordimiento. Descarga gratuita en EPUB y PDF.
+- [Un diálogo modelo - Stephen Leacock (1910)](https://talcaldeg.github.io/fenix/libro/leacock-un-dialogo-modelo/) - Un prestidigitador de salón propone un truco de cartas. Descarga gratuita en EPUB y PDF.
 
 ## Poesía
 
@@ -1328,6 +1334,15 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [¿A qué se parece Valparaíso? - Egidio Poblete (1902)](https://talcaldeg.github.io/fenix/libro/poblete-a-que-se-parece-valparaiso/) - Cada visitante cree que Valparaíso se parece al puerto que conoce. Descarga gratuita en EPUB y PDF.
 - [Navidad (1901) - Egidio Poblete (1901)](https://talcaldeg.github.io/fenix/libro/poblete-navidad-1901/) - Las campanas despiertan a Tita, que tiene dieciocho meses. Descarga gratuita en EPUB y PDF.
 - [Un observatorio que no observa - Egidio Poblete (1901)](https://talcaldeg.github.io/fenix/libro/poblete-observatorio/) - Un cometa se deja ver sobre Santiago, pero el Observatorio no dice una palabra. Descarga gratuita en EPUB y PDF.
+- [Los problemas sutiles de la caridad - Jane Addams (1899)](https://talcaldeg.github.io/fenix/libro/addams-problemas-sutiles-caridad/) - Desde Hull House, Jane Addams examina qué pasa cuando quien reparte la ayuda impone criterios que nunca ha tenido que aplicar a su propia vida. Descarga gratuita en EPUB y PDF.
+- [Las palomas del Museo Británico - Richard Jefferies (1884)](https://talcaldeg.github.io/fenix/libro/jefferies-palomas-museo-britanico/) - Richard Jefferies sale de la sala de lectura del Museo Británico, mira a las palomas y se pregunta dónde se encuentra de veras el pensamiento. Descarga gratuita en EPUB y PDF.
+- [Venecia en el East End - Richard Jefferies (1884)](https://talcaldeg.github.io/fenix/libro/jefferies-venecia-east-end/) - Un clíper australiano amarrado de proa basta para que Jefferies vea en el puerto de Londres escenas tan dignas de un cuadro como las de Venecia. Descarga gratuita en EPUB y PDF.
+- [Memoria sobre colonización de la Provincia de Valdivia (1852) - Vicente Pérez Rosales (1852)](https://talcaldeg.github.io/fenix/libro/perez-rosales-memoria-valdivia/) - Un informe sobre el Valdivia de 1852: límites, lluvias, cosechas, maderas, valor de las exportaciones y barcos que entraban al Corral. Descarga gratuita en EPUB y PDF.
+- [El arriero - Recaredo Santos Tornero (1872)](https://talcaldeg.github.io/fenix/libro/tornero-el-arriero/) - El tren empieza a desplazar al arriero chileno, pero Tornero todavía lo ve al mando de recuas que saben cuándo andar, a qué mula seguir y a qué hora detenerse. Descarga gratuita en EPUB y PDF.
+- [El hacendado - Recaredo Santos Tornero (1872)](https://talcaldeg.github.io/fenix/libro/tornero-el-hacendado/) - Tornero compara al hacendado chileno con el señor feudal y describe por qué la poesía del campo se le escapa a quien solo piensa en explotarlo. Descarga gratuita en EPUB y PDF.
+- [Caridad - Sara E. Lazanel (1877)](https://talcaldeg.github.io/fenix/libro/lazanel-caridad/) - Desde el cuidado en los hospitales hasta la indulgencia al juzgar una palabra ajena, Lazanel examina dos formas de la caridad. Descarga gratuita en EPUB y PDF.
+- [La trilla - Recaredo Santos Tornero (1872)](https://talcaldeg.github.io/fenix/libro/tornero-la-trilla/) - Tornero describe la trilla a yegua suelta en el Chile de 1872, cuando la llegada de las máquinas ya amenazaba con terminar una fiesta del campo. Descarga gratuita en EPUB y PDF.
+- [Los pescados chilenos ante la dueña de casa - J. B. C. (1917)](https://talcaldeg.github.io/fenix/libro/jbc-pescados-chilenos/) - Un diccionario de 1917 compara cien nombres de pescados. Descarga gratuita en EPUB y PDF.
 
 ## Sitio
 

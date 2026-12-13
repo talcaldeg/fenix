@@ -12470,6 +12470,156 @@
    "bytes": 459275,
    "sha": "f5e04b115d5d23bd1cd00750c16645b7ca978d169c797ab6db4ccddbecd0ac85",
    "portada": "img/portadas/peralta-preparativos-de-la-pascua.jpg"
+  },
+  {
+   "id": "addams-problemas-sutiles-caridad",
+   "idioma": "es",
+   "titulo": "Los problemas sutiles de la caridad",
+   "autor": "Jane Addams",
+   "epub": "libros/addams-problemas-sutiles-caridad.epub",
+   "bytes": 439527,
+   "sha": "bfd645fcace6df25fedab8c56cd54eb066e4a3ba0d68ca1f3d39753219be991b",
+   "portada": "img/portadas/addams-problemas-sutiles-caridad.jpg"
+  },
+  {
+   "id": "de-morgan-el-fardo-del-buhonero",
+   "idioma": "es",
+   "titulo": "El fardo del buhonero",
+   "autor": "Mary De Morgan",
+   "epub": "libros/de-morgan-el-fardo-del-buhonero.epub",
+   "bytes": 881830,
+   "sha": "1d7ad80f156648831b2f15ddc3dc5fb0df788f8bbcddfa621f8c8858d9cefbba",
+   "portada": "img/portadas/de-morgan-el-fardo-del-buhonero.jpg"
+  },
+  {
+   "id": "ewing-escaleras-al-cielo",
+   "idioma": "es",
+   "titulo": "Escaleras al cielo",
+   "autor": "Juliana Horatia Ewing",
+   "epub": "libros/ewing-escaleras-al-cielo.epub",
+   "bytes": 549459,
+   "sha": "8ca6a2882ef5f17fb7a4592cd251b1f8f7145b5f60047ff303eb05d499786f51",
+   "portada": "img/portadas/ewing-escaleras-al-cielo.jpg"
+  },
+  {
+   "id": "ewing-los-relojes-de-diente-de-leon",
+   "idioma": "es",
+   "titulo": "Los relojes de diente de león",
+   "autor": "Juliana Horatia Ewing",
+   "epub": "libros/ewing-los-relojes-de-diente-de-leon.epub",
+   "bytes": 748718,
+   "sha": "a4a74c835440d42525b6f1e32ccb162336897d5ef6e3fb4dffde63f366419ddc",
+   "portada": "img/portadas/ewing-los-relojes-de-diente-de-leon.jpg"
+  },
+  {
+   "id": "jefferies-palomas-museo-britanico",
+   "idioma": "es",
+   "titulo": "Las palomas del Museo Británico",
+   "autor": "Richard Jefferies",
+   "epub": "libros/jefferies-palomas-museo-britanico.epub",
+   "bytes": 394768,
+   "sha": "670a0356be5950b2d4aa4134af7371f9d7d41a885f047198ff1f8acb182e43e2",
+   "portada": "img/portadas/jefferies-palomas-museo-britanico.jpg"
+  },
+  {
+   "id": "jefferies-venecia-east-end",
+   "idioma": "es",
+   "titulo": "Venecia en el East End",
+   "autor": "Richard Jefferies",
+   "epub": "libros/jefferies-venecia-east-end.epub",
+   "bytes": 532651,
+   "sha": "009bef472c7545a5f667095feb2bcb23e237b3f06bcd10c3778bbe459963c9c7",
+   "portada": "img/portadas/jefferies-venecia-east-end.jpg"
+  },
+  {
+   "id": "leacock-un-dialogo-modelo",
+   "idioma": "es",
+   "titulo": "Un diálogo modelo",
+   "autor": "Stephen Leacock",
+   "epub": "libros/leacock-un-dialogo-modelo.epub",
+   "bytes": 404397,
+   "sha": "7b1f6dca1bc46ef72ad1c25cab104c1cbba5526228d396402305ec5042f50c1f",
+   "portada": "img/portadas/leacock-un-dialogo-modelo.jpg"
+  },
+  {
+   "id": "leacock-una-carta-de-navidad",
+   "idioma": "es",
+   "titulo": "Una carta de Navidad",
+   "autor": "Stephen Leacock",
+   "epub": "libros/leacock-una-carta-de-navidad.epub",
+   "bytes": 412194,
+   "sha": "90eeb8a86abd8b6d72463e428f4aca6fde9d64c89b8bc1e56ba6bcb7bb7094b0",
+   "portada": "img/portadas/leacock-una-carta-de-navidad.jpg"
+  },
+  {
+   "id": "montgomery-el-frasco-de-menta",
+   "idioma": "es",
+   "titulo": "El frasco de menta de la señorita Calista",
+   "autor": "Lucy Maud Montgomery",
+   "epub": "libros/montgomery-el-frasco-de-menta.epub",
+   "bytes": 427643,
+   "sha": "98d605ecf558c1fb1e64ec36ab70bbbf1f797d771e05f26b669b3afbad06d6a3",
+   "portada": "img/portadas/montgomery-el-frasco-de-menta.jpg"
+  },
+  {
+   "id": "perez-rosales-memoria-valdivia",
+   "idioma": "es",
+   "titulo": "Memoria sobre colonización de la Provincia de Valdivia (1852)",
+   "autor": "Vicente Pérez Rosales",
+   "epub": "libros/perez-rosales-memoria-valdivia.epub",
+   "bytes": 935624,
+   "sha": "b8008e01b7fbaae178cce115a0f16033010604fd64444cd5f6e39fe92dffd08b",
+   "portada": "img/portadas/perez-rosales-memoria-valdivia.jpg"
+  },
+  {
+   "id": "tornero-el-arriero",
+   "idioma": "es",
+   "titulo": "El arriero",
+   "autor": "Recaredo Santos Tornero",
+   "epub": "libros/tornero-el-arriero.epub",
+   "bytes": 406965,
+   "sha": "1177c28b9201fb72112cab128e87db258e93bba9e311aa77057244c69177f097",
+   "portada": "img/portadas/tornero-el-arriero.jpg"
+  },
+  {
+   "id": "tornero-el-hacendado",
+   "idioma": "es",
+   "titulo": "El hacendado",
+   "autor": "Recaredo Santos Tornero",
+   "epub": "libros/tornero-el-hacendado.epub",
+   "bytes": 452182,
+   "sha": "24c1554d5c4b16f253c9378ae23e7ddfb6c1765e39dc441825df63ca656d1253",
+   "portada": "img/portadas/tornero-el-hacendado.jpg"
+  },
+  {
+   "id": "lazanel-caridad",
+   "idioma": "es",
+   "titulo": "Caridad",
+   "autor": "Sara E. Lazanel",
+   "epub": "libros/lazanel-caridad.epub",
+   "bytes": 368779,
+   "sha": "04bee4b75460d13d2876d8b88c24ff90081e2c231b185953a8516f4f5c4211a0",
+   "portada": "img/portadas/lazanel-caridad.jpg"
+  },
+  {
+   "id": "tornero-la-trilla",
+   "idioma": "es",
+   "titulo": "La trilla",
+   "autor": "Recaredo Santos Tornero",
+   "epub": "libros/tornero-la-trilla.epub",
+   "bytes": 433611,
+   "sha": "142426bdf21183a365f81bb32556025c24ddde761c18a2a48f4581360e11240e",
+   "portada": "img/portadas/tornero-la-trilla.jpg"
+  },
+  {
+   "id": "jbc-pescados-chilenos",
+   "idioma": "es",
+   "titulo": "Los pescados chilenos ante la dueña de casa",
+   "autor": "J. B. C.",
+   "epub": "libros/jbc-pescados-chilenos.epub",
+   "bytes": 1287170,
+   "sha": "0a58b91efe627dc3872364af6bf4d2a2d4b104f25958c66e5799953e9b84c7b1",
+   "portada": "img/portadas/jbc-pescados-chilenos.jpg"
   }
  ]
 }
