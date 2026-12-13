@@ -1,0 +1,5 @@
+Nuevo Teatro Crítico, año II, n.º 23, Madrid, noviembre de 1892, pp. 84–95. Se cotejan los doce folios, con los dos ornamentos, las cursivas (incluidos extranjerismos y denominaciones de tocados) y todos los párrafos. Se modernizan tildes e incisos, y se corrige la errata «la señoras» por «las señoras» en p. 90. No hay notas originales. El cuadro de Goya ilustra un ejemplo anterior de la mantilla, no a la reina de Portugal ni su paso por Madrid.
+
+Preparado con ayuda de inteligencia artificial y cotejado contra el impreso. Dominio público para el texto histórico y los ornamentos originales. CC BY-NC-SA 4.0 solo para aportes editoriales originales licenciables.
+
+[Folio inicial](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--23/html/0295afa2-82b2-11df-acc7-002185ce6064_87.html) · [Folio final](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--23/html/0295afa2-82b2-11df-acc7-002185ce6064_98.html) · [Ficha de la National Gallery of Art](https://www.nga.gov/artworks/46469-young-lady-wearing-mantilla-and-basquina).

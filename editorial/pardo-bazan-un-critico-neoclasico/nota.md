@@ -1,0 +1,5 @@
+Nuevo Teatro Crítico, año I, n.º 2, Madrid, febrero de 1891, pp. 77–83. Reseña íntegra de Emilia Pardo Bazán, publicada bajo la rúbrica «América». Se conservan ambos ornamentos, las cuatro citas poéticas, los énfasis y la nota original, cuya llamada pasa del título a la primera mención de Estudios literarios. Se actualizan las tildes antiguas de palabras breves y las rayas de inciso sin alterar la formulación. No reproduce el libro de Oyuela de 1889. El dibujo de portada es contextual y procede de otra publicación.
+
+Preparado con ayuda de inteligencia artificial y cotejado contra el impreso. Dominio público para el texto histórico y los ornamentos originales. CC BY-NC-SA 4.0 solo para aportes editoriales originales licenciables.
+
+[Folio inicial](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--14/html/028ee62c-82b2-11df-acc7-002185ce6064_80.html) · [Folio final](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--14/html/028ee62c-82b2-11df-acc7-002185ce6064_86.html).

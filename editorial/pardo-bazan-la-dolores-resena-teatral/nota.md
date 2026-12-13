@@ -1,0 +1,5 @@
+Nuevo Teatro Crítico, año III, n.º 27, Madrid, marzo de 1893, pp. 104–111. Se reproduce la reseña íntegra de Pardo Bazán, no el drama de Feliú y Codina ni la ópera posterior de Tomás Bretón. Se conserva el título interno La Dolores, el subtítulo (Estreno de Feliú y Codina), el ornamento de cabecera, el filete final y las cursivas. No hay notas ni versos en la reseña. Se adaptaron cortes mecánicos y rayas. La imagen representa a María Guerrero, intérprete de Dolores, en otro de sus papeles; no muestra una escena del estreno reseñado.
+
+Preparado con ayuda de inteligencia artificial y cotejado contra el impreso. Dominio público para el texto histórico y los ornamentos originales. CC BY-NC-SA 4.0 solo para aportes editoriales originales licenciables.
+
+[Folio inicial](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--39/html/02976018-82b2-11df-acc7-002185ce6064_108.html) · [Folio final](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--39/html/02976018-82b2-11df-acc7-002185ce6064_115.html).

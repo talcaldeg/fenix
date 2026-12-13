@@ -1,0 +1,5 @@
+Nuevo Teatro Crítico, año III, n.º 29, Madrid, noviembre de 1893, pp. 15–21. Transcripción cotejada de los siete folios de la versión autónoma del cuento. Conserva los dos ornamentos y las diferencias de habla en el diálogo. No hay notas, versos ni separadores. Se regularizaron los cortes mecánicos y se pasaron las rayas de diálogo a comillas para distinguir voces. La pintura es contextual y no representa el vapor ni una escena exacta.
+
+Preparado con ayuda de inteligencia artificial y cotejado contra el impreso. Dominio público para el texto histórico y los ornamentos originales. CC BY-NC-SA 4.0 solo para aportes editoriales originales licenciables.
+
+[Folio inicial](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--31/html/02976f72-82b2-11df-acc7-002185ce6064_18.html) · [Folio final](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--31/html/02976f72-82b2-11df-acc7-002185ce6064_24.html) · [Recopilación posterior en Cuentos nuevos (Madrid, 1894)](https://www.cervantesvirtual.com/portales/ruben_dario/obra/cuentos-nuevos-1053003/).

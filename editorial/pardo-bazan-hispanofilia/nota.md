@@ -1,0 +1,5 @@
+Nuevo Teatro Crítico, año I, n.º 2, Madrid, febrero de 1891, pp. 84–93. Cotejo de diez folios. Se conservan la rúbrica «Francia», la nota bibliográfica autorial, los dos ornamentos, los énfasis y las formas deliberadamente deformadas del pasaje satírico. El enlace de nota pasa del epígrafe a la primera mención del libro reseñado. Se regularizan tildes e incisos. Se conserva la formulación «estudio lleno donosas revelaciones», tal como se lee en p. 90.
+
+Preparado con ayuda de inteligencia artificial y cotejado contra el impreso. Dominio público para el texto histórico y los ornamentos originales. CC BY-NC-SA 4.0 solo para aportes editoriales originales licenciables.
+
+[Folio inicial](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--14/html/028ee62c-82b2-11df-acc7-002185ce6064_87.html) · [Folio final](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--14/html/028ee62c-82b2-11df-acc7-002185ce6064_96.html) · [Études sur l’Espagne, primera serie, 1888; no incluida](https://www.alhambra-patronato.es/ria/handle/10514/6125).

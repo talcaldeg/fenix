@@ -1,0 +1,5 @@
+Nuevo Teatro Crítico, año I, n.º 4, Madrid, abril de 1891, pp. 89–94. Original castellano íntegro cotejado contra seis folios. Se mantienen dos viñetas, cursivas, las citas de Silió y la nota bibliográfica, enlazada a la primera mención del autor. Se actualizan tildes e incisos y se conserva la forma «Taladrid» de la reseña. La errata aparente «mocivos» de p. 93 se regulariza a «nocivos». La obra de portada es una alegoría contextual ajena a la edición de 1891.
+
+Preparado con ayuda de inteligencia artificial y cotejado contra el impreso. Dominio público para el texto histórico y los ornamentos originales. CC BY-NC-SA 4.0 solo para aportes editoriales originales licenciables.
+
+[Folio inicial](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--13/html/028ef57c-82b2-11df-acc7-002185ce6064_92.html) · [Folio final](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--13/html/028ef57c-82b2-11df-acc7-002185ce6064_97.html) · [Ficha del cuadro, Paris Musées](https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/la-justice-assure-la-paix-et-protege-les-arts-0).

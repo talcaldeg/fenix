@@ -2,336 +2,6 @@
  "formato": 1,
  "libros": [
   {
-   "id": "collins-ultimo-cochero",
-   "idioma": "es",
-   "titulo": "El último cochero de diligencias",
-   "autor": "Wilkie Collins",
-   "epub": "libros/collins-ultimo-cochero.epub",
-   "bytes": 1248820,
-   "sha": "b4cfd2ecec2b60210ab51d68e5e5aa362a0a0eb7e56aa19057f0cd9dad5d4e6b",
-   "portada": "img/portadas/collins-ultimo-cochero.jpg"
-  },
-  {
-   "id": "chopin-madame-pelagie",
-   "idioma": "es",
-   "titulo": "Madame Pélagie",
-   "autor": "Kate Chopin",
-   "epub": "libros/chopin-madame-pelagie.epub",
-   "bytes": 655165,
-   "sha": "61f56d19a0a4eb66bd53b47f195c309ef68ea9bc2f742ede4a7d233da4266eda",
-   "portada": "img/portadas/chopin-madame-pelagie.jpg"
-  },
-  {
-   "id": "wharton-diana-de-daunt",
-   "idioma": "es",
-   "titulo": "La Diana de Daunt",
-   "autor": "Edith Wharton",
-   "epub": "libros/wharton-diana-de-daunt.epub",
-   "bytes": 745021,
-   "sha": "ccc0a7c82edbecd9a610ac91a09db4b1b123f9516007b81b6d777c083633ed48",
-   "portada": "img/portadas/wharton-diana-de-daunt.jpg"
-  },
-  {
-   "id": "casanueva-habitaciones-obreras",
-   "idioma": "es",
-   "titulo": "Apuntes sobre el problema de las habitaciones obreras en Chile",
-   "autor": "Luis Casanueva",
-   "epub": "libros/casanueva-habitaciones-obreras.epub",
-   "bytes": 782494,
-   "sha": "1e6095e2864adcbd78bbdff75e0e04d29c4ba5ea40a57e5933392a1488ed8fad",
-   "portada": "img/portadas/casanueva-habitaciones-obreras.jpg"
-  },
-  {
-   "id": "edwards-constitucion-1833-1913",
-   "idioma": "es",
-   "titulo": "La Constitución de 1833",
-   "autor": "Alberto Edwards Vives",
-   "epub": "libros/edwards-constitucion-1833-1913.epub",
-   "bytes": 1275423,
-   "sha": "abb412a269b72c3035729ddc6d933b8f3fdc17f0b5476f45260e408962bad3d6",
-   "portada": "img/portadas/edwards-constitucion-1833-1913.jpg"
-  },
-  {
-   "id": "philippi-descendencia-hombre",
-   "idioma": "es",
-   "titulo": "La descendencia del hombre",
-   "autor": "Rodulfo Amando Philippi",
-   "epub": "libros/philippi-descendencia-hombre.epub",
-   "bytes": 836729,
-   "sha": "a8ef02cb84016c4ac07f2d8685e8d5248cfd74d32a6cde58d368108e3edd681a",
-   "portada": "img/portadas/philippi-descendencia-hombre.jpg"
-  },
-  {
-   "id": "calkins-un-abogado-creyente",
-   "idioma": "es",
-   "titulo": "Un abogado creyente",
-   "autor": "Wolcott Calkins",
-   "epub": "libros/calkins-un-abogado-creyente.epub",
-   "bytes": 1287329,
-   "sha": "663f9ad52b44f1f12b951cf2d9ff6007bc405f379dfd12089672963e758c566e",
-   "portada": "img/portadas/calkins-un-abogado-creyente.jpg"
-  },
-  {
-   "id": "hidalgo-pensamientos-1877",
-   "idioma": "es",
-   "titulo": "Pensamientos y ¿Por qué lloro?",
-   "autor": "Delfina María Hidalgo",
-   "epub": "libros/hidalgo-pensamientos-1877.epub",
-   "bytes": 926229,
-   "sha": "b97571b4090af548a6837c62798c9862fff5ed43e78cabf633b0c582bf84eb85",
-   "portada": "img/portadas/hidalgo-pensamientos-1877.jpg"
-  },
-  {
-   "id": "jefferies-una-trucha-londinense",
-   "idioma": "es",
-   "titulo": "Una trucha londinense",
-   "autor": "Richard Jefferies",
-   "epub": "libros/jefferies-una-trucha-londinense.epub",
-   "bytes": 733132,
-   "sha": "2e98bfdcb069283981b9e8ad0991cba54a510247525982b1580e0219e0410987",
-   "portada": "img/portadas/jefferies-una-trucha-londinense.jpg"
-  },
-  {
-   "id": "banco-de-valparaiso-estatutos-1856",
-   "idioma": "es",
-   "titulo": "Estatutos del Banco de Depósitos y Descuentos de Valparaíso",
-   "autor": "Banco de Depósitos y Descuentos de Valparaíso",
-   "epub": "libros/banco-de-valparaiso-estatutos-1856.epub",
-   "bytes": 971295,
-   "sha": "c80d2bb95bdcc1201c6122a83dc9f16f8850294f003992c3f68dfe2b15c89b39",
-   "portada": "img/portadas/banco-de-valparaiso-estatutos-1856.jpg"
-  },
-  {
-   "id": "chile-lei-bancos-emision-1860",
-   "idioma": "es",
-   "titulo": "Lei sobre Bancos de Emision (1860)",
-   "autor": "República de Chile",
-   "epub": "libros/chile-lei-bancos-emision-1860.epub",
-   "bytes": 1314554,
-   "sha": "5429a16c5de576cdcf7298b388071691af77a148bf7c64106413f203066170b4",
-   "portada": "img/portadas/chile-lei-bancos-emision-1860.jpg"
-  },
-  {
-   "id": "lastarria-proyecto-banco-nacional",
-   "idioma": "es",
-   "titulo": "Proyecto de lei sobre creación de un Banco Nacional",
-   "autor": "José Victorino Lastarria",
-   "epub": "libros/lastarria-proyecto-banco-nacional.epub",
-   "bytes": 852391,
-   "sha": "514215070ea724c271ed3dde70bdd871e51f423c5764389f79543b1d173e87ee",
-   "portada": "img/portadas/lastarria-proyecto-banco-nacional.jpg"
-  },
-  {
-   "id": "repplier-album-amicorum",
-   "idioma": "es",
-   "titulo": "El álbum de los amigos",
-   "autor": "Agnes Repplier",
-   "epub": "libros/repplier-album-amicorum.epub",
-   "bytes": 723562,
-   "sha": "52662d77f35fc9df0200f06d131c399cca633c335a372b69582ff90ad98e0ae4",
-   "portada": "img/portadas/repplier-album-amicorum.jpg"
-  },
-  {
-   "id": "quiller-couch-junto-a-las-colmenas",
-   "idioma": "es",
-   "titulo": "Junto a las colmenas",
-   "autor": "Arthur Quiller-Couch",
-   "epub": "libros/quiller-couch-junto-a-las-colmenas.epub",
-   "bytes": 555961,
-   "sha": "aaa633ab71c61e08e037e230e5012bf9aea7c79a504440497b11e86680ed0809",
-   "portada": "img/portadas/quiller-couch-junto-a-las-colmenas.jpg"
-  },
-  {
-   "id": "robinson-que-es-la-conversion",
-   "idioma": "es",
-   "titulo": "¿Qué es la conversión?",
-   "autor": "Cárlos Robinson",
-   "epub": "libros/robinson-que-es-la-conversion.epub",
-   "bytes": 1009064,
-   "sha": "d064909f05a278896b46f78cb7eeb772bf775990f27c884b8653b595e224f76a",
-   "portada": "img/portadas/robinson-que-es-la-conversion.jpg"
-  },
-  {
-   "id": "bello-editorial-deposito-1842",
-   "idioma": "es",
-   "titulo": "Para un archivo de los impresos chilenos",
-   "autor": "Andrés Bello (atribuido)",
-   "epub": "libros/bello-editorial-deposito-1842.epub",
-   "bytes": 1347787,
-   "sha": "b16a30481026d16dcc961de865d8085b8e10377d1ccf8ac8cfe52931920294ff",
-   "portada": "img/portadas/bello-editorial-deposito-1842.jpg"
-  },
-  {
-   "id": "egana-circular-4-deposito-legal",
-   "idioma": "es",
-   "titulo": "Circular N.º 4 sobre la entrega de impresos",
-   "autor": "Mariano Egaña",
-   "epub": "libros/egana-circular-4-deposito-legal.epub",
-   "bytes": 2726582,
-   "sha": "33e0a1fd32f0af30e4c8bb9b7f4c33c050e3aecd00b6a1278eb8a88bc0b79037",
-   "portada": "img/portadas/egana-circular-4-deposito-legal.jpg"
-  },
-  {
-   "id": "montt-circular-deposito-1842",
-   "idioma": "es",
-   "titulo": "Circular del 27 de abril de 1842 a los intendentes",
-   "autor": "Manuel Montt",
-   "epub": "libros/montt-circular-deposito-1842.epub",
-   "bytes": 878413,
-   "sha": "79da1fa6b3961e3bdb76724493fcce9d50cfc9c873b024e3af04fda044e7360e",
-   "portada": "img/portadas/montt-circular-deposito-1842.jpg"
-  },
-  {
-   "id": "montt-oficio-59-deposito-legal",
-   "idioma": "es",
-   "titulo": "Oficio N.º 59 sobre el depósito legal",
-   "autor": "Manuel Montt",
-   "epub": "libros/montt-oficio-59-deposito-legal.epub",
-   "bytes": 1912594,
-   "sha": "3ee28c8c6e06d7c9b6357f76d021f4e4808e46f0e6a1abd76302ecd8f1d99562",
-   "portada": "img/portadas/montt-oficio-59-deposito-legal.jpg"
-  },
-  {
-   "id": "anguita-a-una-madre",
-   "idioma": "es",
-   "titulo": "A una madre",
-   "autor": "Adela Anguita",
-   "epub": "libros/anguita-a-una-madre.epub",
-   "bytes": 1998899,
-   "sha": "f06d6ca60311e588a1db9abb6a3af150a4e6524ff8751896bc5a3056a2e4514f",
-   "portada": "img/portadas/anguita-a-una-madre.jpg"
-  },
-  {
-   "id": "benavides-adios-barquilla",
-   "idioma": "es",
-   "titulo": "Adiós",
-   "autor": "M. Antonio Benavides",
-   "epub": "libros/benavides-adios-barquilla.epub",
-   "bytes": 1395901,
-   "sha": "e98c629133c25b34fc5a073ac83a4b6947c8f7d4ae639a32f7e14cfd7c5a43f8",
-   "portada": "img/portadas/benavides-adios-barquilla.jpg"
-  },
-  {
-   "id": "ramirez-a-la-poetisa-dolores",
-   "idioma": "es",
-   "titulo": "A la poetisa Dolores L. de Guevara",
-   "autor": "Augusto Ramírez S.",
-   "epub": "libros/ramirez-a-la-poetisa-dolores.epub",
-   "bytes": 833797,
-   "sha": "b771cd0c868bd0d8dd506e5fc3668c249135942a4b46ab7f4ecc5ae962653541",
-   "portada": "img/portadas/ramirez-a-la-poetisa-dolores.jpg"
-  },
-  {
-   "id": "vera-y-pintado-cancion-nacional-1819",
-   "idioma": "es",
-   "titulo": "Canción Nacional de Chile (1819)",
-   "autor": "Bernardo de Vera y Pintado",
-   "epub": "libros/vera-y-pintado-cancion-nacional-1819.epub",
-   "bytes": 1283968,
-   "sha": "b777acd2d5af617089de90dbce7b94b2314f2cb7bd1411fe97db4ec0e19b2d81",
-   "portada": "img/portadas/vera-y-pintado-cancion-nacional-1819.jpg"
-  },
-  {
-   "id": "anonimo-el-acrobata-de-nuestra-senora",
-   "idioma": "es",
-   "titulo": "El acróbata de Nuestra Señora",
-   "autor": "Anónimo",
-   "epub": "libros/anonimo-el-acrobata-de-nuestra-senora.epub",
-   "bytes": 431764,
-   "sha": "f861393e57a1d0d4c6928d2fbe4b08b19b8aa07606da0b38ed2494be29ccf9db",
-   "portada": "img/portadas/anonimo-el-acrobata-de-nuestra-senora.jpg"
-  },
-  {
-   "id": "france-el-juglar-de-nuestra-senora",
-   "idioma": "es",
-   "titulo": "El juglar de Nuestra Señora",
-   "autor": "Anatole France",
-   "epub": "libros/france-el-juglar-de-nuestra-senora.epub",
-   "bytes": 471330,
-   "sha": "34cfe2db412dbbcbe42766fc11cbac806d5e7242c6dc637489dcfed265a14fc5",
-   "portada": "img/portadas/france-el-juglar-de-nuestra-senora.jpg"
-  },
-  {
-   "id": "gaskell-visita-a-clopton-hall",
-   "idioma": "es",
-   "titulo": "Una visita a Clopton Hall",
-   "autor": "Elizabeth Gaskell",
-   "epub": "libros/gaskell-visita-a-clopton-hall.epub",
-   "bytes": 1957122,
-   "sha": "bef6d79f4fd79feae1888ec20018cd47374086016c42fa1741191675ef6d2f11",
-   "portada": "img/portadas/gaskell-visita-a-clopton-hall.jpg"
-  },
-  {
-   "id": "grahame-no-libros-sino-hijos",
-   "idioma": "es",
-   "titulo": "No libros, sino hijos",
-   "autor": "Kenneth Grahame",
-   "epub": "libros/grahame-no-libros-sino-hijos.epub",
-   "bytes": 760072,
-   "sha": "bc96d5b79a0a0c508a1308076b451c23b78f39959be07ffaa8eaaf2de056ce3b",
-   "portada": "img/portadas/grahame-no-libros-sino-hijos.jpg"
-  },
-  {
-   "id": "cather-edgar-allan-poe",
-   "idioma": "es",
-   "titulo": "Edgar Allan Poe",
-   "autor": "Willa Cather",
-   "epub": "libros/cather-edgar-allan-poe.epub",
-   "bytes": 2120391,
-   "sha": "11f3da668a650a1797932aa2092e31dd16d10d42d0ce90b4679be5519e5e5d4e",
-   "portada": "img/portadas/cather-edgar-allan-poe.jpg"
-  },
-  {
-   "id": "mansfield-el-senor-y-la-senora-dove",
-   "idioma": "es",
-   "titulo": "El señor y la señora Dove",
-   "autor": "Katherine Mansfield",
-   "epub": "libros/mansfield-el-senor-y-la-senora-dove.epub",
-   "bytes": 413762,
-   "sha": "379cb6c5bf7dd03ec2406658772209a680e9b5802be50a9df584cd1aeb1349c1",
-   "portada": "img/portadas/mansfield-el-senor-y-la-senora-dove.jpg"
-  },
-  {
-   "id": "nesbit-bajo-la-luna-nueva",
-   "idioma": "es",
-   "titulo": "Bajo la luna nueva",
-   "autor": "E. Nesbit",
-   "epub": "libros/nesbit-bajo-la-luna-nueva.epub",
-   "bytes": 416238,
-   "sha": "2bf81a035f500f7a0a5776964a8c5b65cb1234464fcd58002867ce4db42a1730",
-   "portada": "img/portadas/nesbit-bajo-la-luna-nueva.jpg"
-  },
-  {
-   "id": "nesbit-un-dia-de-asueto",
-   "idioma": "es",
-   "titulo": "Un día de asueto",
-   "autor": "E. Nesbit",
-   "epub": "libros/nesbit-un-dia-de-asueto.epub",
-   "bytes": 424470,
-   "sha": "67b151aca3e1e8c56c122869b6cbab929867140f1f7d9726085f3d116eb6a3fb",
-   "portada": "img/portadas/nesbit-un-dia-de-asueto.jpg"
-  },
-  {
-   "id": "hawthorne-la-bomba-de-agua",
-   "idioma": "es",
-   "titulo": "Un chorro de la bomba del pueblo",
-   "autor": "Nathaniel Hawthorne",
-   "epub": "libros/hawthorne-la-bomba-de-agua.epub",
-   "bytes": 425109,
-   "sha": "6951594010e1e4c26f8e26a077df468e10575008c4c6fbb151f4f52854d5b6d9",
-   "portada": "img/portadas/hawthorne-la-bomba-de-agua.jpg"
-  },
-  {
-   "id": "wilde-la-esfinge-sin-secreto",
-   "idioma": "es",
-   "titulo": "La esfinge sin secreto",
-   "autor": "Oscar Wilde",
-   "epub": "libros/wilde-la-esfinge-sin-secreto.epub",
-   "bytes": 457145,
-   "sha": "e82f54a7e18a984401812a741da3d5c7356b45350d3c3e785f53669e438572f8",
-   "portada": "img/portadas/wilde-la-esfinge-sin-secreto.jpg"
-  },
-  {
    "id": "ribadeneyra-flos-sanctorum",
    "idioma": "es",
    "titulo": "Flos sanctorum",
@@ -8650,6 +8320,706 @@
    "bytes": 600944,
    "sha": "4007b60824edb91eae052b94d6d43777392976f60e020e7701d81b0c4630fd4d",
    "portada": "img/portadas/cather-sentimentalismo-de-tavener.jpg"
+  },
+  {
+   "id": "bello-editorial-deposito-1842",
+   "idioma": "es",
+   "titulo": "Para un archivo de los impresos chilenos",
+   "autor": "Andrés Bello (atribuido)",
+   "epub": "libros/bello-editorial-deposito-1842.epub",
+   "bytes": 1347787,
+   "sha": "b16a30481026d16dcc961de865d8085b8e10377d1ccf8ac8cfe52931920294ff",
+   "portada": "img/portadas/bello-editorial-deposito-1842.jpg"
+  },
+  {
+   "id": "egana-circular-4-deposito-legal",
+   "idioma": "es",
+   "titulo": "Circular N.º 4 sobre la entrega de impresos",
+   "autor": "Mariano Egaña",
+   "epub": "libros/egana-circular-4-deposito-legal.epub",
+   "bytes": 2726582,
+   "sha": "33e0a1fd32f0af30e4c8bb9b7f4c33c050e3aecd00b6a1278eb8a88bc0b79037",
+   "portada": "img/portadas/egana-circular-4-deposito-legal.jpg"
+  },
+  {
+   "id": "montt-circular-deposito-1842",
+   "idioma": "es",
+   "titulo": "Circular del 27 de abril de 1842 a los intendentes",
+   "autor": "Manuel Montt",
+   "epub": "libros/montt-circular-deposito-1842.epub",
+   "bytes": 878413,
+   "sha": "79da1fa6b3961e3bdb76724493fcce9d50cfc9c873b024e3af04fda044e7360e",
+   "portada": "img/portadas/montt-circular-deposito-1842.jpg"
+  },
+  {
+   "id": "montt-oficio-59-deposito-legal",
+   "idioma": "es",
+   "titulo": "Oficio N.º 59 sobre el depósito legal",
+   "autor": "Manuel Montt",
+   "epub": "libros/montt-oficio-59-deposito-legal.epub",
+   "bytes": 1912594,
+   "sha": "3ee28c8c6e06d7c9b6357f76d021f4e4808e46f0e6a1abd76302ecd8f1d99562",
+   "portada": "img/portadas/montt-oficio-59-deposito-legal.jpg"
+  },
+  {
+   "id": "anguita-a-una-madre",
+   "idioma": "es",
+   "titulo": "A una madre",
+   "autor": "Adela Anguita",
+   "epub": "libros/anguita-a-una-madre.epub",
+   "bytes": 1998899,
+   "sha": "f06d6ca60311e588a1db9abb6a3af150a4e6524ff8751896bc5a3056a2e4514f",
+   "portada": "img/portadas/anguita-a-una-madre.jpg"
+  },
+  {
+   "id": "benavides-adios-barquilla",
+   "idioma": "es",
+   "titulo": "Adiós",
+   "autor": "M. Antonio Benavides",
+   "epub": "libros/benavides-adios-barquilla.epub",
+   "bytes": 1395901,
+   "sha": "e98c629133c25b34fc5a073ac83a4b6947c8f7d4ae639a32f7e14cfd7c5a43f8",
+   "portada": "img/portadas/benavides-adios-barquilla.jpg"
+  },
+  {
+   "id": "ramirez-a-la-poetisa-dolores",
+   "idioma": "es",
+   "titulo": "A la poetisa Dolores L. de Guevara",
+   "autor": "Augusto Ramírez S.",
+   "epub": "libros/ramirez-a-la-poetisa-dolores.epub",
+   "bytes": 833797,
+   "sha": "b771cd0c868bd0d8dd506e5fc3668c249135942a4b46ab7f4ecc5ae962653541",
+   "portada": "img/portadas/ramirez-a-la-poetisa-dolores.jpg"
+  },
+  {
+   "id": "vera-y-pintado-cancion-nacional-1819",
+   "idioma": "es",
+   "titulo": "Canción Nacional de Chile (1819)",
+   "autor": "Bernardo de Vera y Pintado",
+   "epub": "libros/vera-y-pintado-cancion-nacional-1819.epub",
+   "bytes": 1283968,
+   "sha": "b777acd2d5af617089de90dbce7b94b2314f2cb7bd1411fe97db4ec0e19b2d81",
+   "portada": "img/portadas/vera-y-pintado-cancion-nacional-1819.jpg"
+  },
+  {
+   "id": "anonimo-el-acrobata-de-nuestra-senora",
+   "idioma": "es",
+   "titulo": "El acróbata de Nuestra Señora",
+   "autor": "Anónimo",
+   "epub": "libros/anonimo-el-acrobata-de-nuestra-senora.epub",
+   "bytes": 431764,
+   "sha": "f861393e57a1d0d4c6928d2fbe4b08b19b8aa07606da0b38ed2494be29ccf9db",
+   "portada": "img/portadas/anonimo-el-acrobata-de-nuestra-senora.jpg"
+  },
+  {
+   "id": "france-el-juglar-de-nuestra-senora",
+   "idioma": "es",
+   "titulo": "El juglar de Nuestra Señora",
+   "autor": "Anatole France",
+   "epub": "libros/france-el-juglar-de-nuestra-senora.epub",
+   "bytes": 471330,
+   "sha": "34cfe2db412dbbcbe42766fc11cbac806d5e7242c6dc637489dcfed265a14fc5",
+   "portada": "img/portadas/france-el-juglar-de-nuestra-senora.jpg"
+  },
+  {
+   "id": "gaskell-visita-a-clopton-hall",
+   "idioma": "es",
+   "titulo": "Una visita a Clopton Hall",
+   "autor": "Elizabeth Gaskell",
+   "epub": "libros/gaskell-visita-a-clopton-hall.epub",
+   "bytes": 1957122,
+   "sha": "bef6d79f4fd79feae1888ec20018cd47374086016c42fa1741191675ef6d2f11",
+   "portada": "img/portadas/gaskell-visita-a-clopton-hall.jpg"
+  },
+  {
+   "id": "grahame-no-libros-sino-hijos",
+   "idioma": "es",
+   "titulo": "No libros, sino hijos",
+   "autor": "Kenneth Grahame",
+   "epub": "libros/grahame-no-libros-sino-hijos.epub",
+   "bytes": 760072,
+   "sha": "bc96d5b79a0a0c508a1308076b451c23b78f39959be07ffaa8eaaf2de056ce3b",
+   "portada": "img/portadas/grahame-no-libros-sino-hijos.jpg"
+  },
+  {
+   "id": "cather-edgar-allan-poe",
+   "idioma": "es",
+   "titulo": "Edgar Allan Poe",
+   "autor": "Willa Cather",
+   "epub": "libros/cather-edgar-allan-poe.epub",
+   "bytes": 2120391,
+   "sha": "11f3da668a650a1797932aa2092e31dd16d10d42d0ce90b4679be5519e5e5d4e",
+   "portada": "img/portadas/cather-edgar-allan-poe.jpg"
+  },
+  {
+   "id": "mansfield-el-senor-y-la-senora-dove",
+   "idioma": "es",
+   "titulo": "El señor y la señora Dove",
+   "autor": "Katherine Mansfield",
+   "epub": "libros/mansfield-el-senor-y-la-senora-dove.epub",
+   "bytes": 413762,
+   "sha": "379cb6c5bf7dd03ec2406658772209a680e9b5802be50a9df584cd1aeb1349c1",
+   "portada": "img/portadas/mansfield-el-senor-y-la-senora-dove.jpg"
+  },
+  {
+   "id": "nesbit-bajo-la-luna-nueva",
+   "idioma": "es",
+   "titulo": "Bajo la luna nueva",
+   "autor": "E. Nesbit",
+   "epub": "libros/nesbit-bajo-la-luna-nueva.epub",
+   "bytes": 416238,
+   "sha": "2bf81a035f500f7a0a5776964a8c5b65cb1234464fcd58002867ce4db42a1730",
+   "portada": "img/portadas/nesbit-bajo-la-luna-nueva.jpg"
+  },
+  {
+   "id": "nesbit-un-dia-de-asueto",
+   "idioma": "es",
+   "titulo": "Un día de asueto",
+   "autor": "E. Nesbit",
+   "epub": "libros/nesbit-un-dia-de-asueto.epub",
+   "bytes": 424470,
+   "sha": "67b151aca3e1e8c56c122869b6cbab929867140f1f7d9726085f3d116eb6a3fb",
+   "portada": "img/portadas/nesbit-un-dia-de-asueto.jpg"
+  },
+  {
+   "id": "hawthorne-la-bomba-de-agua",
+   "idioma": "es",
+   "titulo": "Un chorro de la bomba del pueblo",
+   "autor": "Nathaniel Hawthorne",
+   "epub": "libros/hawthorne-la-bomba-de-agua.epub",
+   "bytes": 425109,
+   "sha": "6951594010e1e4c26f8e26a077df468e10575008c4c6fbb151f4f52854d5b6d9",
+   "portada": "img/portadas/hawthorne-la-bomba-de-agua.jpg"
+  },
+  {
+   "id": "wilde-la-esfinge-sin-secreto",
+   "idioma": "es",
+   "titulo": "La esfinge sin secreto",
+   "autor": "Oscar Wilde",
+   "epub": "libros/wilde-la-esfinge-sin-secreto.epub",
+   "bytes": 457145,
+   "sha": "e82f54a7e18a984401812a741da3d5c7356b45350d3c3e785f53669e438572f8",
+   "portada": "img/portadas/wilde-la-esfinge-sin-secreto.jpg"
+  },
+  {
+   "id": "collins-ultimo-cochero",
+   "idioma": "es",
+   "titulo": "El último cochero de diligencias",
+   "autor": "Wilkie Collins",
+   "epub": "libros/collins-ultimo-cochero.epub",
+   "bytes": 1248820,
+   "sha": "b4cfd2ecec2b60210ab51d68e5e5aa362a0a0eb7e56aa19057f0cd9dad5d4e6b",
+   "portada": "img/portadas/collins-ultimo-cochero.jpg"
+  },
+  {
+   "id": "chopin-madame-pelagie",
+   "idioma": "es",
+   "titulo": "Madame Pélagie",
+   "autor": "Kate Chopin",
+   "epub": "libros/chopin-madame-pelagie.epub",
+   "bytes": 655165,
+   "sha": "61f56d19a0a4eb66bd53b47f195c309ef68ea9bc2f742ede4a7d233da4266eda",
+   "portada": "img/portadas/chopin-madame-pelagie.jpg"
+  },
+  {
+   "id": "wharton-diana-de-daunt",
+   "idioma": "es",
+   "titulo": "La Diana de Daunt",
+   "autor": "Edith Wharton",
+   "epub": "libros/wharton-diana-de-daunt.epub",
+   "bytes": 745021,
+   "sha": "ccc0a7c82edbecd9a610ac91a09db4b1b123f9516007b81b6d777c083633ed48",
+   "portada": "img/portadas/wharton-diana-de-daunt.jpg"
+  },
+  {
+   "id": "casanueva-habitaciones-obreras",
+   "idioma": "es",
+   "titulo": "Apuntes sobre el problema de las habitaciones obreras en Chile",
+   "autor": "Luis Casanueva",
+   "epub": "libros/casanueva-habitaciones-obreras.epub",
+   "bytes": 782494,
+   "sha": "1e6095e2864adcbd78bbdff75e0e04d29c4ba5ea40a57e5933392a1488ed8fad",
+   "portada": "img/portadas/casanueva-habitaciones-obreras.jpg"
+  },
+  {
+   "id": "edwards-constitucion-1833-1913",
+   "idioma": "es",
+   "titulo": "La Constitución de 1833",
+   "autor": "Alberto Edwards Vives",
+   "epub": "libros/edwards-constitucion-1833-1913.epub",
+   "bytes": 1275423,
+   "sha": "abb412a269b72c3035729ddc6d933b8f3fdc17f0b5476f45260e408962bad3d6",
+   "portada": "img/portadas/edwards-constitucion-1833-1913.jpg"
+  },
+  {
+   "id": "philippi-descendencia-hombre",
+   "idioma": "es",
+   "titulo": "La descendencia del hombre",
+   "autor": "Rodulfo Amando Philippi",
+   "epub": "libros/philippi-descendencia-hombre.epub",
+   "bytes": 836729,
+   "sha": "a8ef02cb84016c4ac07f2d8685e8d5248cfd74d32a6cde58d368108e3edd681a",
+   "portada": "img/portadas/philippi-descendencia-hombre.jpg"
+  },
+  {
+   "id": "calkins-un-abogado-creyente",
+   "idioma": "es",
+   "titulo": "Un abogado creyente",
+   "autor": "Wolcott Calkins",
+   "epub": "libros/calkins-un-abogado-creyente.epub",
+   "bytes": 1287329,
+   "sha": "663f9ad52b44f1f12b951cf2d9ff6007bc405f379dfd12089672963e758c566e",
+   "portada": "img/portadas/calkins-un-abogado-creyente.jpg"
+  },
+  {
+   "id": "hidalgo-pensamientos-1877",
+   "idioma": "es",
+   "titulo": "Pensamientos y ¿Por qué lloro?",
+   "autor": "Delfina María Hidalgo",
+   "epub": "libros/hidalgo-pensamientos-1877.epub",
+   "bytes": 926229,
+   "sha": "b97571b4090af548a6837c62798c9862fff5ed43e78cabf633b0c582bf84eb85",
+   "portada": "img/portadas/hidalgo-pensamientos-1877.jpg"
+  },
+  {
+   "id": "jefferies-una-trucha-londinense",
+   "idioma": "es",
+   "titulo": "Una trucha londinense",
+   "autor": "Richard Jefferies",
+   "epub": "libros/jefferies-una-trucha-londinense.epub",
+   "bytes": 733132,
+   "sha": "2e98bfdcb069283981b9e8ad0991cba54a510247525982b1580e0219e0410987",
+   "portada": "img/portadas/jefferies-una-trucha-londinense.jpg"
+  },
+  {
+   "id": "banco-de-valparaiso-estatutos-1856",
+   "idioma": "es",
+   "titulo": "Estatutos del Banco de Depósitos y Descuentos de Valparaíso",
+   "autor": "Banco de Depósitos y Descuentos de Valparaíso",
+   "epub": "libros/banco-de-valparaiso-estatutos-1856.epub",
+   "bytes": 971295,
+   "sha": "c80d2bb95bdcc1201c6122a83dc9f16f8850294f003992c3f68dfe2b15c89b39",
+   "portada": "img/portadas/banco-de-valparaiso-estatutos-1856.jpg"
+  },
+  {
+   "id": "chile-lei-bancos-emision-1860",
+   "idioma": "es",
+   "titulo": "Lei sobre Bancos de Emision (1860)",
+   "autor": "República de Chile",
+   "epub": "libros/chile-lei-bancos-emision-1860.epub",
+   "bytes": 1314554,
+   "sha": "5429a16c5de576cdcf7298b388071691af77a148bf7c64106413f203066170b4",
+   "portada": "img/portadas/chile-lei-bancos-emision-1860.jpg"
+  },
+  {
+   "id": "lastarria-proyecto-banco-nacional",
+   "idioma": "es",
+   "titulo": "Proyecto de lei sobre creación de un Banco Nacional",
+   "autor": "José Victorino Lastarria",
+   "epub": "libros/lastarria-proyecto-banco-nacional.epub",
+   "bytes": 852391,
+   "sha": "514215070ea724c271ed3dde70bdd871e51f423c5764389f79543b1d173e87ee",
+   "portada": "img/portadas/lastarria-proyecto-banco-nacional.jpg"
+  },
+  {
+   "id": "repplier-album-amicorum",
+   "idioma": "es",
+   "titulo": "El álbum de los amigos",
+   "autor": "Agnes Repplier",
+   "epub": "libros/repplier-album-amicorum.epub",
+   "bytes": 723562,
+   "sha": "52662d77f35fc9df0200f06d131c399cca633c335a372b69582ff90ad98e0ae4",
+   "portada": "img/portadas/repplier-album-amicorum.jpg"
+  },
+  {
+   "id": "quiller-couch-junto-a-las-colmenas",
+   "idioma": "es",
+   "titulo": "Junto a las colmenas",
+   "autor": "Arthur Quiller-Couch",
+   "epub": "libros/quiller-couch-junto-a-las-colmenas.epub",
+   "bytes": 555961,
+   "sha": "aaa633ab71c61e08e037e230e5012bf9aea7c79a504440497b11e86680ed0809",
+   "portada": "img/portadas/quiller-couch-junto-a-las-colmenas.jpg"
+  },
+  {
+   "id": "robinson-que-es-la-conversion",
+   "idioma": "es",
+   "titulo": "¿Qué es la conversión?",
+   "autor": "Cárlos Robinson",
+   "epub": "libros/robinson-que-es-la-conversion.epub",
+   "bytes": 1009064,
+   "sha": "d064909f05a278896b46f78cb7eeb772bf775990f27c884b8653b595e224f76a",
+   "portada": "img/portadas/robinson-que-es-la-conversion.jpg"
+  },
+  {
+   "id": "pardo-bazan-santiago-el-mudo",
+   "idioma": "es",
+   "titulo": "Santiago el mudo",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-santiago-el-mudo.epub",
+   "bytes": 431403,
+   "sha": "da3dfb05f4cad218b44c97af961fa920f281b6f8ad47903d6a477a729d378530",
+   "portada": "img/portadas/pardo-bazan-santiago-el-mudo.jpg"
+  },
+  {
+   "id": "pardo-bazan-rosquilla-de-monja",
+   "idioma": "es",
+   "titulo": "Rosquilla de monja",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-rosquilla-de-monja.epub",
+   "bytes": 418262,
+   "sha": "1f853512e350fc74a5d33e01b35cb483797a350cb609d537297bba89418d0aa4",
+   "portada": "img/portadas/pardo-bazan-rosquilla-de-monja.jpg"
+  },
+  {
+   "id": "pardo-bazan-la-flor-de-la-salud",
+   "idioma": "es",
+   "titulo": "La Flor de la salud",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-la-flor-de-la-salud.epub",
+   "bytes": 358426,
+   "sha": "a5e305ec65fbbf8f4fc8740f079b5816e08bcdad84b50aa926055627e804d2aa",
+   "portada": "img/portadas/pardo-bazan-la-flor-de-la-salud.jpg"
+  },
+  {
+   "id": "pardo-bazan-la-cruz-roja",
+   "idioma": "es",
+   "titulo": "La Cruz Roja",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-la-cruz-roja.epub",
+   "bytes": 352760,
+   "sha": "3edf5548b55f9fcba1c3887f72a1f38a6dcb1d2f9fddb2212f3ca1b3c66c0081",
+   "portada": "img/portadas/pardo-bazan-la-cruz-roja.jpg"
+  },
+  {
+   "id": "pardo-bazan-linda",
+   "idioma": "es",
+   "titulo": "Linda",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-linda.epub",
+   "bytes": 401756,
+   "sha": "643ecf27e7b07f5be5b45fb0f3fcd3e420e5c40aeda7ba9714ca6bedd1c39fca",
+   "portada": "img/portadas/pardo-bazan-linda.jpg"
+  },
+  {
+   "id": "pardo-bazan-despedida",
+   "idioma": "es",
+   "titulo": "Despedida",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-despedida.epub",
+   "bytes": 417458,
+   "sha": "f96e085bf3c19613bbeebe91984b9bed65085af0cc5f4473650b169dd8ddc25c",
+   "portada": "img/portadas/pardo-bazan-despedida.jpg"
+  },
+  {
+   "id": "pardo-bazan-apostasia",
+   "idioma": "es",
+   "titulo": "Apostasía",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-apostasia.epub",
+   "bytes": 355587,
+   "sha": "4aa40400e68dd0c35391f22975923b0c81b136f77f5933a47b397f8554109a35",
+   "portada": "img/portadas/pardo-bazan-apostasia.jpg"
+  },
+  {
+   "id": "pardo-bazan-un-ibseniano-espanol",
+   "idioma": "es",
+   "titulo": "Un ibseniano español",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-un-ibseniano-espanol.epub",
+   "bytes": 479987,
+   "sha": "ab9d04950f810927bb27eb7688af3f5dc35b2496ca6d9149c430aaa5d790e2c5",
+   "portada": "img/portadas/pardo-bazan-un-ibseniano-espanol.jpg"
+  },
+  {
+   "id": "pardo-bazan-sedano",
+   "idioma": "es",
+   "titulo": "Sedano",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-sedano.epub",
+   "bytes": 346805,
+   "sha": "b2f3cc526163e2ef4da13c864dae3dc42f08ea76b639ae23f6181bc2f1503d06",
+   "portada": "img/portadas/pardo-bazan-sedano.jpg"
+  },
+  {
+   "id": "pardo-bazan-el-milagro-del-hermanuco",
+   "idioma": "es",
+   "titulo": "El milagro del hermanuco",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-el-milagro-del-hermanuco.epub",
+   "bytes": 305490,
+   "sha": "9a4a55b50f882d0e0f33e7bf5bc7c674af05d83e32811ff4e29c91531ab20b81",
+   "portada": "img/portadas/pardo-bazan-el-milagro-del-hermanuco.jpg"
+  },
+  {
+   "id": "pardo-bazan-cuatro-socialistas",
+   "idioma": "es",
+   "titulo": "Cuatro socialistas",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-cuatro-socialistas.epub",
+   "bytes": 344872,
+   "sha": "5be64a3954679055d5f7e375531a57af3dd6b50e79a0da58846a3ea9aa6803e9",
+   "portada": "img/portadas/pardo-bazan-cuatro-socialistas.jpg"
+  },
+  {
+   "id": "pardo-bazan-el-ruido",
+   "idioma": "es",
+   "titulo": "El ruido",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-el-ruido.epub",
+   "bytes": 397619,
+   "sha": "8ce09ce0cfc3975fd5a87f230f089610d6dcdc14dc7efded9224d6fec0a80ecb",
+   "portada": "img/portadas/pardo-bazan-el-ruido.jpg"
+  },
+  {
+   "id": "pardo-bazan-gerona-resena-teatral",
+   "idioma": "es",
+   "titulo": "Gerona (reseña teatral de Pardo Bazán)",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-gerona-resena-teatral.epub",
+   "bytes": 452080,
+   "sha": "0fee1cf53385311076dd7fd91297cd92fdf1a2306fdcd1e721b60f0cbca40ae7",
+   "portada": "img/portadas/pardo-bazan-gerona-resena-teatral.jpg"
+  },
+  {
+   "id": "pardo-bazan-la-exposicion-de-trabajos-de-la-mujer",
+   "idioma": "es",
+   "titulo": "La exposición de trabajos de la mujer",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-la-exposicion-de-trabajos-de-la-mujer.epub",
+   "bytes": 397568,
+   "sha": "d0d8e586be06295fb04352b92637a8fbd832c7eec010842e0d53b6d5248ddd87",
+   "portada": "img/portadas/pardo-bazan-la-exposicion-de-trabajos-de-la-mujer.jpg"
+  },
+  {
+   "id": "pardo-bazan-la-dolores-resena-teatral",
+   "idioma": "es",
+   "titulo": "La Dolores (reseña teatral de Pardo Bazán)",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-la-dolores-resena-teatral.epub",
+   "bytes": 351758,
+   "sha": "ff75152210576377c19264f81599a4cbdf18bfdb20da08f4c59a428f6c14cf95",
+   "portada": "img/portadas/pardo-bazan-la-dolores-resena-teatral.jpg"
+  },
+  {
+   "id": "pardo-bazan-el-poder-de-la-impotencia-resena-teatral",
+   "idioma": "es",
+   "titulo": "El poder de la impotencia (reseña teatral de Pardo Bazán)",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-el-poder-de-la-impotencia-resena-teatral.epub",
+   "bytes": 360755,
+   "sha": "baf5457016e1ccbe8ad73b1edeb3233830a46e012b03f6f8d5eaf455b28199d3",
+   "portada": "img/portadas/pardo-bazan-el-poder-de-la-impotencia-resena-teatral.jpg"
+  },
+  {
+   "id": "pardo-bazan-mantillas-y-sombreros",
+   "idioma": "es",
+   "titulo": "Mantillas y sombreros",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-mantillas-y-sombreros.epub",
+   "bytes": 332236,
+   "sha": "91a98e0ad24fcc045099bb5242b2583cac642abdf94f573362a2f9e90f538d55",
+   "portada": "img/portadas/pardo-bazan-mantillas-y-sombreros.jpg"
+  },
+  {
+   "id": "pardo-bazan-la-muerte-de-zorrilla",
+   "idioma": "es",
+   "titulo": "La muerte de Zorrilla",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-la-muerte-de-zorrilla.epub",
+   "bytes": 413949,
+   "sha": "813ac0fe12d9ccdcca1fe5ef4e5c3a7fe57aa29e577af04ea85935201e24a1a0",
+   "portada": "img/portadas/pardo-bazan-la-muerte-de-zorrilla.jpg"
+  },
+  {
+   "id": "pardo-bazan-el-docteur-pascal-resena",
+   "idioma": "es",
+   "titulo": "El Docteur Pascal (reseña de Pardo Bazán)",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-el-docteur-pascal-resena.epub",
+   "bytes": 351445,
+   "sha": "0b0aa128062c01048be9a8e1986cdc83ee88e2b3c77d8cd4ce94c89c081827dd",
+   "portada": "img/portadas/pardo-bazan-el-docteur-pascal-resena.jpg"
+  },
+  {
+   "id": "pardo-bazan-la-loca-de-la-casa-resena-teatral",
+   "idioma": "es",
+   "titulo": "La loca de la casa (reseña teatral de Pardo Bazán)",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-la-loca-de-la-casa-resena-teatral.epub",
+   "bytes": 413340,
+   "sha": "87c37c035925debbd0bf30d97753e7304a947d743f6b2d3972309c6701122e9d",
+   "portada": "img/portadas/pardo-bazan-la-loca-de-la-casa-resena-teatral.jpg"
+  },
+  {
+   "id": "pardo-bazan-la-espuma-resena",
+   "idioma": "es",
+   "titulo": "La espuma (reseña de Pardo Bazán)",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-la-espuma-resena.epub",
+   "bytes": 390579,
+   "sha": "3cc732e5df3f9916e8b80b8beba6bfa3402ef05cb9b99dbd133870d9c06bb13f",
+   "portada": "img/portadas/pardo-bazan-la-espuma-resena.jpg"
+  },
+  {
+   "id": "pardo-bazan-un-critico-neoclasico",
+   "idioma": "es",
+   "titulo": "Un crítico neoclásico",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-un-critico-neoclasico.epub",
+   "bytes": 383062,
+   "sha": "8ed4c406c0d28f7135494e3473ca43ecbec27fa324cd18c117da8c0039de9e98",
+   "portada": "img/portadas/pardo-bazan-un-critico-neoclasico.jpg"
+  },
+  {
+   "id": "pardo-bazan-hispanofilia",
+   "idioma": "es",
+   "titulo": "Hispanofilia",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-hispanofilia.epub",
+   "bytes": 301158,
+   "sha": "6bd0e85a85ae8a42152d2cfd74ef371dfdf93d009aadacfb9802923b8cf9d944",
+   "portada": "img/portadas/pardo-bazan-hispanofilia.jpg"
+  },
+  {
+   "id": "pardo-bazan-erudicion-portuguesa",
+   "idioma": "es",
+   "titulo": "Erudición portuguesa",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-erudicion-portuguesa.epub",
+   "bytes": 352465,
+   "sha": "63d86ce5c7487631fb6567d513a0b39736077fb8b0f1067cde5daa21295d8403",
+   "portada": "img/portadas/pardo-bazan-erudicion-portuguesa.jpg"
+  },
+  {
+   "id": "pardo-bazan-el-cancionero-de-la-rosa-resena",
+   "idioma": "es",
+   "titulo": "El cancionero de la rosa (reseña de Pardo Bazán)",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-el-cancionero-de-la-rosa-resena.epub",
+   "bytes": 368434,
+   "sha": "fe643b0c8740831fd873894ea8eea9d8abe6df914e08a2686cfda0f8b9d04cdc",
+   "portada": "img/portadas/pardo-bazan-el-cancionero-de-la-rosa-resena.jpg"
+  },
+  {
+   "id": "pardo-bazan-mas-novela-catolica",
+   "idioma": "es",
+   "titulo": "Más novela católica",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-mas-novela-catolica.epub",
+   "bytes": 325553,
+   "sha": "1033e2bce43c3f13bd9adffe9275395b2743e7ea7166eee25a6831eaf8bae5fe",
+   "portada": "img/portadas/pardo-bazan-mas-novela-catolica.jpg"
+  },
+  {
+   "id": "pardo-bazan-signo-de-los-tiempos",
+   "idioma": "es",
+   "titulo": "Signo de los tiempos",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-signo-de-los-tiempos.epub",
+   "bytes": 359176,
+   "sha": "d2111eb8e6d6fc1679f1eec12132d33eb9598ef34ce26c5a51ffe599a14d0f5f",
+   "portada": "img/portadas/pardo-bazan-signo-de-los-tiempos.jpg"
+  },
+  {
+   "id": "pardo-bazan-un-tratadista-de-derecho-penal",
+   "idioma": "es",
+   "titulo": "Un tratadista de Derecho penal",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-un-tratadista-de-derecho-penal.epub",
+   "bytes": 375761,
+   "sha": "4d796e6823dc88bdb2a275a590dfd57650c4da3d009e1136d30566917e451732",
+   "portada": "img/portadas/pardo-bazan-un-tratadista-de-derecho-penal.jpg"
+  },
+  {
+   "id": "pardo-bazan-stuart-mill-prologo",
+   "idioma": "es",
+   "titulo": "Stuart Mill (prólogo de Pardo Bazán)",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-stuart-mill-prologo.epub",
+   "bytes": 354070,
+   "sha": "6f0dc25af662239cddd4eb634311b7cc72f54ca85a16e7ee31b07e32ba471a9a",
+   "portada": "img/portadas/pardo-bazan-stuart-mill-prologo.jpg"
+  },
+  {
+   "id": "pardo-bazan-la-subida-de-los-liberales",
+   "idioma": "es",
+   "titulo": "La subida de los liberales",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-la-subida-de-los-liberales.epub",
+   "bytes": 347778,
+   "sha": "53e33eda6a5b9102d331336506c90ecddcc91b58fe4b6fbab8b872ecfbc30520",
+   "portada": "img/portadas/pardo-bazan-la-subida-de-los-liberales.jpg"
+  },
+  {
+   "id": "pardo-bazan-el-estreno-de-mariana-resena",
+   "idioma": "es",
+   "titulo": "El estreno de Mariana (reseña de Pardo Bazán)",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-el-estreno-de-mariana-resena.epub",
+   "bytes": 478169,
+   "sha": "f4972a542f95ade5e98155aceaf618bbf4ec2b46434dd7eb11ce843e31a5e94c",
+   "portada": "img/portadas/pardo-bazan-el-estreno-de-mariana-resena.jpg"
+  },
+  {
+   "id": "pardo-bazan-cronica-literaria-noviembre-1892",
+   "idioma": "es",
+   "titulo": "Crónica literaria (noviembre de 1892)",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-cronica-literaria-noviembre-1892.epub",
+   "bytes": 389105,
+   "sha": "ac1e61211436360592d6ef2f35fe22acd5c70f60c0d828ba2df7ce55bba89fb6",
+   "portada": "img/portadas/pardo-bazan-cronica-literaria-noviembre-1892.jpg"
+  },
+  {
+   "id": "edwards-una-ojeada-sobre-los-bosques-del-centro-de-chile",
+   "idioma": "es",
+   "titulo": "Una ojeada sobre los bosques del centro de Chile",
+   "autor": "Alberto Edwards Vives",
+   "epub": "libros/edwards-una-ojeada-sobre-los-bosques-del-centro-de-chile.epub",
+   "bytes": 1433177,
+   "sha": "6611fabe97362307470e5bf8537385568f428ebb8a57bcc54c9d5e6759661455",
+   "portada": "img/portadas/edwards-una-ojeada-sobre-los-bosques-del-centro-de-chile.jpg"
+  },
+  {
+   "id": "backhaus-exposicion-de-valenzuela-llanos",
+   "idioma": "es",
+   "titulo": "La exposición de Valenzuela Llanos en el Palacio de Bellas Artes",
+   "autor": "José Backhaus Martin",
+   "epub": "libros/backhaus-exposicion-de-valenzuela-llanos.epub",
+   "bytes": 1620189,
+   "sha": "4444f453af9e206f82f747be571d2de98915ccec5c892ee72d7a84fc947c7fc7",
+   "portada": "img/portadas/backhaus-exposicion-de-valenzuela-llanos.jpg"
+  },
+  {
+   "id": "pacifico-magazine-a-nuestros-lectores-1915",
+   "idioma": "es",
+   "titulo": "A nuestros lectores (Pacífico Magazine, marzo de 1915)",
+   "autor": "Dirección de Pacífico Magazine",
+   "epub": "libros/pacifico-magazine-a-nuestros-lectores-1915.epub",
+   "bytes": 433033,
+   "sha": "82b94a6f876813f0a70f804961d2900ce383084b38944eed2d9c3ca48f5f27e2",
+   "portada": "img/portadas/pacifico-magazine-a-nuestros-lectores-1915.jpg"
+  },
+  {
+   "id": "gana-visperas-de-boda",
+   "idioma": "es",
+   "titulo": "Vísperas de boda",
+   "autor": "Federico Gana",
+   "epub": "libros/gana-visperas-de-boda.epub",
+   "bytes": 427636,
+   "sha": "61d5537ba46c402110554804b1c9872fe3ffaffc8b8c07c1e3bf7abe6659d527",
+   "portada": "img/portadas/gana-visperas-de-boda.jpg"
+  },
+  {
+   "id": "pacifico-magazine-comida-de-familia",
+   "idioma": "es",
+   "titulo": "Comida de familia (Pacífico Magazine, 1917)",
+   "autor": "Redacción de Pacífico Magazine",
+   "epub": "libros/pacifico-magazine-comida-de-familia.epub",
+   "bytes": 482255,
+   "sha": "d81c41f03852447fda114fa85cbd594e4d5450edeac13d053c0bbf430888182f",
+   "portada": "img/portadas/pacifico-magazine-comida-de-familia.jpg"
   },
   {
    "id": "imitacion-de-cristo",

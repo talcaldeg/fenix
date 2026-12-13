@@ -1,0 +1,5 @@
+Nuevo Teatro Crítico, año II, n.º 24, Madrid, diciembre de 1892, pp. 85–96. Primera publicación cotejada en sus doce folios. Se conserva el epígrafe atribuido a Franklin por la revista, las cursivas, las formas extranjeras y los dos ornamentos. Se actualizan la acentuación y la puntuación de los incisos, se unen cortes de fin de línea y se separa el «Sino...» final como «Si no...». Las apreciaciones políticas y las comparaciones económicas son las de la autora en 1892, no recomendaciones actuales.
+
+Preparado con ayuda de inteligencia artificial y cotejado contra el impreso. Dominio público para el texto histórico y los ornamentos originales. CC BY-NC-SA 4.0 solo para aportes editoriales originales licenciables.
+
+[Índice original](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--35/html/) · [Folio inicial](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--35/html/02974894-82b2-11df-acc7-002185ce6064_88.html) · [Folio final](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--35/html/02974894-82b2-11df-acc7-002185ce6064_99.html).

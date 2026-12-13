@@ -1,0 +1,5 @@
+Nuevo Teatro Crítico, año I, n.º 4, Madrid, abril de 1891, pp. 83–87. Reseña íntegra de Emilia Pardo Bazán, bajo la rúbrica «Juicios cortos». Se conservan los dos ornamentos, las cursivas, las expresiones francesas y latina y la nota original de la autora, trasladada a la primera mención de Polo y Peyrolón. Se regularizan únicamente las tildes de partículas y las rayas de inciso. La nota da Valencia, 1891; el volumen se registra también con fecha de 1890. No se incluye la novela ni su prólogo. El retrato de portada, de publicación posterior, no se identifica con el indicado en la nota.
+
+Preparado con ayuda de inteligencia artificial y cotejado contra el impreso. Dominio público para el texto histórico y los ornamentos originales. CC BY-NC-SA 4.0 solo para aportes editoriales originales licenciables.
+
+[Folio inicial](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--13/html/028ef57c-82b2-11df-acc7-002185ce6064_86.html) · [Folio final](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--13/html/028ef57c-82b2-11df-acc7-002185ce6064_90.html).

@@ -1,0 +1,5 @@
+Nuevo Teatro Crítico, año III, n.º 26, Madrid, febrero de 1893, pp. 234–248. Se reproduce íntegra la reseña teatral de Emilia Pardo Bazán, titulada Gerona en la revista. No contiene el episodio nacional ni la adaptación dramática homónimos de Galdós. Se conservan los dos ornamentos, una nota original cuya llamada pasa del título a la primera mención del drama, y un verso francés aparte. Se mantienen las cursivas y el fragmento en gallego; se regularizaron cortes mecánicos y rayas. Retrato contextual de Vico en Hamlet, no de la puesta en escena reseñada.
+
+Preparado con ayuda de inteligencia artificial y cotejado contra el impreso. Dominio público para el texto histórico y los ornamentos originales. CC BY-NC-SA 4.0 solo para aportes editoriales originales licenciables.
+
+[Folio inicial](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--19/html/02975870-82b2-11df-acc7-002185ce6064_77.html) · [Folio final](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--19/html/02975870-82b2-11df-acc7-002185ce6064_91.html).

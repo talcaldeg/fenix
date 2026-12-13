@@ -1,0 +1,5 @@
+Nuevo Teatro Crítico, año III, n.º 30, Madrid, diciembre de 1893, pp. 299–310. Cotejo directo de doce folios. El folio que corresponde a p. 302 está impreso como 304: la página enlaza con la 301 y la 303 y se conserva, además de la p. 304 auténtica. Se mantienen las cursivas, los diez párrafos y los dos ornamentos. Sin notas ni versos. Se adaptaron cortes mecánicos, tildes y rayas. No incluye el resto del número. La portada reproduce el soporte histórico íntegro de la Biblioteca Lázaro Galdiano, sin ampliar.
+
+Preparado con ayuda de inteligencia artificial y cotejado contra el impreso. Dominio público para el texto histórico y los ornamentos originales. CC BY-NC-SA 4.0 solo para aportes editoriales originales licenciables.
+
+[Folio inicial](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--22/html/02977724-82b2-11df-acc7-002185ce6064_142.html) · [Folio final](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--22/html/02977724-82b2-11df-acc7-002185ce6064_153.html).

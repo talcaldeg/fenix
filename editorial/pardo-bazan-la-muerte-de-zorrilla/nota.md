@@ -1,0 +1,5 @@
+Nuevo Teatro Crítico, año III, n.º 25, Madrid, enero de 1893, pp. 122–139. Semblanza íntegra de Emilia Pardo Bazán. Se conservan el ornamento de cabecera, el asterismo original entre la crónica fúnebre y el recuerdo personal, el verso latino y la nota original, cuya llamada pasa del título a la primera aparición del nombre en el cuerpo. La última página no tiene ornamento de cierre. No se incluye el estudio crítico-biográfico anunciado en la nota ni se trata de una obra de José Zorrilla. Grabado contextual de 1889, ajeno a la revista de 1893.
+
+Preparado con ayuda de inteligencia artificial y cotejado contra el impreso. Dominio público para el texto histórico y los ornamentos originales. CC BY-NC-SA 4.0 solo para aportes editoriales originales licenciables.
+
+[Folio inicial](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--41/html/029750b4-82b2-11df-acc7-002185ce6064_125.html) · [Folio final](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--41/html/029750b4-82b2-11df-acc7-002185ce6064_142.html).

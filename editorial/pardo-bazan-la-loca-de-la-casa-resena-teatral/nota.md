@@ -1,0 +1,5 @@
+Nuevo Teatro Crítico, año III, n.º 25, Madrid, enero de 1893, pp. 84–108. Reseña íntegra de Emilia Pardo Bazán. Se mantienen las partes I, II y III dentro de una sola unidad, los ornamentos de apertura y cierre, la nota original, las citas y las cursivas. No se incluye la comedia de Benito Pérez Galdós; las líneas y pasajes citados pertenecen a la reseña tal como fue impresa. Se actualizan tildes antiguas e incisos sin alterar la formulación de la autora. La imagen de portada procede de otra publicación de época y no representa una escena de esta obra.
+
+Preparado con ayuda de inteligencia artificial y cotejado contra el impreso. Dominio público para el texto histórico y los ornamentos originales. CC BY-NC-SA 4.0 solo para aportes editoriales originales licenciables.
+
+[Folio inicial](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--41/html/029750b4-82b2-11df-acc7-002185ce6064_87.html) · [Folio final](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--41/html/029750b4-82b2-11df-acc7-002185ce6064_111.html).

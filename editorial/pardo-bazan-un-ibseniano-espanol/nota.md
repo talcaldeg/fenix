@@ -1,0 +1,5 @@
+Nuevo Teatro Crítico, año III, n.º 30, Madrid, diciembre de 1893, pp. 240–255. Cotejo directo de los dieciséis folios. Se conservan subtítulo, cursivas, parlamentos citados y dos ornamentos. Se deshacen cortes mecánicos y se regularizan tildes y rayas. Erratas tipográficas corregidas: «ucir» por «lucir» (p. 242) y «prepapado» por «preparado» (p. 255). Se conserva la atribución «sueco» de p. 251, aunque Ibsen era noruego. El ensayo no incluye la comedia de Gaspar, ya registrada por separado.
+
+Preparado con ayuda de inteligencia artificial y cotejado contra el impreso. Dominio público para el texto histórico y los ornamentos originales. CC BY-NC-SA 4.0 solo para aportes editoriales originales licenciables.
+
+[Folio inicial](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--22/html/02977724-82b2-11df-acc7-002185ce6064_83.html) · [Folio final](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--22/html/02977724-82b2-11df-acc7-002185ce6064_98.html) · [Carta autobiográfica de Henrik Ibsen](https://ibsen.uio.no/BREV_1871-1879ht%7CB18761119AvWo.html).

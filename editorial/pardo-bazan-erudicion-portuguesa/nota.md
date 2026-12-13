@@ -1,0 +1,5 @@
+Nuevo Teatro Crítico, año I, n.º 3, Madrid, marzo de 1891, pp. 83–88. Reseña íntegra de Emilia Pardo Bazán. Se conservan la nota de la autora (llamada trasladada del título a la primera mención de García Peres), ambos ornamentos y los catorce versos del soneto castellano de Falcao Resende citados en las dos últimas páginas. Se regularizan tildes antiguas de partículas e incisos. El catálogo reseñado, publicado en 1890, no forma parte de este texto. La vista de Lisboa de la portada es contextual; remite a la bahía elogiada en el cierre y no pertenece a la edición de 1891.
+
+Preparado con ayuda de inteligencia artificial y cotejado contra el impreso. Dominio público para el texto histórico y los ornamentos originales. CC BY-NC-SA 4.0 solo para aportes editoriales originales licenciables.
+
+[Folio inicial](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--27/html/028eedd4-82b2-11df-acc7-002185ce6064_86.html) · [Folio final](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--27/html/028eedd4-82b2-11df-acc7-002185ce6064_91.html).
