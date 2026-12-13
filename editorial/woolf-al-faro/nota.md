@@ -1,0 +1,7 @@
+Virginia Woolf publicó *To the Lighthouse* en mayo de 1927, en Londres, en la Hogarth Press, la editorial que dirigía con su marido, Leonard Woolf. Esta es una traducción nueva de Proyecto Fénix, hecha directamente del inglés según el texto de la primera edición, en la versión cuidada de Standard Ebooks, con sus tres partes (La ventana, El tiempo pasa y El faro) y sus cuarenta y dos capítulos.
+
+Se tradujo cada oración del original, sin resumir ni añadir nada. Se respetó la manera de escribir de Woolf: las oraciones largas, el punto y coma, el paso sin aviso de la mente de un personaje a la de otro. Las rayas del original van como comas, paréntesis o puntos suspensivos, y los pasajes que Woolf encierra entre corchetes en «El tiempo pasa» conservan sus corchetes. Los nombres de personas y lugares se dejan en inglés. Los versos que los personajes recuerdan o recitan llevan una nota con su autor y su obra, marcada «N. del E.».
+
+La traducción se preparó con ayuda de inteligencia artificial y se revisó contra el original inglés. Si encuentras un error, puedes avisarlo desde el sitio de Proyecto Fénix.
+
+El texto de Virginia Woolf es de dominio público. El cuadro de la portada es *Tarde de verano en la playa de Skagen. El pintor y su mujer* (1899), de Peder Severin Krøyer. Traducción de Proyecto Fénix, 2026, con licencia CC BY-NC-SA 4.0: se puede copiar y difundir gratis, con crédito y sin fines de lucro.

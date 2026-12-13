@@ -23698,6 +23698,28 @@ window.FENIX = {
       parecidos: ["manzoni-los-novios", "valera-juanita-la-larga", "diferencia-entre-lo-temporal-y-eterno"]
     },
     {
+      id: "woolf-al-faro",
+      titulo: "Al faro",
+      autor: "Virginia Woolf",
+      anio: "1927",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Los Ramsay veranean con sus ocho hijos y algunos invitados en una casa de la isla de Skye, frente a un faro. James, de seis años, quiere ir al faro al día siguiente; su madre le dice que sí, si hace buen tiempo, y su padre, que no lo hará. Alrededor de esa excursión postergada pasan una tarde y una cena: la señora Ramsay teje y une a todos, el señor Ramsay, filósofo, teme que su obra no dure, y Lily Briscoe, pintora, no logra terminar su cuadro. Luego pasan diez años en unas pocas páginas, con la guerra y las muertes, mientras la casa vacía se va deteriorando. Al final algunos vuelven, y el viaje al faro por fin se hace. Una novela contada desde dentro de sus personajes, sobre el tiempo, la memoria y lo que queda de una persona en quienes la quisieron.", "en": "The Ramsays spend the summer with their eight children and a few guests in a house on the Isle of Skye, facing a lighthouse. James, aged six, wants to go to the lighthouse the next day; his mother says yes, if it is fine, and his father says it will not be. Around that postponed trip pass an afternoon and a dinner: Mrs Ramsay knits and holds everyone together, Mr Ramsay, a philosopher, fears his work will not last, and Lily Briscoe, a painter, cannot finish her picture. Then ten years pass in a few pages, with the war and the deaths, while the empty house decays. At last some of them return, and the trip to the lighthouse is finally made. A novel told from inside its characters, about time, memory and what remains of a person in those who loved her."},
+      porque: {"es": "Para quien quiere ver cómo la vida de una familia se juega en lo pequeño: una cena, una media a medio tejer, una frase dicha a un niño, y cómo una madre sigue presente años después de morir. Woolf enseña a mirar los «pequeños milagros diarios» que dan sentido a un día corriente, y su prosa, de las más bellas del siglo XX, se lee mejor despacio. Sus personajes buscan el sentido de la vida y de la muerte casi siempre sin Dios; Woolf lo cuenta con hondura y sin burla de la fe.", "en": "For anyone who wants to see how a family's life is played out in small things: a dinner, a half-knitted stocking, a sentence said to a child, and how a mother remains present years after her death. Woolf teaches us to notice the «little daily miracles» that give meaning to an ordinary day, and her prose, among the most beautiful of the twentieth century, is best read slowly. Its characters seek the meaning of life and death almost always without God; Woolf tells it with depth and without mocking the faith."},
+      imagen: {"src": "img/portadas/woolf-al-faro.jpg", "credito": {"es": "Peder Severin Krøyer, «Tarde de verano en la playa de Skagen. El pintor y su mujer», 1899", "en": "Peder Severin Krøyer, «Summer Evening on Skagen Beach. The Artist and his Wife», 1899"}, "url": "https://commons.wikimedia.org/wiki/File:P_S_Kr%C3%B8yer_1899_-_Sommeraften_ved_Skagens_strand._Kunstneren_og_hans_hustru.jpg"},
+      citas: [
+        "¿Cuál es el sentido de la vida? Eso era todo: una pregunta simple; una que tendía a cerrarse sobre uno con los años.",
+        "En cambio había pequeños milagros diarios, iluminaciones, fósforos encendidos inesperadamente en la oscuridad; aquí había uno.",
+        "Sí, pensó, dejando el pincel con extremo cansancio, he tenido mi visión."
+      ],
+      archivos: {"epub": "libros/woolf-al-faro.epub", "pdf": "libros/woolf-al-faro.pdf"},
+      fuente: {"texto": "Traducción de Proyecto Fénix desde To the Lighthouse (Hogarth Press, 1927), texto de Standard Ebooks (dominio público)", "url": "https://standardebooks.org/ebooks/virginia-woolf/to-the-lighthouse"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/al-faro"},
+      editorial: {"es": "Traducción nueva de Proyecto Fénix, hecha directamente del inglés de To the Lighthouse (1927), con sus tres partes y cuarenta y dos capítulos; preparada con ayuda de inteligencia artificial y revisada contra el original, con nota de la edición y notas que identifican los versos citados. Edición al cuidado de Tomás Alcalde.", "en": "A new Proyecto Fénix translation, made directly from the English of To the Lighthouse (1927), with its three parts and forty-two chapters; prepared with the help of artificial intelligence and checked against the original, with an edition note and notes identifying the quoted verses. Edited by Tomás Alcalde."},
+      parecidos: ["woolf-los-jardines-de-kew", "austen-persuasion", "george-eliot-silas-marner"]
+    },
+    {
       id: "woolf-azul-y-verde",
       titulo: "Azul y verde",
       autor: "Virginia Woolf",
