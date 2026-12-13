@@ -8062,6 +8062,266 @@
    "portada": "img/portadas/vicuna-noticias-molina.jpg"
   },
   {
+   "id": "bello-gay-1842",
+   "idioma": "es",
+   "titulo": "Claudio Gay y el Gabinete de Historia Natural (1842)",
+   "autor": "Andrés Bello",
+   "epub": "libros/bello-gay-1842.epub",
+   "bytes": 1158205,
+   "sha": "d2eae786f49bd18b976a0b6a5825689d7202348b959b19c568ee0cbc57198822",
+   "portada": "img/portadas/bello-gay-1842.jpg"
+  },
+  {
+   "id": "brisa-agonia-de-una-madre",
+   "idioma": "es",
+   "titulo": "La agonía de una madre",
+   "autor": "Anónimo",
+   "epub": "libros/brisa-agonia-de-una-madre.epub",
+   "bytes": 367405,
+   "sha": "1bb90b51e51048db92d22da67310188cc6ed19623e9ec687495aea6b03feb86a",
+   "portada": "img/portadas/brisa-agonia-de-una-madre.jpg"
+  },
+  {
+   "id": "caldera-dorila",
+   "idioma": "es",
+   "titulo": "Dorila",
+   "autor": "Daniel Caldera",
+   "epub": "libros/caldera-dorila.epub",
+   "bytes": 510451,
+   "sha": "60a29577d6e151bd8f410d3884f149e034c4fc5466997553bcf628bea4399c3d",
+   "portada": "img/portadas/caldera-dorila.jpg"
+  },
+  {
+   "id": "caldera-en-la-playa",
+   "idioma": "es",
+   "titulo": "En la playa",
+   "autor": "Daniel Caldera",
+   "epub": "libros/caldera-en-la-playa.epub",
+   "bytes": 729301,
+   "sha": "a3cdcc16a5cafe733d2146445da973761459c2d6bb49466640215ef87b97f77e",
+   "portada": "img/portadas/caldera-en-la-playa.jpg"
+  },
+  {
+   "id": "cerna-a-las-lectoras",
+   "idioma": "es",
+   "titulo": "A las lectoras i colaboradoras de La Brisa de Chile",
+   "autor": "María Luisa Cerna",
+   "epub": "libros/cerna-a-las-lectoras.epub",
+   "bytes": 463645,
+   "sha": "801d9f7e39328079da5965e615d52ecc7d4570890fe7ff050a3ae271259f7ef8",
+   "portada": "img/portadas/cerna-a-las-lectoras.jpg"
+  },
+  {
+   "id": "da-a-maria-luisa",
+   "idioma": "es",
+   "titulo": "A María Luisa",
+   "autor": "D. A.",
+   "epub": "libros/da-a-maria-luisa.epub",
+   "bytes": 709001,
+   "sha": "3620e4c3d904d0cb2ea16e1d598199ad2d6f1b8bc21d54c02a1936e085fdfaf3",
+   "portada": "img/portadas/da-a-maria-luisa.jpg"
+  },
+  {
+   "id": "dickens-unos-convencionalismos",
+   "idioma": "es",
+   "titulo": "Unos convencionalismos",
+   "autor": "Charles Dickens",
+   "epub": "libros/dickens-unos-convencionalismos.epub",
+   "bytes": 554273,
+   "sha": "49bee5dfcd73ab6d8c2785fadf12eee2d3823ade5f2724b80e7ac28b477edb4e",
+   "portada": "img/portadas/dickens-unos-convencionalismos.jpg"
+  },
+  {
+   "id": "gay-contrato-1830",
+   "idioma": "es",
+   "titulo": "Contrato del Gobierno de Chile con Claudio Gay (1830)",
+   "autor": "Gobierno de Chile y Claudio Gay",
+   "epub": "libros/gay-contrato-1830.epub",
+   "bytes": 402138,
+   "sha": "b2252a962a205a8d3cdad7ced180da27d1c1581d29fae3a5470a61fa6746f0b6",
+   "portada": "img/portadas/gay-contrato-1830.jpg"
+  },
+  {
+   "id": "nesbit-el-hombre-de-las-botas",
+   "idioma": "es",
+   "titulo": "El hombre de las botas",
+   "autor": "E. Nesbit",
+   "epub": "libros/nesbit-el-hombre-de-las-botas.epub",
+   "bytes": 499130,
+   "sha": "dd7a737cd981d6581210ad63ef67f00a6d370d220b4faa9e0a9254f478a00e2d",
+   "portada": "img/portadas/nesbit-el-hombre-de-las-botas.jpg"
+  },
+  {
+   "id": "nesbit-la-muchacha-de-la-guitarra",
+   "idioma": "es",
+   "titulo": "La muchacha de la guitarra",
+   "autor": "E. Nesbit",
+   "epub": "libros/nesbit-la-muchacha-de-la-guitarra.epub",
+   "bytes": 460047,
+   "sha": "9a6fe2e0e6540902a853dff555cc005b17f493a0650b921742ce0634f820bc6e",
+   "portada": "img/portadas/nesbit-la-muchacha-de-la-guitarra.jpg"
+  },
+  {
+   "id": "ortiz-allende-edelmira",
+   "idioma": "es",
+   "titulo": "Edelmira A.",
+   "autor": "Pablo Ortiz Allende",
+   "epub": "libros/ortiz-allende-edelmira.epub",
+   "bytes": 392090,
+   "sha": "ca2666ef5fe07633ac2d55a6d52bee8eec1f64a111569d65d9ecda303b52052a",
+   "portada": "img/portadas/ortiz-allende-edelmira.jpg"
+  },
+  {
+   "id": "portales-carta-a-benavente",
+   "idioma": "es",
+   "titulo": "Carta a Diego José Benavente, 17 de diciembre de 1824",
+   "autor": "Diego Portales",
+   "epub": "libros/portales-carta-a-benavente.epub",
+   "bytes": 403326,
+   "sha": "367a9a50ce95f92f8eb8ce420deaef8e35341f5a9d445a4a597807dac5c41a79",
+   "portada": "img/portadas/portales-carta-a-benavente.jpg"
+  },
+  {
+   "id": "rodenbach-un-inventor",
+   "idioma": "es",
+   "titulo": "Un inventor",
+   "autor": "Georges Rodenbach",
+   "epub": "libros/rodenbach-un-inventor.epub",
+   "bytes": 384628,
+   "sha": "0232a88603389473c77acd9f3c54e1b38c2c823ddb265dbce239a93ec14a9837",
+   "portada": "img/portadas/rodenbach-un-inventor.jpg"
+  },
+  {
+   "id": "solar-pensamientos-a-orillas",
+   "idioma": "es",
+   "titulo": "Pensamientos a orillas del mar",
+   "autor": "Enriqueta Solar",
+   "epub": "libros/solar-pensamientos-a-orillas.epub",
+   "bytes": 415199,
+   "sha": "b3884413e995e48d1eddaad15daff673ec706131658fd156a6ca7b3b2e522b20",
+   "portada": "img/portadas/solar-pensamientos-a-orillas.jpg"
+  },
+  {
+   "id": "stockton-la-filopena",
+   "idioma": "es",
+   "titulo": "La apuesta de la almendra",
+   "autor": "Frank R. Stockton",
+   "epub": "libros/stockton-la-filopena.epub",
+   "bytes": 501171,
+   "sha": "0325c959d501919cde2f88a4fa8f706df14bcaf059e592bc8e780775687be914",
+   "portada": "img/portadas/stockton-la-filopena.jpg"
+  },
+  {
+   "id": "tornero-costumbres-relijiosas",
+   "idioma": "es",
+   "titulo": "Costumbres relijiosas, el manto y la alfombra",
+   "autor": "Recaredo Santos Tornero",
+   "epub": "libros/tornero-costumbres-relijiosas.epub",
+   "bytes": 382083,
+   "sha": "df7516c19705e062b68214cf6d7f3185f69f96e3a0c1600aa85911d0cb3f8a9d",
+   "portada": "img/portadas/tornero-costumbres-relijiosas.jpg"
+  },
+  {
+   "id": "tornero-semana-santa",
+   "idioma": "es",
+   "titulo": "La Semana Santa, las estaciones y el cucurucho",
+   "autor": "Recaredo Santos Tornero",
+   "epub": "libros/tornero-semana-santa.epub",
+   "bytes": 435268,
+   "sha": "6a62af72d939da2df4677e86cf2bba17a13ad9d8e325bb5333f985abf67bec7b",
+   "portada": "img/portadas/tornero-semana-santa.jpg"
+  },
+  {
+   "id": "twain-una-situacion-sin-salida",
+   "idioma": "es",
+   "titulo": "Una situación sin salida",
+   "autor": "Mark Twain",
+   "epub": "libros/twain-una-situacion-sin-salida.epub",
+   "bytes": 402299,
+   "sha": "42f7f20460f4280f776597bf8fbe81ea49fbf00a676e7810d30ad13f82458617",
+   "portada": "img/portadas/twain-una-situacion-sin-salida.jpg"
+  },
+  {
+   "id": "benavides-un-rayo-de-luz",
+   "idioma": "es",
+   "titulo": "Un rayo de luz",
+   "autor": "M. Antonio Benavides",
+   "epub": "libros/benavides-un-rayo-de-luz.epub",
+   "bytes": 992179,
+   "sha": "056d5a3d605d8c5b97e2708fbf36aedc65cfc1272852ca48d412f7dca903fe93",
+   "portada": "img/portadas/benavides-un-rayo-de-luz.jpg"
+  },
+  {
+   "id": "burroughs-el-cortejo-de-las-aves",
+   "idioma": "es",
+   "titulo": "El cortejo de las aves",
+   "autor": "John Burroughs",
+   "epub": "libros/burroughs-el-cortejo-de-las-aves.epub",
+   "bytes": 377448,
+   "sha": "677851350712144649eb1d8422a686080db87cf74aa757aa239eeb65c0cf44f2",
+   "portada": "img/portadas/burroughs-el-cortejo-de-las-aves.jpg"
+  },
+  {
+   "id": "freeman-un-sabor-a-miel",
+   "idioma": "es",
+   "titulo": "Un sabor a miel",
+   "autor": "Mary Eleanor Wilkins Freeman",
+   "epub": "libros/freeman-un-sabor-a-miel.epub",
+   "bytes": 452892,
+   "sha": "6e3606e94c0f08806847f6324fd5d1131abc04d637c17dda36a0101596c5ffc9",
+   "portada": "img/portadas/freeman-un-sabor-a-miel.jpg"
+  },
+  {
+   "id": "grahame-encanto-del-ferrocarril",
+   "idioma": "es",
+   "titulo": "El encanto del ferrocarril",
+   "autor": "Kenneth Grahame",
+   "epub": "libros/grahame-encanto-del-ferrocarril.epub",
+   "bytes": 477201,
+   "sha": "d9224c4217892c7dad1ed33e0e2b9be9e63226e9361d65d89e3fda286b594145",
+   "portada": "img/portadas/grahame-encanto-del-ferrocarril.jpg"
+  },
+  {
+   "id": "mitford-la-casa-vieja-de-aberleigh",
+   "idioma": "es",
+   "titulo": "La vieja casa de Aberleigh",
+   "autor": "Mary Russell Mitford",
+   "epub": "libros/mitford-la-casa-vieja-de-aberleigh.epub",
+   "bytes": 952555,
+   "sha": "ad9c261af3bb584d4931fc5160fae10cc5e85c6d6d3bbc6b6148daf6dcf510f0",
+   "portada": "img/portadas/mitford-la-casa-vieja-de-aberleigh.jpg"
+  },
+  {
+   "id": "ohenry-el-pendulo",
+   "idioma": "es",
+   "titulo": "El péndulo",
+   "autor": "O. Henry",
+   "epub": "libros/ohenry-el-pendulo.epub",
+   "bytes": 414787,
+   "sha": "5e9039f1ed7a951c658c6cc6f8b70ca5a8d353d9b4689ed9a823b357b6ab945b",
+   "portada": "img/portadas/ohenry-el-pendulo.jpg"
+  },
+  {
+   "id": "vicuna-loro-llay-llay",
+   "idioma": "es",
+   "titulo": "Historia del loro de Llai-Llai",
+   "autor": "Benjamín Vicuña Mackenna",
+   "epub": "libros/vicuna-loro-llay-llay.epub",
+   "bytes": 357570,
+   "sha": "537458ee2101b163775389822f8cfbad22dd164398049e1d0936ad96d4abeb5f",
+   "portada": "img/portadas/vicuna-loro-llay-llay.jpg"
+  },
+  {
+   "id": "cather-sentimentalismo-de-tavener",
+   "idioma": "es",
+   "titulo": "La vena sentimental de William Tavener",
+   "autor": "Willa Cather",
+   "epub": "libros/cather-sentimentalismo-de-tavener.epub",
+   "bytes": 600944,
+   "sha": "4007b60824edb91eae052b94d6d43777392976f60e020e7701d81b0c4630fd4d",
+   "portada": "img/portadas/cather-sentimentalismo-de-tavener.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
