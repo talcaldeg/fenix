@@ -12450,6 +12450,26 @@
    "bytes": 325008,
    "sha": "e3242f74a3ae56f500415be852c449064c30e5c49ab7756edfadfc3aa0972b36",
    "portada": "img/portadas/poblete-observatorio.jpg"
+  },
+  {
+   "id": "peralta-acontecimientos-de-la-noche-buena",
+   "idioma": "es",
+   "titulo": "Los acontecimientos de la Noche Buena y Lo ocurrido en la noche de Año Nuevo",
+   "autor": "Juan Bautista Peralta",
+   "epub": "libros/peralta-acontecimientos-de-la-noche-buena.epub",
+   "bytes": 413258,
+   "sha": "9b14f23fb294845b0e2ffa6ce00f32258142751c5e8608145d6248c4ab8d091a",
+   "portada": "img/portadas/peralta-acontecimientos-de-la-noche-buena.jpg"
+  },
+  {
+   "id": "peralta-preparativos-de-la-pascua",
+   "idioma": "es",
+   "titulo": "Los preparativos de la Pascua y Cuecas nuevas para la Pascua",
+   "autor": "Juan Bautista Peralta",
+   "epub": "libros/peralta-preparativos-de-la-pascua.epub",
+   "bytes": 459275,
+   "sha": "f5e04b115d5d23bd1cd00750c16645b7ca978d169c797ab6db4ccddbecd0ac85",
+   "portada": "img/portadas/peralta-preparativos-de-la-pascua.jpg"
   }
  ]
 }

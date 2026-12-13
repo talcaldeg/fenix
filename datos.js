@@ -30,7 +30,7 @@
 //   libre (p. ej. una fotografía CC BY-SA de Commons): aviso dice la licencia.
 
 window.FENIX = {
-  actualizado: "12-dic-2026", // poner la fecha al cambiar el catálogo
+  actualizado: "13-dic-2026", // poner la fecha al cambiar el catálogo
   contacto: {
     // Destino de los formularios (FormSubmit). Cambiarlo aquí si se usa otra casilla.
     formularios: "https://formsubmit.co/ajax/talcaldeg@gmail.com",
@@ -28800,6 +28800,50 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Texto íntegro cotejado con el impreso histórico.", "en": "Complete and checked against the original."},
       parecidos: ["reglamento-observatorio-astronomico-santiago-1864", "gorostiaga-plan-estudios-astronomia-1858", "samaniego-fabulas"]
+    },
+    {
+      id: "peralta-acontecimientos-de-la-noche-buena",
+      titulo: "Los acontecimientos de la Noche Buena y Lo ocurrido en la noche de Año Nuevo",
+      autor: "Juan Bautista Peralta",
+      anio: "[1901?]",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "En dos poemas de la Lira Popular, Juan Bautista Peralta sale a la calle para ver quién pasea, quién se enamora y quién acaba en el café en Nochebuena y Año Nuevo.", "en": "In two Chilean broadside poems, Juan Bautista Peralta goes out to see who is walking, falling in love and ending up at a café on Christmas Eve and New Year’s Eve."},
+      porque: {"es": "Peralta mira las fiestas desde la calle y desde el café, no desde la mesa familiar. Sus décimas ponen a sirvientas, cocheros y paseantes en el centro de la noche santiaguina.", "en": "Peralta watches the celebrations from the street and the café rather than from the family table, putting servants and coachmen at the center of this Santiago night."},
+      imagen: {"src": "img/portadas/peralta-acontecimientos-de-la-noche-buena.jpg", "credito": {"es": "Enrique Lynch, «Calle Ahumada en 1902». Museo Nacional de Bellas Artes de Chile, 2-235. Fotografía de Roferbia, CC BY-SA 4.0.", "en": "Enrique Lynch, Ahumada Street in 1902. Chilean National Museum of Fine Arts, 2-235. Photograph by Roferbia, CC BY-SA 4.0."}, "url": "https://commons.wikimedia.org/wiki/File:Lynch,_Enrique_-_Calle_Ahumada_en_1902_MNBA_fRF02.2_-sin_marco.jpg"},
+      citas: [
+        "En Chile la noche buena Se elije para pasear O mejor para lachear Cada cual con su morena Recorriendo la bervena Salen los mozos diré Con sus amadas lo sé A tomar un buen recreo Terminando este paseo En numeroso café.",
+        "Por fin unos basureros Que llevaban harta escama Del brazo con una dama Caminaban placenteros Viudos casados i solteros Se veían trajinar Todo era enamorar En esta noche diré Concluyendo en un café El rodeo jeneral.",
+        "No deja ser curioso Al decir lo que ocurrió La noche que concluyó El otro siglo famoso Yo como novedoso Por la calle me lancé I todo lo que noté Lo deseo publicar En la lira popular Porque gracioso diré."
+      ],
+      archivos: {"epub": "libros/peralta-acontecimientos-de-la-noche-buena.epub", "pdf": "libros/peralta-acontecimientos-de-la-noche-buena.pdf"},
+      fuente: {"texto": "Juan B. Peralta, Lira popular n.º 18, Santiago, Imprenta J. Gregorio Olivares, [1901?], columnas 3 y 4. Colección Alamiro de Ávila, Archivo de Literatura Oral y Tradiciones Populares, Biblioteca Nacional Digital, LO0012476 (registro 616328).", "url": "https://www.bibliotecanacionaldigital.gob.cl/colecciones/BND/00/LO/LO0012476.pdf"},
+      delibris: null,
+      editorial: {"es": "Texto íntegro cotejado con el impreso histórico.", "en": "Complete and checked against the original."},
+      parecidos: ["dickens-el-cantico-de-navidad", "alcott-mujercitas", "cervantes-viaje-al-parnaso"]
+    },
+    {
+      id: "peralta-preparativos-de-la-pascua",
+      titulo: "Los preparativos de la Pascua y Cuecas nuevas para la Pascua",
+      autor: "Juan Bautista Peralta",
+      anio: "[1901?]",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "En las décimas de Peralta, Santiago prepara la Nochebuena a punta de costura, compras a crédito y planes para la Alameda. Tres cuecas completan la fiesta con flores y cortejos.", "en": "In Peralta’s verses, Santiago prepares for Christmas with sewing, shopping on credit and plans for the Alameda. Three cuecas bring flowers and flirtation into the celebrations."},
+      porque: {"es": "La glosa del vestido cuenta cuánto trabajo había detrás de la fiesta, y luego las cuecas dejan oír a quienes la bailaban.", "en": "A glosa about finery shows the labor behind the holiday, and the cuecas give voice to the dancers."},
+      imagen: {"src": "img/portadas/peralta-preparativos-de-la-pascua.jpg", "credito": {"es": "Juan Mauricio Rugendas, «La cueca» (hacia 1843). Colección particular.", "en": "Johann Moritz Rugendas, The Cueca (ca. 1843). Private collection."}, "url": "https://commons.wikimedia.org/wiki/File:La_cueca_-_Rugendas.jpg"},
+      citas: [
+        "Las niñas ya han empezado a trabajarse el vestido comprando polvos i esencias para ir donde el querido.",
+        "Desde el Dieziocho hasta ahora gran [p]arte de nuestra jente ha pensado solamente en ser mui trabajadora para comprar sin demora el vestido arrelingado i un zapato rebajado que les dé buena presencia i esta obra de decencia las niñas ya han empezado.",
+        "Ese ramito de albacas que andas trayendo, es desprecio i dime quién te lo ha dado que lo has recibido, necio. Cuando a tí te den flores recibe rosas revueltas con claveles que son preciosas. Que son preciosas sí, clavel rosado es amor encendido de quien lo ha dado. Tomo un clavel rosado negro adorado."
+      ],
+      archivos: {"epub": "libros/peralta-preparativos-de-la-pascua.epub", "pdf": "libros/peralta-preparativos-de-la-pascua.pdf"},
+      fuente: {"texto": "Juan B. Peralta, «En honor de la Pascua», La Lira popular, n.º 36, [Chile], [Imprenta de La Ilustración Militar], [1901?], primera y sexta columnas. Biblioteca Nacional Digital, Colección Alamiro de Ávila, LO0012494, registro 616362.", "url": "https://www.bibliotecanacionaldigital.gob.cl/colecciones/BND/00/LO/LO0012494.pdf"},
+      delibris: null,
+      editorial: {"es": "Texto íntegro cotejado con el impreso histórico.", "en": "Complete and checked against the original."},
+      parecidos: ["dickens-el-cantico-de-navidad", "alcott-mujercitas", "cervantes-viaje-al-parnaso"]
     }
   ],
 
