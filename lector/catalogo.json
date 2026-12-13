@@ -2,6 +2,156 @@
  "formato": 1,
  "libros": [
   {
+   "id": "collins-ultimo-cochero",
+   "idioma": "es",
+   "titulo": "El último cochero de diligencias",
+   "autor": "Wilkie Collins",
+   "epub": "libros/collins-ultimo-cochero.epub",
+   "bytes": 1248820,
+   "sha": "b4cfd2ecec2b60210ab51d68e5e5aa362a0a0eb7e56aa19057f0cd9dad5d4e6b",
+   "portada": "img/portadas/collins-ultimo-cochero.jpg"
+  },
+  {
+   "id": "chopin-madame-pelagie",
+   "idioma": "es",
+   "titulo": "Madame Pélagie",
+   "autor": "Kate Chopin",
+   "epub": "libros/chopin-madame-pelagie.epub",
+   "bytes": 655165,
+   "sha": "61f56d19a0a4eb66bd53b47f195c309ef68ea9bc2f742ede4a7d233da4266eda",
+   "portada": "img/portadas/chopin-madame-pelagie.jpg"
+  },
+  {
+   "id": "wharton-diana-de-daunt",
+   "idioma": "es",
+   "titulo": "La Diana de Daunt",
+   "autor": "Edith Wharton",
+   "epub": "libros/wharton-diana-de-daunt.epub",
+   "bytes": 745021,
+   "sha": "ccc0a7c82edbecd9a610ac91a09db4b1b123f9516007b81b6d777c083633ed48",
+   "portada": "img/portadas/wharton-diana-de-daunt.jpg"
+  },
+  {
+   "id": "casanueva-habitaciones-obreras",
+   "idioma": "es",
+   "titulo": "Apuntes sobre el problema de las habitaciones obreras en Chile",
+   "autor": "Luis Casanueva",
+   "epub": "libros/casanueva-habitaciones-obreras.epub",
+   "bytes": 782494,
+   "sha": "1e6095e2864adcbd78bbdff75e0e04d29c4ba5ea40a57e5933392a1488ed8fad",
+   "portada": "img/portadas/casanueva-habitaciones-obreras.jpg"
+  },
+  {
+   "id": "edwards-constitucion-1833-1913",
+   "idioma": "es",
+   "titulo": "La Constitución de 1833",
+   "autor": "Alberto Edwards Vives",
+   "epub": "libros/edwards-constitucion-1833-1913.epub",
+   "bytes": 1275423,
+   "sha": "abb412a269b72c3035729ddc6d933b8f3fdc17f0b5476f45260e408962bad3d6",
+   "portada": "img/portadas/edwards-constitucion-1833-1913.jpg"
+  },
+  {
+   "id": "philippi-descendencia-hombre",
+   "idioma": "es",
+   "titulo": "La descendencia del hombre",
+   "autor": "Rodulfo Amando Philippi",
+   "epub": "libros/philippi-descendencia-hombre.epub",
+   "bytes": 836729,
+   "sha": "a8ef02cb84016c4ac07f2d8685e8d5248cfd74d32a6cde58d368108e3edd681a",
+   "portada": "img/portadas/philippi-descendencia-hombre.jpg"
+  },
+  {
+   "id": "calkins-un-abogado-creyente",
+   "idioma": "es",
+   "titulo": "Un abogado creyente",
+   "autor": "Wolcott Calkins",
+   "epub": "libros/calkins-un-abogado-creyente.epub",
+   "bytes": 1287329,
+   "sha": "663f9ad52b44f1f12b951cf2d9ff6007bc405f379dfd12089672963e758c566e",
+   "portada": "img/portadas/calkins-un-abogado-creyente.jpg"
+  },
+  {
+   "id": "hidalgo-pensamientos-1877",
+   "idioma": "es",
+   "titulo": "Pensamientos y ¿Por qué lloro?",
+   "autor": "Delfina María Hidalgo",
+   "epub": "libros/hidalgo-pensamientos-1877.epub",
+   "bytes": 926229,
+   "sha": "b97571b4090af548a6837c62798c9862fff5ed43e78cabf633b0c582bf84eb85",
+   "portada": "img/portadas/hidalgo-pensamientos-1877.jpg"
+  },
+  {
+   "id": "jefferies-una-trucha-londinense",
+   "idioma": "es",
+   "titulo": "Una trucha londinense",
+   "autor": "Richard Jefferies",
+   "epub": "libros/jefferies-una-trucha-londinense.epub",
+   "bytes": 733132,
+   "sha": "2e98bfdcb069283981b9e8ad0991cba54a510247525982b1580e0219e0410987",
+   "portada": "img/portadas/jefferies-una-trucha-londinense.jpg"
+  },
+  {
+   "id": "banco-de-valparaiso-estatutos-1856",
+   "idioma": "es",
+   "titulo": "Estatutos del Banco de Depósitos y Descuentos de Valparaíso",
+   "autor": "Banco de Depósitos y Descuentos de Valparaíso",
+   "epub": "libros/banco-de-valparaiso-estatutos-1856.epub",
+   "bytes": 971295,
+   "sha": "c80d2bb95bdcc1201c6122a83dc9f16f8850294f003992c3f68dfe2b15c89b39",
+   "portada": "img/portadas/banco-de-valparaiso-estatutos-1856.jpg"
+  },
+  {
+   "id": "chile-lei-bancos-emision-1860",
+   "idioma": "es",
+   "titulo": "Lei sobre Bancos de Emision (1860)",
+   "autor": "República de Chile",
+   "epub": "libros/chile-lei-bancos-emision-1860.epub",
+   "bytes": 1314554,
+   "sha": "5429a16c5de576cdcf7298b388071691af77a148bf7c64106413f203066170b4",
+   "portada": "img/portadas/chile-lei-bancos-emision-1860.jpg"
+  },
+  {
+   "id": "lastarria-proyecto-banco-nacional",
+   "idioma": "es",
+   "titulo": "Proyecto de lei sobre creación de un Banco Nacional",
+   "autor": "José Victorino Lastarria",
+   "epub": "libros/lastarria-proyecto-banco-nacional.epub",
+   "bytes": 852391,
+   "sha": "514215070ea724c271ed3dde70bdd871e51f423c5764389f79543b1d173e87ee",
+   "portada": "img/portadas/lastarria-proyecto-banco-nacional.jpg"
+  },
+  {
+   "id": "repplier-album-amicorum",
+   "idioma": "es",
+   "titulo": "El álbum de los amigos",
+   "autor": "Agnes Repplier",
+   "epub": "libros/repplier-album-amicorum.epub",
+   "bytes": 723562,
+   "sha": "52662d77f35fc9df0200f06d131c399cca633c335a372b69582ff90ad98e0ae4",
+   "portada": "img/portadas/repplier-album-amicorum.jpg"
+  },
+  {
+   "id": "quiller-couch-junto-a-las-colmenas",
+   "idioma": "es",
+   "titulo": "Junto a las colmenas",
+   "autor": "Arthur Quiller-Couch",
+   "epub": "libros/quiller-couch-junto-a-las-colmenas.epub",
+   "bytes": 555961,
+   "sha": "aaa633ab71c61e08e037e230e5012bf9aea7c79a504440497b11e86680ed0809",
+   "portada": "img/portadas/quiller-couch-junto-a-las-colmenas.jpg"
+  },
+  {
+   "id": "robinson-que-es-la-conversion",
+   "idioma": "es",
+   "titulo": "¿Qué es la conversión?",
+   "autor": "Cárlos Robinson",
+   "epub": "libros/robinson-que-es-la-conversion.epub",
+   "bytes": 1009064,
+   "sha": "d064909f05a278896b46f78cb7eeb772bf775990f27c884b8653b595e224f76a",
+   "portada": "img/portadas/robinson-que-es-la-conversion.jpg"
+  },
+  {
    "id": "bello-editorial-deposito-1842",
    "idioma": "es",
    "titulo": "Para un archivo de los impresos chilenos",
