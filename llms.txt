@@ -164,6 +164,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Cuentos de hadas - Charles Perrault (1883)](https://talcaldeg.github.io/fenix/libro/perrault-cuentos-de-hadas-baro-1883/) - Once cuentos de Perrault en la versión castellana de Teodoro Baró, con sus moralejas en verso y La dicha, un cuento original del traductor. Descarga gratuita en EPUB y PDF.
 - [Versos para el nacimiento del Niño Jesús - Rosa Araneda (1895)](https://talcaldeg.github.io/fenix/libro/araneda-versos-para-el-nacimiento-del-nino-jesus/) - Una cuarteta y cinco décimas de Rosa Araneda cantan el nacimiento de Jesús y la Anunciación. Descarga gratuita en EPUB y PDF.
 - [El juglar de Nuestra Señora - Anatole France (1890)](https://talcaldeg.github.io/fenix/libro/france-el-juglar-de-nuestra-senora/) - Bernabé de Compiègne entra en un convento donde cada monje honra a María con aquello que sabe hacer. Descarga gratuita en EPUB y PDF.
+- [¿Qué es la conversión? - Cárlos Robinson (1887)](https://talcaldeg.github.io/fenix/libro/robinson-que-es-la-conversion/) - Un joven que pide ayuda a un predicador presenta, una tras otra, sus objeciones de doctrina. Descarga gratuita en EPUB y PDF.
 
 ## Novelas
 
@@ -740,6 +741,10 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Bajo la luna nueva - E. Nesbit (1903)](https://talcaldeg.github.io/fenix/libro/nesbit-bajo-la-luna-nueva/) - Entre tejos, lápidas y la luz que se apaga, dos paseantes discuten si creer en cosas improbables es superstición o una forma de mirar el mundo. Descarga gratuita en EPUB y PDF.
 - [Un día de asueto - E. Nesbit (1903)](https://talcaldeg.github.io/fenix/libro/nesbit-un-dia-de-asueto/) - Un poeta harto de su buhardilla se toma el día libre y conoce a una profesora en un tren de tercera clase. Descarga gratuita en EPUB y PDF.
 - [La esfinge sin secreto - Oscar Wilde (1887)](https://talcaldeg.github.io/fenix/libro/wilde-la-esfinge-sin-secreto/) - Un encuentro en París permite a lord Murchison hacer a un amigo una confidencia largamente aplazada: amó a una mujer que parecía vivir entre secretos. Descarga gratuita en EPUB y PDF.
+- [El último cochero de diligencias - Wilkie Collins (1843)](https://talcaldeg.github.io/fenix/libro/collins-ultimo-cochero/) - El tren acaba con el oficio del cochero de diligencias. Descarga gratuita en EPUB y PDF.
+- [Madame Pélagie - Kate Chopin (1893)](https://talcaldeg.github.io/fenix/libro/chopin-madame-pelagie/) - Pélagie y Pauline llevan treinta años ahorrando para reconstruir la casa familiar en Luisiana. Descarga gratuita en EPUB y PDF.
+- [La Diana de Daunt - Edith Wharton (1909)](https://talcaldeg.github.io/fenix/libro/wharton-diana-de-daunt/) - Humphrey Neave ha pasado la vida reuniendo pequeñas piezas de arte. Descarga gratuita en EPUB y PDF.
+- [Junto a las colmenas - Arthur Quiller-Couch (1891)](https://talcaldeg.github.io/fenix/libro/quiller-couch-junto-a-las-colmenas/) - En Gantick, un recién llegado sorprende a su vecino susurrando a las colmenas. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 
@@ -976,6 +981,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [A la poetisa Dolores L. de Guevara - Augusto Ramírez S. (1876)](https://talcaldeg.github.io/fenix/libro/ramirez-a-la-poetisa-dolores/) - Una invitación en verso a Dolores L. Descarga gratuita en EPUB y PDF.
 - [Canción Nacional de Chile (1819) - Bernardo de Vera y Pintado (1819)](https://talcaldeg.github.io/fenix/libro/vera-y-pintado-cancion-nacional-1819/) - La primera letra de la Canción Nacional de Chile conserva diez estrofas de la época de la Independencia y el coro que perduró. Descarga gratuita en EPUB y PDF.
 - [El acróbata de Nuestra Señora - Anónimo (ca. 1200)](https://talcaldeg.github.io/fenix/libro/anonimo-el-acrobata-de-nuestra-senora/) - Un juglar entra en la abadía de Claraval. Descarga gratuita en EPUB y PDF.
+- [Pensamientos y ¿Por qué lloro? - Delfina María Hidalgo (1877)](https://talcaldeg.github.io/fenix/libro/hidalgo-pensamientos-1877/) - Dos poemas escritos en Copiapó y publicados juntos en 1877. Descarga gratuita en EPUB y PDF.
 
 ## Ensayo e historia
 
@@ -1403,6 +1409,15 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [No libros, sino hijos - Kenneth Grahame (1894)](https://talcaldeg.github.io/fenix/libro/grahame-no-libros-sino-hijos/) - ¿Por qué compra tantos libros quien nunca tiene tiempo de leerlos? Kenneth Grahame sigue al coleccionista desde el primer flechazo hasta el día en que sus volúmenes, ya encuadernados, resultan demasiado preciosos para llevarlos a la cama. Descarga gratuita en EPUB y PDF.
 - [Edgar Allan Poe - Willa Cather (1895)](https://talcaldeg.github.io/fenix/libro/cather-edgar-allan-poe/) - La joven Willa Cather defiende a Poe cuando se discute conservar la casa donde vivió. Descarga gratuita en EPUB y PDF.
 - [Un chorro de la bomba del pueblo - Nathaniel Hawthorne (1835)](https://talcaldeg.github.io/fenix/libro/hawthorne-la-bomba-de-agua/) - Al mediodía, una bomba de agua toma la palabra en una esquina de Salem. Descarga gratuita en EPUB y PDF.
+- [Apuntes sobre el problema de las habitaciones obreras en Chile - Luis Casanueva (1913)](https://talcaldeg.github.io/fenix/libro/casanueva-habitaciones-obreras/) - Un ingeniero de 1913 pregunta qué ocurre con las familias cuando se demuele un conventillo y todavía no hay casas sanas y baratas que puedan comprar. Descarga gratuita en EPUB y PDF.
+- [La Constitución de 1833 - Alberto Edwards Vives (1913)](https://talcaldeg.github.io/fenix/libro/edwards-constitucion-1833-1913/) - A los ochenta años de la carta de 1833, Alberto Edwards explica por qué Chile pudo pasar de una presidencia poderosa al parlamentarismo sin reemplazar, según su tesis, las bases de la Constitución. Descarga gratuita en EPUB y PDF.
+- [La descendencia del hombre - Rodulfo Amando Philippi (1876)](https://talcaldeg.github.io/fenix/libro/philippi-descendencia-hombre/) - En el Chile de 1876, Rodulfo Amando Philippi discute las pruebas que se invocaban en favor de Darwin. Descarga gratuita en EPUB y PDF.
+- [Un abogado creyente - Wolcott Calkins (1887)](https://talcaldeg.github.io/fenix/libro/calkins-un-abogado-creyente/) - El pastor Wolcott Calkins recuerda a un amigo abogado que prefería evitar los pleitos antes que ganarlos. Descarga gratuita en EPUB y PDF.
+- [Una trucha londinense - Richard Jefferies (1883)](https://talcaldeg.github.io/fenix/libro/jefferies-una-trucha-londinense/) - Al borde de Londres, Richard Jefferies vuelve durante años al mismo puente para mirar una trucha que nadie más parece ver. Descarga gratuita en EPUB y PDF.
+- [Estatutos del Banco de Depósitos y Descuentos de Valparaíso - Banco de Depósitos y Descuentos de Valparaíso (1856)](https://talcaldeg.github.io/fenix/libro/banco-de-valparaiso-estatutos-1856/) - Un banco porteño del siglo XIX establece su capital, sus préstamos y su gobierno interno. Descarga gratuita en EPUB y PDF.
+- [Lei sobre Bancos de Emision (1860) - República de Chile (1860)](https://talcaldeg.github.io/fenix/libro/chile-lei-bancos-emision-1860/) - Ley chilena de 1860 sobre los bancos que emitían billetes pagaderos al portador. Descarga gratuita en EPUB y PDF.
+- [Proyecto de lei sobre creación de un Banco Nacional - José Victorino Lastarria (1850)](https://talcaldeg.github.io/fenix/libro/lastarria-proyecto-banco-nacional/) - Lastarria propone un banco nacional para ensanchar el crédito en Chile. Descarga gratuita en EPUB y PDF.
+- [El álbum de los amigos - Agnes Repplier (1908)](https://talcaldeg.github.io/fenix/libro/repplier-album-amicorum/) - Antes de vender sus versos a las revistas, los poetas debían regalarlos a sus anfitrionas. Descarga gratuita en EPUB y PDF.
 
 ## Sitio
 
