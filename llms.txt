@@ -718,6 +718,13 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Los relojes de diente de león - Juliana Horatia Ewing (1876)](https://talcaldeg.github.io/fenix/libro/ewing-los-relojes-de-diente-de-leon/) - Peter Paul y sus hermanas soplan dientes de león para saber la hora. Descarga gratuita en EPUB y PDF.
 - [Una carta de Navidad - Stephen Leacock (1910)](https://talcaldeg.github.io/fenix/libro/leacock-una-carta-de-navidad/) - Un caballero se niega a cubrirse con la alfombra y hacerse pasar por oso, aun en Navidad. Descarga gratuita en EPUB y PDF.
 - [El frasco de menta de la señorita Calista - Lucy Maud Montgomery (1900)](https://talcaldeg.github.io/fenix/libro/montgomery-el-frasco-de-menta/) - Una granjera, un muchacho al que todos culpan y un frasco de esencia de menta. Descarga gratuita en EPUB y PDF.
+- [Una broma psíquica - John Kendrick Bangs (1894)](https://talcaldeg.github.io/fenix/libro/bangs-una-broma-psiquica/) - A Willis lo desconcierta que la señorita Hollister lo desaire después de un viaje en tranvía. Descarga gratuita en EPUB y PDF.
+- [Un mosaico literario - Arthur Conan Doyle (1886)](https://talcaldeg.github.io/fenix/libro/doyle-un-mosaico-literario/) - Un escritor novel no logra empezar su gran obra. Descarga gratuita en EPUB y PDF.
+- [El novio fantasma - Washington Irving (1819)](https://talcaldeg.github.io/fenix/libro/irving-el-novio-fantasma/) - En la cocina de una posada flamenca, un viejo suizo cuenta lo ocurrido en el castillo de un barón alemán: el esperado novio llega tarde, cena sin apetito y luego anuncia que debe acudir a una cita muy seria. Descarga gratuita en EPUB y PDF.
+- [El amante infiel - E. Nesbit (1903)](https://talcaldeg.github.io/fenix/libro/nesbit-el-amante-infiel/) - Ethel quisiera que su cita tuviese lugar en un huerto florido. Descarga gratuita en EPUB y PDF.
+- [Extraña medicina - Egidio Poblete (1916)](https://talcaldeg.github.io/fenix/libro/poblete-extrana-medicina/) - Cuando Berta cae enferma, una casa entera baja la voz y vive pendiente del reloj. Descarga gratuita en EPUB y PDF.
+- [El Tiziano perdido - Christina Rossetti (1870)](https://talcaldeg.github.io/fenix/libro/rossetti-el-tiziano-perdido/) - Tiziano acaba de terminar la obra de su vida. Descarga gratuita en EPUB y PDF.
+- [El paisaje reversible - Frank R. Stockton (1884)](https://talcaldeg.github.io/fenix/libro/stockton-el-paisaje-reversible/) - Un bombero voluntario necesita dinero para arreglar el salón de su compañía. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 
@@ -821,6 +828,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [La señorita de Trevélez - Carlos Arniches (1916)](https://talcaldeg.github.io/fenix/libro/arniches-la-senorita-de-trevelez/) - Los socios del Guasa-Club quieren divertirse a costa de Numeriano Galán y de Florita de Trevélez. Descarga gratuita en EPUB y PDF.
 - [Romance de lobos, comedia barbara - Ramón del Valle-Inclán (1908)](https://talcaldeg.github.io/fenix/libro/inclan-romance-de-lobos-comedia-barbara/) - La ruina de don Juan Manuel Montenegro y la codicia de sus hijos dan forma a el desenlace de las Comedias bárbaras, que alterna violencia familiar y remordimiento. Descarga gratuita en EPUB y PDF.
 - [Un diálogo modelo - Stephen Leacock (1910)](https://talcaldeg.github.io/fenix/libro/leacock-un-dialogo-modelo/) - Un prestidigitador de salón propone un truco de cartas. Descarga gratuita en EPUB y PDF.
+- [El artista dramático - Eduardo Castillo Urízar (1901)](https://talcaldeg.github.io/fenix/libro/castillo-el-artista-dramatico/) - Un actor abandonado recuerda el día en que dejó su casa para buscar fama y la noche en que, con el teatro lleno, tuvo que salir a hacer reír con una carta de luto en la mano. Descarga gratuita en EPUB y PDF.
 
 ## Poesía
 
@@ -1343,6 +1351,14 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Caridad - Sara E. Lazanel (1877)](https://talcaldeg.github.io/fenix/libro/lazanel-caridad/) - Desde el cuidado en los hospitales hasta la indulgencia al juzgar una palabra ajena, Lazanel examina dos formas de la caridad. Descarga gratuita en EPUB y PDF.
 - [La trilla - Recaredo Santos Tornero (1872)](https://talcaldeg.github.io/fenix/libro/tornero-la-trilla/) - Tornero describe la trilla a yegua suelta en el Chile de 1872, cuando la llegada de las máquinas ya amenazaba con terminar una fiesta del campo. Descarga gratuita en EPUB y PDF.
 - [Los pescados chilenos ante la dueña de casa - J. B. C. (1917)](https://talcaldeg.github.io/fenix/libro/jbc-pescados-chilenos/) - Un diccionario de 1917 compara cien nombres de pescados. Descarga gratuita en EPUB y PDF.
+- [A las sanfelipeñas - María Luisa Cerna (1875)](https://talcaldeg.github.io/fenix/libro/cerna-a-las-sanfelipenas/) - En el primer número de La Brisa de Chile, María Luisa Cerna llama a las mujeres de San Felipe a hacer suyo el periódico y a pedir instrucción superior. Descarga gratuita en EPUB y PDF.
+- [Juegos hijiénicos de ajilidad i resistencia - E. L. G. (1901)](https://talcaldeg.github.io/fenix/libro/elg-juegos-hijienicos/) - En 1901, una reseña chilena celebra un folleto que trae las reglas del fútbol británico. Descarga gratuita en EPUB y PDF.
+- [El Club de la Unión y las señoras - Egidio Poblete (1901)](https://talcaldeg.github.io/fenix/libro/poblete-club-union-senoras/) - En una crónica de 1901, el Club de la Unión vota si admite a las mujeres. Descarga gratuita en EPUB y PDF.
+- [Unas palabras sobre Brainard - Edgar Allan Poe (1842)](https://talcaldeg.github.io/fenix/libro/poe-algunas-palabras-brainard/) - Poe cuestiona la indulgencia con los fundadores de la literatura norteamericana y examina, verso a verso, lo que falla en un poema sobre el Niágara. Descarga gratuita en EPUB y PDF.
+- [Medidas de hijiene pública i privada - La Revista de Chile (sin firma) (1901)](https://talcaldeg.github.io/fenix/libro/rdc-medidas-de-hijiene/) - A comienzos de 1901, una revista chilena pide acelerar el alcantarillado de Santiago y multiplicar las llaves públicas de agua. Descarga gratuita en EPUB y PDF.
+- [El maldito anuario - Agnes Repplier (1908)](https://talcaldeg.github.io/fenix/libro/repplier-el-maldito-anuario/) - Repplier hojea los anuarios de Navidad que adornaron los salones ingleses del siglo XIX: volúmenes de seda, grabados lánguidos y versos que nadie estaba obligado a leer. Descarga gratuita en EPUB y PDF.
+- [Brindis pronunciados en el banquete de Llaillai - Varios autores (1863)](https://talcaldeg.github.io/fenix/libro/varios-brindis-banquete-llaillai/) - Los brindis de la inauguración del ferrocarril de Santiago a Valparaíso reúnen al presidente, a sus ministros, al ingeniero y al contratista. Descarga gratuita en EPUB y PDF.
+- [Noticias inéditas sobre el ilustre chileno don Juan Ignacio Molina - Benjamín Vicuña Mackenna (1870)](https://talcaldeg.github.io/fenix/libro/vicuna-noticias-molina/) - Los papeles que guardó Claudio Ferrari permiten a Vicuña Mackenna reconstruir parte de la vida del abate Molina: el noviciado, la expulsión de los jesuitas, su escuela de Bolonia y el legado que envió a Talca. Descarga gratuita en EPUB y PDF.
 
 ## Sitio
 

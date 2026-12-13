@@ -7442,6 +7442,626 @@
    "portada": "img/portadas/bennett-el-as-de-las-cinco-ciudades.jpg"
   },
   {
+   "id": "tornero-la-noche-buena",
+   "idioma": "es",
+   "titulo": "La Noche Buena",
+   "autor": "Recaredo Santos Tornero",
+   "epub": "libros/tornero-la-noche-buena.epub",
+   "bytes": 781282,
+   "sha": "6ac626dec4e84a033161187fc443c25b6ec3706f24dcd90b6faa506e48ee5dcb",
+   "portada": "img/portadas/tornero-la-noche-buena.jpg"
+  },
+  {
+   "id": "trollope-la-rama-de-muerdago",
+   "idioma": "es",
+   "titulo": "La rama de muérdago",
+   "autor": "Anthony Trollope",
+   "epub": "libros/trollope-la-rama-de-muerdago.epub",
+   "bytes": 388308,
+   "sha": "da0d4701fcc0e36f4a6127658635616dd5c1ff96ac77810708303b415473bc1e",
+   "portada": "img/portadas/trollope-la-rama-de-muerdago.jpg"
+  },
+  {
+   "id": "araneda-versos-para-el-nacimiento-del-nino-jesus",
+   "idioma": "es",
+   "titulo": "Versos para el nacimiento del Niño Jesús",
+   "autor": "Rosa Araneda",
+   "epub": "libros/araneda-versos-para-el-nacimiento-del-nino-jesus.epub",
+   "bytes": 370587,
+   "sha": "98aa68822571940720490922602b63c1a9aa24937400072d18667686a302eb7d",
+   "portada": "img/portadas/araneda-versos-para-el-nacimiento-del-nino-jesus.jpg"
+  },
+  {
+   "id": "cruls-transito-venus-en-punta-arenas",
+   "idioma": "es",
+   "titulo": "Observación del tránsito de Venus en Punta Arenas",
+   "autor": "Louis Cruls",
+   "epub": "libros/cruls-transito-venus-en-punta-arenas.epub",
+   "bytes": 578116,
+   "sha": "f08f08cd451e82e28f177d2055861aa261b8aa7929333f5283e0a63ad6670cfb",
+   "portada": "img/portadas/cruls-transito-venus-en-punta-arenas.jpg"
+  },
+  {
+   "id": "cruz-el-paso-de-venus",
+   "idioma": "es",
+   "titulo": "El paso de Venus",
+   "autor": "Pedro Nolasco Cruz",
+   "epub": "libros/cruz-el-paso-de-venus.epub",
+   "bytes": 452687,
+   "sha": "14acf682c38b327a34536d48069faad93ad2fa780ebc0a588d35bc5a6e2254d9",
+   "portada": "img/portadas/cruz-el-paso-de-venus.jpg"
+  },
+  {
+   "id": "la-union-noche-buena-en-santiago",
+   "idioma": "es",
+   "titulo": "La Noche Buena en Santiago",
+   "autor": "La Unión (redacción sin firma)",
+   "epub": "libros/la-union-noche-buena-en-santiago.epub",
+   "bytes": 419034,
+   "sha": "2592f7e20f0f0bf3691875abd35670f1f29520131b71b89687d923528fa19d49",
+   "portada": "img/portadas/la-union-noche-buena-en-santiago.jpg"
+  },
+  {
+   "id": "mestre-reglas-de-urbanidad",
+   "idioma": "es",
+   "titulo": "Reglas de urbanidad (1849)",
+   "autor": "Carlos Mestre i Marzal",
+   "epub": "libros/mestre-reglas-de-urbanidad.epub",
+   "bytes": 436000,
+   "sha": "ffe4d848da2b6a3fa6a7876090e436c85fded2074a3e8ceeab8403ccf0cdca51",
+   "portada": "img/portadas/mestre-reglas-de-urbanidad.jpg"
+  },
+  {
+   "id": "montgomery-navidad-en-red-butte",
+   "idioma": "es",
+   "titulo": "Navidad en Red Butte",
+   "autor": "Lucy Maud Montgomery",
+   "epub": "libros/montgomery-navidad-en-red-butte.epub",
+   "bytes": 491631,
+   "sha": "b7d39bb46409c1ac087b6a756b9c7b8f5549b0aa1ad3ecb7e66a6e59557b5e5e",
+   "portada": "img/portadas/montgomery-navidad-en-red-butte.jpg"
+  },
+  {
+   "id": "stockton-el-oido-bueno-del-capitan-eli",
+   "idioma": "es",
+   "titulo": "El oído bueno del capitán Eli",
+   "autor": "Frank R. Stockton",
+   "epub": "libros/stockton-el-oido-bueno-del-capitan-eli.epub",
+   "bytes": 2142310,
+   "sha": "6e32585bf5acd4a10b960e7c3c1cf582aaa50afeb0c921ed58fa0ae1d01b32a7",
+   "portada": "img/portadas/stockton-el-oido-bueno-del-capitan-eli.jpg"
+  },
+  {
+   "id": "swift-buenos-modales",
+   "idioma": "es",
+   "titulo": "Tratado de los buenos modales y la buena crianza",
+   "autor": "Jonathan Swift",
+   "epub": "libros/swift-buenos-modales.epub",
+   "bytes": 387981,
+   "sha": "f8f746f94d2c50a899c69b0531e06ddaf89b39c1258129b4582a41945b7a8999",
+   "portada": "img/portadas/swift-buenos-modales.jpg"
+  },
+  {
+   "id": "vicuna-mackenna-los-grandes-cometas-historicos-de-chile",
+   "idioma": "es",
+   "titulo": "Los grandes cometas históricos de Chile",
+   "autor": "Benjamín Vicuña Mackenna",
+   "epub": "libros/vicuna-mackenna-los-grandes-cometas-historicos-de-chile.epub",
+   "bytes": 402411,
+   "sha": "970e0985f3f9aeb1b2ad4c08b7dbe328eea0dab26ecdfdeab0353d7be42fd927",
+   "portada": "img/portadas/vicuna-mackenna-los-grandes-cometas-historicos-de-chile.jpg"
+  },
+  {
+   "id": "wilkins-freeman-donde-crecio-el-arbol-de-navidad",
+   "idioma": "es",
+   "titulo": "Donde creció el árbol de Navidad",
+   "autor": "Mary E. Wilkins Freeman",
+   "epub": "libros/wilkins-freeman-donde-crecio-el-arbol-de-navidad.epub",
+   "bytes": 1904336,
+   "sha": "4f3b1e8252e5ba0ebe21312a22b65ca16228401c4d1506f7e22be043f94bad88",
+   "portada": "img/portadas/wilkins-freeman-donde-crecio-el-arbol-de-navidad.jpg"
+  },
+  {
+   "id": "cone-la-rama-de-los-duendes",
+   "idioma": "es",
+   "titulo": "La rama de los duendes",
+   "autor": "Helen Gray Cone",
+   "epub": "libros/cone-la-rama-de-los-duendes.epub",
+   "bytes": 3346058,
+   "sha": "00895840decf647128e86e5fa79d627fd5f8e1ab65ecc7488e235ae04a3835ee",
+   "portada": "img/portadas/cone-la-rama-de-los-duendes.jpg"
+  },
+  {
+   "id": "de-morgan-el-collar-de-la-princesa-fiorimonde",
+   "idioma": "es",
+   "titulo": "El collar de la princesa Fiorimonde",
+   "autor": "Mary De Morgan",
+   "epub": "libros/de-morgan-el-collar-de-la-princesa-fiorimonde.epub",
+   "bytes": 1148710,
+   "sha": "bd72e88dd0bdcc3e0d557a924c87c1ce70c5f4e5b56f3afb576bb80f9cf662e0",
+   "portada": "img/portadas/de-morgan-el-collar-de-la-princesa-fiorimonde.jpg"
+  },
+  {
+   "id": "de-morgan-el-pan-del-descontento",
+   "idioma": "es",
+   "titulo": "El pan del descontento",
+   "autor": "Mary De Morgan",
+   "epub": "libros/de-morgan-el-pan-del-descontento.epub",
+   "bytes": 832041,
+   "sha": "59cb2f6b9114d83b1037356f0e47e222229a3cd44b84ee5711d031df4dfa8c97",
+   "portada": "img/portadas/de-morgan-el-pan-del-descontento.jpg"
+  },
+  {
+   "id": "diaz-garces-pasando-diciembre-1913",
+   "idioma": "es",
+   "titulo": "Pasando… (diciembre de 1913)",
+   "autor": "Joaquín Díaz Garcés",
+   "epub": "libros/diaz-garces-pasando-diciembre-1913.epub",
+   "bytes": 355337,
+   "sha": "638a0cf1075dc0452b1cae4877bf47837cf213faac7bde5f1bc5bfd7e3cc5d3d",
+   "portada": "img/portadas/diaz-garces-pasando-diciembre-1913.jpg"
+  },
+  {
+   "id": "iniguez-breve-cancion",
+   "idioma": "es",
+   "titulo": "Breve canción",
+   "autor": "Lily Íñiguez Matte",
+   "epub": "libros/iniguez-breve-cancion.epub",
+   "bytes": 508071,
+   "sha": "d766aaac33637d3960084fb88a98698dbdbab3dd5d28e51874a184480c2704f6",
+   "portada": "img/portadas/iniguez-breve-cancion.jpg"
+  },
+  {
+   "id": "lopez-maquieira-de-valparaiso-a-trieste",
+   "idioma": "es",
+   "titulo": "De Valparaíso a Trieste",
+   "autor": "Enrique López Maquieira",
+   "epub": "libros/lopez-maquieira-de-valparaiso-a-trieste.epub",
+   "bytes": 651606,
+   "sha": "f4a5c32205ab856bf0add051ab5e143e9181e970e972bbf5b40412bc4cf041e0",
+   "portada": "img/portadas/lopez-maquieira-de-valparaiso-a-trieste.jpg"
+  },
+  {
+   "id": "magallanes-moure-la-cachetona-de-yanez",
+   "idioma": "es",
+   "titulo": "«La Cachetona» de Yáñez",
+   "autor": "Manuel Magallanes Moure",
+   "epub": "libros/magallanes-moure-la-cachetona-de-yanez.epub",
+   "bytes": 450168,
+   "sha": "cdc9c5b109bb4633604e80ebc8e2427d0f0fa83f1f8f3e53903d65d6f809c71c",
+   "portada": "img/portadas/magallanes-moure-la-cachetona-de-yanez.jpg"
+  },
+  {
+   "id": "orihuela-dia-de-pascua",
+   "idioma": "es",
+   "titulo": "Día de Pascua",
+   "autor": "Roberto Orihuela Salas",
+   "epub": "libros/orihuela-dia-de-pascua.epub",
+   "bytes": 430560,
+   "sha": "fd81ffa46d5fabd5628e6e94b955473c8fdebd465a9364412d6b68a57f378861",
+   "portada": "img/portadas/orihuela-dia-de-pascua.jpg"
+  },
+  {
+   "id": "pacifico-magazine-la-casa-de-huerfanos",
+   "idioma": "es",
+   "titulo": "La casa de Huérfanos",
+   "autor": "Anónimo (Pacífico Magazine)",
+   "epub": "libros/pacifico-magazine-la-casa-de-huerfanos.epub",
+   "bytes": 365955,
+   "sha": "1cbac2746ba5185137db081ae5d6a4b695eb9fb87a57f2cb4dd01d8aee029f06",
+   "portada": "img/portadas/pacifico-magazine-la-casa-de-huerfanos.jpg"
+  },
+  {
+   "id": "poblete-a-que-se-parece-valparaiso",
+   "idioma": "es",
+   "titulo": "¿A qué se parece Valparaíso?",
+   "autor": "Egidio Poblete",
+   "epub": "libros/poblete-a-que-se-parece-valparaiso.epub",
+   "bytes": 442551,
+   "sha": "4c81c29e25ae390d6731376884f66fa9d2628846e1eb1415922c33c15965e7f1",
+   "portada": "img/portadas/poblete-a-que-se-parece-valparaiso.jpg"
+  },
+  {
+   "id": "poblete-navidad-1901",
+   "idioma": "es",
+   "titulo": "Navidad (1901)",
+   "autor": "Egidio Poblete",
+   "epub": "libros/poblete-navidad-1901.epub",
+   "bytes": 373089,
+   "sha": "feb269dc1a9a7beb5eb60cc6fc4ba8ce8387e9677e934e8fed654bfcf7ff1a38",
+   "portada": "img/portadas/poblete-navidad-1901.jpg"
+  },
+  {
+   "id": "poulsson-un-remedio-de-navidad",
+   "idioma": "es",
+   "titulo": "Un remedio de Navidad",
+   "autor": "Emilie Poulsson",
+   "epub": "libros/poulsson-un-remedio-de-navidad.epub",
+   "bytes": 511293,
+   "sha": "4e199b86d803f8806fef5240196019eff0cdc599bb3dcd9a33e76a0e10ae4aa1",
+   "portada": "img/portadas/poulsson-un-remedio-de-navidad.jpg"
+  },
+  {
+   "id": "de-morgan-la-princesa-sabia",
+   "idioma": "es",
+   "titulo": "La princesa sabia",
+   "autor": "Mary De Morgan",
+   "epub": "libros/de-morgan-la-princesa-sabia.epub",
+   "bytes": 750308,
+   "sha": "a349149e23a2d43fe44c1a5046270260fdac3dc53476272a1b0ba57bfd89c35b",
+   "portada": "img/portadas/de-morgan-la-princesa-sabia.jpg"
+  },
+  {
+   "id": "frondaie-historia-maravillosa-del-barquichuelo",
+   "idioma": "es",
+   "titulo": "Historia maravillosa de un gran barquichuelo",
+   "autor": "Pierre Frondaie",
+   "epub": "libros/frondaie-historia-maravillosa-del-barquichuelo.epub",
+   "bytes": 433698,
+   "sha": "e8a7e96eabfe554ed5ae03d25bd4606676de96c85faaf8ee633e3bf004cf3ab9",
+   "portada": "img/portadas/frondaie-historia-maravillosa-del-barquichuelo.jpg"
+  },
+  {
+   "id": "reyes-pascua-ano-nuevo-conductoras",
+   "idioma": "es",
+   "titulo": "La Pascua y el Año Nuevo: versos de las conductoras",
+   "autor": "Adolfo Reyes",
+   "epub": "libros/reyes-pascua-ano-nuevo-conductoras.epub",
+   "bytes": 1129843,
+   "sha": "8e35748786da9bcdc46fb43df4a4b7f06ee0fb0a43ee2f1a86a565c3d60d169e",
+   "portada": "img/portadas/reyes-pascua-ano-nuevo-conductoras.jpg"
+  },
+  {
+   "id": "wharton-un-vaso-de-agua-fria",
+   "idioma": "es",
+   "titulo": "Un vaso de agua fría",
+   "autor": "Edith Wharton",
+   "epub": "libros/wharton-un-vaso-de-agua-fria.epub",
+   "bytes": 409617,
+   "sha": "4e812e793469b6612400ea421d32ebe9c4cfab198dc042eab45cdcb4b4b8648c",
+   "portada": "img/portadas/wharton-un-vaso-de-agua-fria.jpg"
+  },
+  {
+   "id": "poblete-observatorio",
+   "idioma": "es",
+   "titulo": "Un observatorio que no observa",
+   "autor": "Egidio Poblete",
+   "epub": "libros/poblete-observatorio.epub",
+   "bytes": 325008,
+   "sha": "e3242f74a3ae56f500415be852c449064c30e5c49ab7756edfadfc3aa0972b36",
+   "portada": "img/portadas/poblete-observatorio.jpg"
+  },
+  {
+   "id": "peralta-acontecimientos-de-la-noche-buena",
+   "idioma": "es",
+   "titulo": "Los acontecimientos de la Noche Buena y Lo ocurrido en la noche de Año Nuevo",
+   "autor": "Juan Bautista Peralta",
+   "epub": "libros/peralta-acontecimientos-de-la-noche-buena.epub",
+   "bytes": 413258,
+   "sha": "9b14f23fb294845b0e2ffa6ce00f32258142751c5e8608145d6248c4ab8d091a",
+   "portada": "img/portadas/peralta-acontecimientos-de-la-noche-buena.jpg"
+  },
+  {
+   "id": "peralta-preparativos-de-la-pascua",
+   "idioma": "es",
+   "titulo": "Los preparativos de la Pascua y Cuecas nuevas para la Pascua",
+   "autor": "Juan Bautista Peralta",
+   "epub": "libros/peralta-preparativos-de-la-pascua.epub",
+   "bytes": 459275,
+   "sha": "f5e04b115d5d23bd1cd00750c16645b7ca978d169c797ab6db4ccddbecd0ac85",
+   "portada": "img/portadas/peralta-preparativos-de-la-pascua.jpg"
+  },
+  {
+   "id": "addams-problemas-sutiles-caridad",
+   "idioma": "es",
+   "titulo": "Los problemas sutiles de la caridad",
+   "autor": "Jane Addams",
+   "epub": "libros/addams-problemas-sutiles-caridad.epub",
+   "bytes": 439527,
+   "sha": "bfd645fcace6df25fedab8c56cd54eb066e4a3ba0d68ca1f3d39753219be991b",
+   "portada": "img/portadas/addams-problemas-sutiles-caridad.jpg"
+  },
+  {
+   "id": "de-morgan-el-fardo-del-buhonero",
+   "idioma": "es",
+   "titulo": "El fardo del buhonero",
+   "autor": "Mary De Morgan",
+   "epub": "libros/de-morgan-el-fardo-del-buhonero.epub",
+   "bytes": 881830,
+   "sha": "1d7ad80f156648831b2f15ddc3dc5fb0df788f8bbcddfa621f8c8858d9cefbba",
+   "portada": "img/portadas/de-morgan-el-fardo-del-buhonero.jpg"
+  },
+  {
+   "id": "ewing-escaleras-al-cielo",
+   "idioma": "es",
+   "titulo": "Escaleras al cielo",
+   "autor": "Juliana Horatia Ewing",
+   "epub": "libros/ewing-escaleras-al-cielo.epub",
+   "bytes": 549459,
+   "sha": "8ca6a2882ef5f17fb7a4592cd251b1f8f7145b5f60047ff303eb05d499786f51",
+   "portada": "img/portadas/ewing-escaleras-al-cielo.jpg"
+  },
+  {
+   "id": "ewing-los-relojes-de-diente-de-leon",
+   "idioma": "es",
+   "titulo": "Los relojes de diente de león",
+   "autor": "Juliana Horatia Ewing",
+   "epub": "libros/ewing-los-relojes-de-diente-de-leon.epub",
+   "bytes": 748718,
+   "sha": "a4a74c835440d42525b6f1e32ccb162336897d5ef6e3fb4dffde63f366419ddc",
+   "portada": "img/portadas/ewing-los-relojes-de-diente-de-leon.jpg"
+  },
+  {
+   "id": "jefferies-palomas-museo-britanico",
+   "idioma": "es",
+   "titulo": "Las palomas del Museo Británico",
+   "autor": "Richard Jefferies",
+   "epub": "libros/jefferies-palomas-museo-britanico.epub",
+   "bytes": 394768,
+   "sha": "670a0356be5950b2d4aa4134af7371f9d7d41a885f047198ff1f8acb182e43e2",
+   "portada": "img/portadas/jefferies-palomas-museo-britanico.jpg"
+  },
+  {
+   "id": "jefferies-venecia-east-end",
+   "idioma": "es",
+   "titulo": "Venecia en el East End",
+   "autor": "Richard Jefferies",
+   "epub": "libros/jefferies-venecia-east-end.epub",
+   "bytes": 532651,
+   "sha": "009bef472c7545a5f667095feb2bcb23e237b3f06bcd10c3778bbe459963c9c7",
+   "portada": "img/portadas/jefferies-venecia-east-end.jpg"
+  },
+  {
+   "id": "leacock-un-dialogo-modelo",
+   "idioma": "es",
+   "titulo": "Un diálogo modelo",
+   "autor": "Stephen Leacock",
+   "epub": "libros/leacock-un-dialogo-modelo.epub",
+   "bytes": 404397,
+   "sha": "7b1f6dca1bc46ef72ad1c25cab104c1cbba5526228d396402305ec5042f50c1f",
+   "portada": "img/portadas/leacock-un-dialogo-modelo.jpg"
+  },
+  {
+   "id": "leacock-una-carta-de-navidad",
+   "idioma": "es",
+   "titulo": "Una carta de Navidad",
+   "autor": "Stephen Leacock",
+   "epub": "libros/leacock-una-carta-de-navidad.epub",
+   "bytes": 412194,
+   "sha": "90eeb8a86abd8b6d72463e428f4aca6fde9d64c89b8bc1e56ba6bcb7bb7094b0",
+   "portada": "img/portadas/leacock-una-carta-de-navidad.jpg"
+  },
+  {
+   "id": "montgomery-el-frasco-de-menta",
+   "idioma": "es",
+   "titulo": "El frasco de menta de la señorita Calista",
+   "autor": "Lucy Maud Montgomery",
+   "epub": "libros/montgomery-el-frasco-de-menta.epub",
+   "bytes": 427643,
+   "sha": "98d605ecf558c1fb1e64ec36ab70bbbf1f797d771e05f26b669b3afbad06d6a3",
+   "portada": "img/portadas/montgomery-el-frasco-de-menta.jpg"
+  },
+  {
+   "id": "perez-rosales-memoria-valdivia",
+   "idioma": "es",
+   "titulo": "Memoria sobre colonización de la Provincia de Valdivia (1852)",
+   "autor": "Vicente Pérez Rosales",
+   "epub": "libros/perez-rosales-memoria-valdivia.epub",
+   "bytes": 935624,
+   "sha": "b8008e01b7fbaae178cce115a0f16033010604fd64444cd5f6e39fe92dffd08b",
+   "portada": "img/portadas/perez-rosales-memoria-valdivia.jpg"
+  },
+  {
+   "id": "tornero-el-arriero",
+   "idioma": "es",
+   "titulo": "El arriero",
+   "autor": "Recaredo Santos Tornero",
+   "epub": "libros/tornero-el-arriero.epub",
+   "bytes": 406965,
+   "sha": "1177c28b9201fb72112cab128e87db258e93bba9e311aa77057244c69177f097",
+   "portada": "img/portadas/tornero-el-arriero.jpg"
+  },
+  {
+   "id": "tornero-el-hacendado",
+   "idioma": "es",
+   "titulo": "El hacendado",
+   "autor": "Recaredo Santos Tornero",
+   "epub": "libros/tornero-el-hacendado.epub",
+   "bytes": 452182,
+   "sha": "24c1554d5c4b16f253c9378ae23e7ddfb6c1765e39dc441825df63ca656d1253",
+   "portada": "img/portadas/tornero-el-hacendado.jpg"
+  },
+  {
+   "id": "lazanel-caridad",
+   "idioma": "es",
+   "titulo": "Caridad",
+   "autor": "Sara E. Lazanel",
+   "epub": "libros/lazanel-caridad.epub",
+   "bytes": 368779,
+   "sha": "04bee4b75460d13d2876d8b88c24ff90081e2c231b185953a8516f4f5c4211a0",
+   "portada": "img/portadas/lazanel-caridad.jpg"
+  },
+  {
+   "id": "tornero-la-trilla",
+   "idioma": "es",
+   "titulo": "La trilla",
+   "autor": "Recaredo Santos Tornero",
+   "epub": "libros/tornero-la-trilla.epub",
+   "bytes": 433611,
+   "sha": "142426bdf21183a365f81bb32556025c24ddde761c18a2a48f4581360e11240e",
+   "portada": "img/portadas/tornero-la-trilla.jpg"
+  },
+  {
+   "id": "jbc-pescados-chilenos",
+   "idioma": "es",
+   "titulo": "Los pescados chilenos ante la dueña de casa",
+   "autor": "J. B. C.",
+   "epub": "libros/jbc-pescados-chilenos.epub",
+   "bytes": 1287170,
+   "sha": "0a58b91efe627dc3872364af6bf4d2a2d4b104f25958c66e5799953e9b84c7b1",
+   "portada": "img/portadas/jbc-pescados-chilenos.jpg"
+  },
+  {
+   "id": "bangs-una-broma-psiquica",
+   "idioma": "es",
+   "titulo": "Una broma psíquica",
+   "autor": "John Kendrick Bangs",
+   "epub": "libros/bangs-una-broma-psiquica.epub",
+   "bytes": 414671,
+   "sha": "0f491713dca9476054764a9b16b8ad059f9315e1d761a74121f09e8548eafcba",
+   "portada": "img/portadas/bangs-una-broma-psiquica.jpg"
+  },
+  {
+   "id": "castillo-el-artista-dramatico",
+   "idioma": "es",
+   "titulo": "El artista dramático",
+   "autor": "Eduardo Castillo Urízar",
+   "epub": "libros/castillo-el-artista-dramatico.epub",
+   "bytes": 450368,
+   "sha": "0e013c5ecef5db576c1c11e8001004b9f5961206afd71dbdaf04cfacc4d48477",
+   "portada": "img/portadas/castillo-el-artista-dramatico.jpg"
+  },
+  {
+   "id": "cerna-a-las-sanfelipenas",
+   "idioma": "es",
+   "titulo": "A las sanfelipeñas",
+   "autor": "María Luisa Cerna",
+   "epub": "libros/cerna-a-las-sanfelipenas.epub",
+   "bytes": 458184,
+   "sha": "0fffcfac68c8af4da1fce40d14b2d24b078f66f83a60c83cf174a3e7a3c2bd30",
+   "portada": "img/portadas/cerna-a-las-sanfelipenas.jpg"
+  },
+  {
+   "id": "doyle-un-mosaico-literario",
+   "idioma": "es",
+   "titulo": "Un mosaico literario",
+   "autor": "Arthur Conan Doyle",
+   "epub": "libros/doyle-un-mosaico-literario.epub",
+   "bytes": 425696,
+   "sha": "26b00f6e92e57b006223d1a03656f5ed834b873f7cc3b109c8c7abc1255e98ad",
+   "portada": "img/portadas/doyle-un-mosaico-literario.jpg"
+  },
+  {
+   "id": "elg-juegos-hijienicos",
+   "idioma": "es",
+   "titulo": "Juegos hijiénicos de ajilidad i resistencia",
+   "autor": "E. L. G.",
+   "epub": "libros/elg-juegos-hijienicos.epub",
+   "bytes": 573871,
+   "sha": "3d547ccb02a35fbf80c336cce7baea87895ad52f4dbeece472154482d0c1fbdb",
+   "portada": "img/portadas/elg-juegos-hijienicos.jpg"
+  },
+  {
+   "id": "irving-el-novio-fantasma",
+   "idioma": "es",
+   "titulo": "El novio fantasma",
+   "autor": "Washington Irving",
+   "epub": "libros/irving-el-novio-fantasma.epub",
+   "bytes": 412669,
+   "sha": "be77a633eaaee6477b9be29a83e4e496486c7507bfe27db3bf264e65cf15e6d8",
+   "portada": "img/portadas/irving-el-novio-fantasma.jpg"
+  },
+  {
+   "id": "nesbit-el-amante-infiel",
+   "idioma": "es",
+   "titulo": "El amante infiel",
+   "autor": "E. Nesbit",
+   "epub": "libros/nesbit-el-amante-infiel.epub",
+   "bytes": 466017,
+   "sha": "b0db07c8094e0a02ab24148c68b6a0ca17dd2a37d22df0f247ffa471904fe766",
+   "portada": "img/portadas/nesbit-el-amante-infiel.jpg"
+  },
+  {
+   "id": "poblete-club-union-senoras",
+   "idioma": "es",
+   "titulo": "El Club de la Unión y las señoras",
+   "autor": "Egidio Poblete",
+   "epub": "libros/poblete-club-union-senoras.epub",
+   "bytes": 466923,
+   "sha": "c3a5df916ef578220693bb273947b997f46658d412271b4f67fd64b94dda6079",
+   "portada": "img/portadas/poblete-club-union-senoras.jpg"
+  },
+  {
+   "id": "poblete-extrana-medicina",
+   "idioma": "es",
+   "titulo": "Extraña medicina",
+   "autor": "Egidio Poblete",
+   "epub": "libros/poblete-extrana-medicina.epub",
+   "bytes": 369757,
+   "sha": "9d98c5bdd6c175b3f7489baa392ec867c214950f39461316a9fb14ce7d5c25b2",
+   "portada": "img/portadas/poblete-extrana-medicina.jpg"
+  },
+  {
+   "id": "poe-algunas-palabras-brainard",
+   "idioma": "es",
+   "titulo": "Unas palabras sobre Brainard",
+   "autor": "Edgar Allan Poe",
+   "epub": "libros/poe-algunas-palabras-brainard.epub",
+   "bytes": 416364,
+   "sha": "c044d955af5a6342b4140d1e6df38a1981a9b4bf7b38c5f4a65b8e49e76b4eae",
+   "portada": "img/portadas/poe-algunas-palabras-brainard.jpg"
+  },
+  {
+   "id": "rdc-medidas-de-hijiene",
+   "idioma": "es",
+   "titulo": "Medidas de hijiene pública i privada",
+   "autor": "La Revista de Chile (sin firma)",
+   "epub": "libros/rdc-medidas-de-hijiene.epub",
+   "bytes": 462932,
+   "sha": "f378c6dee002cf6c8ca47f331bc6e843f6806a8e501c8007fbd80ecd139d1644",
+   "portada": "img/portadas/rdc-medidas-de-hijiene.jpg"
+  },
+  {
+   "id": "repplier-el-maldito-anuario",
+   "idioma": "es",
+   "titulo": "El maldito anuario",
+   "autor": "Agnes Repplier",
+   "epub": "libros/repplier-el-maldito-anuario.epub",
+   "bytes": 425970,
+   "sha": "7034342197a085dff7263b950ca6777b253f829118082e5a128d8758d0c425c7",
+   "portada": "img/portadas/repplier-el-maldito-anuario.jpg"
+  },
+  {
+   "id": "rossetti-el-tiziano-perdido",
+   "idioma": "es",
+   "titulo": "El Tiziano perdido",
+   "autor": "Christina Rossetti",
+   "epub": "libros/rossetti-el-tiziano-perdido.epub",
+   "bytes": 419542,
+   "sha": "649e87d6422977703ea92cd7de7b5a3e5378ad22c9fdffc5d35c5c1c7e479b9e",
+   "portada": "img/portadas/rossetti-el-tiziano-perdido.jpg"
+  },
+  {
+   "id": "stockton-el-paisaje-reversible",
+   "idioma": "es",
+   "titulo": "El paisaje reversible",
+   "autor": "Frank R. Stockton",
+   "epub": "libros/stockton-el-paisaje-reversible.epub",
+   "bytes": 398825,
+   "sha": "a5e51d2e03c570b4bb0a22f34e0721331a14085214ea4889d0fa55cb19bb27c4",
+   "portada": "img/portadas/stockton-el-paisaje-reversible.jpg"
+  },
+  {
+   "id": "varios-brindis-banquete-llaillai",
+   "idioma": "es",
+   "titulo": "Brindis pronunciados en el banquete de Llaillai",
+   "autor": "Varios autores",
+   "epub": "libros/varios-brindis-banquete-llaillai.epub",
+   "bytes": 380100,
+   "sha": "8e8742e70eaf5573c4874a932aa9f5857f05040dd5663ac6755c8305c1921506",
+   "portada": "img/portadas/varios-brindis-banquete-llaillai.jpg"
+  },
+  {
+   "id": "vicuna-noticias-molina",
+   "idioma": "es",
+   "titulo": "Noticias inéditas sobre el ilustre chileno don Juan Ignacio Molina",
+   "autor": "Benjamín Vicuña Mackenna",
+   "epub": "libros/vicuna-noticias-molina.epub",
+   "bytes": 469299,
+   "sha": "6b24fe8d1c0fd9e98b587658c3304db84493463dc1c69d720e4e14126b3beeb8",
+   "portada": "img/portadas/vicuna-noticias-molina.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
@@ -12160,466 +12780,6 @@
    "bytes": 542543,
    "sha": "4cfce8d0bcbc7a7c7d151a409702dd5af5a5e5bbc86c012fd8ddda1018ce9fda",
    "portada": "img/portadas/viana-ranchos-costumbres-del-campo.jpg"
-  },
-  {
-   "id": "tornero-la-noche-buena",
-   "idioma": "es",
-   "titulo": "La Noche Buena",
-   "autor": "Recaredo Santos Tornero",
-   "epub": "libros/tornero-la-noche-buena.epub",
-   "bytes": 781282,
-   "sha": "6ac626dec4e84a033161187fc443c25b6ec3706f24dcd90b6faa506e48ee5dcb",
-   "portada": "img/portadas/tornero-la-noche-buena.jpg"
-  },
-  {
-   "id": "trollope-la-rama-de-muerdago",
-   "idioma": "es",
-   "titulo": "La rama de muérdago",
-   "autor": "Anthony Trollope",
-   "epub": "libros/trollope-la-rama-de-muerdago.epub",
-   "bytes": 388308,
-   "sha": "da0d4701fcc0e36f4a6127658635616dd5c1ff96ac77810708303b415473bc1e",
-   "portada": "img/portadas/trollope-la-rama-de-muerdago.jpg"
-  },
-  {
-   "id": "araneda-versos-para-el-nacimiento-del-nino-jesus",
-   "idioma": "es",
-   "titulo": "Versos para el nacimiento del Niño Jesús",
-   "autor": "Rosa Araneda",
-   "epub": "libros/araneda-versos-para-el-nacimiento-del-nino-jesus.epub",
-   "bytes": 370587,
-   "sha": "98aa68822571940720490922602b63c1a9aa24937400072d18667686a302eb7d",
-   "portada": "img/portadas/araneda-versos-para-el-nacimiento-del-nino-jesus.jpg"
-  },
-  {
-   "id": "cruls-transito-venus-en-punta-arenas",
-   "idioma": "es",
-   "titulo": "Observación del tránsito de Venus en Punta Arenas",
-   "autor": "Louis Cruls",
-   "epub": "libros/cruls-transito-venus-en-punta-arenas.epub",
-   "bytes": 578116,
-   "sha": "f08f08cd451e82e28f177d2055861aa261b8aa7929333f5283e0a63ad6670cfb",
-   "portada": "img/portadas/cruls-transito-venus-en-punta-arenas.jpg"
-  },
-  {
-   "id": "cruz-el-paso-de-venus",
-   "idioma": "es",
-   "titulo": "El paso de Venus",
-   "autor": "Pedro Nolasco Cruz",
-   "epub": "libros/cruz-el-paso-de-venus.epub",
-   "bytes": 452687,
-   "sha": "14acf682c38b327a34536d48069faad93ad2fa780ebc0a588d35bc5a6e2254d9",
-   "portada": "img/portadas/cruz-el-paso-de-venus.jpg"
-  },
-  {
-   "id": "la-union-noche-buena-en-santiago",
-   "idioma": "es",
-   "titulo": "La Noche Buena en Santiago",
-   "autor": "La Unión (redacción sin firma)",
-   "epub": "libros/la-union-noche-buena-en-santiago.epub",
-   "bytes": 419034,
-   "sha": "2592f7e20f0f0bf3691875abd35670f1f29520131b71b89687d923528fa19d49",
-   "portada": "img/portadas/la-union-noche-buena-en-santiago.jpg"
-  },
-  {
-   "id": "mestre-reglas-de-urbanidad",
-   "idioma": "es",
-   "titulo": "Reglas de urbanidad (1849)",
-   "autor": "Carlos Mestre i Marzal",
-   "epub": "libros/mestre-reglas-de-urbanidad.epub",
-   "bytes": 436000,
-   "sha": "ffe4d848da2b6a3fa6a7876090e436c85fded2074a3e8ceeab8403ccf0cdca51",
-   "portada": "img/portadas/mestre-reglas-de-urbanidad.jpg"
-  },
-  {
-   "id": "montgomery-navidad-en-red-butte",
-   "idioma": "es",
-   "titulo": "Navidad en Red Butte",
-   "autor": "Lucy Maud Montgomery",
-   "epub": "libros/montgomery-navidad-en-red-butte.epub",
-   "bytes": 491631,
-   "sha": "b7d39bb46409c1ac087b6a756b9c7b8f5549b0aa1ad3ecb7e66a6e59557b5e5e",
-   "portada": "img/portadas/montgomery-navidad-en-red-butte.jpg"
-  },
-  {
-   "id": "stockton-el-oido-bueno-del-capitan-eli",
-   "idioma": "es",
-   "titulo": "El oído bueno del capitán Eli",
-   "autor": "Frank R. Stockton",
-   "epub": "libros/stockton-el-oido-bueno-del-capitan-eli.epub",
-   "bytes": 2142310,
-   "sha": "6e32585bf5acd4a10b960e7c3c1cf582aaa50afeb0c921ed58fa0ae1d01b32a7",
-   "portada": "img/portadas/stockton-el-oido-bueno-del-capitan-eli.jpg"
-  },
-  {
-   "id": "swift-buenos-modales",
-   "idioma": "es",
-   "titulo": "Tratado de los buenos modales y la buena crianza",
-   "autor": "Jonathan Swift",
-   "epub": "libros/swift-buenos-modales.epub",
-   "bytes": 387981,
-   "sha": "f8f746f94d2c50a899c69b0531e06ddaf89b39c1258129b4582a41945b7a8999",
-   "portada": "img/portadas/swift-buenos-modales.jpg"
-  },
-  {
-   "id": "vicuna-mackenna-los-grandes-cometas-historicos-de-chile",
-   "idioma": "es",
-   "titulo": "Los grandes cometas históricos de Chile",
-   "autor": "Benjamín Vicuña Mackenna",
-   "epub": "libros/vicuna-mackenna-los-grandes-cometas-historicos-de-chile.epub",
-   "bytes": 402411,
-   "sha": "970e0985f3f9aeb1b2ad4c08b7dbe328eea0dab26ecdfdeab0353d7be42fd927",
-   "portada": "img/portadas/vicuna-mackenna-los-grandes-cometas-historicos-de-chile.jpg"
-  },
-  {
-   "id": "wilkins-freeman-donde-crecio-el-arbol-de-navidad",
-   "idioma": "es",
-   "titulo": "Donde creció el árbol de Navidad",
-   "autor": "Mary E. Wilkins Freeman",
-   "epub": "libros/wilkins-freeman-donde-crecio-el-arbol-de-navidad.epub",
-   "bytes": 1904336,
-   "sha": "4f3b1e8252e5ba0ebe21312a22b65ca16228401c4d1506f7e22be043f94bad88",
-   "portada": "img/portadas/wilkins-freeman-donde-crecio-el-arbol-de-navidad.jpg"
-  },
-  {
-   "id": "cone-la-rama-de-los-duendes",
-   "idioma": "es",
-   "titulo": "La rama de los duendes",
-   "autor": "Helen Gray Cone",
-   "epub": "libros/cone-la-rama-de-los-duendes.epub",
-   "bytes": 3346058,
-   "sha": "00895840decf647128e86e5fa79d627fd5f8e1ab65ecc7488e235ae04a3835ee",
-   "portada": "img/portadas/cone-la-rama-de-los-duendes.jpg"
-  },
-  {
-   "id": "de-morgan-el-collar-de-la-princesa-fiorimonde",
-   "idioma": "es",
-   "titulo": "El collar de la princesa Fiorimonde",
-   "autor": "Mary De Morgan",
-   "epub": "libros/de-morgan-el-collar-de-la-princesa-fiorimonde.epub",
-   "bytes": 1148710,
-   "sha": "bd72e88dd0bdcc3e0d557a924c87c1ce70c5f4e5b56f3afb576bb80f9cf662e0",
-   "portada": "img/portadas/de-morgan-el-collar-de-la-princesa-fiorimonde.jpg"
-  },
-  {
-   "id": "de-morgan-el-pan-del-descontento",
-   "idioma": "es",
-   "titulo": "El pan del descontento",
-   "autor": "Mary De Morgan",
-   "epub": "libros/de-morgan-el-pan-del-descontento.epub",
-   "bytes": 832041,
-   "sha": "59cb2f6b9114d83b1037356f0e47e222229a3cd44b84ee5711d031df4dfa8c97",
-   "portada": "img/portadas/de-morgan-el-pan-del-descontento.jpg"
-  },
-  {
-   "id": "diaz-garces-pasando-diciembre-1913",
-   "idioma": "es",
-   "titulo": "Pasando… (diciembre de 1913)",
-   "autor": "Joaquín Díaz Garcés",
-   "epub": "libros/diaz-garces-pasando-diciembre-1913.epub",
-   "bytes": 355337,
-   "sha": "638a0cf1075dc0452b1cae4877bf47837cf213faac7bde5f1bc5bfd7e3cc5d3d",
-   "portada": "img/portadas/diaz-garces-pasando-diciembre-1913.jpg"
-  },
-  {
-   "id": "iniguez-breve-cancion",
-   "idioma": "es",
-   "titulo": "Breve canción",
-   "autor": "Lily Íñiguez Matte",
-   "epub": "libros/iniguez-breve-cancion.epub",
-   "bytes": 508071,
-   "sha": "d766aaac33637d3960084fb88a98698dbdbab3dd5d28e51874a184480c2704f6",
-   "portada": "img/portadas/iniguez-breve-cancion.jpg"
-  },
-  {
-   "id": "lopez-maquieira-de-valparaiso-a-trieste",
-   "idioma": "es",
-   "titulo": "De Valparaíso a Trieste",
-   "autor": "Enrique López Maquieira",
-   "epub": "libros/lopez-maquieira-de-valparaiso-a-trieste.epub",
-   "bytes": 651606,
-   "sha": "f4a5c32205ab856bf0add051ab5e143e9181e970e972bbf5b40412bc4cf041e0",
-   "portada": "img/portadas/lopez-maquieira-de-valparaiso-a-trieste.jpg"
-  },
-  {
-   "id": "magallanes-moure-la-cachetona-de-yanez",
-   "idioma": "es",
-   "titulo": "«La Cachetona» de Yáñez",
-   "autor": "Manuel Magallanes Moure",
-   "epub": "libros/magallanes-moure-la-cachetona-de-yanez.epub",
-   "bytes": 450168,
-   "sha": "cdc9c5b109bb4633604e80ebc8e2427d0f0fa83f1f8f3e53903d65d6f809c71c",
-   "portada": "img/portadas/magallanes-moure-la-cachetona-de-yanez.jpg"
-  },
-  {
-   "id": "orihuela-dia-de-pascua",
-   "idioma": "es",
-   "titulo": "Día de Pascua",
-   "autor": "Roberto Orihuela Salas",
-   "epub": "libros/orihuela-dia-de-pascua.epub",
-   "bytes": 430560,
-   "sha": "fd81ffa46d5fabd5628e6e94b955473c8fdebd465a9364412d6b68a57f378861",
-   "portada": "img/portadas/orihuela-dia-de-pascua.jpg"
-  },
-  {
-   "id": "pacifico-magazine-la-casa-de-huerfanos",
-   "idioma": "es",
-   "titulo": "La casa de Huérfanos",
-   "autor": "Anónimo (Pacífico Magazine)",
-   "epub": "libros/pacifico-magazine-la-casa-de-huerfanos.epub",
-   "bytes": 365955,
-   "sha": "1cbac2746ba5185137db081ae5d6a4b695eb9fb87a57f2cb4dd01d8aee029f06",
-   "portada": "img/portadas/pacifico-magazine-la-casa-de-huerfanos.jpg"
-  },
-  {
-   "id": "poblete-a-que-se-parece-valparaiso",
-   "idioma": "es",
-   "titulo": "¿A qué se parece Valparaíso?",
-   "autor": "Egidio Poblete",
-   "epub": "libros/poblete-a-que-se-parece-valparaiso.epub",
-   "bytes": 442551,
-   "sha": "4c81c29e25ae390d6731376884f66fa9d2628846e1eb1415922c33c15965e7f1",
-   "portada": "img/portadas/poblete-a-que-se-parece-valparaiso.jpg"
-  },
-  {
-   "id": "poblete-navidad-1901",
-   "idioma": "es",
-   "titulo": "Navidad (1901)",
-   "autor": "Egidio Poblete",
-   "epub": "libros/poblete-navidad-1901.epub",
-   "bytes": 373089,
-   "sha": "feb269dc1a9a7beb5eb60cc6fc4ba8ce8387e9677e934e8fed654bfcf7ff1a38",
-   "portada": "img/portadas/poblete-navidad-1901.jpg"
-  },
-  {
-   "id": "poulsson-un-remedio-de-navidad",
-   "idioma": "es",
-   "titulo": "Un remedio de Navidad",
-   "autor": "Emilie Poulsson",
-   "epub": "libros/poulsson-un-remedio-de-navidad.epub",
-   "bytes": 511293,
-   "sha": "4e199b86d803f8806fef5240196019eff0cdc599bb3dcd9a33e76a0e10ae4aa1",
-   "portada": "img/portadas/poulsson-un-remedio-de-navidad.jpg"
-  },
-  {
-   "id": "de-morgan-la-princesa-sabia",
-   "idioma": "es",
-   "titulo": "La princesa sabia",
-   "autor": "Mary De Morgan",
-   "epub": "libros/de-morgan-la-princesa-sabia.epub",
-   "bytes": 750308,
-   "sha": "a349149e23a2d43fe44c1a5046270260fdac3dc53476272a1b0ba57bfd89c35b",
-   "portada": "img/portadas/de-morgan-la-princesa-sabia.jpg"
-  },
-  {
-   "id": "frondaie-historia-maravillosa-del-barquichuelo",
-   "idioma": "es",
-   "titulo": "Historia maravillosa de un gran barquichuelo",
-   "autor": "Pierre Frondaie",
-   "epub": "libros/frondaie-historia-maravillosa-del-barquichuelo.epub",
-   "bytes": 433698,
-   "sha": "e8a7e96eabfe554ed5ae03d25bd4606676de96c85faaf8ee633e3bf004cf3ab9",
-   "portada": "img/portadas/frondaie-historia-maravillosa-del-barquichuelo.jpg"
-  },
-  {
-   "id": "reyes-pascua-ano-nuevo-conductoras",
-   "idioma": "es",
-   "titulo": "La Pascua y el Año Nuevo: versos de las conductoras",
-   "autor": "Adolfo Reyes",
-   "epub": "libros/reyes-pascua-ano-nuevo-conductoras.epub",
-   "bytes": 1129843,
-   "sha": "8e35748786da9bcdc46fb43df4a4b7f06ee0fb0a43ee2f1a86a565c3d60d169e",
-   "portada": "img/portadas/reyes-pascua-ano-nuevo-conductoras.jpg"
-  },
-  {
-   "id": "wharton-un-vaso-de-agua-fria",
-   "idioma": "es",
-   "titulo": "Un vaso de agua fría",
-   "autor": "Edith Wharton",
-   "epub": "libros/wharton-un-vaso-de-agua-fria.epub",
-   "bytes": 409617,
-   "sha": "4e812e793469b6612400ea421d32ebe9c4cfab198dc042eab45cdcb4b4b8648c",
-   "portada": "img/portadas/wharton-un-vaso-de-agua-fria.jpg"
-  },
-  {
-   "id": "poblete-observatorio",
-   "idioma": "es",
-   "titulo": "Un observatorio que no observa",
-   "autor": "Egidio Poblete",
-   "epub": "libros/poblete-observatorio.epub",
-   "bytes": 325008,
-   "sha": "e3242f74a3ae56f500415be852c449064c30e5c49ab7756edfadfc3aa0972b36",
-   "portada": "img/portadas/poblete-observatorio.jpg"
-  },
-  {
-   "id": "peralta-acontecimientos-de-la-noche-buena",
-   "idioma": "es",
-   "titulo": "Los acontecimientos de la Noche Buena y Lo ocurrido en la noche de Año Nuevo",
-   "autor": "Juan Bautista Peralta",
-   "epub": "libros/peralta-acontecimientos-de-la-noche-buena.epub",
-   "bytes": 413258,
-   "sha": "9b14f23fb294845b0e2ffa6ce00f32258142751c5e8608145d6248c4ab8d091a",
-   "portada": "img/portadas/peralta-acontecimientos-de-la-noche-buena.jpg"
-  },
-  {
-   "id": "peralta-preparativos-de-la-pascua",
-   "idioma": "es",
-   "titulo": "Los preparativos de la Pascua y Cuecas nuevas para la Pascua",
-   "autor": "Juan Bautista Peralta",
-   "epub": "libros/peralta-preparativos-de-la-pascua.epub",
-   "bytes": 459275,
-   "sha": "f5e04b115d5d23bd1cd00750c16645b7ca978d169c797ab6db4ccddbecd0ac85",
-   "portada": "img/portadas/peralta-preparativos-de-la-pascua.jpg"
-  },
-  {
-   "id": "addams-problemas-sutiles-caridad",
-   "idioma": "es",
-   "titulo": "Los problemas sutiles de la caridad",
-   "autor": "Jane Addams",
-   "epub": "libros/addams-problemas-sutiles-caridad.epub",
-   "bytes": 439527,
-   "sha": "bfd645fcace6df25fedab8c56cd54eb066e4a3ba0d68ca1f3d39753219be991b",
-   "portada": "img/portadas/addams-problemas-sutiles-caridad.jpg"
-  },
-  {
-   "id": "de-morgan-el-fardo-del-buhonero",
-   "idioma": "es",
-   "titulo": "El fardo del buhonero",
-   "autor": "Mary De Morgan",
-   "epub": "libros/de-morgan-el-fardo-del-buhonero.epub",
-   "bytes": 881830,
-   "sha": "1d7ad80f156648831b2f15ddc3dc5fb0df788f8bbcddfa621f8c8858d9cefbba",
-   "portada": "img/portadas/de-morgan-el-fardo-del-buhonero.jpg"
-  },
-  {
-   "id": "ewing-escaleras-al-cielo",
-   "idioma": "es",
-   "titulo": "Escaleras al cielo",
-   "autor": "Juliana Horatia Ewing",
-   "epub": "libros/ewing-escaleras-al-cielo.epub",
-   "bytes": 549459,
-   "sha": "8ca6a2882ef5f17fb7a4592cd251b1f8f7145b5f60047ff303eb05d499786f51",
-   "portada": "img/portadas/ewing-escaleras-al-cielo.jpg"
-  },
-  {
-   "id": "ewing-los-relojes-de-diente-de-leon",
-   "idioma": "es",
-   "titulo": "Los relojes de diente de león",
-   "autor": "Juliana Horatia Ewing",
-   "epub": "libros/ewing-los-relojes-de-diente-de-leon.epub",
-   "bytes": 748718,
-   "sha": "a4a74c835440d42525b6f1e32ccb162336897d5ef6e3fb4dffde63f366419ddc",
-   "portada": "img/portadas/ewing-los-relojes-de-diente-de-leon.jpg"
-  },
-  {
-   "id": "jefferies-palomas-museo-britanico",
-   "idioma": "es",
-   "titulo": "Las palomas del Museo Británico",
-   "autor": "Richard Jefferies",
-   "epub": "libros/jefferies-palomas-museo-britanico.epub",
-   "bytes": 394768,
-   "sha": "670a0356be5950b2d4aa4134af7371f9d7d41a885f047198ff1f8acb182e43e2",
-   "portada": "img/portadas/jefferies-palomas-museo-britanico.jpg"
-  },
-  {
-   "id": "jefferies-venecia-east-end",
-   "idioma": "es",
-   "titulo": "Venecia en el East End",
-   "autor": "Richard Jefferies",
-   "epub": "libros/jefferies-venecia-east-end.epub",
-   "bytes": 532651,
-   "sha": "009bef472c7545a5f667095feb2bcb23e237b3f06bcd10c3778bbe459963c9c7",
-   "portada": "img/portadas/jefferies-venecia-east-end.jpg"
-  },
-  {
-   "id": "leacock-un-dialogo-modelo",
-   "idioma": "es",
-   "titulo": "Un diálogo modelo",
-   "autor": "Stephen Leacock",
-   "epub": "libros/leacock-un-dialogo-modelo.epub",
-   "bytes": 404397,
-   "sha": "7b1f6dca1bc46ef72ad1c25cab104c1cbba5526228d396402305ec5042f50c1f",
-   "portada": "img/portadas/leacock-un-dialogo-modelo.jpg"
-  },
-  {
-   "id": "leacock-una-carta-de-navidad",
-   "idioma": "es",
-   "titulo": "Una carta de Navidad",
-   "autor": "Stephen Leacock",
-   "epub": "libros/leacock-una-carta-de-navidad.epub",
-   "bytes": 412194,
-   "sha": "90eeb8a86abd8b6d72463e428f4aca6fde9d64c89b8bc1e56ba6bcb7bb7094b0",
-   "portada": "img/portadas/leacock-una-carta-de-navidad.jpg"
-  },
-  {
-   "id": "montgomery-el-frasco-de-menta",
-   "idioma": "es",
-   "titulo": "El frasco de menta de la señorita Calista",
-   "autor": "Lucy Maud Montgomery",
-   "epub": "libros/montgomery-el-frasco-de-menta.epub",
-   "bytes": 427643,
-   "sha": "98d605ecf558c1fb1e64ec36ab70bbbf1f797d771e05f26b669b3afbad06d6a3",
-   "portada": "img/portadas/montgomery-el-frasco-de-menta.jpg"
-  },
-  {
-   "id": "perez-rosales-memoria-valdivia",
-   "idioma": "es",
-   "titulo": "Memoria sobre colonización de la Provincia de Valdivia (1852)",
-   "autor": "Vicente Pérez Rosales",
-   "epub": "libros/perez-rosales-memoria-valdivia.epub",
-   "bytes": 935624,
-   "sha": "b8008e01b7fbaae178cce115a0f16033010604fd64444cd5f6e39fe92dffd08b",
-   "portada": "img/portadas/perez-rosales-memoria-valdivia.jpg"
-  },
-  {
-   "id": "tornero-el-arriero",
-   "idioma": "es",
-   "titulo": "El arriero",
-   "autor": "Recaredo Santos Tornero",
-   "epub": "libros/tornero-el-arriero.epub",
-   "bytes": 406965,
-   "sha": "1177c28b9201fb72112cab128e87db258e93bba9e311aa77057244c69177f097",
-   "portada": "img/portadas/tornero-el-arriero.jpg"
-  },
-  {
-   "id": "tornero-el-hacendado",
-   "idioma": "es",
-   "titulo": "El hacendado",
-   "autor": "Recaredo Santos Tornero",
-   "epub": "libros/tornero-el-hacendado.epub",
-   "bytes": 452182,
-   "sha": "24c1554d5c4b16f253c9378ae23e7ddfb6c1765e39dc441825df63ca656d1253",
-   "portada": "img/portadas/tornero-el-hacendado.jpg"
-  },
-  {
-   "id": "lazanel-caridad",
-   "idioma": "es",
-   "titulo": "Caridad",
-   "autor": "Sara E. Lazanel",
-   "epub": "libros/lazanel-caridad.epub",
-   "bytes": 368779,
-   "sha": "04bee4b75460d13d2876d8b88c24ff90081e2c231b185953a8516f4f5c4211a0",
-   "portada": "img/portadas/lazanel-caridad.jpg"
-  },
-  {
-   "id": "tornero-la-trilla",
-   "idioma": "es",
-   "titulo": "La trilla",
-   "autor": "Recaredo Santos Tornero",
-   "epub": "libros/tornero-la-trilla.epub",
-   "bytes": 433611,
-   "sha": "142426bdf21183a365f81bb32556025c24ddde761c18a2a48f4581360e11240e",
-   "portada": "img/portadas/tornero-la-trilla.jpg"
-  },
-  {
-   "id": "jbc-pescados-chilenos",
-   "idioma": "es",
-   "titulo": "Los pescados chilenos ante la dueña de casa",
-   "autor": "J. B. C.",
-   "epub": "libros/jbc-pescados-chilenos.epub",
-   "bytes": 1287170,
-   "sha": "0a58b91efe627dc3872364af6bf4d2a2d4b104f25958c66e5799953e9b84c7b1",
-   "portada": "img/portadas/jbc-pescados-chilenos.jpg"
   }
  ]
 }
