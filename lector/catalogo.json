@@ -2,6 +2,186 @@
  "formato": 1,
  "libros": [
   {
+   "id": "bello-editorial-deposito-1842",
+   "idioma": "es",
+   "titulo": "Para un archivo de los impresos chilenos",
+   "autor": "Andrés Bello (atribuido)",
+   "epub": "libros/bello-editorial-deposito-1842.epub",
+   "bytes": 1347787,
+   "sha": "b16a30481026d16dcc961de865d8085b8e10377d1ccf8ac8cfe52931920294ff",
+   "portada": "img/portadas/bello-editorial-deposito-1842.jpg"
+  },
+  {
+   "id": "egana-circular-4-deposito-legal",
+   "idioma": "es",
+   "titulo": "Circular N.º 4 sobre la entrega de impresos",
+   "autor": "Mariano Egaña",
+   "epub": "libros/egana-circular-4-deposito-legal.epub",
+   "bytes": 2726582,
+   "sha": "33e0a1fd32f0af30e4c8bb9b7f4c33c050e3aecd00b6a1278eb8a88bc0b79037",
+   "portada": "img/portadas/egana-circular-4-deposito-legal.jpg"
+  },
+  {
+   "id": "montt-circular-deposito-1842",
+   "idioma": "es",
+   "titulo": "Circular del 27 de abril de 1842 a los intendentes",
+   "autor": "Manuel Montt",
+   "epub": "libros/montt-circular-deposito-1842.epub",
+   "bytes": 878413,
+   "sha": "79da1fa6b3961e3bdb76724493fcce9d50cfc9c873b024e3af04fda044e7360e",
+   "portada": "img/portadas/montt-circular-deposito-1842.jpg"
+  },
+  {
+   "id": "montt-oficio-59-deposito-legal",
+   "idioma": "es",
+   "titulo": "Oficio N.º 59 sobre el depósito legal",
+   "autor": "Manuel Montt",
+   "epub": "libros/montt-oficio-59-deposito-legal.epub",
+   "bytes": 1912594,
+   "sha": "3ee28c8c6e06d7c9b6357f76d021f4e4808e46f0e6a1abd76302ecd8f1d99562",
+   "portada": "img/portadas/montt-oficio-59-deposito-legal.jpg"
+  },
+  {
+   "id": "anguita-a-una-madre",
+   "idioma": "es",
+   "titulo": "A una madre",
+   "autor": "Adela Anguita",
+   "epub": "libros/anguita-a-una-madre.epub",
+   "bytes": 1998899,
+   "sha": "f06d6ca60311e588a1db9abb6a3af150a4e6524ff8751896bc5a3056a2e4514f",
+   "portada": "img/portadas/anguita-a-una-madre.jpg"
+  },
+  {
+   "id": "benavides-adios-barquilla",
+   "idioma": "es",
+   "titulo": "Adiós",
+   "autor": "M. Antonio Benavides",
+   "epub": "libros/benavides-adios-barquilla.epub",
+   "bytes": 1395901,
+   "sha": "e98c629133c25b34fc5a073ac83a4b6947c8f7d4ae639a32f7e14cfd7c5a43f8",
+   "portada": "img/portadas/benavides-adios-barquilla.jpg"
+  },
+  {
+   "id": "ramirez-a-la-poetisa-dolores",
+   "idioma": "es",
+   "titulo": "A la poetisa Dolores L. de Guevara",
+   "autor": "Augusto Ramírez S.",
+   "epub": "libros/ramirez-a-la-poetisa-dolores.epub",
+   "bytes": 833797,
+   "sha": "b771cd0c868bd0d8dd506e5fc3668c249135942a4b46ab7f4ecc5ae962653541",
+   "portada": "img/portadas/ramirez-a-la-poetisa-dolores.jpg"
+  },
+  {
+   "id": "vera-y-pintado-cancion-nacional-1819",
+   "idioma": "es",
+   "titulo": "Canción Nacional de Chile (1819)",
+   "autor": "Bernardo de Vera y Pintado",
+   "epub": "libros/vera-y-pintado-cancion-nacional-1819.epub",
+   "bytes": 1283968,
+   "sha": "b777acd2d5af617089de90dbce7b94b2314f2cb7bd1411fe97db4ec0e19b2d81",
+   "portada": "img/portadas/vera-y-pintado-cancion-nacional-1819.jpg"
+  },
+  {
+   "id": "anonimo-el-acrobata-de-nuestra-senora",
+   "idioma": "es",
+   "titulo": "El acróbata de Nuestra Señora",
+   "autor": "Anónimo",
+   "epub": "libros/anonimo-el-acrobata-de-nuestra-senora.epub",
+   "bytes": 431764,
+   "sha": "f861393e57a1d0d4c6928d2fbe4b08b19b8aa07606da0b38ed2494be29ccf9db",
+   "portada": "img/portadas/anonimo-el-acrobata-de-nuestra-senora.jpg"
+  },
+  {
+   "id": "france-el-juglar-de-nuestra-senora",
+   "idioma": "es",
+   "titulo": "El juglar de Nuestra Señora",
+   "autor": "Anatole France",
+   "epub": "libros/france-el-juglar-de-nuestra-senora.epub",
+   "bytes": 471330,
+   "sha": "34cfe2db412dbbcbe42766fc11cbac806d5e7242c6dc637489dcfed265a14fc5",
+   "portada": "img/portadas/france-el-juglar-de-nuestra-senora.jpg"
+  },
+  {
+   "id": "gaskell-visita-a-clopton-hall",
+   "idioma": "es",
+   "titulo": "Una visita a Clopton Hall",
+   "autor": "Elizabeth Gaskell",
+   "epub": "libros/gaskell-visita-a-clopton-hall.epub",
+   "bytes": 1957122,
+   "sha": "bef6d79f4fd79feae1888ec20018cd47374086016c42fa1741191675ef6d2f11",
+   "portada": "img/portadas/gaskell-visita-a-clopton-hall.jpg"
+  },
+  {
+   "id": "grahame-no-libros-sino-hijos",
+   "idioma": "es",
+   "titulo": "No libros, sino hijos",
+   "autor": "Kenneth Grahame",
+   "epub": "libros/grahame-no-libros-sino-hijos.epub",
+   "bytes": 760072,
+   "sha": "bc96d5b79a0a0c508a1308076b451c23b78f39959be07ffaa8eaaf2de056ce3b",
+   "portada": "img/portadas/grahame-no-libros-sino-hijos.jpg"
+  },
+  {
+   "id": "cather-edgar-allan-poe",
+   "idioma": "es",
+   "titulo": "Edgar Allan Poe",
+   "autor": "Willa Cather",
+   "epub": "libros/cather-edgar-allan-poe.epub",
+   "bytes": 2120391,
+   "sha": "11f3da668a650a1797932aa2092e31dd16d10d42d0ce90b4679be5519e5e5d4e",
+   "portada": "img/portadas/cather-edgar-allan-poe.jpg"
+  },
+  {
+   "id": "mansfield-el-senor-y-la-senora-dove",
+   "idioma": "es",
+   "titulo": "El señor y la señora Dove",
+   "autor": "Katherine Mansfield",
+   "epub": "libros/mansfield-el-senor-y-la-senora-dove.epub",
+   "bytes": 413762,
+   "sha": "379cb6c5bf7dd03ec2406658772209a680e9b5802be50a9df584cd1aeb1349c1",
+   "portada": "img/portadas/mansfield-el-senor-y-la-senora-dove.jpg"
+  },
+  {
+   "id": "nesbit-bajo-la-luna-nueva",
+   "idioma": "es",
+   "titulo": "Bajo la luna nueva",
+   "autor": "E. Nesbit",
+   "epub": "libros/nesbit-bajo-la-luna-nueva.epub",
+   "bytes": 416238,
+   "sha": "2bf81a035f500f7a0a5776964a8c5b65cb1234464fcd58002867ce4db42a1730",
+   "portada": "img/portadas/nesbit-bajo-la-luna-nueva.jpg"
+  },
+  {
+   "id": "nesbit-un-dia-de-asueto",
+   "idioma": "es",
+   "titulo": "Un día de asueto",
+   "autor": "E. Nesbit",
+   "epub": "libros/nesbit-un-dia-de-asueto.epub",
+   "bytes": 424470,
+   "sha": "67b151aca3e1e8c56c122869b6cbab929867140f1f7d9726085f3d116eb6a3fb",
+   "portada": "img/portadas/nesbit-un-dia-de-asueto.jpg"
+  },
+  {
+   "id": "hawthorne-la-bomba-de-agua",
+   "idioma": "es",
+   "titulo": "Un chorro de la bomba del pueblo",
+   "autor": "Nathaniel Hawthorne",
+   "epub": "libros/hawthorne-la-bomba-de-agua.epub",
+   "bytes": 425109,
+   "sha": "6951594010e1e4c26f8e26a077df468e10575008c4c6fbb151f4f52854d5b6d9",
+   "portada": "img/portadas/hawthorne-la-bomba-de-agua.jpg"
+  },
+  {
+   "id": "wilde-la-esfinge-sin-secreto",
+   "idioma": "es",
+   "titulo": "La esfinge sin secreto",
+   "autor": "Oscar Wilde",
+   "epub": "libros/wilde-la-esfinge-sin-secreto.epub",
+   "bytes": 457145,
+   "sha": "e82f54a7e18a984401812a741da3d5c7356b45350d3c3e785f53669e438572f8",
+   "portada": "img/portadas/wilde-la-esfinge-sin-secreto.jpg"
+  },
+  {
    "id": "ribadeneyra-flos-sanctorum",
    "idioma": "es",
    "titulo": "Flos sanctorum",
