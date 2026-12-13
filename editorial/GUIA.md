@@ -36,9 +36,15 @@ la regla vieja (Su, Le): no se copia de ellos.
 ## Ortografía y puntuación (obligatorias)
 
 - Ortografía de la RAE actual: «solo» y los demostrativos sin tilde; «guion»; tildes y ñ siempre.
-- **Nunca raya larga (—) ni semirraya (–).** Incisos con comas o paréntesis. Diálogos y citas con
-  comillas angulares «...»; dentro de ellas, “...”. El guion corto (-) solo en palabras compuestas
-  y rangos (Ex 33, 18-19).
+- **La raya (—) sigue al original** (él, *Al faro*, 13-dic-2026: «para los libros, lo más importante
+  es la fidelidad al original»). Donde el autor pone raya, en un inciso, un remate o un diálogo, la
+  traducción pone raya, con la ortografía de la RAE: «la casa —pensó— estaba vacía», raya de cierre
+  aunque siga un punto («—pensó—.»). No se cambia por comas, paréntesis ni puntos suspensivos, ni se
+  agregan rayas que el original no trae. Esto manda sobre lo que digan las secciones de libros
+  anteriores («rayas → comas»). La regla «nunca raya» es solo para correos y mensajes de Tomás.
+  Nunca semirraya (–). Citas con comillas angulares «...»; dentro de ellas, “...”. Diálogos con la
+  marca del original: comillas si las trae (inglés), raya si la trae (castellano, ruso, francés).
+  El guion corto (-) solo en palabras compuestas y rangos (Ex 33, 18-19).
 - Después de dos puntos, minúscula si sigue en la misma línea.
 - Signos de apertura ¿ ¡ siempre.
 - Referencias bíblicas al estilo castellano: Mc 3, 13; Ex 33, 18-19; Rm 9, 15-16; Sal 88, 2.
@@ -237,7 +243,7 @@ descanse en Ti»; «¡Tarde Te amé, Hermosura tan antigua y tan nueva, tarde Te
 ## Al terminar
 
 Escriba cada tramo en `salida/<mismo nombre>.md`. Relea su salida contra el original una vez:
-oraciones faltantes, rayas largas, pronombres divinos sin mayúscula, comillas rectas.
+oraciones faltantes, rayas que no coincidan con las del original, pronombres divinos sin mayúscula, comillas rectas.
 Su mensaje final (máx. 10 líneas): tramos hechos, conteo de palabras de cada uno y las dudas de
 sentido que quedaron (cita corta del original y cómo la resolvió).
 

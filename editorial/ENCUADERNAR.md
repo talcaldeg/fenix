@@ -105,7 +105,7 @@ secciones de libros concretos son ejemplos de cómo armar el glosario del tuyo.
   y limpia con scripts de Python, y lee solo muestras y pasajes dudosos.
 - Traduce por tramos de unas 4.000 palabras y escribe cada tramo en su archivo apenas lo
   termines. No releas el libro entero al final: revisa con búsquedas (por ejemplo `grep` de
-  rayas largas o comillas rectas).
+  comillas rectas, o de rayas para cotejar que coincidan con las del original).
 - Si tu herramienta permite subagentes o modelos más baratos, úsalos para descargar, convertir y
   revisar formato; usa el mejor modelo disponible para traducir y para la revisión de sentido.
 - Si tu usuario usa un plan gratuito, su cupo alcanza para las vías A y B, pero una vía C o D
@@ -142,7 +142,8 @@ Lo lee `herramientas/md_a_epub.py` (mira su encabezado). Lo esencial:
 - Sin números de página, encabezados repetidos, guiones de corte de línea ni restos del OCR o de
   Gutenberg (encabezado, licencia, «Project Gutenberg» en cualquier parte, `[Illustration]`): el
   libro sale como texto de dominio público, sin la marca de nadie.
-- En español: comillas «», nunca raya larga (—) ni semirraya (–) (los diálogos van con «»),
+- En español: comillas «» para las citas; la raya (—) donde la trae el original, en incisos y
+  diálogos (fidelidad al original, 13-dic-2026), con la ortografía de la RAE; nunca semirraya (–),
   signos ¿ ¡ de apertura y ortografía de la RAE actual. En una edición antigua (vías B y C) se
   actualizan tildes y ortografía («á» → «a», «fué» → «fue», «volvióse» → «volviose») sin
   cambiar ninguna palabra. Una cita dentro de un diálogo va con “ ” y cierra con el mismo tipo

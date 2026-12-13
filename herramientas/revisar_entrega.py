@@ -325,16 +325,16 @@ def revisar(carpeta: Path):
         if llamadas - defs:
             E.append(f"{p.name}: notas sin texto {sorted(llamadas - defs)}")
         if f.get("idioma") == "es":
-            # 4-dic-2026 (Poe, «El escarabajo de oro»): el criptograma y su tabla de frecuencias traen
-            # «—» como un símbolo más del cifrado. Una línea con menos de la mitad de letras no es
-            # prosa: no cuenta sus rayas.
-            # El texto en inglés citado tal cual (el mensaje descifrado en El escarabajo de oro,
-            # 4-dic-2026) conserva sus rayas.
-            n = sum(len(re.findall(r"[—–]", ln)) for ln in t.split("\n")
+            # La raya larga (—) del libro sigue al original, en incisos y diálogos: no se rechaza
+            # (él, *Al faro*, 13-dic-2026: «para los libros, lo más importante es la fidelidad al
+            # original»; la regla «nunca raya» es de sus correos). La semirraya (–) sí, que en
+            # español no abre incisos ni diálogos. Una línea con menos de la mitad de letras no es
+            # prosa (criptograma de «El escarabajo de oro», 4-dic-2026): no cuenta.
+            n = sum(len(re.findall(r"–", ln)) for ln in t.split("\n")
                     if sum(ch.isalpha() for ch in ln) * 2 >= len(ln.strip())
                     and not (re.search(r"\b(the|and|of|from|by|with|to|east|west|north|south)\b", ln) and not re.search(r"[áéíóúñ¿¡«]", ln)))
             if n:
-                E.append(f"{p.name}: {n} rayas largas o semirrayas (en español van «» o comas)")
+                E.append(f"{p.name}: {n} semirrayas (en español, raya larga «—» o guion, según el caso)")
             n = t.count('"')
             if n:
                 A.append(f"{p.name}: {n} comillas rectas (en español van «»)")

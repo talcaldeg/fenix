@@ -16,7 +16,7 @@ Corrija directamente en `salida\<nombre>.md` (con Edit):
   para usted»; «es entonces que» → «fue entonces cuando»), latinismos de sintaxis que el lector
   no entiende, falsos amigos;
 - frases torpes o ambiguas en castellano (que se lea como un libro editado, no como traducción);
-- normas de la guía: ¿ ¡ de apertura, sin raya larga ni semirraya, comillas «», mayúsculas en
+- normas de la guía: ¿ ¡ de apertura, raya (—) donde la trae el original y en ningún otro lugar, sin semirraya, comillas «», mayúsculas en
   pronombres que se refieren a Dios (Tú, Ti, Te, Tu, Él, Su, Le, Lo) y minúscula en los enclíticos
   pegados al verbo (alabarte, buscarlo), ortografía RAE actual;
 - consistencia de nombres y términos con el glosario;
