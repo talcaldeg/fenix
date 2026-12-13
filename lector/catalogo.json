@@ -12280,6 +12280,176 @@
    "bytes": 1904336,
    "sha": "4f3b1e8252e5ba0ebe21312a22b65ca16228401c4d1506f7e22be043f94bad88",
    "portada": "img/portadas/wilkins-freeman-donde-crecio-el-arbol-de-navidad.jpg"
+  },
+  {
+   "id": "cone-la-rama-de-los-duendes",
+   "idioma": "es",
+   "titulo": "La rama de los duendes",
+   "autor": "Helen Gray Cone",
+   "epub": "libros/cone-la-rama-de-los-duendes.epub",
+   "bytes": 3346058,
+   "sha": "00895840decf647128e86e5fa79d627fd5f8e1ab65ecc7488e235ae04a3835ee",
+   "portada": "img/portadas/cone-la-rama-de-los-duendes.jpg"
+  },
+  {
+   "id": "de-morgan-el-collar-de-la-princesa-fiorimonde",
+   "idioma": "es",
+   "titulo": "El collar de la princesa Fiorimonde",
+   "autor": "Mary De Morgan",
+   "epub": "libros/de-morgan-el-collar-de-la-princesa-fiorimonde.epub",
+   "bytes": 1148710,
+   "sha": "bd72e88dd0bdcc3e0d557a924c87c1ce70c5f4e5b56f3afb576bb80f9cf662e0",
+   "portada": "img/portadas/de-morgan-el-collar-de-la-princesa-fiorimonde.jpg"
+  },
+  {
+   "id": "de-morgan-el-pan-del-descontento",
+   "idioma": "es",
+   "titulo": "El pan del descontento",
+   "autor": "Mary De Morgan",
+   "epub": "libros/de-morgan-el-pan-del-descontento.epub",
+   "bytes": 832041,
+   "sha": "59cb2f6b9114d83b1037356f0e47e222229a3cd44b84ee5711d031df4dfa8c97",
+   "portada": "img/portadas/de-morgan-el-pan-del-descontento.jpg"
+  },
+  {
+   "id": "diaz-garces-pasando-diciembre-1913",
+   "idioma": "es",
+   "titulo": "Pasando… (diciembre de 1913)",
+   "autor": "Joaquín Díaz Garcés",
+   "epub": "libros/diaz-garces-pasando-diciembre-1913.epub",
+   "bytes": 355337,
+   "sha": "638a0cf1075dc0452b1cae4877bf47837cf213faac7bde5f1bc5bfd7e3cc5d3d",
+   "portada": "img/portadas/diaz-garces-pasando-diciembre-1913.jpg"
+  },
+  {
+   "id": "iniguez-breve-cancion",
+   "idioma": "es",
+   "titulo": "Breve canción",
+   "autor": "Lily Íñiguez Matte",
+   "epub": "libros/iniguez-breve-cancion.epub",
+   "bytes": 508071,
+   "sha": "d766aaac33637d3960084fb88a98698dbdbab3dd5d28e51874a184480c2704f6",
+   "portada": "img/portadas/iniguez-breve-cancion.jpg"
+  },
+  {
+   "id": "lopez-maquieira-de-valparaiso-a-trieste",
+   "idioma": "es",
+   "titulo": "De Valparaíso a Trieste",
+   "autor": "Enrique López Maquieira",
+   "epub": "libros/lopez-maquieira-de-valparaiso-a-trieste.epub",
+   "bytes": 651606,
+   "sha": "f4a5c32205ab856bf0add051ab5e143e9181e970e972bbf5b40412bc4cf041e0",
+   "portada": "img/portadas/lopez-maquieira-de-valparaiso-a-trieste.jpg"
+  },
+  {
+   "id": "magallanes-moure-la-cachetona-de-yanez",
+   "idioma": "es",
+   "titulo": "«La Cachetona» de Yáñez",
+   "autor": "Manuel Magallanes Moure",
+   "epub": "libros/magallanes-moure-la-cachetona-de-yanez.epub",
+   "bytes": 450168,
+   "sha": "cdc9c5b109bb4633604e80ebc8e2427d0f0fa83f1f8f3e53903d65d6f809c71c",
+   "portada": "img/portadas/magallanes-moure-la-cachetona-de-yanez.jpg"
+  },
+  {
+   "id": "orihuela-dia-de-pascua",
+   "idioma": "es",
+   "titulo": "Día de Pascua",
+   "autor": "Roberto Orihuela Salas",
+   "epub": "libros/orihuela-dia-de-pascua.epub",
+   "bytes": 430560,
+   "sha": "fd81ffa46d5fabd5628e6e94b955473c8fdebd465a9364412d6b68a57f378861",
+   "portada": "img/portadas/orihuela-dia-de-pascua.jpg"
+  },
+  {
+   "id": "pacifico-magazine-la-casa-de-huerfanos",
+   "idioma": "es",
+   "titulo": "La casa de Huérfanos",
+   "autor": "Anónimo (Pacífico Magazine)",
+   "epub": "libros/pacifico-magazine-la-casa-de-huerfanos.epub",
+   "bytes": 365955,
+   "sha": "1cbac2746ba5185137db081ae5d6a4b695eb9fb87a57f2cb4dd01d8aee029f06",
+   "portada": "img/portadas/pacifico-magazine-la-casa-de-huerfanos.jpg"
+  },
+  {
+   "id": "poblete-a-que-se-parece-valparaiso",
+   "idioma": "es",
+   "titulo": "¿A qué se parece Valparaíso?",
+   "autor": "Egidio Poblete",
+   "epub": "libros/poblete-a-que-se-parece-valparaiso.epub",
+   "bytes": 442551,
+   "sha": "4c81c29e25ae390d6731376884f66fa9d2628846e1eb1415922c33c15965e7f1",
+   "portada": "img/portadas/poblete-a-que-se-parece-valparaiso.jpg"
+  },
+  {
+   "id": "poblete-navidad-1901",
+   "idioma": "es",
+   "titulo": "Navidad (1901)",
+   "autor": "Egidio Poblete",
+   "epub": "libros/poblete-navidad-1901.epub",
+   "bytes": 373089,
+   "sha": "feb269dc1a9a7beb5eb60cc6fc4ba8ce8387e9677e934e8fed654bfcf7ff1a38",
+   "portada": "img/portadas/poblete-navidad-1901.jpg"
+  },
+  {
+   "id": "poulsson-un-remedio-de-navidad",
+   "idioma": "es",
+   "titulo": "Un remedio de Navidad",
+   "autor": "Emilie Poulsson",
+   "epub": "libros/poulsson-un-remedio-de-navidad.epub",
+   "bytes": 511293,
+   "sha": "4e199b86d803f8806fef5240196019eff0cdc599bb3dcd9a33e76a0e10ae4aa1",
+   "portada": "img/portadas/poulsson-un-remedio-de-navidad.jpg"
+  },
+  {
+   "id": "de-morgan-la-princesa-sabia",
+   "idioma": "es",
+   "titulo": "La princesa sabia",
+   "autor": "Mary De Morgan",
+   "epub": "libros/de-morgan-la-princesa-sabia.epub",
+   "bytes": 750308,
+   "sha": "a349149e23a2d43fe44c1a5046270260fdac3dc53476272a1b0ba57bfd89c35b",
+   "portada": "img/portadas/de-morgan-la-princesa-sabia.jpg"
+  },
+  {
+   "id": "frondaie-historia-maravillosa-del-barquichuelo",
+   "idioma": "es",
+   "titulo": "Historia maravillosa de un gran barquichuelo",
+   "autor": "Pierre Frondaie",
+   "epub": "libros/frondaie-historia-maravillosa-del-barquichuelo.epub",
+   "bytes": 433698,
+   "sha": "e8a7e96eabfe554ed5ae03d25bd4606676de96c85faaf8ee633e3bf004cf3ab9",
+   "portada": "img/portadas/frondaie-historia-maravillosa-del-barquichuelo.jpg"
+  },
+  {
+   "id": "reyes-pascua-ano-nuevo-conductoras",
+   "idioma": "es",
+   "titulo": "La Pascua y el Año Nuevo: versos de las conductoras",
+   "autor": "Adolfo Reyes",
+   "epub": "libros/reyes-pascua-ano-nuevo-conductoras.epub",
+   "bytes": 1129843,
+   "sha": "8e35748786da9bcdc46fb43df4a4b7f06ee0fb0a43ee2f1a86a565c3d60d169e",
+   "portada": "img/portadas/reyes-pascua-ano-nuevo-conductoras.jpg"
+  },
+  {
+   "id": "wharton-un-vaso-de-agua-fria",
+   "idioma": "es",
+   "titulo": "Un vaso de agua fría",
+   "autor": "Edith Wharton",
+   "epub": "libros/wharton-un-vaso-de-agua-fria.epub",
+   "bytes": 409617,
+   "sha": "4e812e793469b6612400ea421d32ebe9c4cfab198dc042eab45cdcb4b4b8648c",
+   "portada": "img/portadas/wharton-un-vaso-de-agua-fria.jpg"
+  },
+  {
+   "id": "poblete-observatorio",
+   "idioma": "es",
+   "titulo": "Un observatorio que no observa",
+   "autor": "Egidio Poblete",
+   "epub": "libros/poblete-observatorio.epub",
+   "bytes": 325008,
+   "sha": "e3242f74a3ae56f500415be852c449064c30e5c49ab7756edfadfc3aa0972b36",
+   "portada": "img/portadas/poblete-observatorio.jpg"
   }
  ]
 }
