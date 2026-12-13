@@ -1,0 +1,9 @@
+Benjamín Vicuña Mackenna, «Los grandes cometas históricos de Chile (Versión popular)», El Mercurio de Valparaíso, 26, 28 y 31 de octubre y 1 de noviembre de 1882, según el cierre de la reimpresión en Páginas olvidadas (Santiago, Nascimento, 1931), pp. 306 a 337. Ejemplar digitalizado por el Museo Nacional Benjamín Vicuña Mackenna.
+
+Esta edición reúne la crónica completa, con las estrofas de Jacinto Chacón, las cinco notas del autor y las fechas impresas al cierre. No incluye las demás piezas ni los preliminares de Páginas olvidadas. En la transcripción se deshicieron los cortes de línea, se ajustó la tipografía y se numeraron las notas en secuencia. Se conservan las grafías de época y los datos del testigo salvo tildes y ajustes tipográficos de lectura.
+
+El texto pertenece a la divulgación del siglo XIX: sus cálculos, hipótesis, coincidencias históricas y atribuciones de prioridad no son resultados astronómicos actuales. Por ejemplo, en la p. 314 se menciona Saturno donde la predicción de Neptuno se apoyó en perturbaciones de Urano (véase [NASA](https://www.nasa.gov/image-article/discovering-neptune/)). Al final, el autor propone llamar «Januario» al cometa de 1882; se conserva como propuesta de la crónica y no como nombre aceptado o prioridad comprobada. Las interpretaciones de Manuel de Lacunza se citan como parte de la historia intelectual del período, no como doctrina de la Iglesia (véase [Memoria Chilena](https://www.memoriachilena.gob.cl/602/w3-article-95211.html)). La descripción que hace Vicuña de creencias mapuche es la de un cronista de su época, no una afirmación editorial.
+
+Preparado con ayuda de inteligencia artificial y cotejado con el impreso histórico.
+
+Crónica de 1882 de Benjamín Vicuña Mackenna (1831-1886), en dominio público. Los aportes editoriales nuevos se ofrecen bajo CC BY-NC-SA 4.0. No se reproducen prólogo, selección ni aparato editorial de la recopilación de 1931.

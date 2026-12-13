@@ -162,6 +162,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Cuentos, adivinanzas y refranes populares - Fernán Caballero (Cecilia Böhl de Faber) (1921)](https://talcaldeg.github.io/fenix/libro/fernan-caballero-cuentos-adivinanzas-refranes/) - Colección de tradición oral reunida por Fernán Caballero: cuentos de encantamiento y religiosos, oraciones y coplas, refranes y adivinanzas con sus soluciones. Descarga gratuita en EPUB y PDF.
 - [Matrimonio bien avenido, la mujer junto al marido - Fernán Caballero (1863)](https://talcaldeg.github.io/fenix/libro/caballero-matrimonio-bien-avenido-1863/) - Narcisa y Jacinta viajan de Sevilla a Cádiz para sorprender a sus maridos en Carnaval. Descarga gratuita en EPUB y PDF.
 - [Cuentos de hadas - Charles Perrault (1883)](https://talcaldeg.github.io/fenix/libro/perrault-cuentos-de-hadas-baro-1883/) - Once cuentos de Perrault en la versión castellana de Teodoro Baró, con sus moralejas en verso y La dicha, un cuento original del traductor. Descarga gratuita en EPUB y PDF.
+- [Versos para el nacimiento del Niño Jesús - Rosa Araneda (1895)](https://talcaldeg.github.io/fenix/libro/araneda-versos-para-el-nacimiento-del-nino-jesus/) - Una cuarteta y cinco décimas de Rosa Araneda cantan el nacimiento de Jesús y la Anunciación. Descarga gratuita en EPUB y PDF.
 
 ## Novelas
 
@@ -701,6 +702,11 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [La estrella de Vandalia y ¡Pobre Dolores! - Fernán Caballero (1880)](https://talcaldeg.github.io/fenix/libro/caballero-estrella-vandalia-pobre-dolores-1880/) - Dos relatos de Fernán Caballero reunidos en la edición madrileña de 1880. Descarga gratuita en EPUB y PDF.
 - [Un servilón y un liberalito, o Tres almas de Dios - Fernán Caballero (Cecilia Böhl de Faber) (1863)](https://talcaldeg.github.io/fenix/libro/caballero-servilon-liberalito-1863/) - En el viejo castillo de El Puerto de Santa María, Leopoldo Ardaz, un joven liberal, encuentra refugio entre tres personas que ven el mundo de otra manera. Descarga gratuita en EPUB y PDF.
 - [El as de las Cinco Ciudades - Arnold Bennett (1911)](https://talcaldeg.github.io/fenix/libro/bennett-el-as-de-las-cinco-ciudades/) - Denry Machin, hijo de una costurera, crece en una ciudad alfarera de Inglaterra. Descarga gratuita en EPUB y PDF.
+- [La rama de muérdago - Anthony Trollope (1861)](https://talcaldeg.github.io/fenix/libro/trollope-la-rama-de-muerdago/) - Colgar o no una rama de muérdago en Nochebuena parece un asunto menor. Descarga gratuita en EPUB y PDF.
+- [El paso de Venus - Pedro Nolasco Cruz (1883)](https://talcaldeg.github.io/fenix/libro/cruz-el-paso-de-venus/) - En vísperas del tránsito de Venus, tres jóvenes de Santiago se jactan de su ingenio en el pasaje Matte. Descarga gratuita en EPUB y PDF.
+- [Navidad en Red Butte - Lucy Maud Montgomery (1909)](https://talcaldeg.github.io/fenix/libro/montgomery-navidad-en-red-butte/) - La cosecha ha sido mala en Red Butte y las medias de Navidad podrían quedar vacías. Descarga gratuita en EPUB y PDF.
+- [El oído bueno del capitán Eli - Frank R. Stockton (1895)](https://talcaldeg.github.io/fenix/libro/stockton-el-oido-bueno-del-capitan-eli/) - Dos capitanes retirados buscan la manera de celebrar la Navidad con una niña del pueblo. Descarga gratuita en EPUB y PDF.
+- [Donde creció el árbol de Navidad - Mary E. Wilkins Freeman (1888)](https://talcaldeg.github.io/fenix/libro/wilkins-freeman-donde-crecio-el-arbol-de-navidad/) - En una escuela de pueblo, Earl asegura que los árboles de Navidad crecen en el monte con los regalos ya puestos. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 
@@ -920,6 +926,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [A mi madre: versos - Rosalía de Castro (1863)](https://talcaldeg.github.io/fenix/libro/castro-a-mi-madre/) - Cuatro poemas que Rosalía dedica a su madre. Descarga gratuita en EPUB y PDF.
 - [La pereza: colección de cantares - Augusto Ferrán y Forniés (1871)](https://talcaldeg.github.io/fenix/libro/ferran-la-pereza/) - Una composición inicial y 141 cantares de Augusto Ferrán. Descarga gratuita en EPUB y PDF.
 - [Ángel y mujer - Rosalía de Castro (1865)](https://talcaldeg.github.io/fenix/libro/castro-angel-y-mujer/) - En una noche quieta, un ángel encuentra a una joven inquieta y la acompaña de la angustia al descanso. Descarga gratuita en EPUB y PDF.
+- [Reglas de urbanidad (1849) - Carlos Mestre i Marzal (1849)](https://talcaldeg.github.io/fenix/libro/mestre-reglas-de-urbanidad/) - Manual de urbanidad para niños, publicado en Santiago en 1849. Descarga gratuita en EPUB y PDF.
 
 ## Ensayo e historia
 
@@ -1297,6 +1304,11 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Lectura sobre bibliotecas populares - Domingo Faustino Sarmiento (1883)](https://talcaldeg.github.io/fenix/libro/sarmiento-lectura-bibliotecas-populares/) - Sarmiento examina los préstamos de una biblioteca popular de Buenos Aires, compara el acceso a los libros en varios países y propone un esfuerzo americano para traducirlos y distribuirlos. Descarga gratuita en EPUB y PDF.
 - [Oración sobre la necesidad de unir el estudio de la literatura al de las ciencias (1797) - Gaspar Melchor de Jovellanos (1797)](https://talcaldeg.github.io/fenix/libro/jovellanos-oracion-literatura-ciencias-1797/) - Jovellanos explica a los alumnos del Real Instituto Asturiano por qué las ciencias no bastan para educar el juicio. Descarga gratuita en EPUB y PDF.
 - [Las literatas: carta a Eduarda - Rosalía de Castro (1865)](https://talcaldeg.github.io/fenix/libro/castro-las-literatas/) - Nicanora escribe a Eduarda para advertirle qué le espera si publica: burlas, sospechas y hasta que le atribuyan sus páginas al marido. Descarga gratuita en EPUB y PDF.
+- [La Noche Buena - Recaredo Santos Tornero (1872)](https://talcaldeg.github.io/fenix/libro/tornero-la-noche-buena/) - En la Nochebuena santiaguina, Tornero pasa de los preparativos en las casas a la feria de la Cañada. Descarga gratuita en EPUB y PDF.
+- [Observación del tránsito de Venus en Punta Arenas - Louis Cruls (1883)](https://talcaldeg.github.io/fenix/libro/cruls-transito-venus-en-punta-arenas/) - Louis Cruls registra desde Punta Arenas el tránsito de Venus de 1882. Descarga gratuita en EPUB y PDF.
+- [La Noche Buena en Santiago - La Unión (redacción sin firma) (1888)](https://talcaldeg.github.io/fenix/libro/la-union-noche-buena-en-santiago/) - En 1888 vuelven las fondas de Navidad a la Alameda tras dos años de prohibición. Descarga gratuita en EPUB y PDF.
+- [Tratado de los buenos modales y la buena crianza - Jonathan Swift (1801)](https://talcaldeg.github.io/fenix/libro/swift-buenos-modales/) - Para Swift, el mejor educado es quien incomoda a menos personas. Descarga gratuita en EPUB y PDF.
+- [Los grandes cometas históricos de Chile - Benjamín Vicuña Mackenna (1882)](https://talcaldeg.github.io/fenix/libro/vicuna-mackenna-los-grandes-cometas-historicos-de-chile/) - El cometa de 1882 lleva a Vicuña Mackenna a recorrer apariciones registradas en Chile, leer a Lacunza, citar a observadores y poetas y preguntar quién vio primero al viajero celeste. Descarga gratuita en EPUB y PDF.
 
 ## Sitio
 

@@ -12160,6 +12160,126 @@
    "bytes": 542543,
    "sha": "4cfce8d0bcbc7a7c7d151a409702dd5af5a5e5bbc86c012fd8ddda1018ce9fda",
    "portada": "img/portadas/viana-ranchos-costumbres-del-campo.jpg"
+  },
+  {
+   "id": "tornero-la-noche-buena",
+   "idioma": "es",
+   "titulo": "La Noche Buena",
+   "autor": "Recaredo Santos Tornero",
+   "epub": "libros/tornero-la-noche-buena.epub",
+   "bytes": 781282,
+   "sha": "6ac626dec4e84a033161187fc443c25b6ec3706f24dcd90b6faa506e48ee5dcb",
+   "portada": "img/portadas/tornero-la-noche-buena.jpg"
+  },
+  {
+   "id": "trollope-la-rama-de-muerdago",
+   "idioma": "es",
+   "titulo": "La rama de muérdago",
+   "autor": "Anthony Trollope",
+   "epub": "libros/trollope-la-rama-de-muerdago.epub",
+   "bytes": 388308,
+   "sha": "da0d4701fcc0e36f4a6127658635616dd5c1ff96ac77810708303b415473bc1e",
+   "portada": "img/portadas/trollope-la-rama-de-muerdago.jpg"
+  },
+  {
+   "id": "araneda-versos-para-el-nacimiento-del-nino-jesus",
+   "idioma": "es",
+   "titulo": "Versos para el nacimiento del Niño Jesús",
+   "autor": "Rosa Araneda",
+   "epub": "libros/araneda-versos-para-el-nacimiento-del-nino-jesus.epub",
+   "bytes": 370587,
+   "sha": "98aa68822571940720490922602b63c1a9aa24937400072d18667686a302eb7d",
+   "portada": "img/portadas/araneda-versos-para-el-nacimiento-del-nino-jesus.jpg"
+  },
+  {
+   "id": "cruls-transito-venus-en-punta-arenas",
+   "idioma": "es",
+   "titulo": "Observación del tránsito de Venus en Punta Arenas",
+   "autor": "Louis Cruls",
+   "epub": "libros/cruls-transito-venus-en-punta-arenas.epub",
+   "bytes": 578116,
+   "sha": "f08f08cd451e82e28f177d2055861aa261b8aa7929333f5283e0a63ad6670cfb",
+   "portada": "img/portadas/cruls-transito-venus-en-punta-arenas.jpg"
+  },
+  {
+   "id": "cruz-el-paso-de-venus",
+   "idioma": "es",
+   "titulo": "El paso de Venus",
+   "autor": "Pedro Nolasco Cruz",
+   "epub": "libros/cruz-el-paso-de-venus.epub",
+   "bytes": 452687,
+   "sha": "14acf682c38b327a34536d48069faad93ad2fa780ebc0a588d35bc5a6e2254d9",
+   "portada": "img/portadas/cruz-el-paso-de-venus.jpg"
+  },
+  {
+   "id": "la-union-noche-buena-en-santiago",
+   "idioma": "es",
+   "titulo": "La Noche Buena en Santiago",
+   "autor": "La Unión (redacción sin firma)",
+   "epub": "libros/la-union-noche-buena-en-santiago.epub",
+   "bytes": 419034,
+   "sha": "2592f7e20f0f0bf3691875abd35670f1f29520131b71b89687d923528fa19d49",
+   "portada": "img/portadas/la-union-noche-buena-en-santiago.jpg"
+  },
+  {
+   "id": "mestre-reglas-de-urbanidad",
+   "idioma": "es",
+   "titulo": "Reglas de urbanidad (1849)",
+   "autor": "Carlos Mestre i Marzal",
+   "epub": "libros/mestre-reglas-de-urbanidad.epub",
+   "bytes": 436000,
+   "sha": "ffe4d848da2b6a3fa6a7876090e436c85fded2074a3e8ceeab8403ccf0cdca51",
+   "portada": "img/portadas/mestre-reglas-de-urbanidad.jpg"
+  },
+  {
+   "id": "montgomery-navidad-en-red-butte",
+   "idioma": "es",
+   "titulo": "Navidad en Red Butte",
+   "autor": "Lucy Maud Montgomery",
+   "epub": "libros/montgomery-navidad-en-red-butte.epub",
+   "bytes": 491631,
+   "sha": "b7d39bb46409c1ac087b6a756b9c7b8f5549b0aa1ad3ecb7e66a6e59557b5e5e",
+   "portada": "img/portadas/montgomery-navidad-en-red-butte.jpg"
+  },
+  {
+   "id": "stockton-el-oido-bueno-del-capitan-eli",
+   "idioma": "es",
+   "titulo": "El oído bueno del capitán Eli",
+   "autor": "Frank R. Stockton",
+   "epub": "libros/stockton-el-oido-bueno-del-capitan-eli.epub",
+   "bytes": 2142310,
+   "sha": "6e32585bf5acd4a10b960e7c3c1cf582aaa50afeb0c921ed58fa0ae1d01b32a7",
+   "portada": "img/portadas/stockton-el-oido-bueno-del-capitan-eli.jpg"
+  },
+  {
+   "id": "swift-buenos-modales",
+   "idioma": "es",
+   "titulo": "Tratado de los buenos modales y la buena crianza",
+   "autor": "Jonathan Swift",
+   "epub": "libros/swift-buenos-modales.epub",
+   "bytes": 387981,
+   "sha": "f8f746f94d2c50a899c69b0531e06ddaf89b39c1258129b4582a41945b7a8999",
+   "portada": "img/portadas/swift-buenos-modales.jpg"
+  },
+  {
+   "id": "vicuna-mackenna-los-grandes-cometas-historicos-de-chile",
+   "idioma": "es",
+   "titulo": "Los grandes cometas históricos de Chile",
+   "autor": "Benjamín Vicuña Mackenna",
+   "epub": "libros/vicuna-mackenna-los-grandes-cometas-historicos-de-chile.epub",
+   "bytes": 402411,
+   "sha": "970e0985f3f9aeb1b2ad4c08b7dbe328eea0dab26ecdfdeab0353d7be42fd927",
+   "portada": "img/portadas/vicuna-mackenna-los-grandes-cometas-historicos-de-chile.jpg"
+  },
+  {
+   "id": "wilkins-freeman-donde-crecio-el-arbol-de-navidad",
+   "idioma": "es",
+   "titulo": "Donde creció el árbol de Navidad",
+   "autor": "Mary E. Wilkins Freeman",
+   "epub": "libros/wilkins-freeman-donde-crecio-el-arbol-de-navidad.epub",
+   "bytes": 1904336,
+   "sha": "4f3b1e8252e5ba0ebe21312a22b65ca16228401c4d1506f7e22be043f94bad88",
+   "portada": "img/portadas/wilkins-freeman-donde-crecio-el-arbol-de-navidad.jpg"
   }
  ]
 }
