@@ -789,6 +789,16 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [El capote - Nikolái Gógol (1842)](https://talcaldeg.github.io/fenix/libro/gogol-el-capote/) - Akaki Akákievich copia documentos en una oficina de San Petersburgo. Descarga gratuita en EPUB y PDF.
 - [La nariz - Nikolái Gógol (1836)](https://talcaldeg.github.io/fenix/libro/gogol-la-nariz/) - Un barbero encuentra una nariz en su pan del desayuno. Descarga gratuita en EPUB y PDF.
 - [El alienista - Machado de Assis (1882)](https://talcaldeg.github.io/fenix/libro/machado-el-alienista/) - El médico Simão Bacamarte funda la Casa Verde, el primer asilo de Itaguaí. Descarga gratuita en EPUB y PDF.
+- [El dúo de la tos - Leopoldo Alas «Clarín» (1896)](https://talcaldeg.github.io/fenix/libro/alas-el-duo-de-la-tos/) - Dos huéspedes enfermos velan en habitaciones separadas de un hotel que da a la dársena. Descarga gratuita en EPUB y PDF.
+- [El último sueño del viejo roble - Hans Christian Andersen (1858)](https://talcaldeg.github.io/fenix/libro/andersen-el-ultimo-sueno-del-viejo-roble/) - Cada verano, un viejo roble se compadece de las efímeras: apenas viven un día, y a ellas les basta. Descarga gratuita en EPUB y PDF.
+- [Los siete viajeros pobres - Charles Dickens (1854)](https://talcaldeg.github.io/fenix/libro/dickens-los-siete-viajeros-pobres/) - En Nochebuena, un viajero de paso por Rochester descubre un albergue con seis camas y decide invitar a cenar a sus huéspedes. Descarga gratuita en EPUB y PDF.
+- [Historia de un peso falso - Manuel Gutiérrez Nájera (1916)](https://talcaldeg.github.io/fenix/libro/gutierrez-najera-historia-de-un-peso-falso/) - Una moneda falsa circula por la Ciudad de México sin que a nadie le importe demasiado, hasta que acaba en el bolsillo de un niño que vende periódicos. Descarga gratuita en EPUB y PDF.
+- [El gran rostro de piedra - Nathaniel Hawthorne (1850)](https://talcaldeg.github.io/fenix/libro/hawthorne-el-gran-rostro-de-piedra/) - Un rostro de roca domina el valle de Ernest. Descarga gratuita en EPUB y PDF.
+- [El grisú - Baldomero Lillo (1904)](https://talcaldeg.github.io/fenix/libro/lillo-el-grisu/) - Los mineros de la Media Hoja piden que se les pague el trabajo extra en una veta estrecha. Descarga gratuita en EPUB y PDF.
+- [Don Martín de Gómez - Santiago Lindsay Font (1843)](https://talcaldeg.github.io/fenix/libro/lindsay-don-martin-de-gomez/) - Un médico escucha a un anciano en el hospital de San Andrés. Descarga gratuita en EPUB y PDF.
+- [El regalo de los Reyes Magos - O. Henry (1905)](https://talcaldeg.github.io/fenix/libro/o-henry-el-regalo-de-los-reyes-magos/) - En vísperas de Navidad, Della cuenta tres veces sus ahorros: un dólar con ochenta y siete centavos. Descarga gratuita en EPUB y PDF.
+- [Las tres preguntas - León Tolstói (1903)](https://talcaldeg.github.io/fenix/libro/tolstoi-las-tres-preguntas/) - Un zar quiere saber cuándo actuar, a quién escuchar y qué hacer primero. Descarga gratuita en EPUB y PDF.
+- [El gigante egoísta - Oscar Wilde (1888)](https://talcaldeg.github.io/fenix/libro/wilde-el-gigante-egoista/) - El Gigante vuelve a su castillo, encuentra niños jugando en su jardín y levanta un muro para echarlos. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 
@@ -896,6 +906,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Los cautivos (Captivi) - Tito Macio Plauto (ca. 200 a. C.)](https://talcaldeg.github.io/fenix/libro/plauto-los-cautivos/) - Para recuperar al hijo que perdió en la guerra, Hegión compra dos prisioneros y prepara un canje. Descarga gratuita en EPUB y PDF.
 - [Un marido ideal - Oscar Wilde (1899)](https://talcaldeg.github.io/fenix/libro/wilde-un-marido-ideal/) - En una velada londinense, una invitada amenaza con publicar una carta que pondría fin a la carrera de sir Robert Chiltern. Descarga gratuita en EPUB y PDF.
 - [Ganar amigos - Juan Ruiz de Alarcón (1634)](https://talcaldeg.github.io/fenix/libro/alarcon-ganar-amigos/) - En Sevilla, don Fernando de Godoy mata a un hombre en un duelo ante la ventana de doña Flor. Descarga gratuita en EPUB y PDF.
+- [La conjuración de Venecia, año de 1310 - Francisco Martínez de la Rosa (1830)](https://talcaldeg.github.io/fenix/libro/martinez-de-la-rosa-la-conjuracion-de-venecia/) - Mientras Venecia celebra el carnaval, un grupo de nobles se conjura contra el gobierno. Descarga gratuita en EPUB y PDF.
 
 ## Poesía
 
@@ -1475,6 +1486,11 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Comida de familia (Pacífico Magazine, 1917) - Redacción de Pacífico Magazine (1917)](https://talcaldeg.github.io/fenix/libro/pacifico-magazine-comida-de-familia/) - Una revista chilena propone en 1917 una comida de octubre para unas ocho personas. Descarga gratuita en EPUB y PDF.
 - [Cómo se vive en los conventillos de Valparaíso - Zig-Zag (crónica sin firma) (1918)](https://talcaldeg.github.io/fenix/libro/zigzag-conventillos-valparaiso/) - Los cronistas de Zig-Zag y un fotógrafo dejan atrás las calles centrales de Valparaíso y suben a un conventillo porteño. Descarga gratuita en EPUB y PDF.
 - [Inauguración de la población San Eugenio - Zig-Zag (reportaje anónimo) (1911)](https://talcaldeg.github.io/fenix/libro/zigzag-san-eugenio-1911/) - Zig-Zag fotografió la inauguración de la población San Eugenio y publicó cómo se distribuían las viviendas, cuánto costaban y a qué plazos se pagaban. Descarga gratuita en EPUB y PDF.
+- [La visión de Mirza - Joseph Addison (1711)](https://talcaldeg.github.io/fenix/libro/addison-la-vision-de-mirza/) - En los montes de Bagdad, un pastor conduce a Mirza hasta lo alto de una roca. Descarga gratuita en EPUB y PDF.
+- [En defensa del poeta Arquías - Marco Tulio Cicerón (62 a. C.)](https://talcaldeg.github.io/fenix/libro/ciceron-defensa-del-poeta-arquias/) - Se acusa al poeta Arquías de no ser ciudadano romano. Descarga gratuita en EPUB y PDF.
+- [La Navidad a medida que envejecemos - Charles Dickens (1851)](https://talcaldeg.github.io/fenix/libro/dickens-la-navidad-a-medida-que-envejecemos/) - Dickens vuelve a las Navidades de la infancia y a las que soñó sin llegar a vivir. Descarga gratuita en EPUB y PDF.
+- [Carta a lord Chesterfield - Samuel Johnson (1755)](https://talcaldeg.github.io/fenix/libro/johnson-carta-a-lord-chesterfield/) - A punto de publicar su Diccionario, Samuel Johnson responde a los elogios tardíos de un conde al que había buscado como protector. Descarga gratuita en EPUB y PDF.
+- [Ensayos sobre la arquitectura y la poesía - Pedro Prado (1916)](https://talcaldeg.github.io/fenix/libro/prado-ensayos-sobre-la-arquitectura-y-la-poesia/) - Pedro Prado se pregunta qué hacen los tejados de un chalet suizo bajo el sol de Viña del Mar y qué gana un poema si repite siempre el mismo compás. Descarga gratuita en EPUB y PDF.
 
 ## Sitio
 

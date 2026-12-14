@@ -1,0 +1,3 @@
+Oscar Wilde publicó «El gigante egoísta» por primera vez en *The Happy Prince and Other Tales*, Londres, David Nutt, 1888. Esta traducción castellana se hizo del inglés con asistencia de inteligencia artificial y cotejo editorial. Presenta el cuento íntegro como obra autónoma, con el cartel, las voces de las estaciones y el desenlace completo; no se ofrece como si contuviese todos los cuentos del volumen.
+
+La viñeta de George Percy Jacomb-Hood en la cubierta es la que acompaña al comienzo del relato en la primera edición. Original e ilustración de dominio público. Traducción y edición digital de Proyecto Fénix, CC BY-NC-SA 4.0.
