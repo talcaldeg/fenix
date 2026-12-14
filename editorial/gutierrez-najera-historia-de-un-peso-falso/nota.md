@@ -1,0 +1,3 @@
+Se reproduce el cuento de Manuel Gutiérrez Nájera según *Cuentos de Manuel Gutiérrez Nájera*, revista *Cultura*, tomo I, número 3, México, Imprenta Victoria, 1916, páginas 51–66. Se contrastó con una transcripción digital. Allí donde no coinciden, se siguió el impreso: por ejemplo, dice «Luis XIV» al principio y pasa de «títeres» a «Fue paso a paso» sin las frases intermedias de la versión digital.
+
+Se han actualizado tildes y signos de puntuación, sin modificar los mexicanismos ni añadir pasajes. Se conservan los versos y las dos divisiones del impreso. El cuento es de dominio público; esta edición digital de Proyecto Fénix se publica bajo CC BY-NC-SA 4.0.
