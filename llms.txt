@@ -799,6 +799,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [El regalo de los Reyes Magos - O. Henry (1905)](https://talcaldeg.github.io/fenix/libro/o-henry-el-regalo-de-los-reyes-magos/) - En vísperas de Navidad, Della cuenta tres veces sus ahorros: un dólar con ochenta y siete centavos. Descarga gratuita en EPUB y PDF.
 - [Las tres preguntas - León Tolstói (1903)](https://talcaldeg.github.io/fenix/libro/tolstoi-las-tres-preguntas/) - Un zar quiere saber cuándo actuar, a quién escuchar y qué hacer primero. Descarga gratuita en EPUB y PDF.
 - [El gigante egoísta - Oscar Wilde (1888)](https://talcaldeg.github.io/fenix/libro/wilde-el-gigante-egoista/) - El Gigante vuelve a su castillo, encuentra niños jugando en su jardín y levanta un muro para echarlos. Descarga gratuita en EPUB y PDF.
+- [El caballero Carmelo: cuentos - Abraham Valdelomar (1918)](https://talcaldeg.github.io/fenix/libro/valdelomar-el-caballero-carmelo/) - Los dieciséis cuentos que Abraham Valdelomar reunió en Lima en 1918. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 
@@ -1491,6 +1492,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [La Navidad a medida que envejecemos - Charles Dickens (1851)](https://talcaldeg.github.io/fenix/libro/dickens-la-navidad-a-medida-que-envejecemos/) - Dickens vuelve a las Navidades de la infancia y a las que soñó sin llegar a vivir. Descarga gratuita en EPUB y PDF.
 - [Carta a lord Chesterfield - Samuel Johnson (1755)](https://talcaldeg.github.io/fenix/libro/johnson-carta-a-lord-chesterfield/) - A punto de publicar su Diccionario, Samuel Johnson responde a los elogios tardíos de un conde al que había buscado como protector. Descarga gratuita en EPUB y PDF.
 - [Ensayos sobre la arquitectura y la poesía - Pedro Prado (1916)](https://talcaldeg.github.io/fenix/libro/prado-ensayos-sobre-la-arquitectura-y-la-poesia/) - Pedro Prado se pregunta qué hacen los tejados de un chalet suizo bajo el sol de Viña del Mar y qué gana un poema si repite siempre el mismo compás. Descarga gratuita en EPUB y PDF.
+- [La fronda aristocrática en Chile - Alberto Edwards (1928)](https://talcaldeg.github.io/fenix/libro/edwards-la-fronda-aristocratica-en-chile/) - Alberto Edwards sigue la disputa entre los presidentes y la aristocracia chilena desde la Independencia hasta la crisis del parlamentarismo. Descarga gratuita en EPUB y PDF.
 
 ## Sitio
 

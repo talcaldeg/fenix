@@ -1,0 +1,7 @@
+## Nota de esta edición
+
+Esta edición reúne los dieciséis cuentos que Abraham Valdelomar publicó en Lima en 1918 bajo el título de *El caballero Carmelo*. El gallo de la infancia da nombre a un libro que no se queda en la casa familiar: también se aventura por el Nueva York de los cuentos yanquis, la Siké imaginaria y los caminos del reino incaico. El último relato, en cambio, empieza cuando todo eso ya ha desaparecido.
+
+Seguimos el ejemplar de la [Biblioteca Nacional del Perú](https://bibliotecadigital.bnp.gob.pe/items/39b5bda3-f25c-413f-a2bd-48ee0e3be428/full) dedicado por el autor a Ricardo Palma. Se conservan las dedicatorias impresas, los epígrafes y el orden de los relatos. Los cinco «Cuentos chinos» mantienen su rótulo de conjunto. Se incluye el índice original como referencia, pero no el prólogo de Alberto Ulloa Sotomayor ni el apéndice de juicios críticos ajenos a los cuentos. Esta es una edición de la narrativa de Valdelomar, no un facsímil del volumen.
+
+Se regularizaron tildes, signos y erratas claras. Se conservaron los giros peruanos, el vocabulario de época y las voces de los personajes, también cuando contienen prejuicios. En el cuento titular se mantiene el salto de la sección IV a la VI del impreso: no falta texto entre ambas. La cubierta digital utiliza un [retrato de 1910](https://commons.wikimedia.org/wiki/File:Valdelomar_en_1910.jpg), publicado en *Arequipa Ilustrada*.
