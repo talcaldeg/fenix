@@ -264,6 +264,20 @@ def revisar(raiz, capturas=None):
                             if (!e || !ul.contains(e)) malas.push(`(${Math.round(x)},${Math.round(y)}) ${e ? e.tagName.toLowerCase() + '.' + e.className : 'nada'}`);
                         }
                         return malas; }""")
+                    # El foco virtual no se conserva al cambiar de consulta. Escape cierra las
+                    # sugerencias; la siguiente flecha debe abrirlas con una opción ya seleccionada.
+                    buscador = pg.locator("#hBuscar")
+                    buscador.press("ArrowDown")
+                    buscador.fill("cristo")
+                    if buscador.get_attribute("aria-activedescendant") is not None:
+                        fallas.append(f"{donde}: el buscador conserva una opción activa de la consulta anterior")
+                    buscador.press("Escape")
+                    if buscador.get_attribute("aria-expanded") != "false":
+                        fallas.append(f"{donde}: Escape no cierra las sugerencias")
+                    buscador.press("ArrowDown")
+                    if (buscador.get_attribute("aria-activedescendant") != "hOp0"
+                            or pg.locator("#hOp0").get_attribute("aria-selected") != "true"):
+                        fallas.append(f"{donde}: la primera flecha no selecciona al reabrir las sugerencias")
                     pg.fill("#hBuscar", "")
                     if tapadas:
                         fallas.append(f"{donde}: la lista de sugerencias del buscador se ve cortada o tapada: {tapadas[:2]}")
