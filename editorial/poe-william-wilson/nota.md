@@ -1,0 +1,5 @@
+El cuento apareció por primera vez en 1839. Esta edición parte de la [primera recopilación de Poe](https://archive.org/details/talesofgrotesque01poee), Edgar Allan Poe, William Wilson, Tales of the Grotesque and Arabesque, tomo I, Filadelfia, Lea and Blanchard, 1840, pp. 27–57. La traducción se preparó con ayuda de inteligencia artificial y se revisó contra el impreso. No reproduce las versiones castellanas de Manuel Cano y Cueto ni de Enrique Leopoldo de Verneuil.
+
+El epígrafe conserva la atribución que figura en el impreso, aunque no se ha localizado esa cita literal en *Pharonnida*. La exclamación francesa de los años escolares evoca [*Le Mondain*, de Voltaire](https://fr.wikisource.org/wiki/Le_Mondain): «¡Qué buenos tiempos, los de este siglo de hierro!». En la escuela, *peine forte et dure* alude a una antigua medida judicial inglesa de coerción. El écarté de Oxford es un juego de naipes para dos.
+
+El original inglés de Edgar Allan Poe (1809–1849) es de dominio público. Traducción y edición digital de Proyecto Fénix, CC BY-NC-SA 4.0.

@@ -31858,6 +31858,74 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Transcripción íntegra con las dos planas y nueve fotografías originales.", "en": "Complete transcription, with facsimiles of both pages and all nine original photographs."},
       parecidos: []
+    },
+    {
+      id: "chejov-la-sala-numero-seis",
+      titulo: "La sala número seis",
+      autor: "Antón Chéjov",
+      anio: "1892",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "En un hospital de provincias, los internos de la sala número seis quedan al cuidado de un guardián que impone el orden a golpes. El médico Andréi Raguin, acostumbrado a pasar de largo, descubre que uno de ellos, Iván Grómov, es capaz de discutir con él sobre el dolor y la injusticia. El médico vuelve a conversar, y en el pueblo sus visitas empiezan a parecer más extrañas que lo que ocurre dentro del pabellón.", "en": "In a provincial hospital, the patients in ward six are left in the care of a keeper who maintains order with his fists. Andréi Raguin, the doctor who usually walks past, discovers that one patient, Iván Grómov, can argue with him about pain and injustice. As the doctor keeps returning, the town begins to find his visits more alarming than what goes on inside the ward."},
+      porque: {"es": "Vale la pena seguir la discusión entre el médico y el paciente: una misma idea sobre el dolor cambia de peso según quién pueda irse a su casa al terminar de hablar. Es una novela breve y áspera que deja ver cuánto daño puede hacer una persona razonable cuando se acostumbra a no mirar.", "en": "Follow the argument between the doctor and the patient: the very same idea about suffering carries a different weight depending on who can go home after the conversation. This short, unsparing novella shows how much harm a reasonable person can do once he grows used to looking away."},
+      imagen: {"src": "img/portadas/chejov-la-sala-numero-seis.jpg", "credito": {"es": "Vincent van Gogh, Sala del hospital de Arlés (1889). Colección Oskar Reinhart «Am Römerholz». Dominio público.", "en": "Vincent van Gogh, Dormitory in the Hospital in Arles (1889). Oskar Reinhart Collection “Am Römerholz”. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Ward_in_the_Hospital_in_Arles.jpg"},
+      citas: [
+        "Cuesta trasladar al papel aquel discurso de loco.",
+        "La paz y el contento del hombre no están fuera de él, sino en él mismo.",
+        "La verdadera felicidad no es posible sin soledad.",
+        "¿Cómo era posible que durante más de veinte años no lo hubiera sabido ni querido saber?"
+      ],
+      archivos: {"epub": "libros/chejov-la-sala-numero-seis.epub", "pdf": "libros/chejov-la-sala-numero-seis.pdf"},
+      fuente: {"texto": "Antón Chéjov, Палата № 6 (1892). Texto de la edición A. F. Marx, t. VI, pp. 131–196, transmitido en Chéjov, Obras completas, t. VIII, Nauka, 1977, pp. 72–126 (biblioteca FEB). Primera publicación: Rússkaia mysl, n.º 11, Moscú, 1892, pp. 76–123.", "url": "https://feb-web.ru/feb/chekhov/texts/sp0/sp8/sp8-072-.htm"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra y directa del ruso para Proyecto Fénix. Conserva los diecinueve capítulos de la versión revisada por Chéjov, sin incorporar notas ni ilustraciones de ediciones modernas.", "en": "Complete Spanish translation directly from the Russian for Proyecto Fénix. It preserves the nineteen chapters of Chekhov’s revised text, without borrowing notes or images from modern editions."},
+      parecidos: ["tolstoi-la-muerte-de-ivan-ilich", "dostoyevski-corazon-debil", "dostoyevski-el-jugador"]
+    },
+    {
+      id: "hale-el-hombre-sin-patria",
+      titulo: "El hombre sin patria",
+      autor: "Edward Everett Hale",
+      anio: "1863",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "El teniente Philip Nolan desea no volver a oír hablar de su país. El tribunal que lo juzga decide concederle el deseo. Nolan pasa de un buque a otro durante décadas, entre hombres que conversan con él de cualquier cosa menos de lo que sucede en casa. Un oficial recompone su historia al encontrar un breve aviso de defunción.", "en": "Lieutenant Philip Nolan wishes never to hear of his country again. The court that tries him decides to grant his wish. For decades he moves from ship to ship among men who may talk with him about anything but what is happening at home. A naval officer pieces together his story after finding a brief death notice."},
+      porque: {"es": "El castigo se entiende desde el principio, pero Hale tarda en mostrar cuánto cuesta. Lo muestra en cosas corrientes: un baile, un poema que nadie pensó en saltarse y un mapa trazado de memoria. El relato se lee como una historia que sus propios testigos apenas se atreven a contar.", "en": "The sentence is clear from the beginning, but Hale takes his time to show its cost. He does so through ordinary things: a dance, a poem no one thought to skip, and a map drawn from memory. The tale reads like a story its own witnesses scarcely dare to tell."},
+      imagen: {"src": "img/portadas/hale-el-hombre-sin-patria.jpg", "credito": {"es": "Thomas Birch, An American Ship in Distress (1841). Timken Museum of Art, colección Putnam Foundation. Dominio público.", "en": "Thomas Birch, An American Ship in Distress (1841). Timken Museum of Art, Putnam Foundation Collection. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Thomas_Birch_-_An_American_Ship_in_Distress.jpg"},
+      citas: [
+        "Ya no puede haber daño en contar la historia de este desgraciado.",
+        "Pero, por lo común, llevaba la expresión nerviosa y fatigada de un hombre herido en el corazón.",
+        "Al fin ha encontrado un hogar y una patria.",
+        "Ya no me queda duda de que debo contar esta historia."
+      ],
+      archivos: {"epub": "libros/hale-el-hombre-sin-patria.epub", "pdf": "libros/hale-el-hombre-sin-patria.pdf"},
+      fuente: {"texto": "Edward Everett Hale, The Man Without a Country. The Atlantic Monthly, vol. XII, núm. 74, diciembre de 1863, Ticknor and Fields, Boston, pp. 665–679. Transcripción Project Gutenberg n.º 15913 cotejada con el facsímil del ejemplar de Ohio State University.", "url": "https://www.gutenberg.org/files/15913/15913-h/15913-h.htm"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del inglés para Proyecto Fénix a partir de la primera publicación. Conserva la nota original de Hale, los versos de Walter Scott y las cartas incluidas en el cuento.", "en": "Complete translation directly from English for Proyecto Fénix based on the first printing. It preserves Hale’s original note, Walter Scott’s verses, and the letters within the tale."},
+      parecidos: ["irving-rip-van-winkle", "defoe-robinson-crusoe", "kafka-la-condena"]
+    },
+    {
+      id: "poe-william-wilson",
+      titulo: "William Wilson",
+      autor: "Edgar Allan Poe",
+      anio: "1839",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Un hombre que oculta su verdadero nombre confiesa de dónde vino su ruina. En una escuela inglesa conoció a un compañero que llevaba exactamente el mismo nombre y se empeñaba en imitarlo. Años después, aquel rival reaparece cada vez que el narrador está a punto de salirse con la suya.", "en": "A man who conceals his real name confesses how he came to ruin. At an English school, he met a boy with exactly the same name who set about imitating him. Years later, that rival reappears whenever the narrator is about to get his way."},
+      porque: {"es": "Poe convierte un susurro en una presencia más inquietante que cualquier aparición. Vale la pena leerlo por el modo en que una misma voz puede parecer, a cada vuelta, enemiga y propia.", "en": "Poe makes a whisper more unnerving than any apparition. The story is worth reading for the way the same voice can sound, by turns, like an enemy’s and one’s own."},
+      imagen: {"src": "img/portadas/poe-william-wilson.jpg", "credito": {"es": "Byam Shaw, Un baile de máscaras en el palacio del duque de Broglio, 1909.", "en": "Byam Shaw, A masquerade in the palazzo of the Neapolitan Duke Di Broglio, 1909."}, "url": "https://commons.wikimedia.org/wiki/File:Poe_william_wilson_byam_shaw.JPG"},
+      citas: [
+        "¿No he vivido en verdad en un sueño?",
+        "Si hay en la tierra un despotismo supremo y sin reservas, es el que ejerce en la niñez un espíritu dominador sobre los ánimos menos enérgicos de sus camaradas.",
+        "Mi destino funesto me persiguió como exultante y me probó, en efecto, que su misterioso dominio no hacía más que comenzar."
+      ],
+      archivos: {"epub": "libros/poe-william-wilson.epub", "pdf": "libros/poe-william-wilson.pdf"},
+      fuente: {"texto": "Edgar Allan Poe, William Wilson, Tales of the Grotesque and Arabesque, tomo I, Filadelfia, Lea and Blanchard, 1840, pp. 27–57.", "url": "https://archive.org/details/talesofgrotesque01poee"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra directa del inglés de la edición de 1840, con su epígrafe y 54 párrafos.", "en": "Complete direct translation from the 1840 English edition, including its epigraph and all 54 paragraphs."},
+      parecidos: ["poe-el-gato-negro", "poe-el-barril-de-amontillado", "poe-metzengerstein"]
     }
   ],
 

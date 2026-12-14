@@ -782,6 +782,9 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [La metamorfosis - Franz Kafka (1915)](https://talcaldeg.github.io/fenix/libro/kafka-la-metamorfosis/) - Una mañana, Gregor Samsa despierta convertido en una criatura que no reconoce. Descarga gratuita en EPUB y PDF.
 - [Camino del sol - Pedro Balmaceda Toro (1889)](https://talcaldeg.github.io/fenix/libro/balmaceda-camino-sol/) - Desde la habitación de un hotel, el narrador observa cómo el sol transforma la ciudad y las figuras que lo rodean. Descarga gratuita en EPUB y PDF.
 - [La marcha nupcial - Pedro Balmaceda Toro (1889)](https://talcaldeg.github.io/fenix/libro/balmaceda-marcha-nupcial/) - Una boda en los Sagrados Corazones vista desde los coches, las bancas de la capilla y los preparativos para el baile. Descarga gratuita en EPUB y PDF.
+- [La sala número seis - Antón Chéjov (1892)](https://talcaldeg.github.io/fenix/libro/chejov-la-sala-numero-seis/) - En un hospital de provincias, los internos de la sala número seis quedan al cuidado de un guardián que impone el orden a golpes. Descarga gratuita en EPUB y PDF.
+- [El hombre sin patria - Edward Everett Hale (1863)](https://talcaldeg.github.io/fenix/libro/hale-el-hombre-sin-patria/) - El teniente Philip Nolan desea no volver a oír hablar de su país. Descarga gratuita en EPUB y PDF.
+- [William Wilson - Edgar Allan Poe (1839)](https://talcaldeg.github.io/fenix/libro/poe-william-wilson/) - Un hombre que oculta su verdadero nombre confiesa de dónde vino su ruina. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 
