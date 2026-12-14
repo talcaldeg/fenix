@@ -2,6 +2,36 @@
  "formato": 1,
  "libros": [
   {
+   "id": "chejov-la-sala-numero-seis",
+   "idioma": "es",
+   "titulo": "La sala número seis",
+   "autor": "Antón Chéjov",
+   "epub": "libros/chejov-la-sala-numero-seis.epub",
+   "bytes": 595114,
+   "sha": "f359fa92833973cac47da19c283e5ab3cfaf53113d2e7b05c90936c10e3aef55",
+   "portada": "img/portadas/chejov-la-sala-numero-seis.jpg"
+  },
+  {
+   "id": "hale-el-hombre-sin-patria",
+   "idioma": "es",
+   "titulo": "El hombre sin patria",
+   "autor": "Edward Everett Hale",
+   "epub": "libros/hale-el-hombre-sin-patria.epub",
+   "bytes": 431769,
+   "sha": "548d6b2f90bf7eebd483e86a7c7f48ba32b421bf9b95be878d1db66caf94585e",
+   "portada": "img/portadas/hale-el-hombre-sin-patria.jpg"
+  },
+  {
+   "id": "poe-william-wilson",
+   "idioma": "es",
+   "titulo": "William Wilson",
+   "autor": "Edgar Allan Poe",
+   "epub": "libros/poe-william-wilson.epub",
+   "bytes": 465177,
+   "sha": "55abb91d6293a6863cb178ea785490e996610040ab00fac327e44b577899e6cb",
+   "portada": "img/portadas/poe-william-wilson.jpg"
+  },
+  {
    "id": "ribadeneyra-flos-sanctorum",
    "idioma": "es",
    "titulo": "Flos sanctorum",
