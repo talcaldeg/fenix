@@ -2,6 +2,76 @@
  "formato": 1,
  "libros": [
   {
+   "id": "gogol-diario-de-un-loco",
+   "idioma": "es",
+   "titulo": "Diario de un loco",
+   "autor": "Nikolái Gógol",
+   "epub": "libros/gogol-diario-de-un-loco.epub",
+   "bytes": 398078,
+   "sha": "0e6e4b910c3831f3e4fe81df6aab56bb1eef0f4e59ace9c92b3e281e7e7b37a7",
+   "portada": "img/portadas/gogol-diario-de-un-loco.jpg"
+  },
+  {
+   "id": "gogol-el-capote",
+   "idioma": "es",
+   "titulo": "El capote",
+   "autor": "Nikolái Gógol",
+   "epub": "libros/gogol-el-capote.epub",
+   "bytes": 400965,
+   "sha": "e2fd2939f5530bae6e7d22256aed604a9922caed8fb038f6ce2310911321bbab",
+   "portada": "img/portadas/gogol-el-capote.jpg"
+  },
+  {
+   "id": "gogol-la-nariz",
+   "idioma": "es",
+   "titulo": "La nariz",
+   "autor": "Nikolái Gógol",
+   "epub": "libros/gogol-la-nariz.epub",
+   "bytes": 459579,
+   "sha": "7158c944d8e6f04dc4d130d89fb132158626d3b8711a95fbb5c79fcc4bfadeed",
+   "portada": "img/portadas/gogol-la-nariz.jpg"
+  },
+  {
+   "id": "machado-el-alienista",
+   "idioma": "es",
+   "titulo": "El alienista",
+   "autor": "Machado de Assis",
+   "epub": "libros/machado-el-alienista.epub",
+   "bytes": 481907,
+   "sha": "0216521d2034a13fd3c84032c9baa5ac85dca4a666f7cd15a08aa9c74f5c7a06",
+   "portada": "img/portadas/machado-el-alienista.jpg"
+  },
+  {
+   "id": "plauto-los-cautivos",
+   "idioma": "es",
+   "titulo": "Los cautivos (Captivi)",
+   "autor": "Tito Macio Plauto",
+   "epub": "libros/plauto-los-cautivos.epub",
+   "bytes": 400708,
+   "sha": "f444fa0bb8562e7fb19b62bf9bf170005a4eccc2b1948fb5757a413c18b4500e",
+   "portada": "img/portadas/plauto-los-cautivos.jpg"
+  },
+  {
+   "id": "wilde-un-marido-ideal",
+   "idioma": "es",
+   "titulo": "Un marido ideal",
+   "autor": "Oscar Wilde",
+   "epub": "libros/wilde-un-marido-ideal.epub",
+   "bytes": 462193,
+   "sha": "5361830f79e32e9a81bd346b34f743a319f237662352a0a9d6fefc8f03df1251",
+   "portada": "img/portadas/wilde-un-marido-ideal.jpg"
+  },
+  {
+   "id": "alarcon-ganar-amigos",
+   "idioma": "es",
+   "titulo": "Ganar amigos",
+   "autor": "Juan Ruiz de Alarcón",
+   "epub": "libros/alarcon-ganar-amigos.epub",
+   "bytes": 545900,
+   "sha": "86e8c2a985a107da300bdd295beb9f8fea69c4ced08eb963adcf20c9bbe1ca20",
+   "portada": "img/portadas/alarcon-ganar-amigos.jpg"
+  },
+  {
    "id": "chejov-la-sala-numero-seis",
    "idioma": "es",
    "titulo": "La sala número seis",

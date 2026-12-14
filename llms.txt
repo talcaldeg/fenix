@@ -785,6 +785,10 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [La sala número seis - Antón Chéjov (1892)](https://talcaldeg.github.io/fenix/libro/chejov-la-sala-numero-seis/) - En un hospital de provincias, los internos de la sala número seis quedan al cuidado de un guardián que impone el orden a golpes. Descarga gratuita en EPUB y PDF.
 - [El hombre sin patria - Edward Everett Hale (1863)](https://talcaldeg.github.io/fenix/libro/hale-el-hombre-sin-patria/) - El teniente Philip Nolan desea no volver a oír hablar de su país. Descarga gratuita en EPUB y PDF.
 - [William Wilson - Edgar Allan Poe (1839)](https://talcaldeg.github.io/fenix/libro/poe-william-wilson/) - Un hombre que oculta su verdadero nombre confiesa de dónde vino su ruina. Descarga gratuita en EPUB y PDF.
+- [Diario de un loco - Nikolái Gógol (1835)](https://talcaldeg.github.io/fenix/libro/gogol-diario-de-un-loco/) - Aksenti Ivánovich Popríshchin trabaja en una oficina de San Petersburgo, afila las plumas del director y se enamora de su hija. Descarga gratuita en EPUB y PDF.
+- [El capote - Nikolái Gógol (1842)](https://talcaldeg.github.io/fenix/libro/gogol-el-capote/) - Akaki Akákievich copia documentos en una oficina de San Petersburgo. Descarga gratuita en EPUB y PDF.
+- [La nariz - Nikolái Gógol (1836)](https://talcaldeg.github.io/fenix/libro/gogol-la-nariz/) - Un barbero encuentra una nariz en su pan del desayuno. Descarga gratuita en EPUB y PDF.
+- [El alienista - Machado de Assis (1882)](https://talcaldeg.github.io/fenix/libro/machado-el-alienista/) - El médico Simão Bacamarte funda la Casa Verde, el primer asilo de Itaguaí. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 
@@ -889,6 +893,9 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Romance de lobos, comedia barbara - Ramón del Valle-Inclán (1908)](https://talcaldeg.github.io/fenix/libro/inclan-romance-de-lobos-comedia-barbara/) - La ruina de don Juan Manuel Montenegro y la codicia de sus hijos dan forma a el desenlace de las Comedias bárbaras, que alterna violencia familiar y remordimiento. Descarga gratuita en EPUB y PDF.
 - [Un diálogo modelo - Stephen Leacock (1910)](https://talcaldeg.github.io/fenix/libro/leacock-un-dialogo-modelo/) - Un prestidigitador de salón propone un truco de cartas. Descarga gratuita en EPUB y PDF.
 - [El artista dramático - Eduardo Castillo Urízar (1901)](https://talcaldeg.github.io/fenix/libro/castillo-el-artista-dramatico/) - Un actor abandonado recuerda el día en que dejó su casa para buscar fama y la noche en que, con el teatro lleno, tuvo que salir a hacer reír con una carta de luto en la mano. Descarga gratuita en EPUB y PDF.
+- [Los cautivos (Captivi) - Tito Macio Plauto (ca. 200 a. C.)](https://talcaldeg.github.io/fenix/libro/plauto-los-cautivos/) - Para recuperar al hijo que perdió en la guerra, Hegión compra dos prisioneros y prepara un canje. Descarga gratuita en EPUB y PDF.
+- [Un marido ideal - Oscar Wilde (1899)](https://talcaldeg.github.io/fenix/libro/wilde-un-marido-ideal/) - En una velada londinense, una invitada amenaza con publicar una carta que pondría fin a la carrera de sir Robert Chiltern. Descarga gratuita en EPUB y PDF.
+- [Ganar amigos - Juan Ruiz de Alarcón (1634)](https://talcaldeg.github.io/fenix/libro/alarcon-ganar-amigos/) - En Sevilla, don Fernando de Godoy mata a un hombre en un duelo ante la ventana de doña Flor. Descarga gratuita en EPUB y PDF.
 
 ## Poesía
 

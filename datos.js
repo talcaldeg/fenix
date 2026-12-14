@@ -30,7 +30,7 @@
 //   libre (p. ej. una fotografía CC BY-SA de Commons): aviso dice la licencia.
 
 window.FENIX = {
-  actualizado: "13-dic-2026", // poner la fecha al cambiar el catálogo
+  actualizado: "14-dic-2026", // poner la fecha al cambiar el catálogo
   contacto: {
     // Destino de los formularios (FormSubmit). Cambiarlo aquí si se usa otra casilla.
     formularios: "https://formsubmit.co/ajax/talcaldeg@gmail.com",
@@ -31926,6 +31926,164 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Traducción íntegra directa del inglés de la edición de 1840, con su epígrafe y 54 párrafos.", "en": "Complete direct translation from the 1840 English edition, including its epigraph and all 54 paragraphs."},
       parecidos: ["poe-el-gato-negro", "poe-el-barril-de-amontillado", "poe-metzengerstein"]
+    },
+    {
+      id: "gogol-diario-de-un-loco",
+      titulo: "Diario de un loco",
+      autor: "Nikolái Gógol",
+      anio: "1835",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Aksenti Ivánovich Popríshchin trabaja en una oficina de San Petersburgo, afila las plumas del director y se enamora de su hija. Su diario empieza por registrar agravios de oficina y termina por darle al funcionario un lugar que nadie más en la ciudad le reconoce. Entre ambas cosas, se cruza con dos perritas que, según él, se escriben cartas.", "en": "Aksenty Ivanovich Poprishchin works in a Saint Petersburg office, trims the director’s quills, and falls for his daughter. His diary begins with workplace grievances and eventually grants him a position no one else in the city acknowledges. Along the way, he encounters two little dogs that, he insists, write to each other."},
+      porque: {"es": "Conviene leer también las fechas: dejan de medir el paso de los días y empiezan a delatar el mundo en que vive quien las escribe. Gógol obtiene mucho de esa sola voz, capaz de ser vanidosa y desvalida casi en la misma frase.", "en": "Read the dates as well as the entries: they stop measuring the passage of days and begin to reveal the world their writer inhabits. Gogol makes remarkably much of this single voice, capable of vanity and helplessness almost in the same breath."},
+      imagen: {"src": "img/portadas/gogol-diario-de-un-loco.jpg", "credito": {"es": "Benjamin Patersen (†1815), Avenida Nevski junto al Gostiny Dvor (1799), acuarela y tinta, Museo del Hermitage. Dominio público.", "en": "Benjamin Patersen (d. 1815), Nevsky Prospect by Gostiny Dvor (1799), watercolour and ink, State Hermitage Museum. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Nevsky_prospect_in_1800.jpg"},
+      citas: [
+        "Me parece que compartir con otro los pensamientos, sentimientos e impresiones es uno de los mayores bienes del mundo.",
+        "Hay rey en España. Ha aparecido. Ese rey soy yo.",
+        "El mundo entero sabe que cuando Inglaterra se da un polvo de rapé, Francia estornuda.",
+        "¡Madrecita, salva a tu pobre hijo!"
+      ],
+      archivos: {"epub": "libros/gogol-diario-de-un-loco.epub", "pdf": "libros/gogol-diario-de-un-loco.pdf"},
+      fuente: {"texto": "Nikolái Gógol, Записки сумасшедшего, en Арабески, parte II, San Petersburgo, 1835. Traducción a partir del texto académico de la Biblioteca Virtual Rusa (RVB 0048), con las lecturas del manuscrito y del impreso de 1842 señaladas en su aparato editorial.", "url": "https://rvb.ru/gogol/01text/vol_03/01povesti/0048.htm"},
+      delibris: null,
+      editorial: {"es": "Versión castellana íntegra desde el ruso, con las veinte fechas originales y las citas de cartas diferenciadas de la voz del diarista.", "en": "Complete Spanish rendition from the Russian, preserving all twenty original dates and distinguishing the quoted letters from the diarist’s own voice."},
+      parecidos: ["chejov-la-sala-numero-seis", "pushkin-la-dama-de-pique", "tolstoi-la-muerte-de-ivan-ilich"]
+    },
+    {
+      id: "gogol-el-capote",
+      titulo: "El capote",
+      autor: "Nikolái Gógol",
+      anio: "1842",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Akaki Akákievich copia documentos en una oficina de San Petersburgo. Cuando el frío acaba con su viejo capote, reúne durante meses lo necesario para encargar otro. Su estreno altera de golpe la rutina de la oficina y arroja al copista de vuelta a una ciudad que apenas lo conoce.", "en": "Akaky Akakievich copies documents in a Saint Petersburg office. When the cold finally defeats his worn coat, he saves for months to commission another. Its arrival interrupts the office routine and sends the copyist back into a city that barely knows him."},
+      porque: {"es": "Fíjate en el momento en que la voz del narrador, que se ha reído de casi todo, encuentra algo que ya no causa risa. Las frases repetidas y los rangos de oficina hacen tanto por el relato como su célebre giro fantástico.", "en": "Listen for the moment when the narrator, who has found nearly everything funny, comes upon something that is no longer a laughing matter. The repeated phrases and bureaucratic ranks matter to the tale as much as its celebrated turn toward the fantastic."},
+      imagen: {"src": "img/portadas/gogol-el-capote.jpg", "credito": {"es": "Fiódor Möller (1812–1874), Retrato de Nikolái Gógol, principios de la década de 1840. Galería Estatal Tretiakov, inv. 275. Dominio público.", "en": "Fyodor Moller (1812–1874), Portrait of Nikolai Gogol, early 1840s. State Tretyakov Gallery, inv. 275. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:N.Gogol_by_F.Moller_(1840,_Tretyakov_gallery).jpg"},
+      citas: [
+        "«Déjenme, ¿por qué me maltratan?»",
+        "Decir que servía con celo es poco: no, servía con amor.",
+        "De paño no le queda más que la fama: que sople el viento y se lo lleva todo",
+        "Y Petersburgo se quedó sin Akaki Akákievich, como si nunca lo hubiera habido en ella."
+      ],
+      archivos: {"epub": "libros/gogol-el-capote.epub", "pdf": "libros/gogol-el-capote.pdf"},
+      fuente: {"texto": "Nikolái Gógol, Шинель, en Сочинения Николая Гоголя, t. III, San Petersburgo, 1842. Texto ruso: edición académica, t. 3, Povesti, reproducida por la Biblioteca Virtual Rusa (RVB), texto 0046. Original en dominio público.", "url": "https://rvb.ru/gogol/01text/vol_03/01povesti/0046.htm"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana íntegra y directa del ruso, con la puntuación expresiva y la estructura de párrafos del relato.", "en": "Complete Spanish translation directly from the Russian, retaining the tale’s expressive punctuation and paragraph structure."},
+      parecidos: ["pushkin-la-dama-de-pique", "chejov-la-sala-numero-seis", "pushkin-la-hija-del-capitan"]
+    },
+    {
+      id: "gogol-la-nariz",
+      titulo: "La nariz",
+      autor: "Nikolái Gógol",
+      anio: "1836",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Un barbero encuentra una nariz en su pan del desayuno. Esa misma mañana, el mayor Kovaliov se despierta sin la suya y luego la ve en la calle, vestida de funcionario con un grado más alto que el suyo. Va en busca de ayuda, pero nadie parece tan interesado en recuperarla como en saber qué dice su uniforme.", "en": "A barber finds a nose in his breakfast bread. That same morning Major Kovalyov wakes without his own and later sees it out in the street, wearing the uniform of a civil servant who outranks him. He goes in search of help, but official rank seems to concern everyone more than his missing nose."},
+      porque: {"es": "Lo más gracioso no es que una nariz pueda andar sola por Petersburgo. Es ver que, cuando se viste con el uniforme correcto, al hombre del que se separó le cuesta encontrar la manera de pedirle que vuelva.", "en": "The funniest thing is not that a nose can walk the streets of Saint Petersburg alone. It is watching its owner struggle to ask it to come back once he sees what uniform it is wearing."},
+      imagen: {"src": "img/portadas/gogol-la-nariz.jpg", "credito": {"es": "Vista de la catedral de Kazán desde la avenida Nevski, litografía de 1821 según dibujo de Angelo Toselli, Hermitage. Dominio público.", "en": "View of Kazan Cathedral from Nevsky Prospekt, 1821 lithograph after a drawing by Angelo Toselli, State Hermitage Museum. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Kazan_Cathedral-Toselli.jpg"},
+      citas: [
+        "Si uno es cazador, que tenga un perro de muestra o un caniche; no se duela de dar quinientos, dé mil, pero que al menos sea un buen perro.",
+        "En el mundo ocurren disparates de tomo y lomo.",
+        "Diga lo que quiera quien quiera, semejantes sucesos ocurren en el mundo. Rara vez, pero ocurren."
+      ],
+      archivos: {"epub": "libros/gogol-la-nariz.epub", "pdf": "libros/gogol-la-nariz.pdf"},
+      fuente: {"texto": "Нос, primera publicación en Современник (Sovreménnik), tomo III, San Petersburgo, 1836, pp. 54–90. Traducción del texto ruso establecido en la Biblioteca Virtual Rusa (RVB 0044), con cotejo de la primera publicación y su nota editorial.", "url": "https://rvb.ru/gogol/01text/vol_03/01povesti/0044.htm"},
+      delibris: null,
+      editorial: {"es": "Traducción directa y completa del ruso, con las tres secciones, las dos cartas y la nota editorial de Pushkin de 1836 presentada por separado.", "en": "Complete translation from the Russian, preserving all three sections and both letters, with Pushkin’s 1836 editorial note set apart."},
+      parecidos: ["chejov-la-sala-numero-seis", "pushkin-la-dama-de-pique", "tolstoi-la-muerte-de-ivan-ilich"]
+    },
+    {
+      id: "machado-el-alienista",
+      titulo: "El alienista",
+      autor: "Machado de Assis",
+      anio: "1882",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "El médico Simão Bacamarte funda la Casa Verde, el primer asilo de Itaguaí. En busca de una definición exacta de la locura, empieza a internar a vecinos a quienes nadie tenía por enfermos. Mientras la villa discute quién puede ponerle límites, sus propios descubrimientos lo obligan a revisar la teoría que lo llevó hasta allí.", "en": "The physician Simão Bacamarte founds the Green House, Itaguaí’s first asylum. Searching for an exact definition of madness, he starts committing neighbours whom no one else considered ill. While the town argues over who can restrain him, his own discoveries force him to reconsider the theory that led him there."},
+      porque: {"es": "Machado cuenta la historia con la gravedad de un cronista que se fía de todas las fuentes, salvo cuando más falta le hacen. Vale la pena seguir al barbero y al boticario: el modo en que dan razón de sus decisiones es tan revelador como los diagnósticos del médico.", "en": "Machado tells the story with the solemnity of a chronicler who trusts every source except when he needs it most. Keep an eye on the barber and the apothecary: the way they account for their decisions is just as revealing as the doctor’s diagnoses."},
+      imagen: {"src": "img/portadas/machado-el-alienista.jpg", "credito": {"es": "Jean-Baptiste Debret y litografía de Thierry Frères, «Les barbiers ambulants. Boutique de barbiers», 1835. Coleção Brasiliana Iconográfica, dominio público.", "en": "Jean-Baptiste Debret, lithographed by Thierry Frères, “Les barbiers ambulants. Boutique de barbiers,” 1835. Coleção Brasiliana Iconográfica, public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Les_barbiers_ambulants_-_Boutique_de_barbiers,_da_Cole%C3%A7%C3%A3o_Brasiliana_Iconogr%C3%A1fica.jpg"},
+      citas: [
+        "La salud del alma —exclamó— es la ocupación más digna del médico.",
+        "La locura, objeto de mis estudios, era hasta hoy una isla perdida en el océano de la razón.",
+        "Fuera de ahí, insania, insania y nada más que insania.",
+        "Reúno en mí mismo la teoría y la práctica."
+      ],
+      archivos: {"epub": "libros/machado-el-alienista.epub", "pdf": "libros/machado-el-alienista.pdf"},
+      fuente: {"texto": "Machado de Assis, O alienista, en Papéis avulsos, Río de Janeiro, Lombaerts & C., 1882, pp. 1–90, y Nota A, p. 293. Facsímil de la Biblioteca Virtual Miguel de Cervantes.", "url": "https://www.cervantesvirtual.com/obra/papeis-avulsos--0/"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana íntegra del portugués en trece capítulos, con la Nota A del autor que concierne al relato.", "en": "Complete Spanish translation from Portuguese in thirteen chapters, with the author’s Note A insofar as it concerns the story."},
+      parecidos: ["chejov-la-sala-numero-seis", "machado-de-assis-casa-velha", "machado-una-anecdota-pecuniaria"]
+    },
+    {
+      id: "plauto-los-cautivos",
+      titulo: "Los cautivos (Captivi)",
+      autor: "Tito Macio Plauto",
+      anio: "ca. 200 a. C.",
+      idioma: "es",
+      categoria: "teatro",
+      recomendado: false,
+      resumen: {"es": "Para recuperar al hijo que perdió en la guerra, Hegión compra dos prisioneros y prepara un canje. Los cautivos se adelantan: cambian de nombre, de ropa y de condición. El amo puede escapar si el esclavo acepta quedarse en su lugar.", "en": "To bring back the son he lost in war, Hegio buys two prisoners and arranges an exchange. The captives are one step ahead: they trade names, clothes and standing. The master can escape if his slave agrees to stay behind in his place."},
+      porque: {"es": "El mejor engaño de esta comedia pone a la vista una verdad que Hegión tardará en reconocer: el hombre a quien acaba de comprar tiene una idea de la lealtad que ni él puede darse el lujo de exigir. Plauto deja que el bufón Ergásilo, ocupado ante todo en conseguir una cena, corte la tensión con sus apariciones.", "en": "The play’s sharpest trick exposes a truth Hegio is slow to see: the man he has just bought practices a loyalty that Hegio has no right to demand. Plautus gives the comic figure Ergasilus the job of breaking the tension, principally because he wants a decent dinner."},
+      imagen: {"src": "img/portadas/plauto-los-cautivos.jpg", "credito": {"es": "Lámpara romana de terracota en forma de actor cómico, siglo II d. C., The Metropolitan Museum of Art, 17.194.1810. Dominio público.", "en": "Roman terracotta lamp in the form of a comic actor, 2nd century CE, The Metropolitan Museum of Art, 17.194.1810. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Terracotta_hanging_lamp_in_the_form_of_a_comic_actor_MET_DP105841.jpg"},
+      citas: [
+        "Todos somos libres con más gusto que siervos.",
+        "Muchas veces la casualidad hace más que la prudencia.",
+        "Porque fuiste más fiel con él que conmigo."
+      ],
+      archivos: {"epub": "libros/plauto-los-cautivos.epub", "pdf": "libros/plauto-los-cautivos.pdf"},
+      fuente: {"texto": "Los cautivos, traducción castellana de Marcelino Menéndez Pelayo, Madrid, Imprenta de Fortanet, 1879. Original latino según Friedrich Leo, Plauti Comoediae I, Berlín, Weidmann, 1895, pp. 181–221.", "url": "https://archive.org/details/loscautivoscomed1367plau"},
+      delibris: null,
+      editorial: {"es": "Comedia íntegra en cinco actos, con prólogo y coro final. Traducción histórica de Marcelino Menéndez Pelayo, seguida del original latino.", "en": "The complete five-act comedy, with prologue and closing chorus. Marcelino Menéndez Pelayo’s historical Spanish translation is followed by the Latin text."},
+      parecidos: ["ruiz-de-alarcon-las-paredes-oyen", "sofocles-edipo-rey", "euripides-ion"]
+    },
+    {
+      id: "wilde-un-marido-ideal",
+      titulo: "Un marido ideal",
+      autor: "Oscar Wilde",
+      anio: "1899",
+      idioma: "es",
+      categoria: "teatro",
+      recomendado: false,
+      resumen: {"es": "En una velada londinense, una invitada amenaza con publicar una carta que pondría fin a la carrera de sir Robert Chiltern. Su mujer, Gertrude, lo cree incapaz de una deshonra. Lord Goring, el amigo a quien nadie toma en serio, se encuentra en la incómoda posición de ser la única persona a la que ambos pueden recurrir.", "en": "At a London party, a guest threatens to publish a letter that could end Sir Robert Chiltern’s career. His wife, Gertrude, considers him incapable of dishonour. Lord Goring, the friend no one takes seriously, finds himself in the uncomfortable position of being the one person they can both turn to."},
+      porque: {"es": "El salón de Wilde es divertido incluso cuando nadie se está divirtiendo. Sirve leer la obra en voz alta: un mismo chiste cambia de sentido al pasar de un personaje a otro, igual que la carta del sobre rosa.", "en": "Wilde’s drawing room is funny even when no one is having fun. Try reading the play aloud: the same joke changes meaning as it passes from one character to another, just as the letter in the pink envelope does."},
+      imagen: {"src": "img/portadas/wilde-un-marido-ideal.jpg", "credito": {"es": "John Singer Sargent, Lady Agnew of Lochnaw, 1892. National Galleries of Scotland. Dominio público.", "en": "John Singer Sargent, Lady Agnew of Lochnaw, 1892. National Galleries of Scotland. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:John_Singer_Sargent_-_Lady_Agnew_of_Lochnaw_(1892).jpeg"},
+      citas: [
+        "A nadie se le debería juzgar enteramente por su pasado.",
+        "No son los perfectos, sino los imperfectos los que necesitan amor.",
+        "Amarse a uno mismo es el principio de un romance que dura toda la vida, Phipps.",
+        "La juventud es un arte."
+      ],
+      archivos: {"epub": "libros/wilde-un-marido-ideal.epub", "pdf": "libros/wilde-un-marido-ideal.pdf"},
+      fuente: {"texto": "Oscar Wilde, An Ideal Husband, Londres, Leonard Smithers and Co., 1899. Primera edición en libro, pp. 1–213 y preliminares. Berkeley, University of California Libraries. Transcripción auxiliar: Project Gutenberg, núm. 885, edición Methuen posterior.", "url": "https://archive.org/details/idealhusband00wildrich"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana íntegra y directa del inglés de la primera edición en libro. Incluye la dedicatoria original, el elenco del estreno y las acotaciones de los cuatro actos.", "en": "Complete Spanish translation directly from the English of the first book edition, including the original dedication, the premiere cast and all four acts with their stage directions."},
+      parecidos: ["wilde-el-abanico-de-lady-windermere", "wilde-el-millonario-modelo", "wilde-la-esfinge-sin-secreto"]
+    },
+    {
+      id: "alarcon-ganar-amigos",
+      titulo: "Ganar amigos",
+      autor: "Juan Ruiz de Alarcón",
+      anio: "1634",
+      idioma: "es",
+      categoria: "teatro",
+      recomendado: false,
+      resumen: {"es": "En Sevilla, don Fernando de Godoy mata a un hombre en un duelo ante la ventana de doña Flor. Pide amparo al marqués don Fadrique, sin saber que el muerto es hermano suyo. La palabra empeñada por el marqués sostiene una amistad que ambos tendrán que defender cuando la reputación y la justicia pública se vuelvan en su contra.", "en": "In Seville, Fernando de Godoy kills a man in a duel outside Doña Flor’s window. He seeks the protection of the Marquis Don Fadrique, unaware the dead man was Fadrique’s brother. The marquis keeps his word, and the friendship that grows from it is tested when reputation and public justice turn against them."},
+      porque: {"es": "La pregunta más difícil de la comedia no es quién mató al hermano del marqués. Es si Fadrique cumplirá su palabra una vez que sepa a quién acaba de dársela. Alarcón deja que cada personaje responda con lo que está dispuesto a perder.", "en": "The hardest question in the play is not who killed the marquis’s brother, but whether Fadrique will keep his word once he learns to whom he gave it. Alarcón lets each character answer by what they are willing to lose."},
+      imagen: {"src": "img/portadas/alarcon-ganar-amigos.jpg", "credito": {"es": "Vista de Sevilla (detalle), 1585, grabado atribuido a Ambrosio Brambilla, Biblioteca Nacional de España. Dominio público.", "en": "View of Seville (detail), 1585, engraving attributed to Ambrosio Brambilla, National Library of Spain. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Sevilla_Ambrosio_Brambilla_-_Detalle.jpg"},
+      citas: [
+        "De esto procedió el deciros / «No os disculpéis», por mostraros / que sin que excuséis la ofensa / ni disculpéis el agravio, / basta para que yo cumpla / mi palabra, haberla dado.",
+        "Vivid: no permita el cielo / que quien tal valor alcanza, / por una ciega venganza / deje de dar luz al suelo.",
+        "De eterna y firme amistad / la palabra y mano os doy."
+      ],
+      archivos: {"epub": "libros/alarcon-ganar-amigos.epub", "pdf": "libros/alarcon-ganar-amigos.pdf"},
+      fuente: {"texto": "Juan Ruiz de Alarcón y Mendoza, Comedias, edición de Juan Eugenio Hartzenbusch, Madrid, M. Rivadeneyra, 1852, BAE XX, pp. 341–358. Contraste con la suelta madrileña de Teresa de Guzmán y la descripción bibliográfica de Cormellas, 1634.", "url": "https://archive.org/details/comediasdedonju00goog"},
+      delibris: null,
+      editorial: {"es": "Texto castellano íntegro, con reparto y tres jornadas en verso. Ortografía actualizada con conservación de formas de época y acotaciones.", "en": "Complete Spanish text, with the dramatis personae and three verse acts. Spelling lightly updated while preserving period forms and stage directions."},
+      parecidos: ["ruiz-de-alarcon-las-paredes-oyen", "alarcon-los-favores-del-mundo", "lope-de-vega-el-perro-del-hortelano"]
     }
   ],
 

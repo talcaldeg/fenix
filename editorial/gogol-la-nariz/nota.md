@@ -1,0 +1,5 @@
+*La nariz* apareció en 1836 en *Sovreménnik*, la revista de Aleksandr Pushkin. Esta traducción íntegra del ruso sigue el texto establecido de la Biblioteca Virtual Rusa, con sus tres secciones y la disposición de las cartas. La breve nota con que Pushkin presentó el relato se ofrece separada y procede del ejemplar de 1836.
+
+El impreso de la revista abre el 25 de abril y sitúa un encuentro decisivo en las galerías comerciales del Gostiny Dvor. En el texto que aquí se traduce, el suceso comienza el 25 de marzo y el encuentro tiene lugar en la catedral de Kazán, el emplazamiento que quitó la censura. Se conserva el desenlace de ese mismo texto, sin sustituirlo por el de la primera impresión. «Asesor colegiado» y «consejero de Estado» son grados civiles distintos; «mayor» es el título que Kovaliov prefiere darse.
+
+El original de Nikolái Gógol y la nota de Aleksandr Pushkin son de dominio público. Esta traducción, preparada con ayuda de inteligencia artificial y revisada contra las fuentes, se ofrece bajo la licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional.
