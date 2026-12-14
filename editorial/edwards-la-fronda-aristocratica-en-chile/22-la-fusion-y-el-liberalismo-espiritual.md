@@ -1,0 +1,49 @@
+## XXII. La fusión y el liberalismo espiritual
+
+Demos una ojeada a la situación del Gobierno hacia la época en que el liberalismo «espiritual» comenzó a convertirse en una fuerza política más o menos popular.
+
+La fusión liberal-conservadora gobernaba con el Presidente Pérez. Sus elementos eran bastante afines, y, en todo caso, mucho más de lo que aparecieron algunos años más tarde, cuando el nuevo doctrinarismo tomó consistencia en la opinión. Tocornal era el jefe indiscutible de la derecha: su moderación y desinterés le aseguraban, además, la deferencia respetuosa de los liberales. El Presidente no tuvo que esforzarse mucho para mantener bastante disciplina entre los círculos que servían de base a su Gobierno; además, el miedo a un cambio de frente que entregase nuevamente el poder a los nacionales, contribuyó con mucho a estrechar las filas del fusionismo.
+
+Los adversarios del Gobierno eran de dos clases: por una parte, los nacionales que, a pesar de algunas defecciones, continuaron manteniendo una fuerte mayoría en el Congreso hasta las elecciones de 1864; por la otra, los «radicales» que así comenzó a llamarse un círculo de intelectuales batalladores, cuyas ideas, bien definidas, tendían a la realización completa del programa del liberalismo «espiritual». Luchaban estos no solo contra la tradición política, sino también contra la religiosa. En concepto de ellos, la República no debía tener otra base que la voluntad del pueblo, moralmente emancipado, libre de las amarras espirituales que lo ataban a la Iglesia, a la autoridad tradicional, al viejo sentimiento jerárquico, a los vestigios de la colonia, en una palabra.
+
+Era necesario sacudir de los hombros del país «el peso de la noche».
+
+Pero la masa de la juventud oligárquica comenzó a figurar de preferencia en el círculo gobiernista más moderado: entre los liberales. Los conservadores contaban con pocos hombres nuevos; sus antiguos caudillos habían envejecido políticamente antes de tiempo, o al menos no comulgaban con el espíritu de la fusión sino hasta cierto punto.
+
+Muerto Tocornal, el partido conservador quedó como decapitado: su verdadero jefe fue en adelante un liberal: don Federico Errázuriz.
+
+Este fue el hombre de la fusión: el que mejor la representaba. Él y Santa María habían luchado desde 1849 a la cabeza de la fronda whig y aristocrática, y entre ambos se empeñó muy luego una competencia de antecámara por el predominio en el Gobierno; pero la deferencia de los conservadores inclinó la balanza en favor del sobrino del Arzobispo, del doctor en teología, del fervoroso católico, del hombre que parecía más empeñado por convicción e interés, en mantener en su integridad la alianza fusionista y el ostracismo de los aborrecidos nacionales.
+
+Cuando en 1864, la guerra de España trajo la renuncia de Tocornal, Santa María creyó llegado su hora; pero el Presidente lo pospuso a Covarrubias, y, cuando el prestigio de este se hubo debilitado, el poder fue cayendo poco a poco en el círculo errazurista. Alrededor de su jefe fueron agrupándose los hombres más decididos del fusionismo, y en particular los ultramontanos.
+
+Santa María se retiró a maniobrar en la sombra, sin cometer la torpeza de manifestar abiertamente su desagrado, y en la esperanza de que tarde o temprano los errores de sus émulos le darían ocasión para el desquite.
+
+Creyó encontrarla en 1868. Ese año, famoso en nuestros anales políticos, la fracción más intemperante del fusionismo, dirigida por Errázuriz, intentó apoderarse del poder judicial, último baluarte de los nacionales.
+
+La Corte Suprema fue acusada ante la Cámara; y, después de tormentosos debates, la mayoría de esta aceptó la acusación. Al Senado correspondía decidir.
+
+Este golpe de audacia produjo los primeros síntomas de desunión en los círculos gobiernistas. Los ultramontanos y sus más fieles aliados los errazuristas, figuraron en la primera línea de los acusadores; los hombres de otro espíritu, desde los conservadores tradicionales hasta los liberales empapados en el nuevo espíritu anticlerical, se pusieron, en cambio, del lado de los nacionales.
+
+El presidente de la Cámara de Diputados, don Miguel Luis Amunátegui, y el del Senado, don Rafael Larraín Moxó, estuvieron por una política de templanza.
+
+La acción del segundo contribuyó, sobre todo, al fracaso de la acusación. Era curioso cómo el antiguo espíritu pelucón y el del liberalismo nuevo, que ambos presidentes personalizaban, se encontraron esta vez de acuerdo.
+
+La acusación de la Corte tuvo el privilegio de formar frente al Gobierno una fronda cuyo único lazo real de unión era la hostilidad al predominio de Errázuriz; pero, en el fondo de las cosas, fue entonces cuando se encendió verdaderamente una campaña de opinión pública contra el clericalismo. Los radicales ya no estaban solos. El interés político dio alas a la campaña antireligiosa. Un diluvio de publicaciones periódicas y de folletos de propaganda se descargó sobre el país: se creía haber encontrado una fuerza ideológica popular que oponer al fusionismo y al Gobierno. La juventud y los hombres nuevos levantados por el anterior decenio, comenzaban a comulgar con los «rojos» de 1859 y 1863. Dentro de la propia fusión, el liberalismo «espiritual» de los Amunátegui, y el tradicionalismo político, encarnado en los Larraín Moxó y los Santa María, iban sublevándose, aunque aún en forma tímida. Fue verdaderamente una crisis. Un poder nuevo se levantaba: el de la opinión «laica», el del nuevo liberalismo, con raíces viejas en todo el país. La acusación a la Corte había dado fuego a muchos combustibles acumulados desde antaño.
+
+Don José Joaquín Pérez no era hombre de afrontar tempestades. No había aprobado la empresa de sus más fieles amigos de la fusión y, si les dejó hacer, no fue sin repugnancia. Se encontraba ahora, sin quererlo, frente a un país dividido por odios profundos; ante una campaña religiosa perturbadora; blanco de resistencias en el elemento intelectual; condenado por muchos de sus mejores aliados de otro tiempo; la paz que soñara convertida en guerra de las conciencias. Quizá experimentó el temor de ver reproducirse aquí esas persecuciones sectarias que tantas veces han ensangrentado el suelo de la América Española.
+
+El fracaso de la acusación de la Corte ante el Senado, acabó por decidirle; pero no era fácil escoger el rumbo en esa sociedad perturbada. ¿A dónde volver los ojos? Los nacionales solo veían en él a un traidor; el radicalismo era débil y resistido por la gran masa social, sobre todo por la aristocracia, la única fuerza política de entonces; solo le quedaba la izquierda fusionista no comprometida en la acusación: don Miguel Luis Amunátegui fue llamado a organizar el Ministerio.
+
+Este nombramiento era ya en sí mismo una revolución. ¿Quién era el Gobierno? ¿El fusionismo encarnado en Errázuriz? No… ¿La oposición? Tampoco. El Gobierno parecía querer independizarse de los bandos en lucha… Iba hasta cierto punto a dejar hacer. El país quedaba en cierto modo entregado a sí mismo. Acostumbrado estaba a obedecer al Gobierno; pero ahora no era fácil adivinar hacia qué lado se inclinaba el Gobierno.
+
+Esta circunstancia dio a los círculos políticos de Santiago una fuerza que nunca tuvieran hasta entonces. Maniobrando con habilidad cualquiera de ellos podía transformarse en poder.
+
+Los nacionales constituían sin duda, el elemento más poderoso entre los que, siendo hostiles a Errázuriz y al fusionismo, estaban en condiciones de aprovechar el movimiento espiritual que agitaba a la República. Sus elementos más jóvenes iban derecho en esa dirección; los viejos no se sentían, en cambio, inclinados a formar en el centro de una campaña teológica con tintes radicales. Unos y otros se habrían encontrado, además, con la resistencia del Presidente. Era pedir demasiado a don Joaquín Pérez, el que terminara su período con una evolución diametralmente opuesta a la de 1862.
+
+Con un poco de energía y audacia, Amunátegui pudo entonces adelantar por algunos años la alianza de 1875; pero prefirió encerrarse en una prudente abstención y continuó oscilando entre el fusionismo y la coalición opositora.
+
+Don Domingo Santa María, personaje siempre escéptico en cuanto a movimientos de opinión, encabezaba entonces a un pequeño grupo, llamado de los «políticos», para quienes lo esencial era ganarse la voluntad de Pérez, en pleito con Errázuriz y la fusión. Ese grupo había halagado a la vez a los nacionales, y a los conservadores de antigua tradición. Su candidato era Larraín Moxó, popular en la izquierda y entre los nacionales, desde su actitud frente a la acusación de la Corte, de cepa y filiación conservadora, aunque al estilo antiguo, y no mal quisto del Presidente. Pero, en 1868 y 1870 no había ya atmósfera para el viejo conservantismo laico. Una candidatura como la de Larraín Moxó, pudo ser el triunfo para los enemigos de Errázuriz; pero pocos supieron comprenderlo. Las pasiones clericales preferían a Errázuriz; los nacionales, a un correligionario político; y para el liberalismo nuevo tampoco era el ideal una candidatura pelucona.
+
+Gracias a esta confusión y a la sincera prescindencia del Gobierno, que no **quiso intervenir**, se produjo en Chile un fenómeno nuevo; las elecciones parlamentarias de 1870, no solo fueron materialmente libres como todas las anteriores, pero apenas si se sintió en ellas la influencia moral del poder. La fusión triunfó por el peso de la noche, por el poder del hábito, **porque nadie era más Gobierno que ella**. La oposición obtuvo, sin embargo, un tercio de la Cámara. Hasta después de 1891 no volvería a repetirse ni de cerca ni de lejos un fenómeno semejante.
+
+Estos fenómenos revelaban, sin embargo, la existencia de una poderosa fuerza espiritual de carácter nuevo. El liberalismo doctrinario, el espíritu laico, la resistencia anti-clerical habían ganado su primera victoria. Era ya fácil adivinar cuál sería el secreto del porvenir.

@@ -2,6 +2,26 @@
  "formato": 1,
  "libros": [
   {
+   "id": "edwards-la-fronda-aristocratica-en-chile",
+   "idioma": "es",
+   "titulo": "La fronda aristocrática en Chile",
+   "autor": "Alberto Edwards",
+   "epub": "libros/edwards-la-fronda-aristocratica-en-chile.epub",
+   "bytes": 1190356,
+   "sha": "6c09c697af4626cd97f14df3fca60ae670741aa5452d0c5430a72fe44a97999d",
+   "portada": "img/portadas/edwards-la-fronda-aristocratica-en-chile.jpg"
+  },
+  {
+   "id": "valdelomar-el-caballero-carmelo",
+   "idioma": "es",
+   "titulo": "El caballero Carmelo: cuentos",
+   "autor": "Abraham Valdelomar",
+   "epub": "libros/valdelomar-el-caballero-carmelo.epub",
+   "bytes": 461807,
+   "sha": "ffa1029a0c8b7d8cc0e2364a67b1f311d55cd1f7f09f3ac64ae363b72ab7fc58",
+   "portada": "img/portadas/valdelomar-el-caballero-carmelo.jpg"
+  },
+  {
    "id": "addison-la-vision-de-mirza",
    "idioma": "es",
    "titulo": "La visión de Mirza",

@@ -32436,6 +32436,50 @@ window.FENIX = {
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-gigante-egoista"},
       editorial: {"es": "Traducción íntegra del cuento autónomo, con asistencia de inteligencia artificial y cotejo editorial del impreso de 1888.", "en": "Complete standalone translation, prepared with AI assistance and checked against the 1888 first edition."},
       parecidos: ["wilde-el-principe-feliz", "wilde-el-ruisenor-y-la-rosa", "dickens-el-cantico-de-navidad"]
+    },
+    {
+      id: "edwards-la-fronda-aristocratica-en-chile",
+      titulo: "La fronda aristocrática en Chile",
+      autor: "Alberto Edwards",
+      anio: "1928",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Alberto Edwards sigue la disputa entre los presidentes y la aristocracia chilena desde la Independencia hasta la crisis del parlamentarismo. Es la primera edición del ensayo, con su prólogo y sus notas.", "en": "Alberto Edwards traces the struggle between presidents and the Chilean aristocracy from independence to the crisis of parliamentary rule. This is the first edition of the essay, including its preface and notes."},
+      porque: {"es": "Edwards distingue entre quienes gobiernan y quienes, sin hacerlo, pueden impedir que otros gobiernen. Esa diferencia ilumina su lectura de Portales, Balmaceda y Alessandri, incluso cuando se discrepa de sus conclusiones.", "en": "Edwards distinguishes between those who govern and those who, without governing, can prevent others from doing so. The distinction clarifies his reading of Portales, Balmaceda, and Alessandri, even for readers who dispute his conclusions."},
+      imagen: {"src": "img/portadas/edwards-la-fronda-aristocratica-en-chile.jpg", "credito": {"es": "Retrato de Carlos Ibáñez del Campo, frontispicio de la primera edición, Imprenta Nacional, 1928. Dominio público. Ejemplar de la Biblioteca del Congreso Nacional de Chile.", "en": "Portrait of Carlos Ibáñez del Campo, first-edition frontispiece, Imprenta Nacional, 1928. Public domain. Library of the National Congress of Chile copy."}, "url": "https://commons.wikimedia.org/wiki/File:CarlosIba%C3%B1ezDelCampo.JPG"},
+      citas: [
+        "Ello merece siquiera un bosquejo histórico, mientras no se escribe algo más completo y definitivo sobre tan interesante argumento.",
+        "El caso de Chile ha sido en general mal comprendido en nuestro propio país y sobre todo en el resto de la América española.",
+        "El demoledor rara vez conoce siquiera los planos del edificio con que va a reemplazar el que intenta destruir."
+      ],
+      archivos: {"epub": "libros/edwards-la-fronda-aristocratica-en-chile.epub", "pdf": "libros/edwards-la-fronda-aristocratica-en-chile.pdf"},
+      fuente: {"texto": "Alberto Edwards, La fronda aristocrática en Chile, Santiago, Imprenta Nacional, 1928. Biblioteca Nacional de Chile, MC0007410; cotejada con la copia de la Biblioteca del Congreso Nacional.", "url": "https://www.memoriachilena.gob.cl/602/w3-article-8078.html"},
+      delibris: null,
+      editorial: {"es": "Primera edición íntegra, cotejada con dos ejemplares de 1928. Incluye el prólogo, los cuarenta y cuatro capítulos, las notas, la lámina y el índice impreso.", "en": "Complete first edition, checked against two copies from 1928. Includes the preface, all forty-four chapters, the notes, the frontispiece, and the original table of contents."},
+      parecidos: ["bilbao-sociabilidad-chilena", "egana-memoria-sobre-los-mayorazgos-de-chile", "mora-respuesta-sobre-los-mayorazgos-de-chile"]
+    },
+    {
+      id: "valdelomar-el-caballero-carmelo",
+      titulo: "El caballero Carmelo: cuentos",
+      autor: "Abraham Valdelomar",
+      anio: "1918",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Los dieciséis cuentos que Abraham Valdelomar reunió en Lima en 1918. De la niñez en la costa peruana a los cuentos yanquis, la Siké de los cuentos chinos y una visión del fin del mundo.", "en": "The sixteen stories Abraham Valdelomar collected in Lima in 1918, from childhood on the Peruvian coast to American tales, the imaginary Siké of his Chinese tales, and a vision of the end of the world."},
+      porque: {"es": "La casa donde llega el gallo Carmelo parece el centro de un libro de recuerdos. El resto de la colección desmiente esa primera impresión: Valdelomar cambia de país, de género y hasta de mundo sin perder oído para la voz que cuenta.", "en": "The house where Carmelo the rooster arrives seems to be the centre of a book of memories. Then Valdelomar changes countries, genres, and even worlds without losing his ear for the voice telling the story."},
+      imagen: {"src": "img/portadas/valdelomar-el-caballero-carmelo.jpg", "credito": {"es": "Abraham Valdelomar en 1910. Fotógrafo anónimo, publicada en Arequipa Ilustrada. Dominio público; montaje editorial.", "en": "Abraham Valdelomar in 1910. Anonymous photograph, published in Arequipa Ilustrada. Public domain; editorial layout."}, "url": "https://commons.wikimedia.org/wiki/File:Valdelomar_en_1910.jpg"},
+      citas: [
+        "Manuel era bueno como el pan de semana santa.",
+        "El silencio helado y elocuente que sigue a toda lucha de exterminación.",
+        "La policromía de los andenes florecidos ciñe la morada solidez del cerro."
+      ],
+      archivos: {"epub": "libros/valdelomar-el-caballero-carmelo.epub", "pdf": "libros/valdelomar-el-caballero-carmelo.pdf"},
+      fuente: {"texto": "Abraham Valdelomar, El caballero Carmelo: cuentos, Ciudad de los Reyes del Perú, 1918. Biblioteca Nacional del Perú, 1000077818-0001.", "url": "https://bibliotecadigital.bnp.gob.pe/items/39b5bda3-f25c-413f-a2bd-48ee0e3be428/full"},
+      delibris: null,
+      editorial: {"es": "Los dieciséis cuentos del libro de 1918, con sus dedicatorias, epígrafes e índice. Se excluyen el prólogo y el apéndice crítico escritos por terceros.", "en": "All sixteen stories from the 1918 collection, with dedications, epigraphs, and contents. The original preface and critical appendix by other writers are not included."},
+      parecidos: ["palma-tradiciones-peruanas", "lillo-el-grisu", "quiroga-cuentos-de-amor-de-locura-y-de-muerte"]
     }
   ],
 

@@ -1,0 +1,7 @@
+## Nota de esta edición
+
+En 1928, Alberto Edwards reunió en un libro los artículos en que había ensayado una explicación del Chile republicano. «Fronda» llama a la resistencia de la aristocracia frente a la autoridad presidencial. Su relato sigue las transformaciones de esa resistencia, de los primeros años de la Independencia a la caída del parlamentarismo. El lector encontrará una interpretación discutible y personal, no un inventario neutral de hechos.
+
+Esta edición sigue la primera impresión, publicada en Santiago por la Imprenta Nacional. El ejemplar de la [Biblioteca Nacional de Chile](https://www.memoriachilena.gob.cl/602/w3-article-8078.html) se cotejó con el de la [Biblioteca del Congreso Nacional](https://obtienearchivo.bcn.cl/obtienearchivo?id=documentos%2F10221.1%2F22145%2F1%2F38700.pdf), que conserva la cubierta ilustrada y el índice. Se restituyen aquí el prólogo, los cuarenta y cuatro capítulos, sus notas, el frontispicio y aquel índice. No se incorporan textos de ediciones posteriores.
+
+Se corrigieron erratas inequívocas y se regularizaron las tildes de acuerdo con las convenciones actuales. Se conservaron los giros, los juicios y el vocabulario del autor, incluidas expresiones discriminatorias de su época. Las cuatro correcciones de fecha son 1837 por 1937 (capítulo XIII), 1833 por 1883 (XV), 1889 por 1899 (XXVIII) y 1920 por 1925 (XXXVI). Para «El caso de Chile» se adoptó el número XLIV del índice original; en el cuerpo de la edición impresa figura por error XLIX.
