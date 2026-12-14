@@ -1,0 +1,5 @@
+Esta edición presenta íntegro *Diario de un loco* (*Записки сумасшедшего*), de Nikolái Gógol, publicado en 1835 en la segunda parte de *Arabescos*, en San Petersburgo. El título interior de aquel impreso decía «Fragmentos de las memorias de un loco». Se ha traducido, con ayuda de inteligencia artificial y cotejo contra el ruso, el texto establecido en la edición académica que reproduce la Biblioteca Virtual Rusa, basada en el impreso de 1835 con lecturas del manuscrito y de la edición de 1842.
+
+El relato no abandona la voz de su diarista: se conservaron las fechas de sus anotaciones, incluidas las que él inventa; se distinguieron sus comentarios de las cartas que copia. La letra ѣ que lo admira era de uso corriente en la ortografía rusa de su tiempo. Las expresiones injuriosas y las conjeturas que el funcionario hace sobre los demás pertenecen a su voz y a su percepción de los acontecimientos.
+
+El texto de Nikolái Gógol es de dominio público. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.
