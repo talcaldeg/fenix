@@ -1,7 +1,5 @@
 ## 8. San Esteban Protomártir
 
-*Tercera parte: después del nacimiento*
-
 ### Del blanco al rojo
 
 Si lo celebráramos por primera vez, quizá nos sorprendería encontrar la fiesta de un mártir al día siguiente de Navidad. La liturgia pasa del blanco al rojo, de un nacimiento a una muerte. Hay una expresión que reúne las dos fiestas. El Señor nació en la tierra para que Esteban naciera al Cielo.[^liturgia] La Iglesia nos hace mirar qué puede llegar a ser la vida de alguien que recibe a Jesús.

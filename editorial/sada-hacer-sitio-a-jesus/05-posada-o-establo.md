@@ -1,7 +1,5 @@
 ## 5. Posada o establo
 
-*Segunda parte: Belén*
-
 ### Mirar con el corazón
 
 Ponte delante del nacimiento y déjate asombrar. Contemplar es mirar con el corazón. Puedes detenerte cuanto haga falta, hasta que lo que estás viendo te importe personalmente. Ahí está el Niño. Dios nos ha querido tan cerca que ha venido a vivir entre nosotros. ¿Te has acostumbrado ya a verlo? Pídele unos ojos nuevos. Lo que más importa en ese encuentro empieza a veces cuando dos miradas se cruzan.

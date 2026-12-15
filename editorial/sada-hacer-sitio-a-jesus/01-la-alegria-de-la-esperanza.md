@@ -1,7 +1,5 @@
 ## 1. En Adviento renovar la alegría de la esperanza
 
-*Primera parte: la espera*
-
 ### El Dios que viene
 
 La liturgia del Adviento empieza con una noticia que quisiera hacer llegar a todos los pueblos. Dios viene, y viene a salvarnos. Antes de anunciárselo a otro, anúnciatelo a ti mismo. Puede parecerte que ya lo sabes. Pregúntate, sin embargo, qué cambiaría en tu manera de vivir si estuvieras persuadido de que el Señor viene a ti en este mismo instante.
