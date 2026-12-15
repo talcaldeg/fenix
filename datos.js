@@ -32502,6 +32502,28 @@ window.FENIX = {
       delibris: {"valor":5,"genero":"Literatura","url":"https://www.delibris.org/es/los-primeros-hombres-en-la-luna"},
       editorial: {"es": "Traducción castellana de la primera edición ilustrada en volumen, con las láminas originales de Claude Allin Shepperson.", "en": "Spanish translation of the first illustrated book edition, with Claude Allin Shepperson's original plates."},
       parecidos: ["verne-la-isla-misteriosa", "swift-los-viajes-de-gulliver", "verne-la-vuelta-al-mundo-en-80-dias"]
+    },
+    {
+      id: "gaskell-la-historia-de-la-vieja-ninera",
+      titulo: "La historia de la vieja niñera",
+      autor: "Elizabeth Cleghorn Gaskell",
+      anio: "1852",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Hester acepta criar a Rosamond en la mansión aislada de los Furnivall. Durante su primer invierno allí, un órgano ruinoso suena sin que nadie lo toque y una niña aparece del otro lado de los cristales.", "en": "Hester takes charge of Rosamond at the secluded Furnivall manor. During their first winter there, a broken organ plays without a player, and a little girl appears on the far side of the windows."},
+      porque: {"es": "Gaskell deja que una niñera cuente la historia a los hijos de la niña que salvó. Lo inquietante tarda en hacerse visible: primero se oye un órgano, luego quedan unas huellas en la nieve.", "en": "Gaskell lets a nurse tell the story to the children of the girl she saved. The haunting is slow to take shape: an organ is heard first, then footprints are left in the snow."},
+      imagen: {"src": "img/portadas/gaskell-la-historia-de-la-vieja-ninera.jpg", "credito": {"es": "Joseph Farquharson (1846–1935), paisaje invernal con rebaño, hacia 1903. Reproducción de Bonhams (lote 20), vía Wikimedia Commons.", "en": "Joseph Farquharson (1846–1935), winter landscape with sheep, circa 1903. Bonhams reproduction (lot 20), via Wikimedia Commons."}, "url": "https://commons.wikimedia.org/wiki/File:The_Shortening_Winter%27s_Day_is_Near_a_Close.jpg"},
+      citas: [
+        "Toda carne es hierba, según dicen; pero viéndola ahora, ¿quién habría pensado que la señorita Furnivall había sido una mujer tan hermosa?",
+        "¡No dejes que se acerque a esa niña! ¡La atraerá a la muerte!",
+        "¡Lo que se hace en la juventud no se puede deshacer en la vejez!"
+      ],
+      archivos: {"epub": "libros/gaskell-la-historia-de-la-vieja-ninera.epub", "pdf": "libros/gaskell-la-historia-de-la-vieja-ninera.pdf"},
+      fuente: {"texto": "Elizabeth Cleghorn Gaskell, The Old Nurse’s Story, Household Words, Londres, número extraordinario de Navidad, 25 de diciembre de 1852, pp. 11–20 del impreso (DJO, vol. VI, pp. 583–592).", "url": "https://djo.org.uk/indexes/articles/the-old-nurses-story.html"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del relato a partir de la primera publicación de 1852.", "en": "Complete Spanish translation based on the story’s first publication in 1852."},
+      parecidos: ["dickens-el-cantico-de-navidad", "dickens-the-haunted-man", "gaskell-the-grey-woman"]
     }
   ],
 

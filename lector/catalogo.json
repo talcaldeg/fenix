@@ -9412,6 +9412,16 @@
    "portada": "img/portadas/wells-los-primeros-hombres-en-la-luna.jpg"
   },
   {
+   "id": "gaskell-la-historia-de-la-vieja-ninera",
+   "idioma": "es",
+   "titulo": "La historia de la vieja niñera",
+   "autor": "Elizabeth Cleghorn Gaskell",
+   "epub": "libros/gaskell-la-historia-de-la-vieja-ninera.epub",
+   "bytes": 441940,
+   "sha": "e17d699d84593dbab9c8220254fa048a74852b3c24372456eba20e93523bd9d4",
+   "portada": "img/portadas/gaskell-la-historia-de-la-vieja-ninera.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
