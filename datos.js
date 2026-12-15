@@ -30,7 +30,7 @@
 //   libre (p. ej. una fotografía CC BY-SA de Commons): aviso dice la licencia.
 
 window.FENIX = {
-  actualizado: "14-dic-2026", // poner la fecha al cambiar el catálogo
+  actualizado: "15-dic-2026", // poner la fecha al cambiar el catálogo
   contacto: {
     // Destino de los formularios (FormSubmit). Cambiarlo aquí si se usa otra casilla.
     formularios: "https://formsubmit.co/ajax/talcaldeg@gmail.com",
@@ -32480,6 +32480,28 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Los dieciséis cuentos del libro de 1918, con sus dedicatorias, epígrafes e índice. Se excluyen el prólogo y el apéndice crítico escritos por terceros.", "en": "All sixteen stories from the 1918 collection, with dedications, epigraphs, and contents. The original preface and critical appendix by other writers are not included."},
       parecidos: ["palma-tradiciones-peruanas", "lillo-el-grisu", "quiroga-cuentos-de-amor-de-locura-y-de-muerte"]
+    },
+    {
+      id: "wells-los-primeros-hombres-en-la-luna",
+      titulo: "Los primeros hombres en la Luna",
+      autor: "H. G. Wells",
+      anio: "1901",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Bedford, un escritor en apuros, conoce a un inventor que ha descubierto una sustancia capaz de aislar la gravitación. Viajan a la Luna en una esfera y encuentran, bajo una superficie que parecía muerta, una civilización que los obliga a replantearse qué esperan del viaje. Mientras uno piensa en el oro y en el regreso, el otro quiere comprender a sus habitantes.", "en": "Bedford, a writer in financial trouble, meets an inventor who has discovered a substance that can screen off gravity. They travel to the Moon in a sphere and find beneath its seemingly lifeless surface a civilization that forces them to rethink what they expect from the voyage. One sets his sights on gold and getting home; the other wants to understand the inhabitants."},
+      porque: {"es": "Para quien disfruta de las aventuras en las que dos compañeros miran la misma cosa y ven algo distinto. Las láminas de Shepperson acompañan el paso de la exploración cómica al extrañamiento, mientras que la conversación final invita a mirar las costumbres terrestres con ojos ajenos.", "en": "For readers who enjoy adventures in which two companions look at the same thing and see something different. Shepperson's plates follow the story from comic exploration into strangeness, while the final conversation lets us see earthly customs through unfamiliar eyes."},
+      imagen: {"src": "img/portadas/wells-los-primeros-hombres-en-la-luna.jpg", "credito": {"es": "Claude Allin Shepperson, «El Gran Lunar», lámina frente a la p. 322, 1901", "en": "Claude Allin Shepperson, “The Grand Lunar”, plate facing p. 322, 1901"}, "url": "https://commons.wikimedia.org/wiki/File:First_Men_in_the_Moon_(1901)_fp322.jpg"},
+      citas: [
+        "Si el mundo no quiere tomarla por verdadera, puede tomarla por ficción.",
+        "El ojo lunar no solo es extraordinariamente sensible a la luz que vemos los hombres: también ve el calor",
+        "Era grandioso. Era lastimoso. Uno se olvidaba de la sala y de la multitud."
+      ],
+      archivos: {"epub": "libros/wells-los-primeros-hombres-en-la-luna.epub", "pdf": "libros/wells-los-primeros-hombres-en-la-luna.pdf"},
+      fuente: {"texto": "H. G. Wells, The First Men in the Moon, Londres, George Newnes, 1901; primera edición ilustrada en volumen.", "url": "https://www.gutenberg.org/ebooks/52501"},
+      delibris: {"valor":5,"genero":"Literatura","url":"https://www.delibris.org/es/los-primeros-hombres-en-la-luna"},
+      editorial: {"es": "Traducción castellana de la primera edición ilustrada en volumen, con las láminas originales de Claude Allin Shepperson.", "en": "Spanish translation of the first illustrated book edition, with Claude Allin Shepperson's original plates."},
+      parecidos: ["verne-la-isla-misteriosa", "swift-los-viajes-de-gulliver", "verne-la-vuelta-al-mundo-en-80-dias"]
     }
   ],
 

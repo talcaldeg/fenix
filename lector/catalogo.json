@@ -2,286 +2,6 @@
  "formato": 1,
  "libros": [
   {
-   "id": "edwards-la-fronda-aristocratica-en-chile",
-   "idioma": "es",
-   "titulo": "La fronda aristocrática en Chile",
-   "autor": "Alberto Edwards",
-   "epub": "libros/edwards-la-fronda-aristocratica-en-chile.epub",
-   "bytes": 1190356,
-   "sha": "6c09c697af4626cd97f14df3fca60ae670741aa5452d0c5430a72fe44a97999d",
-   "portada": "img/portadas/edwards-la-fronda-aristocratica-en-chile.jpg"
-  },
-  {
-   "id": "valdelomar-el-caballero-carmelo",
-   "idioma": "es",
-   "titulo": "El caballero Carmelo: cuentos",
-   "autor": "Abraham Valdelomar",
-   "epub": "libros/valdelomar-el-caballero-carmelo.epub",
-   "bytes": 461807,
-   "sha": "ffa1029a0c8b7d8cc0e2364a67b1f311d55cd1f7f09f3ac64ae363b72ab7fc58",
-   "portada": "img/portadas/valdelomar-el-caballero-carmelo.jpg"
-  },
-  {
-   "id": "addison-la-vision-de-mirza",
-   "idioma": "es",
-   "titulo": "La visión de Mirza",
-   "autor": "Joseph Addison",
-   "epub": "libros/addison-la-vision-de-mirza.epub",
-   "bytes": 542491,
-   "sha": "2c5f0fb89ba56272c4272ac213c90d8a50cfbe3df2b29ca7bc3668ee9261a26b",
-   "portada": "img/portadas/addison-la-vision-de-mirza.jpg"
-  },
-  {
-   "id": "alas-el-duo-de-la-tos",
-   "idioma": "es",
-   "titulo": "El dúo de la tos",
-   "autor": "Leopoldo Alas «Clarín»",
-   "epub": "libros/alas-el-duo-de-la-tos.epub",
-   "bytes": 357491,
-   "sha": "f728ae3829aef4edfb770d9bc44262f8e5c0cd753371e4030b476f8c5845bbdd",
-   "portada": "img/portadas/alas-el-duo-de-la-tos.jpg"
-  },
-  {
-   "id": "andersen-el-ultimo-sueno-del-viejo-roble",
-   "idioma": "es",
-   "titulo": "El último sueño del viejo roble",
-   "autor": "Hans Christian Andersen",
-   "epub": "libros/andersen-el-ultimo-sueno-del-viejo-roble.epub",
-   "bytes": 479595,
-   "sha": "c85875b782b8708eacd282ea2032654d79084f57c9bc83ee55ec52d3de19b8b1",
-   "portada": "img/portadas/andersen-el-ultimo-sueno-del-viejo-roble.jpg"
-  },
-  {
-   "id": "ciceron-defensa-del-poeta-arquias",
-   "idioma": "es",
-   "titulo": "En defensa del poeta Arquías",
-   "autor": "Marco Tulio Cicerón",
-   "epub": "libros/ciceron-defensa-del-poeta-arquias.epub",
-   "bytes": 500068,
-   "sha": "7e0d6e6dd80665e1782cef963fc614dd8d934f5805b0162f6640e1331e80acb2",
-   "portada": "img/portadas/ciceron-defensa-del-poeta-arquias.jpg"
-  },
-  {
-   "id": "dickens-la-navidad-a-medida-que-envejecemos",
-   "idioma": "es",
-   "titulo": "La Navidad a medida que envejecemos",
-   "autor": "Charles Dickens",
-   "epub": "libros/dickens-la-navidad-a-medida-que-envejecemos.epub",
-   "bytes": 418786,
-   "sha": "c56a688c1ce445d19161b24e617533c1a152fe274cadaa952aaccafb33b47907",
-   "portada": "img/portadas/dickens-la-navidad-a-medida-que-envejecemos.jpg"
-  },
-  {
-   "id": "dickens-los-siete-viajeros-pobres",
-   "idioma": "es",
-   "titulo": "Los siete viajeros pobres",
-   "autor": "Charles Dickens",
-   "epub": "libros/dickens-los-siete-viajeros-pobres.epub",
-   "bytes": 552991,
-   "sha": "5eb9a39b53da23905373e156c874e8c6c327ef4ea7e1764f18ae97097c3d9afe",
-   "portada": "img/portadas/dickens-los-siete-viajeros-pobres.jpg"
-  },
-  {
-   "id": "gutierrez-najera-historia-de-un-peso-falso",
-   "idioma": "es",
-   "titulo": "Historia de un peso falso",
-   "autor": "Manuel Gutiérrez Nájera",
-   "epub": "libros/gutierrez-najera-historia-de-un-peso-falso.epub",
-   "bytes": 469414,
-   "sha": "727268bcb438923d1b3546ef8802cbf1f9c0243ab4a937e65cfb86d31fa550fb",
-   "portada": "img/portadas/gutierrez-najera-historia-de-un-peso-falso.jpg"
-  },
-  {
-   "id": "hawthorne-el-gran-rostro-de-piedra",
-   "idioma": "es",
-   "titulo": "El gran rostro de piedra",
-   "autor": "Nathaniel Hawthorne",
-   "epub": "libros/hawthorne-el-gran-rostro-de-piedra.epub",
-   "bytes": 452604,
-   "sha": "3077221f16fb107ebe0a3242d2268a0ca5835070a8765f4c047da17420f2880c",
-   "portada": "img/portadas/hawthorne-el-gran-rostro-de-piedra.jpg"
-  },
-  {
-   "id": "johnson-carta-a-lord-chesterfield",
-   "idioma": "es",
-   "titulo": "Carta a lord Chesterfield",
-   "autor": "Samuel Johnson",
-   "epub": "libros/johnson-carta-a-lord-chesterfield.epub",
-   "bytes": 394090,
-   "sha": "4d738b664892731f957dfcd190a49062894c86b94eb073da9c673c85f19ad12a",
-   "portada": "img/portadas/johnson-carta-a-lord-chesterfield.jpg"
-  },
-  {
-   "id": "lillo-el-grisu",
-   "idioma": "es",
-   "titulo": "El grisú",
-   "autor": "Baldomero Lillo",
-   "epub": "libros/lillo-el-grisu.epub",
-   "bytes": 394087,
-   "sha": "cc8c99247bca9cb5ca557fa8e5f505fc24923dedb9ef853081510326bee0e77a",
-   "portada": "img/portadas/lillo-el-grisu.jpg"
-  },
-  {
-   "id": "lindsay-don-martin-de-gomez",
-   "idioma": "es",
-   "titulo": "Don Martín de Gómez",
-   "autor": "Santiago Lindsay Font",
-   "epub": "libros/lindsay-don-martin-de-gomez.epub",
-   "bytes": 444886,
-   "sha": "0875766ededfd25883f3c9f39784f23ca1ed803b65c6b7aad6f0587457009759",
-   "portada": "img/portadas/lindsay-don-martin-de-gomez.jpg"
-  },
-  {
-   "id": "martinez-de-la-rosa-la-conjuracion-de-venecia",
-   "idioma": "es",
-   "titulo": "La conjuración de Venecia, año de 1310",
-   "autor": "Francisco Martínez de la Rosa",
-   "epub": "libros/martinez-de-la-rosa-la-conjuracion-de-venecia.epub",
-   "bytes": 478089,
-   "sha": "e2ab7d64ac7e5dc6da64d2ea8234dbddfcccc2247a3df2edc7f0322c857b9d94",
-   "portada": "img/portadas/martinez-de-la-rosa-la-conjuracion-de-venecia.jpg"
-  },
-  {
-   "id": "o-henry-el-regalo-de-los-reyes-magos",
-   "idioma": "es",
-   "titulo": "El regalo de los Reyes Magos",
-   "autor": "O. Henry",
-   "epub": "libros/o-henry-el-regalo-de-los-reyes-magos.epub",
-   "bytes": 431847,
-   "sha": "5661199afb2f15198bb1a5ab4f2e82265b56e16e1fdab66cd989fb9c48da0776",
-   "portada": "img/portadas/o-henry-el-regalo-de-los-reyes-magos.jpg"
-  },
-  {
-   "id": "prado-ensayos-sobre-la-arquitectura-y-la-poesia",
-   "idioma": "es",
-   "titulo": "Ensayos sobre la arquitectura y la poesía",
-   "autor": "Pedro Prado",
-   "epub": "libros/prado-ensayos-sobre-la-arquitectura-y-la-poesia.epub",
-   "bytes": 371235,
-   "sha": "17275d54992b2627fae2a2a54d22cd48707f1ccb28554a39d6258675f1e236e3",
-   "portada": "img/portadas/prado-ensayos-sobre-la-arquitectura-y-la-poesia.jpg"
-  },
-  {
-   "id": "tolstoi-las-tres-preguntas",
-   "idioma": "es",
-   "titulo": "Las tres preguntas",
-   "autor": "León Tolstói",
-   "epub": "libros/tolstoi-las-tres-preguntas.epub",
-   "bytes": 420522,
-   "sha": "4d7e3f4847987b69939b877dfcbb3b21f3ba42bc0ba64687668d3ace28722eb1",
-   "portada": "img/portadas/tolstoi-las-tres-preguntas.jpg"
-  },
-  {
-   "id": "wilde-el-gigante-egoista",
-   "idioma": "es",
-   "titulo": "El gigante egoísta",
-   "autor": "Oscar Wilde",
-   "epub": "libros/wilde-el-gigante-egoista.epub",
-   "bytes": 418043,
-   "sha": "bb589c754ffe35181e41fa3e1c93eab9545e76a1ac5e166f22c3d292e33a36e0",
-   "portada": "img/portadas/wilde-el-gigante-egoista.jpg"
-  },
-  {
-   "id": "gogol-diario-de-un-loco",
-   "idioma": "es",
-   "titulo": "Diario de un loco",
-   "autor": "Nikolái Gógol",
-   "epub": "libros/gogol-diario-de-un-loco.epub",
-   "bytes": 398078,
-   "sha": "0e6e4b910c3831f3e4fe81df6aab56bb1eef0f4e59ace9c92b3e281e7e7b37a7",
-   "portada": "img/portadas/gogol-diario-de-un-loco.jpg"
-  },
-  {
-   "id": "gogol-el-capote",
-   "idioma": "es",
-   "titulo": "El capote",
-   "autor": "Nikolái Gógol",
-   "epub": "libros/gogol-el-capote.epub",
-   "bytes": 400965,
-   "sha": "e2fd2939f5530bae6e7d22256aed604a9922caed8fb038f6ce2310911321bbab",
-   "portada": "img/portadas/gogol-el-capote.jpg"
-  },
-  {
-   "id": "gogol-la-nariz",
-   "idioma": "es",
-   "titulo": "La nariz",
-   "autor": "Nikolái Gógol",
-   "epub": "libros/gogol-la-nariz.epub",
-   "bytes": 459579,
-   "sha": "7158c944d8e6f04dc4d130d89fb132158626d3b8711a95fbb5c79fcc4bfadeed",
-   "portada": "img/portadas/gogol-la-nariz.jpg"
-  },
-  {
-   "id": "machado-el-alienista",
-   "idioma": "es",
-   "titulo": "El alienista",
-   "autor": "Machado de Assis",
-   "epub": "libros/machado-el-alienista.epub",
-   "bytes": 481907,
-   "sha": "0216521d2034a13fd3c84032c9baa5ac85dca4a666f7cd15a08aa9c74f5c7a06",
-   "portada": "img/portadas/machado-el-alienista.jpg"
-  },
-  {
-   "id": "plauto-los-cautivos",
-   "idioma": "es",
-   "titulo": "Los cautivos (Captivi)",
-   "autor": "Tito Macio Plauto",
-   "epub": "libros/plauto-los-cautivos.epub",
-   "bytes": 400708,
-   "sha": "f444fa0bb8562e7fb19b62bf9bf170005a4eccc2b1948fb5757a413c18b4500e",
-   "portada": "img/portadas/plauto-los-cautivos.jpg"
-  },
-  {
-   "id": "wilde-un-marido-ideal",
-   "idioma": "es",
-   "titulo": "Un marido ideal",
-   "autor": "Oscar Wilde",
-   "epub": "libros/wilde-un-marido-ideal.epub",
-   "bytes": 462193,
-   "sha": "5361830f79e32e9a81bd346b34f743a319f237662352a0a9d6fefc8f03df1251",
-   "portada": "img/portadas/wilde-un-marido-ideal.jpg"
-  },
-  {
-   "id": "alarcon-ganar-amigos",
-   "idioma": "es",
-   "titulo": "Ganar amigos",
-   "autor": "Juan Ruiz de Alarcón",
-   "epub": "libros/alarcon-ganar-amigos.epub",
-   "bytes": 545900,
-   "sha": "86e8c2a985a107da300bdd295beb9f8fea69c4ced08eb963adcf20c9bbe1ca20",
-   "portada": "img/portadas/alarcon-ganar-amigos.jpg"
-  },
-  {
-   "id": "chejov-la-sala-numero-seis",
-   "idioma": "es",
-   "titulo": "La sala número seis",
-   "autor": "Antón Chéjov",
-   "epub": "libros/chejov-la-sala-numero-seis.epub",
-   "bytes": 595114,
-   "sha": "f359fa92833973cac47da19c283e5ab3cfaf53113d2e7b05c90936c10e3aef55",
-   "portada": "img/portadas/chejov-la-sala-numero-seis.jpg"
-  },
-  {
-   "id": "hale-el-hombre-sin-patria",
-   "idioma": "es",
-   "titulo": "El hombre sin patria",
-   "autor": "Edward Everett Hale",
-   "epub": "libros/hale-el-hombre-sin-patria.epub",
-   "bytes": 431769,
-   "sha": "548d6b2f90bf7eebd483e86a7c7f48ba32b421bf9b95be878d1db66caf94585e",
-   "portada": "img/portadas/hale-el-hombre-sin-patria.jpg"
-  },
-  {
-   "id": "poe-william-wilson",
-   "idioma": "es",
-   "titulo": "William Wilson",
-   "autor": "Edgar Allan Poe",
-   "epub": "libros/poe-william-wilson.epub",
-   "bytes": 465177,
-   "sha": "55abb91d6293a6863cb178ea785490e996610040ab00fac327e44b577899e6cb",
-   "portada": "img/portadas/poe-william-wilson.jpg"
-  },
-  {
    "id": "ribadeneyra-flos-sanctorum",
    "idioma": "es",
    "titulo": "Flos sanctorum",
@@ -9400,6 +9120,296 @@
    "bytes": 1082698,
    "sha": "e33c448597f2c6d61b2d14a159c1d09115d5da567710e8bb03ecd5599f0efc29",
    "portada": "img/portadas/zigzag-san-eugenio-1911.jpg"
+  },
+  {
+   "id": "chejov-la-sala-numero-seis",
+   "idioma": "es",
+   "titulo": "La sala número seis",
+   "autor": "Antón Chéjov",
+   "epub": "libros/chejov-la-sala-numero-seis.epub",
+   "bytes": 595114,
+   "sha": "f359fa92833973cac47da19c283e5ab3cfaf53113d2e7b05c90936c10e3aef55",
+   "portada": "img/portadas/chejov-la-sala-numero-seis.jpg"
+  },
+  {
+   "id": "hale-el-hombre-sin-patria",
+   "idioma": "es",
+   "titulo": "El hombre sin patria",
+   "autor": "Edward Everett Hale",
+   "epub": "libros/hale-el-hombre-sin-patria.epub",
+   "bytes": 431769,
+   "sha": "548d6b2f90bf7eebd483e86a7c7f48ba32b421bf9b95be878d1db66caf94585e",
+   "portada": "img/portadas/hale-el-hombre-sin-patria.jpg"
+  },
+  {
+   "id": "poe-william-wilson",
+   "idioma": "es",
+   "titulo": "William Wilson",
+   "autor": "Edgar Allan Poe",
+   "epub": "libros/poe-william-wilson.epub",
+   "bytes": 465177,
+   "sha": "55abb91d6293a6863cb178ea785490e996610040ab00fac327e44b577899e6cb",
+   "portada": "img/portadas/poe-william-wilson.jpg"
+  },
+  {
+   "id": "gogol-diario-de-un-loco",
+   "idioma": "es",
+   "titulo": "Diario de un loco",
+   "autor": "Nikolái Gógol",
+   "epub": "libros/gogol-diario-de-un-loco.epub",
+   "bytes": 398078,
+   "sha": "0e6e4b910c3831f3e4fe81df6aab56bb1eef0f4e59ace9c92b3e281e7e7b37a7",
+   "portada": "img/portadas/gogol-diario-de-un-loco.jpg"
+  },
+  {
+   "id": "gogol-el-capote",
+   "idioma": "es",
+   "titulo": "El capote",
+   "autor": "Nikolái Gógol",
+   "epub": "libros/gogol-el-capote.epub",
+   "bytes": 400965,
+   "sha": "e2fd2939f5530bae6e7d22256aed604a9922caed8fb038f6ce2310911321bbab",
+   "portada": "img/portadas/gogol-el-capote.jpg"
+  },
+  {
+   "id": "gogol-la-nariz",
+   "idioma": "es",
+   "titulo": "La nariz",
+   "autor": "Nikolái Gógol",
+   "epub": "libros/gogol-la-nariz.epub",
+   "bytes": 459579,
+   "sha": "7158c944d8e6f04dc4d130d89fb132158626d3b8711a95fbb5c79fcc4bfadeed",
+   "portada": "img/portadas/gogol-la-nariz.jpg"
+  },
+  {
+   "id": "machado-el-alienista",
+   "idioma": "es",
+   "titulo": "El alienista",
+   "autor": "Machado de Assis",
+   "epub": "libros/machado-el-alienista.epub",
+   "bytes": 481907,
+   "sha": "0216521d2034a13fd3c84032c9baa5ac85dca4a666f7cd15a08aa9c74f5c7a06",
+   "portada": "img/portadas/machado-el-alienista.jpg"
+  },
+  {
+   "id": "plauto-los-cautivos",
+   "idioma": "es",
+   "titulo": "Los cautivos (Captivi)",
+   "autor": "Tito Macio Plauto",
+   "epub": "libros/plauto-los-cautivos.epub",
+   "bytes": 400708,
+   "sha": "f444fa0bb8562e7fb19b62bf9bf170005a4eccc2b1948fb5757a413c18b4500e",
+   "portada": "img/portadas/plauto-los-cautivos.jpg"
+  },
+  {
+   "id": "wilde-un-marido-ideal",
+   "idioma": "es",
+   "titulo": "Un marido ideal",
+   "autor": "Oscar Wilde",
+   "epub": "libros/wilde-un-marido-ideal.epub",
+   "bytes": 462193,
+   "sha": "5361830f79e32e9a81bd346b34f743a319f237662352a0a9d6fefc8f03df1251",
+   "portada": "img/portadas/wilde-un-marido-ideal.jpg"
+  },
+  {
+   "id": "alarcon-ganar-amigos",
+   "idioma": "es",
+   "titulo": "Ganar amigos",
+   "autor": "Juan Ruiz de Alarcón",
+   "epub": "libros/alarcon-ganar-amigos.epub",
+   "bytes": 545900,
+   "sha": "86e8c2a985a107da300bdd295beb9f8fea69c4ced08eb963adcf20c9bbe1ca20",
+   "portada": "img/portadas/alarcon-ganar-amigos.jpg"
+  },
+  {
+   "id": "addison-la-vision-de-mirza",
+   "idioma": "es",
+   "titulo": "La visión de Mirza",
+   "autor": "Joseph Addison",
+   "epub": "libros/addison-la-vision-de-mirza.epub",
+   "bytes": 542491,
+   "sha": "2c5f0fb89ba56272c4272ac213c90d8a50cfbe3df2b29ca7bc3668ee9261a26b",
+   "portada": "img/portadas/addison-la-vision-de-mirza.jpg"
+  },
+  {
+   "id": "alas-el-duo-de-la-tos",
+   "idioma": "es",
+   "titulo": "El dúo de la tos",
+   "autor": "Leopoldo Alas «Clarín»",
+   "epub": "libros/alas-el-duo-de-la-tos.epub",
+   "bytes": 357491,
+   "sha": "f728ae3829aef4edfb770d9bc44262f8e5c0cd753371e4030b476f8c5845bbdd",
+   "portada": "img/portadas/alas-el-duo-de-la-tos.jpg"
+  },
+  {
+   "id": "andersen-el-ultimo-sueno-del-viejo-roble",
+   "idioma": "es",
+   "titulo": "El último sueño del viejo roble",
+   "autor": "Hans Christian Andersen",
+   "epub": "libros/andersen-el-ultimo-sueno-del-viejo-roble.epub",
+   "bytes": 479595,
+   "sha": "c85875b782b8708eacd282ea2032654d79084f57c9bc83ee55ec52d3de19b8b1",
+   "portada": "img/portadas/andersen-el-ultimo-sueno-del-viejo-roble.jpg"
+  },
+  {
+   "id": "ciceron-defensa-del-poeta-arquias",
+   "idioma": "es",
+   "titulo": "En defensa del poeta Arquías",
+   "autor": "Marco Tulio Cicerón",
+   "epub": "libros/ciceron-defensa-del-poeta-arquias.epub",
+   "bytes": 500068,
+   "sha": "7e0d6e6dd80665e1782cef963fc614dd8d934f5805b0162f6640e1331e80acb2",
+   "portada": "img/portadas/ciceron-defensa-del-poeta-arquias.jpg"
+  },
+  {
+   "id": "dickens-la-navidad-a-medida-que-envejecemos",
+   "idioma": "es",
+   "titulo": "La Navidad a medida que envejecemos",
+   "autor": "Charles Dickens",
+   "epub": "libros/dickens-la-navidad-a-medida-que-envejecemos.epub",
+   "bytes": 418786,
+   "sha": "c56a688c1ce445d19161b24e617533c1a152fe274cadaa952aaccafb33b47907",
+   "portada": "img/portadas/dickens-la-navidad-a-medida-que-envejecemos.jpg"
+  },
+  {
+   "id": "dickens-los-siete-viajeros-pobres",
+   "idioma": "es",
+   "titulo": "Los siete viajeros pobres",
+   "autor": "Charles Dickens",
+   "epub": "libros/dickens-los-siete-viajeros-pobres.epub",
+   "bytes": 552991,
+   "sha": "5eb9a39b53da23905373e156c874e8c6c327ef4ea7e1764f18ae97097c3d9afe",
+   "portada": "img/portadas/dickens-los-siete-viajeros-pobres.jpg"
+  },
+  {
+   "id": "gutierrez-najera-historia-de-un-peso-falso",
+   "idioma": "es",
+   "titulo": "Historia de un peso falso",
+   "autor": "Manuel Gutiérrez Nájera",
+   "epub": "libros/gutierrez-najera-historia-de-un-peso-falso.epub",
+   "bytes": 469414,
+   "sha": "727268bcb438923d1b3546ef8802cbf1f9c0243ab4a937e65cfb86d31fa550fb",
+   "portada": "img/portadas/gutierrez-najera-historia-de-un-peso-falso.jpg"
+  },
+  {
+   "id": "hawthorne-el-gran-rostro-de-piedra",
+   "idioma": "es",
+   "titulo": "El gran rostro de piedra",
+   "autor": "Nathaniel Hawthorne",
+   "epub": "libros/hawthorne-el-gran-rostro-de-piedra.epub",
+   "bytes": 452604,
+   "sha": "3077221f16fb107ebe0a3242d2268a0ca5835070a8765f4c047da17420f2880c",
+   "portada": "img/portadas/hawthorne-el-gran-rostro-de-piedra.jpg"
+  },
+  {
+   "id": "johnson-carta-a-lord-chesterfield",
+   "idioma": "es",
+   "titulo": "Carta a lord Chesterfield",
+   "autor": "Samuel Johnson",
+   "epub": "libros/johnson-carta-a-lord-chesterfield.epub",
+   "bytes": 394090,
+   "sha": "4d738b664892731f957dfcd190a49062894c86b94eb073da9c673c85f19ad12a",
+   "portada": "img/portadas/johnson-carta-a-lord-chesterfield.jpg"
+  },
+  {
+   "id": "lillo-el-grisu",
+   "idioma": "es",
+   "titulo": "El grisú",
+   "autor": "Baldomero Lillo",
+   "epub": "libros/lillo-el-grisu.epub",
+   "bytes": 394087,
+   "sha": "cc8c99247bca9cb5ca557fa8e5f505fc24923dedb9ef853081510326bee0e77a",
+   "portada": "img/portadas/lillo-el-grisu.jpg"
+  },
+  {
+   "id": "lindsay-don-martin-de-gomez",
+   "idioma": "es",
+   "titulo": "Don Martín de Gómez",
+   "autor": "Santiago Lindsay Font",
+   "epub": "libros/lindsay-don-martin-de-gomez.epub",
+   "bytes": 444886,
+   "sha": "0875766ededfd25883f3c9f39784f23ca1ed803b65c6b7aad6f0587457009759",
+   "portada": "img/portadas/lindsay-don-martin-de-gomez.jpg"
+  },
+  {
+   "id": "martinez-de-la-rosa-la-conjuracion-de-venecia",
+   "idioma": "es",
+   "titulo": "La conjuración de Venecia, año de 1310",
+   "autor": "Francisco Martínez de la Rosa",
+   "epub": "libros/martinez-de-la-rosa-la-conjuracion-de-venecia.epub",
+   "bytes": 478089,
+   "sha": "e2ab7d64ac7e5dc6da64d2ea8234dbddfcccc2247a3df2edc7f0322c857b9d94",
+   "portada": "img/portadas/martinez-de-la-rosa-la-conjuracion-de-venecia.jpg"
+  },
+  {
+   "id": "o-henry-el-regalo-de-los-reyes-magos",
+   "idioma": "es",
+   "titulo": "El regalo de los Reyes Magos",
+   "autor": "O. Henry",
+   "epub": "libros/o-henry-el-regalo-de-los-reyes-magos.epub",
+   "bytes": 431847,
+   "sha": "5661199afb2f15198bb1a5ab4f2e82265b56e16e1fdab66cd989fb9c48da0776",
+   "portada": "img/portadas/o-henry-el-regalo-de-los-reyes-magos.jpg"
+  },
+  {
+   "id": "prado-ensayos-sobre-la-arquitectura-y-la-poesia",
+   "idioma": "es",
+   "titulo": "Ensayos sobre la arquitectura y la poesía",
+   "autor": "Pedro Prado",
+   "epub": "libros/prado-ensayos-sobre-la-arquitectura-y-la-poesia.epub",
+   "bytes": 371235,
+   "sha": "17275d54992b2627fae2a2a54d22cd48707f1ccb28554a39d6258675f1e236e3",
+   "portada": "img/portadas/prado-ensayos-sobre-la-arquitectura-y-la-poesia.jpg"
+  },
+  {
+   "id": "tolstoi-las-tres-preguntas",
+   "idioma": "es",
+   "titulo": "Las tres preguntas",
+   "autor": "León Tolstói",
+   "epub": "libros/tolstoi-las-tres-preguntas.epub",
+   "bytes": 420522,
+   "sha": "4d7e3f4847987b69939b877dfcbb3b21f3ba42bc0ba64687668d3ace28722eb1",
+   "portada": "img/portadas/tolstoi-las-tres-preguntas.jpg"
+  },
+  {
+   "id": "wilde-el-gigante-egoista",
+   "idioma": "es",
+   "titulo": "El gigante egoísta",
+   "autor": "Oscar Wilde",
+   "epub": "libros/wilde-el-gigante-egoista.epub",
+   "bytes": 418043,
+   "sha": "bb589c754ffe35181e41fa3e1c93eab9545e76a1ac5e166f22c3d292e33a36e0",
+   "portada": "img/portadas/wilde-el-gigante-egoista.jpg"
+  },
+  {
+   "id": "edwards-la-fronda-aristocratica-en-chile",
+   "idioma": "es",
+   "titulo": "La fronda aristocrática en Chile",
+   "autor": "Alberto Edwards",
+   "epub": "libros/edwards-la-fronda-aristocratica-en-chile.epub",
+   "bytes": 1190356,
+   "sha": "6c09c697af4626cd97f14df3fca60ae670741aa5452d0c5430a72fe44a97999d",
+   "portada": "img/portadas/edwards-la-fronda-aristocratica-en-chile.jpg"
+  },
+  {
+   "id": "valdelomar-el-caballero-carmelo",
+   "idioma": "es",
+   "titulo": "El caballero Carmelo: cuentos",
+   "autor": "Abraham Valdelomar",
+   "epub": "libros/valdelomar-el-caballero-carmelo.epub",
+   "bytes": 461807,
+   "sha": "ffa1029a0c8b7d8cc0e2364a67b1f311d55cd1f7f09f3ac64ae363b72ab7fc58",
+   "portada": "img/portadas/valdelomar-el-caballero-carmelo.jpg"
+  },
+  {
+   "id": "wells-los-primeros-hombres-en-la-luna",
+   "idioma": "es",
+   "titulo": "Los primeros hombres en la Luna",
+   "autor": "H. G. Wells",
+   "epub": "libros/wells-los-primeros-hombres-en-la-luna.epub",
+   "bytes": 966381,
+   "sha": "19aa4224248b0e7b889eb1e21389de8f648ebb3f9f518f8f74e085c78c5d19ad",
+   "portada": "img/portadas/wells-los-primeros-hombres-en-la-luna.jpg"
   },
   {
    "id": "imitacion-de-cristo",
