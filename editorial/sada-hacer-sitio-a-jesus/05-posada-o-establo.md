@@ -1,6 +1,6 @@
 ## 5. Posada o establo
 
-*II. Belén*
+*Segunda parte: Belén*
 
 ### Mirar con el corazón
 
@@ -20,7 +20,7 @@ Se ha comparado ese misterio con el paso de la luz a través del cristal.[^crist
 
 Podía haber lugar para otros viajeros o para gente que llevaba sus mercancías. El evangelista dice que faltó un lugar para ellos. Piensa en esa precisión. Quizá nosotros también tendríamos sitio para muchas visitas y nos faltaría justamente el sitio que buscan José y María. San Josemaría decía que Jesús sigue buscando posada en nuestro corazón.[^posada] ¿Qué encuentra cuando llega al mío?
 
-Imagínate la posada llena de gente. Se habla de negocios y de los intereses que han llevado allí a unos y a otros. Hay ruido y cada cual está pendiente de lo suyo. Una mujer a punto de dar a luz tendría difícil encontrar recogimiento en aquel sitio. Si esa posada se parece a mi corazón, voy a tener que mirar quiénes ocupan el espacio. A lo mejor me he llenado de conversaciones que sigo sosteniendo en mi cabeza mucho después de que hayan terminado. Me distraen multitud de asuntos que se presentan como urgentes y acaban por no dejarme escuchar.
+Imagínate la posada llena de gente. Se habla de negocios y de los intereses que han llevado allí a unos y a otros. Hay ruido y cada cual está pendiente de lo suyo. A una mujer a punto de dar a luz le costaría encontrar recogimiento en aquel sitio. Si esa posada se parece a mi corazón, voy a tener que mirar quiénes ocupan el espacio. A lo mejor me he llenado de conversaciones que sigo sosteniendo en mi cabeza mucho después de que hayan terminado. Me distraen multitud de asuntos que se presentan como urgentes y acaban por no dejarme escuchar.
 
 El establo puede ser muy pobre. Tiene pocas comodidades y está casi vacío. Allí hay silencio y hay lugar. Lo que importa es que María y José pudieron entrar. ¿Qué quieres encontrar en mí, Señor? Tú ya conoces mi pobreza. Lo que puedo ofrecerte es un corazón libre para que entres, con lo poco que tengo y con todo el deseo de que te quedes.
 

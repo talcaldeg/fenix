@@ -1,6 +1,6 @@
 ## 8. San Esteban Protomártir
 
-*III. Después del nacimiento*
+*Tercera parte: después del nacimiento*
 
 ### Del blanco al rojo
 

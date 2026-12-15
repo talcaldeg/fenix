@@ -1,6 +1,6 @@
 ## 1. En Adviento renovar la alegría de la esperanza
 
-*I. La espera*
+*Primera parte: la espera*
 
 ### El Dios que viene
 
