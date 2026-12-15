@@ -57,8 +57,8 @@
    "titulo": "Jesucristo, vida del alma",
    "autor": "Beato Columba Marmion, O.S.B.",
    "epub": "libros/marmion-jesucristo-vida-del-alma.epub",
-   "bytes": 803209,
-   "sha": "391209288762c488e5e3c134d5c39e4055df865303da55de6abe56761c7770e4",
+   "bytes": 803265,
+   "sha": "d083c7b41d5c206e2eb669ac074db3e3bf2ee233669232af967ce13cc73ed889",
    "portada": "img/portadas/marmion-vida-del-alma.jpg"
   },
   {
@@ -197,8 +197,8 @@
    "titulo": "Hacer sitio a Jesús",
    "autor": "Ricardo Sada Fernández",
    "epub": "libros/sada-hacer-sitio-a-jesus.epub",
-   "bytes": 434938,
-   "sha": "e68efd8fbe8d4612b46a97e22e8432990545720047583a5b60358818d691083f",
+   "bytes": 434947,
+   "sha": "3c5b633be2204b8d34a61f3b503c91bf6255bc3828f3b5ad5b5a3ad1e5e7f76a",
    "portada": "img/portadas/sada-hacer-sitio-a-jesus.jpg"
   },
   {
