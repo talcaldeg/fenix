@@ -801,6 +801,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [El gigante egoísta - Oscar Wilde (1888)](https://talcaldeg.github.io/fenix/libro/wilde-el-gigante-egoista/) - El Gigante vuelve a su castillo, encuentra niños jugando en su jardín y levanta un muro para echarlos. Descarga gratuita en EPUB y PDF.
 - [El caballero Carmelo: cuentos - Abraham Valdelomar (1918)](https://talcaldeg.github.io/fenix/libro/valdelomar-el-caballero-carmelo/) - Los dieciséis cuentos que Abraham Valdelomar reunió en Lima en 1918. Descarga gratuita en EPUB y PDF.
 - [Los primeros hombres en la Luna - H. G. Wells (1901)](https://talcaldeg.github.io/fenix/libro/wells-los-primeros-hombres-en-la-luna/) - Bedford, un escritor en apuros, conoce a un inventor que ha descubierto una sustancia capaz de aislar la gravitación. Descarga gratuita en EPUB y PDF.
+- [La historia de la vieja niñera - Elizabeth Cleghorn Gaskell (1852)](https://talcaldeg.github.io/fenix/libro/gaskell-la-historia-de-la-vieja-ninera/) - Hester acepta criar a Rosamond en la mansión aislada de los Furnivall. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 
