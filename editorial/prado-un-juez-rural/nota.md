@@ -1,0 +1,5 @@
+Esta edición reproduce los veintisiete capítulos de *Un juez rural*, de Pedro Prado, según la primera edición de Editorial Nascimento (Santiago de Chile, 1924, Colección Millaray). Al final se conserva el índice del impreso con sus folios originales; el menú de navegación del libro enlaza a los capítulos de esta edición digital.
+
+El texto se preparó con ayuda de inteligencia artificial y se cotejó con el facsímil de la Biblioteca Nacional de Chile. Se reunieron palabras partidas al fin de una línea o de una página, se corrigieron errores de reconocimiento y se retiraron encabezados, foliación, marcas de cuadernillo y sellos de biblioteca. Se conservaron grafías de época y voces locales. El impreso titula el capítulo de la p. 127 «Querella por injurias»; su índice dice «Querellas por injurias». Esta edición conserva ambas lecturas en sus respectivos lugares.
+
+El texto de Prado y el cuadro de Juan Francisco González están en dominio público. Sólo los aportes editoriales propios que sean licenciables se ofrecen bajo [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es).

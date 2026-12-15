@@ -9422,6 +9422,856 @@
    "portada": "img/portadas/gaskell-la-historia-de-la-vieja-ninera.jpg"
   },
   {
+   "id": "daudet-cabra-seguin",
+   "idioma": "es",
+   "titulo": "La cabra del señor Seguin",
+   "autor": "Alphonse Daudet",
+   "epub": "libros/daudet-cabra-seguin.epub",
+   "bytes": 411987,
+   "sha": "470db7fd075a0583ea56d75ce2b79c25ba17eb5581018900f273a02ef9fdca29",
+   "portada": "img/portadas/daudet-cabra-seguin.jpg"
+  },
+  {
+   "id": "jacobs-la-pata-de-mono",
+   "idioma": "es",
+   "titulo": "La pata de mono",
+   "autor": "W. W. Jacobs",
+   "epub": "libros/jacobs-la-pata-de-mono.epub",
+   "bytes": 876313,
+   "sha": "7e5842d46cd26d3ec08380b4dcaa04825d024402b55166dd4254562d912ef908",
+   "portada": "img/portadas/jacobs-la-pata-de-mono.jpg"
+  },
+  {
+   "id": "tamayo-un-drama-nuevo",
+   "idioma": "es",
+   "titulo": "Un drama nuevo",
+   "autor": "Manuel Tamayo y Baus",
+   "epub": "libros/tamayo-un-drama-nuevo.epub",
+   "bytes": 514669,
+   "sha": "becf652056da663867efdd7dd781f38be6ec053d928aa62deaf2785ba5eaf982",
+   "portada": "img/portadas/tamayo-un-drama-nuevo.jpg"
+  },
+  {
+   "id": "becquer-la-ajorca-de-oro",
+   "idioma": "es",
+   "titulo": "La ajorca de oro",
+   "autor": "Gustavo Adolfo Bécquer",
+   "epub": "libros/becquer-la-ajorca-de-oro.epub",
+   "bytes": 384300,
+   "sha": "2a55702e72b2b9f026059f6ffc3beff37f7864efcc13ac475d5f43a45faf2a7d",
+   "portada": "img/portadas/becquer-la-ajorca-de-oro.jpg"
+  },
+  {
+   "id": "wilde-el-fantasma-de-canterville",
+   "idioma": "es",
+   "titulo": "El fantasma de Canterville",
+   "autor": "Oscar Wilde",
+   "epub": "libros/wilde-el-fantasma-de-canterville.epub",
+   "bytes": 3688591,
+   "sha": "0da9eaa4821d21b650c4f18399a16e48a77f4b484e27a437ad5b3d98511925dc",
+   "portada": "img/portadas/wilde-el-fantasma-de-canterville.jpg"
+  },
+  {
+   "id": "valera-el-espejo-de-matsuyama",
+   "idioma": "es",
+   "titulo": "El espejo de Matsuyama",
+   "autor": "Juan Valera",
+   "epub": "libros/valera-el-espejo-de-matsuyama.epub",
+   "bytes": 431470,
+   "sha": "2930be5a0e9e5984ae5564ee3aa60b901ee9aba5200aa57c0b98887bc5f84791",
+   "portada": "img/portadas/valera-el-espejo-de-matsuyama.jpg"
+  },
+  {
+   "id": "tirso-condenado-por-desconfiado",
+   "idioma": "es",
+   "titulo": "El condenado por desconfiado",
+   "autor": "Atribuido a Tirso de Molina",
+   "epub": "libros/tirso-condenado-por-desconfiado.epub",
+   "bytes": 629563,
+   "sha": "c501c56e43f4d83f60ce876b01385a7b2c985a40541532467ff8f45eaef8b337",
+   "portada": "img/portadas/tirso-condenado-por-desconfiado.jpg"
+  },
+  {
+   "id": "mansfield-la-fiesta-en-el-jardin",
+   "idioma": "es",
+   "titulo": "La fiesta en el jardín",
+   "autor": "Katherine Mansfield",
+   "epub": "libros/mansfield-la-fiesta-en-el-jardin.epub",
+   "bytes": 463149,
+   "sha": "c0ee5f1f9b23a0d807b3f01b72e5aadfbddf7af03df9c086bff4f415f1777982",
+   "portada": "img/portadas/mansfield-la-fiesta-en-el-jardin.jpg"
+  },
+  {
+   "id": "ibsen-casa-de-munecas",
+   "idioma": "es",
+   "titulo": "Casa de muñecas",
+   "autor": "Henrik Ibsen",
+   "epub": "libros/ibsen-casa-de-munecas.epub",
+   "bytes": 424634,
+   "sha": "bdd0a68ef81d17f988e01d3ab47534a6ef4fcbb9b21d3aa940996651a2a5d902",
+   "portada": "img/portadas/ibsen-casa-de-munecas.jpg"
+  },
+  {
+   "id": "wilms-inquietudes-sentimentales",
+   "idioma": "es",
+   "titulo": "Inquietudes sentimentales",
+   "autor": "Teresa Wilms Montt",
+   "epub": "libros/wilms-inquietudes-sentimentales.epub",
+   "bytes": 3062102,
+   "sha": "39dd65591f4209e566e1ee2ffbd29daeb55e618ce019ae65e08b65788249d015",
+   "portada": "img/portadas/wilms-inquietudes-sentimentales.jpg"
+  },
+  {
+   "id": "luco-la-viuda-de-apablaza",
+   "idioma": "es",
+   "titulo": "La viuda de Apablaza",
+   "autor": "Germán Luco Cruchaga",
+   "epub": "libros/luco-la-viuda-de-apablaza.epub",
+   "bytes": 502946,
+   "sha": "aee73be3431f33ccd5f4c965213329cd2188853439a087c0d74c763315dd4dc6",
+   "portada": "img/portadas/luco-la-viuda-de-apablaza.jpg"
+  },
+  {
+   "id": "cervantes-persiles-y-sigismunda",
+   "idioma": "es",
+   "titulo": "Los trabajos de Persiles y Sigismunda",
+   "autor": "Miguel de Cervantes Saavedra",
+   "epub": "libros/cervantes-persiles-y-sigismunda.epub",
+   "bytes": 934374,
+   "sha": "9b1a12ee4481a85b080c5a4e3f95e12da97722f4a5f1dd270844c5150d569dba",
+   "portada": "img/portadas/cervantes-persiles-y-sigismunda.jpg"
+  },
+  {
+   "id": "maupassant-pedro-y-juan",
+   "idioma": "es",
+   "titulo": "Pedro y Juan",
+   "autor": "Guy de Maupassant",
+   "epub": "libros/maupassant-pedro-y-juan.epub",
+   "bytes": 508965,
+   "sha": "3a2f3c0ce0209326bb417778d82c8f48f6d30411fcc25e23ce3c72a3f78fd433",
+   "portada": "img/portadas/maupassant-pedro-y-juan.jpg"
+  },
+  {
+   "id": "wilde-la-importancia-de-llamarse-ernesto",
+   "idioma": "es",
+   "titulo": "La importancia de llamarse Ernesto",
+   "autor": "Oscar Wilde",
+   "epub": "libros/wilde-la-importancia-de-llamarse-ernesto.epub",
+   "bytes": 444565,
+   "sha": "509660dc14b6ad6ecea223ef7ec8755b77506eea66c0074144bf7bacaee1cff1",
+   "portada": "img/portadas/wilde-la-importancia-de-llamarse-ernesto.jpg"
+  },
+  {
+   "id": "tennyson-enoch-arden",
+   "idioma": "es",
+   "titulo": "Enoch Arden",
+   "autor": "Alfred Tennyson",
+   "epub": "libros/tennyson-enoch-arden.epub",
+   "bytes": 3299815,
+   "sha": "d0c8c9430d7f90308437ee0102b24ee57382e38d49c500e8ab7d9999e148fe50",
+   "portada": "img/portadas/tennyson-enoch-arden.jpg"
+  },
+  {
+   "id": "magallanes-moure-facetas",
+   "idioma": "es",
+   "titulo": "Facetas",
+   "autor": "Manuel Magallanes Moure",
+   "epub": "libros/magallanes-moure-facetas.epub",
+   "bytes": 457919,
+   "sha": "d543e955d9c7ef1115af2bd53671300acca05ce9cab5f0fbe1406cbde88191b4",
+   "portada": "img/portadas/magallanes-moure-facetas.jpg"
+  },
+  {
+   "id": "poe-un-descenso-al-maelstrom",
+   "idioma": "es",
+   "titulo": "Un descenso al Maelström",
+   "autor": "Edgar Allan Poe",
+   "epub": "libros/poe-un-descenso-al-maelstrom.epub",
+   "bytes": 337783,
+   "sha": "79741ac6604f104252e936822e3296f7d89b6e40cd3681bf46d8decc3246883f",
+   "portada": "img/portadas/poe-un-descenso-al-maelstrom.jpg"
+  },
+  {
+   "id": "bilbao-iniciativa-de-la-america",
+   "idioma": "es",
+   "titulo": "Iniciativa de la América. Idea de un Congreso Federal de las Repúblicas",
+   "autor": "Francisco Bilbao",
+   "epub": "libros/bilbao-iniciativa-de-la-america.epub",
+   "bytes": 442613,
+   "sha": "7a87fe9f0f2d75403b24597078066d32df7c436b32a6839743d7ebf9be5302d1",
+   "portada": "img/portadas/bilbao-iniciativa-de-la-america.jpg"
+  },
+  {
+   "id": "sand-la-charca-del-diablo",
+   "idioma": "es",
+   "titulo": "La charca del diablo",
+   "autor": "George Sand",
+   "epub": "libros/sand-la-charca-del-diablo.epub",
+   "bytes": 420982,
+   "sha": "5f532a09ff94e4223968b88c363d06662090311e39a4bf5e207163196a936725",
+   "portada": "img/portadas/sand-la-charca-del-diablo.jpg"
+  },
+  {
+   "id": "dhalmar-la-sombra-del-humo-en-el-espejo",
+   "idioma": "es",
+   "titulo": "La sombra del humo en el espejo",
+   "autor": "Augusto D’Halmar",
+   "epub": "libros/dhalmar-la-sombra-del-humo-en-el-espejo.epub",
+   "bytes": 498092,
+   "sha": "e3260619f7b35be1cfc8fdc83f80d51925294abe59007e50675027f6953f6890",
+   "portada": "img/portadas/dhalmar-la-sombra-del-humo-en-el-espejo.jpg"
+  },
+  {
+   "id": "tolstoi-el-prisionero-del-caucaso",
+   "idioma": "es",
+   "titulo": "El prisionero del Cáucaso",
+   "autor": "Lev Tolstói",
+   "epub": "libros/tolstoi-el-prisionero-del-caucaso.epub",
+   "bytes": 376386,
+   "sha": "ee690425e910ec3d3760a3e0171790abdeff79e9727bbd14cf10c8c9652f6ff2",
+   "portada": "img/portadas/tolstoi-el-prisionero-del-caucaso.jpg"
+  },
+  {
+   "id": "moliere-tartufo",
+   "idioma": "es",
+   "titulo": "Tartufo (El hipócrita)",
+   "autor": "Molière",
+   "epub": "libros/moliere-tartufo.epub",
+   "bytes": 560337,
+   "sha": "df150ce1239654a6fc3cdb02861323511af09b3a0548921925c5f32d62277c3d",
+   "portada": "img/portadas/moliere-tartufo.jpg"
+  },
+  {
+   "id": "moliere-el-misantropo",
+   "idioma": "es",
+   "titulo": "El misántropo",
+   "autor": "Molière",
+   "epub": "libros/moliere-el-misantropo.epub",
+   "bytes": 682825,
+   "sha": "058a48af0fe65a690c64209c771879ffc9709c719a6feacf18dbd2d737d7c885",
+   "portada": "img/portadas/moliere-el-misantropo.jpg"
+  },
+  {
+   "id": "platon-hipias-mayor",
+   "idioma": "es",
+   "titulo": "Hipias mayor, o De lo bello",
+   "autor": "Platón",
+   "epub": "libros/platon-hipias-mayor.epub",
+   "bytes": 364134,
+   "sha": "341fea28addcb8f6e4b41cca3c1a7599eaf96d5acccf201564a2209ff760faea",
+   "portada": "img/portadas/platon-hipias-mayor.jpg"
+  },
+  {
+   "id": "platon-hipias-menor",
+   "idioma": "es",
+   "titulo": "Hipias menor, o De la mentira",
+   "autor": "Platón",
+   "epub": "libros/platon-hipias-menor.epub",
+   "bytes": 330896,
+   "sha": "8630de005bcaadee9bae27d4fe89dc9c09a93f23b3f968f3b87eb5c11ca3d7af",
+   "portada": "img/portadas/platon-hipias-menor.jpg"
+  },
+  {
+   "id": "calderon-la-cena-del-rey-baltasar",
+   "idioma": "es",
+   "titulo": "La cena del rey Baltasar",
+   "autor": "Pedro Calderón de la Barca",
+   "epub": "libros/calderon-la-cena-del-rey-baltasar.epub",
+   "bytes": 392068,
+   "sha": "6ca69f9d2a83e774887f917b79733c3397b6171b15dc8ad21553a7a081c2d6d4",
+   "portada": "img/portadas/calderon-la-cena-del-rey-baltasar.jpg"
+  },
+  {
+   "id": "platon-parmenides",
+   "idioma": "es",
+   "titulo": "Parménides, o De las ideas",
+   "autor": "Platón",
+   "epub": "libros/platon-parmenides.epub",
+   "bytes": 416378,
+   "sha": "b59036e54b0706774b1268910a33015f1142e179e75de0e2ae9efb0a5391c9e9",
+   "portada": "img/portadas/platon-parmenides.jpg"
+  },
+  {
+   "id": "becquer-el-rayo-de-luna",
+   "idioma": "es",
+   "titulo": "El rayo de luna",
+   "autor": "Gustavo Adolfo Bécquer",
+   "epub": "libros/becquer-el-rayo-de-luna.epub",
+   "bytes": 439460,
+   "sha": "286d792136c18a6f35b946c0c13672416270b1fa6a3926c381f345625846c35b",
+   "portada": "img/portadas/becquer-el-rayo-de-luna.jpg"
+  },
+  {
+   "id": "sofocles-filoctetes",
+   "idioma": "es",
+   "titulo": "Filoctetes",
+   "autor": "Sófocles",
+   "epub": "libros/sofocles-filoctetes.epub",
+   "bytes": 541774,
+   "sha": "3f4008cc7a0975ec8ffc1e6b4fa25563ab3b4abedb1c7ab7154406a5a45213b1",
+   "portada": "img/portadas/sofocles-filoctetes.jpg"
+  },
+  {
+   "id": "shakespeare-la-noche-de-reyes",
+   "idioma": "es",
+   "titulo": "La noche de Reyes o lo que queráis",
+   "autor": "William Shakespeare",
+   "epub": "libros/shakespeare-la-noche-de-reyes.epub",
+   "bytes": 482471,
+   "sha": "b804cffd2ab9e8ee2f33fc2649ae4358ae934872bb84f3d2d9a3e2a60ff8f450",
+   "portada": "img/portadas/shakespeare-la-noche-de-reyes.jpg"
+  },
+  {
+   "id": "becquer-el-gnomo",
+   "idioma": "es",
+   "titulo": "El gnomo",
+   "autor": "Gustavo Adolfo Bécquer",
+   "epub": "libros/becquer-el-gnomo.epub",
+   "bytes": 510090,
+   "sha": "27be6f83bf9e8ede22675298c947f9272c288fbbd59cc633322ca66b463024db",
+   "portada": "img/portadas/becquer-el-gnomo.jpg"
+  },
+  {
+   "id": "becquer-el-cristo-de-la-calavera",
+   "idioma": "es",
+   "titulo": "El Cristo de la calavera",
+   "autor": "Gustavo Adolfo Bécquer",
+   "epub": "libros/becquer-el-cristo-de-la-calavera.epub",
+   "bytes": 359726,
+   "sha": "97dfd4fecf1fc53328ad38ccafa60eab176d21dacbe5158e545c98699bdd636c",
+   "portada": "img/portadas/becquer-el-cristo-de-la-calavera.jpg"
+  },
+  {
+   "id": "becquer-el-beso",
+   "idioma": "es",
+   "titulo": "El beso",
+   "autor": "Gustavo Adolfo Bécquer",
+   "epub": "libros/becquer-el-beso.epub",
+   "bytes": 434045,
+   "sha": "92526bb5669230bb08f06d0b8fc5277d7d8766468f57fed5b1eb15dae3594e3b",
+   "portada": "img/portadas/becquer-el-beso.jpg"
+  },
+  {
+   "id": "becquer-tres-fechas",
+   "idioma": "es",
+   "titulo": "Tres fechas",
+   "autor": "Gustavo Adolfo Bécquer",
+   "epub": "libros/becquer-tres-fechas.epub",
+   "bytes": 534947,
+   "sha": "057ef39f69a4ec6e3298780e9fe672b390a69702df7b364fa41ff1639cb43183",
+   "portada": "img/portadas/becquer-tres-fechas.jpg"
+  },
+  {
+   "id": "prado-un-juez-rural",
+   "idioma": "es",
+   "titulo": "Un juez rural",
+   "autor": "Pedro Prado",
+   "epub": "libros/prado-un-juez-rural.epub",
+   "bytes": 495186,
+   "sha": "c95d33dc2958ce215323bfcfe61265fc791f4d4858c3828023d902aa4ceb7c6d",
+   "portada": "img/portadas/prado-un-juez-rural.jpg"
+  },
+  {
+   "id": "moliere-la-escuela-de-las-mujeres",
+   "idioma": "es",
+   "titulo": "La escuela de las mujeres",
+   "autor": "Molière",
+   "epub": "libros/moliere-la-escuela-de-las-mujeres.epub",
+   "bytes": 616788,
+   "sha": "80908885ca8ec1e2b04d3c126108b72c82824048328f6683289aa4353ac0444a",
+   "portada": "img/portadas/moliere-la-escuela-de-las-mujeres.jpg"
+  },
+  {
+   "id": "magallanes-lluvia-de-primavera",
+   "idioma": "es",
+   "titulo": "Lluvia de primavera",
+   "autor": "Manuel Magallanes Moure",
+   "epub": "libros/magallanes-lluvia-de-primavera.epub",
+   "bytes": 390848,
+   "sha": "7d670448a7f8bd16f501124e23f42dd458b56d2572664cf65e15f386c926fb4e",
+   "portada": "img/portadas/magallanes-lluvia-de-primavera.jpg"
+  },
+  {
+   "id": "carrasquilla-frutos-de-mi-tierra",
+   "idioma": "es",
+   "titulo": "Frutos de mi tierra",
+   "autor": "Tomás Carrasquilla",
+   "epub": "libros/carrasquilla-frutos-de-mi-tierra.epub",
+   "bytes": 744185,
+   "sha": "8ff7333b0dd81bb3168bb5b19749b775c3424b8fc6d3802f9c3f171f594cc102",
+   "portada": "img/portadas/carrasquilla-frutos-de-mi-tierra.jpg"
+  },
+  {
+   "id": "ingenieros-el-hombre-mediocre",
+   "idioma": "es",
+   "titulo": "El hombre mediocre",
+   "autor": "José Ingenieros",
+   "epub": "libros/ingenieros-el-hombre-mediocre.epub",
+   "bytes": 597145,
+   "sha": "4077f64962130395dfcb9bb4d177b93dc2aed23c01526c8f30ae0cd229914a32",
+   "portada": "img/portadas/ingenieros-el-hombre-mediocre.jpg"
+  },
+  {
+   "id": "carreno-compendio-del-manual-de-urbanidad",
+   "idioma": "es",
+   "titulo": "Compendio del manual de urbanidad y buenas maneras",
+   "autor": "Manuel Antonio Carreño",
+   "epub": "libros/carreno-compendio-del-manual-de-urbanidad.epub",
+   "bytes": 611640,
+   "sha": "8e3acb5f5911139d96ed8b3c21eb5200f624880fee154d939ef319c27d4394e2",
+   "portada": "img/portadas/carreno-compendio-del-manual-de-urbanidad.jpg"
+  },
+  {
+   "id": "james-daisy-miller",
+   "idioma": "es",
+   "titulo": "Daisy Miller: un estudio",
+   "autor": "Henry James",
+   "epub": "libros/james-daisy-miller.epub",
+   "bytes": 436804,
+   "sha": "14acbcbfa3d89f70a51d5e4a558955468983900c23ca8476bb289f03317e7d83",
+   "portada": "img/portadas/james-daisy-miller.jpg"
+  },
+  {
+   "id": "balzac-la-obra-maestra-desconocida",
+   "idioma": "es",
+   "titulo": "La obra maestra desconocida",
+   "autor": "Honoré de Balzac",
+   "epub": "libros/balzac-la-obra-maestra-desconocida.epub",
+   "bytes": 908401,
+   "sha": "bf328a0ed09a47a58d0fb3b6dfd609714170575ce9ff47c29baebdc4cb0b7125",
+   "portada": "img/portadas/balzac-la-obra-maestra-desconocida.jpg"
+  },
+  {
+   "id": "aristofanes-pluto",
+   "idioma": "es",
+   "titulo": "Pluto",
+   "autor": "Aristófanes",
+   "epub": "libros/aristofanes-pluto.epub",
+   "bytes": 421470,
+   "sha": "7c6f4dd75a0ec3c8ad14c1b65ee4268302d0014c715aaa455a000fd3904718d6",
+   "portada": "img/portadas/aristofanes-pluto.jpg"
+  },
+  {
+   "id": "barros-grez-el-vividor",
+   "idioma": "es",
+   "titulo": "El vividor",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-el-vividor.epub",
+   "bytes": 544112,
+   "sha": "d727e6c904822f228ddcaf6aa0768bbc5644cf986138be6c1f7eb95f83322506",
+   "portada": "img/portadas/barros-grez-el-vividor.jpg"
+  },
+  {
+   "id": "voltaire-micromegas",
+   "idioma": "es",
+   "titulo": "Micromégas",
+   "autor": "Voltaire",
+   "epub": "libros/voltaire-micromegas.epub",
+   "bytes": 346685,
+   "sha": "c349088f52f78604528c63e5eb8dd7bb6e2ed7551ca44beeec2b20bf574fa157",
+   "portada": "img/portadas/voltaire-micromegas.jpg"
+  },
+  {
+   "id": "huidobro-la-gruta-del-silencio",
+   "idioma": "es",
+   "titulo": "La gruta del silencio",
+   "autor": "Vicente Huidobro",
+   "epub": "libros/huidobro-la-gruta-del-silencio.epub",
+   "bytes": 368859,
+   "sha": "d908ef43b1600aded1409516247298ebc9cdd9ce36786a57baadcef28d535c0f",
+   "portada": "img/portadas/huidobro-la-gruta-del-silencio.jpg"
+  },
+  {
+   "id": "alarcon-la-prueba-de-las-promesas",
+   "idioma": "es",
+   "titulo": "La prueba de las promesas",
+   "autor": "Juan Ruiz de Alarcón",
+   "epub": "libros/alarcon-la-prueba-de-las-promesas.epub",
+   "bytes": 464231,
+   "sha": "ef52bd1b4176d47143400d660684950d66ddf8324b9fde8fcec32d6ce490b56b",
+   "portada": "img/portadas/alarcon-la-prueba-de-las-promesas.jpg"
+  },
+  {
+   "id": "nietzsche-sobre-verdad-y-mentira-en-sentido-extramoral",
+   "idioma": "es",
+   "titulo": "Sobre verdad y mentira en sentido extramoral",
+   "autor": "Friedrich Nietzsche",
+   "epub": "libros/nietzsche-sobre-verdad-y-mentira-en-sentido-extramoral.epub",
+   "bytes": 418929,
+   "sha": "751ec68d2dcdc8e4ec656efc7880816b78ea758a4d54b6912597886252695bb4",
+   "portada": "img/portadas/nietzsche-sobre-verdad-y-mentira-en-sentido-extramoral.jpg"
+  },
+  {
+   "id": "fontenelle-conversaciones-sobre-la-pluralidad-de-los-mundos",
+   "idioma": "es",
+   "titulo": "Conversaciones sobre la pluralidad de los mundos",
+   "autor": "Bernard de Fontenelle",
+   "epub": "libros/fontenelle-conversaciones-sobre-la-pluralidad-de-los-mundos.epub",
+   "bytes": 2638065,
+   "sha": "b265bd65eceeb1e727a02fdd1d64c852534079442a34f824aaf26272d7ef1fb2",
+   "portada": "img/portadas/fontenelle-conversaciones-sobre-la-pluralidad-de-los-mundos.jpg"
+  },
+  {
+   "id": "diderot-paradoja-del-comediante",
+   "idioma": "es",
+   "titulo": "Paradoja del comediante",
+   "autor": "Denis Diderot",
+   "epub": "libros/diderot-paradoja-del-comediante.epub",
+   "bytes": 375352,
+   "sha": "d0e47177c46d262f2016391ecdb9d6707ebd97d48716087b4010ae95cc366490",
+   "portada": "img/portadas/diderot-paradoja-del-comediante.jpg"
+  },
+  {
+   "id": "arnold-el-estudio-de-la-poesia",
+   "idioma": "es",
+   "titulo": "El estudio de la poesía",
+   "autor": "Matthew Arnold",
+   "epub": "libros/arnold-el-estudio-de-la-poesia.epub",
+   "bytes": 413915,
+   "sha": "b4457fcc97893acc18dae05f33837855c1da1ba656621bd9daa4e6a5f6370d63",
+   "portada": "img/portadas/arnold-el-estudio-de-la-poesia.jpg"
+  },
+  {
+   "id": "tacito-dialogo-oradores",
+   "idioma": "es",
+   "titulo": "Diálogo de los oradores",
+   "autor": "Cayo Cornelio Tácito",
+   "epub": "libros/tacito-dialogo-oradores.epub",
+   "bytes": 460920,
+   "sha": "ea0c8ad1fad00726409960ac6085671aba591bf623a115fcf46d1c58fdd0dee7",
+   "portada": "img/portadas/tacito-dialogo-oradores.jpg"
+  },
+  {
+   "id": "epicuro-carta-a-meneceo",
+   "idioma": "es",
+   "titulo": "Carta a Meneceo",
+   "autor": "Epicuro",
+   "epub": "libros/epicuro-carta-a-meneceo.epub",
+   "bytes": 359934,
+   "sha": "47ff2e6b6e7cb56a6d8063047ef94bf99e646344fc538c5ebc6e72becf4b8a90",
+   "portada": "img/portadas/epicuro-carta-a-meneceo.jpg"
+  },
+  {
+   "id": "thoreau-desobediencia-civil",
+   "idioma": "es",
+   "titulo": "Desobediencia civil",
+   "autor": "Henry David Thoreau",
+   "epub": "libros/thoreau-desobediencia-civil.epub",
+   "bytes": 490963,
+   "sha": "76fe190b51ff2b80a17801ce14a25b17020dd79cfbfe3c6932757d007e31a883",
+   "portada": "img/portadas/thoreau-desobediencia-civil.jpg"
+  },
+  {
+   "id": "rousseau-discurso-sobre-las-ciencias-y-las-artes",
+   "idioma": "es",
+   "titulo": "Discurso sobre las ciencias y las artes",
+   "autor": "Jean-Jacques Rousseau",
+   "epub": "libros/rousseau-discurso-sobre-las-ciencias-y-las-artes.epub",
+   "bytes": 702528,
+   "sha": "5263a21f50a0f33b14920aab1a6efd0ae5ad9750003a08b2ad49568a7f71346a",
+   "portada": "img/portadas/rousseau-discurso-sobre-las-ciencias-y-las-artes.jpg"
+  },
+  {
+   "id": "montaigne-de-la-soledad",
+   "idioma": "es",
+   "titulo": "De la soledad",
+   "autor": "Michel de Montaigne",
+   "epub": "libros/montaigne-de-la-soledad.epub",
+   "bytes": 439482,
+   "sha": "28db9cf209a770c936bd866f7154433e3b967938e04ea0ad96c27e7c0749094a",
+   "portada": "img/portadas/montaigne-de-la-soledad.jpg"
+  },
+  {
+   "id": "rodo-liberalismo-y-jacobinismo",
+   "idioma": "es",
+   "titulo": "Liberalismo y jacobinismo",
+   "autor": "José Enrique Rodó",
+   "epub": "libros/rodo-liberalismo-y-jacobinismo.epub",
+   "bytes": 451169,
+   "sha": "0ebe849e41a25805105c59765026b22955ae6e81cd5d6bcb71d16ccc5446f386",
+   "portada": "img/portadas/rodo-liberalismo-y-jacobinismo.jpg"
+  },
+  {
+   "id": "emerson-confianza-en-si-mismo",
+   "idioma": "es",
+   "titulo": "Confianza en sí mismo",
+   "autor": "Ralph Waldo Emerson",
+   "epub": "libros/emerson-confianza-en-si-mismo.epub",
+   "bytes": 391713,
+   "sha": "e93e23e55ab11c070ac469a9fe588f5483a3672a35447a31c676cc6b736eb4df",
+   "portada": "img/portadas/emerson-confianza-en-si-mismo.jpg"
+  },
+  {
+   "id": "hugo-prefacio-de-cromwell",
+   "idioma": "es",
+   "titulo": "Prefacio de Cromwell",
+   "autor": "Victor Hugo",
+   "epub": "libros/hugo-prefacio-de-cromwell.epub",
+   "bytes": 417346,
+   "sha": "f9085b7f59284bf69ea2d2deb84d82162bbfda778926e65863e023168fece984",
+   "portada": "img/portadas/hugo-prefacio-de-cromwell.jpg"
+  },
+  {
+   "id": "bellay-defensa-e-ilustracion-de-la-lengua-francesa",
+   "idioma": "es",
+   "titulo": "Defensa e ilustración de la lengua francesa",
+   "autor": "Joachim du Bellay",
+   "epub": "libros/bellay-defensa-e-ilustracion-de-la-lengua-francesa.epub",
+   "bytes": 382840,
+   "sha": "7c4edfba0177da8b959753a42e942bc3fbd419a7f5e451c5c30f5cc46f43703b",
+   "portada": "img/portadas/bellay-defensa-e-ilustracion-de-la-lengua-francesa.jpg"
+  },
+  {
+   "id": "james-otra-vuelta-de-tuerca",
+   "idioma": "es",
+   "titulo": "Otra vuelta de tuerca",
+   "autor": "Henry James",
+   "epub": "libros/james-otra-vuelta-de-tuerca.epub",
+   "bytes": 467138,
+   "sha": "f28141753ec189b8268030c6d27f0d5ad44b951a94a9f7cce87fe1d664300676",
+   "portada": "img/portadas/james-otra-vuelta-de-tuerca.jpg"
+  },
+  {
+   "id": "schiller-sobre-la-gracia-y-la-dignidad",
+   "idioma": "es",
+   "titulo": "Sobre la gracia y la dignidad",
+   "autor": "Friedrich Schiller",
+   "epub": "libros/schiller-sobre-la-gracia-y-la-dignidad.epub",
+   "bytes": 422235,
+   "sha": "6a70b9fba938adba16a9e0256604d68027baae1862ad14cda5a99497cbda6bf8",
+   "portada": "img/portadas/schiller-sobre-la-gracia-y-la-dignidad.jpg"
+  },
+  {
+   "id": "pico-discurso-sobre-la-dignidad-del-hombre",
+   "idioma": "es",
+   "titulo": "Discurso sobre la dignidad del hombre",
+   "autor": "Giovanni Pico della Mirandola",
+   "epub": "libros/pico-discurso-sobre-la-dignidad-del-hombre.epub",
+   "bytes": 437263,
+   "sha": "ef1e3c5d415b2991a5bb60e66fc5b98ebbbf63f3b5002f703adabd9ef8b2ecf6",
+   "portada": "img/portadas/pico-discurso-sobre-la-dignidad-del-hombre.jpg"
+  },
+  {
+   "id": "blest-gana-enganos-y-desenganos",
+   "idioma": "es",
+   "titulo": "Engaños y desengaños",
+   "autor": "Alberto Blest Gana",
+   "epub": "libros/blest-gana-enganos-y-desenganos.epub",
+   "bytes": 478810,
+   "sha": "8494d6f21b97aab63274554399374154e054ae165a196ee10e55bd3b2f2cc1c6",
+   "portada": "img/portadas/blest-gana-enganos-y-desenganos.jpg"
+  },
+  {
+   "id": "montaigne-de-la-educacion-de-los-hijos",
+   "idioma": "es",
+   "titulo": "De la educación de los hijos",
+   "autor": "Michel de Montaigne",
+   "epub": "libros/montaigne-de-la-educacion-de-los-hijos.epub",
+   "bytes": 574112,
+   "sha": "e012b6dac280aa8a2f1ad36b1dd6c9227a818222d5de7b17834233b3ff708628",
+   "portada": "img/portadas/montaigne-de-la-educacion-de-los-hijos.jpg"
+  },
+  {
+   "id": "wilde-el-alma-del-hombre-bajo-el-socialismo",
+   "idioma": "es",
+   "titulo": "El alma del hombre bajo el socialismo",
+   "autor": "Oscar Wilde",
+   "epub": "libros/wilde-el-alma-del-hombre-bajo-el-socialismo.epub",
+   "bytes": 520388,
+   "sha": "46e99fa9a639378745777fe9f6ae5066adfb691ecc7fbea568c54245f729a545",
+   "portada": "img/portadas/wilde-el-alma-del-hombre-bajo-el-socialismo.jpg"
+  },
+  {
+   "id": "shakespeare-el-rey-lear",
+   "idioma": "es",
+   "titulo": "El rey Lear",
+   "autor": "William Shakespeare",
+   "epub": "libros/shakespeare-el-rey-lear.epub",
+   "bytes": 405256,
+   "sha": "d848f6e78a371bf131dacb890cdfa194da85e91b1f009fc7e3ebb74c983a8aba",
+   "portada": "img/portadas/shakespeare-el-rey-lear.jpg"
+  },
+  {
+   "id": "wilde-el-critico-como-artista",
+   "idioma": "es",
+   "titulo": "El crítico como artista",
+   "autor": "Oscar Wilde",
+   "epub": "libros/wilde-el-critico-como-artista.epub",
+   "bytes": 434794,
+   "sha": "c190117194b3abc7b3bc9e28375666eded21c72db2914405937740f5a623bfe4",
+   "portada": "img/portadas/wilde-el-critico-como-artista.jpg"
+  },
+  {
+   "id": "france-el-caso-crainquebille",
+   "idioma": "es",
+   "titulo": "El caso Crainquebille",
+   "autor": "Anatole France",
+   "epub": "libros/france-el-caso-crainquebille.epub",
+   "bytes": 332721,
+   "sha": "fc3d0b13852e32544fcc28ce0f10aa617352de13c7696bd9c44ad7b87f1bcd5d",
+   "portada": "img/portadas/france-el-caso-crainquebille.jpg"
+  },
+  {
+   "id": "anselmo-proslogion",
+   "idioma": "es",
+   "titulo": "Proslogion",
+   "autor": "Anselmo de Canterbury",
+   "epub": "libros/anselmo-proslogion.epub",
+   "bytes": 501281,
+   "sha": "57e89361f6fb8540fc72cd5923c76b757ea180fbb4dd487529cfe03f214f4416",
+   "portada": "img/portadas/anselmo-proslogion.jpg"
+  },
+  {
+   "id": "tolstoi-que-es-el-arte",
+   "idioma": "es",
+   "titulo": "¿Qué es el arte?",
+   "autor": "León Tolstói",
+   "epub": "libros/tolstoi-que-es-el-arte.epub",
+   "bytes": 593360,
+   "sha": "286258c187d5fd1468e16f653c6cd20f2e846c211831049ff0cb637723b675b8",
+   "portada": "img/portadas/tolstoi-que-es-el-arte.jpg"
+  },
+  {
+   "id": "maeterlinck-los-ciegos",
+   "idioma": "es",
+   "titulo": "Los ciegos",
+   "autor": "Maurice Maeterlinck",
+   "epub": "libros/maeterlinck-los-ciegos.epub",
+   "bytes": 438156,
+   "sha": "7375393c265510d58faa9dbe311a978c523625abcf371f57c70131654acdec28",
+   "portada": "img/portadas/maeterlinck-los-ciegos.jpg"
+  },
+  {
+   "id": "buenaventura-itinerario",
+   "idioma": "es",
+   "titulo": "Itinerario de la mente a Dios",
+   "autor": "Buenaventura de Bagnoregio",
+   "epub": "libros/buenaventura-itinerario.epub",
+   "bytes": 435746,
+   "sha": "0b4002d3f684f4a956c7fa81ac880982a982b2abce60e6f72e7accbb77dfec96",
+   "portada": "img/portadas/buenaventura-itinerario.jpg"
+  },
+  {
+   "id": "teofrasto-caracteres",
+   "idioma": "es",
+   "titulo": "Caracteres",
+   "autor": "Teofrasto",
+   "epub": "libros/teofrasto-caracteres.epub",
+   "bytes": 478834,
+   "sha": "86c4d85cf6bf0a89b5f62d97452afdaf8fc04edd6262ee624d982b8bc5c10f3e",
+   "portada": "img/portadas/teofrasto-caracteres.jpg"
+  },
+  {
+   "id": "arcos-carta-a-francisco-bilbao",
+   "idioma": "es",
+   "titulo": "Carta de Santiago Arcos a Francisco Bilbao",
+   "autor": "Santiago Arcos",
+   "epub": "libros/arcos-carta-a-francisco-bilbao.epub",
+   "bytes": 422648,
+   "sha": "95f7025bb82d0f2250ffaa7976282dbb67ee06b441c98e2fce470d82501a4d2a",
+   "portada": "img/portadas/arcos-carta-a-francisco-bilbao.jpg"
+  },
+  {
+   "id": "stevenson-la-puerta-del-senor-de-maletroit",
+   "idioma": "es",
+   "titulo": "La puerta del señor de Malétroit",
+   "autor": "Robert Louis Stevenson",
+   "epub": "libros/stevenson-la-puerta-del-senor-de-maletroit.epub",
+   "bytes": 417937,
+   "sha": "03904fd83c6a4e3852fb9f20f716ce7bebfa69a7c1bc7582c387abe862e3eef7",
+   "portada": "img/portadas/stevenson-la-puerta-del-senor-de-maletroit.jpg"
+  },
+  {
+   "id": "crane-el-bote-abierto",
+   "idioma": "es",
+   "titulo": "El bote abierto",
+   "autor": "Stephen Crane",
+   "epub": "libros/crane-el-bote-abierto.epub",
+   "bytes": 378838,
+   "sha": "31bbb69f8c501299f29b18999ad6508826f788edbea258c14484e000ca73e317",
+   "portada": "img/portadas/crane-el-bote-abierto.jpg"
+  },
+  {
+   "id": "melville-benito-cereno",
+   "idioma": "es",
+   "titulo": "Benito Cereno",
+   "autor": "Herman Melville",
+   "epub": "libros/melville-benito-cereno.epub",
+   "bytes": 436519,
+   "sha": "f99c49720000409fd3c732733b000f687e266d18d3e08c61216aa67fa372f620",
+   "portada": "img/portadas/melville-benito-cereno.jpg"
+  },
+  {
+   "id": "saki-el-cuentacuentos",
+   "idioma": "es",
+   "titulo": "El cuentacuentos",
+   "autor": "Saki (Hector Hugh Munro)",
+   "epub": "libros/saki-el-cuentacuentos.epub",
+   "bytes": 413651,
+   "sha": "199d64c8f9d0632dbc72f96aa0a185a59ac3700807a5b8e89a0f8c90c2b831f4",
+   "portada": "img/portadas/saki-el-cuentacuentos.jpg"
+  },
+  {
+   "id": "pardo-bazan-un-destripador-de-antano",
+   "idioma": "es",
+   "titulo": "Un destripador de antaño",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-un-destripador-de-antano.epub",
+   "bytes": 507465,
+   "sha": "2e0f9633702009f12008aec9a971e04b75c47b75c3c65be876ac64c85926bce5",
+   "portada": "img/portadas/pardo-bazan-un-destripador-de-antano.jpg"
+  },
+  {
+   "id": "chejov-una-historia-aburrida",
+   "idioma": "es",
+   "titulo": "Una historia aburrida",
+   "autor": "Antón Chéjov",
+   "epub": "libros/chejov-una-historia-aburrida.epub",
+   "bytes": 537257,
+   "sha": "45f8194bb3919c8bb547895e5a8064387cb730f46eb6cf36b1418be94ec4ae20",
+   "portada": "img/portadas/chejov-una-historia-aburrida.jpg"
+  },
+  {
+   "id": "moliere-las-preciosas-ridiculas",
+   "idioma": "es",
+   "titulo": "Las preciosas ridículas",
+   "autor": "Molière",
+   "epub": "libros/moliere-las-preciosas-ridiculas.epub",
+   "bytes": 579704,
+   "sha": "98f25bd1f83d0488f32d78afa292d6688399f3539bac15ce3f7ffb9abdebee30",
+   "portada": "img/portadas/moliere-las-preciosas-ridiculas.jpg"
+  },
+  {
+   "id": "andersen-traje-nuevo-del-emperador",
+   "idioma": "es",
+   "titulo": "El traje nuevo del emperador",
+   "autor": "Hans Christian Andersen",
+   "epub": "libros/andersen-traje-nuevo-del-emperador.epub",
+   "bytes": 396681,
+   "sha": "6035b76bab585b925f8c94f744cd4bdb30afcd7c48b59a88913200241a30229f",
+   "portada": "img/portadas/andersen-traje-nuevo-del-emperador.jpg"
+  },
+  {
+   "id": "andersen-princesa-y-el-guisante",
+   "idioma": "es",
+   "titulo": "La princesa y el guisante",
+   "autor": "Hans Christian Andersen",
+   "epub": "libros/andersen-princesa-y-el-guisante.epub",
+   "bytes": 491555,
+   "sha": "48c0f1aa08272004e49b7743437af9974f9dbd44a458739c5b27dab735f4e4fb",
+   "portada": "img/portadas/andersen-princesa-y-el-guisante.jpg"
+  },
+  {
+   "id": "platon-cratilo",
+   "idioma": "es",
+   "titulo": "Crátilo, o De la propiedad de los nombres",
+   "autor": "Platón",
+   "epub": "libros/platon-cratilo.epub",
+   "bytes": 431449,
+   "sha": "97e2aafdfcacee1e2418d1dd81e31d75d52269cde720a616a9ca1dd821299951",
+   "portada": "img/portadas/platon-cratilo.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",

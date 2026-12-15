@@ -1,0 +1,5 @@
+Esta edición reproduce el libro de Vicente García Huidobro Fernández publicado en Santiago de Chile por la Imprenta Universitaria en 1913. Incluye «Este poeta...», el prólogo de Armando Donoso, y los veintiséis poemas de las dos partes, en su orden original.
+
+El texto conserva la ortografía histórica, incluidas formas como «i», «mui» y «elejía». Se regularizan cinco tildes mecánicas de «fue» y «solo». Se reúnen los versos que el ancho de la página obligó a encabalgar tipográficamente. El índice histórico conserva los números del impreso, que no corresponden a ubicaciones fijas en el EPUB. El aviso legal de 1913 se reproduce como parte del impreso y no describe el estado actual de sus derechos.
+
+Cubierta de la edición de 1913, ejemplar del Getty Research Institute digitalizado por Internet Archive y reproducido en Wikimedia Commons. El facsímil textual corresponde a un ejemplar distinto, de la Biblioteca Nacional de Chile (MC0067412, Patrimonio cultural común). No se transcriben como texto del autor las marcas particulares de los ejemplares.

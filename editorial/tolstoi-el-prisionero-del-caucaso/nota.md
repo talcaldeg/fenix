@@ -1,0 +1,5 @@
+Zhilin cuenta con escapar. Kostylin cuenta con que llegue una carta. Entre los dos está Dina, que se acerca primero por una muñeca de barro y acaba por ver en el prisionero a alguien a quien puede ayudar. Tolstói cuenta esa historia con pocas explicaciones: deja hablar a sus personajes y se fija en lo que cada uno hace cuando el otro lo necesita.
+
+Esta traducción directa del ruso sigue el texto de la *Azbuka* de 1872, reproducido en el tomo 22 de las *Obras completas*. Incluye los seis capítulos y la nota original sobre el aúl. Se conserva el vocabulario histórico del relato: «tártaros» es el nombre que emplea el narrador para las gentes de las montañas, no una identificación étnica de todos sus habitantes. Una versta equivale aproximadamente a 1,07 km; un arshín, a 71 cm. La desiatina, unos 10.925 m², es una medida de superficie que el relato emplea para estimar distancias. «Urús» quiere decir «ruso»; el *beshmet* y la *cherkeska* son prendas de vestir de uso caucásico.
+
+El texto ruso es de dominio público. Traducción de Proyecto Fénix, preparada con ayuda de inteligencia artificial y revisada contra el original, con licencia CC BY-NC-SA 4.0.

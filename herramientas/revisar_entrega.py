@@ -245,6 +245,11 @@ def revisar(carpeta: Path):
     # El cuadro depende de llegar a Wikimedia Commons, que algunos agentes tienen bloqueado: cuadro.jpg
     # y el crédito pueden quedar pendientes, pero la url no: con ella recibir_entrega.py baja el cuadro
     # solo (lote 11-dic-2026: paquetes sin url obligaron a buscar cada cuadro a mano).
+    # «credito» (raíz) es el nombre de quien encuadernó, en texto. El lote del 15-dic-2026 trajo un
+    # dict con el crédito del traductor y recibir_entrega.py se caía; ahora se ignora con este aviso.
+    if f.get("credito") is not None and not isinstance(f.get("credito"), str):
+        A.append("ficha: «credito» es tu nombre como encuadernador, en texto; el traductor va en «fuente». Se ignoró")
+
     im = f.get("imagen") or {}
     if not isinstance(im.get("credito"), dict) or not all(im["credito"].get(k) for k in ("es", "en")):
         A.append("pendiente para Fénix: «imagen.credito» (es y en)")

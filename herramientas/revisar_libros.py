@@ -362,6 +362,9 @@ def revisar_pdf(ruta: Path, creditos: dict) -> list:
                for i, p in enumerate(d) if (k := p.get_text().find("[^")) >= 0]
     if sueltas:
         E.append(f"nota sin convertir («[^» literal) en las páginas {[n for n, _ in sueltas[:5]]}, p. ej. «{sueltas[0][1]}» (corregir el fuente y rearmar con md_a_epub.py)")
+    # Un dato de ficha volcado crudo («{'es': ...}»): salió en la portadilla de Crátilo (15-dic-2026).
+    if (crudos := [i + 1 for i, p in enumerate(d) if re.search(r"\{\s*['\"](?:es|en)['\"]\s*:", p.get_text())]):
+        E.append(f"diccionario crudo «{{'es': ...}}» en las páginas {crudos[:5]} (dato de ficha mal volcado; rearmar)")
     if (correos := [i + 1 for i, p in enumerate(d) if CORREO.search(p.get_text())]):
         E.append(f"correo en las páginas {correos[:5]} (correr sin_gutenberg.py y rehacer con epub_a_pdf.py)")
     if (urls := [i + 1 for i, p in enumerate(d) if re.search(r"\]\s*\(\s*https?:", p.get_text())]):

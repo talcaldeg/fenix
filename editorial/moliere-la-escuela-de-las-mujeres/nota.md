@@ -1,0 +1,5 @@
+Esta edición presenta la traducción castellana en verso de José Marchena de *La escuela de las mujeres*, de Molière, publicada por la Imprenta Real de Madrid en 1812. Reproduce la reimpresión que Marcelino Menéndez y Pelayo reunió en *Obras literarias de D. José Marchena*, tomo I, Sevilla, Imprenta de E. Rasco, 1892, pp. 323 a 432. Incluye la portadilla, la dedicatoria, el prólogo, el reparto y los cinco actos.
+
+La preparación contó con ayuda de inteligencia artificial. Se contrastó la transcripción digital con el ejemplar de la Universidad de Sevilla, conservando las acotaciones, el verso y el pasaje epistolar en prosa. Se desarrollaron las abreviaturas de los interlocutores y se regularizaron tildes y mayúsculas mecánicas, sin modernizar los giros de Marchena. No se incluyó el estudio general del tomo.
+
+El texto de Molière, la traducción histórica de Marchena y el grabado de François Chauveau son de dominio público. Solo los aportes editoriales propios que sean licenciables se ofrecen bajo [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es).

@@ -1,0 +1,17 @@
+## I. De la majestad de las leyes
+
+La majestad de la justicia reside por entero en cada sentencia que el juez dicta en nombre del pueblo soberano. Jérôme Crainquebille, vendedor ambulante, conoció cuán augusta es la ley cuando lo llevaron ante el tribunal correccional por ultraje a un agente de la fuerza pública. Una vez sentado en el banquillo de los acusados, en aquella sala magnífica y sombría, vio a los jueces, los secretarios, los abogados de toga, el ujier con su cadena, los gendarmes y, detrás de una mampara, las cabezas descubiertas de los espectadores silenciosos. Y se vio a sí mismo sentado en un asiento elevado, como si el solo hecho de comparecer ante los magistrados confiriese al acusado un honor funesto. Al fondo de la sala, entre los dos jueces adjuntos, tenía su sitial el señor presidente Bourriche. Llevaba prendidas al pecho las palmas de oficial de la Academia. Un busto de la República y un Cristo en cruz dominaban el estrado, de modo que todas las leyes divinas y humanas pendían sobre la cabeza de Crainquebille. Sintió con razón un vivo terror. Como no tenía espíritu filosófico, no se preguntó qué significaban aquel busto y aquel crucifijo ni quiso averiguar si Jesús y Marianne se avenían en el Palacio de Justicia. Y, sin embargo, había materia para reflexionar: al fin y al cabo, la doctrina pontificia y el derecho canónico se oponen en muchos puntos a la Constitución de la República y al Código Civil. Que se sepa, las Decretales no han sido abolidas. La Iglesia de Cristo enseña como antes que solo son legítimos los poderes a los que ella ha conferido la investidura. Ahora bien, la República francesa sigue sosteniendo que no está sujeta al poder pontificio. Crainquebille habría podido decir con alguna razón:
+
+«Señores jueces, como el presidente Loubet no ha sido ungido, ese Cristo que pende sobre sus cabezas los recusa por boca de los concilios y los papas. O está aquí para recordarles los derechos de la Iglesia, que invalidan los de ustedes, o su presencia no tiene sentido razonable alguno».
+
+A lo que quizá habría respondido el presidente Bourriche:
+
+«Acusado Crainquebille, los reyes de Francia han estado siempre enemistados con el Papa. Guillermo de Nogaret fue excomulgado y no por tan poca cosa renunció a sus cargos. El Cristo del estrado no es el de Gregorio VII y Bonifacio VIII. Es, si usted quiere, el Cristo del Evangelio, que no sabía una palabra de derecho canónico ni había oído hablar jamás de las sagradas Decretales».
+
+Entonces Crainquebille habría podido contestar:
+
+«El Cristo del Evangelio era un revoltoso. Sufrió, además, una condena que desde hace mil novecientos años todos los pueblos cristianos consideran un grave error judicial. Ya quisiera verlo, señor presidente, condenarme en su nombre a solo cuarenta y ocho horas de cárcel».
+
+Pero Crainquebille no se entregaba a consideraciones históricas, políticas ni sociales. Seguía atónito. El aparato que lo rodeaba le daba una alta idea de la justicia. Penetrado de respeto, abrumado por el espanto, estaba dispuesto a confiar a los jueces la decisión sobre su propia culpabilidad. En conciencia no se creía un criminal; pero sentía qué poca cosa es la conciencia de un verdulero ante los símbolos de la ley y los ministros de la vindicta social. Su abogado ya lo había medio persuadido de que no era inocente.
+
+Una instrucción sumaria y rápida había precisado los cargos que pesaban sobre él.

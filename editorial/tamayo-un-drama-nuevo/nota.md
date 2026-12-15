@@ -1,0 +1,5 @@
+Esta edición reproduce la tercera edición castellana de *Un drama nuevo*, impresa en Madrid por José Rodríguez en 1867. Manuel Tamayo y Baus firmó el drama con el seudónimo de Joaquín Estébanez. Se conservan la dedicatoria a Victorino Tamayo y Baus, el reparto y los tres actos; el tercero ocupa dos secciones, como en el impreso. El aviso de imprenta de 1867 se transcribe como documento histórico, no como condición vigente.
+
+La transcripción se preparó con ayuda de inteligencia artificial y se revisó contra el ejemplar de la Universidad de Illinois. Se han reunido las palabras partidas al cambiar de renglón o de página y se han regularizado grafías mecánicas, tildes y signos. Se conservan el vocabulario, la forma Shakspeare, las intervenciones simultáneas y la distinción entre verso, parlamento y acotación. El drama representa celos y violencia trágica.
+
+La obra de Tamayo y Baus y el cuadro de Eugène Delacroix están en dominio público. Esta edición digital de Proyecto Fénix, 2026, se puede copiar y difundir libremente.

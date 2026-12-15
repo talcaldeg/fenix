@@ -1,0 +1,3 @@
+La carta se conserva en el libro X de Diógenes Laercio, §§122–135 en la numeración habitual. Esta edición reproduce la traducción del griego de José Ortiz y Sanz, Madrid, Imprenta Real, 1792, tomo II, pp. 368–375, con los §§91–100 y las cinco notas de ese impreso (56–60 en el original).
+
+Se conservan las formas ortográficas históricas y las cursivas comprobadas. Se reúnen las palabras cortadas por el final del renglón y se ajustan los espacios tipográficos. La carta termina antes de que Diógenes Laercio vuelva a hablar sobre Epicuro; este cambio de voz ocurre en el mismo renglón del §100. El §99, que Ortiz y Sanz imprime parcialmente entre comillas y en tercera persona, sí forma parte de la carta.

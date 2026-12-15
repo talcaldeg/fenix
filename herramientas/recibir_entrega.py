@@ -171,7 +171,7 @@ def armar_epub(c: Path, f: dict, nombre: str) -> Path:
     shutil.copytree(c / "texto", ed)
     e = f["epub"]
     # En la portadilla va el encuadernador si pidió crédito; si no, Proyecto Fénix.
-    editor = f.get("credito") or e.get("editor") or "Proyecto Fénix"
+    editor = encuadernador(f) or e.get("editor") or "Proyecto Fénix"
     args = [PY, "herramientas/md_a_epub.py", ed, epub, "--titulo", e["titulo"], "--autor", e["autor"],
             "--subtitulo", e["subtitulo"], "--original", e["original"], "--idioma", f["idioma"],
             "--editor", editor, "--derechos", e["derechos"]]
@@ -181,9 +181,17 @@ def armar_epub(c: Path, f: dict, nombre: str) -> Path:
     return epub
 
 
+def encuadernador(f: dict) -> str:
+    """«credito» es el nombre del encuadernador, en texto. Un dict {es, en} es otra cosa (crédito
+    del traductor, que ya va en «fuente»): se ignora. Crátilo, 15-dic-2026: salía el dict crudo
+    en la portadilla."""
+    q = f.get("credito")
+    return q.strip() if isinstance(q, str) else ""
+
+
 def con_credito(f: dict):
     """El nombre del encuadernador, si lo pidió, va al final de lo que hizo Fénix."""
-    ed, quien = f.get("editorial"), f.get("credito")
+    ed, quien = f.get("editorial"), encuadernador(f)
     if ed and quien:
         ed = {"es": ed["es"].rstrip(".") + f". Edición al cuidado de {quien.rstrip('.')}.",
               "en": ed["en"].rstrip(".") + f". Edited by {quien.rstrip('.')}."}
@@ -210,8 +218,8 @@ def ficha_js(f: dict, epub: Path) -> str:
     ed = con_credito(f)
     if ed:
         campos.append(("editorial", js(ed)))
-    elif f.get("credito"):
-        campos.append(("encuadernador", js(f["credito"])))
+    elif encuadernador(f):
+        campos.append(("encuadernador", js(encuadernador(f))))
     campos.append(("parecidos", js(f.get("parecidos") or [])))
     return "    {\n" + ",\n".join(f"      {k}: {v}" for k, v in campos) + "\n    }"
 
@@ -628,7 +636,7 @@ def bajar_de_gmail(query: str) -> list[tuple]:
     sys.path.insert(0, str(next(p / "Gmail" for p in RAIZ.parents if (p / "Gmail").is_dir())))
     from gmail_cuentas import abrir  # noqa: E402
     g = abrir("personal")
-    df = g.buscar(query + " has:attachment filename:zip", maximo=50)
+    df = g.buscar(query + " has:attachment filename:zip", maximo=500)  # con 50, un correo nuevo sacaba de la ventana a uno sin publicar (15-dic-2026)
     destino = RAIZ / ".entregas"
     rutas, ajenos = [], []
     # Gmail entrega lo más nuevo primero; se recorre en orden de llegada para que, si un libro

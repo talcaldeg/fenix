@@ -1,0 +1,3 @@
+Esta traducción sigue la primera edición de *La Deffence, et illvstration de la langue francoyse*, impresa en París para Arnoul L’Angelier en 1549. Comprende el privilegio, la epístola a Jean Du Bellay, el aviso del autor, el poema griego de Jean Dorat y su traducción, los dos libros de doce capítulos cada uno, la conclusión, el soneto y el aviso final al lector. El privilegio también menciona *L’Olive*, que no forma parte de este volumen.
+
+Se mantiene el francés o el griego en los ejemplos cuya forma es parte del argumento. Las glosas castellanas que se dan junto a algunos ejemplos sirven para la lectura y no sustituyen los juegos verbales originales. Se restituye el orden de los capítulos III y IV del primer libro según la continuidad textual y los reclamos.

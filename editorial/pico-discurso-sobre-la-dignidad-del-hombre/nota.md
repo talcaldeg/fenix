@@ -1,0 +1,3 @@
+Esta traducción sigue la primera edición del discurso, impresa en Bolonia por Benedetto Faelli el 20 de marzo de 1496, dentro de las *Commentationes*. El encabezado del incunable lo llama «Oratio Ioannis Pici Miran. Concordiae comitis»; *Discurso sobre la dignidad del hombre* es el título por el que circula hoy.
+
+Se incluye por separado el *Argumentum* de Giovanni Francesco Pico, prefacio histórico al discurso y a las cartas, pero no las cartas. No se añaden la *Apología* ni las *Conclusiones*. Se conservan las atribuciones y referencias del cuerpo del texto. La indicación «[en blanco]» señala un espacio que el impreso deja sin caracteres, no una supresión del traductor.

@@ -1,0 +1,5 @@
+### Nota editorial
+
+Esta traducción castellana de Proyecto Fénix, por Clodoveo con ayuda de IA, se hizo directamente del ruso, no de la versión inglesa. Sigue la restitución de «Что такое искусство?» en las *Obras completas* de León Tolstói, edición jubilar en noventa tomos, tomo 30 (Moscú, 1951), pp. 27–203. El prefacio firmado el 17 de marzo de 1898, escrito para la edición inglesa, se presenta por separado (pp. 204–206 del tomo). La publicación original rusa de 1897–1898 sufrió las intervenciones de censura que el propio Tolstói describe en ese prefacio.
+
+Se incluyen los veinte capítulos, los dos apéndices y las notas de Tolstói. En el primer apéndice y en las muestras literarias del capítulo X se conservan los originales franceses y se presentan versiones propias al castellano. No se incorporan los prólogos, glosas, variantes ni comentarios de los editores jubilares. Las alusiones históricas, valoraciones religiosas y afirmaciones sobre medicina y sociedad pertenecen al texto de fines del siglo XIX.

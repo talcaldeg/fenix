@@ -1,0 +1,3 @@
+Esta edición reproduce *Iniciativa de la América. Idea de un Congreso Federal de las Repúblicas*, de Francisco Bilbao (1823–1865). La conferencia se leyó en París el 22 de junio de 1856 y se publicó allí ese año. El texto aquí reproducido procede de la edición de las *Obras completas* preparada por Manuel Bilbao, Buenos Aires, 1866, tomo I, pp. 285–304. Incluye las tres secciones de esa edición, las dieciocho proposiciones y la nota que remite a Edgar Quinet. No se mezclan lecturas de la primera edición parisina con las de Buenos Aires.
+
+La cubierta muestra un retrato decimonónico de Francisco Bilbao, de autor no identificado, conservado en Wikimedia Commons. Tanto el texto histórico como el retrato son de dominio público.

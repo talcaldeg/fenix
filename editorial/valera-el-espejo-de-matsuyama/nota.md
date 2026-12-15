@@ -1,0 +1,3 @@
+Esta edición reproduce íntegramente el cuento japonés «El espejo de Matsuyama» en la versión castellana de Juan Valera, según *De varios colores* (Madrid, Librería de Fernando Fe, 1898, pp. 211–215). Se han reunido los cortes de renglón y de página y regularizado las tildes y los signos del diálogo. Se conserva la dicción de Valera y se publica el cuento por separado, sin el otro relato ni la introducción común del volumen.
+
+La transcripción se cotejó página a página con el impreso. La versión de Juan Valera es de dominio público. Esta edición digital de Proyecto Fénix, 2026, se puede copiar y difundir libremente.
