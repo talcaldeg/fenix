@@ -1,0 +1,5 @@
+*El porquerizo* se publicó como *Svinedrengen* el 20 de diciembre de 1841 en *Eventyr, fortalte for Børn. Ny Samling. Tredie Hefte*, C. A. Reitzel, Copenhague. El cuaderno lleva 1842 en la portada. Esta traducción sigue el texto del primer impreso reproducido en el tomo I de la edición crítica de la Biblioteca Real de Dinamarca.
+
+Andersen mezcla el alemán y el danés en el estribillo de «Ach, Du lieber Augustin». Se mantiene el primer verso en alemán y se traduce el segundo. La orden final del emperador, *Heraus*, también es alemana y significa «¡Fuera!». Se conserva el beso número ochenta y seis, que interrumpe la cuenta antes de que llegue al centenar estipulado.
+
+El original de Hans Christian Andersen (1805–1875) y la ilustración de cubierta son de dominio público. Vilhelm Pedersen (1820–1859), ilustración histórica de Svinedrengen. Dominio público. La traducción se preparó con ayuda de inteligencia artificial y se revisó contra la fuente. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

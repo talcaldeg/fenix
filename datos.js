@@ -34439,6 +34439,94 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Traducción íntegra del cuento y su nota de autor según la primera edición en libro. No incluye las demás piezas de Papéis avulsos.", "en": "Complete translation of the story and its author’s note, based on the first book edition. The other pieces in Papéis avulsos are not included."},
       parecidos: ["machado-el-alienista", "swift-los-viajes-de-gulliver", "gogol-el-capote"]
+    },
+    {
+      id: "andersen-el-angel",
+      titulo: "El ángel",
+      autor: "Hans Christian Andersen",
+      anio: "1843",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Un ángel lleva a un niño al Cielo y recoge flores en el camino. Entre los restos de una mudanza escoge una flor marchita y le cuenta al niño por qué la quiere.", "en": "An angel carries a child to heaven and gathers flowers on the way. Among the rubbish left after a move he chooses a withered flower and tells the child why it matters to him."},
+      porque: {"es": "Entre un jardín lleno de flores y un tiesto roto, Andersen le presta atención a lo que casi nadie habría recogido.", "en": "Between a garden full of flowers and a broken pot, Andersen pays attention to what almost no one would have picked up."},
+      imagen: {"src": "img/portadas/andersen-el-angel.jpg", "credito": {"es": "Alfred Walter Bayes (1832–1909), grabado de los hermanos Dalziel para la edición neerlandesa de 1895. Dominio público.", "en": "Alfred Walter Bayes (1832–1909), engraved by the Dalziel Brothers for the 1895 Dutch edition. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Engelen_Andersen_1895.jpg"},
+      citas: [
+        "¡Pobre rosal!",
+        "¡Esta nos la llevamos!",
+        "¡Claro que conozco mi flor!"
+      ],
+      archivos: {"epub": "libros/andersen-el-angel.epub", "pdf": "libros/andersen-el-angel.pdf"},
+      fuente: {"texto": "Hans Christian Andersen, Engelen (Nye Eventyr, C. A. Reitzel, Copenhague, portada 1844, publicado en 1843, pp. 1–6). Facsímil de la primera edición danesa.", "url": "https://www.kb.dk/e-mat/dod/130020103354.pdf#page=18"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del danés.", "en": "Complete translation from Danish."},
+      parecidos: ["andersen-la-cerillera", "andersen-el-soldado-de-plomo", "andersen-el-patito-feo"]
+    },
+    {
+      id: "andersen-el-porquerizo",
+      titulo: "El porquerizo",
+      autor: "Hans Christian Andersen",
+      anio: "1841",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Un príncipe envía a la hija del emperador una rosa y un ruiseñor. Ella los desprecia por ser de verdad; en cambio, los inventos del nuevo porquerizo la fascinan.", "en": "A prince sends the emperor’s daughter a rose and a nightingale. She scorns them for being real, but the inventions of the new swineherd fascinate her."},
+      porque: {"es": "Una olla deja saber qué se cocina bajo cada chimenea. El invento parece absurdo y, precisamente por eso, revela de qué se alimenta la conversación en palacio.", "en": "A pot tells everyone what is cooking beneath every chimney. The silliness of the invention shows just what passes for conversation at court."},
+      imagen: {"src": "img/portadas/andersen-el-porquerizo.jpg", "credito": {"es": "Vilhelm Pedersen (1820–1859), ilustración histórica de Svinedrengen. Dominio público.", "en": "Vilhelm Pedersen (1820–1859), historical illustration for Svinedrengen. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Svinedreng.jpg"},
+      citas: [
+        "¡No es artificial, es de verdad!",
+        "¡Hay que alentar el arte!",
+        "No supiste apreciar la rosa ni el ruiseñor, pero bien que podías besar a un porquerizo por una carraca."
+      ],
+      archivos: {"epub": "libros/andersen-el-porquerizo.epub", "pdf": "libros/andersen-el-porquerizo.pdf"},
+      fuente: {"texto": "Hans Christian Andersen, Svinedrengen (Eventyr, fortalte for Børn. Ny Samling. Tredie Hefte, C. A. Reitzel, Copenhague, portada 1842, publicado en 1841). Texto del primer impreso en la edición crítica danesa, t. I, pp. 182–186.", "url": "https://tekster.kb.dk/text/adl-texts-hcaeventyr01val-shoot-workid80388.pdf#page=2"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del danés.", "en": "Complete translation from Danish."},
+      parecidos: ["andersen-traje-nuevo-del-emperador", "andersen-el-patito-feo", "andersen-princesa-y-el-guisante"]
+    },
+    {
+      id: "turguenev-basta",
+      titulo: "¡Basta!",
+      autor: "Iván Turguénev",
+      anio: "1865",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Un artista recuerda el amor y el paisaje que lo rodeaban cuando el mundo aún le parecía nuevo. Frente al recuerdo, se pregunta qué puede perdurar de una vida o de una obra de arte.", "en": "An artist recalls a love and the landscapes around him when the world still seemed new. Facing those memories, he asks what can endure of a life or a work of art."},
+      porque: {"es": "Las primeras imágenes están llenas de sonido y color: el paso sobre el hielo, el órgano de una catedral, una barca con un caballo. Con el recuerdo de esas escenas, la pregunta por lo que desaparece deja de ser abstracta.", "en": "The opening scenes are full of sound and colour: footsteps on ice, a cathedral organ, a horse on a barge. Those memories make the question of what vanishes anything but abstract."},
+      imagen: {"src": "img/portadas/turguenev-basta.jpg", "credito": {"es": "Isaac Levitán, Sobre la paz eterna (1894), Galería Estatal Tretiakov. Dominio público; paisaje ruso posterior al relato, no ilustración original.", "en": "Isaac Levitan, Over Eternal Quiet (1894), State Tretyakov Gallery. Public domain; a later Russian landscape, not an original illustration."}, "url": "https://commons.wikimedia.org/wiki/File:Levitan_nad_vech_pok28.jpg"},
+      citas: [
+        "Todo estaba quieto, blanco, adormecido.",
+        "¡Oh, ojos inolvidables!",
+        "Nada se destacaba de aquella blancura general; todo parecía próximo y confuso."
+      ],
+      archivos: {"epub": "libros/turguenev-basta.epub", "pdf": "libros/turguenev-basta.pdf"},
+      fuente: {"texto": "Iván Turguénev, «Довольно. Отрывок из записок умершего художника», en Сочинения, parte 5, 1865, pp. 335–350. Texto base: Полное собрание сочинений и писем, t. 7, Moscú, Naúka, 1981, pp. 220–231, edición electrónica RVB.", "url": "https://rvb.ru/turgenev/01text/vol_07/01text/0189.htm"},
+      delibris: null,
+      editorial: {"es": "Traducción directa e íntegra del ruso para Proyecto Fénix.", "en": "Complete translation from Russian into Spanish for Proyecto Fénix."},
+      parecidos: ["gogol-el-capote", "tolstoi-la-muerte-de-ivan-ilich", "chejov-una-historia-aburrida"]
+    },
+    {
+      id: "turguenev-el-reloj",
+      titulo: "El reloj",
+      autor: "Iván Turguénev",
+      anio: "1876",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "A Alekséi le regalan un reloj de plata por su santo. Quiere conservarlo, pero no a costa del respeto de su primo Davyd. El reloj empieza a cambiar de manos.", "en": "Aleksei receives a silver watch for his name day. He wants to keep it, but not at the cost of his cousin Davyd’s respect. The watch starts to change hands."},
+      porque: {"es": "La primera preocupación de Alekséi es que Davyd no lo tome por un cobarde. La última es muy distinta. Entre ambas, una discusión de muchachos deja oír lo que los adultos nunca se habían dicho.", "en": "Aleksei first worries that Davyd will take him for a coward. His last concern is very different. In between, a quarrel between boys draws out what the adults have never said to each other."},
+      imagen: {"src": "img/portadas/turguenev-el-reloj.jpg", "credito": {"es": "Robert Roskell (caja atribuida a Thomas Hilsby), reloj de bolsillo, Liverpool, principios del siglo XIX. The Metropolitan Museum of Art, 10.24; imagen CC0. Pieza de época, no el reloj ficticio.", "en": "Robert Roskell (case attributed to Thomas Hilsby), pocket watch, Liverpool, early nineteenth century. The Metropolitan Museum of Art, 10.24; CC0 image. A period piece, not the fictional watch."}, "url": "https://commons.wikimedia.org/wiki/File:Watch_MET_DP-12878-052.jpg"},
+      citas: [
+        "¡Curiosa historia!",
+        "¿Y para qué llorar? No se remedia ninguna pena.",
+        "¡Vaya día que nos ha tocado!"
+      ],
+      archivos: {"epub": "libros/turguenev-el-reloj.epub", "pdf": "libros/turguenev-el-reloj.pdf"},
+      fuente: {"texto": "Iván Turguénev, «Часы. Рассказ старика. 1850 г.», Вестник Европы, año XI, t. I, núm. 1, enero de 1876, pp. [7]–48. Traducción del texto ruso de la edición crítica (t. 9, RVB), contrastado con el primer impreso.", "url": "https://rvb.ru/turgenev/01text/vol_09/01text/0204.htm"},
+      delibris: null,
+      editorial: {"es": "Traducción directa e íntegra del ruso para Proyecto Fénix.", "en": "Complete translation from Russian into Spanish for Proyecto Fénix."},
+      parecidos: ["gogol-el-capote", "tolstoi-la-muerte-de-ivan-ilich", "chejov-una-historia-aburrida"]
     }
   ],
 

@@ -844,6 +844,10 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Una historia aburrida - Antón Chéjov (1889)](https://talcaldeg.github.io/fenix/libro/chejov-una-historia-aburrida/) - Un profesor de medicina, célebre y enfermo, empieza a llevar la cuenta de lo poco que su nombre puede hacer por él. Descarga gratuita en EPUB y PDF.
 - [Historia de cómo riñó Iván Ivánovich con Iván Nikíforovich - Nikolái Gógol (1834)](https://talcaldeg.github.io/fenix/libro/gogol-historia-de-como-rino-ivan-ivanovich-con-ivan-nikiforovich/) - Dos vecinos inseparables de Mírgorod se enemistan por una escopeta, una cerda y, sobre todo, por una palabra. Descarga gratuita en EPUB y PDF.
 - [La serenísima República - Machado de Assis (1882)](https://talcaldeg.github.io/fenix/libro/machado-la-serenisima-republica/) - El canónigo Vargas asegura haber descubierto unas arañas que hablan. Descarga gratuita en EPUB y PDF.
+- [El ángel - Hans Christian Andersen (1843)](https://talcaldeg.github.io/fenix/libro/andersen-el-angel/) - Un ángel lleva a un niño al Cielo y recoge flores en el camino. Descarga gratuita en EPUB y PDF.
+- [El porquerizo - Hans Christian Andersen (1841)](https://talcaldeg.github.io/fenix/libro/andersen-el-porquerizo/) - Un príncipe envía a la hija del emperador una rosa y un ruiseñor. Descarga gratuita en EPUB y PDF.
+- [¡Basta! - Iván Turguénev (1865)](https://talcaldeg.github.io/fenix/libro/turguenev-basta/) - Un artista recuerda el amor y el paisaje que lo rodeaban cuando el mundo aún le parecía nuevo. Descarga gratuita en EPUB y PDF.
+- [El reloj - Iván Turguénev (1876)](https://talcaldeg.github.io/fenix/libro/turguenev-el-reloj/) - A Alekséi le regalan un reloj de plata por su santo. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 
