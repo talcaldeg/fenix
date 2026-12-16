@@ -34659,6 +34659,138 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Traducción íntegra del inglés, cotejada con la edición Harper de 1900.", "en": "Unabridged Spanish translation, collated against the 1900 Harper edition."},
       parecidos: ["wells-los-primeros-hombres-en-la-luna", "wells-the-time-machine", "wells-la-tentacion-de-harringay"]
+    },
+    {
+      id: "dario-el-caso-de-la-senorita-amelia",
+      titulo: "El caso de la señorita Amelia",
+      autor: "Rubén Darío",
+      anio: "1894",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "En una cena de Año Nuevo, el doctor Z. responde a un deseo de detener el tiempo con la historia de Amelia Revall. Su vuelta a Buenos Aires, más de veinte años después, le ha deparado una sorpresa.", "en": "At a New Year’s dinner, Dr Z. answers a wish to stop time with the story of Amelia Revall. His return to Buenos Aires, more than twenty years later, has brought him a surprise."},
+      porque: {"es": "Una frase de sobremesa abre un relato en el que las fechas son exactas y, sin embargo, el tiempo no se comporta como debería. La primera aparición conserva un remate que se alteró en ediciones posteriores.", "en": "An after-dinner remark opens a story in which the dates are exact, yet time does not behave as it should. The first printing preserves an ending that was altered in later editions."},
+      imagen: {"src": "img/portadas/dario-el-caso-de-la-senorita-amelia.jpg", "credito": {"es": "Édouard Manet, Un bar en el Folies-Bergère (1882), The Courtauld, P.1934.SC.234. Dominio público. Imagen contextual.", "en": "Édouard Manet, A Bar at the Folies-Bergère (1882), The Courtauld, P.1934.SC.234. Public domain. Contextual image."}, "url": "https://commons.wikimedia.org/wiki/File:Edouard_Manet,_A_Bar_at_the_Folies-Berg%C3%A8re.jpg"},
+      citas: [
+        "Nada se sabe.",
+        "¡Un par de ojos azules… o negros!",
+        "Nadie ha podido desprender de su círculo uniforme la culebra simbólica."
+      ],
+      archivos: {"epub": "libros/dario-el-caso-de-la-senorita-amelia.epub", "pdf": "libros/dario-el-caso-de-la-senorita-amelia.pdf"},
+      fuente: {"texto": "Rubén Darío, «El caso de la señorita Amelia. Cuento de Año Nuevo», La Nación, Buenos Aires, 1 de enero de 1894. Transcripción de Günther Schmigalle, «Problemas textuales en la edición de los cuentos de Rubén Darío: “El caso de la señorita Amelia”», Anales de Literatura Hispanoamericana 43 (2014), pp. 198–205, CC BY 4.0; edición de lectura adaptada.", "url": "https://doi.org/10.5209/rev_ALHI.2014.v43.47120"},
+      delibris: null,
+      editorial: {"es": "Edición de lectura del texto original castellano.", "en": "Spanish reading edition of the original text."},
+      parecidos: ["maupassant-el-tic", "gogol-la-nariz", "alas-el-senor-y-los-demas-son-cuentos"]
+    },
+    {
+      id: "dario-el-nacimiento-de-la-col",
+      titulo: "El nacimiento de la col",
+      autor: "Rubén Darío",
+      anio: "1893",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "En el primer amanecer del paraíso, el diablo convence a una rosa de que su belleza no basta. La flor le pide a Dios algo que el diablo asegura que le falta.", "en": "At the first dawn in paradise, the devil tells a rose that beauty is not enough. The flower asks God for the thing the devil claims she lacks."},
+      porque: {"es": "El apólogo contrapone belleza y utilidad sin un sermón. Tiene la medida exacta de un chiste y la seriedad aparente de un relato de orígenes.", "en": "The fable pits beauty against usefulness without preaching. It is as precisely timed as a joke and as outwardly solemn as a creation story."},
+      imagen: {"src": "img/portadas/dario-el-nacimiento-de-la-col.jpg", "credito": {"es": "Henri Fantin-Latour, Violettes et azalées (1875). Museo Nacional de Bellas Artes, Argentina, inv. 2658. Dominio público. Arte contextual, no ilustración del impreso.", "en": "Henri Fantin-Latour, Violettes et azalées (1875). Museo Nacional de Bellas Artes, Argentina, inv. 2658. Public domain. Contextual art, not an illustration from the printed edition."}, "url": "https://commons.wikimedia.org/wiki/File:Violettes_et_azal%C3%A9es_-_Henri_Fantin-Latour.jpg"},
+      citas: [
+        "Tienes el color, la gracia y el aroma.",
+        "Pasó el buen Dios después del alba siguiente.",
+        "Y entonces vio el mundo la primera col."
+      ],
+      archivos: {"epub": "libros/dario-el-nacimiento-de-la-col.epub", "pdf": "libros/dario-el-nacimiento-de-la-col.pdf"},
+      fuente: {"texto": "Rubén Darío, Cuentos, introducción y selección de José Emilio Balladares, Asociación Libro Libre, San José, 1986, p. 184, PDF 177.", "url": "https://enriquebolanos.org/media/publicacion/LL_RubenDarioCuentosJoseEmilioBalladares.pdf#page=177"},
+      delibris: null,
+      editorial: {"es": "Edición de lectura del texto original castellano.", "en": "Spanish reading edition of the original text."},
+      parecidos: ["maupassant-el-tic", "gogol-la-nariz", "alas-el-senor-y-los-demas-son-cuentos"]
+    },
+    {
+      id: "dario-historia-de-un-sobretodo",
+      titulo: "Historia de un sobretodo",
+      autor: "Rubén Darío",
+      anio: "1892",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "En Valparaíso, Darío gasta casi medio sueldo en un sobretodo. La prenda lo acompaña por Chile y Centroamérica antes de continuar el viaje por su cuenta.", "en": "In Valparaíso, Darío spends nearly half his salary on an overcoat. It travels with him through Chile and Central America before continuing the journey on its own."},
+      porque: {"es": "El frío de la calle del Cabo arranca una anécdota menuda que acaba recorriendo dos continentes. El protagonista más observador no es el escritor, sino el abrigo.", "en": "The chill of Calle del Cabo sets off a small anecdote that ends up spanning two continents. Its sharpest observer is not the writer but his coat."},
+      imagen: {"src": "img/portadas/dario-historia-de-un-sobretodo.jpg", "credito": {"es": "Félix Leblanc (atribuido), Malecón de Valparaíso, 1888. Wikimedia Commons. Patrimonio cultural común (dominio público en Chile). Imagen de contexto.", "en": "Attributed to Félix Leblanc, Valparaíso waterfront, 1888. Wikimedia Commons. Public domain in Chile. Contextual image."}, "url": "https://commons.wikimedia.org/wiki/File:Malec%C3%B3n_Valpara%C3%ADso_en_1888.jpg"},
+      citas: [
+        "Hace un frío que muerde hasta los huesos.",
+        "Yo no soy un Cousiño, ni un Edwards.",
+        "¡Es un ulster, elegante, pasmoso, triunfal!"
+      ],
+      archivos: {"epub": "libros/dario-historia-de-un-sobretodo.epub", "pdf": "libros/dario-historia-de-un-sobretodo.pdf"},
+      fuente: {"texto": "Rubén Darío, «Historia de un sobretodo», Selecta, Santiago, Zig-Zag, año III, n.º 4, julio de 1911, pp. 119–120 (PDF 25–26). Biblioteca Nacional de Chile, MC0026244.", "url": "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0026244.pdf#page=25"},
+      delibris: null,
+      editorial: {"es": "Edición de lectura del texto original castellano.", "en": "Spanish reading edition of the original text."},
+      parecidos: ["dario-azul", "maupassant-el-tic", "gogol-la-nariz"]
+    },
+    {
+      id: "dario-la-larva",
+      titulo: "La larva",
+      autor: "Rubén Darío",
+      anio: "1910",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Una conversación sobre Benvenuto Cellini lleva a Isaac Codomano a recordar su juventud y una serenata nocturna. Cuando los músicos se alejan de la plaza de la Catedral, él se detiene.", "en": "A conversation about Benvenuto Cellini prompts Isaac Codomano to recall his youth and a nighttime serenade. When the musicians leave the cathedral square, he stops."},
+      porque: {"es": "Los detalles más precisos del relato son los menos sobrenaturales: qué cantó el sastre, quién fue a la serenata y cómo alumbraban los faroles. Gracias a ellos, lo que viene después sorprende como algo presenciado.", "en": "The story is at its most precise about the least supernatural things: what the tailor sang, who joined the serenade and how the lamps lit the square. That makes what follows feel like an eyewitness account."},
+      imagen: {"src": "img/portadas/dario-la-larva.jpg", "credito": {"es": "Francisco de Goya, El sueño de la razón produce monstruos, Los Caprichos (1799), National Gallery of Art, inv. 1943.3.4711.qq. Dominio público; grabado contextual, no ilustración original de Villalobos.", "en": "Francisco de Goya, The Sleep of Reason Produces Monsters, Los Caprichos (1799), National Gallery of Art, 1943.3.4711.qq. Public domain; contextual print, not an original illustration by Villalobos."}, "url": "https://commons.wikimedia.org/wiki/File:Francisco_de_Goya%2C_El_sue%C3%B1o_de_la_razon_produce_monstruos_%28The_Sleep_of_Reason_Produces_Monsters%29%2C_published_1799%2C_NGA_7502.jpg"},
+      citas: [
+        "Os contaré el caso en pocas palabras.",
+        "Las calles quedaban solitarias y silenciosas.",
+        "Los de la serenata se alejaban."
+      ],
+      archivos: {"epub": "libros/dario-la-larva.epub", "pdf": "libros/dario-la-larva.pdf"},
+      fuente: {"texto": "Rubén Darío, «La larva», Caras y Caretas, Buenos Aires, año XIII, n.º 621, 27 de agosto de 1910, pp. 78–79; facsímil de la Biblioteca Nacional de España, reproducido en Internet Archive.", "url": "https://archive.org/details/Caras_y_Caretas_Buenos_Aires_1910-08-27_N_621"},
+      delibris: null,
+      editorial: {"es": "Edición de lectura del texto original castellano.", "en": "Spanish reading edition of the original text."},
+      parecidos: ["maupassant-el-tic", "gogol-la-nariz", "alas-el-senor-y-los-demas-son-cuentos"]
+    },
+    {
+      id: "dario-la-pesadilla-de-honorio",
+      titulo: "La pesadilla de Honorio",
+      autor: "Rubén Darío",
+      anio: "1894",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Honorio se encuentra en una ciudad imposible. Cuando la ciudad se desploma, comienza un desfile de rostros, gestos y máscaras que no le permite apartar la mirada.", "en": "Honorio finds himself in an impossible city. When it collapses, a procession of faces, expressions, and masks begins, and he cannot look away."},
+      porque: {"es": "Darío desarma el rostro humano y lo vuelve a montar con elementos del teatro, la caricatura y el carnaval. La lista crece hasta que el lector casi oye la comparsa del final.", "en": "Darío takes the human face apart and reassembles it from theatre, caricature, and carnival. The list builds until the reader can almost hear the revelers at the end."},
+      imagen: {"src": "img/portadas/dario-la-pesadilla-de-honorio.jpg", "credito": {"es": "Francisco de Goya, El sueño de la razón produce monstruos, de Los Caprichos (1799), National Gallery of Art, inv. 1943.3.4711.qq. CC0 1.0. Grabado contextual.", "en": "Francisco de Goya, The Sleep of Reason Produces Monsters, from Los Caprichos (1799), National Gallery of Art, 1943.3.4711.qq. CC0 1.0. Contextual print."}, "url": "https://commons.wikimedia.org/wiki/File:Francisco_de_Goya%2C_El_sue%C3%B1o_de_la_razon_produce_monstruos_%28The_Sleep_of_Reason_Produces_Monsters%29%2C_published_1799%2C_NGA_7502.jpg"},
+      citas: [
+        "Y como si su voz tuviese el poder de una fuerza demiúrgica, aquella inmensa ciudad llena de torres y rotondas, de arcos y espirales, se desplomó sin ruido ni fracaso, cual se rompe un fino hilo de araña.",
+        "Primero fueron los rostros enormes que suelen ver los nerviosos al comenzar el sueño, rostros de gigantes joviales, amenazadores, pensativos o enternecidos.",
+        "¡La legión de las Máscaras!"
+      ],
+      archivos: {"epub": "libros/dario-la-pesadilla-de-honorio.epub", "pdf": "libros/dario-la-pesadilla-de-honorio.pdf"},
+      fuente: {"texto": "Rubén Darío, «La pesadilla de Honorio», en Cuentos, selección de José Emilio Balladares, Asociación Libro Libre, San José, 1986, pp. 211–213 (PDF 202–204).", "url": "https://enriquebolanos.org/media/publicacion/LL_RubenDarioCuentosJoseEmilioBalladares.pdf#page=202"},
+      delibris: null,
+      editorial: {"es": "Edición de lectura del texto original castellano.", "en": "Spanish reading edition of the original text."},
+      parecidos: ["dario-azul", "maupassant-el-tic", "gogol-la-nariz"]
+    },
+    {
+      id: "dario-thanathopia",
+      titulo: "Thanathopía",
+      autor: "Rubén Darío",
+      anio: "1897",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "En una cervecería de Buenos Aires, James Leen defiende ante sus amigos su miedo a la muerte. Les cuenta por qué su padre lo hizo encerrar y lo que ocurrió la noche en que conoció a su madrastra.", "en": "In a Buenos Aires beer hall, James Leen defends his fear of death to his friends. He tells them why his father had him confined and what happened the night he met his stepmother."},
+      porque: {"es": "James quiere que lo crean, pero es el amigo que lo escucha quien nos presta su voz. Ese breve cambio de narrador deja abierta la duda sin suavizar el terror.", "en": "James wants to be believed, but it is his listening friend who lends us his voice. That brief change of narrator leaves room for doubt without softening the horror."},
+      imagen: {"src": "img/portadas/dario-thanathopia.jpg", "credito": {"es": "Théodore Rousseau, The Forest in Winter at Sunset, ca. 1846–1867, Metropolitan Museum of Art 11.4. Dominio público. Arte contextual, no ilustración del impreso.", "en": "Théodore Rousseau, The Forest in Winter at Sunset, ca. 1846–1867, Metropolitan Museum of Art 11.4. Public domain. Contextual art, not an illustration from the printed edition."}, "url": "https://commons.wikimedia.org/wiki/File:The_Forest_in_Winter_at_Sunset_MET_DP247630.jpg"},
+      citas: [
+        "Dios lo tenga en gloria.",
+        "Dejamos al lector la apreciación de los hechos.",
+        "Me acerqué maquinalmente."
+      ],
+      archivos: {"epub": "libros/dario-thanathopia.epub", "pdf": "libros/dario-thanathopia.pdf"},
+      fuente: {"texto": "Rubén Darío, Cuentos, introducción y selección de José Emilio Balladares, Asociación Libro Libre, San José, 1986, pp. 195–200, PDF 186–191.", "url": "https://enriquebolanos.org/media/publicacion/LL_RubenDarioCuentosJoseEmilioBalladares.pdf#page=186"},
+      delibris: null,
+      editorial: {"es": "Edición de lectura del texto original castellano.", "en": "Spanish reading edition of the original text."},
+      parecidos: ["maupassant-el-tic", "gogol-la-nariz", "alas-el-senor-y-los-demas-son-cuentos"]
     }
   ],
 

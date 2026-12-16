@@ -854,6 +854,12 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [La historia de Muhammad Din - Rudyard Kipling (1886)](https://talcaldeg.github.io/fenix/libro/kipling-muhammad-din/) - El hijo de un criado recibe una pelota de polo gastada. Descarga gratuita en EPUB y PDF.
 - [El caso extraordinario de los ojos de Davidson - H. G. Wells (1895)](https://talcaldeg.github.io/fenix/libro/wells-los-ojos-de-davidson/) - Después de una tormenta, Sidney Davidson oye a sus colegas en el laboratorio, pero ante sus ojos tiene una costa, un barco y una colonia de pingüinos. Descarga gratuita en EPUB y PDF.
 - [El hombre que podía hacer milagros - H. G. Wells (1898)](https://talcaldeg.github.io/fenix/libro/wells-el-hombre-que-podia-hacer-milagros/) - En plena discusión de taberna, un escéptico descubre que la lámpara obedece a su voluntad. Descarga gratuita en EPUB y PDF.
+- [El caso de la señorita Amelia - Rubén Darío (1894)](https://talcaldeg.github.io/fenix/libro/dario-el-caso-de-la-senorita-amelia/) - En una cena de Año Nuevo, el doctor Z. Descarga gratuita en EPUB y PDF.
+- [El nacimiento de la col - Rubén Darío (1893)](https://talcaldeg.github.io/fenix/libro/dario-el-nacimiento-de-la-col/) - En el primer amanecer del paraíso, el diablo convence a una rosa de que su belleza no basta. Descarga gratuita en EPUB y PDF.
+- [Historia de un sobretodo - Rubén Darío (1892)](https://talcaldeg.github.io/fenix/libro/dario-historia-de-un-sobretodo/) - En Valparaíso, Darío gasta casi medio sueldo en un sobretodo. Descarga gratuita en EPUB y PDF.
+- [La larva - Rubén Darío (1910)](https://talcaldeg.github.io/fenix/libro/dario-la-larva/) - Una conversación sobre Benvenuto Cellini lleva a Isaac Codomano a recordar su juventud y una serenata nocturna. Descarga gratuita en EPUB y PDF.
+- [La pesadilla de Honorio - Rubén Darío (1894)](https://talcaldeg.github.io/fenix/libro/dario-la-pesadilla-de-honorio/) - Honorio se encuentra en una ciudad imposible. Descarga gratuita en EPUB y PDF.
+- [Thanathopía - Rubén Darío (1897)](https://talcaldeg.github.io/fenix/libro/dario-thanathopia/) - En una cervecería de Buenos Aires, James Leen defiende ante sus amigos su miedo a la muerte. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 

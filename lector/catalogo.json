@@ -10392,6 +10392,66 @@
    "portada": "img/portadas/wells-el-hombre-que-podia-hacer-milagros.jpg"
   },
   {
+   "id": "dario-el-caso-de-la-senorita-amelia",
+   "idioma": "es",
+   "titulo": "El caso de la señorita Amelia",
+   "autor": "Rubén Darío",
+   "epub": "libros/dario-el-caso-de-la-senorita-amelia.epub",
+   "bytes": 445402,
+   "sha": "626bda2cd6402f8f5c5b31b87783b324464f06282da95d38720ba2385751bfed",
+   "portada": "img/portadas/dario-el-caso-de-la-senorita-amelia.jpg"
+  },
+  {
+   "id": "dario-el-nacimiento-de-la-col",
+   "idioma": "es",
+   "titulo": "El nacimiento de la col",
+   "autor": "Rubén Darío",
+   "epub": "libros/dario-el-nacimiento-de-la-col.epub",
+   "bytes": 404024,
+   "sha": "e9ba5a21d9de51483673afb2975757c935508a38bf9c886b772393f00f5570d4",
+   "portada": "img/portadas/dario-el-nacimiento-de-la-col.jpg"
+  },
+  {
+   "id": "dario-historia-de-un-sobretodo",
+   "idioma": "es",
+   "titulo": "Historia de un sobretodo",
+   "autor": "Rubén Darío",
+   "epub": "libros/dario-historia-de-un-sobretodo.epub",
+   "bytes": 352917,
+   "sha": "7186c75943adce7003c104671446103e116e89bdba9eaa423f4383f0e678b47d",
+   "portada": "img/portadas/dario-historia-de-un-sobretodo.jpg"
+  },
+  {
+   "id": "dario-la-larva",
+   "idioma": "es",
+   "titulo": "La larva",
+   "autor": "Rubén Darío",
+   "epub": "libros/dario-la-larva.epub",
+   "bytes": 470922,
+   "sha": "c4e07db65694fb43432d95a1d3781b3527778aa620af106af8e01c04fa99a5e4",
+   "portada": "img/portadas/dario-la-larva.jpg"
+  },
+  {
+   "id": "dario-la-pesadilla-de-honorio",
+   "idioma": "es",
+   "titulo": "La pesadilla de Honorio",
+   "autor": "Rubén Darío",
+   "epub": "libros/dario-la-pesadilla-de-honorio.epub",
+   "bytes": 486094,
+   "sha": "b50b5d3c14c05a06d8d60d9fc868181522e982fb1a610168b571cfd2095eb88b",
+   "portada": "img/portadas/dario-la-pesadilla-de-honorio.jpg"
+  },
+  {
+   "id": "dario-thanathopia",
+   "idioma": "es",
+   "titulo": "Thanathopía",
+   "autor": "Rubén Darío",
+   "epub": "libros/dario-thanathopia.epub",
+   "bytes": 380143,
+   "sha": "bd85ef5ffd0fd59d4ac44a5eb8bb57e07bfeb168fcef5e1cc9ade98dcc7b2210",
+   "portada": "img/portadas/dario-thanathopia.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
