@@ -848,6 +848,12 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [El porquerizo - Hans Christian Andersen (1841)](https://talcaldeg.github.io/fenix/libro/andersen-el-porquerizo/) - Un príncipe envía a la hija del emperador una rosa y un ruiseñor. Descarga gratuita en EPUB y PDF.
 - [¡Basta! - Iván Turguénev (1865)](https://talcaldeg.github.io/fenix/libro/turguenev-basta/) - Un artista recuerda el amor y el paisaje que lo rodeaban cuando el mundo aún le parecía nuevo. Descarga gratuita en EPUB y PDF.
 - [El reloj - Iván Turguénev (1876)](https://talcaldeg.github.io/fenix/libro/turguenev-el-reloj/) - A Alekséi le regalan un reloj de plata por su santo. Descarga gratuita en EPUB y PDF.
+- [El espectro - Horacio Quiroga (1921)](https://talcaldeg.github.io/fenix/libro/quiroga-el-espectro/) - Cada noche, Enid y Guillermo Grant van al cine. Descarga gratuita en EPUB y PDF.
+- [Miss Dorothy Phillips, mi esposa - Horacio Quiroga (1919)](https://talcaldeg.github.io/fenix/libro/quiroga-miss-dorothy-phillips-mi-esposa/) - El argentino Guillermo Grant se enamora de una actriz de cine mudo y viaja a California para conocerla. Descarga gratuita en EPUB y PDF.
+- [Lispeth - Rudyard Kipling (1886)](https://talcaldeg.github.io/fenix/libro/kipling-lispeth/) - En las montañas del norte de la India, Lispeth encuentra a un viajero herido y lo lleva a la misión donde vive. Descarga gratuita en EPUB y PDF.
+- [La historia de Muhammad Din - Rudyard Kipling (1886)](https://talcaldeg.github.io/fenix/libro/kipling-muhammad-din/) - El hijo de un criado recibe una pelota de polo gastada. Descarga gratuita en EPUB y PDF.
+- [El caso extraordinario de los ojos de Davidson - H. G. Wells (1895)](https://talcaldeg.github.io/fenix/libro/wells-los-ojos-de-davidson/) - Después de una tormenta, Sidney Davidson oye a sus colegas en el laboratorio, pero ante sus ojos tiene una costa, un barco y una colonia de pingüinos. Descarga gratuita en EPUB y PDF.
+- [El hombre que podía hacer milagros - H. G. Wells (1898)](https://talcaldeg.github.io/fenix/libro/wells-el-hombre-que-podia-hacer-milagros/) - En plena discusión de taberna, un escéptico descubre que la lámpara obedece a su voluntad. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 

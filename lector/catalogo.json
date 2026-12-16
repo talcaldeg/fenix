@@ -10332,6 +10332,66 @@
    "portada": "img/portadas/turguenev-el-reloj.jpg"
   },
   {
+   "id": "quiroga-el-espectro",
+   "idioma": "es",
+   "titulo": "El espectro",
+   "autor": "Horacio Quiroga",
+   "epub": "libros/quiroga-el-espectro.epub",
+   "bytes": 415324,
+   "sha": "b399378a6ccd2a44789fb2a42dffb52a42365a2dc467cee6cf858aabfc7d270d",
+   "portada": "img/portadas/quiroga-el-espectro.jpg"
+  },
+  {
+   "id": "quiroga-miss-dorothy-phillips-mi-esposa",
+   "idioma": "es",
+   "titulo": "Miss Dorothy Phillips, mi esposa",
+   "autor": "Horacio Quiroga",
+   "epub": "libros/quiroga-miss-dorothy-phillips-mi-esposa.epub",
+   "bytes": 413239,
+   "sha": "d50995844b478527ba125c51f14a8e7657acc8d174b98f24d23c299ac7826db7",
+   "portada": "img/portadas/quiroga-miss-dorothy-phillips-mi-esposa.jpg"
+  },
+  {
+   "id": "kipling-lispeth",
+   "idioma": "es",
+   "titulo": "Lispeth",
+   "autor": "Rudyard Kipling",
+   "epub": "libros/kipling-lispeth.epub",
+   "bytes": 457383,
+   "sha": "b11c4106188298073ddcbb0d01d86646529d4aa7345aa2e4adf246da4350c969",
+   "portada": "img/portadas/kipling-lispeth.jpg"
+  },
+  {
+   "id": "kipling-muhammad-din",
+   "idioma": "es",
+   "titulo": "La historia de Muhammad Din",
+   "autor": "Rudyard Kipling",
+   "epub": "libros/kipling-muhammad-din.epub",
+   "bytes": 376840,
+   "sha": "bec838219a115bed4a6959f74f9422f1c217fe09d41f326abb07a2680b5509d2",
+   "portada": "img/portadas/kipling-muhammad-din.jpg"
+  },
+  {
+   "id": "wells-los-ojos-de-davidson",
+   "idioma": "es",
+   "titulo": "El caso extraordinario de los ojos de Davidson",
+   "autor": "H. G. Wells",
+   "epub": "libros/wells-los-ojos-de-davidson.epub",
+   "bytes": 568415,
+   "sha": "b637e7b70363d5c8e9524821d95d02ef47b2576d8b7a943f955f435848fba41e",
+   "portada": "img/portadas/wells-los-ojos-de-davidson.jpg"
+  },
+  {
+   "id": "wells-el-hombre-que-podia-hacer-milagros",
+   "idioma": "es",
+   "titulo": "El hombre que podía hacer milagros",
+   "autor": "H. G. Wells",
+   "epub": "libros/wells-el-hombre-que-podia-hacer-milagros.epub",
+   "bytes": 455900,
+   "sha": "1b56c0fa8282ff7acd0bfcc9325ef87dc4e916b106eed97b8c1ca67e4cea6fa6",
+   "portada": "img/portadas/wells-el-hombre-que-podia-hacer-milagros.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
