@@ -10272,6 +10272,66 @@
    "portada": "img/portadas/platon-cratilo.jpg"
   },
   {
+   "id": "gogol-historia-de-como-rino-ivan-ivanovich-con-ivan-nikiforovich",
+   "idioma": "es",
+   "titulo": "Historia de cómo riñó Iván Ivánovich con Iván Nikíforovich",
+   "autor": "Nikolái Gógol",
+   "epub": "libros/gogol-historia-de-como-rino-ivan-ivanovich-con-ivan-nikiforovich.epub",
+   "bytes": 479830,
+   "sha": "e4797410c27ee6503ae5e20389af3607b5a441220f680dcb096caaa698576648",
+   "portada": "img/portadas/gogol-historia-de-como-rino-ivan-ivanovich-con-ivan-nikiforovich.jpg"
+  },
+  {
+   "id": "machado-la-serenisima-republica",
+   "idioma": "es",
+   "titulo": "La serenísima República",
+   "autor": "Machado de Assis",
+   "epub": "libros/machado-la-serenisima-republica.epub",
+   "bytes": 468521,
+   "sha": "da73c222fe1345dd54c9508175761cb626aaaacdd7fe1b5d8ffd878bebd9d683",
+   "portada": "img/portadas/machado-la-serenisima-republica.jpg"
+  },
+  {
+   "id": "andersen-el-angel",
+   "idioma": "es",
+   "titulo": "El ángel",
+   "autor": "Hans Christian Andersen",
+   "epub": "libros/andersen-el-angel.epub",
+   "bytes": 487044,
+   "sha": "7a83f989aaadd4c4f1f2411043d887756f16c7a30c05d528b9fc0566cf860b71",
+   "portada": "img/portadas/andersen-el-angel.jpg"
+  },
+  {
+   "id": "andersen-el-porquerizo",
+   "idioma": "es",
+   "titulo": "El porquerizo",
+   "autor": "Hans Christian Andersen",
+   "epub": "libros/andersen-el-porquerizo.epub",
+   "bytes": 456991,
+   "sha": "eca1e4f953c096e3d1da2dd7ba0d396fc7557a4f2f194c97332eba9d4f3c72dd",
+   "portada": "img/portadas/andersen-el-porquerizo.jpg"
+  },
+  {
+   "id": "turguenev-basta",
+   "idioma": "es",
+   "titulo": "¡Basta!",
+   "autor": "Iván Turguénev",
+   "epub": "libros/turguenev-basta.epub",
+   "bytes": 384388,
+   "sha": "b6c385b0db4cc8dbefbc31326fc9b5c9f49af71e8cbe8301bf1489e0373b7f06",
+   "portada": "img/portadas/turguenev-basta.jpg"
+  },
+  {
+   "id": "turguenev-el-reloj",
+   "idioma": "es",
+   "titulo": "El reloj",
+   "autor": "Iván Turguénev",
+   "epub": "libros/turguenev-el-reloj.epub",
+   "bytes": 396477,
+   "sha": "14a1d3a01fae07d7689da325a03068d0bd3e70bf31611a17a89e2810b9cc95a5",
+   "portada": "img/portadas/turguenev-el-reloj.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
@@ -14990,26 +15050,6 @@
    "bytes": 542543,
    "sha": "4cfce8d0bcbc7a7c7d151a409702dd5af5a5e5bbc86c012fd8ddda1018ce9fda",
    "portada": "img/portadas/viana-ranchos-costumbres-del-campo.jpg"
-  },
-  {
-   "id": "gogol-historia-de-como-rino-ivan-ivanovich-con-ivan-nikiforovich",
-   "idioma": "es",
-   "titulo": "Historia de cómo riñó Iván Ivánovich con Iván Nikíforovich",
-   "autor": "Nikolái Gógol",
-   "epub": "libros/gogol-historia-de-como-rino-ivan-ivanovich-con-ivan-nikiforovich.epub",
-   "bytes": 479830,
-   "sha": "e4797410c27ee6503ae5e20389af3607b5a441220f680dcb096caaa698576648",
-   "portada": "img/portadas/gogol-historia-de-como-rino-ivan-ivanovich-con-ivan-nikiforovich.jpg"
-  },
-  {
-   "id": "machado-la-serenisima-republica",
-   "idioma": "es",
-   "titulo": "La serenísima República",
-   "autor": "Machado de Assis",
-   "epub": "libros/machado-la-serenisima-republica.epub",
-   "bytes": 468521,
-   "sha": "da73c222fe1345dd54c9508175761cb626aaaacdd7fe1b5d8ffd878bebd9d683",
-   "portada": "img/portadas/machado-la-serenisima-republica.jpg"
   }
  ]
 }
