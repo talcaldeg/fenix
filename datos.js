@@ -30,7 +30,7 @@
 //   libre (p. ej. una fotografía CC BY-SA de Commons): aviso dice la licencia.
 
 window.FENIX = {
-  actualizado: "15-dic-2026", // poner la fecha al cambiar el catálogo
+  actualizado: "16-dic-2026", // poner la fecha al cambiar el catálogo
   contacto: {
     // Destino de los formularios (FormSubmit). Cambiarlo aquí si se usa otra casilla.
     formularios: "https://formsubmit.co/ajax/talcaldeg@gmail.com",
@@ -34395,6 +34395,50 @@ window.FENIX = {
       delibris: {"valor": 6, "genero": "Pensamiento", "url": "https://www.delibris.org/es/cratilo"},
       editorial: {"es": "Diálogo y argumento de Azcárate completos, con notas históricas, griego y transliteraciones conforme al testigo de 1871.", "en": "The complete dialogue and Azcárate’s argument, preserving the historical notes, Greek and transliterations of the 1871 edition."},
       parecidos: ["platon-protagoras", "platon-lisis", "platon-carmides"]
+    },
+    {
+      id: "gogol-historia-de-como-rino-ivan-ivanovich-con-ivan-nikiforovich",
+      titulo: "Historia de cómo riñó Iván Ivánovich con Iván Nikíforovich",
+      autor: "Nikolái Gógol",
+      anio: "1834",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Dos vecinos inseparables de Mírgorod se enemistan por una escopeta, una cerda y, sobre todo, por una palabra. Lo que empieza como un trueque fallido acaba en manos de un tribunal que promete resolverlo todo mañana.", "en": "Two inseparable neighbours in Myrhorod fall out over a fowling piece, a sow and, most of all, a single word. What begins as a failed bargain ends up in the hands of a court that promises to settle everything tomorrow."},
+      porque: {"es": "Gógol se toma tan en serio una ofensa ridícula que acaba mostrándonos cuánto pesa el orgullo en una amistad. Las dos querellas son casi un relato dentro del relato.", "en": "Gogol takes a ridiculous insult so seriously that it reveals how much pride can weigh on a friendship. The two lawsuits are almost a story within the story."},
+      imagen: {"src": "img/portadas/gogol-historia-de-como-rino-ivan-ivanovich-con-ivan-nikiforovich.jpg", "credito": {"es": "Serguéi Gribkov, «La riña de Iván Ivánovich con Iván Nikíforovich» (1864), óleo sobre lienzo. Museo Estatal Ruso. Dominio público.", "en": "Sergei Gribkov, ‘The Quarrel of Ivan Ivanovich and Ivan Nikiforovich’ (1864), oil on canvas. State Russian Museum. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Gribkov-Quarrel.jpg"},
+      citas: [
+        "¡Qué charco magnífico!",
+        "No quedaba más remedio que reconciliar a los dos amigos.",
+        "¡Qué tedio el de este mundo, señores!"
+      ],
+      archivos: {"epub": "libros/gogol-historia-de-como-rino-ivan-ivanovich-con-ivan-nikiforovich.epub", "pdf": "libros/gogol-historia-de-como-rino-ivan-ivanovich-con-ivan-nikiforovich.pdf"},
+      fuente: {"texto": "Николай Гоголь. Повѣсть о томъ, какъ поссорился Иванъ Ивановичъ съ Иваномъ Никифоровичемъ. Сочиненія Николая Гоголя, т. II, A. Borodin y Cía., San Petersburgo, 1842, pp. [383]–483.", "url": "https://archive.org/details/SochinenijaNikolajaGogoljaT21"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del ruso según la edición de 1842, publicada en vida de Gógol. Edición autónoma, sin mezclar variantes de Mirgorod ni reproducir traducciones ajenas.", "en": "Complete translation from the Russian text of the 1842 edition published during Gogol’s lifetime. This stand-alone edition does not conflate versions of Mirgorod or reproduce an existing translation."},
+      parecidos: ["gogol-el-capote", "gogol-la-nariz", "machado-el-alienista"]
+    },
+    {
+      id: "machado-la-serenisima-republica",
+      titulo: "La serenísima República",
+      autor: "Machado de Assis",
+      anio: "1882",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "El canónigo Vargas asegura haber descubierto unas arañas que hablan. Las reúne y les da una república a la manera de Venecia, con un saco y unas bolas para elegir a sus funcionarios. Cada vez que las arañas corrigen una falla, alguien encuentra otra.", "en": "Canon Vargas claims to have discovered a species of talking spiders. He brings them together and gives them a republic modeled on Venice, with a bag and balls for choosing its officials. Each time the spiders repair a flaw, somebody finds another one."},
+      porque: {"es": "Los partidos se toman tan en serio la forma de sus telas como sus contrarios la del saco. El humor está en la distancia entre lo bien que suena cada nueva ley y lo poco que tarda alguien en desbaratarla.", "en": "The factions take the shape of their webs as seriously as their opponents take the shape of the bag. The humor lies in the distance between how good each new law sounds and how quickly somebody finds a way around it."},
+      imagen: {"src": "img/portadas/machado-la-serenisima-republica.jpg", "credito": {"es": "Maria Sibylla Merian, arañas (lámina 18 de Metamorphosis insectorum surinamensium, 1705). British Library, CC0 1.0.", "en": "Maria Sibylla Merian, spiders (plate 18 of Metamorphosis insectorum surinamensium, 1705). British Library, CC0 1.0."}, "url": "https://commons.wikimedia.org/wiki/File:Spiders_-_Metamorphosis_insectorum_surinamensium_(1705),_74_plate_18_-_BL.jpg"},
+      citas: [
+        "Pues bien, ese imposible lo hice yo.",
+        "Desgraciadamente, señores, el comentario de la ley es la eterna malicia.",
+        "Ulises es la Sabiduría"
+      ],
+      archivos: {"epub": "libros/machado-la-serenisima-republica.epub", "pdf": "libros/machado-la-serenisima-republica.pdf"},
+      fuente: {"texto": "Machado de Assis, A serenissima republica (Conferencia do conego Vargas), Papéis avulsos, Río de Janeiro, Lombaerts & C., 1882, pp. 225–239 y Nota E p. 300.", "url": "https://digital.bbm.usp.br/handle/bbm/4774"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del cuento y su nota de autor según la primera edición en libro. No incluye las demás piezas de Papéis avulsos.", "en": "Complete translation of the story and its author’s note, based on the first book edition. The other pieces in Papéis avulsos are not included."},
+      parecidos: ["machado-el-alienista", "swift-los-viajes-de-gulliver", "gogol-el-capote"]
     }
   ],
 

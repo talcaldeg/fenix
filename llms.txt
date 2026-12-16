@@ -842,6 +842,8 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [El cuentacuentos - Saki (Hector Hugh Munro) (1914)](https://talcaldeg.github.io/fenix/libro/saki-el-cuentacuentos/) - En un tren sofocante, tres niños asedian a su tía con preguntas. Descarga gratuita en EPUB y PDF.
 - [Un destripador de antaño - Emilia Pardo Bazán (1890)](https://talcaldeg.github.io/fenix/libro/pardo-bazan-un-destripador-de-antano/) - Minia vive con sus tíos en un molino cerca de Compostela. Descarga gratuita en EPUB y PDF.
 - [Una historia aburrida - Antón Chéjov (1889)](https://talcaldeg.github.io/fenix/libro/chejov-una-historia-aburrida/) - Un profesor de medicina, célebre y enfermo, empieza a llevar la cuenta de lo poco que su nombre puede hacer por él. Descarga gratuita en EPUB y PDF.
+- [Historia de cómo riñó Iván Ivánovich con Iván Nikíforovich - Nikolái Gógol (1834)](https://talcaldeg.github.io/fenix/libro/gogol-historia-de-como-rino-ivan-ivanovich-con-ivan-nikiforovich/) - Dos vecinos inseparables de Mírgorod se enemistan por una escopeta, una cerda y, sobre todo, por una palabra. Descarga gratuita en EPUB y PDF.
+- [La serenísima República - Machado de Assis (1882)](https://talcaldeg.github.io/fenix/libro/machado-la-serenisima-republica/) - El canónigo Vargas asegura haber descubierto unas arañas que hablan. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 
