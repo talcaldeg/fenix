@@ -34527,6 +34527,138 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Traducción directa e íntegra del ruso para Proyecto Fénix.", "en": "Complete translation from Russian into Spanish for Proyecto Fénix."},
       parecidos: ["gogol-el-capote", "tolstoi-la-muerte-de-ivan-ilich", "chejov-una-historia-aburrida"]
+    },
+    {
+      id: "quiroga-el-espectro",
+      titulo: "El espectro",
+      autor: "Horacio Quiroga",
+      anio: "1921",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Cada noche, Enid y Guillermo Grant van al cine. En el actor que reaparece en la pantalla, ambos reconocen a un hombre que los unió en vida y que ahora vuelve a interponerse entre ellos.", "en": "Every night Enid and Guillermo Grant go to the movies. On the screen they recognize an actor who brought them together in life and now comes between them again."},
+      porque: {"es": "Quiroga hace que el encuadre, la oscuridad y hasta una interrupción de la proyección cuenten la historia. El cuento consigue que el público de la sala y el lector no estén viendo la misma película.", "en": "Quiroga lets the frame, the darkness, and even a break in the projection tell the story. The audience in the theater and the reader are not watching the same film."},
+      imagen: {"src": "img/portadas/quiroga-el-espectro.jpg", "credito": {"es": "Anónimo, Edison’s Greatest Marvel: The Vitascope (1896), litografía publicitaria de Raff & Gammon. Library of Congress, LCCN 2003689462. Dominio público; cubierta contextual.", "en": "Anonymous, Edison’s Greatest Marvel: The Vitascope (1896), Raff & Gammon advertising lithograph. Library of Congress, LCCN 2003689462. Public domain; contextual cover."}, "url": "https://commons.wikimedia.org/wiki/File:Edison's_greatest_marvel-The_Vitascope_LCCN2003689462.jpg"},
+      citas: [
+        "Desde uno u otro palco, he dicho; pues su ubicación nos es indiferente.",
+        "La cinta acababa de quemarse.",
+        "No son suficientes un tiro y un espectro para desvanecer un amor como el nuestro."
+      ],
+      archivos: {"epub": "libros/quiroga-el-espectro.epub", "pdf": "libros/quiroga-el-espectro.pdf"},
+      fuente: {"texto": "Horacio Quiroga, «El espectro», en El desierto, Buenos Aires, B.A.B.E.L., 1924, pp. 103–121. Biblioteca Pública de las Misiones.", "url": "https://repositorio.bpm.parquedelconocimiento.com/handle/bpm/940"},
+      delibris: null,
+      editorial: {"es": "Edición de lectura del texto castellano de El desierto (1924).", "en": "Spanish reading edition based on El desierto (1924)."},
+      parecidos: ["quiroga-cuentos-de-amor-de-locura-y-de-muerte", "quiroga-cuentos-de-la-selva", "dario-azul"]
+    },
+    {
+      id: "quiroga-miss-dorothy-phillips-mi-esposa",
+      titulo: "Miss Dorothy Phillips, mi esposa",
+      autor: "Horacio Quiroga",
+      anio: "1919",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "El argentino Guillermo Grant se enamora de una actriz de cine mudo y viaja a California para conocerla. Lleva una revista que mandó imprimir para hacerse pasar por editor, y llega a los estudios cuando su propio enamoramiento ya le parece una película.", "en": "Argentine Guillermo Grant falls for a silent-film actress and travels to California to meet her. He carries a magazine he commissioned to pass for an editor, and arrives at the studios when his own infatuation already feels like a movie."},
+      porque: {"es": "Quiroga se acerca a la maquinaria del cine mudo desde el enamoramiento de un espectador. La edición de 1919 conserva chistes y transiciones que no se leen igual en el volumen de 1921.", "en": "Quiroga approaches the machinery of silent film through an infatuated viewer. The 1919 edition retains jokes and transitions that read differently in the 1921 volume."},
+      imagen: {"src": "img/portadas/quiroga-miss-dorothy-phillips-mi-esposa.jpg", "credito": {"es": "Dorothy Phillips, retrato fotográfico anónimo, 1919. University of Washington Special Collections, J. Willis Sayre Collection, n.º 7896. Dominio público; no es la portada del folletín.", "en": "Dorothy Phillips, anonymous photographic portrait, 1919. University of Washington Special Collections, J. Willis Sayre Collection, no. 7896. Public domain; not the original serial cover."}, "url": "https://commons.wikimedia.org/wiki/File:Dorothy_Phillips,_silent_film_actress_(SAYRE_7896).jpg"},
+      citas: [
+        "Ya está. Y ahora, acodados al escritorio, nos ponemos a meditar sobre lo que hemos hecho.",
+        "Vd. conoce las concesiones ineludibles al público en cada film.",
+        "No abundan estas pequeñas felicidades."
+      ],
+      archivos: {"epub": "libros/quiroga-miss-dorothy-phillips-mi-esposa.epub", "pdf": "libros/quiroga-miss-dorothy-phillips-mi-esposa.pdf"},
+      fuente: {"texto": "Horacio Quiroga, «Miss Dorothy Phillips, mi esposa», La Novela del Día, Buenos Aires, año I, n.º 12, 14 de febrero de 1919, pp. 261–280, IAI 770867553.", "url": "https://commons.wikimedia.org/wiki/File:Horacio_Quiroga_-_Miss_Dorothy_Phillips,_mi_esposa_-_iai770867553.pdf"},
+      delibris: null,
+      editorial: {"es": "Edición de lectura de la primera publicación castellana.", "en": "Spanish reading edition of the first publication."},
+      parecidos: ["quiroga-cuentos-de-amor-de-locura-y-de-muerte", "quiroga-cuentos-de-la-selva", "dario-azul"]
+    },
+    {
+      id: "kipling-lispeth",
+      titulo: "Lispeth",
+      autor: "Rudyard Kipling",
+      anio: "1886",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "En las montañas del norte de la India, Lispeth encuentra a un viajero herido y lo lleva a la misión donde vive. Para ella, el matrimonio es una cuestión sencilla. Para quienes deciden qué conviene decirle, no lo es.", "en": "In the hills of northern India, Lispeth finds an injured traveler and carries him to the mission where she lives. To her, marriage is a simple matter. To the people deciding what to tell her, it is not."},
+      porque: {"es": "La ironía se concentra en un gesto: Lispeth arma un mapa por las noches mientras otros saben que no hay viaje de vuelta. El relato incomoda más cuando las palabras piadosas y los actos dejan de coincidir.", "en": "The irony comes to a point in one gesture: Lispeth assembles a puzzle map at night while others know there will be no journey back. The story grows more unsettling as pious words and actions cease to match."},
+      imagen: {"src": "img/portadas/kipling-lispeth.jpg", "credito": {"es": "Fotógrafo no identificado, Simla Bazaar (1858–61), Metropolitan Museum of Art, 2005.100.491.1 (76), CC0. Imagen contextual de Simla, no de Kotgarh.", "en": "Unidentified photographer, Simla Bazaar (1858–61), Metropolitan Museum of Art, 2005.100.491.1 (76), CC0. Contextual image of Simla, not Kotgarh."}, "url": "https://commons.wikimedia.org/wiki/File:-Simla_Bazaar-_MET_DP146177.jpg"},
+      citas: [
+        "No quería más andanzas por la montaña.",
+        "Era muy feliz donde estaba.",
+        "Nunca volvió."
+      ],
+      archivos: {"epub": "libros/kipling-lispeth.epub", "pdf": "libros/kipling-lispeth.pdf"},
+      fuente: {"texto": "Rudyard Kipling, «Lispeth», en Plain Tales from the Hills, Calcuta, Thacker, Spink and Co., 1888, pp. 1–7. Ejemplar digitalizado en Internet Archive, 39020024845870-plaintalesfromt.", "url": "https://archive.org/details/39020024845870-plaintalesfromt"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del inglés, cotejada con la edición de Calcuta de 1888.", "en": "Unabridged translation into Spanish, collated against the Calcutta edition of 1888."},
+      parecidos: ["kipling-just-so-stories", "quiroga-cuentos-de-amor-de-locura-y-de-muerte", "andersen-la-cerillera"]
+    },
+    {
+      id: "kipling-muhammad-din",
+      titulo: "La historia de Muhammad Din",
+      autor: "Rudyard Kipling",
+      anio: "1886",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "El hijo de un criado recibe una pelota de polo gastada. Entre polvo, flores y restos de loza, levanta pequeños palacios que su padre y el narrador ven de manera muy distinta.", "en": "A servant’s son is given a battered polo ball. Out of dust, flowers and broken china he builds little palaces that his father and the narrator see quite differently."},
+      porque: {"es": "Una pelota, seis flores marchitas y un saludo que cambia de sonido bastan para dibujar una amistad desigual. Kipling cuenta lo decisivo con la misma sobriedad con que describe los juegos de un niño.", "en": "A ball, six withered flowers and a child’s mispronounced greeting are enough to trace an uneven friendship. Kipling tells what matters most as plainly as he describes a child at play."},
+      imagen: {"src": "img/portadas/kipling-muhammad-din.jpg", "credito": {"es": "Luke, fotografía de un tagete (Tagetes erecta), cedida por el autor al dominio público. Imagen contextual; no es una ilustración de 1888.", "en": "Luke, photograph of a marigold (Tagetes erecta), released into the public domain by the photographer. Contextual cover, not an 1888 illustration."}, "url": "https://commons.wikimedia.org/wiki/File:African_marigold_tagetes_erecta.jpg"},
+      citas: [
+        "Había enterrado a medias en el polvo la pelota de polo y clavado seis flores de caléndula mustias, en círculo, a su alrededor.",
+        "No me defraudó.",
+        "Pero el palacio nunca se acabó."
+      ],
+      archivos: {"epub": "libros/kipling-muhammad-din.epub", "pdf": "libros/kipling-muhammad-din.pdf"},
+      fuente: {"texto": "Rudyard Kipling, «The Story of Muhammad Din», en Plain Tales from the Hills, Calcuta, Thacker, Spink and Co., 1888, pp. 250–253. Ejemplar digitalizado en Internet Archive, 39020024845870-plaintalesfromt.", "url": "https://archive.org/details/39020024845870-plaintalesfromt"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del inglés, cotejada con la edición de Calcuta de 1888.", "en": "Unabridged translation into Spanish, collated against the Calcutta edition of 1888."},
+      parecidos: ["kipling-just-so-stories", "quiroga-cuentos-de-la-selva", "andersen-la-cerillera"]
+    },
+    {
+      id: "wells-los-ojos-de-davidson",
+      titulo: "El caso extraordinario de los ojos de Davidson",
+      autor: "H. G. Wells",
+      anio: "1895",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Después de una tormenta, Sidney Davidson oye a sus colegas en el laboratorio, pero ante sus ojos tiene una costa, un barco y una colonia de pingüinos. La dificultad no es que haya dejado de ver, sino que ve un lugar donde su cuerpo no está.", "en": "After a storm, Sidney Davidson hears his colleagues in the laboratory, but sees a shore, a ship and a colony of penguins. The trouble is not that he has lost his sight, but that he is seeing somewhere his body is not."},
+      porque: {"es": "El relato resulta más extraño cuanto más ordinario se vuelve el mundo que Davidson oye. Bajo el mar ve criaturas luminosas; al mismo tiempo, en Londres, le llega el chirrido de las ruedas de su silla.", "en": "The story grows stranger as the world Davidson hears becomes more ordinary. He sees luminous creatures beneath the sea while, in London, he hears the wheels of his chair creak."},
+      imagen: {"src": "img/portadas/wells-los-ojos-de-davidson.jpg", "credito": {"es": "Charles Chilton, «Colonia de pingüinos, islas Snares», reproducida en The Subantarctic Islands of New Zealand (1909). Universidad de Washington, FMIB 50783. Dominio público; imagen contextual.", "en": "Charles Chilton, “Penguin-Rookery, The Snares,” reproduced in The Subantarctic Islands of New Zealand (1909). University of Washington, FMIB 50783. Public domain; contextual illustration."}, "url": "https://commons.wikimedia.org/wiki/File:FMIB_50783_Penguin-Rookery,_The_Snares.jpeg"},
+      citas: [
+        "Todo era vago y misterioso; todo parecía estremecerse.",
+        "¡Puede verse el pulgar!",
+        "Cómo fue posible es un misterio absoluto."
+      ],
+      archivos: {"epub": "libros/wells-los-ojos-de-davidson.epub", "pdf": "libros/wells-los-ojos-de-davidson.pdf"},
+      fuente: {"texto": "H. G. Wells, «The Remarkable Case of Davidson’s Eyes», en The Stolen Bacillus and Other Incidents, Londres, Macmillan, 1904, pp. 168–191.", "url": "https://archive.org/details/stolenbacillusan00welluoft"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del inglés, con cotejo de la edición de 1904.", "en": "Unabridged Spanish translation, collated against the 1904 edition."},
+      parecidos: ["wells-los-primeros-hombres-en-la-luna", "wells-the-time-machine", "wells-la-tentacion-de-harringay"]
+    },
+    {
+      id: "wells-el-hombre-que-podia-hacer-milagros",
+      titulo: "El hombre que podía hacer milagros",
+      autor: "H. G. Wells",
+      anio: "1898",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "En plena discusión de taberna, un escéptico descubre que la lámpara obedece a su voluntad. Lo inquietante no es solo que pueda hacer milagros, sino que las cosas toman sus órdenes al pie de la letra.", "en": "In the middle of a tavern argument, a skeptic discovers that the lamp obeys his will. The unsettling thing is not only that he can work miracles, but that things take his orders literally."},
+      porque: {"es": "Wells deja que lo desmesurado empiece con una lámpara y una discusión terca. El subtítulo anuncia la broma formal: la conversación termina donde empezó, pero el lector ya no la oye igual.", "en": "Wells lets the extraordinary begin with a lamp and a stubborn argument. The subtitle announces the formal joke: the conversation ends where it began, but it no longer sounds the same to the reader."},
+      imagen: {"src": "img/portadas/wells-el-hombre-que-podia-hacer-milagros.jpg", "credito": {"es": "Vincent van Gogh, El café nocturno (Le Café de nuit), 1888. Yale University Art Gallery, 1961.18.34. Dominio público; imagen temática, no ilustra el local de Wells.", "en": "Vincent van Gogh, The Night Café (Le Café de nuit), 1888. Yale University Art Gallery, 1961.18.34. Public domain; thematic artwork, not a depiction of Wells’s tavern."}, "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_The_Night_Cafe.jpg"},
+      citas: [
+        "La lámpara permaneció inmóvil casi tres segundos.",
+        "No se le ocurrió más salida que la verdad.",
+        "Y en aquel preciso instante el reloj de la iglesia dio las tres."
+      ],
+      archivos: {"epub": "libros/wells-el-hombre-que-podia-hacer-milagros.epub", "pdf": "libros/wells-el-hombre-que-podia-hacer-milagros.pdf"},
+      fuente: {"texto": "H. G. Wells, «The Man Who Could Work Miracles: A Pantoum in Prose», en Tales of Space and Time, Londres y Nueva York, Harper & Brothers, 1900 (copyright 1899), pp. 327–358.", "url": "https://archive.org/details/talesofspaceandt00welluoft"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del inglés, cotejada con la edición Harper de 1900.", "en": "Unabridged Spanish translation, collated against the 1900 Harper edition."},
+      parecidos: ["wells-los-primeros-hombres-en-la-luna", "wells-the-time-machine", "wells-la-tentacion-de-harringay"]
     }
   ],
 
