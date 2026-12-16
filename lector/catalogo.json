@@ -14990,6 +14990,26 @@
    "bytes": 542543,
    "sha": "4cfce8d0bcbc7a7c7d151a409702dd5af5a5e5bbc86c012fd8ddda1018ce9fda",
    "portada": "img/portadas/viana-ranchos-costumbres-del-campo.jpg"
+  },
+  {
+   "id": "gogol-historia-de-como-rino-ivan-ivanovich-con-ivan-nikiforovich",
+   "idioma": "es",
+   "titulo": "Historia de cómo riñó Iván Ivánovich con Iván Nikíforovich",
+   "autor": "Nikolái Gógol",
+   "epub": "libros/gogol-historia-de-como-rino-ivan-ivanovich-con-ivan-nikiforovich.epub",
+   "bytes": 479830,
+   "sha": "e4797410c27ee6503ae5e20389af3607b5a441220f680dcb096caaa698576648",
+   "portada": "img/portadas/gogol-historia-de-como-rino-ivan-ivanovich-con-ivan-nikiforovich.jpg"
+  },
+  {
+   "id": "machado-la-serenisima-republica",
+   "idioma": "es",
+   "titulo": "La serenísima República",
+   "autor": "Machado de Assis",
+   "epub": "libros/machado-la-serenisima-republica.epub",
+   "bytes": 468521,
+   "sha": "da73c222fe1345dd54c9508175761cb626aaaacdd7fe1b5d8ffd878bebd9d683",
+   "portada": "img/portadas/machado-la-serenisima-republica.jpg"
   }
  ]
 }
