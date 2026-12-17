@@ -10782,6 +10782,56 @@
    "portada": "img/portadas/olmedo-la-victoria-de-junin.jpg"
   },
   {
+   "id": "goldsmith-sobre-el-vestir",
+   "idioma": "es",
+   "titulo": "Sobre el vestir",
+   "autor": "Oliver Goldsmith",
+   "epub": "libros/goldsmith-sobre-el-vestir.epub",
+   "bytes": 407357,
+   "sha": "b70403fdb05d0b4903c674426572c51de8802fc50b5492383426896f908cd383",
+   "portada": "img/portadas/goldsmith-sobre-el-vestir.jpg"
+  },
+  {
+   "id": "goldsmith-uso-del-lenguaje",
+   "idioma": "es",
+   "titulo": "Sobre el uso del lenguaje",
+   "autor": "Oliver Goldsmith",
+   "epub": "libros/goldsmith-uso-del-lenguaje.epub",
+   "bytes": 481860,
+   "sha": "1a6cbd92428dae7cc2dfe660c75e671cdcb21d05b132135cca570ed12c260903",
+   "portada": "img/portadas/goldsmith-uso-del-lenguaje.jpg"
+  },
+  {
+   "id": "irving-la-iglesia-del-campo",
+   "idioma": "es",
+   "titulo": "La iglesia del campo",
+   "autor": "Washington Irving",
+   "epub": "libros/irving-la-iglesia-del-campo.epub",
+   "bytes": 424501,
+   "sha": "07bff4e532719005e94ad62dc77311c1842b9c807a4d5f3a5d6a2008cb082177",
+   "portada": "img/portadas/irving-la-iglesia-del-campo.jpg"
+  },
+  {
+   "id": "palma-historia-de-unas-columnas",
+   "idioma": "es",
+   "titulo": "Historia de unas columnas",
+   "autor": "Ricardo Palma",
+   "epub": "libros/palma-historia-de-unas-columnas.epub",
+   "bytes": 494837,
+   "sha": "50549bc9041b10d20db37d5276b3f2778f3e907a2728e4a16c6b4ad4dc6992d5",
+   "portada": "img/portadas/palma-historia-de-unas-columnas.jpg"
+  },
+  {
+   "id": "irving-un-domingo-en-londres",
+   "idioma": "es",
+   "titulo": "Un domingo en Londres",
+   "autor": "Washington Irving",
+   "epub": "libros/irving-un-domingo-en-londres.epub",
+   "bytes": 454008,
+   "sha": "3ab71a75a802d89c0c4606a275c93a9587c794368dab6002c806957d0aa5819e",
+   "portada": "img/portadas/irving-un-domingo-en-londres.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
