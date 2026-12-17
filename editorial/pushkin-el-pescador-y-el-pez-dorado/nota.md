@@ -1,0 +1,5 @@
+Aleksandr Pushkin escribió este cuento en verso en 1833 y lo publicó en 1835 en la revista rusa *Biblioteka dlia chteniia*. Esta edición sigue los 205 versos de la redacción definitiva que reproduce la Biblioteca Virtual Rusa en el tomo tercero de sus obras, contrastados con el texto del Museo Estatal Pushkin de Mijáilovskoe. No se incluyen variantes de borrador ni notas de editores posteriores.
+
+La traducción castellana se hizo directamente del ruso, con ayuda de inteligencia artificial y revisión verso a verso. Mantiene los once bloques del testigo, las repeticiones y los cambios del mar. No imita el metro ruso: busca que el cuento se pueda leer en voz alta sin perder el orden ni el sentido de los versos. La artesa que abre y cierra la serie de deseos es una vasija alargada de uso doméstico.
+
+El texto ruso de Pushkin es de dominio público. Los derechos que correspondan a los aportes nuevos propios de esta edición se ofrecen bajo CC BY-NC-SA 4.0, sin modificar la situación jurídica del original.

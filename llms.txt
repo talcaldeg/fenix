@@ -873,6 +873,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [La vieja lápida - Hans Christian Andersen (1852)](https://talcaldeg.github.io/fenix/libro/andersen-la-vieja-lapida/) - En el patio de una casa hay una lápida antigua. Descarga gratuita en EPUB y PDF.
 - [La campana - Hans Christian Andersen (1845)](https://talcaldeg.github.io/fenix/libro/andersen-la-campana/) - Al atardecer, una campana misteriosa parece sonar en el bosque. Descarga gratuita en EPUB y PDF.
 - [La madre del saúco - Hans Christian Andersen (1844)](https://talcaldeg.github.io/fenix/libro/andersen-la-madre-del-sauco/) - Mientras un niño espera en cama, un vecino le cuenta una historia que empieza con unas flores de saúco. Descarga gratuita en EPUB y PDF.
+- [El ladrón honrado - Fiódor Dostoievski (1848)](https://talcaldeg.github.io/fenix/libro/dostoevski-el-ladron-honrado/) - Astafi, un soldado retirado que se gana la vida cosiendo, se instala en casa de un funcionario solitario. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 
@@ -1134,6 +1135,8 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Facetas - Manuel Magallanes Moure (1902)](https://talcaldeg.github.io/fenix/libro/magallanes-moure-facetas/) - Dieciocho poemas de Manuel Magallanes Moure, precedidos de un prólogo de Efraín Vásquez Guarda. Descarga gratuita en EPUB y PDF.
 - [La gruta del silencio - Vicente Huidobro (1913)](https://talcaldeg.github.io/fenix/libro/huidobro-la-gruta-del-silencio/) - En este libro de juventud, Huidobro reúne veintiséis poemas en dos partes. Descarga gratuita en EPUB y PDF.
 - [Canción del pirata - José de Espronceda (1835)](https://talcaldeg.github.io/fenix/libro/espronceda-cancion-del-pirata/) - La luna ilumina el mar mientras el capitán de un bergantín canta. Descarga gratuita en EPUB y PDF.
+- [El rey de los elfos - Johann Wolfgang von Goethe (1782)](https://talcaldeg.github.io/fenix/libro/goethe-el-rey-de-los-elfos/) - Un padre cabalga de noche con su hijo enfermo. Descarga gratuita en EPUB y PDF.
+- [El pescador y el pez dorado - Aleksandr Pushkin (1835)](https://talcaldeg.github.io/fenix/libro/pushkin-el-pescador-y-el-pez-dorado/) - Un viejo pescador suelta un pececito de oro que le ofrece un rescate. Descarga gratuita en EPUB y PDF.
 
 ## Ensayo e historia
 

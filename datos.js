@@ -35099,6 +35099,72 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Traducción castellana nueva del cuento íntegro y su marco. La cubierta botánica es alusiva, no una ilustración del impreso original. Edición al cuidado de Clodoveo.", "en": "A new Spanish translation of the complete tale and its frame. The botanical cover is allusive rather than an illustration from the original printing. Edited by Clodoveo."},
       parecidos: ["andersen-el-patito-feo", "burnett-el-jardin-secreto", "kipling-just-so-stories"]
+    },
+    {
+      id: "goethe-el-rey-de-los-elfos",
+      titulo: "El rey de los elfos",
+      autor: "Johann Wolfgang von Goethe",
+      anio: "1782",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "Un padre cabalga de noche con su hijo enfermo. El niño oye y ve a un rey que lo llama, mientras su padre solo reconoce el viento, las nubes y los árboles. A medida que la voz se acerca, la cabalgata se vuelve desesperada.", "en": "A father rides through the night with his sick son. The child sees and hears a king calling to him, while his father notices only the wind, clouds, and trees. As the voice draws nearer, the ride becomes desperate."},
+      porque: {"es": "Leída en voz alta, la balada permite oír tres maneras de vivir la misma noche. El verso castellano de González Prada alterna la voz tranquilizadora del padre con las promesas del rey y las interrupciones cada vez más urgentes del niño.", "en": "Read aloud, the ballad lets us hear three ways of living through the same night. González Prada’s Spanish verse alternates the father’s reassurance with the king’s promises and the child’s increasingly urgent interruptions."},
+      imagen: {"src": "img/portadas/goethe-el-rey-de-los-elfos.jpg", "credito": {"es": "Moritz von Schwind, Der Erlkönig (hacia 1860), Sammlung Schack, Bayerische Staatsgemäldesammlungen, 11554. Dominio público.", "en": "Moritz von Schwind, Der Erlkönig (c. 1860), Sammlung Schack, Bayerische Staatsgemäldesammlungen, 11554. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Moritz_von_Schwind_-_Der_Erlk%C3%B6nig_-_Sammlung_Schack_-_11554.jpg"},
+      citas: [
+        "¿Quién galopa a rienda suelta entre la sombra y el viento?",
+        "«Nada temas, hijo amado: es el silbido del viento entre las ramas del árbol: nada temas, ven sin miedo.»",
+        "Más estrecha el padre al niño; corre, vuela con el viento; pero al fin de la jornada ve al hijo, en sus brazos, muerto."
+      ],
+      archivos: {"epub": "libros/goethe-el-rey-de-los-elfos.epub", "pdf": "libros/goethe-el-rey-de-los-elfos.pdf"},
+      fuente: {"texto": "Versión de Manuel González Prada, Baladas, PUCP, 2004, pp. 164–165, edición digital BVMC 2013; solo el texto creativo histórico, sin aparato de la editora.", "url": "https://www.cervantesvirtual.com/obra/baladas/"},
+      delibris: null,
+      editorial: {"es": "Versión castellana histórica de Manuel González Prada, íntegra, con su epígrafe alemán y ocho sextillas. Edición al cuidado de Clodoveo.", "en": "Complete historical Spanish verse translation by Manuel González Prada, including its German epigraph and eight six-line stanzas. Edited by Clodoveo."},
+      parecidos: ["dario-cantos-de-vida-y-esperanza", "pushkin-la-dama-de-pique", "dante-la-divina-comedia"]
+    },
+    {
+      id: "pushkin-el-pescador-y-el-pez-dorado",
+      titulo: "El pescador y el pez dorado",
+      autor: "Aleksandr Pushkin",
+      anio: "1835",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "Un viejo pescador suelta un pececito de oro que le ofrece un rescate. Al enterarse, su mujer lo manda a pedir primero algo necesario y luego cada vez más. El pescador vuelve al mismo mar, que cambia de aspecto con cada visita.", "en": "An old fisherman lets go of a little golden fish that offers him a ransom. When his wife hears of it, she sends him back for something they need and then for more and more. He returns to the same sea, which changes with each visit."},
+      porque: {"es": "Está hecho para leer en voz alta: el diálogo vuelve casi con las mismas palabras, pero cada vez cambia el mar. El salto de la artesa partida al palacio deja ver cómo un deseo razonable se convierte en ansia de mandar.", "en": "The tale is made to be read aloud: the dialogue returns in almost the same words, but the sea changes each time. The leap from a broken trough to a palace shows how a reasonable wish turns into a hunger for power."},
+      imagen: {"src": "img/portadas/pushkin-el-pescador-y-el-pez-dorado.jpg", "credito": {"es": "Iván Bilibin, ilustración para El pescador y el pez dorado (1908), Museo Estatal Ruso, Р-2134. Dominio público.", "en": "Ivan Bilibin, illustration for The Tale of the Fisherman and the Fish (1908), State Russian Museum, Р-2134. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Ivan_Bilibin_120.gif"},
+      citas: [
+        "«¡Dios te acompañe, pececito dorado! No necesito tu rescate; vete al mar azul, anda libre por sus aguas».",
+        "«¡Bien merecido, viejo ignorante! Que esto te sirva de lección, ignorante: ¡no te subas en trineo ajeno!».",
+        "Y al mirar, ante él estaba otra vez la cabaña de tierra, en el umbral estaba sentada su vieja, y delante de ella, la artesa rota."
+      ],
+      archivos: {"epub": "libros/pushkin-el-pescador-y-el-pez-dorado.epub", "pdf": "libros/pushkin-el-pescador-y-el-pez-dorado.pdf"},
+      fuente: {"texto": "Redacción rusa definitiva publicada en 1835. Transcripción RVB del tomo 3 de las obras, GIKhL, Moscú, 1960, pp. 338–343; cotejo con el Museo Estatal Pushkin de Mijáilovskoe. Solo texto autoral de dominio público.", "url": "https://rvb.ru/pushkin/01text/03fables/01fables/0799.htm"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana nueva desde el ruso, con los 205 versos de la redacción definitiva, dispuestos en once bloques. Edición al cuidado de Clodoveo.", "en": "New Spanish translation from the Russian, with all 205 lines of the final version arranged in eleven verse blocks. Edited by Clodoveo."},
+      parecidos: ["pushkin-la-dama-de-pique", "pushkin-la-hija-del-capitan", "dario-cantos-de-vida-y-esperanza"]
+    },
+    {
+      id: "dostoevski-el-ladron-honrado",
+      titulo: "El ladrón honrado",
+      autor: "Fiódor Dostoievski",
+      anio: "1848",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Astafi, un soldado retirado que se gana la vida cosiendo, se instala en casa de un funcionario solitario. Después de que un desconocido roba un abrigo en el recibidor, Astafi le cuenta la historia de Emelia, un hombre al que dio cobijo y que le dejó una pregunta difícil sobre la honradez.", "en": "Astafi, a retired soldier who makes a living sewing, lodges with a solitary civil servant. When a stranger steals a coat from the hallway, Astafi tells him about Emelya, a man he once took in and who left him with a difficult question about honesty."},
+      porque: {"es": "En una conversación que empieza con el robo de un abrigo, Dostoievski deja que un hombre de oficio cuente una historia que no sabe resolver del todo. Astafi puede sospechar de Emelia y, al mismo tiempo, no soportar que pase frío.", "en": "A conversation about a stolen coat opens into a tradesman’s story that he cannot quite resolve. Astafi can suspect Emelya and still be unable to bear the thought of him out in the cold."},
+      imagen: {"src": "img/portadas/dostoevski-el-ladron-honrado.jpg", "credito": {"es": "Vasili Perov, Retrato de Fiódor Dostoievski (1872), Galería Estatal Tretiakov, inv. 386. Reproducción fiel de dominio público.", "en": "Vasily Perov, Portrait of Fyodor Dostoevsky (1872), State Tretyakov Gallery, inv. 386. Faithful public-domain reproduction."}, "url": "https://commons.wikimedia.org/wiki/File:Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg"},
+      citas: [
+        "En semejante situación, una persona tranquila más —era una bendición del cielo.",
+        "Solo quería decir que era un hombre honrado, según creo, y que robó.",
+        "Si un hombre tiene parte en una mala acción, señor, presiente de lejos lo que se viene, como las aves del cielo antes de una tormenta."
+      ],
+      archivos: {"epub": "libros/dostoevski-el-ladron-honrado.epub", "pdf": "libros/dostoevski-el-ladron-honrado.pdf"},
+      fuente: {"texto": "Fiódor Dostoievski, Честный вор (Из записок неизвестного), Сочинения, t. I, N. A. Osnovski, Moscú, 1860, pp. 415–435; texto ruso de la edición Nauka, t. 2, 1988, pp. 129–143, RVB, cotejado con la transcripción de la redacción de 1860 de la Biblioteca Regional de Vólogda.", "url": "https://rvb.ru/dostoevski/01text/vol2/11.htm"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-ladron-honrado"},
+      editorial: {"es": "Traducción castellana íntegra desde el ruso de la redacción autoral autónoma de 1860. Edición al cuidado de Clodoveo.", "en": "Unabridged Spanish translation from the Russian of the standalone 1860 authorial revision. Edited by Clodoveo."},
+      parecidos: ["dostoyevski-corazon-debil", "dostoyevski-el-jugador", "dante-vida-nueva"]
     }
   ],
 
