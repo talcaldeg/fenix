@@ -34791,6 +34791,182 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Edición de lectura del texto original castellano.", "en": "Spanish reading edition of the original text."},
       parecidos: ["maupassant-el-tic", "gogol-la-nariz", "alas-el-senor-y-los-demas-son-cuentos"]
+    },
+    {
+      id: "chejov-vanka",
+      titulo: "Vanka",
+      autor: "Antón Chéjov",
+      anio: "1886",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "En Nochebuena, un aprendiz de zapatero de nueve años aprovecha que todos han salido para escribirle a su abuelo. Le pide que lo saque de Moscú y lo devuelva a la aldea. Mientras escribe, recuerda los paseos en la nieve y la preparación del árbol de Navidad.", "en": "On Christmas Eve, a nine-year-old shoemaker’s apprentice takes advantage of an empty house to write to his grandfather. He asks to be taken out of Moscow and brought back to the village. As he writes, he remembers walks in the snow and getting the Christmas tree ready."},
+      porque: {"es": "La súplica del niño y los recuerdos alegres del abuelo se interrumpen uno a otro. Chéjov deja que un detalle en el sobre diga lo que el niño no puede saber.", "en": "The boy’s plea and his fond memories of his grandfather interrupt one another. Chekhov lets a detail on the envelope tell us what the boy cannot know."},
+      imagen: {"src": "img/portadas/chejov-vanka.jpg", "credito": {"es": "Nikolái Chéjov, «Muchacho campesino» (1881). Wikimedia Commons, dominio público.", "en": "Nikolay Chekhov, ‘Peasant Boy’ (1881). Wikimedia Commons, public domain."}, "url": "https://commons.wikimedia.org/wiki/File:NChekhov1881.jpg"},
+      citas: [
+        "No tengo ni padre ni mamita, solo me quedas tú",
+        "A la aldea, para mi abuelo.",
+        "Arrullado por dulces esperanzas, una hora después dormía profundamente…"
+      ],
+      archivos: {"epub": "libros/chejov-vanka.epub", "pdf": "libros/chejov-vanka.pdf"},
+      fuente: {"texto": "Antón Chéjov, «Ванька», Obras completas y cartas, t. 5, Moscú, Nauka, 1976, pp. 478–481. Biblioteca Electrónica Fundamental; original ruso.", "url": "https://feb-web.ru/feb/chekhov/texts/sp0/sp5/sp5-478-.htm?cmd=p"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana directa e íntegra del relato ruso de 1886. Conserva la carta dentro del relato y su dirección incompleta. Edición al cuidado de Clodoveo.", "en": "A full Spanish translation directly from the Russian text of the 1886 story. It preserves the letter and its incomplete address. Edited by Clodoveo."},
+      parecidos: ["chejov-la-sala-numero-seis", "chejov-una-historia-aburrida", "gogol-el-capote"]
+    },
+    {
+      id: "espronceda-cancion-del-pirata",
+      titulo: "Canción del pirata",
+      autor: "José de Espronceda",
+      anio: "1835",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "La luna ilumina el mar mientras el capitán de un bergantín canta. Deja a los reyes sus disputas por la tierra y hace del mar su patria. Su estribillo regresa cinco veces, pero el último cambia la libertad por la victoria.", "en": "Moonlight falls on the sea as the captain of a brig begins to sing. He leaves kings to their quarrels over land and calls the sea his homeland. The refrain returns five times, but the last replaces liberty with victory."},
+      porque: {"es": "Al leerlo en voz alta, se nota cómo los versos se acortan antes de cada estribillo. Esa alternancia les da al viento y al oleaje un ritmo que el poema no solo describe, sino que hace oír.", "en": "Read aloud, the lines noticeably shorten before each refrain. That alternation gives the wind and waves a rhythm you can hear as well as picture."},
+      imagen: {"src": "img/portadas/espronceda-cancion-del-pirata.jpg", "credito": {"es": "Iván Aivazovski (1817–1900), Velero en alta mar a la luz de la luna, principios de la década de 1840, óleo sobre tabla. Colección particular; digitalización fiel de dominio público en Wikimedia Commons.", "en": "Ivan Aivazovsky (1817–1900), Sailing Ship on the Sea at Moonlight, early 1840s, oil on board. Private collection; faithful public-domain reproduction on Wikimedia Commons."}, "url": "https://commons.wikimedia.org/wiki/File:Ivan_Aivazovsky_Segelschiff_auf_hoher_See_bei_Mondschein_1840er.jpg"},
+      citas: [
+        "Navega, velero mío, Sin temor, Que ni enemigo navío, Ni tormenta, ni bonanza, Tu rumbo a torcer alcanza Ni a sujetar tu valor.",
+        "Y si caigo ¿Qué es la vida? Por perdida Ya la di, Cuando el yugo Del esclavo Como un bravo Sacudí.",
+        "Y del trueno Al son violento, Y del viento Al rebramar; Yo me duermo Sosegado, Arrullado Por el mar."
+      ],
+      archivos: {"epub": "libros/espronceda-cancion-del-pirata.epub", "pdf": "libros/espronceda-cancion-del-pirata.pdf"},
+      fuente: {"texto": "José de Espronceda, «Canción del Pirata», El Artista, t. I, n.º 4, Madrid, Imprenta de I. Sancha, enero de 1835, pp. 43–44 y lámina de Elena Feillet entre las pp. 42 y 43. Facsímil de la Biblioteca Virtual Miguel de Cervantes.", "url": "https://www.cervantesvirtual.com/obra/el-artista-madrid-1835-tomo-i-5-de-enero-de-1835-884330/"},
+      delibris: null,
+      editorial: {"es": "Transcripción íntegra de la primera publicación de 1835, con la nota de Stambul, los cinco estribillos tal como se imprimieron y las dos figuras originales. Edición al cuidado de Clodoveo.", "en": "Complete transcription of the 1835 first publication, retaining the note on Stambul, all five refrains as printed and both original illustrations. Edited by Clodoveo."},
+      parecidos: ["stevenson-isla-del-tesoro", "becquer-el-rayo-de-luna", "bello-silva-agricultura-zona-torrida"]
+    },
+    {
+      id: "hawthorne-el-artista-de-lo-bello",
+      titulo: "El artista de lo bello",
+      autor: "Nathaniel Hawthorne",
+      anio: "1844",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Owen Warland repara relojes, pero lo que de verdad le importa es un mecanismo que no enseña a nadie. Su antiguo maestro lo cree un desatino y su amigo el herrero no entiende en qué puede ser útil. Owen quiere darle forma y movimiento a lo que solo ha visto en la imaginación.", "en": "Owen Warland repairs watches, but what truly matters to him is a mechanism he shows no one. His old master thinks it folly, and his blacksmith friend cannot see what use it might have. Owen wants to give shape and motion to something he has only seen in his imagination."},
+      porque: {"es": "Hawthorne pone un relojero junto a un herrero y deja que cada uno mida el trabajo del otro con sus propias manos. Ese contraste vuelve palpable una pregunta: ¿qué queda de una obra cuando se pierde el objeto que le daba forma?", "en": "Hawthorne puts a watchmaker beside a blacksmith and lets each measure the other’s work by the strength of his own hands. The contrast makes a question tangible: what remains of a work of art when the object that gave it form is lost?"},
+      imagen: {"src": "img/portadas/hawthorne-el-artista-de-lo-bello.jpg", "credito": {"es": "Maria Sibylla Merian, estudio de dos mariposas azules, ca. 1701–1705, aguada sobre vitela. British Museum, SL,5275.53. Obra histórica y reproducción fiel marcadas como dominio público en Wikimedia Commons. Fuente de la digitalización: Trustees of the British Museum.", "en": "Maria Sibylla Merian, study of two blue butterflies, ca. 1701–1705, watercolour on vellum. British Museum, SL,5275.53. Historical artwork and faithful scan marked as public domain on Wikimedia Commons. Digitization source: Trustees of the British Museum."}, "url": "https://commons.wikimedia.org/wiki/File:Drawing,_album_(BM_SL,5275.53).jpg"},
+      citas: [
+        "La Idea de lo Bello nada tiene que ver con el tamaño, y puede desenvolverse con tanta perfección en un espacio demasiado pequeño para otra inspección que la microscópica como dentro del vasto ámbito que mide el arcoíris.",
+        "¿Por qué preguntar quién la creó, con tal de que sea bella?",
+        "Cuando el artista se elevó lo suficiente para alcanzar lo Bello, el símbolo con que lo hizo perceptible a los sentidos mortales perdió a sus ojos todo valor, mientras su espíritu se adueñaba del goce de la Realidad."
+      ],
+      archivos: {"epub": "libros/hawthorne-el-artista-de-lo-bello.epub", "pdf": "libros/hawthorne-el-artista-de-lo-bello.pdf"},
+      fuente: {"texto": "Nathaniel Hawthorne, «The Artist of the Beautiful», The United States Magazine and Democratic Review, vol. XIV, n.º LXXII (impreso), junio de 1844, pp. 605–617. Traducción directa de la primera publicación.", "url": "https://archive.org/details/sim_united-states-democratic-review_1844-06_14_82/page/n46"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del cuento tal como apareció en junio de 1844. Conserva las personificaciones del original y las distingue de los usos corrientes de belleza, fuerza o realidad. Edición al cuidado de Clodoveo.", "en": "A complete translation of the story as it appeared in June 1844. It preserves the original’s personifications and distinguishes them from ordinary uses of beauty, strength or reality. Edited by Clodoveo."},
+      parecidos: ["hawthorne-salon-fantasia", "hawthorne-el-gran-rostro-de-piedra", "wilde-el-ruisenor-y-la-rosa"]
+    },
+    {
+      id: "hawthorne-wakefield",
+      titulo: "Wakefield",
+      autor: "Nathaniel Hawthorne",
+      anio: "1835",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Un londinense se despide de su mujer con el pretexto de un viaje y se instala en la calle de al lado. Su ausencia, pensada para unos días, se prolonga veinte años. Hawthorne imagina cómo una decisión ociosa acaba por dejar a un hombre fuera de su propia vida.", "en": "A Londoner tells his wife he is going away and takes a room in the next street. His absence, meant to last only a few days, stretches to twenty years. Hawthorne imagines how an idle decision can leave a man outside his own life."},
+      porque: {"es": "Hawthorne empieza por contarnos la anécdota entera. Lo inquietante viene después: un hombre se asoma durante años a su propia casa, y el narrador intenta entender por qué tarda tanto en cruzar el umbral.", "en": "Hawthorne starts by giving away the whole anecdote. The unsettling part comes next: a man spends years looking in on his own house, and the narrator tries to understand why it takes him so long to cross the threshold."},
+      imagen: {"src": "img/portadas/hawthorne-wakefield.jpg", "credito": {"es": "Gustave Doré, «Harrow Alley, Houndsditch», grabado de London: A Pilgrimage, Londres, Grant & Co., 1872. Reproducción de la Bibliothèque nationale de France (Gallica), dominio público.", "en": "Gustave Doré, “Harrow Alley, Houndsditch,” engraving from London: A Pilgrimage, London, Grant & Co., 1872. Bibliothèque nationale de France (Gallica) reproduction, public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Bpt6k10470488_f295.jpg"},
+      citas: [
+        "El pensamiento tiene siempre su eficacia, y todo incidente notable su moraleja.",
+        "Es peligroso abrir una grieta en los afectos humanos: no porque permanezcan tanto tiempo abiertos o se abran tanto —¡sino porque se cierran tan pronto!",
+        "En medio de la aparente confusión de nuestro mundo misterioso, los individuos están ajustados con tal precisión a un sistema, y los sistemas entre sí y al todo, que, al apartarse un momento, un hombre se expone al terrible riesgo de perder para siempre su lugar."
+      ],
+      archivos: {"epub": "libros/hawthorne-wakefield.epub", "pdf": "libros/hawthorne-wakefield.pdf"},
+      fuente: {"texto": "Nathaniel Hawthorne, «Wakefield», The New-England Magazine, vol. VIII, mayo de 1835, pp. 341–347. Publicado con la atribución «By the author of ‘The Gray Champion’». Facsímil de Internet Archive.", "url": "https://archive.org/details/sim_new-england-magazine_1835-05_8"},
+      delibris: null,
+      editorial: {"es": "Nueva traducción castellana del cuento publicado en The New-England Magazine en mayo de 1835. Conserva el crédito impreso bajo el título. Se edita solo Wakefield. Edición al cuidado de Clodoveo.", "en": "A new Spanish translation of the story published in The New-England Magazine in May 1835. It retains the original byline. Only Wakefield is included. Edited by Clodoveo."},
+      parecidos: ["irving-rip-van-winkle", "hawthorne-salon-fantasia", "melville-bartleby-the-scrivener-a-story-of-wall-street"]
+    },
+    {
+      id: "kipling-consecuencias",
+      titulo: "Consecuencias",
+      autor: "Rudyard Kipling",
+      anio: "1886",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Tarrion quiere un cargo que le permita quedarse en Simla. La señora Hauksbee, a quien acaba de hacerle un favor, decide ayudarlo; un sobre rosa que llega a la casa equivocada cambia sus posibilidades.", "en": "Tarrion wants a government post that will let him stay in Simla. Mrs. Hauksbee, to whom he has just done a favor, decides to help him; a pink envelope sent to the wrong house changes his prospects."},
+      porque: {"es": "Kipling hace chocar la solemnidad del secreto diplomático con lo vulgar de un sobre mal entregado. El mejor remate no lo pronuncia ningún alto funcionario, sino la mujer a la que ninguno se toma el trabajo de mirar.", "en": "Kipling pits the solemnity of diplomatic secrecy against the ordinariness of a misdelivered envelope. The best final line belongs not to a senior official but to the woman none of them bothers to notice."},
+      imagen: {"src": "img/portadas/kipling-consecuencias.jpg", "credito": {"es": "Simla en los años 1850, grabado de J. B. Allen según D. Roberts. Dominio público; vista de la ciudad, no del episodio.", "en": "Simla in the 1850s, engraving by J. B. Allen after D. Roberts. Public domain; city view, not a depiction of the episode."}, "url": "https://commons.wikimedia.org/wiki/File:Shimla,_1850s.jpg"},
+      citas: [
+        "Hay cargos preciosos en el escalafón civil.",
+        "«El camino honrado es siempre el mejor», dijo Tarrion después de hora y media de estudio y conversación.",
+        "¡Qué tontos son los hombres!"
+      ],
+      archivos: {"epub": "libros/kipling-consecuencias.epub", "pdf": "libros/kipling-consecuencias.pdf"},
+      fuente: {"texto": "Rudyard Kipling, «Consequences», en Plain Tales from the Hills, Calcuta, Thacker, Spink and Co., 1888, pp. 85–91. Ejemplar de Trinity College, 39020024845870.", "url": "https://archive.org/details/39020024845870-plaintalesfromt"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del inglés, cotejada con la edición de Calcuta de 1888.", "en": "Unabridged translation into Spanish, collated against the Calcutta edition of 1888."},
+      parecidos: ["kipling-just-so-stories", "quiroga-cuentos-de-amor-de-locura-y-de-muerte", "dario-azul"]
+    },
+    {
+      id: "kipling-el-otro-hombre",
+      titulo: "El otro hombre",
+      autor: "Rudyard Kipling",
+      anio: "1886",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "En Simla, la señorita Gaurey se casa por voluntad de sus padres con un coronel mucho mayor. Cuando el hombre que había querido anuncia su regreso, ella lo espera bajo la lluvia.", "en": "In Simla, Miss Gaurey marries a much older colonel at her parents’ insistence. When the man she once loved announces his return, she waits for him in the rain."},
+      porque: {"es": "El narrador repite que el coronel se precia de decir lo que piensa. La frase empieza como defensa y, a fuerza de volver, acaba convertida en la acusación más eficaz del cuento.", "en": "The narrator keeps saying that the colonel prides himself on speaking his mind. The phrase starts out as a defense and returns so often that it becomes the story’s most effective accusation."},
+      imagen: {"src": "img/portadas/kipling-el-otro-hombre.jpg", "credito": {"es": "Samuel Bourne, Simla: Great Deodar, 42 Feet in Circumference (1863), Getty Museum, objeto 221910. Dominio público. Fotografía contextual de Simla.", "en": "Samuel Bourne, Simla: Great Deodar, 42 Feet in Circumference (1863), Getty Museum, object 221910. Public domain. Contextual photograph of Simla."}, "url": "https://commons.wikimedia.org/wiki/File:Samuel_Bourne_(British_-_(Simla-_Great_Deodar,_42_Feet_in_Circumference)_-_Google_Art_Project.jpg"},
+      citas: [
+        "Se preciaba de decir lo que pensaba.",
+        "No lloraba nunca.",
+        "Quizá nunca lo supo."
+      ],
+      archivos: {"epub": "libros/kipling-el-otro-hombre.epub", "pdf": "libros/kipling-el-otro-hombre.pdf"},
+      fuente: {"texto": "Rudyard Kipling, «The Other Man», en Plain Tales from the Hills, Calcuta, Thacker, Spink and Co., 1888, pp. 80–84. Ejemplar de Trinity College, 39020024845870.", "url": "https://archive.org/details/39020024845870-plaintalesfromt"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del inglés, cotejada con la edición de Calcuta de 1888.", "en": "Unabridged translation into Spanish, collated against the Calcutta edition of 1888."},
+      parecidos: ["kipling-just-so-stories", "quiroga-cuentos-de-amor-de-locura-y-de-muerte", "andersen-la-cerillera"]
+    },
+    {
+      id: "stockton-la-dama-o-el-tigre",
+      titulo: "¿La dama o el tigre?",
+      autor: "Frank R. Stockton",
+      anio: "1882",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Un rey juzga a sus súbditos delante de todo el pueblo: detrás de una puerta espera una dama con la que el acusado se casará; detrás de la otra, hay un tigre. Cuando le toca elegir al joven que ama a la princesa, él busca en ella la única mirada que puede orientarlo.", "en": "A king tries his subjects in front of the whole kingdom: behind one door waits a lady whom the accused will marry; behind the other, a tiger. When the young man who loves the princess has to choose, he looks to her for the one clue he can trust."},
+      porque: {"es": "Stockton describe con la misma solemnidad las campanas de un duelo y las de una boda. Así hace que una prueba que todos llaman justa dependa, al final, de un gesto casi invisible.", "en": "Stockton describes the bells for mourning and the bells for a wedding with equal solemnity. In the end, a trial that everyone calls fair depends upon an almost imperceptible gesture."},
+      imagen: {"src": "img/portadas/stockton-la-dama-o-el-tigre.jpg", "credito": {"es": "Eugène Delacroix, Tigre tendido a la entrada de su guarida (Tiger Lying at the Entrance of its Lair), ca. 1828–1830. The Metropolitan Museum of Art, 27.10.7, Harris Brisbane Dick Fund, 1927. Obra en dominio público; reproducción digital del museo, CC0.", "en": "Eugène Delacroix, Tiger Lying at the Entrance of its Lair, c. 1828–1830. The Metropolitan Museum of Art, 27.10.7, Harris Brisbane Dick Fund, 1927. Public-domain work; museum digital reproduction, CC0."}, "url": "https://commons.wikimedia.org/wiki/File:Tiger_Lying_at_the_Entrance_of_its_Lair_MET_DP851170.jpg"},
+      citas: [
+        "No había escapatoria a los juicios de la arena del rey.",
+        "La pregunta se hizo en un relámpago; en otro debía darse la respuesta.",
+        "Cuanto más se reflexiona sobre esta pregunta, más difícil resulta contestarla."
+      ],
+      archivos: {"epub": "libros/stockton-la-dama-o-el-tigre.epub", "pdf": "libros/stockton-la-dama-o-el-tigre.pdf"},
+      fuente: {"texto": "Frank R. Stockton, «The Lady, or the Tiger?», The Century Illustrated Monthly Magazine, vol. XXV, nueva serie vol. III, n.º 1, noviembre de 1882, pp. 83–86. Traducción directa de la primera publicación, según el facsímil de VictorianVoices.net, Internet Archive century-1883-v-3.", "url": "https://archive.org/details/century-1883-v-3/page/83"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del cuento de 1882. Conserva la ironía del narrador, el remate abierto y la firma impresa; no añade la continuación ni los demás relatos de la antología posterior. Edición al cuidado de Clodoveo.", "en": "An unabridged translation of the 1882 story. It preserves the narrator’s irony, the open ending and the printed signature, without including the sequel or the other stories in the later anthology. Edited by Clodoveo."},
+      parecidos: ["stockton-el-paisaje-reversible", "stockton-la-filopena", "wilde-el-ruisenor-y-la-rosa"]
+    },
+    {
+      id: "quiroga-el-hombre-muerto",
+      titulo: "El hombre muerto",
+      autor: "Horacio Quiroga",
+      anio: "1920",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Después de trabajar en su bananal de Misiones, un hombre queda tendido en la gramilla tras un accidente. Nada a su alrededor lo anuncia: el caballo está donde siempre, el muchacho cruza el puente silbando y su familia debe de venir a buscarlo para almorzar.", "en": "After working in his banana grove in Misiones, a man is left lying in the grass after an accident. Nothing around him gives it away: the horse is in its usual place, the boy crosses the bridge whistling, and his family must be on their way to call him to lunch."},
+      porque: {"es": "Quiroga cuenta el instante desde los ojos de quien no logra creer lo que le pasa. Una sombra que no se ha movido y un silbido que llega a la hora de siempre bastan para que el lector sienta la distancia entre el miedo del hombre y la calma del paisaje.", "en": "Quiroga tells the moment through the eyes of someone who cannot believe what is happening to him. A shadow that has not moved and a whistle heard at the usual hour are enough to make the distance between the man’s fear and the stillness of the landscape felt."},
+      imagen: {"src": "img/portadas/quiroga-el-hombre-muerto.jpg", "credito": {"es": "Marianne North, Cocoera Palms and Bananas, Morro Velho, Brazil, hacia 1873. Royal Botanic Gardens, Kew, Marianne North Gallery, MN80. Obra y reproducción fiel en dominio público según Wikimedia Commons. La pintura muestra Brasil, no el lugar del cuento.", "en": "Marianne North, Cocoera Palms and Bananas, Morro Velho, Brazil, c. 1873. Royal Botanic Gardens, Kew, Marianne North Gallery, MN80. Public-domain work and faithful reproduction, as documented by Wikimedia Commons. The painting depicts Brazil, not the story’s setting."}, "url": "https://commons.wikimedia.org/wiki/File:Marianne_North_(1830-1890)_-_Cocoera_Palms_and_Bananas,_Morro_Velho,_Brazil_-_MN80_-_Marianne_North_Gallery.jpg"},
+      citas: [
+        "No han pasado dos segundos: el sol está exactamente a la misma altura; las sombras no han avanzado un milímetro.",
+        "Nada, nada ha cambiado. Solo él es distinto.",
+        "El sol cae a plomo, y la calma es muy grande, pues ni un fleco de los bananos se mueve."
+      ],
+      archivos: {"epub": "libros/quiroga-el-hombre-muerto.epub", "pdf": "libros/quiroga-el-hombre-muerto.pdf"},
+      fuente: {"texto": "Horacio Quiroga, «El hombre muerto», en Los desterrados. Tipos de ambiente, Buenos Aires, Babel (Biblioteca Argentina de Buenas Ediciones Literarias), 1926, pp. 101–109. Facsímil de 198 caras, c105–113, procedente de Internet Archive (quiroga_losdesterrados), de la copia HathiTrust txu.059173024584818. El antecedente periodístico de 1920 no es el texto base.", "url": "https://commons.wikimedia.org/wiki/File:Horacio_Quiroga_-_Los_desterrados_(1926).pdf"},
+      delibris: null,
+      editorial: {"es": "Texto íntegro del cuento en la edición Babel de 1926, cotejado con las nueve páginas impresas. No incluye los demás relatos de Los desterrados. Describe un accidente mortal. Edición al cuidado de Clodoveo.", "en": "The complete story from Babel’s 1926 edition, checked against all nine printed pages. The other stories from Los desterrados are not included. It depicts a fatal accident. Edited by Clodoveo."},
+      parecidos: ["quiroga-el-espectro", "quiroga-cuentos-de-amor-de-locura-y-de-muerte", "quiroga-cuentos-de-la-selva"]
     }
   ],
 
@@ -34913,6 +35089,7 @@ window.FENIX = {
     { id: "juan-de-la-cruz-poesias", porque: "el índice solo cruza con las «Poesías» de Juan Ramón Jiménez, otra obra" }
   ],
   distintos: [
+    {"ids": ["quiroga-el-hombre-muerto", "quiroga-cuentos-de-amor-de-locura-y-de-muerte"], "porque": "El hombre muerto apareció en 1920 y se recogió en Los desterrados (1926); no figura entre los dieciocho relatos de Cuentos de amor de locura y de muerte del testigo de 1918."},
     {"ids": ["dickens-la-navidad-a-medida-que-envejecemos", "dickens-el-cantico-de-navidad"], "porque": "Ensayo navideño de Household Words (1851), distinto de la novela corta A Christmas Carol (1843)."},
     {"ids": ["chile-lei-bancos-emision-1860", "chile-lei-3654-educacion-primaria"], "porque": "Documentos distintos: regulación bancaria de 1860 y obligatoriedad de la educación primaria de 1920."},
     {"ids": ["philippi-descendencia-hombre", "philippi-landbeck-pato-peru-1862"], "porque": "Obras distintas: ensayo de 1876 sobre la descendencia humana y descripción de un pato peruano."},

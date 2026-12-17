@@ -10452,6 +10452,86 @@
    "portada": "img/portadas/dario-thanathopia.jpg"
   },
   {
+   "id": "chejov-vanka",
+   "idioma": "es",
+   "titulo": "Vanka",
+   "autor": "Antón Chéjov",
+   "epub": "libros/chejov-vanka.epub",
+   "bytes": 384128,
+   "sha": "d8aae83c68e7c73c92bef64e9eeeeb8a85f9d56cd8dea75245da203d8b40deec",
+   "portada": "img/portadas/chejov-vanka.jpg"
+  },
+  {
+   "id": "espronceda-cancion-del-pirata",
+   "idioma": "es",
+   "titulo": "Canción del pirata",
+   "autor": "José de Espronceda",
+   "epub": "libros/espronceda-cancion-del-pirata.epub",
+   "bytes": 986336,
+   "sha": "5aaadbf54228e26bc525bfc31500f96882b3040d13212b9fc2b6e338fcb1431b",
+   "portada": "img/portadas/espronceda-cancion-del-pirata.jpg"
+  },
+  {
+   "id": "hawthorne-el-artista-de-lo-bello",
+   "idioma": "es",
+   "titulo": "El artista de lo bello",
+   "autor": "Nathaniel Hawthorne",
+   "epub": "libros/hawthorne-el-artista-de-lo-bello.epub",
+   "bytes": 408397,
+   "sha": "7cba856589a477fd5c931c619a417e1d173120d1db46e105b163ee34a6cb4fde",
+   "portada": "img/portadas/hawthorne-el-artista-de-lo-bello.jpg"
+  },
+  {
+   "id": "hawthorne-wakefield",
+   "idioma": "es",
+   "titulo": "Wakefield",
+   "autor": "Nathaniel Hawthorne",
+   "epub": "libros/hawthorne-wakefield.epub",
+   "bytes": 561412,
+   "sha": "7311b7e17a521ed820b68598f1b500439de849ce9db69734bd3344e28c8a20a2",
+   "portada": "img/portadas/hawthorne-wakefield.jpg"
+  },
+  {
+   "id": "kipling-consecuencias",
+   "idioma": "es",
+   "titulo": "Consecuencias",
+   "autor": "Rudyard Kipling",
+   "epub": "libros/kipling-consecuencias.epub",
+   "bytes": 468930,
+   "sha": "f42280a66892ae5bab1cdf15ac49ed4788bcd395bd585ed1c598567feeb73725",
+   "portada": "img/portadas/kipling-consecuencias.jpg"
+  },
+  {
+   "id": "kipling-el-otro-hombre",
+   "idioma": "es",
+   "titulo": "El otro hombre",
+   "autor": "Rudyard Kipling",
+   "epub": "libros/kipling-el-otro-hombre.epub",
+   "bytes": 496058,
+   "sha": "53846f60e1d72f9b11632391a774e6950ecb64a740f5facb32069e2c7b76c447",
+   "portada": "img/portadas/kipling-el-otro-hombre.jpg"
+  },
+  {
+   "id": "stockton-la-dama-o-el-tigre",
+   "idioma": "es",
+   "titulo": "¿La dama o el tigre?",
+   "autor": "Frank R. Stockton",
+   "epub": "libros/stockton-la-dama-o-el-tigre.epub",
+   "bytes": 472106,
+   "sha": "5442c7b848c208152ae11b45f2471dee7ba542db589832c1704bcea4ffc42f42",
+   "portada": "img/portadas/stockton-la-dama-o-el-tigre.jpg"
+  },
+  {
+   "id": "quiroga-el-hombre-muerto",
+   "idioma": "es",
+   "titulo": "El hombre muerto",
+   "autor": "Horacio Quiroga",
+   "epub": "libros/quiroga-el-hombre-muerto.epub",
+   "bytes": 473574,
+   "sha": "a24874b6e6d63da3ad0d6bf48048d1c5a336b0200afd69386cab19d9dececedf",
+   "portada": "img/portadas/quiroga-el-hombre-muerto.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
