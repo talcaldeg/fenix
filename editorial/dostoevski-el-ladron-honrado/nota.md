@@ -1,0 +1,5 @@
+Esta edición traduce íntegramente *Честный вор (Из записок неизвестного)*, en la forma autónoma que Dostoievski dio al relato para el tomo I de sus obras editadas por N. A. Osnovski en Moscú, en 1860, pp. 415 a 435. Se usa el texto ruso de la edición de Nauka (1988), disponible en la Biblioteca Virtual Rusa, y se contrasta con la transcripción de la Biblioteca Regional de Vólogda. No se incorporan los apuntes de los editores ni la redacción periodística alternativa.
+
+Se distinguen las formas formales y familiares de los nombres rusos. Un altín es una moneda de tres kopeks; el kvas, una bebida de cereal fermentado. Las bebidas y los remedios domésticos pertenecen al relato, no son recomendaciones. Se preserva el punto de cierre de la obra y se representa el remate tipográfico de puntos con un único separador.
+
+La traducción se preparó con ayuda de inteligencia artificial y se revisó contra el original ruso. El original de Dostoievski y el retrato de Vasili Perov son de dominio público. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

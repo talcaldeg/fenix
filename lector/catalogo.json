@@ -10592,6 +10592,36 @@
    "portada": "img/portadas/andersen-la-madre-del-sauco.jpg"
   },
   {
+   "id": "goethe-el-rey-de-los-elfos",
+   "idioma": "es",
+   "titulo": "El rey de los elfos",
+   "autor": "Johann Wolfgang von Goethe",
+   "epub": "libros/goethe-el-rey-de-los-elfos.epub",
+   "bytes": 414441,
+   "sha": "9a68fd8311e0c12b8c93c62d2dcad0465f5d84b027c0c4867c836b109851c687",
+   "portada": "img/portadas/goethe-el-rey-de-los-elfos.jpg"
+  },
+  {
+   "id": "pushkin-el-pescador-y-el-pez-dorado",
+   "idioma": "es",
+   "titulo": "El pescador y el pez dorado",
+   "autor": "Aleksandr Pushkin",
+   "epub": "libros/pushkin-el-pescador-y-el-pez-dorado.epub",
+   "bytes": 479310,
+   "sha": "310979763bad15c6f170b3fb19f44edf366951e2d8a5f70f5f020bd01a601636",
+   "portada": "img/portadas/pushkin-el-pescador-y-el-pez-dorado.jpg"
+  },
+  {
+   "id": "dostoevski-el-ladron-honrado",
+   "idioma": "es",
+   "titulo": "El ladrón honrado",
+   "autor": "Fiódor Dostoievski",
+   "epub": "libros/dostoevski-el-ladron-honrado.epub",
+   "bytes": 384214,
+   "sha": "b299b29b433d69f736fa3633bf5a75af12f7ec3fda24ec04f7a48220729edd58",
+   "portada": "img/portadas/dostoevski-el-ladron-honrado.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
