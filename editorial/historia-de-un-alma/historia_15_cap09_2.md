@@ -16,7 +16,7 @@ No sabría decir cuánto me aprovechó este pequeño suceso y me hizo indulgente
 
 Vuelvo al santo Evangelio, donde el Señor me explica con toda claridad en qué consiste su *mandamiento nuevo*.
 
-Leo en san Mateo: «*Ustedes han oído que se dijo: “Amarás a tu amigo y odiarás a tu enemigo”. Pero Yo les digo: “Amen a sus enemigos, oren por los que los persiguen”*»[^98].
+Leo en san Mateo: «*Ustedes han oído que se dijo: “Amarás a tu amigo y odiarás a tu enemigo”. Pero yo les digo: “Amen a sus enemigos, oren por los que los persiguen”*»[^98].
 
 Sin duda, en el Carmelo no se encuentran enemigos, pero en fin, hay simpatías; uno se siente atraído hacia tal hermana, mientras que otra le haría dar un largo rodeo para evitar encontrarla. Pues bien, Jesús me dice que a esa hermana hay que amarla, que hay que orar por ella, aunque su conducta me lleve a creer que no me ama: «*Si aman a los que los aman, ¿qué mérito tienen? Porque también los pecadores aman a los que los aman*»[^99]. Y no basta con amar, hay que probarlo. Es natural sentirse feliz de agradar a un amigo; pero eso no es caridad, pues los pecadores también lo hacen.
 

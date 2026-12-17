@@ -55,7 +55,7 @@ TERESA DEL NIÑO JESÚS.
 
 [^136]: Lc 16, 9.
 
-[^137]: *Ibid.*, 8.
+[^137]: Lc 16, 8.
 
 [^138]: San Juan de la Cruz. N. del E.: Cántico espiritual (segunda redacción), anotación antes de la canción 29, n. 2 (CB 29, 2).
 

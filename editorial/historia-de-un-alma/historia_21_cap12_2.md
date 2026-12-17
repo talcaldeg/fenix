@@ -151,7 +151,7 @@ En cada visita, el médico nos manifestaba su admiración: «¡Ah! Si supieran l
 
 Viendo su extrema debilidad, ordenaba pociones fortificantes. Teresa se entristeció al principio, a causa de su precio elevado; luego nos dijo:
 
-«Ahora ya no me aflijo de tomar remedios caros, pues he leído que santa Gertrudis se alegraba de ello pensando que todo sería en provecho de nuestros bienhechores, ya que Nuestro Señor dijo: “*Lo que hagan al más pequeño de los míos, a Mí mismo se lo harán.*”[^148]
+«Ahora ya no me aflijo de tomar remedios caros, pues he leído que santa Gertrudis se alegraba de ello pensando que todo sería en provecho de nuestros bienhechores, ya que Nuestro Señor dijo: “*Lo que hagan al más pequeño de los míos, a mí mismo se lo harán.*”[^148]
 
 «Estoy convencida de la inutilidad de los medicamentos para curarme», añadía; «pero me he arreglado con el buen Dios para que Él haga que se beneficien de ellos pobres misioneros que no tienen ni el tiempo ni los medios de cuidarse.»
 

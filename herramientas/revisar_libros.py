@@ -60,16 +60,24 @@ NOTA = re.compile(r'<(\w+)\b[^>]*(?:epub:type="(?:footnote|endnote|rearnote)"|cl
 CURSIVA = re.compile(r"<(?:em|i|cite)\b|font-style:\s*italic")
 from sin_gutenberg import RESTO as MARCA_PG  # noqa: E402  (lo que deja Gutenberg; citarlo como fuente no cae)
 from sin_gutenberg import CORREO  # noqa: E402  (ningún libro lleva correos; él, 12-dic-2026)
-# posesivos y átonos con mayúscula tras minúscula o coma. No cuentan tras dos puntos (saludo de
-# carta), ante otra mayúscula («Su Majestad», «Le Petit Prince»), en «Tu es Petrus» ni en el «Suyo» que firma una carta.
-# Tampoco tras una acotación teatral cerrada con punto («...de los demás.) Vuestra hija»: Benavente, 5-dic-2026).
-# Tampoco tras «, (un diálogo cuya raya el paquete convirtió en «, y donde «Le ruega...» abre la frase: Blest Gana),
-# ni en un apellido con guion («método Le-Roy»: Pereda). La revisión corre solo en libros en español
-# (en inglés, «Lo, how» y «Le-Tchen» no son pronombres; Malory y Verne, 5-dic-2026).
+# Pauta editorial de Fénix para alusiones a Dios. Se revisa el contexto
+# a mano: el detector señala candidatos, nunca reescribe una obra.
+# «Mi Padre» y «Su Hijo» no se excluyen por ir ante un nombre propio.
 MAYUSCULA_VIEJA = re.compile(
-    r"(?<=[a-záéíóúüñ,;)] )(?<!\.\) )(?<!«, )(?!Tu es Petrus\b)(?:Su|Sus|Suyo|Suya|Suyos|Suyas|Tu|Tus|Tuyo|Tuya|Tuyos|Tuyas|Le|Lo|Te|Os|"
-    r"Contigo|Vuestro|Vuestra|Vuestros|Vuestras)\b(?!-)(?!\s+(?:[A-ZÁÉÍÓÚÑ]|respetuo|afectísim|atent|bagatele|retour))"
-    r"|(?<=[a-záéíóúñ])(?:Le|Lo|Te|Os)\b(?!-)")
+    r"(?<=[a-záéíóúüñ,;)] )(?<!\.\) )(?<!«, )"
+    r"(?!Tu es Petrus\b|Te Deum\b|Su (?:Majestad|Santidad|Excelencia|Alteza|Eminencia|Señoría|Ilustrísima|Reverencia)\b)"
+    r"(?:(?:Le|Lo|Les)(?! [A-ZÁÉÍÓÚÑ])|Su|Sus|Suy[oa]s?|Tu|Tus|Tuy[oa]s?|Vuestr[oa]s?|"
+    r"Mi|Mis|Mí|Mí[oa]s?|Yo|Me|Se|Nos|Te|Os|Contigo|Conmigo|Consigo)"
+    r"\b(?!-)(?! (?:respetuo|afectísim|atent|bagatele|retour))"
+    r"|(?<=[a-záéíóúñ])(?:Le|Les|Lo|Te|Os|Se|Me|Nos)\b(?!-)"
+)
+
+
+def texto_para_mayusculas(marcado: str) -> str:
+    """Unir líneas de un mismo párrafo sin mezclar frases de bloques distintos."""
+    marcado = re.sub(r"<br\b[^>]*>|</(?:li|p|h[1-6]|div|section|ol|ul|blockquote)>", "\0", marcado, flags=re.I)
+    texto = html.unescape(re.sub(r"<[^>]+>", "", marcado))
+    return "\n".join(" ".join(b.split()) for b in texto.split("\0"))
 
 
 def elemento(t: str, m) -> str:
@@ -177,10 +185,24 @@ def revisar_nav(z: zipfile.ZipFile, opf_ruta: str, opf: str, hrefs: dict, spine:
     return E
 
 
+def revisar_ibid(ruta: Path, texto: str, lugar: str) -> list:
+    """En Historia de un alma cada referencia debe entenderse por sí sola."""
+    if ruta.stem != "teresa-historia-de-un-alma":
+        return []
+    if re.search(r"\bib[ií]d(?:[eé]m)?\b", texto, re.I):
+        return [f"{lugar}: sustituir ibid. por la referencia explícita antes de imprimir"]
+    return []
+
+
 def revisar_epub(ruta: Path, creditos: dict) -> list:
     E = []
     with zipfile.ZipFile(ruta) as z:
         nombres = z.namelist()
+        if ruta.stem == "teresa-historia-de-un-alma":
+            for nombre in nombres:
+                if nombre.endswith((".xhtml", ".html", ".htm")):
+                    texto = texto_para_mayusculas(z.read(nombre).decode("utf-8"))
+                    E += revisar_ibid(ruta, texto, nombre)
         opf_ruta = re.search(r'full-path="([^"]+)"', z.read("META-INF/container.xml").decode("utf-8")).group(1)
         opf = z.read(opf_ruta).decode("utf-8")
         paginas = " ".join(z.read(x).decode("utf-8", "replace") for x in nombres
@@ -249,11 +271,8 @@ def revisar_epub(ruta: Path, creditos: dict) -> list:
         pg = [x.rpartition("/")[2] for x in nombres if x.endswith((".xhtml", ".html", ".htm", ".opf", ".ncx"))
               and x.rpartition("/")[2] != "nota.xhtml"  # la nota de Fénix cita la fuente (sin_gutenberg.es_nota)
               and MARCA_PG.search(z.read(x).decode("utf-8", "replace"))]
-        # Edición de Fénix (md_a_epub pone su nota): mayúsculas de Dios según opusdei.org, solo
-        # Él, Tú, Ti con mayúscula. Confesiones, Historia de un alma y Preparación seguían con
-        # «Su», «Le», «Tus» a media oración (5-nov-2026).
-        # Todos los casos (hasta 10), no uno: Pedro Sánchez traía comas por punto («un mar, Lo
-        # menos») y con un ejemplo por vuelta costó tres rearmados (4-dic-2026).
+        # Solo traducciones y ediciones propias en español. Registrar el capítulo
+        # para localizar los casos sin tener que volver a armar el libro por cada uno.
         divinas, ej_d = 0, []
         nota = next((x for x in nombres if x.endswith("/nota.xhtml")), None)
         if (nota and "Proyecto Fénix" in z.read(nota).decode("utf-8", "replace")
@@ -261,14 +280,13 @@ def revisar_epub(ruta: Path, creditos: dict) -> list:
             for nombre in nombres:
                 if nombre.endswith((".xhtml", ".html", ".htm")):
                     marcado = z.read(nombre).decode("utf-8", "replace")
-                    marcado = re.sub(r"<br\s*/?>|</(?:li|p|h[1-6]|div|section|ol|ul)>", "\n", marcado)
-                    t = html.unescape(re.sub(r"<[^>]+>", "", marcado))
+                    t = texto_para_mayusculas(marcado)
                     for m in MAYUSCULA_VIEJA.finditer(t):
                         divinas += 1
-                        if len(ej_d) < 10:
-                            ej_d.append(re.sub(r"\s+", " ", t[max(0, m.start() - 30):m.end() + 15]))
+                        if len(ej_d) < 30:
+                            ej_d.append(nombre + ": " + re.sub(r"\s+", " ", t[max(0, m.start() - 30):m.end() + 15]))
     if divinas:
-        E.append(f"{divinas} pronombres de Dios con mayúscula a media oración (solo Él, Tú, Ti): "
+        E.append(f"{divinas} posibles mayúsculas indebidas a media oración (revisar pronombres y posesivos): "
                  + "; ".join(f"«{x}»" for x in ej_d)
                  + ". Si es coma por punto en un paquete: recibir_entrega.py --corregir")
     if pg:
@@ -349,8 +367,22 @@ def numeros_del_indice(ruta: Path, d) -> list:
 def revisar_pdf(ruta: Path, creditos: dict) -> list:
     E = []
     d = fitz.open(str(ruta))
+    if ruta.stem == "teresa-historia-de-un-alma":
+        for n, pagina in enumerate(d, 1):
+            E += revisar_ibid(ruta, pagina.get_text().replace("-\n", ""), f"página {n}")
     if d.page_count < 3:
         return [f"solo {d.page_count} páginas"]
+    # El PDF puede haberse generado antes de corregir el EPUB.
+    if any(re.match(r"\s*Nota de esta edición\b", t) and "Proyecto Fénix" in t
+           for t in (d[i].get_text() for i in range(min(10, len(d))))):
+        casos = []
+        for n, pagina in enumerate(d, 1):
+            for bloque in pagina.get_text("blocks"):
+                t = " ".join(bloque[4].replace("-\n", "").split())
+                for m in MAYUSCULA_VIEJA.finditer(t):
+                    casos.append(f"p. {n}: {t[max(0, m.start()-22):m.end()+18]}")
+        if casos:
+            E.append(f"{len(casos)} posibles mayúsculas indebidas en PDF: " + "; ".join(casos[:30]))
     if (c := falta_credito(ruta, " ".join(d[i].get_text() for i in range(min(6, d.page_count))), creditos)):
         E.append(f"sin el crédito de la portada «{c}» en las primeras páginas (rehacer con epub_a_pdf.py)")
     # La página de la nota de la edición cita la fuente y no cuenta (igual que nota.xhtml en el EPUB).
