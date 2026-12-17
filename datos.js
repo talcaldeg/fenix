@@ -35518,6 +35518,116 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Transcripción cotejada del impreso londinense de 1826, con el canto, sus notas originales, las tres láminas y el colofón.", "en": "A checked transcription of the 1826 London printing, including the poem, its original notes, all three plates, and the colophon."},
       parecidos: ["ercilla-la-araucana", "homero-la-odisea", "homero-la-iliada"]
+    },
+    {
+      id: "goldsmith-sobre-el-vestir",
+      titulo: "Sobre el vestir",
+      autor: "Oliver Goldsmith",
+      anio: "1759",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Jeffery sale al paseo de St. James’s con su prima Hannah. Los dos van dispuestos a examinar la moda y acaban examinados por la concurrencia.", "en": "Jeffery strolls through St. James’s Park with his cousin Hannah. They set out to judge the fashion and find themselves scrutinized by the crowd."},
+      porque: {"es": "La sátira vuelve la mirada de los dos observadores contra ellos mismos.", "en": "The satire turns the two observers’ critical gaze back upon themselves."},
+      imagen: {"src": "img/portadas/goldsmith-sobre-el-vestir.jpg", "credito": {"es": "Thomas Gainsborough, El Mall en St. James’s Park, ca. 1783, The Frick Collection, 1916.1.62. Cubierta contextual; dominio público.", "en": "Thomas Gainsborough, The Mall in St. James’s Park, ca. 1783, The Frick Collection, 1916.1.62. Contextual cover; public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Thomas_Gainsborough_-_The_Mall_in_St._James%27s_Park_-_Google_Art_Project.jpg"},
+      citas: [
+        "el feliz modo de unir gracia y moda",
+        "todo su atavío muestra tan poca variedad",
+        "los más ridículos son los más dispuestos a encontrar ridículo en los demás"
+      ],
+      archivos: {"epub": "libros/goldsmith-sobre-el-vestir.epub", "pdf": "libros/goldsmith-sobre-el-vestir.pdf"},
+      fuente: {"texto": "Oliver Goldsmith, On Dress, The Bee II, 13 de octubre de 1759; John Sharpe, Londres, 1819, pp. 24–30.", "url": "https://archive.org/details/beecollectionofe00gold"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra de la pieza autónoma.", "en": "Complete translation of the standalone essay."},
+      parecidos: ["goldsmith-the-vicar-of-wakefield", "goldsmith-she-stoops-to-conquer", "sheridan-the-school-for-scandal"]
+    },
+    {
+      id: "goldsmith-uso-del-lenguaje",
+      titulo: "Sobre el uso del lenguaje",
+      autor: "Oliver Goldsmith",
+      anio: "1759",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "El lenguaje sirve para pedir ayuda, dicen los tratados. Goldsmith pone a prueba esa idea con Jack Spindle, cuyos amigos solo son generosos mientras él no necesita nada.", "en": "Language is for asking for help, say the textbooks. Goldsmith tests the idea with Jack Spindle, whose friends are generous as long as he needs nothing."},
+      porque: {"es": "Una sátira de las promesas cómodas y de lo que cambia cuando alguien las toma en serio.", "en": "A satire of easy promises and what changes when someone takes them seriously."},
+      imagen: {"src": "img/portadas/goldsmith-uso-del-lenguaje.jpg", "credito": {"es": "Anónimo, Interior de un café londinense, siglo XVII. Cubierta contextual; dominio público.", "en": "Anonymous, Interior of a London Coffee-house, seventeenth century. Contextual cover; public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Interior_of_a_London_Coffee-house,_17th_century.JPG"},
+      citas: [
+        "quienes menos parecen necesitarlos son precisamente quienes más liberalmente los reciben.",
+        "hoy en día el dinero es dinero.",
+        "Ser pobre y parecerlo es un modo seguro de no elevarse nunca."
+      ],
+      archivos: {"epub": "libros/goldsmith-uso-del-lenguaje.epub", "pdf": "libros/goldsmith-uso-del-lenguaje.pdf"},
+      fuente: {"texto": "Oliver Goldsmith, On the Use of Language, The Bee III, 20 de octubre de 1759; edición John Sharpe, Londres, 1819, pp. 44–51.", "url": "https://archive.org/details/beecollectionofe00gold"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del ensayo, con la cita latina y nota de procedencia.", "en": "Complete translation of the essay, preserving the Latin quotation and identifying its source."},
+      parecidos: ["goldsmith-the-vicar-of-wakefield", "goldsmith-she-stoops-to-conquer", "sheridan-the-school-for-scandal"]
+    },
+    {
+      id: "irving-la-iglesia-del-campo",
+      titulo: "La iglesia del campo",
+      autor: "Washington Irving",
+      anio: "1819",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "En una iglesia de pueblo, dos familias muestran maneras opuestas de comportarse. Irving observa lo que delatan sus coches, sus modales y sus voces.", "en": "In a village church, two families behave very differently. Irving notices what their carriages, manners and voices give away."},
+      porque: {"es": "Un retrato de lo que separa la dignidad de la ostentación, contado desde un banco de iglesia.", "en": "A portrait of the difference between dignity and display, observed from a church pew."},
+      imagen: {"src": "img/portadas/irving-la-iglesia-del-campo.jpg", "credito": {"es": "John Constable, El pórtico de la iglesia de East Bergholt, 1810, Tate, N01245. Cubierta contextual; dominio público.", "en": "John Constable, The Church Porch, East Bergholt, 1810, Tate, N01245. Contextual cover; public domain."}, "url": "https://commons.wikimedia.org/wiki/File:John_Constable_(1776-1837)_-_The_Church_Porch,_East_Bergholt_-_N01245_-_Tate.jpg"},
+      citas: [
+        "Hay pocos lugares más favorables para el estudio del carácter que una iglesia de campo inglesa.",
+        "Nada más sencillo y sin pretensiones que su aspecto.",
+        "No respeto los títulos de rango si no los acompaña la verdadera nobleza de alma."
+      ],
+      archivos: {"epub": "libros/irving-la-iglesia-del-campo.epub", "pdf": "libros/irving-la-iglesia-del-campo.pdf"},
+      fuente: {"texto": "Washington Irving, The Country Church, The Sketch Book of Geoffrey Crayon, 1819. Edición de trabajo: The Sketch-Book of Geoffrey Crayon, Esq., John Murray, Londres, 1834, pp. 159–167.", "url": "https://commons.wikimedia.org/wiki/File:The_sketch-book_of_Geoffrey_Crayon,_Esq_(IA_bub_gb_1ys_AAAAYAAJ).pdf"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra de la pieza, que se presenta separada del resto de The Sketch Book.", "en": "Complete translation of the sketch, presented separately from the rest of The Sketch Book."},
+      parecidos: ["irving-rip-van-winkle", "gaskell-la-historia-de-la-vieja-ninera", "goldsmith-the-vicar-of-wakefield"]
+    },
+    {
+      id: "palma-historia-de-unas-columnas",
+      titulo: "Historia de unas columnas",
+      autor: "Ricardo Palma",
+      anio: "1894",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Palma empieza por discutir cómo llama el diccionario a los frailes de la Merced. La disputa de palabras se convierte en un relato sobre las columnas de granito que, según la tradición limeña, llegaron al Callao destinadas a una casa particular. El comendador quiere aprovecharlas para la fachada de su iglesia, aunque varias se han perdido en el mar.", "en": "Palma begins by disputing the dictionary’s term for the friars of the Order of Mercy. The argument over words turns into a story about granite columns that, according to Lima tradition, reached Callao for a private house. The head of the convent wants them for his church façade, although several have been lost at sea."},
+      porque: {"es": "El paso de un juego de palabras a un detalle de arquitectura deja ver el oficio de Palma en pocas páginas. También importa cómo cuenta lo que no puede comprobar: enumera los libros que ha buscado y le dice al lector cuándo empieza el relato popular.", "en": "The shift from a pun to an architectural detail shows Palma at work in just a few pages. How he handles what he cannot verify matters too: he names the books he has sought and tells the reader when he turns to oral tradition."},
+      imagen: {"src": "img/portadas/palma-historia-de-unas-columnas.jpg", "credito": {"es": "Ernst Wilhelm Middendorf, «Die Strassen Espaderos und Mercaderes», vista del entorno limeño de la Merced, Peru, tomo I, p. 197. Dominio público.", "en": "Ernst Wilhelm Middendorf, ‘Die Strassen Espaderos und Mercaderes’, view of the streets near La Merced, Lima, Peru, vol. I, p. 197. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:1893_Middendorf_-_Die_Strassen_Espaderos_und_Mercaderes._(S._197).png"},
+      citas: [
+        "El Diccionario de la Lengua favorece poco a los religiosos de la orden de la Merced; pues no los llama mercedarios o dispensadores de mercedes, sino mercenarios.",
+        "Esto equivale a tratarlos como a gente que vive a sueldo, y lista para un fregado como para un barrido; lo que, como ustedes sospechan, nada tiene de halagüeño para quienes visten el hábito de San Pedro Nolasco.",
+        "Háseme venido todo esto a la pluma como pretexto para referir lo que la tradición cuenta sobre las bellísimas columnas de granito que adornan la fachada del templo de Lima."
+      ],
+      archivos: {"epub": "libros/palma-historia-de-unas-columnas.epub", "pdf": "libros/palma-historia-de-unas-columnas.pdf"},
+      fuente: {"texto": "Tradiciones peruanas, Quinta serie, tomo III, Barcelona, Montaner y Simón, 1894, pp. 32–34. Bancroft Library, Universidad de California.", "url": "https://commons.wikimedia.org/wiki/File:Tradiciones_peruanas_-_Tomo_III_(1894).pdf"},
+      delibris: null,
+      editorial: {"es": "Transcripción completa de la tradición, cotejada con el impreso de 1894, incluida la nota original de la p. 33. Se modernizaron las tildes y se conservaron las rayas de diálogo del impreso.", "en": "Complete transcription of the tale, checked against the 1894 printing, including the original note on p. 33. Accentuation has been modernized and the original dialogue dashes retained."},
+      parecidos: ["palma-tradiciones-peruanas", "fernan-caballero-el-alcazar-de-sevilla", "pereda-escenas-montanesas"]
+    },
+    {
+      id: "irving-un-domingo-en-londres",
+      titulo: "Un domingo en Londres",
+      autor: "Washington Irving",
+      anio: "1848",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Un domingo, el silencio cambia el carácter de Londres. Irving sigue a los vecinos de la calle a la iglesia, de la mesa familiar al parque.", "en": "On a Sunday, silence changes the feel of London. Irving follows the townspeople from the street to church, from the family table to the park."},
+      porque: {"es": "El perfil de la ciudad lo dibujan la luz, los pasos y el órgano, más que los edificios.", "en": "Light, footsteps and the sound of the organ give London its shape more than the buildings do."},
+      imagen: {"src": "img/portadas/irving-un-domingo-en-londres.jpg", "credito": {"es": "Thomas Malton, Interior de la catedral de San Pablo, ca. 1792, Yale Center for British Art, B1977.14.6220. Cubierta contextual; dominio público.", "en": "Thomas Malton, Interior of St Paul’s Cathedral, ca. 1792, Yale Center for British Art, B1977.14.6220. Contextual cover; public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Thomas_Malton_-_Interior_of_St_Paul%27s_Cathedral_-_B1977.14.6220_-_Yale_Center_for_British_Art.jpg"},
+      citas: [
+        "Se acabaron el estrépito intolerable y la brega de la semana.",
+        "Los pocos transeúntes que encontramos, en vez de afanarse con el rostro preocupado, van adelante sin prisa.",
+        "Es como un niño devuelto al pecho de su madre."
+      ],
+      archivos: {"epub": "libros/irving-un-domingo-en-londres.epub", "pdf": "libros/irving-un-domingo-en-londres.pdf"},
+      fuente: {"texto": "Washington Irving, A Sunday in London, en The Sketch Book of Geoffrey Crayon, Gent., edición revisada por el autor, George P. Putnam, 1848, pp. 141–143; cotejo de la versión de lectura de CUNY y Project Gutenberg con el impreso.", "url": "https://books.google.com/books?id=cikgAAAAMAAJ&pg=PA141"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra de la pieza, que se presenta separada del resto de The Sketch Book.", "en": "Complete translation of the sketch, presented separately from the rest of The Sketch Book."},
+      parecidos: ["irving-rip-van-winkle", "gaskell-la-historia-de-la-vieja-ninera", "goldsmith-the-vicar-of-wakefield"]
     }
   ],
 
@@ -35640,6 +35750,7 @@ window.FENIX = {
     { id: "juan-de-la-cruz-poesias", porque: "el índice solo cruza con las «Poesías» de Juan Ramón Jiménez, otra obra" }
   ],
   distintos: [
+    {"ids": ["goldsmith-sobre-el-vestir", "goldsmith-uso-del-lenguaje"], "porque": "Ensayos autónomos: On Dress, The Bee II, 13-X-1759; On the Use of Language, The Bee III, 20-X-1759 (ed. Sharpe 1819, pp. 24–30 y 44–51)."},
     {"ids": ["andersen-la-vieja-lapida", "andersen-el-ultimo-sueno-del-viejo-roble"], "porque": "Dos cuentos daneses distintos: Den gamle Liigsteen (1852), sobre una lápida y sus difuntos, frente a Det gamle Egetræes sidste Drøm (1858), sobre el sueño de un roble."},
     {"ids": ["quiroga-el-hombre-muerto", "quiroga-cuentos-de-amor-de-locura-y-de-muerte"], "porque": "El hombre muerto apareció en 1920 y se recogió en Los desterrados (1926); no figura entre los dieciocho relatos de Cuentos de amor de locura y de muerte del testigo de 1918."},
     {"ids": ["dickens-la-navidad-a-medida-que-envejecemos", "dickens-el-cantico-de-navidad"], "porque": "Ensayo navideño de Household Words (1851), distinto de la novela corta A Christmas Carol (1843)."},

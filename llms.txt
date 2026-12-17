@@ -880,6 +880,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Trío en la menor - Machado de Assis (1886)](https://talcaldeg.github.io/fenix/libro/machado-trio-en-la-menor/) - María Regina vuelve a oír, ya sola en su cuarto, la sonata que ha tocado para dos visitantes. Descarga gratuita en EPUB y PDF.
 - [Revelación mesmérica - Edgar Allan Poe (1844)](https://talcaldeg.github.io/fenix/libro/poe-revelacion-mesmerica/) - El señor Vankirk, enfermo de tisis, pide que lo interroguen mientras duerme bajo la supuesta influencia del mesmerismo. Descarga gratuita en EPUB y PDF.
 - [El diplomático - Machado de Assis (1884)](https://talcaldeg.github.io/fenix/libro/machado-el-diplomatico/) - La noche de San Juan, Rangel lleva en el bolsillo una carta para Joaninha. Descarga gratuita en EPUB y PDF.
+- [Historia de unas columnas - Ricardo Palma (1894)](https://talcaldeg.github.io/fenix/libro/palma-historia-de-unas-columnas/) - Palma empieza por discutir cómo llama el diccionario a los frailes de la Merced. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 
@@ -1631,6 +1632,10 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [La función de la crítica en la actualidad - Matthew Arnold (1865)](https://talcaldeg.github.io/fenix/libro/arnold-la-funcion-de-la-critica/) - ¿Qué puede hacer la crítica cuando el debate público solo pide adhesión a un partido? Matthew Arnold defiende un ejercicio independiente del juicio: aprender y difundir lo mejor que se sabe y se piensa para preparar el terreno de la creación. Descarga gratuita en EPUB y PDF.
 - [Por qué agradan los objetos lejanos - William Hazlitt (1822)](https://talcaldeg.github.io/fenix/libro/hazlitt-por-que-agradan-los-objetos-lejanos/) - Hazlitt parte de unas colinas que la distancia vuelve hermosas y pasa a los jardines de su infancia, a la memoria de los sentidos y al juicio que nos formamos de otras personas cuando solo las conocemos de oídas. Descarga gratuita en EPUB y PDF.
 - [Magnetismo animal - Rosario Orrego (1874)](https://talcaldeg.github.io/fenix/libro/orrego-magnetismo-animal/) - En dos entregas de la Revista de Valparaíso, la Redacción presenta y discute los testimonios europeos sobre el magnetismo animal. Descarga gratuita en EPUB y PDF.
+- [Sobre el vestir - Oliver Goldsmith (1759)](https://talcaldeg.github.io/fenix/libro/goldsmith-sobre-el-vestir/) - Jeffery sale al paseo de St. Descarga gratuita en EPUB y PDF.
+- [Sobre el uso del lenguaje - Oliver Goldsmith (1759)](https://talcaldeg.github.io/fenix/libro/goldsmith-uso-del-lenguaje/) - El lenguaje sirve para pedir ayuda, dicen los tratados. Descarga gratuita en EPUB y PDF.
+- [La iglesia del campo - Washington Irving (1819)](https://talcaldeg.github.io/fenix/libro/irving-la-iglesia-del-campo/) - En una iglesia de pueblo, dos familias muestran maneras opuestas de comportarse. Descarga gratuita en EPUB y PDF.
+- [Un domingo en Londres - Washington Irving (1848)](https://talcaldeg.github.io/fenix/libro/irving-un-domingo-en-londres/) - Un domingo, el silencio cambia el carácter de Londres. Descarga gratuita en EPUB y PDF.
 
 ## Sitio
 
