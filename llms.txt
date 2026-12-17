@@ -1003,6 +1003,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [La prueba de las promesas - Juan Ruiz de Alarcón (1634)](https://talcaldeg.github.io/fenix/libro/alarcon-la-prueba-de-las-promesas/) - Para acabar con la enemistad de dos familias toledanas, don Illán espera casar a su hija Blanca con don Enrique. Descarga gratuita en EPUB y PDF.
 - [Los ciegos - Maurice Maeterlinck (1901)](https://talcaldeg.github.io/fenix/libro/maeterlinck-los-ciegos/) - Doce personas ciegas esperan en un bosque el regreso del sacerdote que las ha guiado desde el hospicio. Descarga gratuita en EPUB y PDF.
 - [Las preciosas ridículas - Molière (1660)](https://talcaldeg.github.io/fenix/libro/moliere-las-preciosas-ridiculas/) - Magdelon y Cathos han leído tantas novelas galantes que dos pretendientes sin ingenio les parecen indignos de atención. Descarga gratuita en EPUB y PDF.
+- [No hay mal que por bien no venga - Juan Ruiz de Alarcón (1777)](https://talcaldeg.github.io/fenix/libro/alarcon-no-hay-mal-que-por-bien-no-venga/) - En Zamora, don Juan pretende a Leonor y atribuye la resistencia de su padre a la falta de dinero. Descarga gratuita en EPUB y PDF.
 
 ## Poesía
 
@@ -1146,6 +1147,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Canción de la campana - Friedrich Schiller (1799)](https://talcaldeg.github.io/fenix/libro/schiller-la-cancion-de-la-campana/) - Un maestro fundidor y sus compañeros trabajan en una campana. Descarga gratuita en EPUB y PDF.
 - [Dora - Alfred Tennyson (1842)](https://talcaldeg.github.io/fenix/libro/tennyson-dora/) - Un labrador intenta decidir con quién ha de casarse su hijo. Descarga gratuita en EPUB y PDF.
 - [La hija del jardinero, o Los cuadros - Alfred Tennyson (1842)](https://talcaldeg.github.io/fenix/libro/tennyson-la-hija-del-jardinero/) - Dos jóvenes pintores salen de la ciudad para conocer a Rosa. Descarga gratuita en EPUB y PDF.
+- [La victoria de Junín - José Joaquín Olmedo (1826)](https://talcaldeg.github.io/fenix/libro/olmedo-la-victoria-de-junin/) - Olmedo celebra la victoria de Junín y hace que el Inca Huaina Cápac aparezca para anunciar la de Ayacucho. Descarga gratuita en EPUB y PDF.
 
 ## Ensayo e historia
 

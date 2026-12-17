@@ -1,0 +1,3 @@
+Esta edición sigue la suelta valenciana de 1777 conservada en la Universidad de Sevilla. La primera página identifica la comedia también por el nombre de su protagonista, Don Domingo de Don Blas. Las tres jornadas conservan los versos, las acotaciones y el reparto; el colofón da el lugar y el año de la impresión.
+
+Se distinguen las acotaciones en cursiva y las intervenciones con rúbricas en negrita. No se repiten en el texto los reclamos al pie de las páginas ni se incorporan las marcas manuscritas del ejemplar. Se regulariza la acentuación sin modernizar sistemáticamente la ortografía. Se conserva el contraste entre el refinamiento doméstico y la conducta pública de Don Domingo.

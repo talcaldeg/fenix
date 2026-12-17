@@ -35474,6 +35474,50 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Traducción íntegra directa del portugués, cotejada con el impreso de Várias histórias y con el corpus digital en páginas defectuosas. Edición al cuidado de Benjamín Alcalde G.", "en": "Complete direct translation from Portuguese, checked against the Várias histórias printing and the digital corpus for damaged pages. Edited by Benjamín Alcalde G."},
       parecidos: ["machado-trio-en-la-menor"]
+    },
+    {
+      id: "alarcon-no-hay-mal-que-por-bien-no-venga",
+      titulo: "No hay mal que por bien no venga",
+      autor: "Juan Ruiz de Alarcón",
+      anio: "1777",
+      idioma: "es",
+      categoria: "teatro",
+      recomendado: false,
+      resumen: {"es": "En Zamora, don Juan pretende a Leonor y atribuye la resistencia de su padre a la falta de dinero. Cuando aparece don Domingo de Don Blas, su empeño en vivir con comodidad parece incompatible con los usos del cortejo y de la corte. Una conjura por el trono de León obliga a ambos a mostrar qué vale su reputación.", "en": "In Zamora, Don Juan hopes to marry Leonor and blames her father's opposition on his lack of money. When Don Domingo de Don Blas arrives, his insistence on living comfortably seems at odds with the customs of courtship and court life. A plot for the throne of León forces both men to show what their reputations are worth."},
+      porque: {"es": "Don Domingo trata de someter a una sola regla el sombrero que usa, la casa que alquila y la hora a la que cena. Alarcón deja que ese criterio, cómico en las escenas domésticas, se mida con una obligación que el personaje no está dispuesto a eludir.", "en": "Don Domingo applies the same rule to his hat, the house he rents, and the hour at which he dines. Alarcón sets that principle, comic in the domestic scenes, against a duty the character will not evade."},
+      imagen: {"src": "img/portadas/alarcon-no-hay-mal-que-por-bien-no-venga.jpg", "credito": {"es": "Anton van den Wyngaerde, Vista de Zamora (1570), detalle del puente y la ciudad, dominio público.", "en": "Anton van den Wyngaerde, View of Zamora (1570), detail of the bridge and city, public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Zamora_(van_den_Wyngaerde).jpg"},
+      citas: [
+        "Mira si la cortesía viene a ser comodidad.",
+        "Oy vivo, esperanza es vana la de mañana, y no doy las certidumbres de oy por las dudas de mañana.",
+        "Por esso dixo el refrán: No hay mal, que por bien no venga."
+      ],
+      archivos: {"epub": "libros/alarcon-no-hay-mal-que-por-bien-no-venga.epub", "pdf": "libros/alarcon-no-hay-mal-que-por-bien-no-venga.pdf"},
+      fuente: {"texto": "Suelta núm. 216, Valencia, Joseph y Thomàs de Orga, 1777, pp. 1–32. Universidad de Sevilla, H HAZ/3784(12).", "url": "https://idus.us.es/items/7ab32def-0220-4242-b951-eef9c90dffdc"},
+      delibris: null,
+      editorial: {"es": "Transcripción de la suelta castellana de 1777: reparto, tres jornadas, acotaciones y colofón. Se conservan las grafías históricas legibles.", "en": "Transcription of the 1777 Spanish separate printing, including the cast, all three acts, stage directions, and colophon. Legible historical spellings are retained."},
+      parecidos: ["ruiz-de-alarcon-las-paredes-oyen", "calderon-la-dama-duende", "calderon-casa-con-dos-puertas"]
+    },
+    {
+      id: "olmedo-la-victoria-de-junin",
+      titulo: "La victoria de Junín",
+      autor: "José Joaquín Olmedo",
+      anio: "1826",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "Olmedo celebra la victoria de Junín y hace que el Inca Huaina Cápac aparezca para anunciar la de Ayacucho. El Inca contrapone la memoria de la conquista a la posibilidad de una América libre y unida. Tras su vaticinio, el coro de las vestales pide que la paz permita reparar los males de la guerra.", "en": "Olmedo celebrates the victory at Junín and brings the Inca Huaina Cápac onto the scene to foretell the victory at Ayacucho. The Inca sets the memory of the conquest against the possibility of a free and united America. After his prophecy, a chorus of vestals prays for peace to mend the ravages of war."},
+      porque: {"es": "La aparición del Inca cambia el rumbo de la oda: el elogio a Bolívar da paso a una advertencia contra la concentración del poder. Las notas del propio Olmedo permiten leer esa escena también como una decisión de poeta, no solo como una alegoría política.", "en": "The Inca's appearance turns a tribute to Bolívar into a warning against concentrated power. Olmedo's own notes let readers see that scene as a poetic choice as well as a political allegory."},
+      imagen: {"src": "img/portadas/olmedo-la-victoria-de-junin.jpg", "credito": {"es": "Retrato de José Joaquín de Olmedo, artista no acreditado. Publicado en Olmedo, homme d’État et poète américain, de Víctor Manuel Rendón (1904). Dominio público.", "en": "Portrait of José Joaquín de Olmedo, artist uncredited. Published in Olmedo, homme d’État et poète américain by Víctor Manuel Rendón (1904). Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Olmedo.jpg"},
+      citas: [
+        "Comenzó padre, y acabó tirano.",
+        "Vuestra fuerza es la union.",
+        "Y los males repara de la guerra."
+      ],
+      archivos: {"epub": "libros/olmedo-la-victoria-de-junin.epub", "pdf": "libros/olmedo-la-victoria-de-junin.pdf"},
+      fuente: {"texto": "Reimpresión de Londres, Imprenta Española de M. Calero, 1826. John Carter Brown Library. Canto, pp. 3–57; notas, pp. 59–80; tres láminas.", "url": "https://archive.org/details/lavictoriadejuni00olme"},
+      delibris: null,
+      editorial: {"es": "Transcripción cotejada del impreso londinense de 1826, con el canto, sus notas originales, las tres láminas y el colofón.", "en": "A checked transcription of the 1826 London printing, including the poem, its original notes, all three plates, and the colophon."},
+      parecidos: ["ercilla-la-araucana", "homero-la-odisea", "homero-la-iliada"]
     }
   ],
 
