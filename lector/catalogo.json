@@ -10762,6 +10762,26 @@
    "portada": "img/portadas/machado-el-diplomatico.jpg"
   },
   {
+   "id": "alarcon-no-hay-mal-que-por-bien-no-venga",
+   "idioma": "es",
+   "titulo": "No hay mal que por bien no venga",
+   "autor": "Juan Ruiz de Alarcón",
+   "epub": "libros/alarcon-no-hay-mal-que-por-bien-no-venga.epub",
+   "bytes": 620644,
+   "sha": "0c7cdbc0ad9a8d68bcf721c454f9c9d41b5365afe8e2c2acc18422963ebd2e2e",
+   "portada": "img/portadas/alarcon-no-hay-mal-que-por-bien-no-venga.jpg"
+  },
+  {
+   "id": "olmedo-la-victoria-de-junin",
+   "idioma": "es",
+   "titulo": "La victoria de Junín",
+   "autor": "José Joaquín Olmedo",
+   "epub": "libros/olmedo-la-victoria-de-junin.epub",
+   "bytes": 1773036,
+   "sha": "2f040f0ea4b2efff7908803cc743381fa40aa5be4e9daf85df85094b704fbfd8",
+   "portada": "img/portadas/olmedo-la-victoria-de-junin.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
