@@ -10702,6 +10702,66 @@
    "portada": "img/portadas/tennyson-la-hija-del-jardinero.jpg"
   },
   {
+   "id": "machado-la-cartera",
+   "idioma": "es",
+   "titulo": "La cartera",
+   "autor": "Machado de Assis",
+   "epub": "libros/machado-la-cartera.epub",
+   "bytes": 397897,
+   "sha": "ad37de4f831995fabf0e8f7c6cc53dc3b9e94cdbffd87aced7ebd1b3d4699a51",
+   "portada": "img/portadas/machado-la-cartera.jpg"
+  },
+  {
+   "id": "machado-adan-y-eva",
+   "idioma": "es",
+   "titulo": "Adán y Eva",
+   "autor": "Machado de Assis",
+   "epub": "libros/machado-adan-y-eva.epub",
+   "bytes": 425150,
+   "sha": "5560e38e03a643ad9674e029605ca50f8131df583563427f5f5a2d9e591934ec",
+   "portada": "img/portadas/machado-adan-y-eva.jpg"
+  },
+  {
+   "id": "machado-trio-en-la-menor",
+   "idioma": "es",
+   "titulo": "Trío en la menor",
+   "autor": "Machado de Assis",
+   "epub": "libros/machado-trio-en-la-menor.epub",
+   "bytes": 425335,
+   "sha": "aab670fe0cf83a141f9881daef62b59e9fa46327f2fa3fea35489642ad0b8c86",
+   "portada": "img/portadas/machado-trio-en-la-menor.jpg"
+  },
+  {
+   "id": "orrego-magnetismo-animal",
+   "idioma": "es",
+   "titulo": "Magnetismo animal",
+   "autor": "Rosario Orrego",
+   "epub": "libros/orrego-magnetismo-animal.epub",
+   "bytes": 385756,
+   "sha": "75ff57ff528eb11c035ae83dca1acf27a665d56e7b2347bf161a2f1ef5d62628",
+   "portada": "img/portadas/orrego-magnetismo-animal.jpg"
+  },
+  {
+   "id": "poe-revelacion-mesmerica",
+   "idioma": "es",
+   "titulo": "Revelación mesmérica",
+   "autor": "Edgar Allan Poe",
+   "epub": "libros/poe-revelacion-mesmerica.epub",
+   "bytes": 415795,
+   "sha": "177926fd2185126196f9c7fa2f14f7315b95b7180ca39e0b471072451292f800",
+   "portada": "img/portadas/poe-revelacion-mesmerica.jpg"
+  },
+  {
+   "id": "machado-el-diplomatico",
+   "idioma": "es",
+   "titulo": "El diplomático",
+   "autor": "Machado de Assis",
+   "epub": "libros/machado-el-diplomatico.epub",
+   "bytes": 437508,
+   "sha": "bc53955cd87ce84e0e8f4005b36e258101cdb723dc92f56745fc0c54fb64cb81",
+   "portada": "img/portadas/machado-el-diplomatico.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",

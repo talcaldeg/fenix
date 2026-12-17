@@ -875,6 +875,11 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [La madre del saúco - Hans Christian Andersen (1844)](https://talcaldeg.github.io/fenix/libro/andersen-la-madre-del-sauco/) - Mientras un niño espera en cama, un vecino le cuenta una historia que empieza con unas flores de saúco. Descarga gratuita en EPUB y PDF.
 - [El ladrón honrado - Fiódor Dostoievski (1848)](https://talcaldeg.github.io/fenix/libro/dostoevski-el-ladron-honrado/) - Astafi, un soldado retirado que se gana la vida cosiendo, se instala en casa de un funcionario solitario. Descarga gratuita en EPUB y PDF.
 - [El collar de perlas - Nikolái Leskov (1885)](https://talcaldeg.github.io/fenix/libro/leskov-el-collar-de-perlas/) - Durante una conversación sobre los cuentos de Navidad, uno de los invitados se compromete a contar un caso verdadero. Descarga gratuita en EPUB y PDF.
+- [La cartera - Machado de Assis (1884)](https://talcaldeg.github.io/fenix/libro/machado-la-cartera/) - Honório, un abogado en apuros, encuentra una cartera en una calle de Río. Descarga gratuita en EPUB y PDF.
+- [Adán y Eva - Machado de Assis (1885)](https://talcaldeg.github.io/fenix/libro/machado-adan-y-eva/) - En una sobremesa bahiana, un invitado quiere saber qué dulce van a servir. Descarga gratuita en EPUB y PDF.
+- [Trío en la menor - Machado de Assis (1886)](https://talcaldeg.github.io/fenix/libro/machado-trio-en-la-menor/) - María Regina vuelve a oír, ya sola en su cuarto, la sonata que ha tocado para dos visitantes. Descarga gratuita en EPUB y PDF.
+- [Revelación mesmérica - Edgar Allan Poe (1844)](https://talcaldeg.github.io/fenix/libro/poe-revelacion-mesmerica/) - El señor Vankirk, enfermo de tisis, pide que lo interroguen mientras duerme bajo la supuesta influencia del mesmerismo. Descarga gratuita en EPUB y PDF.
+- [El diplomático - Machado de Assis (1884)](https://talcaldeg.github.io/fenix/libro/machado-el-diplomatico/) - La noche de San Juan, Rangel lleva en el bolsillo una carta para Joaninha. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 
@@ -1623,6 +1628,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Sobre el estilo familiar - William Hazlitt (1822)](https://talcaldeg.github.io/fenix/libro/hazlitt-sobre-el-estilo-familiar/) - Hazlitt defiende una prosa que suene a buena conversación: precisa, clara y libre tanto de grandilocuencia como de descuido. Descarga gratuita en EPUB y PDF.
 - [La función de la crítica en la actualidad - Matthew Arnold (1865)](https://talcaldeg.github.io/fenix/libro/arnold-la-funcion-de-la-critica/) - ¿Qué puede hacer la crítica cuando el debate público solo pide adhesión a un partido? Matthew Arnold defiende un ejercicio independiente del juicio: aprender y difundir lo mejor que se sabe y se piensa para preparar el terreno de la creación. Descarga gratuita en EPUB y PDF.
 - [Por qué agradan los objetos lejanos - William Hazlitt (1822)](https://talcaldeg.github.io/fenix/libro/hazlitt-por-que-agradan-los-objetos-lejanos/) - Hazlitt parte de unas colinas que la distancia vuelve hermosas y pasa a los jardines de su infancia, a la memoria de los sentidos y al juicio que nos formamos de otras personas cuando solo las conocemos de oídas. Descarga gratuita en EPUB y PDF.
+- [Magnetismo animal - Rosario Orrego (1874)](https://talcaldeg.github.io/fenix/libro/orrego-magnetismo-animal/) - En dos entregas de la Revista de Valparaíso, la Redacción presenta y discute los testimonios europeos sobre el magnetismo animal. Descarga gratuita en EPUB y PDF.
 
 ## Sitio
 

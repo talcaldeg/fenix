@@ -35342,6 +35342,138 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Poema narrativo íntegro, traducido del testigo de 1842.", "en": "Complete narrative poem, translated from the 1842 witness."},
       parecidos: ["tennyson-enoch-arden", "tennyson-idylls-of-the-king", "longfellow-evangeline"]
+    },
+    {
+      id: "machado-la-cartera",
+      titulo: "La cartera",
+      autor: "Machado de Assis",
+      anio: "1884",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Honório, un abogado en apuros, encuentra una cartera en una calle de Río. Dentro lleva dinero suficiente para pagar una deuda urgente y varias tarjetas que permiten devolverla a su dueño.", "en": "Honório, a lawyer in financial trouble, finds a wallet on a street in Rio. It holds enough money to pay an urgent debt and several cards that could lead him back to its owner."},
+      porque: {"es": "Seguimos al abogado hasta un café, donde tarda más en decidir si abre la cartera que en calcular cuánto dinero puede haber dentro. Lo que no abre importa tanto como lo que encuentra.", "en": "We follow the lawyer to a café, where it takes him longer to decide whether to open the wallet than to guess how much it holds. What he leaves unopened matters as much as what he finds."},
+      imagen: {"src": "img/portadas/machado-la-cartera.jpg", "credito": {"es": "Quentin Metsys, El cambista y su mujer (1514), Louvre INV 1444; dominio público.", "en": "Quentin Metsys, The Moneylender and His Wife (1514), Louvre INV 1444; public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Le_pr%C3%AAteur_et_sa_femme_-_Quentin_Metsys_-_Mus%C3%A9e_du_Louvre_Peintures_INV_1444_%3B_MR_821.jpg"},
+      citas: [
+        "Todo eso antes de abrir la cartera.",
+        "¿Contar para qué? ¿Era suyo?",
+        "No había duda: era suya."
+      ],
+      archivos: {"epub": "libros/machado-la-cartera.epub", "pdf": "libros/machado-la-cartera.pdf"},
+      fuente: {"texto": "A carteira, A Estação, año XIII, n.º 5, 15 de marzo de 1884, suplemento literario, imagen 11. Biblioteca Brasiliana USP 6905.", "url": "https://digital.bbm.usp.br/bitstream/bbm/6905/6/Anno.XIII_n.05_45000033238_Output.o.pdf"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del portugués de la primera publicación, cotejada con el Corpus Digital de Machado de Assis. Edición al cuidado de Benjamín Alcalde G.", "en": "Complete direct translation from Portuguese of the first printing, checked against the Machado de Assis Digital Corpus Project. Edited by Benjamín Alcalde G."},
+      parecidos: ["machado-una-anecdota-pecuniaria", "machado-de-assis-casa-velha"]
+    },
+    {
+      id: "machado-adan-y-eva",
+      titulo: "Adán y Eva",
+      autor: "Machado de Assis",
+      anio: "1885",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "En una sobremesa bahiana, un invitado quiere saber qué dulce van a servir. La pregunta acaba en una disputa sobre quién tuvo la culpa de la pérdida del Paraíso. Un juez muy piadoso asegura conocer otra versión y la cuenta mientras acepta una ración.", "en": "At a dinner in Bahia, a guest wants to know what sweet is about to be served. The question turns into a dispute over who was to blame for the loss of Paradise. A very pious judge claims he knows another version and tells it while accepting a helping."},
+      porque: {"es": "El relato empieza y termina en el plato. Entre una cucharada y la siguiente, Machado de Assis le da al juez licencia para desmontar una historia que todos sus oyentes creen conocer.", "en": "The story begins and ends with the plate. Between spoonfuls, Machado de Assis lets the judge dismantle a story that all his listeners think they know."},
+      imagen: {"src": "img/portadas/machado-adan-y-eva.jpg", "credito": {"es": "Juan van der Hamen y León, Bodegón con dulces y recipientes de cristal, 1622. Museo Nacional del Prado, dominio público.", "en": "Juan van der Hamen y León, Still Life of Glass, Pottery, and Sweets, 1622. Museo Nacional del Prado, public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Hamen-bodegon_dulces.jpg"},
+      citas: [
+        "No hacía falta pedirlo: todos a la mesa lo miraban, curiosos.",
+        "Nada de eso. Ni al aire, ni al mar, ni al fondo de la tierra; solo al jardín de las delicias, donde viven Adán y Eva.",
+        "¿Es todavía obra de aquella antigua dulcera suya de Itapagipe?"
+      ],
+      archivos: {"epub": "libros/machado-adan-y-eva.epub", "pdf": "libros/machado-adan-y-eva.pdf"},
+      fuente: {"texto": "Adão e Eva (1885). Texto base: Machado de Assis, Várias histórias, Río de Janeiro, Laemmert, 1896, pp. 157–168, Biblioteca Brasiliana USP 5307.", "url": "https://digital.bbm.usp.br/handle/bbm/5307"},
+      delibris: null,
+      editorial: {"es": "Cuento íntegro traducido del portugués a partir de la primera edición en libro. Se conserva el marco de sobremesa y la narración en voz del juez. Edición al cuidado de Benjamín Alcalde G.", "en": "Complete story translated directly from Portuguese using the first book edition. Retains the dinner framing and the judge’s narrative voice. Edited by Benjamín Alcalde G."},
+      parecidos: ["machado-de-assis-casa-velha", "machado-el-alienista", "machado-una-anecdota-pecuniaria"]
+    },
+    {
+      id: "machado-trio-en-la-menor",
+      titulo: "Trío en la menor",
+      autor: "Machado de Assis",
+      anio: "1886",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "María Regina vuelve a oír, ya sola en su cuarto, la sonata que ha tocado para dos visitantes. De Maciel le gusta lo que ve; de Miranda, lo que oye. En cuatro movimientos, Machado de Assis sigue a una joven que intenta reunir en una sola persona lo mejor de las dos.", "en": "Alone in her room, Maria Regina hears again the sonata she played for two visitors. She likes what she sees in Maciel and what she hears in Miranda. In four movements, Machado de Assis follows a young woman who tries to combine the best of both in a single person."},
+      porque: {"es": "Los nombres de los movimientos hacen algo más que decorar el cuento. El adagio empieza en la intimidad de un cuarto y el allegro sale a la calle; al final, la misma nota que sonaba en el piano reaparece en el sueño de María Regina.", "en": "The movement titles are more than decoration. The adagio begins in a private room and the allegro moves into the street; in the end, the note that sounded at the piano returns in Maria Regina’s dream."},
+      imagen: {"src": "img/portadas/machado-trio-en-la-menor.jpg", "credito": {"es": "Auguste Renoir, Dos jóvenes al piano, 1892. The Metropolitan Museum of Art, 1975.1.201. Imagen Open Access, CC0.", "en": "Auguste Renoir, Two Young Girls at the Piano, 1892. The Metropolitan Museum of Art, 1975.1.201. Open Access image, CC0."}, "url": "https://commons.wikimedia.org/wiki/File:Two_Young_Girls_at_the_Piano_MET_DT720.jpg"},
+      citas: [
+        "Quien conozca la técnica del destino adivinará enseguida que la persona que salvó al pequeño fue uno de los dos hombres de la noche anterior: fue Maciel.",
+        "Tan cierto es que las cosas valen por las ideas que nos sugieren.",
+        "Y ella quería el astro espléndido."
+      ],
+      archivos: {"epub": "libros/machado-trio-en-la-menor.epub", "pdf": "libros/machado-trio-en-la-menor.pdf"},
+      fuente: {"texto": "Trio em lá menor (1886). Texto base: Machado de Assis, Várias histórias, Río de Janeiro, Laemmert, 1896, pp. 139–155, Biblioteca Brasiliana USP 5307.", "url": "https://digital.bbm.usp.br/handle/bbm/5307"},
+      delibris: null,
+      editorial: {"es": "Cuento completo traducido del portugués a partir de la primera edición en libro, con sus cuatro movimientos. Edición al cuidado de Benjamín Alcalde G.", "en": "Complete short story translated from Portuguese using the first book edition, with all four movements. Edited by Benjamín Alcalde G."},
+      parecidos: ["machado-de-assis-casa-velha", "machado-el-alienista", "machado-una-anecdota-pecuniaria"]
+    },
+    {
+      id: "orrego-magnetismo-animal",
+      titulo: "Magnetismo animal",
+      autor: "Rosario Orrego",
+      anio: "1874",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "En dos entregas de la Revista de Valparaíso, la Redacción presenta y discute los testimonios europeos sobre el magnetismo animal. Es un documento sobre lo que se debatía en 1874 y lo que se aceptaba entonces como prueba.", "en": "In two instalments of Revista de Valparaíso, the editors discuss European accounts of animal magnetism. The article records a debate from 1874 and what its participants accepted as evidence."},
+      porque: {"es": "La redacción lleva a sus lectores de una estrella observada por Herschell a una aurora boreal. Entre ambos ejemplos se ve cómo un periódico chileno del siglo XIX trataba de decidir qué era una prueba.", "en": "The editors take their readers from a star seen through Herschel’s telescope to an aurora. In between, a nineteenth-century Chilean journal grapples with what counts as proof."},
+      imagen: {"src": "img/portadas/orrego-magnetismo-animal.jpg", "credito": {"es": "Frederic Edwin Church, Aurora borealis (1865), Smithsonian American Art Museum 1911.4.1; dominio público.", "en": "Frederic Edwin Church, Aurora Borealis (1865), Smithsonian American Art Museum 1911.4.1; public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Aurora_Borealis_-_Google_Art_Project.jpg"},
+      citas: [
+        "Ahora oigámosle",
+        "El «sentido comun» varía segun las edades y segun los climas",
+        "El Ecuador estaba señalado por una cinta luminosa"
+      ],
+      archivos: {"epub": "libros/orrego-magnetismo-animal.epub", "pdf": "libros/orrego-magnetismo-animal.pdf"},
+      fuente: {"texto": "Revista de Valparaíso, tomo II, 1874, pp. 3–12 y 41–44, Biblioteca Nacional de Chile MC0075235. Firmado La Redaccion; atribuido a Rosario Orrego en el catálogo.", "url": "https://www.memoriachilena.gob.cl/602/w3-article-598989.html"},
+      delibris: null,
+      editorial: {"es": "Transcripción íntegra cotejada de ambas entregas, con grafía histórica y una nota sobre sus afirmaciones no comprobadas. Edición al cuidado de Benjamín Alcalde G.", "en": "Complete checked transcription of both instalments, preserving historical spelling and contextualising unproven claims. Edited by Benjamín Alcalde G."},
+      parecidos: ["orrego-prospecto-revista-valparaiso", "orrego-revista-enero-1874", "ramon-cajal-reglas-y-consejos-sobre-investigacion-cientifica"]
+    },
+    {
+      id: "poe-revelacion-mesmerica",
+      titulo: "Revelación mesmérica",
+      autor: "Edgar Allan Poe",
+      anio: "1844",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "El señor Vankirk, enfermo de tisis, pide que lo interroguen mientras duerme bajo la supuesta influencia del mesmerismo. Su interlocutor anota un diálogo sobre la materia, el entendimiento y lo que podría haber del otro lado de la muerte.", "en": "Mortally ill with consumption, Mr Vankirk asks to be questioned while asleep under the supposed influence of mesmerism. The narrator records a dialogue about matter, the mind and what might lie beyond death."},
+      porque: {"es": "Poe enfría el tono hasta convertir el diálogo en un acta. Las siglas de los interlocutores y las pausas registradas hacen más extraño cada salto de la conversación.", "en": "Poe cools the prose until the conversation resembles a transcript. Initials and recorded pauses make its leaps all the stranger."},
+      imagen: {"src": "img/portadas/poe-revelacion-mesmerica.jpg", "credito": {"es": "Johann Heinrich Füssli, La pesadilla (1781), Detroit Institute of Arts 55.5.A; dominio público.", "en": "Henry Fuseli, The Nightmare (1781), Detroit Institute of Arts 55.5.A; public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Johann_Heinrich_F%C3%BCssli_-_The_Nightmare_55.5.A-d1-2019-04-15.jpg"},
+      citas: [
+        "Ha de empezar por el principio.",
+        "Digo que nunca estará sin cuerpo.",
+        "Para los seres rudimentarios, los órganos son las jaulas necesarias para tenerlos encerrados hasta que les crezcan las alas."
+      ],
+      archivos: {"epub": "libros/poe-revelacion-mesmerica.epub", "pdf": "libros/poe-revelacion-mesmerica.pdf"},
+      fuente: {"texto": "Mesmeric Revelation, The Columbian Lady’s and Gentleman’s Magazine, vol. II, núm. 2, agosto de 1844, pp.67–70, transcripción de ese testigo en Edgar Allan Poe Society of Baltimore.", "url": "https://www.eapoe.org/WORKS/tales/mesmera.htm"},
+      delibris: null,
+      editorial: {"es": "Traducción nueva, íntegra y directa del testigo de 1844; la nota editorial distingue la ficción de la ciencia que imita. Edición al cuidado de Benjamín Alcalde G.", "en": "New and complete translation directly from the 1844 witness; the editorial note separates the fiction from the science it imitates. Edited by Benjamín Alcalde G."},
+      parecidos: ["poe-el-escarabajo-de-oro-y-otros-cuentos", "poe-la-caida-de-la-casa-usher", "poe-el-gato-negro"]
+    },
+    {
+      id: "machado-el-diplomatico",
+      titulo: "El diplomático",
+      autor: "Machado de Assis",
+      anio: "1884",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "La noche de San Juan, Rangel lleva en el bolsillo una carta para Joaninha. Tiene toda la velada para entregársela, hasta que aparece un forastero capaz de hacerse amigo de todos antes de que termine el juego de prendas.", "en": "On Saint John’s Eve, Rangel carries a letter for Joaninha in his pocket. He has the whole evening to give it to her, until a stranger shows up and befriends everyone before the parlour game is over."},
+      porque: {"es": "Machado contrapone al hombre que imagina cumplidos perfectos con el que se atreve a hacer a tiempo un brindis de dos frases.", "en": "Machado sets a man who imagines perfect compliments against one who dares to make a two-sentence toast at the right moment."},
+      imagen: {"src": "img/portadas/machado-el-diplomatico.jpg", "credito": {"es": "Pierre-Auguste Renoir, Baile en la ciudad (1883), Musée d’Orsay; dominio público.", "en": "Pierre-Auguste Renoir, Dance in the City (1883), Musée d’Orsay; public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_019.jpg"},
+      citas: [
+        "¿Estaba enamorado de alguna? Vamos por partes.",
+        "¡Maldito juego de prendas!",
+        "Ni carta ni nada."
+      ],
+      archivos: {"epub": "libros/machado-el-diplomatico.epub", "pdf": "libros/machado-el-diplomatico.pdf"},
+      fuente: {"texto": "O diplomático (1884). Texto base: Várias histórias, Laemmert, Río de Janeiro, 1896, pp. 191–212; Biblioteca Brasiliana USP 5307.", "url": "https://digital.bbm.usp.br/handle/bbm/5307"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra directa del portugués, cotejada con el impreso de Várias histórias y con el corpus digital en páginas defectuosas. Edición al cuidado de Benjamín Alcalde G.", "en": "Complete direct translation from Portuguese, checked against the Várias histórias printing and the digital corpus for damaged pages. Edited by Benjamín Alcalde G."},
+      parecidos: ["machado-trio-en-la-menor"]
     }
   ],
 
