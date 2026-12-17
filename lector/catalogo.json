@@ -10672,6 +10672,36 @@
    "portada": "img/portadas/arnold-la-funcion-de-la-critica.jpg"
   },
   {
+   "id": "hazlitt-por-que-agradan-los-objetos-lejanos",
+   "idioma": "es",
+   "titulo": "Por qué agradan los objetos lejanos",
+   "autor": "William Hazlitt",
+   "epub": "libros/hazlitt-por-que-agradan-los-objetos-lejanos.epub",
+   "bytes": 496055,
+   "sha": "b7db31e9daed059048af54ffbd400849b1f8c1934ab0044e26089f9a8201fba6",
+   "portada": "img/portadas/hazlitt-por-que-agradan-los-objetos-lejanos.jpg"
+  },
+  {
+   "id": "tennyson-dora",
+   "idioma": "es",
+   "titulo": "Dora",
+   "autor": "Alfred Tennyson",
+   "epub": "libros/tennyson-dora.epub",
+   "bytes": 453362,
+   "sha": "0a75eabf770acbf45e4952fdc23f24e9c8f1baa2b0351d3ae2d4709077985cfe",
+   "portada": "img/portadas/tennyson-dora.jpg"
+  },
+  {
+   "id": "tennyson-la-hija-del-jardinero",
+   "idioma": "es",
+   "titulo": "La hija del jardinero, o Los cuadros",
+   "autor": "Alfred Tennyson",
+   "epub": "libros/tennyson-la-hija-del-jardinero.epub",
+   "bytes": 357036,
+   "sha": "641efe543a7cee051ca43614c480e45168c582263eaf713850246ef8399eeb0d",
+   "portada": "img/portadas/tennyson-la-hija-del-jardinero.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
