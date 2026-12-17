@@ -1,0 +1,7 @@
+Edición de lectura íntegra de La faz social, primer volumen de los Comentarios del pueblo araucano, publicado en 1911 en Santiago por Imprenta Cervantes. No comprende el segundo volumen, La jimnasia nacional, publicado separadamente en 1914. Texto mapuche, glosas interlineales y traducciones libres de Manuel Manquilef. Prefacio y notas firmadas según el impreso. Facsímil de la Biblioteca Nacional de Chile, MC0008915.
+
+En los capítulos II a VII, cada renglón en mapudungun precede a su glosa castellana en cursiva; la traducción libre aparece aparte. El capítulo I enfrenta párrafos completos, no glosas. Los cantos aparecen por estrofas con sus traducciones libres. La nasal velar impresa con n de gancho se representa por ŋ/Ŋ; no se actualiza el sistema ortográfico del autor.
+
+Se conservan el léxico, las grafías históricas y las discrepancias relevantes de la separata. Solo se retiraron 23 tildes obsoletas en castellano; no se modificaron los acentos del mapudungun. La numeración de notas se adapta al lector digital. Las láminas se reúnen junto al párrafo en que se intercalan en papel, sin romper las unidades bilingües.
+
+Transcripción preparada con ayuda de inteligencia artificial y revisada contra el impreso. El texto de Manquilef, sus traducciones y el aparato original de Lenz son de dominio público. El libro recoge prácticas y categorías de su época; sus pasajes sobre fiestas, animales y bebidas son descripciones históricas, no instrucciones actuales.

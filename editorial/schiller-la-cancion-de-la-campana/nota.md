@@ -1,0 +1,7 @@
+Canción de la campana, en Tres poesías, Barcelona, E. Domenech y Cía., 1883, pp. 49–107. Versión de Juan Eugenio Hartzenbusch. Ejemplar de la Universidad de California. Esta edición incluye solo el poema de Schiller, bajo el título con que se imprimió en 1883. El original alemán apareció en 1799 en el *Musen-Almanach für das Jahr 1800*. La *Gaceta de Madrid* documenta en 1843 la publicación de la versión castellana. No se trata de una traducción nueva ni de un facsímil.
+
+Se incluye el lema latino y se recuperan como versos los pies de ilustración que continúan el poema. Se regularizan ortografía, espaciado y algunos signos de puntuación, sin rehacer la dicción de Hartzenbusch. Los blancos organizan la lectura. Dos señales tipográficas del impreso se representan con asteriscos. Las ilustraciones interiores y orlas pueden verse en el ejemplar digitalizado de la Universidad de California; se conserva como cubierta la lámina intercalada después de la p. 102.
+
+El poema contrapone la vida del taller, la familia y los oficios a experiencias de pérdida, incendio y violencia colectiva. La pieza concluye con la campana llamada Concordia y un deseo de paz.
+
+Edición preparada con ayuda de inteligencia artificial y revisada contra el facsímil. El poema, la versión de Juan Eugenio Hartzenbusch y la lámina de cubierta son de dominio público; CC BY-NC-SA 4.0 se aplica solo a las aportaciones nuevas propias licenciables.

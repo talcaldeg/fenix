@@ -1,0 +1,5 @@
+El collar de perlas apareció en el número 5 de la revista rusa *Nov’*, en enero de 1885. Leskov lo recogió en su colección de cuentos navideños de 1886. Para esta edición se tradujo el relato completo del ruso de las *Obras reunidas*, San Petersburgo, 1889, tomo VII, según el texto reproducido por la Biblioteca Virtual Rusa a partir de la edición de 1957. Se conservan los cinco capítulos y las tres glosas francesas del texto de base. La dedicatoria que acompañó el cuento en su primera publicación no figura en este testigo. No se reproduce la colección completa.
+
+El tarantás es un coche ruso de viaje. La acción discurre durante las fiestas que van de Navidad a la Epifanía y se prolonga hasta la visita del día siguiente a la boda. La grafía de la marca en el collar sigue la adoptada en la narración rusa.
+
+La traducción se preparó con ayuda de inteligencia artificial y se revisó contra el texto ruso. El original de Nikolái Leskov es de dominio público. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

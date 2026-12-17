@@ -10622,6 +10622,56 @@
    "portada": "img/portadas/dostoevski-el-ladron-honrado.jpg"
   },
   {
+   "id": "schiller-la-cancion-de-la-campana",
+   "idioma": "es",
+   "titulo": "Canción de la campana",
+   "autor": "Friedrich Schiller",
+   "epub": "libros/schiller-la-cancion-de-la-campana.epub",
+   "bytes": 470831,
+   "sha": "819fcb57d45b7014ff4c80bde00f026bf32cb7340535ff8ba2f3258abc5a6dd2",
+   "portada": "img/portadas/schiller-la-cancion-de-la-campana.jpg"
+  },
+  {
+   "id": "manquilef-comentarios-del-pueblo-araucano",
+   "idioma": "es",
+   "titulo": "Comentarios del pueblo araucano (La faz social)",
+   "autor": "Manuel Manquilef",
+   "epub": "libros/manquilef-comentarios-del-pueblo-araucano.epub",
+   "bytes": 1334542,
+   "sha": "07ce363313dfb86d70ddfa53c861010c4bce005c2af0bb144d11e90d22946583",
+   "portada": "img/portadas/manquilef-comentarios-del-pueblo-araucano.jpg"
+  },
+  {
+   "id": "hazlitt-sobre-el-estilo-familiar",
+   "idioma": "es",
+   "titulo": "Sobre el estilo familiar",
+   "autor": "William Hazlitt",
+   "epub": "libros/hazlitt-sobre-el-estilo-familiar.epub",
+   "bytes": 372789,
+   "sha": "e95a0696b7444350297ae6bb7cff1cdd39d76af9c099ec06aa637f46e732a59c",
+   "portada": "img/portadas/hazlitt-sobre-el-estilo-familiar.jpg"
+  },
+  {
+   "id": "leskov-el-collar-de-perlas",
+   "idioma": "es",
+   "titulo": "El collar de perlas",
+   "autor": "Nikolái Leskov",
+   "epub": "libros/leskov-el-collar-de-perlas.epub",
+   "bytes": 399283,
+   "sha": "3b17d50347fd693be4a6e4b6a9476552754b5d8cae6fdfaa680fa6073e6d26dd",
+   "portada": "img/portadas/leskov-el-collar-de-perlas.jpg"
+  },
+  {
+   "id": "arnold-la-funcion-de-la-critica",
+   "idioma": "es",
+   "titulo": "La función de la crítica en la actualidad",
+   "autor": "Matthew Arnold",
+   "epub": "libros/arnold-la-funcion-de-la-critica.epub",
+   "bytes": 380624,
+   "sha": "807e5ee5c11e2f5b63dfe2fda6c4ca4f7d813c2338a9861441376056f8f5eec4",
+   "portada": "img/portadas/arnold-la-funcion-de-la-critica.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",

@@ -35165,6 +35165,116 @@ window.FENIX = {
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/el-ladron-honrado"},
       editorial: {"es": "Traducción castellana íntegra desde el ruso de la redacción autoral autónoma de 1860. Edición al cuidado de Clodoveo.", "en": "Unabridged Spanish translation from the Russian of the standalone 1860 authorial revision. Edited by Clodoveo."},
       parecidos: ["dostoyevski-corazon-debil", "dostoyevski-el-jugador", "dante-vida-nueva"]
+    },
+    {
+      id: "schiller-la-cancion-de-la-campana",
+      titulo: "Canción de la campana",
+      autor: "Friedrich Schiller",
+      anio: "1799",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "Un maestro fundidor y sus compañeros trabajan en una campana. Entre las voces del taller, el poema pasa del nacimiento y el amor a la pérdida, la vida común y el deseo de paz.", "en": "A master founder and his companions cast a bell. Between the voices of the workshop, the poem moves from birth and love to loss, life in common and a wish for peace."},
+      porque: {"es": "La campana toma forma a medida que cambia lo que su voz significa: llama, celebra, advierte y despide. Hartzenbusch lleva al castellano ese contrapunto en una versión histórica en verso.", "en": "As the bell takes shape, its voice changes meaning: it summons, celebrates, warns and bids farewell. Hartzenbusch brings that counterpoint into Spanish in a historical verse translation."},
+      imagen: {"src": "img/portadas/schiller-la-cancion-de-la-campana.jpg", "credito": {"es": "Campana coronada de flores, lámina de Tres poesías (Barcelona, 1883), intercalada después de la p. 102. Sin atribución individual confirmada. Dominio público.", "en": "Bell crowned with flowers, a plate from Tres poesías (Barcelona, 1883), inserted after p. 102. Individual attribution unconfirmed. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Tres_poes%C3%ADas._El_%C3%A1ngel_de_la_muerte_-_Canci%C3%B3n_de_la_campana_-_Ep%C3%ADstola_moral_(1883).pdf"},
+      citas: [
+        "A la grave tarea que emprendemos razonamiento sólido conviene: gustoso y fácil el trabajo corre cuando sesuda plática se tiene.",
+        "Para amarnos, al mundo venimos; y es la unión la ventura del hombre: con su voz la campana y su nombre de esa unión pregonera será.",
+        "¡Resuene, oh patria, su primer tañido con la gozosa nueva de la PAZ!"
+      ],
+      archivos: {"epub": "libros/schiller-la-cancion-de-la-campana.epub", "pdf": "libros/schiller-la-cancion-de-la-campana.pdf"},
+      fuente: {"texto": "Canción de la campana, en Tres poesías, Barcelona, E. Domenech y Cía., 1883, pp. 49–107. Versión de Juan Eugenio Hartzenbusch. Ejemplar de la Universidad de California.", "url": "https://archive.org/details/ecomenech_trespoesias_1883"},
+      delibris: null,
+      editorial: {"es": "Poema autónomo íntegro según el impreso de 1883; traducción histórica de Juan Eugenio Hartzenbusch. Edición al cuidado de Clodoveo.", "en": "Complete standalone poem based on the 1883 printing; historical Spanish translation by Juan Eugenio Hartzenbusch. Edited by Clodoveo."},
+      parecidos: ["juan-de-la-cruz-poesias", "dario-cantos-de-vida-y-esperanza", "dante-la-divina-comedia"]
+    },
+    {
+      id: "manquilef-comentarios-del-pueblo-araucano",
+      titulo: "Comentarios del pueblo araucano (La faz social)",
+      autor: "Manuel Manquilef",
+      anio: "1911",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Manuel Manquilef describe siete aspectos de la vida social mapuche: el atuendo festivo, la construcción colectiva de la ruca, la señaladura de animales, el levantamiento de cercos, el regreso de un viajero y la preparación del mudai y la chicha de manzana. Presenta su relato en mapudungun y ofrece al lector dos maneras de leerlo en castellano: la glosa interlineal y la traducción libre. El volumen incluye la autobiografía del autor, cantos, fotografías y los glosarios de Rodolfo Lenz.", "en": "Manuel Manquilef describes seven aspects of Mapuche social life: festive dress, communal housebuilding, livestock marking, fence building, a traveller's return, and the making of mudai and apple cider. He writes in Mapudungun and offers two ways to read his account in Spanish: an interlinear gloss and a free translation. The volume includes his autobiography, songs, photographs and Rodolfo Lenz's glossaries."},
+      porque: {"es": "Se puede seguir una sola frase en tres registros y ver qué decide conservar Manquilef cuando pasa de una lengua a la otra. Su autobiografía permite leer esas decisiones junto a los recuerdos de su infancia y de cómo aprendió el castellano.", "en": "Readers can follow a single sentence through three registers and see what Manquilef chooses to keep when moving between languages. His autobiography sets these choices alongside memories of his childhood and how he learned Spanish."},
+      imagen: {"src": "img/portadas/manquilef-comentarios-del-pueblo-araucano.jpg", "credito": {"es": "Autor no identificado, «Rukatun, tirando los konka-küna», lámina de la separata de 1911, p. 35, Biblioteca Nacional de Chile", "en": "Unidentified photographer, “Rukatun, tirando los konka-küna”, plate from the 1911 offprint, p. 35, National Library of Chile"}, "url": "https://commons.wikimedia.org/wiki/File:Comentarios_del_Pueblo_Araucano_(page_33_crop).jpg"},
+      citas: [
+        "Esta me cuidó como una reliquia de sus esperanzas.",
+        "Por lo que se refiere a su sonoridad, claridad i a la facilidad de sus articulaciones, el idioma araucano es casi perfecto.",
+        "En esta escuela aprendí a articular palabritas chilenas."
+      ],
+      archivos: {"epub": "libros/manquilef-comentarios-del-pueblo-araucano.epub", "pdf": "libros/manquilef-comentarios-del-pueblo-araucano.pdf"},
+      fuente: {"texto": "Santiago, Imprenta Cervantes, 1911. Separata de Anales de la Universidad, tomo CXXVIII; facsímil Biblioteca Nacional de Chile, MC0008915, patrimonio cultural común.", "url": "https://www.memoriachilena.gob.cl/602/w3-article-8192.html"},
+      delibris: null,
+      editorial: {"es": "Transcripción íntegra del primer volumen, La faz social, cotejada con la separata de 1911. Conserva el mapudungun, las traducciones históricas del autor, las notas de Lenz y las cinco fotografías. La glosa interlineal se dispone en renglones alternos para facilitar la lectura digital. Edición al cuidado de Benjamín Alcalde G.", "en": "A complete transcription of the first volume, La faz social, checked against the 1911 offprint. It preserves Mapudungun, the author's historical Spanish translations, Lenz's notes and all five photographs. The interlinear gloss appears on alternating lines for digital reading. Edited by Benjamín Alcalde G."},
+      parecidos: ["ercilla-la-araucana", "laval-cuentos-chilenos-de-nunca-acabar", "vicuna-orijen-del-nombre-de-chile"]
+    },
+    {
+      id: "hazlitt-sobre-el-estilo-familiar",
+      titulo: "Sobre el estilo familiar",
+      autor: "William Hazlitt",
+      anio: "1822",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Hazlitt defiende una prosa que suene a buena conversación: precisa, clara y libre tanto de grandilocuencia como de descuido. Contrasta la prosa de Johnson y de Lamb para mostrar qué hace que una palabra sea la justa.", "en": "Hazlitt advocates prose that sounds like good conversation: precise, clear, and free of both grandiosity and carelessness. He contrasts Johnson and Lamb to show what makes a word fit."},
+      porque: {"es": "La diferencia entre una palabra grande y una palabra exacta se vuelve visible en un arco: no lo sostienen los adornos, sino las piezas que ajustan.", "en": "The difference between a grand word and the right word becomes visible in an arch: ornament does not hold it up, well-fitted pieces do."},
+      imagen: {"src": "img/portadas/hazlitt-sobre-el-estilo-familiar.jpg", "credito": {"es": "Joshua Reynolds, Retrato de Samuel Johnson, 1775. The Huntington, 2006.22. Dominio público.", "en": "Joshua Reynolds, Portrait of Samuel Johnson, 1775. The Huntington, 2006.22. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Samuel_Johnson_(%22Blinking_Sam%22).jpg"},
+      citas: [
+        "No es fácil escribir en estilo familiar.",
+        "La fuerza propia de las palabras no está en las palabras mismas, sino en su aplicación.",
+        "No son copistas de la naturaleza, es cierto; pero son los más pobres de los plagiarios: plagiarios de palabras."
+      ],
+      archivos: {"epub": "libros/hazlitt-sobre-el-estilo-familiar.epub", "pdf": "libros/hazlitt-sobre-el-estilo-familiar.pdf"},
+      fuente: {"texto": "William Hazlitt, Table-Talk; or, Original Essays, vol. II, Henry Colburn and Co., Londres, 1822, ensayo VIII, pp. 183–198.", "url": "https://en.wikisource.org/wiki/Index:Table-Talk,_vol._2_(1822).djvu"},
+      delibris: null,
+      editorial: {"es": "Ensayo completo y nota original de Hazlitt.", "en": "Complete essay and Hazlitt’s original note."},
+      parecidos: ["hazlitt-lectures-on-the-english-poets", "johnson-carta-a-lord-chesterfield", "ruskin-sesame-and-lilies"]
+    },
+    {
+      id: "leskov-el-collar-de-perlas",
+      titulo: "El collar de perlas",
+      autor: "Nikolái Leskov",
+      anio: "1885",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Durante una conversación sobre los cuentos de Navidad, uno de los invitados se compromete a contar un caso verdadero. Su hermano llega de provincias decidido a casarse, y su familia se pregunta qué puede esperar de un futuro suegro con fama de avaro. Un collar de perlas, ofrecido en Año Nuevo, cambia el sentido de los preparativos.", "en": "During a conversation about Christmas stories, a guest offers to tell one that really happened. His brother comes from the provinces determined to marry, and the family wonders what to expect from a notoriously miserly future father-in-law. A pearl necklace given on New Year’s Eve changes the meaning of the wedding preparations."},
+      porque: {"es": "Leskov deja discutir a sus personajes sobre las reglas del cuento que están contando. El narrador, siempre seguro de que los demás se equivocan, acaba ofreciendo las razones más divertidas para desconfiar de su propio juicio.", "en": "Leskov lets his characters argue about the rules of the very story they are telling. The narrator, always sure that the others are wrong, ends up offering the funniest reasons to doubt his own judgment."},
+      imagen: {"src": "img/portadas/leskov-el-collar-de-perlas.jpg", "credito": {"es": "Iván Kramskói, Retrato de la emperatriz María Fiódorovna con tocado de perlas, década de 1880, Museo del Hermitage (ЭРЖ-2777). Reproducción de dominio público.", "en": "Ivan Kramskoi, Portrait of Empress Maria Feodorovna in a Head-Dress Decorated with Pearls, 1880s, Hermitage Museum (ЭРЖ-2777). Public-domain reproduction."}, "url": "https://commons.wikimedia.org/wiki/File:Maria_Fyodorovna_(Kramskoj,_1880s).jpg"},
+      citas: [
+        "En ese género, el escritor se siente prisionero de una forma demasiado estrecha, sujeta a reglas fijas.",
+        "No escoger —es lo más seguro.",
+        "El corazón no es una posada: en él siempre hay sitio."
+      ],
+      archivos: {"epub": "libros/leskov-el-collar-de-perlas.epub", "pdf": "libros/leskov-el-collar-de-perlas.pdf"},
+      fuente: {"texto": "Nov’, n.º 5, enero de 1885. Texto ruso de Obras reunidas, San Petersburgo, 1889, t. VII, reproducido por Biblioteca Virtual Rusa (edición de 1957, pp. 432–447). Dominio público.", "url": "https://rvb.ru/leskov/01text/vol_07/055-full.htm"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra desde el ruso, con las tres notas del autor. Se contrastaron pasajes con la edición de A. F. Marx de 1903; no se reproduce su colección completa. Edición al cuidado de Benjamín Alcalde G.", "en": "An unabridged translation from Russian, with all three author’s notes. Selected passages were compared with the 1903 A. F. Marx edition; the full collection is not reproduced. Edited by Benjamín Alcalde G."},
+      parecidos: ["dickens-el-cantico-de-navidad", "o-henry-el-regalo-de-los-reyes-magos", "delarue-mardrus-cuento-de-navidad"]
+    },
+    {
+      id: "arnold-la-funcion-de-la-critica",
+      titulo: "La función de la crítica en la actualidad",
+      autor: "Matthew Arnold",
+      anio: "1865",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "¿Qué puede hacer la crítica cuando el debate público solo pide adhesión a un partido? Matthew Arnold defiende un ejercicio independiente del juicio: aprender y difundir lo mejor que se sabe y se piensa para preparar el terreno de la creación.", "en": "What can criticism do when public debate demands allegiance to a party? Matthew Arnold defends an independent exercise of judgment: learning and spreading the best that is known and thought to prepare the ground for creation."},
+      porque: {"es": "El contraste entre un discurso de autosatisfacción nacional y una escueta noticia de Nottingham muestra qué puede hacer la crítica sin convertirse en propaganda.", "en": "The contrast between a self-satisfied patriotic speech and a terse Nottingham news item shows what criticism can do without becoming propaganda."},
+      imagen: {"src": "img/portadas/arnold-la-funcion-de-la-critica.jpg", "credito": {"es": "Retrato anónimo de Matthew Arnold, ca. 1876–1886, woodburytipia. Rijksmuseum, RP-F-2001-7-10-6. CC0; detalle.", "en": "Anonymous portrait of Matthew Arnold, c. 1876–1886, Woodburytype. Rijksmuseum, RP-F-2001-7-10-6. CC0; detail."}, "url": "https://commons.wikimedia.org/wiki/File:Portret_van_Matthew_Arnold_Matthew_Arnold_(titel_op_object),_RP-F-2001-7-10-6.jpg"},
+      citas: [
+        "La regla se resume en una palabra: —desinterés.",
+        "Nuestras ideas acabarán por modelar tanto mejor el mundo si maduran un poco.",
+        "¡Tanto hay que nos invita! ¿Qué hemos de tomar?"
+      ],
+      archivos: {"epub": "libros/arnold-la-funcion-de-la-critica.epub", "pdf": "libros/arnold-la-funcion-de-la-critica.pdf"},
+      fuente: {"texto": "Matthew Arnold, Essays in Criticism, Macmillan, Londres y Cambridge, 1865, pp. 1–41. Versión en libro de un ensayo publicado por primera vez en 1864.", "url": "https://archive.org/details/essaysincritici18arnogoog"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del inglés, preparada a partir de la primera edición en libro.", "en": "Complete translation from the English first book edition."},
+      parecidos: ["arnold-el-estudio-de-la-poesia", "ruskin-sesame-and-lilies", "hazlitt-lectures-on-the-english-poets"]
     }
   ],
 
