@@ -1139,6 +1139,8 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [El rey de los elfos - Johann Wolfgang von Goethe (1782)](https://talcaldeg.github.io/fenix/libro/goethe-el-rey-de-los-elfos/) - Un padre cabalga de noche con su hijo enfermo. Descarga gratuita en EPUB y PDF.
 - [El pescador y el pez dorado - Aleksandr Pushkin (1835)](https://talcaldeg.github.io/fenix/libro/pushkin-el-pescador-y-el-pez-dorado/) - Un viejo pescador suelta un pececito de oro que le ofrece un rescate. Descarga gratuita en EPUB y PDF.
 - [Canción de la campana - Friedrich Schiller (1799)](https://talcaldeg.github.io/fenix/libro/schiller-la-cancion-de-la-campana/) - Un maestro fundidor y sus compañeros trabajan en una campana. Descarga gratuita en EPUB y PDF.
+- [Dora - Alfred Tennyson (1842)](https://talcaldeg.github.io/fenix/libro/tennyson-dora/) - Un labrador intenta decidir con quién ha de casarse su hijo. Descarga gratuita en EPUB y PDF.
+- [La hija del jardinero, o Los cuadros - Alfred Tennyson (1842)](https://talcaldeg.github.io/fenix/libro/tennyson-la-hija-del-jardinero/) - Dos jóvenes pintores salen de la ciudad para conocer a Rosa. Descarga gratuita en EPUB y PDF.
 
 ## Ensayo e historia
 
@@ -1620,6 +1622,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Comentarios del pueblo araucano (La faz social) - Manuel Manquilef (1911)](https://talcaldeg.github.io/fenix/libro/manquilef-comentarios-del-pueblo-araucano/) - Manuel Manquilef describe siete aspectos de la vida social mapuche: el atuendo festivo, la construcción colectiva de la ruca, la señaladura de animales, el levantamiento de cercos, el regreso de un viajero y la preparación del mudai y la chicha de manzana. Descarga gratuita en EPUB y PDF.
 - [Sobre el estilo familiar - William Hazlitt (1822)](https://talcaldeg.github.io/fenix/libro/hazlitt-sobre-el-estilo-familiar/) - Hazlitt defiende una prosa que suene a buena conversación: precisa, clara y libre tanto de grandilocuencia como de descuido. Descarga gratuita en EPUB y PDF.
 - [La función de la crítica en la actualidad - Matthew Arnold (1865)](https://talcaldeg.github.io/fenix/libro/arnold-la-funcion-de-la-critica/) - ¿Qué puede hacer la crítica cuando el debate público solo pide adhesión a un partido? Matthew Arnold defiende un ejercicio independiente del juicio: aprender y difundir lo mejor que se sabe y se piensa para preparar el terreno de la creación. Descarga gratuita en EPUB y PDF.
+- [Por qué agradan los objetos lejanos - William Hazlitt (1822)](https://talcaldeg.github.io/fenix/libro/hazlitt-por-que-agradan-los-objetos-lejanos/) - Hazlitt parte de unas colinas que la distancia vuelve hermosas y pasa a los jardines de su infancia, a la memoria de los sentidos y al juicio que nos formamos de otras personas cuando solo las conocemos de oídas. Descarga gratuita en EPUB y PDF.
 
 ## Sitio
 

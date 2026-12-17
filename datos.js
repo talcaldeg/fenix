@@ -35275,6 +35275,73 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Traducción íntegra del inglés, preparada a partir de la primera edición en libro.", "en": "Complete translation from the English first book edition."},
       parecidos: ["arnold-el-estudio-de-la-poesia", "ruskin-sesame-and-lilies", "hazlitt-lectures-on-the-english-poets"]
+    },
+    {
+      id: "hazlitt-por-que-agradan-los-objetos-lejanos",
+      titulo: "Por qué agradan los objetos lejanos",
+      autor: "William Hazlitt",
+      anio: "1822",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Hazlitt parte de unas colinas que la distancia vuelve hermosas y pasa a los jardines de su infancia, a la memoria de los sentidos y al juicio que nos formamos de otras personas cuando solo las conocemos de oídas.", "en": "Hazlitt starts with hills made beautiful by distance, then turns to his childhood gardens, the memory of the senses, and the judgments we form about people we know only by hearsay."},
+      porque: {"es": "Una cometa, el olor de un horno de ladrillos y el sonido de un órgano muestran cómo la memoria devuelve a la vida lo que la vista ya no alcanza.", "en": "A kite, the smell of a brick kiln, and the sound of an organ show how memory restores what sight can no longer reach."},
+      imagen: {"src": "img/portadas/hazlitt-por-que-agradan-los-objetos-lejanos.jpg", "credito": {"es": "John Constable, El valle de Dedham, 1828. National Galleries of Scotland, NG 2016. Dominio público.", "en": "John Constable, The Vale of Dedham, 1828. National Galleries of Scotland, NG 2016. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:John_Constable_-_The_Vale_of_Dedham.jpg"},
+      citas: [
+        "El tiempo le quita al dolor el aguijón",
+        "Apenas podemos odiar a alguien a quien conocemos.",
+        "Solo la ignorancia fabrica monstruos o espantajos"
+      ],
+      archivos: {"epub": "libros/hazlitt-por-que-agradan-los-objetos-lejanos.epub", "pdf": "libros/hazlitt-por-que-agradan-los-objetos-lejanos.pdf"},
+      fuente: {"texto": "William Hazlitt, Table-Talk; or, Original Essays, vol. II, Henry Colburn and Co., Londres, 1822, ensayo X, pp. 217–238.", "url": "https://en.wikisource.org/wiki/Index:Table-Talk,_vol._2_(1822).djvu"},
+      delibris: null,
+      editorial: {"es": "Traducción completa del ensayo X, con las citas y la nota original de Hazlitt.", "en": "Complete translation of Essay X, including its quotations and Hazlitt’s original note."},
+      parecidos: ["addison-la-vision-de-mirza", "hazlitt-lectures-on-the-english-poets", "ruskin-sesame-and-lilies"]
+    },
+    {
+      id: "tennyson-dora",
+      titulo: "Dora",
+      autor: "Alfred Tennyson",
+      anio: "1842",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "Un labrador intenta decidir con quién ha de casarse su hijo. Cuando el joven muere, Dora y Mary buscan reconciliar al abuelo con su familia.", "en": "A farmer tries to choose his son’s wife. When the young man dies, Dora and Mary try to reconcile the grandfather with his family."},
+      porque: {"es": "La corona que Dora trenza con flores del campo dice lo que aún no puede decirle a su tío.", "en": "The wreath Dora weaves from wildflowers says what she still cannot say to her uncle."},
+      imagen: {"src": "img/portadas/tennyson-dora.jpg", "credito": {"es": "William Ladd Taylor, ilustración para Dora, 1887. Dominio público.", "en": "William Ladd Taylor, illustration for Dora, 1887. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Dora13.jpg"},
+      citas: [
+        "Mi voluntad es ley",
+        "Y los segadores segaban, y el sol cayó y toda la tierra quedó a oscuras.",
+        "Y todo en él quedó quebrado por el remordimiento, y todo su amor volvió cien veces mayor."
+      ],
+      archivos: {"epub": "libros/tennyson-dora.epub", "pdf": "libros/tennyson-dora.pdf"},
+      fuente: {"texto": "Alfred Tennyson, «Dora», Poems, vol. II, Edward Moxon, Londres, 1842, pp. 33–41, y nota final sin paginar. Ejemplar de la Bombay Branch, folios digitales 41–49 y 240.", "url": "https://commons.wikimedia.org/wiki/File:Poems_in_2_Vols_(IA_dli.granth.41064).pdf"},
+      delibris: null,
+      editorial: {"es": "Poema narrativo íntegro, traducido del testigo de 1842.", "en": "Complete narrative poem, translated from the 1842 witness."},
+      parecidos: ["tennyson-enoch-arden", "tennyson-idylls-of-the-king", "longfellow-evangeline"]
+    },
+    {
+      id: "tennyson-la-hija-del-jardinero",
+      titulo: "La hija del jardinero, o Los cuadros",
+      autor: "Alfred Tennyson",
+      anio: "1842",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "Dos jóvenes pintores salen de la ciudad para conocer a Rosa. Un encuentro bajo un rosal cambia para uno de ellos la manera de pintar y la manera de recordar.", "en": "Two young painters leave the city to meet Rose. An encounter under a rosebush changes how one of them paints and how he remembers."},
+      porque: {"es": "El retrato termina diciendo tanto de lo que el pintor guarda para sí como de la mujer que ha pintado.", "en": "The portrait ends up telling us as much about what the painter keeps private as about the woman he painted."},
+      imagen: {"src": "img/portadas/tennyson-la-hija-del-jardinero.jpg", "credito": {"es": "Julia Margaret Cameron, Alfred, Lord Tennyson (1867; copia de 1905). The Metropolitan Museum of Art, 49.55.320. Dominio público.", "en": "Julia Margaret Cameron, Alfred, Lord Tennyson (1867; printed in 1905). The Metropolitan Museum of Art, 49.55.320. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Alfred,_Lord_Tennyson_MET_DP295235.jpg"},
+      citas: [
+        "Ni del todo en el mundo atareado ni enteramente fuera de él florece el jardín que amo.",
+        "Tan gran señor es el Amor, y la Belleza tan gran señora del mundo.",
+        "Aquí, pues, acaban mis palabras.",
+        "ahora el más bendito recuerdo de mi vejez."
+      ],
+      archivos: {"epub": "libros/tennyson-la-hija-del-jardinero.epub", "pdf": "libros/tennyson-la-hija-del-jardinero.pdf"},
+      fuente: {"texto": "Alfred Tennyson, The Gardener’s Daughter; or, The Pictures, Poems, vol. II, Edward Moxon, Londres, 1842, pp. 19–32.", "url": "https://archive.org/details/tennysonpoems1842-02"},
+      delibris: null,
+      editorial: {"es": "Poema narrativo íntegro, traducido del testigo de 1842.", "en": "Complete narrative poem, translated from the 1842 witness."},
+      parecidos: ["tennyson-enoch-arden", "tennyson-idylls-of-the-king", "longfellow-evangeline"]
     }
   ],
 
