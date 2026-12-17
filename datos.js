@@ -30,7 +30,7 @@
 //   libre (p. ej. una fotografía CC BY-SA de Commons): aviso dice la licencia.
 
 window.FENIX = {
-  actualizado: "16-dic-2026", // poner la fecha al cambiar el catálogo
+  actualizado: "17-dic-2026", // poner la fecha al cambiar el catálogo
   contacto: {
     // Destino de los formularios (FormSubmit). Cambiarlo aquí si se usa otra casilla.
     formularios: "https://formsubmit.co/ajax/talcaldeg@gmail.com",
@@ -34967,6 +34967,138 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Texto íntegro del cuento en la edición Babel de 1926, cotejado con las nueve páginas impresas. No incluye los demás relatos de Los desterrados. Describe un accidente mortal. Edición al cuidado de Clodoveo.", "en": "The complete story from Babel’s 1926 edition, checked against all nine printed pages. The other stories from Los desterrados are not included. It depicts a fatal accident. Edited by Clodoveo."},
       parecidos: ["quiroga-el-espectro", "quiroga-cuentos-de-amor-de-locura-y-de-muerte", "quiroga-cuentos-de-la-selva"]
+    },
+    {
+      id: "andersen-el-buen-humor",
+      titulo: "El buen humor",
+      autor: "Hans Christian Andersen",
+      anio: "1852",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Un hombre dice haber heredado de su padre el buen humor. Se pasea entre las tumbas de un cementerio y, al leer sus lápidas, compone su propio catálogo de manías humanas.", "en": "A man says he inherited his good humor from his father. He walks through a churchyard and reads the tombs, making his own catalogue of human foibles."},
+      porque: {"es": "Andersen deja que un narrador sonriente cuente cosas bastante negras. Sus epitafios inventados son a la vez piadosos y mordaces.", "en": "Andersen lets a cheerful narrator tell some rather dark things. His imagined epitaphs are at once affectionate and sharp."},
+      imagen: {"src": "img/portadas/andersen-el-buen-humor.jpg", "credito": {"es": "Frederik Rohde, Iglesia de pueblo en un paisaje estival danés (1841), dominio público. Paisaje alusivo.", "en": "Frederik Rohde, A village church in a Danish summer landscape (1841), public domain. Allusive artwork."}, "url": "https://commons.wikimedia.org/wiki/File:Frederik_Rohde_-_Landsbykirke_i_dansk_sommerlandskab_-_1841.png"},
+      citas: [
+        "De mi padre me ha tocado la mejor parte de la herencia: me ha tocado el buen humor.",
+        "Cada una es como un libro cerrado, con el lomo hacia arriba. Puede leerse el título, que dice lo que contiene el libro y, sin embargo, no dice nada.",
+        "Cuando el canario del corazón se pone a gritar, la razón se tapa los oídos con los dedos."
+      ],
+      archivos: {"epub": "libros/andersen-el-buen-humor.epub", "pdf": "libros/andersen-el-buen-humor.pdf"},
+      fuente: {"texto": "Hans Christian Andersen, Et godt Humeur, Historier I, 5 de abril de 1852, pp.55–63. Base danesa: Biblioteca Real de Dinamarca, edición crítica Erik Dal II, pp.238–241.", "url": "https://tekster.kb.dk/text/adl-texts-hcaeventyr02val-shoot-workid91461"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana nueva e íntegra del danés, con cubierta alusiva de dominio público. Edición al cuidado de Clodoveo.", "en": "A new, complete Spanish translation from the Danish, with allusive public-domain cover art. Edited by Clodoveo."},
+      parecidos: ["andersen-el-patito-feo", "burnett-el-jardin-secreto", "kipling-just-so-stories"]
+    },
+    {
+      id: "andersen-el-nino-travieso",
+      titulo: "El niño travieso",
+      autor: "Hans Christian Andersen",
+      anio: "1835",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Una noche de tormenta, un viejo poeta da refugio a un niño empapado. Tras entrar en calor, el pequeño dice llamarse Amor.", "en": "On a stormy night, an old poet shelters a drenched child. Once he has warmed up, the boy says his name is Love."},
+      porque: {"es": "El viejo poeta intenta advertir a los demás, pero Amor encuentra la forma de sorprender a todos, incluso a los padres y a la abuela.", "en": "The old poet tries to warn the others, but Love still finds a way to surprise everyone, even the parents and the grandmother."},
+      imagen: {"src": "img/portadas/andersen-el-nino-travieso.jpg", "credito": {"es": "Vilhelm Pedersen, ilustración posterior de Den uartige Dreng, dominio público.", "en": "Vilhelm Pedersen, later illustration for Den uartige Dreng, public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Den_uartige_Dreng_Vilhelm_Pedersen.jpg"},
+      citas: [
+        "Había una vez un viejo poeta, un poeta de veras bueno y viejo.",
+        "¡Dispararle así al viejo poeta, que lo había dejado pasar a la habitación caldeada, lo había tratado con tanta bondad y le había dado aquel vino delicioso y la mejor manzana!",
+        "¡Pero ahora ya lo conoces! ¡Ya sabes qué niño tan travieso es!"
+      ],
+      archivos: {"epub": "libros/andersen-el-nino-travieso.epub", "pdf": "libros/andersen-el-nino-travieso.pdf"},
+      fuente: {"texto": "Hans Christian Andersen, Den uartige Dreng, Eventyr, fortalte for Børn, segundo fascículo, 16 de diciembre de 1835. Base: recopilación danesa de C. A. Reitzel, Copenhague, 1837, pp. 29–33, Biblioteca Real de Dinamarca.", "url": "https://www.kb.dk/e-mat/dod/130014824392.pdf#page=110"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana nueva e íntegra del danés, con cubierta histórica de dominio público. Edición al cuidado de Clodoveo.", "en": "A new, complete Spanish translation from the Danish, with historical public-domain cover art. Edited by Clodoveo."},
+      parecidos: ["andersen-el-patito-feo", "burnett-el-jardin-secreto", "kipling-just-so-stories"]
+    },
+    {
+      id: "andersen-el-trompo-y-la-pelota",
+      titulo: "El trompo y la pelota",
+      autor: "Hans Christian Andersen",
+      anio: "1843",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Un trompo y una pelota comparten cajón, pero ella ya tiene otros planes. Años después se reencuentran en el lugar menos pensado.", "en": "A spinning top and a ball share a drawer, but she already has other plans. Years later they meet again in the last place either would have expected."},
+      porque: {"es": "Andersen cuenta un amor no correspondido a través de dos juguetes: basta que cambie el lugar donde se ven para que cambie todo lo que creen ver.", "en": "Andersen tells a story of unrequited love through two toys: a change of scene is enough to change everything they think they see."},
+      imagen: {"src": "img/portadas/andersen-el-trompo-y-la-pelota.jpg", "credito": {"es": "Vilhelm Pedersen, grabado de los juguetes en el cajón para Kjærestefolkene, reproducido en Eventyr og Historier, I (Gyldendal, 1913). Dominio público.", "en": "Vilhelm Pedersen, engraving of the toys in their drawer for Kjærestefolkene, reproduced in Eventyr og Historier, I (Gyldendal, 1913). Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Top_and_Ball.jpg"},
+      citas: [
+        "¡Hacemos tan buena pareja! Usted salta y yo bailo. ¡Nadie podría ser más feliz que nosotros dos!",
+        "Cuanto más pensaba el trompo en aquello, más prendado quedaba de la pelota.",
+        "De la pelota no se supo nada, y el trompo nunca más habló de su antiguo amor; el amor se pasa cuando la enamorada ha pasado cinco años en un canalón, empapándose."
+      ],
+      archivos: {"epub": "libros/andersen-el-trompo-y-la-pelota.epub", "pdf": "libros/andersen-el-trompo-y-la-pelota.pdf"},
+      fuente: {"texto": "Hans Christian Andersen, Kjærestefolkene, Nye Eventyr, C. A. Reitzel, Copenhague, 1844 (publicado el 11 de noviembre de 1843), pp. 27–30 del ejemplar de la Biblioteca Real de Dinamarca; cotejado con la edición crítica de Erik Dal.", "url": "https://www.kb.dk/e-mat/dod/130020103354.pdf#page=41"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana nueva e íntegra del danés, con cubierta histórica de dominio público. Edición al cuidado de Clodoveo.", "en": "A new, complete Spanish translation from the Danish, with historical public-domain cover art. Edited by Clodoveo."},
+      parecidos: ["andersen-el-patito-feo", "burnett-el-jardin-secreto", "kipling-just-so-stories"]
+    },
+    {
+      id: "andersen-la-vieja-lapida",
+      titulo: "La vieja lápida",
+      autor: "Hans Christian Andersen",
+      anio: "1852",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "En el patio de una casa hay una lápida antigua. Un anciano reconoce los nombres y les devuelve su historia a dos personas que el pueblo ya había olvidado.", "en": "An old gravestone lies in a courtyard. An elderly man recognizes the names and restores the story of two people the town has forgotten."},
+      porque: {"es": "Lo que empieza como una piedra para apoyar trastos termina guardando la memoria de un matrimonio. El cambio ocurre sin que la piedra se mueva.", "en": "A stone used for household chores turns out to preserve the memory of a marriage. The change takes place without the stone moving an inch."},
+      imagen: {"src": "img/portadas/andersen-la-vieja-lapida.jpg", "credito": {"es": "Laurits Andersen Ring, Cementerio de Fløng (1904), Statens Museum for Kunst, KMS1941. Obra de dominio público; reproducción oficial del museo, CC0 1.0.", "en": "Laurits Andersen Ring, Churchyard at Fløng (1904), Statens Museum for Kunst, KMS1941. Public-domain painting; official museum reproduction, CC0 1.0."}, "url": "https://commons.wikimedia.org/wiki/File:LA_Ring,_P%C3%A5_kirkeg%C3%A5rden_i_Fl%C3%B8ng,_1904,_KMS1941,_Statens_Museum_for_Kunst.jpg"},
+      citas: [
+        "¡Eran tan extraordinariamente buenos con los pobres! Les daban de comer y los vestían, y había buen juicio y verdadero espíritu cristiano en toda su caridad.",
+        "La piedra guardaba todo lo que el niño había oído de Preben y su esposa.",
+        "Lo bueno y lo hermoso no se olvida: ¡vive en las leyendas y en los cantos!"
+      ],
+      archivos: {"epub": "libros/andersen-la-vieja-lapida.epub", "pdf": "libros/andersen-la-vieja-lapida.pdf"},
+      fuente: {"texto": "Hans Christian Andersen, Den gamle Liigsteen, en Historie, Skolen og Hjemmet n.º 7, febrero de 1852, pp. 77–80. Traducción directa del danés según la edición digital de Tekstnet (Det Danske Sprog- og Litteraturselskab), no cotejada con el facsímil del impreso.", "url": "https://tekstnet.dk/books/andersen-hc_den-gamle-liigsteen/"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana nueva e íntegra del danés, con cubierta alusiva de dominio público. Edición al cuidado de Clodoveo.", "en": "A new, complete Spanish translation from the Danish, with allusive public-domain cover art. Edited by Clodoveo."},
+      parecidos: ["andersen-el-patito-feo", "burnett-el-jardin-secreto", "kipling-just-so-stories"]
+    },
+    {
+      id: "andersen-la-campana",
+      titulo: "La campana",
+      autor: "Hans Christian Andersen",
+      anio: "1845",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Al atardecer, una campana misteriosa parece sonar en el bosque. Dos muchachos la buscan por caminos distintos, y el sonido acaba llevándolos más lejos de lo que imaginaban.", "en": "At sunset a mysterious bell seems to ring in the woods. Two boys follow it by different paths, and its sound takes them farther than they imagined."},
+      porque: {"es": "La búsqueda empieza con ruidos de ciudad y termina con una música que no cabe en ninguna campana. El bosque y el mar cambian para los dos muchachos.", "en": "The search begins with the sounds of a city and ends with music no bell could contain. The forest and sea change for the two boys."},
+      imagen: {"src": "img/portadas/andersen-la-campana.jpg", "credito": {"es": "P. C. Skovgaard, Hayedo en mayo, motivo de Iselingen, 1857, Statens Museum for Kunst (KMS4580), dominio público. Paisaje alusivo.", "en": "P. C. Skovgaard, A Beech Wood in May near Iselingen Manor, Zealand, 1857, Statens Museum for Kunst (KMS4580), public domain. Allusive landscape."}, "url": "https://commons.wikimedia.org/wiki/File:Bokskog,_m%C3%A5lning_av_P_C_Skovgaard_(1817-1875).jpg"},
+      citas: [
+        "El sonido venía de la izquierda, del lado donde está el corazón",
+        "¡Quiero y tengo que encontrar la campana!",
+        "Cantaba el bosque y cantaba el mar, y su corazón cantaba con ellos"
+      ],
+      archivos: {"epub": "libros/andersen-la-campana.epub", "pdf": "libros/andersen-la-campana.pdf"},
+      fuente: {"texto": "Hans Christian Andersen, Klokken. Primera publicación: Maanedsskrift for Børn, I/3, mayo de 1845, pp. 100–107. Traducción de la versión de Eventyr. 1850 (1849), cotejada con la edición crítica de Erik Dal, vol. II, pp. 204–209.", "url": "https://visithcandersen.dk/e1-klokken.htm"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana nueva e íntegra del relato danés. La cubierta es una obra alusiva posterior y no se reproduce el manuscrito. Edición al cuidado de Clodoveo.", "en": "A new, complete Spanish translation of the Danish tale. The cover is a later allusive painting; the manuscript is not reproduced. Edited by Clodoveo."},
+      parecidos: ["andersen-el-patito-feo", "burnett-el-jardin-secreto", "kipling-just-so-stories"]
+    },
+    {
+      id: "andersen-la-madre-del-sauco",
+      titulo: "La madre del saúco",
+      autor: "Hans Christian Andersen",
+      anio: "1844",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Mientras un niño espera en cama, un vecino le cuenta una historia que empieza con unas flores de saúco. De ese árbol sale una compañía que lo lleva por las estaciones y los recuerdos.", "en": "While a boy waits in bed, a neighbor tells him a story that starts with elder flowers. From that tree comes a companion who leads him through seasons and memories."},
+      porque: {"es": "El mismo olor de las flores vuelve cuando el cuento cambia de lugar o de edad. Así Andersen une la infancia y la vejez con un detalle que se puede reconocer.", "en": "The same scent returns when the tale changes places or ages. Andersen connects childhood and old age through a detail we can recognize."},
+      imagen: {"src": "img/portadas/andersen-la-madre-del-sauco.jpg", "credito": {"es": "Saúco negro (Sambucus nigra), lámina 46 de Köhler’s Medizinal-Pflanzen, 1887. Colección de libros raros del Missouri Botanical Garden, vía Biodiversity Heritage Library. Dominio público. Ilustración alusiva.", "en": "Black elder (Sambucus nigra), plate 46 of Köhler’s Medizinal-Pflanzen, 1887. Missouri Botanical Garden Rare Books Collection, via the Biodiversity Heritage Library. Public domain. Allusive illustration."}, "url": "https://commons.wikimedia.org/wiki/File:K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_(Plate_46)_BHL303654.jpg"},
+      citas: [
+        "Y todo lo que decía la niña, sentada detrás en el bastón, pasaba volando ante ellos",
+        "De lo real brota precisamente el cuento más maravilloso",
+        "Soy yo la que está sentada en el árbol que crece y crece. ¡Sé recordar y sé contar!"
+      ],
+      archivos: {"epub": "libros/andersen-la-madre-del-sauco.epub", "pdf": "libros/andersen-la-madre-del-sauco.pdf"},
+      fuente: {"texto": "Hans Christian Andersen, Hyldemoer. Gæa. Æsthetisk Aarbog, ed. P. L. Møller, Copenhague, 1845 [publicado en diciembre de 1844], pp. 204–213. Transcripción danesa de Kalliope cotejada con el impreso digitalizado.", "url": "https://archive.org/details/gaea-1845/page/n209/mode/2up"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana nueva del cuento íntegro y su marco. La cubierta botánica es alusiva, no una ilustración del impreso original. Edición al cuidado de Clodoveo.", "en": "A new Spanish translation of the complete tale and its frame. The botanical cover is allusive rather than an illustration from the original printing. Edited by Clodoveo."},
+      parecidos: ["andersen-el-patito-feo", "burnett-el-jardin-secreto", "kipling-just-so-stories"]
     }
   ],
 
@@ -35089,6 +35221,7 @@ window.FENIX = {
     { id: "juan-de-la-cruz-poesias", porque: "el índice solo cruza con las «Poesías» de Juan Ramón Jiménez, otra obra" }
   ],
   distintos: [
+    {"ids": ["andersen-la-vieja-lapida", "andersen-el-ultimo-sueno-del-viejo-roble"], "porque": "Dos cuentos daneses distintos: Den gamle Liigsteen (1852), sobre una lápida y sus difuntos, frente a Det gamle Egetræes sidste Drøm (1858), sobre el sueño de un roble."},
     {"ids": ["quiroga-el-hombre-muerto", "quiroga-cuentos-de-amor-de-locura-y-de-muerte"], "porque": "El hombre muerto apareció en 1920 y se recogió en Los desterrados (1926); no figura entre los dieciocho relatos de Cuentos de amor de locura y de muerte del testigo de 1918."},
     {"ids": ["dickens-la-navidad-a-medida-que-envejecemos", "dickens-el-cantico-de-navidad"], "porque": "Ensayo navideño de Household Words (1851), distinto de la novela corta A Christmas Carol (1843)."},
     {"ids": ["chile-lei-bancos-emision-1860", "chile-lei-3654-educacion-primaria"], "porque": "Documentos distintos: regulación bancaria de 1860 y obligatoriedad de la educación primaria de 1920."},

@@ -1,0 +1,39 @@
+## El buen humor
+
+De mi padre me ha tocado la mejor parte de la herencia: me ha tocado el buen humor. ¿Y quién era mi padre? ¡Bueno, eso al humor no le importa! Era vivaz y lozano, gordo y redondo. Por dentro y por fuera, todo en él desmentía su oficio. ¿Y cuál era su oficio, qué lugar ocupaba en la sociedad? Si aquí lo dejara escrito y se imprimiera al principio mismo de un libro, es probable que más de uno, al leerlo, dejara el libro a un lado y dijera que aquello le parecía demasiado lúgubre, que no quería leer cosas de esa clase. Y, sin embargo, mi padre no era desollador ni verdugo; al contrario, su oficio lo ponía a menudo al frente de los hombres más respetables de la ciudad, y estaba allí con todo derecho, en el lugar que le correspondía. Tenía que ir delante, delante del obispo y delante de los príncipes de sangre —y delante iba— — ¡era cochero del coche fúnebre!
+
+¡Ya está dicho! Y puedo asegurar que cuando se veía a mi padre sentado allá arriba, al frente del ómnibus de la Muerte, con su larga capa negra y su sombrero de tres picos con flecos negros, y se le veía la cara, redonda y risueña, tal como dibujan al sol, no se podía pensar en el dolor ni en la tumba. Aquella cara decía: «No pasa nada, ¡será mucho mejor de lo que uno cree!».
+
+Pues de él tengo el buen humor y la costumbre de ir a menudo al cementerio. Es muy grato, con tal de llegar allí de buen humor, —y también estoy suscrito al *Adresseavisen*, como lo estaba él.
+
+Ya no soy del todo joven, —no tengo mujer, ni hijos, ni biblioteca, pero, como digo, estoy suscrito al *Adresseavisen*. Con eso me basta. Para mí es el mejor periódico, como lo fue para mi padre. Presta buenos servicios y trae todo lo que uno necesita saber: ¡quién predica en las iglesias y quién predica en los libros nuevos! Dónde conseguir casa, criados, ropa y comida; quién «liquida sus existencias» y quién se liquida él mismo. ¡Y cuánta beneficencia y cuántos versos inocentes que no hacen daño a nadie! ¡Propuestas de matrimonio y citas a las que uno se presta o no se presta! ¡Todo sencillo y natural! La verdad es que uno puede vivir feliz y dejarse enterrar con solo estar suscrito al *Adresseavisen* —y al final de la vida hay tanto papel que da gusto, y a uno le sirve de lecho mullido, si no le gusta acostarse sobre virutas.
+
+El *Adresseavisen* y el cementerio son, y han sido siempre, mis dos paseos más estimulantes para el espíritu, mis dos benditos balnearios del buen humor.
+
+Cualquiera puede entrar en el *Adresseavisen*. Pero ven conmigo al cementerio; vayamos cuando brille el sol y los árboles estén verdes. ¡Paseemos entre las tumbas! Cada una es como un libro cerrado, con el lomo hacia arriba. Puede leerse el título, que dice lo que contiene el libro y, sin embargo, no dice nada. Pero yo estoy enterado; lo sé por mi padre y por mí mismo. Lo tengo apuntado en mi libro de sepulturas, un libro que he hecho yo mismo para provecho y solaz. ¡Allí yacen todos, y todavía unos cuantos más!
+
+Ya estamos en el cementerio.
+
+Aquí, tras la verja de listones pintados de blanco, donde antes había un rosal, —ya no está, pero un poco de verdor perenne de la tumba vecina mete allí un dedo verde, por adornar algo, —descansa un hombre muy desdichado. Y eso que en vida le iba bien, como suele decirse: tenía un buen pasar y algo más. Pero se tomaba demasiado a pecho el mundo, es decir, el arte. Si iba una noche al teatro dispuesto a gozar con toda su alma, quedaba por completo trastornado con solo que el maquinista pusiera una luz demasiado fuerte en cada mejilla de la luna, o que la cenefa del cielo colgara delante del bastidor cuando debía colgar detrás, ¡o que saliera una palmera en Amager, cactus en el Tirol y hayas allá en lo alto de Noruega! ¡Qué más da! ¿Quién se fija en esas cosas? Es comedia, y para eso está: para divertirse. —Tan pronto aplaudía demasiado el público como aplaudía demasiado poco. «Es leña mojada», decía él, «¡no va a prender esta noche!». Entonces se volvía para ver qué clase de gente era aquella y comprobaba que se reían mal, que se reían donde no tenían que reír. Y eso lo irritaba y lo hacía sufrir, y era un hombre desdichado, y ahora está en la tumba.
+
+Aquí descansa un hombre muy dichoso, es decir, un señor muy distinguido, de alto linaje, y ahí estuvo su dicha, porque de otro modo nunca habría llegado a nada. Pero la naturaleza lo dispone todo con tanta sabiduría que da gusto pensarlo. Iba bordado por delante y por detrás, y lo habían colocado en el salón como se coloca un precioso tirador de campanilla bordado de perlas. Detrás del tirador siempre hay un buen cordón grueso que hace el trabajo. También él tenía detrás un buen cordón, un sustituto que hacía el trabajo y aún lo hace, ahora detrás de otro tirador bordado, nuevecito. Todo está dispuesto con tanta sabiduría que bien puede uno estar de buen humor.
+
+Aquí descansa, ¡ah, qué triste es esto—! Aquí descansa un hombre que durante sesenta y siete años estuvo pensando en decir algo ocurrente. Vivió solo para que se le ocurriera algo bueno, y al fin se le ocurrió de veras, según su propio parecer. Se puso tan contento que murió allí mismo, murió de la alegría de haber dado con ello. Y nadie sacó provecho, nadie oyó la ocurrencia. Me figuro que ni siquiera en su tumba lo deja en paz la ocurrencia: supongamos que fuera de las que hay que decir a la hora del almuerzo para que surtan efecto, y que él, por estar muerto, solo pueda salir, según se cree, a medianoche. La ocurrencia no vendría a tiempo, nadie se reiría y él podría volverse a la tumba con su buena ocurrencia. Es una tumba triste.
+
+Aquí descansa una señora muy avara. Cuando vivía, se levantaba de noche a maullar para que los vecinos creyeran que tenía gato. ¡Así de avara era!
+
+Aquí descansa una señorita de buena familia. En sociedad siempre quería hacer oír su voz de cantante, y hasta cantaba en «mi manca la voce». ¡Fue la única verdad de su vida!
+
+¡Aquí descansa una doncella de otra especie! Cuando el canario del corazón se pone a gritar, la razón se tapa los oídos con los dedos. ¡La bella doncella lucía la aureola del matrimonio—! Es una historia de todos los días —pero está dicho con elegancia. ¡Dejemos descansar a los muertos!
+
+Aquí descansa una señora viuda que tenía canto de cisne en la boca y hiel de búho en el corazón. Iba de familia en familia a la caza de las faltas del prójimo, como en otros tiempos el «Politivennen» andaba a la caza de una tabla para cruzar la cuneta que no estaba en su sitio.
+
+Aquí hay un panteón familiar. Generación tras generación estuvieron tan unidos en sus creencias que, si todo el mundo y el periódico decían que algo era así, y el hijo pequeño volvía de la escuela y decía «¡yo he oído que es de esta otra manera!», la suya era la única manera acertada, porque era de la familia. Y no cabe duda de que, si al gallo del corral se le ocurría cantar a medianoche, era de mañana, aunque el sereno y todos los relojes de la ciudad dijeran que era medianoche.
+
+El gran Goethe acaba su «Fausto» diciendo que «puede continuar». También puede continuar nuestro paseo por el cementerio. ¡Vengo a menudo! Si alguno de mis amigos o de mis no amigos se pasa de la raya conmigo, vengo aquí, busco un pedazo de césped y se lo dedico al hombre o a la mujer que quiero dar por enterrados. Los entierro en el acto, y allí yacen muertos y sin poder alguno, hasta que regresan convertidos en personas nuevas y mejores. Su vida y sus andanzas, vistas por mí, las anoto en mi libro de sepulturas. Y así debería proceder todo el mundo: no irritarse cuando alguien se pasa de la raya, sino enterrarlo enseguida, conservar el buen humor y seguir suscrito al *Adresseavisen*, ese periódico que escribe el propio pueblo, muchas veces con la pluma guiada.
+
+Cuando llegue la hora de que a mí me encuadernen en la tumba con la historia de mi vida, pon por inscripción:
+
+«¡El buen humor!»
+
+Esta es mi historia.
