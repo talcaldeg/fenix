@@ -1,0 +1,3 @@
+Traducción directa de las páginas 1–41 de la primera edición en libro de Essays in Criticism (Macmillan, 1865). Contiene el ensayo entero y sus cinco notas de autor, no los otros ensayos del volumen ni el aparato de ediciones posteriores. Las citas y las controversias políticas y religiosas se conservan como argumentos del autor en su contexto histórico. El retrato, procedente de otro volumen, no pertenece al impreso de 1865.
+
+Publicado por primera vez en The National Review en noviembre de 1864, el ensayo se traduce aquí según la versión en libro de 1865. Traducción de Proyecto Fénix, al cuidado de Tomás Alcalde, con asistencia de inteligencia artificial.
