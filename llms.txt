@@ -867,6 +867,12 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [El otro hombre - Rudyard Kipling (1886)](https://talcaldeg.github.io/fenix/libro/kipling-el-otro-hombre/) - En Simla, la señorita Gaurey se casa por voluntad de sus padres con un coronel mucho mayor. Descarga gratuita en EPUB y PDF.
 - [¿La dama o el tigre? - Frank R. Stockton (1882)](https://talcaldeg.github.io/fenix/libro/stockton-la-dama-o-el-tigre/) - Un rey juzga a sus súbditos delante de todo el pueblo: detrás de una puerta espera una dama con la que el acusado se casará; detrás de la otra, hay un tigre. Descarga gratuita en EPUB y PDF.
 - [El hombre muerto - Horacio Quiroga (1920)](https://talcaldeg.github.io/fenix/libro/quiroga-el-hombre-muerto/) - Después de trabajar en su bananal de Misiones, un hombre queda tendido en la gramilla tras un accidente. Descarga gratuita en EPUB y PDF.
+- [El buen humor - Hans Christian Andersen (1852)](https://talcaldeg.github.io/fenix/libro/andersen-el-buen-humor/) - Un hombre dice haber heredado de su padre el buen humor. Descarga gratuita en EPUB y PDF.
+- [El niño travieso - Hans Christian Andersen (1835)](https://talcaldeg.github.io/fenix/libro/andersen-el-nino-travieso/) - Una noche de tormenta, un viejo poeta da refugio a un niño empapado. Descarga gratuita en EPUB y PDF.
+- [El trompo y la pelota - Hans Christian Andersen (1843)](https://talcaldeg.github.io/fenix/libro/andersen-el-trompo-y-la-pelota/) - Un trompo y una pelota comparten cajón, pero ella ya tiene otros planes. Descarga gratuita en EPUB y PDF.
+- [La vieja lápida - Hans Christian Andersen (1852)](https://talcaldeg.github.io/fenix/libro/andersen-la-vieja-lapida/) - En el patio de una casa hay una lápida antigua. Descarga gratuita en EPUB y PDF.
+- [La campana - Hans Christian Andersen (1845)](https://talcaldeg.github.io/fenix/libro/andersen-la-campana/) - Al atardecer, una campana misteriosa parece sonar en el bosque. Descarga gratuita en EPUB y PDF.
+- [La madre del saúco - Hans Christian Andersen (1844)](https://talcaldeg.github.io/fenix/libro/andersen-la-madre-del-sauco/) - Mientras un niño espera en cama, un vecino le cuenta una historia que empieza con unas flores de saúco. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 

@@ -10532,6 +10532,66 @@
    "portada": "img/portadas/quiroga-el-hombre-muerto.jpg"
   },
   {
+   "id": "andersen-el-buen-humor",
+   "idioma": "es",
+   "titulo": "El buen humor",
+   "autor": "Hans Christian Andersen",
+   "epub": "libros/andersen-el-buen-humor.epub",
+   "bytes": 513607,
+   "sha": "0e2eaa1b8324a030aacd001838d9a55ec69c22d92fd027d57fb06c0026eab688",
+   "portada": "img/portadas/andersen-el-buen-humor.jpg"
+  },
+  {
+   "id": "andersen-el-nino-travieso",
+   "idioma": "es",
+   "titulo": "El niño travieso",
+   "autor": "Hans Christian Andersen",
+   "epub": "libros/andersen-el-nino-travieso.epub",
+   "bytes": 457183,
+   "sha": "3e802bd21432d7e2b855736d4beaed1d9c74966ef68be7be84d0e551c827789a",
+   "portada": "img/portadas/andersen-el-nino-travieso.jpg"
+  },
+  {
+   "id": "andersen-el-trompo-y-la-pelota",
+   "idioma": "es",
+   "titulo": "El trompo y la pelota",
+   "autor": "Hans Christian Andersen",
+   "epub": "libros/andersen-el-trompo-y-la-pelota.epub",
+   "bytes": 480942,
+   "sha": "29f1e2702d693644f64747eb457fa4aa621df1ef05aa6a183927b286a43330b7",
+   "portada": "img/portadas/andersen-el-trompo-y-la-pelota.jpg"
+  },
+  {
+   "id": "andersen-la-vieja-lapida",
+   "idioma": "es",
+   "titulo": "La vieja lápida",
+   "autor": "Hans Christian Andersen",
+   "epub": "libros/andersen-la-vieja-lapida.epub",
+   "bytes": 431595,
+   "sha": "e20447fb4ce9e80d56e3666b465ba92b70e398bdf24955544113c0f1969a26eb",
+   "portada": "img/portadas/andersen-la-vieja-lapida.jpg"
+  },
+  {
+   "id": "andersen-la-campana",
+   "idioma": "es",
+   "titulo": "La campana",
+   "autor": "Hans Christian Andersen",
+   "epub": "libros/andersen-la-campana.epub",
+   "bytes": 458603,
+   "sha": "afd122dc5e2edee367717eee5f06332526e9f165ddd83af655940de50cf88e1d",
+   "portada": "img/portadas/andersen-la-campana.jpg"
+  },
+  {
+   "id": "andersen-la-madre-del-sauco",
+   "idioma": "es",
+   "titulo": "La madre del saúco",
+   "autor": "Hans Christian Andersen",
+   "epub": "libros/andersen-la-madre-del-sauco.epub",
+   "bytes": 486932,
+   "sha": "3d684ddb84caf97b2a71f884b0fda6e4f06cf5c3a0c9b4f79525b4931e311f33",
+   "portada": "img/portadas/andersen-la-madre-del-sauco.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
