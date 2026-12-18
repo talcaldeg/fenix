@@ -882,6 +882,9 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [El diplomático - Machado de Assis (1884)](https://talcaldeg.github.io/fenix/libro/machado-el-diplomatico/) - La noche de San Juan, Rangel lleva en el bolsillo una carta para Joaninha. Descarga gratuita en EPUB y PDF.
 - [Historia de unas columnas - Ricardo Palma (1894)](https://talcaldeg.github.io/fenix/libro/palma-historia-de-unas-columnas/) - Palma empieza por discutir cómo llama el diccionario a los frailes de la Merced. Descarga gratuita en EPUB y PDF.
 - [El cuento del colegial - Charles Dickens (1853)](https://talcaldeg.github.io/fenix/libro/dickens-el-cuento-del-colegial/) - Los muchachos de un internado toman por traición que su antiguo compañero Cheeseman acepte un puesto de maestro de latín. Descarga gratuita en EPUB y PDF.
+- [El vendedor de pararrayos - Herman Melville (1854)](https://talcaldeg.github.io/fenix/libro/melville-el-vendedor-de-pararrayos/) - En plena tormenta, un desconocido llama a la puerta. Descarga gratuita en EPUB y PDF.
+- [Cuento de escuela - Machado de Assis (1884)](https://talcaldeg.github.io/fenix/libro/machado-cuento-de-escuela/) - Río de Janeiro, mayo de 1840. Descarga gratuita en EPUB y PDF.
+- [El préstamo - Machado de Assis (1882)](https://talcaldeg.github.io/fenix/libro/machado-el-prestamo/) - Custodio entra en una notaría de Río de Janeiro en busca de capital para una fábrica de agujas. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 
@@ -1150,6 +1153,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Dora - Alfred Tennyson (1842)](https://talcaldeg.github.io/fenix/libro/tennyson-dora/) - Un labrador intenta decidir con quién ha de casarse su hijo. Descarga gratuita en EPUB y PDF.
 - [La hija del jardinero, o Los cuadros - Alfred Tennyson (1842)](https://talcaldeg.github.io/fenix/libro/tennyson-la-hija-del-jardinero/) - Dos jóvenes pintores salen de la ciudad para conocer a Rosa. Descarga gratuita en EPUB y PDF.
 - [La victoria de Junín - José Joaquín Olmedo (1826)](https://talcaldeg.github.io/fenix/libro/olmedo-la-victoria-de-junin/) - Olmedo celebra la victoria de Junín y hace que el Inca Huaina Cápac aparezca para anunciar la de Ayacucho. Descarga gratuita en EPUB y PDF.
+- [El viajero, o panorama de la sociedad - Oliver Goldsmith (1765)](https://talcaldeg.github.io/fenix/libro/goldsmith-el-viajero/) - Desde los Alpes, un viajero mira hacia Italia, Suiza, Francia, Holanda y Gran Bretaña. Descarga gratuita en EPUB y PDF.
 
 ## Ensayo e historia
 

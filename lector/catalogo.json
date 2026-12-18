@@ -10862,6 +10862,46 @@
    "portada": "img/portadas/dickens-el-cuento-del-colegial.jpg"
   },
   {
+   "id": "goldsmith-el-viajero",
+   "idioma": "es",
+   "titulo": "El viajero, o panorama de la sociedad",
+   "autor": "Oliver Goldsmith",
+   "epub": "libros/goldsmith-el-viajero.epub",
+   "bytes": 484882,
+   "sha": "658b67386ada37689163bbbf35f7cac5f7a3cee4dea2097c55682d2968d5e9c6",
+   "portada": "img/portadas/goldsmith-el-viajero.jpg"
+  },
+  {
+   "id": "melville-el-vendedor-de-pararrayos",
+   "idioma": "es",
+   "titulo": "El vendedor de pararrayos",
+   "autor": "Herman Melville",
+   "epub": "libros/melville-el-vendedor-de-pararrayos.epub",
+   "bytes": 381528,
+   "sha": "7a924fbe0fbf31f15c4be940b3c374f7f34409fb913845341ab42a3238928c9d",
+   "portada": "img/portadas/melville-el-vendedor-de-pararrayos.jpg"
+  },
+  {
+   "id": "machado-cuento-de-escuela",
+   "idioma": "es",
+   "titulo": "Cuento de escuela",
+   "autor": "Machado de Assis",
+   "epub": "libros/machado-cuento-de-escuela.epub",
+   "bytes": 491445,
+   "sha": "195f065e4ce75faacc00b13a5159157eaaad0fb4b698a65fe3db588488405842",
+   "portada": "img/portadas/machado-cuento-de-escuela.jpg"
+  },
+  {
+   "id": "machado-el-prestamo",
+   "idioma": "es",
+   "titulo": "El préstamo",
+   "autor": "Machado de Assis",
+   "epub": "libros/machado-el-prestamo.epub",
+   "bytes": 400154,
+   "sha": "e9e6c1be2afe76ce682088bb2a3e061bd0646cbd78e7170cb7a9ea915bd0f00f",
+   "portada": "img/portadas/machado-el-prestamo.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",

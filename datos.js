@@ -30,7 +30,7 @@
 //   libre (p. ej. una fotografía CC BY-SA de Commons): aviso dice la licencia.
 
 window.FENIX = {
-  actualizado: "17-dic-2026", // poner la fecha al cambiar el catálogo
+  actualizado: "18-dic-2026", // poner la fecha al cambiar el catálogo
   contacto: {
     // Destino de los formularios (FormSubmit). Cambiarlo aquí si se usa otra casilla.
     formularios: "https://formsubmit.co/ajax/talcaldeg@gmail.com",
@@ -35694,6 +35694,94 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Traducción íntegra de la primera edición, con nota editorial.", "en": "Complete translation of the first edition, with an editorial note."},
       parecidos: ["irving-rip-van-winkle", "irving-cuentos-de-la-alhambra", "ohenry-el-pendulo"]
+    },
+    {
+      id: "goldsmith-el-viajero",
+      titulo: "El viajero, o panorama de la sociedad",
+      autor: "Oliver Goldsmith",
+      anio: "1765",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "Desde los Alpes, un viajero mira hacia Italia, Suiza, Francia, Holanda y Gran Bretaña. Compara lo que cada país estima como su mayor bien y pregunta cuánto depende de ello la felicidad.", "en": "From the Alps, a traveller looks toward Italy, Switzerland, France, Holland, and Britain. He compares what each country prizes most and asks how far happiness depends on it."},
+      porque: {"es": "Un poema de viajes que pone a prueba una idea sencilla: hasta un bien puede causar daño cuando se convierte en el único fin.", "en": "A travel poem that tests a simple idea: even a good can do harm when made the sole object of life."},
+      imagen: {"src": "img/portadas/goldsmith-el-viajero.jpg", "credito": {"es": "Caspar Wolf, Tormenta sobre el glaciar de Grindelwald, ca. 1774–1775. Cubierta contextual, dominio público.", "en": "Caspar Wolf, Thunderstorm at the Grindelwald Glacier, ca. 1774–1775. Contextual cover, public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Caspar_Wolf_-_Gewitter_am_Grindelwaldgletscher_-_um_1774-75_-_Aarau.jpg"},
+      citas: [
+        "¡Coronen bendiciones eternas a mi primer amigo, y asistan santos guardianes en torno a su morada!",
+        "Heredero de la creación, ¡el mundo, el mundo es mío!",
+        "Pero miremos más de cerca estas verdades y sigámoslas por el panorama tal como se muestra."
+      ],
+      archivos: {"epub": "libros/goldsmith-el-viajero.epub", "pdf": "libros/goldsmith-el-viajero.pdf"},
+      fuente: {"texto": "Oliver Goldsmith, The Traveller, or A Prospect of Society, J. Newbery, Londres, portada 1765, dedicatoria pp. i–iv y poema pp. 1–22.", "url": "https://en.wikisource.org/wiki/Index:The_Traveller_-_Goldsmith_(1765,_1st_ed).djvu"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra de la edición de portada 1765, incluidos la dedicatoria y los 416 versos del testigo.", "en": "Complete translation of the edition dated 1765 on its title page, including the dedication and all 416 lines."},
+      parecidos: ["goldsmith-the-deserted-village", "goldsmith-the-vicar-of-wakefield", "goldsmith-she-stoops-to-conquer"]
+    },
+    {
+      id: "melville-el-vendedor-de-pararrayos",
+      titulo: "El vendedor de pararrayos",
+      autor: "Herman Melville",
+      anio: "1854",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "En plena tormenta, un desconocido llama a la puerta. Lo que empieza como un ofrecimiento de refugio se convierte en una disputa sobre el miedo y el negocio que se hace con él.", "en": "In the midst of a thunderstorm, a stranger knocks at the door. An offer of shelter turns into an argument about fear and the business made from it."},
+      porque: {"es": "El anfitrión y el vendedor oyen la misma tormenta. Uno escucha un espectáculo; el otro, una oportunidad de negocio.", "en": "The host and salesman hear the same storm. One hears a spectacle; the other, a business opportunity."},
+      imagen: {"src": "img/portadas/melville-el-vendedor-de-pararrayos.jpg", "credito": {"es": "Thomas Cole, Vista desde Mount Holyoke después de una tormenta (The Oxbow), 1836, The Metropolitan Museum of Art, 08.228. Cubierta contextual; dominio público.", "en": "Thomas Cole, View from Mount Holyoke after a Thunderstorm (The Oxbow), 1836, The Metropolitan Museum of Art, 08.228. Contextual cover; public domain."}, "url": "https://commons.wikimedia.org/wiki/File:View_from_Mount_Holyoke,_Northampton,_Massachusetts,_after_a_Thunderstorm%E2%80%94The_Oxbow_MET_DP-12550-001.jpg"},
+      citas: [
+        "¡Qué magnífica irregularidad la de este trueno!",
+        "me ha infundido una extraña confianza",
+        "hace un espléndido negocio con los miedos del hombre."
+      ],
+      archivos: {"epub": "libros/melville-el-vendedor-de-pararrayos.epub", "pdf": "libros/melville-el-vendedor-de-pararrayos.pdf"},
+      fuente: {"texto": "Herman Melville, The Lightning-Rod Man, Putnam’s Monthly Magazine, agosto de 1854. Texto base: The Piazza Tales, Dix & Edwards, Nueva York, 1856, pp. 271–285.", "url": "https://commons.wikimedia.org/wiki/File:The_piazza_tales_(IA_piazztales00melvrich).pdf"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del relato. Las afirmaciones del vendedor son ficción y no constituyen consejos de seguridad.", "en": "Unabridged translation of the story. The salesman’s claims are fictional and should not be treated as safety advice."},
+      parecidos: ["melville-benito-cereno", "irving-rip-van-winkle", "andersen-traje-nuevo-del-emperador"]
+    },
+    {
+      id: "machado-cuento-de-escuela",
+      titulo: "Cuento de escuela",
+      autor: "Machado de Assis",
+      anio: "1884",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Río de Janeiro, mayo de 1840. Pilar entra a la escuela para evitar otro castigo, aunque habría preferido jugar fuera. Mientras el maestro lee los periódicos, un compañero le ofrece una moneda de plata a cambio de explicarle una lección. Alguien los observa.", "en": "Rio de Janeiro, May 1840. Pilar goes to school to avoid another punishment, though he would rather play outside. While the schoolmaster reads the newspapers, a classmate offers him a silver coin for help with a lesson. Someone is watching."},
+      porque: {"es": "Una cometa vista desde el pupitre y una moneda apretada en el bolsillo bastan para que Machado devuelva al lector a la infancia. El adulto cuenta lo ocurrido con una ironía que no absuelve ni condena a sus anchas al niño que fue.", "en": "A kite glimpsed from a school bench and a coin gripped in a pocket are enough to carry the reader back to childhood. The adult narrator looks at his younger self with an irony that makes easy judgments difficult."},
+      imagen: {"src": "img/portadas/machado-cuento-de-escuela.jpg", "credito": {"es": "Johann Moritz Rugendas y Victor Adam, «Rua Direita no Rio de Janeiro», 1821–1825, Museu Nacional de Belas Artes.", "en": "Johann Moritz Rugendas and Victor Adam, “Direita Street in Rio de Janeiro”, 1821–1825, Museu Nacional de Belas Artes."}, "url": "https://commons.wikimedia.org/wiki/File:Johann_Moritz_Rugendas_e_Victor_Adam_-_Rua_Direita_no_Rio_de_Janeiro.jpg"},
+      citas: [
+        "No era yo un niño virtuoso.",
+        "Los dos sabíamos engañar al maestro.",
+        "En verdad, si el maestro no veía nada, ¿qué mal había?"
+      ],
+      archivos: {"epub": "libros/machado-cuento-de-escuela.epub", "pdf": "libros/machado-cuento-de-escuela.pdf"},
+      fuente: {"texto": "Conto de escola, Várias histórias, Laemmert, Río de Janeiro, 1896, pp. 233–251 (dominio público).", "url": "https://digital.bbm.usp.br/handle/bbm/5307"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del portugués a partir de Várias histórias (Laemmert, 1896).", "en": "Complete Spanish translation from the Portuguese text in Várias histórias (Laemmert, 1896)."},
+      parecidos: ["machado-una-anecdota-pecuniaria", "machado-la-cartera", "machado-trio-en-la-menor"]
+    },
+    {
+      id: "machado-el-prestamo",
+      titulo: "El préstamo",
+      autor: "Machado de Assis",
+      anio: "1882",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Custodio entra en una notaría de Río de Janeiro en busca de capital para una fábrica de agujas. Vaz Nunes, el notario, lo escucha sin perder de vista el reloj. A medida que llega la hora de cerrar, ambos descubren cuánto puede encogerse una ambición.", "en": "Custodio enters a Rio de Janeiro notary’s office, seeking capital for a needle factory. The notary, Vaz Nunes, listens while keeping an eye on the clock. As closing time nears, both men discover how far an ambition can shrink."},
+      porque: {"es": "Machado mide una vida entera con el reloj de una notaría. El cuento muestra cómo una voz llena de ironía puede convertir un simple regateo en un retrato moral.", "en": "Machado measures an entire life by a notary’s clock. His ironic narrator turns a simple negotiation into a portrait of character."},
+      imagen: {"src": "img/portadas/machado-el-prestamo.jpg", "credito": {"es": "Giovanni Battista Moroni, «El sastre», 1565–1570, National Gallery, Londres.", "en": "Giovanni Battista Moroni, “The Tailor”, 1565–1570, National Gallery, London."}, "url": "https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Moroni_-_The_Tailor_(1565-1570).jpg"},
+      citas: [
+        "Aquel Custodio había nacido con vocación de riqueza, sin vocación de trabajo.",
+        "El presente lo era todo.",
+        "Pero los momentos supremos piden energías supremas."
+      ],
+      archivos: {"epub": "libros/machado-el-prestamo.epub", "pdf": "libros/machado-el-prestamo.pdf"},
+      fuente: {"texto": "O emprestimo, Papéis avulsos, Lombaerts, Río de Janeiro, 1882, pp. 211–224 (dominio público).", "url": "https://digital.bbm.usp.br/handle/bbm/4774"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra desde la edición portuguesa de Lombaerts (1882).", "en": "Complete Spanish translation of Lombaerts’s 1882 Portuguese edition."},
+      parecidos: ["machado-una-anecdota-pecuniaria", "machado-la-cartera", "machado-el-diplomatico"]
     }
   ],
 
