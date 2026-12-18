@@ -10932,6 +10932,76 @@
    "portada": "img/portadas/dickens-la-patente-de-un-pobre.jpg"
   },
   {
+   "id": "alcott-el-rey-de-la-escarcha",
+   "idioma": "es",
+   "titulo": "El rey de la escarcha o El poder del amor",
+   "autor": "Louisa May Alcott",
+   "epub": "libros/alcott-el-rey-de-la-escarcha.epub",
+   "bytes": 525384,
+   "sha": "e37404263fa70a5f177513d5d354ee4af112473cf432e39a024e84b078fe5387",
+   "portada": "img/portadas/alcott-el-rey-de-la-escarcha.jpg"
+  },
+  {
+   "id": "alcott-la-leccion-de-la-flor",
+   "idioma": "es",
+   "titulo": "La lección de la flor",
+   "autor": "Louisa May Alcott",
+   "epub": "libros/alcott-la-leccion-de-la-flor.epub",
+   "bytes": 506827,
+   "sha": "0c10ec9ba88b613ee20c82c579c058eb64e71df2be7372d1c81775178d730a33",
+   "portada": "img/portadas/alcott-la-leccion-de-la-flor.jpg"
+  },
+  {
+   "id": "chopin-despues-del-invierno",
+   "idioma": "es",
+   "titulo": "Después del invierno",
+   "autor": "Kate Chopin",
+   "epub": "libros/chopin-despues-del-invierno.epub",
+   "bytes": 393831,
+   "sha": "81280e6cb98bdddcd2f4587fa7a7938dbba94d6c2f55b3f8a0abd46ba4c01d01",
+   "portada": "img/portadas/chopin-despues-del-invierno.jpg"
+  },
+  {
+   "id": "chopin-los-lirios",
+   "idioma": "es",
+   "titulo": "Los lirios",
+   "autor": "Kate Chopin",
+   "epub": "libros/chopin-los-lirios.epub",
+   "bytes": 364078,
+   "sha": "e1052d2e0bc500a95d2fde059a4ced0a5ca4367479ff49ef6af549abf3a86a65",
+   "portada": "img/portadas/chopin-los-lirios.jpg"
+  },
+  {
+   "id": "chopin-polydore",
+   "idioma": "es",
+   "titulo": "Polydore",
+   "autor": "Kate Chopin",
+   "epub": "libros/chopin-polydore.epub",
+   "bytes": 417120,
+   "sha": "e6edfda9b4201de96136a4193603c68d12663fd34910188ae95dc04c8c77ddec",
+   "portada": "img/portadas/chopin-polydore.jpg"
+  },
+  {
+   "id": "chopin-una-cuestion-de-prejuicios",
+   "idioma": "es",
+   "titulo": "Una cuestión de prejuicios",
+   "autor": "Kate Chopin",
+   "epub": "libros/chopin-una-cuestion-de-prejuicios.epub",
+   "bytes": 426498,
+   "sha": "142c9af544bfb7e4551f722873e8e40a1d0f0eb9fc9b05a643c55c29a1331a33",
+   "portada": "img/portadas/chopin-una-cuestion-de-prejuicios.jpg"
+  },
+  {
+   "id": "dickens-fuera-de-la-ciudad",
+   "idioma": "es",
+   "titulo": "Fuera de la ciudad",
+   "autor": "Charles Dickens",
+   "epub": "libros/dickens-fuera-de-la-ciudad.epub",
+   "bytes": 420677,
+   "sha": "58ab9525c09537f2b4f1843ab89f72fe321f10e8e15268df231ed10f262c7a14",
+   "portada": "img/portadas/dickens-fuera-de-la-ciudad.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
