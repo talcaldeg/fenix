@@ -881,6 +881,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Revelación mesmérica - Edgar Allan Poe (1844)](https://talcaldeg.github.io/fenix/libro/poe-revelacion-mesmerica/) - El señor Vankirk, enfermo de tisis, pide que lo interroguen mientras duerme bajo la supuesta influencia del mesmerismo. Descarga gratuita en EPUB y PDF.
 - [El diplomático - Machado de Assis (1884)](https://talcaldeg.github.io/fenix/libro/machado-el-diplomatico/) - La noche de San Juan, Rangel lleva en el bolsillo una carta para Joaninha. Descarga gratuita en EPUB y PDF.
 - [Historia de unas columnas - Ricardo Palma (1894)](https://talcaldeg.github.io/fenix/libro/palma-historia-de-unas-columnas/) - Palma empieza por discutir cómo llama el diccionario a los frailes de la Merced. Descarga gratuita en EPUB y PDF.
+- [El cuento del colegial - Charles Dickens (1853)](https://talcaldeg.github.io/fenix/libro/dickens-el-cuento-del-colegial/) - Los muchachos de un internado toman por traición que su antiguo compañero Cheeseman acepte un puesto de maestro de latín. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 
@@ -1636,6 +1637,8 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Sobre el uso del lenguaje - Oliver Goldsmith (1759)](https://talcaldeg.github.io/fenix/libro/goldsmith-uso-del-lenguaje/) - El lenguaje sirve para pedir ayuda, dicen los tratados. Descarga gratuita en EPUB y PDF.
 - [La iglesia del campo - Washington Irving (1819)](https://talcaldeg.github.io/fenix/libro/irving-la-iglesia-del-campo/) - En una iglesia de pueblo, dos familias muestran maneras opuestas de comportarse. Descarga gratuita en EPUB y PDF.
 - [Un domingo en Londres - Washington Irving (1848)](https://talcaldeg.github.io/fenix/libro/irving-un-domingo-en-londres/) - Un domingo, el silencio cambia el carácter de Londres. Descarga gratuita en EPUB y PDF.
+- [Estampa nocturna de la ciudad - Oliver Goldsmith (1759)](https://talcaldeg.github.io/fenix/libro/goldsmith-estampa-nocturna/) - Al dar las dos, un paseante recorre las calles casi vacías. Descarga gratuita en EPUB y PDF.
+- [De la ópera en Inglaterra - Oliver Goldsmith (1759)](https://talcaldeg.github.io/fenix/libro/goldsmith-opera-inglaterra/) - La ópera italiana está perdiendo público en Londres. Descarga gratuita en EPUB y PDF.
 
 ## Sitio
 
