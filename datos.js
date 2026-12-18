@@ -35848,6 +35848,160 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Traducción íntegra del inglés.", "en": "Complete Spanish translation."},
       parecidos: ["dickens-nuestro-balneario-frances", "dickens-unos-convencionalismos", "dickens-una-visita-al-asilo-de-pobres"]
+    },
+    {
+      id: "alcott-el-rey-de-la-escarcha",
+      titulo: "El rey de la escarcha o El poder del amor",
+      autor: "Louisa May Alcott",
+      anio: "1855",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Violeta lleva una guirnalda al Rey de la Escarcha para pedirle que no marchite más flores. Él no cede, pero la pequeña hada convierte su mazmorra en jardín y acaba planteándole una elección que ni su propia corte esperaba.", "en": "Violet brings a garland to the Frost King and asks him to spare the flowers. He refuses, but the little fairy turns her dungeon into a garden and offers him a choice even his own court did not expect."},
+      porque: {"es": "El Rey recibe muchos regalos sin cambiar de parecer. Las alas de unas moscas y el trabajo paciente de unas arañas, en cambio, le dan algo que no encontraba en su palacio.", "en": "The King receives many gifts without changing his mind. An unlikely friendship between flies and spiders gives him something his palace did not."},
+      imagen: {"src": "img/portadas/alcott-el-rey-de-la-escarcha.jpg", "credito": {"es": "«The Frost King’s Palace», lámina sin firma visible del impreso de 1855, folio digital 39. Dominio público.", "en": "“The Frost King’s Palace,” unsigned plate in the 1855 printing, PDF page 39. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Flower_fables_(IA_flowerfables00alcoiala).pdf"},
+      citas: [
+        "Nos ha enseñado que el Amor es más poderoso que el Miedo.",
+        "Cada vez brillaba más la luz de oro y cantaban con más alegría los pájaros.",
+        "La tierra es ancha y podemos hallarlas en cualquier país."
+      ],
+      archivos: {"epub": "libros/alcott-el-rey-de-la-escarcha.epub", "pdf": "libros/alcott-el-rey-de-la-escarcha.pdf"},
+      fuente: {"texto": "The Frost King; or, The Power of Love. Flower Fables, George W. Briggs & Co., Boston, 1855, pp. 7–32.", "url": "https://archive.org/details/flowerfables00alcoiala"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del inglés, cotejada con el impreso de 1855; incluye los versos del original.", "en": "Complete Spanish translation checked against the 1855 edition; includes the original verse in translation."},
+      parecidos: ["alcott-lo-que-las-campanas-vieron-y-dijeron", "andersen-el-ultimo-sueno-del-viejo-roble", "andersen-la-madre-del-sauco"]
+    },
+    {
+      id: "alcott-la-leccion-de-la-flor",
+      titulo: "La lección de la flor",
+      autor: "Louisa May Alcott",
+      anio: "1855",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "Un capullo sueña con lucir una estrella y, como no puede alcanzarla, atrapa una luciérnaga. Su madre, la rosa, le advierte lo que puede perder por despreciar el rocío que llega a todas las flores.", "en": "A rosebud longs to wear a star and catches a firefly instead. Her mother warns her what she may lose by despising the dew that falls on every flower."},
+      porque: {"es": "Una estrella, una luciérnaga, una gota: tres brillos muy distintos. Alcott deja que la gota, que la pequeña rechazó primero, cierre la historia sin que nadie tenga que repetir el consejo de la madre.", "en": "A star, a firefly and a drop of dew give three different kinds of light. The drop the rosebud scorns has the last word, without the mother repeating her counsel."},
+      imagen: {"src": "img/portadas/alcott-la-leccion-de-la-flor.jpg", "credito": {"es": "Frontispicio sin firma del impreso de Flower Fables (1855), «Earth and air seemed filled with beauty». Dominio público.", "en": "Unsigned frontispiece to Flower Fables (1855), “Earth and air seemed filled with beauty.” Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Flower_Fables_(Alcott),_frontispiece.png"},
+      citas: [
+        "Donde corre el arroyo crecía un rosal fragante, con dos tiernos capullos y una rosa en flor.",
+        "¿Por qué recibes entonces con tal descontento el regalo que con amor te ha enviado?",
+        "Sé hermosa por fuera y pura por dentro, y serás feliz."
+      ],
+      archivos: {"epub": "libros/alcott-la-leccion-de-la-flor.epub", "pdf": "libros/alcott-la-leccion-de-la-flor.pdf"},
+      fuente: {"texto": "The Flower’s Lesson. Flower Fables, George W. Briggs & Co., Boston, 1855, pp. 61–63.", "url": "https://archive.org/details/flowerfables00alcoiala"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del inglés en ochenta versos, cotejada con el impreso de 1855.", "en": "Complete Spanish verse translation, checked against the 1855 printing."},
+      parecidos: ["alcott-lo-que-las-campanas-vieron-y-dijeron", "andersen-el-ultimo-sueno-del-viejo-roble", "andersen-la-madre-del-sauco"]
+    },
+    {
+      id: "chopin-despues-del-invierno",
+      titulo: "Después del invierno",
+      autor: "Kate Chopin",
+      anio: "1897",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Trézinie sube a la colina para recoger flores de Pascua. No sabe que, al llevarlas a la iglesia, le quitará a M’sieur Michel algo que él cree suyo. El hombre baja decidido a enfrentarse al pueblo y oye una música que no esperaba volver a escuchar.", "en": "Trézinie climbs the hill to gather Easter flowers. She does not know that taking them to church will deprive M’sieur Michel of something he considers his. He comes down determined to confront the village, and hears music he never expected to hear again."},
+      porque: {"es": "Las flores sirven de calendario al hombre que vive solo y de ofrenda a la niña. Chopin hace que ambos sentidos se encuentren cuando empieza el Gloria.", "en": "The flowers are a calendar for the man who lives alone and an offering for the girl. Chopin brings those meanings together as the Gloria begins."},
+      imagen: {"src": "img/portadas/chopin-despues-del-invierno.jpg", "credito": {"es": "Joseph Rusling Meeker, Louisiana Bayou (1866), dominio público.", "en": "Joseph Rusling Meeker, Louisiana Bayou (1866), public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Joseph_Rusling_Meeker_-_Louisiana_Bayou.JPG"},
+      citas: [
+        "Pero, por débil que fuera, aquel era el único lazo que lo unía a sus semejantes.",
+        "Y Trézinie sabía que las flores son propias de la Pascua, tanto como los huevos pintados.",
+        "Toda la tierra estaba radiante, salvo la colina, allá lejos, en negra sombra contra el cielo."
+      ],
+      archivos: {"epub": "libros/chopin-despues-del-invierno.epub", "pdf": "libros/chopin-despues-del-invierno.pdf"},
+      fuente: {"texto": "After the Winter. A Night in Acadie, Chicago, Way & Williams, 1897, pp. 107–124.", "url": "https://archive.org/details/nightinacadie00chop"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del inglés, cotejada con el volumen de 1897.", "en": "Complete Spanish translation checked against the 1897 volume."},
+      parecidos: ["chopin-madame-pelagie", "dickens-la-navidad-a-medida-que-envejecemos", "wharton-un-vaso-de-agua-fria"]
+    },
+    {
+      id: "chopin-los-lirios",
+      titulo: "Los lirios",
+      autor: "Kate Chopin",
+      anio: "1897",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "El ternero de la viuda Angèle entra en el sembrado del señor Billy. Marie Louise no tiene dinero ni maíz para reparar el daño, así que le lleva algo que a ella le parece más valioso. Al señor Billy le espera un almuerzo muy distinto del que se había servido.", "en": "Widow Angèle’s calf strays into Mr. Billy’s field. Marie Louise has neither money nor corn to pay for the damage, so she brings him something she thinks more valuable. Mr. Billy is about to have a rather different lunch from the one he sat down to eat."},
+      porque: {"es": "Marie Louise lleva lirios para pagar una deuda y acaba diciendo la verdad sobre el arroz. Su cortesía le permite ser más franca que todos los adultos del cuento.", "en": "Marie Louise brings lilies to settle a debt and ends up telling the truth about the rice. Her courtesy lets her be franker than any of the adults in the story."},
+      imagen: {"src": "img/portadas/chopin-los-lirios.jpg", "credito": {"es": "Walter Hood Fitch, Lilium longiflorum (1880), dominio público.", "en": "Walter Hood Fitch, Lilium longiflorum (1880), public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Lilium_longiflorum_(lit).jpg"},
+      citas: [
+        "Pero ¿no tenían algo mucho más hermoso y precioso que el algodón y el maíz?",
+        "Llevaba tantos años produciendo algodón y maíz que había olvidado que en el mundo existían los lirios.",
+        "Eran muchos más de los que le cabían en las manitas, de modo que hubo de estrechar el ramo enorme contra el pecho y ponerse en pie a trompicones con él."
+      ],
+      archivos: {"epub": "libros/chopin-los-lirios.epub", "pdf": "libros/chopin-los-lirios.pdf"},
+      fuente: {"texto": "The Lilies. A Night in Acadie, Chicago, Way & Williams, 1897, pp. 215–225.", "url": "https://archive.org/details/nightinacadie00chop"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del inglés, cotejada con el volumen de 1897.", "en": "Complete Spanish translation checked against the 1897 volume."},
+      parecidos: ["chopin-madame-pelagie", "alcott-mujercitas", "wharton-un-vaso-de-agua-fria"]
+    },
+    {
+      id: "chopin-polydore",
+      titulo: "Polydore",
+      autor: "Kate Chopin",
+      anio: "1897",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Una mañana, Polydore se queda en cama y deja que todos crean que está enfermo. Lo que empieza con el gusto de hacerse servir el desayuno cambia cuando su madrina cae enferma de verdad.", "en": "One morning, Polydore stays in bed and lets everyone believe he is ill. What begins with the pleasure of having breakfast brought to him changes when his godmother really falls ill."},
+      porque: {"es": "Chopin deja que una mentira pequeña ocupe toda la casa. A la hora de decir la verdad, al muchacho le cuesta más encontrar las palabras que arrodillarse junto a su madrina.", "en": "Chopin lets a small lie fill an entire household. When the time comes to tell the truth, the boy finds it harder to speak than to kneel by his godmother."},
+      imagen: {"src": "img/portadas/chopin-polydore.jpg", "credito": {"es": "Marion Post Wolcott, antiguo lavadero de Melrose (1940), Library of Congress.", "en": "Marion Post Wolcott, old washhouse at Melrose (1940), Library of Congress."}, "url": "https://commons.wikimedia.org/wiki/File:Melrose_Wash_House.jpg"},
+      citas: [
+        "No esperaba en rigor que el mundo dejase de girar sobre su eje, pero sí creía, en cierto modo, que se pararía el engranaje de toda la hacienda.",
+        "Las palabras no le salían.",
+        "Y lo atrajo hacia sí y lo besó como besan las madres."
+      ],
+      archivos: {"epub": "libros/chopin-polydore.epub", "pdf": "libros/chopin-polydore.pdf"},
+      fuente: {"texto": "Polydore. A Night in Acadie, Chicago, Way & Williams, 1897, pp. 127–142.", "url": "https://archive.org/details/nightinacadie00chop"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del inglés, cotejada con el volumen de 1897.", "en": "Complete Spanish translation checked against the 1897 volume."},
+      parecidos: ["chopin-madame-pelagie", "alcott-mujercitas", "wharton-un-vaso-de-agua-fria"]
+    },
+    {
+      id: "chopin-una-cuestion-de-prejuicios",
+      titulo: "Una cuestión de prejuicios",
+      autor: "Kate Chopin",
+      anio: "1897",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Madame Carambeau no quiere que la molesten durante una fiesta infantil. Pero una niña que no habla francés se refugia en su regazo, y la anciana descubre que puede atenderla sin entender lo que dice. Lo demás tarda un poco más en cambiar.", "en": "Madame Carambeau wants to be left alone during a children’s party. But a girl who speaks no French takes refuge in her lap, and the old woman finds she can look after her without understanding a word. The rest takes a little longer to change."},
+      porque: {"es": "Chopin le da a madame Carambeau la última palabra. Hace reír porque la abuela todavía no se oye a sí misma.", "en": "Chopin gives Madame Carambeau the last word. It is funny because the grandmother still cannot hear herself."},
+      imagen: {"src": "img/portadas/chopin-una-cuestion-de-prejuicios.jpg", "credito": {"es": "Detroit Publishing Company, patio francés de Royal Street, Nueva Orleans (1906), Library of Congress.", "en": "Detroit Publishing Company, old French courtyard on Royal Street, New Orleans (1906), Library of Congress."}, "url": "https://commons.wikimedia.org/wiki/File:Old_French_Couryard_Royal_Street_NOLA_1906.jpg"},
+      citas: [
+        "Cuanto no fuese francés tenía, a su juicio, escaso derecho a existir.",
+        "Era una flor muy hermosa y se abrió la mañana de Navidad.",
+        "¡Solo el cielo sabe de dónde sacó semejante carácter!"
+      ],
+      archivos: {"epub": "libros/chopin-una-cuestion-de-prejuicios.epub", "pdf": "libros/chopin-una-cuestion-de-prejuicios.pdf"},
+      fuente: {"texto": "A Matter of Prejudice. A Night in Acadie, Chicago, Way & Williams, 1897, pp. 155–169.", "url": "https://archive.org/details/nightinacadie00chop"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del inglés, cotejada con el volumen de 1897.", "en": "Complete Spanish translation checked against the 1897 volume."},
+      parecidos: ["chopin-madame-pelagie", "dickens-la-navidad-a-medida-que-envejecemos", "wharton-un-vaso-de-agua-fria"]
+    },
+    {
+      id: "dickens-fuera-de-la-ciudad",
+      titulo: "Fuera de la ciudad",
+      autor: "Charles Dickens",
+      anio: "1855",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Desde una ventana sobre el mar, Dickens compara una ciudad casi desierta con un pueblo que despierta a cada marea. En Pavilionstone, la llegada de un tren y el equipaje de sus pasajeros bastan para poner a todo el puerto en movimiento.", "en": "From a window above the sea, Dickens sets a nearly deserted city against a town that wakes with each tide. In Pavilionstone, the arrival of a train and its passengers’ luggage is enough to set the whole harbour in motion."},
+      porque: {"es": "El puerto parece primero un montón de barro. Cuando sube la marea, hasta los pesqueros se ponen de buen humor, y los mozos del hotel celebran unas olimpiadas con las maletas.", "en": "The harbour begins as a heap of mud. As the tide rises, even the fishing boats cheer up, and the hotel porters turn the luggage into an Olympic event."},
+      imagen: {"src": "img/portadas/dickens-fuera-de-la-ciudad.jpg", "credito": {"es": "J. M. W. Turner, Folkestone Harbour and Coast to Dover (ca. 1829), Yale Center for British Art.", "en": "J. M. W. Turner, Folkestone Harbour and Coast to Dover (c. 1829), Yale Center for British Art."}, "url": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Folkestone_Harbour_and_Coast_to_Dover_-_Google_Art_Project.jpg"},
+      citas: [
+        "La maravilla de Pavilionstone es su Gran Hotel.",
+        "En el vocabulario de nuestro Hotel de Pavilionstone no existe la palabra gratificación.",
+        "Nuestro puerto de Pavilionstone vive al compás de la marea, como ya he dado a entender al hablar de los trenes de marea."
+      ],
+      archivos: {"epub": "libros/dickens-fuera-de-la-ciudad.epub", "pdf": "libros/dickens-fuera-de-la-ciudad.pdf"},
+      fuente: {"texto": "Out of Town. Household Words, XII, núm. 288, 29 de septiembre de 1855, pp. 193–196.", "url": "https://archive.org/details/householdwords12dick"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del inglés, cotejada con el fascículo de 1855.", "en": "Complete Spanish translation checked against the 1855 issue."},
+      parecidos: ["dickens-nuestro-balneario-frances", "dickens-unos-convencionalismos", "dickens-tres-maneras-de-pasar-el-domingo"]
     }
   ],
 
@@ -35970,6 +36124,7 @@ window.FENIX = {
     { id: "juan-de-la-cruz-poesias", porque: "el índice solo cruza con las «Poesías» de Juan Ramón Jiménez, otra obra" }
   ],
   distintos: [
+    {"ids": ["dickens-fuera-de-la-ciudad", "dickens-fuera-de-temporada"], "porque": "Obras autónomas: Out of Town, Household Words XII, n.º 288, 29-IX-1855, pp. 193–196; Out of the Season, Household Words XIII, n.º 327, 28-VI-1856, pp. 553–556."},
     {"ids": ["dickens-la-patente-de-un-pobre", "dickens-una-visita-al-asilo-de-pobres"], "porque": "Dos textos autónomos: A Poor Man’s Tale of a Patent, Household Words II, n.º 30, 19-X-1850, pp. 73–75; A Walk in a Workhouse, Household Words I, n.º 9, 25-V-1850, pp. 204–207."},
     {"ids": ["dickens-la-patente-de-un-pobre", "dickens-los-siete-viajeros-pobres"], "porque": "Dos textos autónomos: A Poor Man’s Tale of a Patent, Household Words II, n.º 30, 19-X-1850, pp. 73–75; The Seven Poor Travellers, extraordinario navideño de Household Words, 14-XII-1854 (versión autónoma posterior de tres capítulos)."},
     {"ids": ["goldsmith-sobre-el-vestir", "goldsmith-uso-del-lenguaje"], "porque": "Ensayos autónomos: On Dress, The Bee II, 13-X-1759; On the Use of Language, The Bee III, 20-X-1759 (ed. Sharpe 1819, pp. 24–30 y 44–51)."},

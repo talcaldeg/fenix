@@ -888,6 +888,12 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [El príncipe Bull - Charles Dickens (1855)](https://talcaldeg.github.io/fenix/libro/dickens-el-principe-bull/) - El príncipe Bull tiene un país próspero y una madrina que malogra cuanto toca. Descarga gratuita en EPUB y PDF.
 - [Fuera de temporada - Charles Dickens (1856)](https://talcaldeg.github.io/fenix/libro/dickens-fuera-de-temporada/) - Tres días solo en un balneario vacío deberían bastar para escribir un capítulo extraordinario. Descarga gratuita en EPUB y PDF.
 - [La patente de un pobre - Charles Dickens (1850)](https://talcaldeg.github.io/fenix/libro/dickens-la-patente-de-un-pobre/) - Después de veinte años de trabajo, un herrero de Birmingham acaba un invento y viaja a Londres para patentarlo. Descarga gratuita en EPUB y PDF.
+- [El rey de la escarcha o El poder del amor - Louisa May Alcott (1855)](https://talcaldeg.github.io/fenix/libro/alcott-el-rey-de-la-escarcha/) - Violeta lleva una guirnalda al Rey de la Escarcha para pedirle que no marchite más flores. Descarga gratuita en EPUB y PDF.
+- [Después del invierno - Kate Chopin (1897)](https://talcaldeg.github.io/fenix/libro/chopin-despues-del-invierno/) - Trézinie sube a la colina para recoger flores de Pascua. Descarga gratuita en EPUB y PDF.
+- [Los lirios - Kate Chopin (1897)](https://talcaldeg.github.io/fenix/libro/chopin-los-lirios/) - El ternero de la viuda Angèle entra en el sembrado del señor Billy. Descarga gratuita en EPUB y PDF.
+- [Polydore - Kate Chopin (1897)](https://talcaldeg.github.io/fenix/libro/chopin-polydore/) - Una mañana, Polydore se queda en cama y deja que todos crean que está enfermo. Descarga gratuita en EPUB y PDF.
+- [Una cuestión de prejuicios - Kate Chopin (1897)](https://talcaldeg.github.io/fenix/libro/chopin-una-cuestion-de-prejuicios/) - Madame Carambeau no quiere que la molesten durante una fiesta infantil. Descarga gratuita en EPUB y PDF.
+- [Fuera de la ciudad - Charles Dickens (1855)](https://talcaldeg.github.io/fenix/libro/dickens-fuera-de-la-ciudad/) - Desde una ventana sobre el mar, Dickens compara una ciudad casi desierta con un pueblo que despierta a cada marea. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 
@@ -1157,6 +1163,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [La hija del jardinero, o Los cuadros - Alfred Tennyson (1842)](https://talcaldeg.github.io/fenix/libro/tennyson-la-hija-del-jardinero/) - Dos jóvenes pintores salen de la ciudad para conocer a Rosa. Descarga gratuita en EPUB y PDF.
 - [La victoria de Junín - José Joaquín Olmedo (1826)](https://talcaldeg.github.io/fenix/libro/olmedo-la-victoria-de-junin/) - Olmedo celebra la victoria de Junín y hace que el Inca Huaina Cápac aparezca para anunciar la de Ayacucho. Descarga gratuita en EPUB y PDF.
 - [El viajero, o panorama de la sociedad - Oliver Goldsmith (1765)](https://talcaldeg.github.io/fenix/libro/goldsmith-el-viajero/) - Desde los Alpes, un viajero mira hacia Italia, Suiza, Francia, Holanda y Gran Bretaña. Descarga gratuita en EPUB y PDF.
+- [La lección de la flor - Louisa May Alcott (1855)](https://talcaldeg.github.io/fenix/libro/alcott-la-leccion-de-la-flor/) - Un capullo sueña con lucir una estrella y, como no puede alcanzarla, atrapa una luciérnaga. Descarga gratuita en EPUB y PDF.
 
 ## Ensayo e historia
 
