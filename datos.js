@@ -35782,6 +35782,72 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Traducción íntegra desde la edición portuguesa de Lombaerts (1882).", "en": "Complete Spanish translation of Lombaerts’s 1882 Portuguese edition."},
       parecidos: ["machado-una-anecdota-pecuniaria", "machado-la-cartera", "machado-el-diplomatico"]
+    },
+    {
+      id: "dickens-el-principe-bull",
+      titulo: "El príncipe Bull",
+      autor: "Charles Dickens",
+      anio: "1855",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "El príncipe Bull tiene un país próspero y una madrina que malogra cuanto toca. Le basta decir su nombre para que un invento se eche a perder o que un cargamento no llegue nunca. Cuando al príncipe le hace falta que su gobierno funcione, descubre lo caro que resulta seguir haciendo las cosas como siempre.", "en": "Prince Bull rules a prosperous country, but his godmother spoils everything she touches. She only has to say her name for an invention to wither or a shipment to wander forever. When he needs his government to work, he discovers the cost of doing things as usual."},
+      porque: {"es": "Dickens encuentra un hechizo que cualquiera que haya tramitado un papel reconocerá. Lo mejor es que la madrina no tiene que esconderse: los mismos servidores que deberían plantarle cara están encantados de verla.", "en": "Dickens invents a spell anyone who has wrestled with paperwork will recognize. His wicked fairy need not hide: the very servants who should oppose her are delighted to see her."},
+      imagen: {"src": "img/portadas/dickens-el-principe-bull.jpg", "credito": {"es": "William Hogarth, The Bench (1758), The Metropolitan Museum of Art.", "en": "William Hogarth, The Bench (1758), The Metropolitan Museum of Art."}, "url": "https://commons.wikimedia.org/wiki/File:The_Bench_MET_DP818521.jpg"},
+      citas: [
+        "Y entonces aquello se marchitaba.",
+        "Y entretanto los asuntos del príncipe Bull se iban a pique.",
+        "Y con esto acaba, por ahora, la historia del príncipe Bull."
+      ],
+      archivos: {"epub": "libros/dickens-el-principe-bull.epub", "pdf": "libros/dickens-el-principe-bull.pdf"},
+      fuente: {"texto": "Prince Bull. A Fairy Tale. Household Words, XI, núm. 256, 17 de febrero de 1855, pp. 49–51.", "url": "https://archive.org/details/householdwords11dick"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del inglés, cotejada con el impreso de 1855.", "en": "Complete Spanish translation checked against the 1855 printing."},
+      parecidos: ["dickens-tres-maneras-de-pasar-el-domingo", "dickens-unos-convencionalismos", "dickens-nuestro-balneario-frances"]
+    },
+    {
+      id: "dickens-fuera-de-temporada",
+      titulo: "Fuera de temporada",
+      autor: "Charles Dickens",
+      anio: "1856",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Tres días solo en un balneario vacío deberían bastar para escribir un capítulo extraordinario. Pero hay un reloj en el muelle, un vapor a punto de salir y una función de teatro a la que casi nadie piensa ir. Dickens cuenta con toda seriedad por qué atender esas cosas es, sencillamente, su deber.", "en": "Three days alone in an empty seaside resort should be enough to write an extraordinary chapter. But there is a clock on the pier, a packet about to sail, and a play almost nobody means to see. Dickens explains, quite solemnly, why attending to such matters is plainly his duty."},
+      porque: {"es": "La única tarea que el narrador no logra empezar termina dándole forma a todo lo que escribe. Un reloj entrometido y las ovejas con cuello de búho hacen más que cualquier descripción solemne del puerto.", "en": "The one task the narrator cannot begin ends up giving shape to everything he writes. An intrusive clock and a flock of owl-necked sheep do more than any solemn description of the harbour."},
+      imagen: {"src": "img/portadas/dickens-fuera-de-temporada.jpg", "credito": {"es": "William Henry Prior, Dover Harbour in 1855 (1855), dominio público.", "en": "William Henry Prior, Dover Harbour in 1855 (1855), public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Dover_Harbour_in_1855_by_William_Henry_Prior.jpg"},
+      citas: [
+        "Parecía haber nevado carteles de «Se alquila».",
+        "Me fui a la cama lleno de vastas intenciones respecto del día siguiente y de mi capítulo sin igual.",
+        "¡Que se encuentren en temporada en alguna parte!"
+      ],
+      archivos: {"epub": "libros/dickens-fuera-de-temporada.epub", "pdf": "libros/dickens-fuera-de-temporada.pdf"},
+      fuente: {"texto": "Out of the Season. Household Words, XIII, núm. 327, 28 de junio de 1856, pp. 553–556.", "url": "https://archive.org/details/householdwords13dick"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del inglés, cotejada con el fascículo de 1856.", "en": "Complete Spanish translation checked against the 1856 issue."},
+      parecidos: ["dickens-nuestro-balneario-frances", "dickens-unos-convencionalismos", "dickens-el-cuento-del-colegial"]
+    },
+    {
+      id: "dickens-la-patente-de-un-pobre",
+      titulo: "La patente de un pobre",
+      autor: "Charles Dickens",
+      anio: "1850",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Después de veinte años de trabajo, un herrero de Birmingham acaba un invento y viaja a Londres para patentarlo. Basta una semana, calcula. Pero, para que le permitan aprovechar el fruto de su trabajo, tendrá que gastar buena parte de sus ahorros en oficinas que vuelven a pedirle el mismo papel.", "en": "After twenty years of work, a Birmingham smith finishes his invention and goes to London to patent it. A week should do. But before he can profit from his work, he must spend much of his savings in offices that keep asking for the same piece of paper."},
+      porque: {"es": "El Viejo John lleva la cuenta de cada penique, pero cuenta también quién le ayudó y quién ni siquiera le dio las gracias. El contraste entre sus maneras y las de los funcionarios le da filo a la sátira.", "en": "Old John keeps count of every penny, and remembers who helped him and who never even said thank you. The contrast between his manners and those of the officials gives the satire its edge."},
+      imagen: {"src": "img/portadas/dickens-la-patente-de-un-pobre.jpg", "credito": {"es": "James McNeill Whistler, The Blacksmith (1895–96), The Metropolitan Museum of Art.", "en": "James McNeill Whistler, The Blacksmith (1895–96), The Metropolitan Museum of Art."}, "url": "https://commons.wikimedia.org/wiki/File:The_Blacksmith_MET_DP814064.jpg"},
+      citas: [
+        "Empezaba a desanimarme.",
+        "Se me habían agotado la paciencia y el bolsillo.",
+        "Empecé con la reina en el trono."
+      ],
+      archivos: {"epub": "libros/dickens-la-patente-de-un-pobre.epub", "pdf": "libros/dickens-la-patente-de-un-pobre.pdf"},
+      fuente: {"texto": "A Poor Man’s Tale of a Patent. Household Words, II, núm. 30, 19 de octubre de 1850, pp. 73–75.", "url": "https://archive.org/details/householdwords02dicklond"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del inglés.", "en": "Complete Spanish translation."},
+      parecidos: ["dickens-nuestro-balneario-frances", "dickens-unos-convencionalismos", "dickens-una-visita-al-asilo-de-pobres"]
     }
   ],
 
@@ -35904,6 +35970,8 @@ window.FENIX = {
     { id: "juan-de-la-cruz-poesias", porque: "el índice solo cruza con las «Poesías» de Juan Ramón Jiménez, otra obra" }
   ],
   distintos: [
+    {"ids": ["dickens-la-patente-de-un-pobre", "dickens-una-visita-al-asilo-de-pobres"], "porque": "Dos textos autónomos: A Poor Man’s Tale of a Patent, Household Words II, n.º 30, 19-X-1850, pp. 73–75; A Walk in a Workhouse, Household Words I, n.º 9, 25-V-1850, pp. 204–207."},
+    {"ids": ["dickens-la-patente-de-un-pobre", "dickens-los-siete-viajeros-pobres"], "porque": "Dos textos autónomos: A Poor Man’s Tale of a Patent, Household Words II, n.º 30, 19-X-1850, pp. 73–75; The Seven Poor Travellers, extraordinario navideño de Household Words, 14-XII-1854 (versión autónoma posterior de tres capítulos)."},
     {"ids": ["goldsmith-sobre-el-vestir", "goldsmith-uso-del-lenguaje"], "porque": "Ensayos autónomos: On Dress, The Bee II, 13-X-1759; On the Use of Language, The Bee III, 20-X-1759 (ed. Sharpe 1819, pp. 24–30 y 44–51)."},
     {"ids": ["andersen-la-vieja-lapida", "andersen-el-ultimo-sueno-del-viejo-roble"], "porque": "Dos cuentos daneses distintos: Den gamle Liigsteen (1852), sobre una lápida y sus difuntos, frente a Det gamle Egetræes sidste Drøm (1858), sobre el sueño de un roble."},
     {"ids": ["quiroga-el-hombre-muerto", "quiroga-cuentos-de-amor-de-locura-y-de-muerte"], "porque": "El hombre muerto apareció en 1920 y se recogió en Los desterrados (1926); no figura entre los dieciocho relatos de Cuentos de amor de locura y de muerte del testigo de 1918."},

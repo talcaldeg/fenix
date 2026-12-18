@@ -885,6 +885,9 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [El vendedor de pararrayos - Herman Melville (1854)](https://talcaldeg.github.io/fenix/libro/melville-el-vendedor-de-pararrayos/) - En plena tormenta, un desconocido llama a la puerta. Descarga gratuita en EPUB y PDF.
 - [Cuento de escuela - Machado de Assis (1884)](https://talcaldeg.github.io/fenix/libro/machado-cuento-de-escuela/) - Río de Janeiro, mayo de 1840. Descarga gratuita en EPUB y PDF.
 - [El préstamo - Machado de Assis (1882)](https://talcaldeg.github.io/fenix/libro/machado-el-prestamo/) - Custodio entra en una notaría de Río de Janeiro en busca de capital para una fábrica de agujas. Descarga gratuita en EPUB y PDF.
+- [El príncipe Bull - Charles Dickens (1855)](https://talcaldeg.github.io/fenix/libro/dickens-el-principe-bull/) - El príncipe Bull tiene un país próspero y una madrina que malogra cuanto toca. Descarga gratuita en EPUB y PDF.
+- [Fuera de temporada - Charles Dickens (1856)](https://talcaldeg.github.io/fenix/libro/dickens-fuera-de-temporada/) - Tres días solo en un balneario vacío deberían bastar para escribir un capítulo extraordinario. Descarga gratuita en EPUB y PDF.
+- [La patente de un pobre - Charles Dickens (1850)](https://talcaldeg.github.io/fenix/libro/dickens-la-patente-de-un-pobre/) - Después de veinte años de trabajo, un herrero de Birmingham acaba un invento y viaja a Londres para patentarlo. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 

@@ -10902,6 +10902,36 @@
    "portada": "img/portadas/machado-el-prestamo.jpg"
   },
   {
+   "id": "dickens-el-principe-bull",
+   "idioma": "es",
+   "titulo": "El príncipe Bull",
+   "autor": "Charles Dickens",
+   "epub": "libros/dickens-el-principe-bull.epub",
+   "bytes": 528944,
+   "sha": "4452e27980ca7d6084447fd3504e2339236c916c10f3addf570d859124669219",
+   "portada": "img/portadas/dickens-el-principe-bull.jpg"
+  },
+  {
+   "id": "dickens-fuera-de-temporada",
+   "idioma": "es",
+   "titulo": "Fuera de temporada",
+   "autor": "Charles Dickens",
+   "epub": "libros/dickens-fuera-de-temporada.epub",
+   "bytes": 390738,
+   "sha": "b2431af218f6aa888035d59e4572fcacc98ae1830211183b210c0a3d33460902",
+   "portada": "img/portadas/dickens-fuera-de-temporada.jpg"
+  },
+  {
+   "id": "dickens-la-patente-de-un-pobre",
+   "idioma": "es",
+   "titulo": "La patente de un pobre",
+   "autor": "Charles Dickens",
+   "epub": "libros/dickens-la-patente-de-un-pobre.epub",
+   "bytes": 420586,
+   "sha": "2bb637ffe4596dab2cd4c7e639670de96fc59c52b9507770e504442a8b234bd2",
+   "portada": "img/portadas/dickens-la-patente-de-un-pobre.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
