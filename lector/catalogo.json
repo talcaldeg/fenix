@@ -10832,6 +10832,36 @@
    "portada": "img/portadas/irving-un-domingo-en-londres.jpg"
   },
   {
+   "id": "goldsmith-estampa-nocturna",
+   "idioma": "es",
+   "titulo": "Estampa nocturna de la ciudad",
+   "autor": "Oliver Goldsmith",
+   "epub": "libros/goldsmith-estampa-nocturna.epub",
+   "bytes": 451280,
+   "sha": "7b05187dbab85ddd287090ed555dcdcc420f3214ce4854a08ddc1f45a1969b4b",
+   "portada": "img/portadas/goldsmith-estampa-nocturna.jpg"
+  },
+  {
+   "id": "goldsmith-opera-inglaterra",
+   "idioma": "es",
+   "titulo": "De la ópera en Inglaterra",
+   "autor": "Oliver Goldsmith",
+   "epub": "libros/goldsmith-opera-inglaterra.epub",
+   "bytes": 457687,
+   "sha": "e13c8d57af14040e3f6b87e127d6717a20a35730ed162f3a79eaf9432c66e4fd",
+   "portada": "img/portadas/goldsmith-opera-inglaterra.jpg"
+  },
+  {
+   "id": "dickens-el-cuento-del-colegial",
+   "idioma": "es",
+   "titulo": "El cuento del colegial",
+   "autor": "Charles Dickens",
+   "epub": "libros/dickens-el-cuento-del-colegial.epub",
+   "bytes": 385793,
+   "sha": "1876abf6e9b9881129bbb12721688d01481397bd5790d7b923b537ea26b0cb31",
+   "portada": "img/portadas/dickens-el-cuento-del-colegial.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",

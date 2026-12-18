@@ -35628,6 +35628,72 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Traducción íntegra de la pieza, que se presenta separada del resto de The Sketch Book.", "en": "Complete translation of the sketch, presented separately from the rest of The Sketch Book."},
       parecidos: ["irving-rip-van-winkle", "gaskell-la-historia-de-la-vieja-ninera", "goldsmith-the-vicar-of-wakefield"]
+    },
+    {
+      id: "goldsmith-estampa-nocturna",
+      titulo: "Estampa nocturna de la ciudad",
+      autor: "Oliver Goldsmith",
+      anio: "1759",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Al dar las dos, un paseante recorre las calles casi vacías. La oscuridad deja a la vista la miseria que escondía el bullicio de la ciudad.", "en": "At two o’clock a walker crosses the nearly empty streets. Darkness brings out the poverty that the city’s bustle had concealed."},
+      porque: {"es": "Goldsmith cambia el punto de vista: la ciudad callada permite escuchar a quienes el día deja fuera.", "en": "Goldsmith shifts the point of view: the quiet city draws attention to people who are ignored by day."},
+      imagen: {"src": "img/portadas/goldsmith-estampa-nocturna.jpg", "credito": {"es": "John Atkinson Grimshaw, Reflejos en el Támesis, Westminster (1880), Leeds Art Gallery. Cubierta contextual; dominio público.", "en": "John Atkinson Grimshaw, Reflections on the Thames, Westminster (1880), Leeds Art Gallery. Contextual cover; public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Reflections_on_the_Thames,_Westminster_-_Grimshaw,_John_Atkinson.jpg"},
+      citas: [
+        "¡Qué oscuridad pesa sobre todo!",
+        "El mundo les dará reproches, pero no les dará alivio.",
+        "nunca se rinde, sino que añade con descaro la impudencia a la impostura."
+      ],
+      archivos: {"epub": "libros/goldsmith-estampa-nocturna.epub", "pdf": "libros/goldsmith-estampa-nocturna.pdf"},
+      fuente: {"texto": "Oliver Goldsmith, A City Night-Piece, The Bee IV, 27 de octubre de 1759; texto de The Bee: A Collection of Essays, John Sharpe, Londres, 1819, pp. 81–84.", "url": "https://archive.org/details/beecollectionofe00gold"},
+      delibris: null,
+      editorial: {"es": "Traducción completa del ensayo, incluido el adiós final.", "en": "Complete translation of the essay, including the closing farewell."},
+      parecidos: ["goldsmith-the-deserted-village", "goldsmith-the-vicar-of-wakefield", "irving-rip-van-winkle"]
+    },
+    {
+      id: "goldsmith-opera-inglaterra",
+      titulo: "De la ópera en Inglaterra",
+      autor: "Oliver Goldsmith",
+      anio: "1759",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "La ópera italiana está perdiendo público en Londres. Goldsmith cuenta lo que oye, lo que ve y lo que cambiaría.", "en": "Italian opera is losing its London audience. Goldsmith describes what he hears, what he sees, and what he would change."},
+      porque: {"es": "Una crítica musical que distingue entre impresionar al público y darle ganas de volver.", "en": "A piece of music criticism that distinguishes impressing the audience from making it want to come back."},
+      imagen: {"src": "img/portadas/goldsmith-opera-inglaterra.jpg", "credito": {"es": "Thomas Rowlandson y Auguste Charles Pugin, Opera House, 1809, Microcosm of London, lám. 59. The Metropolitan Museum of Art, 59.533.1671(35), dominio público. Estampa posterior a la crónica.", "en": "Thomas Rowlandson and Auguste Charles Pugin, Opera House, 1809, Microcosm of London, pl. 59. The Metropolitan Museum of Art, 59.533.1671(35), public domain. Print made after the essay."}, "url": "https://commons.wikimedia.org/wiki/File:Opera_House_MET_DP880678.jpg"},
+      citas: [
+        "El auge y la caída de nuestras diversiones se parecen mucho a los de un imperio.",
+        "Tales trucos no son música.",
+        "Este modo sencillo tiene más poder de lo que comúnmente se imagina."
+      ],
+      archivos: {"epub": "libros/goldsmith-opera-inglaterra.epub", "pdf": "libros/goldsmith-opera-inglaterra.pdf"},
+      fuente: {"texto": "Oliver Goldsmith, Of the Opera in England, The Bee VIII, 24 de noviembre de 1759; edición de trabajo The Bee: A Collection of Essays, John Sharpe, Londres, 1819, pp. 171–174.", "url": "https://archive.org/details/beecollectionofe00gold/page/171/mode/2up"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del ensayo que cierra el número VIII de The Bee.", "en": "Complete translation of the essay that closes The Bee, No. VIII."},
+      parecidos: ["goldsmith-the-deserted-village", "goldsmith-the-vicar-of-wakefield", "irving-rip-van-winkle"]
+    },
+    {
+      id: "dickens-el-cuento-del-colegial",
+      titulo: "El cuento del colegial",
+      autor: "Charles Dickens",
+      anio: "1853",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Los muchachos de un internado toman por traición que su antiguo compañero Cheeseman acepte un puesto de maestro de latín. Mientras ellos fundan una sociedad contra él, Jane, que cuida la ropa del colegio, se mantiene de su lado.", "en": "At a boarding school, the boys see it as betrayal when their former schoolmate Cheeseman takes a job as a Latin master. As they form a society against him, Jane, who looks after their clothes, stands by him."},
+      porque: {"es": "Toda la historia pasa por la voz de un alumno. La importancia que se da la Sociedad hace visibles cosas que a sus propios miembros se les escapan.", "en": "The entire tale is told by a pupil. The Society’s self-importance reveals things its own members miss."},
+      imagen: {"src": "img/portadas/dickens-el-cuento-del-colegial.jpg", "credito": {"es": "Thomas George Webster, A Village School. Haworth Art Gallery, HAG2. Cubierta contextual; dominio público.", "en": "Thomas George Webster, A Village School. Haworth Art Gallery, HAG2. Contextual cover; public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Thomas_George_Webster_(1800-1886)_-_A_Village_School_-_HAG2_-_Haworth_Art_Gallery.jpg"},
+      citas: [
+        "El viejo Cheeseman no era todavía segundo maestro de latín.",
+        "Jane era amiga del viejo Cheeseman.",
+        "¡Mis queridos compañeros y viejos amigos!"
+      ],
+      archivos: {"epub": "libros/dickens-el-cuento-del-colegial.epub", "pdf": "libros/dickens-el-cuento-del-colegial.pdf"},
+      fuente: {"texto": "Charles Dickens, The Schoolboy’s Story, Another Round of Stories by the Christmas Fire, extraordinario de Household Words, Navidad de 1853, pp. 1–5.", "url": "https://commons.wikimedia.org/wiki/File:HOUSEHOLD_WORDS_CHRISTMAS_STORIES(1851-1858)_(IA_dli.bengal.10689.13651).pdf"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra de la primera edición, con nota editorial.", "en": "Complete translation of the first edition, with an editorial note."},
+      parecidos: ["irving-rip-van-winkle", "irving-cuentos-de-la-alhambra", "ohenry-el-pendulo"]
     }
   ],
 
