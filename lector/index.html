@@ -60,7 +60,7 @@ header.barra{position:sticky; top:0; z-index:20; height:calc(var(--barra) + var(
   border-radius:999px; padding:8px 16px; cursor:pointer; text-decoration:none; font-size:16px; line-height:1.2; min-height:40px}
 .btn.prim{background:var(--acento); color:var(--acento-ink); border-color:transparent}
 .btn.peligro{color:#fff; background:#a3302a; border-color:transparent}
-.btn:disabled{opacity:.55; cursor:default}
+.btn:is(:disabled,[aria-disabled="true"]){opacity:.55; cursor:default}
 
 /* ---------- biblioteca ---------- */
 main.biblio{max-width:1100px; margin:0 auto; padding:18px 16px 60px}
@@ -156,6 +156,8 @@ main.biblio{max-width:1100px; margin:0 auto; padding:18px 16px 60px}
 #texto *{color:inherit !important; background-color:transparent !important; max-width:100%}
 #texto a{color:var(--vino) !important}
 #texto img,#texto svg{height:auto; max-height:var(--alto-pag); object-fit:contain}
+/* Las figuras flotantes de algunos EPUB bloquean el cálculo de columnas estrechas. */
+#texto .lx-cap :is(div,figure,p,img,svg){float:none !important}
 #texto table{display:block; overflow-x:auto}
 #texto pre{white-space:pre-wrap}
 #texto p,#texto li,#texto blockquote{line-height:var(--interlineado) !important}
@@ -258,9 +260,29 @@ label.campo > span{display:block; font-size:15px; color:var(--muted); margin-bot
   padding:12px 14px; box-shadow:0 8px 30px rgba(0,0,0,.28); font-size:17px; max-height:50vh; overflow:auto}
 #nota-flotante .acciones{display:flex; gap:10px; margin-top:8px}
 #nota-flotante .acciones button{border:0; background:none; color:var(--vino); cursor:pointer; text-decoration:underline; padding:2px; font-size:15px}
-#toast{position:fixed; left:50%; transform:translateX(-50%); top:calc(var(--barra) + var(--sa-t) + 10px); z-index:40; background:var(--ink); color:var(--bg); padding:10px 16px;
-  border-radius:12px; max-width:calc(100vw - 32px); font-size:16px; box-shadow:0 6px 24px rgba(0,0,0,.3)}
-.carga{position:fixed; inset:0; z-index:50; display:grid; place-items:center; background:rgba(10,6,4,.45); color:#fff; font-size:18px}
+.avisos{position:fixed; z-index:40; inset-inline-end:max(16px, calc(var(--sa-r) + 8px));
+  inset-block-start:calc(var(--barra) + var(--sa-t) + 12px); width:380px;
+  max-width:calc(100% - max(16px, calc(var(--sa-r) + 8px)) - max(16px, calc(var(--sa-l) + 8px)));
+  display:grid; gap:8px; pointer-events:none; user-select:none; font:14px/1.45 system-ui,sans-serif}
+.aviso-lector{--tono:var(--oro); display:grid; grid-template-columns:32px minmax(0,1fr) auto; gap:10px; align-items:start;
+  background:var(--card); color:var(--ink); border:1px solid var(--line); border-inline-start:3px solid var(--tono); border-radius:14px;
+  padding:12px; box-shadow:0 6px 24px rgba(28,17,10,.19)}
+#toast{animation:entrada-aviso 160ms ease-out}
+#toast[data-tipo="error"]{--tono:var(--vino)}
+.aviso-icono{display:grid; place-items:center; width:32px; height:32px; border-radius:9px; background:var(--chip);
+  color:var(--tono); font-size:16px; font-weight:700}
+.aviso-titulo{display:block; font-weight:700; overflow-wrap:anywhere}
+.aviso-detalle{display:block; margin-block-start:3px; color:var(--muted); overflow-wrap:anywhere}
+.aviso-cuerpo{align-self:center; min-width:0}
+.aviso-cerrar,.aviso-accion{min-height:44px; border:0; border-radius:8px; cursor:pointer; touch-action:manipulation; pointer-events:auto}
+.aviso-cerrar{min-width:44px; margin:-6px -6px -6px 0; background:transparent; color:var(--muted); font-size:22px}
+.aviso-cerrar:hover{background:var(--chip)}
+.aviso-accion{margin-block-start:8px; padding:0 12px; background:var(--acento); color:var(--acento-ink); font-weight:650}
+.carga .aviso-icono::before{content:""; width:13px; height:13px; border:2px solid currentColor; border-inline-end-color:transparent;
+  border-radius:50%; animation:giro-aviso .8s linear infinite}
+@keyframes entrada-aviso{from{opacity:0; transform:translateY(-5px)}}
+@keyframes giro-aviso{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){#toast,.carga .aviso-icono::before{animation:none}}
 
 @media (max-width:620px){
   .estante{grid-template-columns:repeat(auto-fill, minmax(110px, 1fr)); gap:14px}
@@ -369,7 +391,23 @@ h2{break-after:avoid; page-break-after:avoid}
   <button type="button" data-accion="copiar">Copiar</button>
 </div>
 <div id="nota-flotante" hidden></div>
-<div id="toast" hidden role="status"></div>
+<div class="avisos">
+  <div id="toast" class="aviso-lector" hidden>
+    <span id="avisoIcono" class="aviso-icono" aria-hidden="true"></span>
+    <div class="aviso-cuerpo">
+      <strong id="avisoTitulo" class="aviso-titulo"></strong>
+      <span id="avisoDetalle" class="aviso-detalle" hidden></span>
+      <button id="avisoAccion" class="aviso-accion" type="button" hidden></button>
+    </div>
+    <button id="avisoCerrar" class="aviso-cerrar" type="button" aria-label="Cerrar aviso">×</button>
+  </div>
+  <div id="carga" class="aviso-lector carga" hidden>
+    <span class="aviso-icono" aria-hidden="true"></span>
+    <div id="cargaTexto" class="aviso-cuerpo aviso-titulo"></div>
+  </div>
+</div>
+<div id="anuncioLector" class="oculto" role="status" aria-atomic="true"></div>
+<div id="anuncioCarga" class="oculto" role="status" aria-atomic="true"></div>
 
 <dialog id="dlgIndice" class="panel" aria-labelledby="dlgIndiceTitulo"><div class="dlg-cab"><h2 id="dlgIndiceTitulo">Índice</h2><button class="icono" type="button" data-cerrar aria-label="Cerrar">✕</button></div><div class="dlg-cuerpo indice" id="indice"></div></dialog>
 <dialog id="dlgBuscar" class="panel" aria-labelledby="dlgBuscarTitulo"><div class="dlg-cab"><h2 id="dlgBuscarTitulo">Buscar en el libro</h2><button class="icono" type="button" data-cerrar aria-label="Cerrar">✕</button></div><div class="dlg-cuerpo"><form id="formBuscar"><input class="buscar" id="buscarTexto" type="search" placeholder="Palabra o frase" aria-label="Palabra o frase" enterkeyhint="search" autocomplete="off"></form><p class="etq" id="buscarEstado" aria-live="polite"></p><ol class="resultados" id="buscarLista"></ol></div></dialog>
