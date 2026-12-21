@@ -138,6 +138,15 @@
       borrar: (s, k) => tx(s, "readwrite", st => st.delete(k)),
       leerLibro: id => tx(["libros", "archivos"], "readonly", (l, a) => [l.get(id), a.get(id)])
         .then(([libro, archivo]) => [libro.result, archivo.result]),
+      // El estante que se lee al cerrar ya recibe el avance. Si llegó una edición nueva
+      // durante la lectura, se actualizan solo estos dos campos de la ficha vigente.
+      guardarAvance: (estado, avance) => tx(["estado", "libros"], "readwrite", (e, l) => {
+        e.put(estado);
+        const r = l.get(estado.id);
+        r.onsuccess = () => {
+          if (r.result) l.put({ ...r.result, leido: estado.modificado, avance });
+        };
+      }),
       // Libro y archivo juntos: o quedan los dos o ninguno (una versión nueva a medias no reemplaza a la vieja).
       ponerLibro: (libro, blob) => tx(["libros", "archivos"], "readwrite", (l, a) => { l.put(libro); if (blob) a.put({ id: libro.id, blob }); }),
       borrarLibro: id => tx(["libros", "archivos"], "readwrite", (l, a) => { l.delete(id); a.delete(id); }),
@@ -167,12 +176,13 @@
 
   let workerEpub, abrirZipN = 0;
   const zipsPendientes = new Map();
-  function descomprimirEnSegundoPlano(blob){
+  function descomprimirEnSegundoPlano(blob, validar){
     if (!workerEpub) {
       workerEpub = new Worker("epub-worker.js");
-      workerEpub.onmessage = ({ data: { id, zip } }) => {
+      workerEpub.onmessage = ({ data }) => {
+        const { id } = data;
         const pendiente = zipsPendientes.get(id);
-        if (pendiente) { zipsPendientes.delete(id); pendiente.resolve(zip); }
+        if (pendiente) { zipsPendientes.delete(id); pendiente.resolve(data); }
       };
       workerEpub.onerror = workerEpub.onmessageerror = () => {
         workerEpub.terminate();
@@ -184,29 +194,57 @@
     const id = ++abrirZipN;
     return new Promise((resolve, reject) => {
       zipsPendientes.set(id, { resolve, reject });
-      try { workerEpub.postMessage({ id, blob }); }
+      try { workerEpub.postMessage({ id, blob, validar }); }
       catch (e) { zipsPendientes.delete(id); reject(e); }
     });
   }
-  async function leerEpub(blob){
-    let zip;
+  async function leerEpub(blob, validar = false){
+    let zip, tamanos, datos;
     try {
       // Los archivos chicos se abren sin el costo de iniciar un worker en el primer uso.
-      if (blob.size < 1024 * 1024) zip = fflate.unzipSync(new Uint8Array(await blob.arrayBuffer()));
-      else {
-        try { zip = await descomprimirEnSegundoPlano(blob); }
+      if (blob.size < 256 * 1024) zip = fflate.unzipSync(new Uint8Array(await blob.arrayBuffer()));
+      else if (!validar && !workerEpub && blob.size < 1024 * 1024) {
+        datos = new Uint8Array(await blob.arrayBuffer());
+        tamanos = new Map();
+        zip = fflate.unzipSync(datos, { filter: f => {
+          tamanos.set(f.name, f.originalSize);
+          return /\.(xml|opf|ncx|css)$/i.test(f.name);
+        } });
+      } else {
+        try { ({ zip, tamanos, datos } = await descomprimirEnSegundoPlano(blob, validar)); }
         catch { zip = fflate.unzipSync(new Uint8Array(await blob.arrayBuffer())); }
       }
     } catch {}
     if (!zip) throw new Error("El archivo no es un EPUB válido (no se pudo abrir el zip).");
+    tamanos ||= new Map(Object.keys(zip).map(k => [k, zip[k].length]));
     const dec = new TextDecoder("utf-8");
-    const rutas = new Map(Object.keys(zip).map(k => [k.toLowerCase(), k]));
-    const bytes = ruta => {
+    const rutas = new Map([...tamanos.keys()].map(k => [k.toLowerCase(), k]));
+    const nombre = ruta => {
       if (typeof ruta !== "string" || !ruta) return;
-      let decodificada = ruta;
-      try { decodificada = decodeURI(ruta); } catch {}
-      const k = [ruta, decodificada, rutas.get(ruta.toLowerCase())].find(x => x && Object.hasOwn(zip, x));
-      return k ? zip[k] : undefined;
+      if (tamanos.has(ruta)) return ruta;
+      try { const k = decodeURI(ruta); if (tamanos.has(k)) return k; } catch {}
+      return rutas.get(ruta.toLowerCase());
+    };
+    // El directorio del ZIP ya da el tamaño de cada capítulo para el progreso. Extraer solo
+    // lo que se muestra evita inflar cientos de imágenes y capítulos antes de la primera página.
+    const extraer = lista => {
+      if (!datos) return;
+      const faltan = new Set(lista.map(nombre).filter(k => k && !Object.hasOwn(zip, k)));
+      if (!faltan.size) return;
+      let partes;
+      try { partes = fflate.unzipSync(datos, { filter: f => faltan.has(f.name) }); }
+      catch (e) {
+        // Un recurso dañado en una precarga no impide extraer el resto uno a uno.
+        if (faltan.size > 1) return;
+        throw e;
+      }
+      for (const k of faltan) if (Object.hasOwn(partes, k)) zip[k] = partes[k];
+    };
+    const bytes = ruta => {
+      const k = nombre(ruta);
+      if (!k) return;
+      if (!Object.hasOwn(zip, k)) extraer([k]);
+      return Object.hasOwn(zip, k) ? zip[k] : undefined;
     };
     const txt = ruta => { const b = bytes(ruta); if (!b) throw new Error("Falta " + ruta + " dentro del EPUB."); return dec.decode(b); };
     const cont = xml(txt("META-INF/container.xml"));
@@ -225,9 +263,12 @@
     }
     const spineEl = porTag(opf, "spine")[0];
     const spine = porTag(opf, "itemref").map(r => manifiesto[r.getAttribute("idref")])
-      .filter(it => it && /x?html|xml/.test(it.tipo) && bytes(it.href))
-      .map(it => ({ href: it.href, tipo: it.tipo, tam: bytes(it.href).length }));
+      .filter(it => it && /x?html|xml/.test(it.tipo) && nombre(it.href))
+      .map(it => ({ href: it.href, tipo: it.tipo, tam: tamanos.get(nombre(it.href)) }));
     if (!spine.length) throw new Error("El EPUB no trae capítulos legibles.");
+    // La posición de cada capítulo en la barra es fija, aun cuando cambie el tamaño de letra.
+    let total = 0;
+    for (const s of spine) { s.inicio = total; total += s.tam || 1; }
     // Portada: properties="cover-image" (EPUB 3) o <meta name="cover"> (EPUB 2).
     let portada = Object.values(manifiesto).find(it => /cover-image/.test(it.props));
     if (!portada) { const m = porTag(opf, "meta").find(m => m.getAttribute("name") === "cover"); if (m) portada = manifiesto[m.getAttribute("content")]; }
@@ -262,7 +303,8 @@
     return {
       titulo: md("title")[0] || "Sin título", autor: md("creator").join(", "), idioma: (md("language")[0] || "").slice(0, 5),
       ident, modificado: (porTag(opf, "meta").find(m => m.getAttribute("property") === "dcterms:modified") || {}).textContent || "",
-      spine, toc, portada: portada ? portada.href : "", bytes, txt,
+      spine, total, toc, portada: portada ? portada.href : "", bytes, txt, extraer,
+      pesoMaximo: (datos?.byteLength || 0) + [...tamanos.values()].reduce((a, b) => a + b, 0),
     };
   }
 
@@ -336,7 +378,7 @@
   let registroEpub = Promise.resolve();
   async function guardarEpub(archivo, origen){
     const epub = archivo.slice(0, archivo.size, "application/epub+zip");
-    const [ep, sha] = await Promise.all([leerEpub(epub), origen.sha || epub.arrayBuffer().then(sha256)]);
+    const [ep, sha] = await Promise.all([leerEpub(epub, !origen.sha), origen.sha || epub.arrayBuffer().then(sha256)]);
     // Dos importaciones pueden terminar de leer a la vez. La detección de duplicados y el
     // guardado se hacen en orden para que la segunda vea lo que guardó la primera.
     const registro = registroEpub.then(() => registrarEpub(epub, origen, ep, sha));
@@ -355,15 +397,18 @@
     // El id sale del identificador (o título y autor): el mismo libro tiene el mismo id en todos los dispositivos.
     const huellaId = previo || fenix ? "" : await sha256(new TextEncoder().encode((origen.bilingue ? "bil|" : "") + (ep.ident || clave(ep.titulo + "|" + ep.autor))));
     const id = previo ? previo.id : fenix ? idFenix(fenix) : "ep-" + (huellaId ? huellaId.slice(0, 16) : nuevoId());
-    const muestra = ep.spine.slice(0, 12).map(s => { try { return ep.txt(s.href); } catch { return ""; } }).join("");
+    const muestra = ep.spine.slice(0, 12);
+    ep.extraer([...muestra.map(s => s.href), ep.portada]);
     const libro = {
       id, titulo: ep.titulo, autor: ep.autor, idioma: ep.idioma, ident: ep.ident, sha, bytes: archivo.size,
-      fenix, shaFenix: origen.shaFenix || (previo?.sha === sha ? previo.shaFenix : ""), origen: fenix ? "fenix" : "archivo", bilingue: /class="[^"]*\borig\b/.test(muestra),
+      fenix, shaFenix: origen.shaFenix || (previo?.sha === sha ? previo.shaFenix : ""), origen: fenix ? "fenix" : "archivo",
+      bilingue: muestra.some(s => /class="[^"]*\borig\b/.test(ep.txt(s.href))),
       portada: await portadaChica(ep), agregado: previo ? previo.agregado : Date.now(), actualizado: Date.now(),
       version: (previo ? (previo.version || 1) + (previo.sha !== sha ? 1 : 0) : 1), driveId: previo && previo.sha === sha ? previo.driveId : "",
       leido: previo ? previo.leido : 0, avance: previo ? previo.avance : 0, nuevaVersion: !!previo && previo.sha !== sha,
     };
     await DB.ponerLibro(libro, archivo);
+    recordarEpub(libro, ep);
     const borrados = await conf.leer("borrados", {});
     if (borrados[id]) { delete borrados[id]; await conf.poner("borrados", borrados); }
     Nube.pendiente();
@@ -502,6 +547,7 @@
   async function eliminarLibro(l){
     if (!await confirmar("Eliminar libro", `¿Eliminar «${l.titulo}» de este dispositivo${Nube.activa() ? " y de tu nube" : ""}? Tus marcadores y notas se guardan por si lo vuelves a agregar.`)) return;
     await DB.borrarLibro(l.id);
+    if (reciente?.id === l.id) reciente = null;
     const borrados = await conf.leer("borrados", {});
     borrados[l.id] = Date.now();
     await conf.poner("borrados", borrados);
@@ -511,22 +557,51 @@
   }
 
   // ---------- biblioteca ----------
-  const urlsPortada = [];
+  // Mostrar primero las filas que caben en pantalla. Al filtrar o cambiar de vista,
+  // el siguiente tramo comprueba si su lista sigue vigente antes de tocar el DOM.
+  function porTramos(items, vigente, pintar, terminar){
+    let i = 0;
+    function tramo(){
+      if (!vigente()) return;
+      const hasta = Math.min(i + 24, items.length), plazo = performance.now() + 6;
+      while (i < hasta) {
+        pintar(items[i++]);
+        if (i >= 12 && i % 6 === 0 && performance.now() >= plazo) break;
+      }
+      if (i < items.length) requestAnimationFrame(tramo);
+      else terminar?.();
+    }
+    tramo();
+  }
+
+  const tarjetas = new Map();
   let librosLocales = new Map(), fichasLocales = [], bibliotecaN = 0;
   function tarjeta(l){
+    const anterior = tarjetas.get(l.id);
+    const pct = Math.round((l.avance || 0) * 100);
+    if (anterior && anterior.actualizado === l.actualizado && anterior.pct === pct &&
+        anterior.nuevaVersion === l.nuevaVersion) return anterior.b;
+    if (anterior) quitarTarjeta(l.id, anterior);
     const b = document.createElement("div");
     b.className = "tarjeta"; b.dataset.id = l.id;
     let img = `<span class="sin">${esc(l.titulo)}</span>`;
-    if (l.portada) { const u = URL.createObjectURL(l.portada); urlsPortada.push(u); img = `<img alt="" loading="lazy" decoding="async" src="${u}">`; }
-    const pct = Math.round((l.avance || 0) * 100);
+    const url = l.portada && URL.createObjectURL(l.portada);
+    if (url) img = `<img alt="" loading="lazy" decoding="async" src="${url}">`;
     b.innerHTML = `<button class="abrir-tarjeta" type="button" aria-label="Leer ${esc(l.titulo)}">
       <span class="tapa">${img}</span><span class="t">${esc(l.titulo)}</span><span class="a">${esc(l.autor)}</span>
       <span class="avance" title="${pct} % leído"><i style="width:${pct}%"></i></span>
       <span class="chips">${pct ? `<span class="chip">${pct} %</span>` : ""}${l.bilingue ? `<span class="chip">Bilingüe</span>` : ""}${l.fenix ? `<span class="chip">Fénix</span>` : ""}${l.nuevaVersion ? `<span class="chip nuevo">Versión nueva</span>` : ""}</span></button>
       <button class="mas" type="button" aria-label="Opciones de ${esc(l.titulo)}">⋯</button>`;
-    b.querySelector(".abrir-tarjeta").onclick = () => abrirLibro(l.id);
-    b.querySelector(".mas").onclick = () => fichaLocal(l);
+    const id = l.id;
+    b.querySelector(".abrir-tarjeta").onclick = () => abrirLibro(id);
+    b.querySelector(".mas").onclick = () => fichaLocal(librosLocales.get(id));
+    tarjetas.set(id, { b, url, actualizado: l.actualizado, pct, nuevaVersion: l.nuevaVersion });
     return b;
+  }
+  function quitarTarjeta(id, t){
+    if (t.url) URL.revokeObjectURL(t.url);
+    t.b.remove();
+    tarjetas.delete(id);
   }
   async function pintarBiblioteca(){
     const n = ++bibliotecaN;
@@ -544,11 +619,17 @@
       if (l.fenix) librosLocales.set(idFenix(l.fenix), l);
     }
     libros.sort((a, b) => (b.leido || b.agregado) - (a.leido || a.agregado));
-    const est = $("#estante"); est.innerHTML = "";
-    urlsPortada.splice(0).forEach(u => URL.revokeObjectURL(u));
-    est.replaceChildren(...libros.map(tarjeta));
+    // Volver de leer normalmente solo cambia un libro. Conservar el resto, incluidas sus portadas.
+    for (const [id, t] of tarjetas) if (librosLocales.get(id)?.id !== id) quitarTarjeta(id, t);
+    const est = $("#estante");
+    let posicion = 0;
+    porTramos(libros, () => n === bibliotecaN && !$("#vistaBiblio").hidden, l => {
+      const b = tarjeta(l);
+      const siguiente = est.children[posicion++] || null;
+      if (b !== siguiente) est.insertBefore(b, siguiente);
+    });
     $("#estanteVacio").hidden = libros.length > 0;
-    if (APP) hito(`biblioteca ${libros.length}: ${libros.map(l => l.titulo).join(" | ")}`);
+    if (APP) hito(`biblioteca ${libros.length}`);
     pintarCatalogo();
     return libros;
   }
@@ -578,15 +659,14 @@
 
   let filtroCat = "", vistaCatalogo = 0, filtroT, catalogoIndexado, indiceCatalogo, catalogoPintado;
   async function pintarCatalogo(){
-    if ($("#secFenix").hidden) return;
+    if ($("#secFenix").hidden || $("#vistaBiblio").hidden) return;
     const revision = ++vistaCatalogo;
     const lista = $("#catalogo"), vacio = $("#catalogoVacio");
     lista.setAttribute("aria-busy", "true");
     const cat = await traerCatalogo();
     if (revision !== vistaCatalogo || $("#secFenix").hidden) return;
-    lista.removeAttribute("aria-busy");
-    const contenido = document.createDocumentFragment();
     if (!cat) {
+      lista.removeAttribute("aria-busy");
       catalogoPintado = null;
       lista.replaceChildren(); vacio.hidden = false;
       vacio.textContent = enLinea() ? "No se pudo cargar el catálogo. Vuelve a abrir esta pestaña para reintentar." : "Sin conexión: tus libros guardados siguen disponibles.";
@@ -594,29 +674,61 @@
       return;
     }
     const q = clave(filtroCat);
-    if (catalogoPintado?.cat === cat && catalogoPintado.locales === librosLocales && catalogoPintado.q === q) return;
-    catalogoPintado = { cat, locales: librosLocales, q };
+    if (catalogoPintado?.cat === cat && catalogoPintado.q === q) {
+      // Una descarga o el progreso de lectura no cambian el orden ni las imágenes.
+      if (catalogoPintado.locales !== librosLocales) {
+        for (const { boton, c } of catalogoPintado.filas) actualizarBoton(boton, c);
+        catalogoPintado.locales = librosLocales;
+      }
+      lista.removeAttribute("aria-busy");
+      return;
+    }
+    catalogoPintado = null;
     if (catalogoIndexado !== cat) {
       catalogoIndexado = cat;
       indiceCatalogo = cat.libros.map(c => ({ c, texto: clave(c.titulo + " " + c.autor) }));
     }
-    const items = indiceCatalogo.filter(e => e.texto.includes(q));
+    const items = q ? indiceCatalogo.filter(e => e.texto.includes(q)) : indiceCatalogo;
     vacio.hidden = items.length > 0; vacio.textContent = "Ningún libro coincide.";
     $("#catalogoCuenta").textContent = `${items.length} ${items.length === 1 ? "libro" : "libros"}`;
-    for (const { c } of items.slice(0, 400)) {
+    lista.replaceChildren();
+    const filas = [];
+    const vigente = () => revision === vistaCatalogo && !$("#vistaBiblio").hidden;
+    porTramos(items.slice(0, 400), vigente, ({ c }) => {
       const f = document.createElement("div"); f.className = "fila";
-      const ya = librosLocales.get(idFenix(c));
-      f.innerHTML = `${c.portada ? `<img alt="" loading="lazy" decoding="async" src="${SITIO}${esc(c.portada)}">` : `<div class="mini"></div>`}
+      // También los catálogos antiguos traen el JPG grande. Probar primero el WebP
+      // del sitio y conservar la portada original si aún no existe esa miniatura.
+      const mini = c.portada?.replace(/^img\/portadas\/([^/]+)\.jpg$/, "img/portadas/medio/$1.webp");
+      f.innerHTML = `${mini ? `<img alt="" loading="lazy" decoding="async" src="${SITIO}${esc(mini)}">` : `<div class="mini"></div>`}
         <div class="txt"><div class="t">${esc(c.titulo)}</div><div class="a">${esc(c.autor)}${c.idioma !== "es" ? " · " + esc(c.idioma.toUpperCase()) : ""}</div></div>
-        <button class="btn ${ya ? "" : "prim"}" type="button">${ya ? "Leer" : "Agregar"}</button>`;
+        <button class="btn" type="button"></button>`;
       const img = f.querySelector("img");
-      if (img) img.addEventListener("error", () => img.replaceWith(Object.assign(document.createElement("div"), { className: "mini" })), { once: true });
+      if (img) img.onerror = () => {
+        const original = SITIO + c.portada;
+        if (img.getAttribute("src") !== original) img.src = original;
+        else img.replaceWith(Object.assign(document.createElement("div"), { className: "mini" }));
+      };
       const boton = f.querySelector("button");
-      boton.setAttribute("aria-label", `${boton.textContent} ${c.titulo}`);
-      boton.onclick = () => ya ? abrirLibro(ya.id) : agregarDeFenix(c, false, boton);
-      contenido.append(f);
+      actualizarBoton(boton, c);
+      boton.onclick = () => {
+        const ya = librosLocales.get(idFenix(c));
+        return ya ? abrirLibro(ya.id) : agregarDeFenix(c, false, boton);
+      };
+      filas.push({ boton, c });
+      lista.append(f);
+    }, () => {
+      catalogoPintado = { cat, locales: librosLocales, q, filas };
+      lista.removeAttribute("aria-busy");
+    });
+  }
+  function actualizarBoton(boton, c){
+    const ya = librosLocales.has(idFenix(c));
+    const texto = ya ? "Leer" : "Agregar";
+    if (boton.textContent !== texto) {
+      boton.classList.toggle("prim", !ya);
+      boton.textContent = texto;
+      boton.setAttribute("aria-label", `${texto} ${c.titulo}`);
     }
-    lista.replaceChildren(contenido);
   }
   function pestana(cual, enfocar = false){
     const mios = cual === "mios";
@@ -645,8 +757,8 @@
     if (dir) { e.preventDefault(); pestana(dir, true); }
   });
   $("#buscarCat").addEventListener("input", e => {
-    filtroCat = e.target.value; vistaCatalogo++; clearTimeout(filtroT);
-    filtroT = setTimeout(pintarCatalogo, 90);
+    filtroCat = e.target.value; vistaCatalogo++; cancelAnimationFrame(filtroT);
+    filtroT = requestAnimationFrame(pintarCatalogo);
   });
 
   function pintarRed(){
@@ -705,9 +817,21 @@
   const barraAlto = () => $("#vistaLectura header").offsetHeight || 56;
 
   let abrirN = 0, aperturaEnCurso;
+  // Una sola edición reciente, sin DOM, direcciones blob ni datos del lector. La huella
+  // y la existencia del archivo se comprueban contra IndexedDB incluso al reabrir enseguida.
+  let reciente, soltarReciente;
+  function recordarEpub(libro, ep){
+    clearTimeout(soltarReciente);
+    reciente = null;
+    if (!libro.sha || ep.pesoMaximo > 72 * 1024 * 1024) return;
+    reciente = { id: libro.id, sha: libro.sha, ep };
+    soltarReciente = setTimeout(() => { reciente = null; }, 90000);
+  }
   async function prepararLibro(id){
     const [libro, arch] = await DB.leerLibro(id);
     if (!libro || !arch) throw new Error("Este libro ya no está en el dispositivo.");
+    if (reciente?.id === id && reciente.sha === libro.sha) return { libro, ep: reciente.ep };
+    reciente = null;
     return { libro, ep: await leerEpub(arch.blob) };
   }
   async function abrirLibro(id, ancla, preparado){
@@ -753,6 +877,7 @@
   // Se salta la portada y lo que no trae texto (la imagen de tapa no es un buen comienzo).
   function primerCapituloConTexto(){
     const sp = lectura.ep.spine;
+    lectura.ep.extraer(sp.slice(0, 4).map(s => s.href));
     for (let i = 0; i < Math.min(sp.length, 4); i++) {
       try { const t = lectura.ep.txt(sp[i].href).replace(/<[^>]+>/g, " "); if (norm(t).length > 200) return i; } catch {}
     }
@@ -761,7 +886,11 @@
   function cerrarLectura(pintar = true){
     if (!lectura) return;
     terminarVuelta();
+    clearTimeout(reajT);
+    clearTimeout(lectura.piesT);
+    gesto = null;
     guardarPosicion(true);
+    if (pintar) recordarEpub(lectura.libro, lectura.ep);
     for (const u of lectura.recursos.values()) URL.revokeObjectURL(u);
     lectura = null;
     $("#texto").innerHTML = "";
@@ -845,6 +974,9 @@
     for (const s of $$("style", doc)) css += cssAcotado(s.textContent, it.href) + "\n";
     const cuerpo = doc.body;
     $$(PROHIBIDOS, cuerpo).forEach(e => e.remove());
+    // Un solo recorrido del ZIP para las ilustraciones del capítulo, incluidas las de SVG.
+    const imagenes = $$("img, image", cuerpo).map(e => e.getAttribute("src") || e.getAttribute("href") || e.getAttribute("xlink:href"));
+    L.ep.extraer(imagenes.filter(s => s && !/^(data:|https?:)/i.test(s)).map(s => resolver(base, s).ruta));
     for (const e of [cuerpo, ...cuerpo.querySelectorAll("*")]) {
       for (const at of [...e.attributes]) {
         const n = at.name.toLowerCase();
@@ -889,7 +1021,7 @@
   }
   const NOMBRE_IDIOMA = { fr: "Original francés", en: "Original inglés", la: "Original latino", it: "Original italiano", de: "Original alemán", pt: "Original portugués", es: "Original" };
 
-  async function mostrarCapitulo(i, pagina, provisional = false){
+  async function mostrarCapitulo(i, pagina, provisional = false, destino = null){
     if (!provisional) terminarVuelta();
     const L = lectura; if (!L) return false;
     const cambio = L.cambioCapitulo = (L.cambioCapitulo || 0) + 1;
@@ -920,7 +1052,20 @@
     fondoPortada(prep.div, i);
     // Sin carga diferida: en columnas las imágenes quedan fuera de la pantalla y no cargarían nunca. La que
     // llega tarde cambia el alto del texto y se vuelve a paginar.
-    $$("img", prep.div).forEach(im => { im.removeAttribute("loading"); if (!im.complete) im.addEventListener("load", reajustar, { once: true }); });
+    const pendientes = [];
+    for (const im of $$("img", prep.div)) {
+      im.removeAttribute("loading");
+      if (!im.complete) pendientes.push(new Promise(ok => {
+        im.addEventListener("load", () => {
+          ok();
+          if (lectura === L && L.cambioCapitulo === cambio) reajustar();
+        }, { once: true });
+        im.addEventListener("error", ok, { once: true });
+      }));
+    }
+    // Dar tiempo a obtener el tamaño de las imágenes locales antes de situar la cita. Una
+    // imagen tardía se sigue atendiendo, sin demorar indefinidamente el resto del capítulo.
+    L.imagenesListas = pendientes.length ? Promise.race([Promise.all(pendientes), espera(80)]) : null;
     aplicarAjustes();
     // Bloques de texto sin otro bloque adentro (un li con párrafos cuenta por sus párrafos): en orden y
     // sin anidar; las posiciones guardadas antes de las páginas (21-nov-2026) apuntan a uno de ellos.
@@ -935,7 +1080,8 @@
       L.pag = p;
       mostrarPagina(p);
     } else {
-      irPagina(p);
+      if (destino) situarPosicion(destino);
+      else irPagina(p);
       prepararCapituloSiguiente();
     }
     return true;
@@ -1004,13 +1150,21 @@
     void $("#texto").offsetHeight;
     // En la app, se pagina con los bordes del teléfono ya puestos: si no, la primera página se armaba con otro
     // alto y una línea aparecía bajo el pie hasta que se volvía a paginar (él, 3-dic-2026).
-    try { await Promise.race([bordesListos, espera(1500)]); } catch {}
-    try { await Promise.race([document.fonts.ready, espera(800)]); } catch {}
+    await Promise.all([
+      Promise.race([bordesListos, espera(1500)]).catch(() => {}),
+      Promise.race([document.fonts.ready, espera(800)]).catch(() => {}),
+      L.imagenesListas,
+    ]);
     if (lectura !== L || L.cambioCapitulo !== cambio) return;
+    // Las fuentes, imágenes y bordes llegados durante la espera ya entran en esta medición.
+    clearTimeout(reajT);
+    L.imagenesListas = null;
     const v = $("#vistaLectura"), hoja = $("#hoja"), marco = $("#marco"), texto = $("#texto");
     quitarPies();
     const lado = innerWidth < 500 ? 18 : 28, gap = 2 * lado;
-    const disp = Math.max(160, hoja.clientWidth - 2 * lado);
+    L.anchoHoja = hoja.clientWidth;
+    L.altoHoja = hoja.clientHeight;
+    const disp = Math.max(160, L.anchoHoja - 2 * lado);
     const ladoAlado = v.dataset.bilingue === "lado";
     const anchoCol = aj.ancho * aj.tam * (ladoAlado ? 1.9 : 1);
     const dos = !ladoAlado && innerWidth >= 900 && innerWidth > innerHeight && disp >= 1.6 * anchoCol + gap;
@@ -1019,13 +1173,14 @@
     marco.style.width = texto.style.width = ancho + "px";
     texto.style.columnCount = dos ? 2 : 1;
     texto.style.columnGap = gap + "px";
-    v.style.setProperty("--alto-pag", Math.floor(hoja.clientHeight * 0.96) + "px");
+    v.style.setProperty("--alto-pag", Math.floor(L.altoHoja * 0.96) + "px");
     L.paso = ancho + gap;
-    try { const p = ponerPies(texto.clientHeight, col + gap); L.pies = p ? { seguir: p, cols: dos ? 2 : 1 } : null; }
+    try { const p = ponerPies(texto.clientHeight, col + gap); L.pies = p ? { seguir: p, cols: dos ? 2 : 1, hasta: -1 } : null; }
     catch (e) { console.warn("Notas al pie:", e); quitarPies(); }
     // Las notas de las primeras páginas van ya; las demás, de a poco por detrás (él, 25-nov-2026: «se queda pegado
     // al cambiar de capítulo»; en Marmion ponerlas todas de una tomaba hasta 4 s).
-    asegurarPies(hasta);
+    if (L.pies) asegurarPies(hasta);
+    else contarPaginas();
     if (!provisional) piesDeFondo();
   }
   function contarPaginas(){
@@ -1035,14 +1190,14 @@
   }
   // Pone las notas al pie que faltan hasta la página p (sin p, todas). Devuelve si ya están todas.
   function asegurarPies(p = Infinity, plazo = Infinity){
-    const L = lectura; if (!L) return true;
-    if (L.pies) {
-      L.paginas = 1e6; // paginaDeRect no recorta mientras se ponen las notas
-      let listo;
-      try { listo = L.pies.seguir(p === Infinity ? Infinity : (p + 1) * L.pies.cols - 1, plazo); }
-      catch (e) { console.warn("Notas al pie:", e); listo = true; }
-      if (listo) L.pies = null;
-    }
+    const L = lectura; if (!L?.pies) return true;
+    if (p <= L.pies.hasta) return false;
+    L.paginas = 1e6; // paginaDeRect no recorta mientras se ponen las notas
+    let listo;
+    try { listo = L.pies.seguir(p === Infinity ? Infinity : (p + 1) * L.pies.cols - 1, plazo); }
+    catch (e) { console.warn("Notas al pie:", e); listo = true; }
+    if (listo) L.pies = null;
+    else if (plazo === Infinity) L.pies.hasta = p;
     contarPaginas();
     return !L.pies;
   }
@@ -1051,7 +1206,8 @@
     clearTimeout(L.piesT);
     L.piesT = setTimeout(() => {
       if (lectura !== L || L.pies !== p) return;
-      asegurarPies(Infinity, 25);
+      if (vuelta || (gesto && Date.now() - gesto.t < 600)) { piesDeFondo(); return; }
+      asegurarPies(Infinity, 10);
       actualizarProgreso();
       piesDeFondo();
     }, 40);
@@ -1215,10 +1371,13 @@
   // La línea recorre el libro entero (0 a 1000, por tamaño de cada capítulo): al arrastrar muestra a qué
   // capítulo llega y, al soltar, va ahí (él, 23-nov-2026: antes era solo el capítulo actual).
   function puntoDelLibro(f){
-    const L = lectura, tams = L.ep.spine.map(s => s.tam || 1), total = tams.reduce((a, b) => a + b, 0) || 1;
-    let resto = Math.max(0, Math.min(1, f)) * total, i = 0;
-    while (i < tams.length - 1 && resto >= tams[i]) { resto -= tams[i]; i++; }
-    return { i, frac: Math.min(1, resto / tams[i]) };
+    const { spine, total } = lectura.ep, punto = Math.max(0, Math.min(1, f)) * total;
+    let i = 0, fin = spine.length - 1;
+    while (i < fin) {
+      const m = (i + fin + 1) >> 1;
+      if (spine[m].inicio <= punto) i = m; else fin = m - 1;
+    }
+    return { i, frac: Math.min(1, (punto - spine[i].inicio) / (spine[i].tam || 1)) };
   }
   $("#deslizador").addEventListener("input", e => {
     if (!lectura) return;
@@ -1319,7 +1478,8 @@
     if ($("#vistaLectura").hasAttribute("data-controles")) { mostrarControles(false); return; }
     const r = $("#hoja").getBoundingClientRect(), f = (x - r.left) / r.width;
     if (f < 0.3) anterior(); else if (f > 0.7) siguiente(); else mostrarControles(true);
-    pantallaCompleta();
+    // Android ya la mantiene al entrar en lectura y al recuperar el foco.
+    if (!APP) pantallaCompleta();
   }
   let ruedaT = 0;
   hoja.addEventListener("wheel", e => {
@@ -1416,8 +1576,18 @@
   }
   // Página de una posición guardada: primero su texto (también el de las posiciones de antes de las
   // páginas, que guardaban el comienzo de un párrafo), después el número de párrafo y al final la fracción.
-  function paginaDePos(pos){
-    asegurarPies(); // una posición lejana se mide con todas las notas ya puestas
+  // El pie de una columna solo mueve el texto posterior. Si empuja el destino más allá de
+  // las páginas ya listas, se amplía el tramo y se mide de nuevo, sin esperar el capítulo entero.
+  function paginaConPies(medir){
+    const L = lectura;
+    let p = medir();
+    while (Number.isFinite(p) && L.pies && p > L.pies.hasta) {
+      asegurarPies(p + 1);
+      p = medir();
+    }
+    return p;
+  }
+  function paginaDePos(pos, completar = true){
     const L = lectura, cap = $("#texto .lx-cap");
     if (cap && pos.cita) {
       // Se mide el primer carácter que se ve desde el comienzo de la cita, no el rectángulo del rango: ese
@@ -1425,9 +1595,28 @@
       const plano = textoPlano(cap);
       const r = rangoDeCita(plano, { exacto: pos.cita.slice(0, 80), prefijo: pos.prefijo || "", sufijo: "" });
       const k = r ? offsetEn(plano, r.startContainer, r.startOffset) : -1;
-      if (k >= 0) { const v = primeroVisible(plano, k); if (v.pag !== Infinity) return v.pag; }
+      if (k >= 0) {
+        // Los pies se excluyen de textoPlano. Al partir párrafos cambia el nodo, pero el
+        // carácter de la cita conserva su desplazamiento en el texto.
+        let primera = true;
+        const medir = () => {
+          const p = primeroVisible(primera ? plano : textoPlano(cap), k).pag;
+          primera = false;
+          return p;
+        };
+        const p = completar ? paginaConPies(medir) : medir();
+        if (p !== Infinity) return p;
+      }
     }
-    if (pos.b != null && L.bloques[pos.b]) { const rc = L.bloques[pos.b].getClientRects()[0]; if (rc) return paginaDeRect(rc); }
+    if (pos.b != null && L.bloques[pos.b]) {
+      const medir = () => {
+        const rc = L.bloques[pos.b].getClientRects()[0];
+        return rc ? paginaDeRect(rc) : Infinity;
+      };
+      const p = completar ? paginaConPies(medir) : medir();
+      if (p !== Infinity) return p;
+    }
+    if (completar && pos.frac) asegurarPies(); // la fracción sí necesita el total definitivo
     return Math.round((pos.frac || 0) * (L.paginas - 1));
   }
   function paginaDeElemento(el){
@@ -1438,10 +1627,13 @@
     const L = lectura;
     let i = L.ep.spine.findIndex(s => s.href === pos.href);
     if (i < 0) i = Math.min(pos.i || 0, L.ep.spine.length - 1);
-    if ((pintar || i !== L.i) && !await mostrarCapitulo(i)) return;
-    if (lectura !== L) return;
+    if (pintar || i !== L.i) return mostrarCapitulo(i, 0, false, pos);
+    situarPosicion(pos);
+  }
+  function situarPosicion(pos){
+    const L = lectura, i = L.i;
     const ancla = pos.cita ? { href: L.ep.spine[i].href, i, cita: pos.cita, prefijo: pos.prefijo, frac: pos.frac, t: Date.now() } : null;
-    if (lectura === L) irPagina(paginaDePos(pos), ancla);
+    irPagina(paginaDePos(pos), ancla);
   }
   let guardarT;
   function guardarPosicion(ahora){
@@ -1451,23 +1643,27 @@
       if (!lectura) return;
       // Todo lo que mira la pantalla se calcula antes del primer await: al cerrar el libro, lectura
       // queda en null y el texto se borra mientras esto sigue guardando.
-      const L = vuelta?.origen || lectura, avance = avanceTotal(L);
+      const L = vuelta?.origen || lectura;
+      // Salir mientras se cargan las fuentes no debe sustituir la posición guardada por la página 1.
+      if (L.pag == null || !L.paginas) return;
+      const avance = avanceTotal(L);
       L.estado.pos = L.ancla || posicionActual();
-      await guardarEstado(L.estado).catch(e => console.warn(e));
-      const l = await DB.get("libros", L.libro.id).catch(() => null);
-      if (l) { l.leido = Date.now(); l.avance = avance; await DB.poner("libros", l).catch(() => {}); }
+      L.estado.modificado = Date.now();
+      try { await DB.guardarAvance(L.estado, avance); Nube.pendiente(); }
+      catch (e) { console.warn(e); }
     };
     if (ahora) hacer(); else guardarT = setTimeout(hacer, 700);
   }
-  function avanceTotal(L = lectura){
+  function avanceTotal(L = lectura, incluirPagina = true){
     if (!L) return 0;
-    const tams = L.ep.spine.map(s => s.tam), total = tams.reduce((a, b) => a + b, 0) || 1;
-    const antes = tams.slice(0, L.i).reduce((a, b) => a + b, 0);
-    return Math.min(1, (antes + tams[L.i] * ((L.pag || 0) + 1) / (L.paginas || 1)) / total);
+    const s = L.ep.spine[L.i], pagina = (L.pag || 0) + (incluirPagina ? 1 : 0);
+    return Math.min(1, (s.inicio + (s.tam || 1) * pagina / (L.paginas || 1)) / L.ep.total);
   }
   function paginaMarcador(m){
     const c = lectura.cachePag;
-    if (!c.has(m.id)) c.set(m.id, paginaDePos(m));
+    // Indicar si hay marcador en esta página no requiere paginar hasta los más lejanos.
+    // contarPaginas invalida estas mediciones cuando las notas mueven el texto.
+    if (!c.has(m.id)) c.set(m.id, paginaDePos(m, false));
     return c.get(m.id);
   }
   function marcadorAqui(){
@@ -1479,8 +1675,7 @@
     const a = avanceTotal(), quedan = L.paginas - L.pag - 1;
     // La página va solo en los controles del centro, no al pie de la lectura (él, 25-nov-2026).
     $("#paginaTxt").textContent = `Pág. ${L.pag + 1} de ${L.paginas}` + (quedan ? ` · quedan ${quedan}` : " · fin del capítulo") + ` · ${Math.round(a * 100)} % del libro`;
-    const tams = L.ep.spine.map(s => s.tam || 1), total = tams.reduce((x, y) => x + y, 0) || 1;
-    const inicio = (tams.slice(0, L.i).reduce((x, y) => x + y, 0) + tams[L.i] * (L.pag || 0) / (L.paginas || 1)) / total;
+    const inicio = avanceTotal(L, false);
     const d = $("#deslizador"); d.min = 0; d.max = 1000; d.value = Math.round(inicio * 1000); d.disabled = false;
     $("#btnMarcador").setAttribute("aria-pressed", !!marcadorAqui());
   }
@@ -1496,12 +1691,10 @@
   // llegan después de paginar. Sin volver a paginar, la página quedaba más alta que la caja de notas y la
   // primera línea de la página siguiente subía bajo el pie (él, 2-dic-2026).
   try {
-    let tam = "";
     new ResizeObserver(([e]) => {
-      const r = e.contentRect, t = Math.round(r.width) + "x" + Math.round(r.height);
-      if (t === tam) return;
-      const antes = tam; tam = t;
-      if (antes && lectura) reajustar();
+      // Al volver de la biblioteca la hoja también pasa de 0x0 a visible. Si maquetar ya
+      // midió esas dimensiones no hay que rehacer todas las columnas una segunda vez.
+      if (lectura?.anchoHoja != null && (e.target.clientWidth !== lectura.anchoHoja || e.target.clientHeight !== lectura.altoHoja)) reajustar();
     }).observe($("#hoja"));
   } catch {}
 
@@ -1557,7 +1750,7 @@
     if (i !== L.i && !await mostrarCapitulo(i, 0)) return;
     if (lectura !== L) return;
     const el = frag ? document.getElementById("e_" + frag) : null;
-    if (el) { irPagina(paginaDeElemento(el)); el.classList.add("lx-destello"); setTimeout(() => el.classList.remove("lx-destello"), 1700); }
+    if (el) { irPagina(paginaConPies(() => paginaDeElemento(el))); el.classList.add("lx-destello"); setTimeout(() => el.classList.remove("lx-destello"), 1700); }
     else irPagina(0);
     mostrarControles(false);
   }
@@ -1677,12 +1870,13 @@
     };
     const armar = (grupo, lim = Infinity) => {
       const caja = document.createElement("div"); caja.className = "lx-pie";
-      if (!grupo.length) return caja;
+      if (!grupo.length) return { caja, h: 0 };
       const n = document.createElement("div"); n.className = "lx-pie-notas";
       n.append(...grupo.map(nota)); caja.append(n);
       fin.before(caja);
       const alto = () => caja.getBoundingClientRect().height;
-      if (alto() > lim) {
+      let h = alto();
+      if (h > lim) {
         // Un tope común de caracteres por nota, el mayor que cabe: las cortas quedan enteras y las largas se
         // cortan en el último blanco antes del tope (como mínimo, número y primera palabra).
         const ps = [...n.children], origs = ps.map(p => p.cloneNode(true)), planos = origs.map(textoNota);
@@ -1698,11 +1892,11 @@
         let lo = 0, hi = Math.max(...planos.map(pl => pl.texto.length)), mejor = 0;
         while (lo <= hi) { const m = (lo + hi) >> 1; cortar(m); if (alto() <= lim) { mejor = m; lo = m + 1; } else hi = m - 1; }
         cortar(mejor);
+        h = alto();
       }
       caja.remove();
-      return caja;
+      return { caja, h };
     };
-    const medir = caja => { fin.before(caja); const h = caja.getBoundingClientRect().height; caja.remove(); return h; };
     // Se devuelve seguir(hastaCol, plazo): pone las notas de columna en columna hasta hastaCol o hasta gastar el
     // plazo en ms; true cuando ya no queda ninguna. Cada caja solo mueve lo que viene después de ella.
     let vuelta = 0;
@@ -1710,19 +1904,19 @@
     const t0 = performance.now();
     for (; pend.length && vuelta < 500; vuelta++) {
       if (performance.now() - t0 > plazo) return false;
-      let plano = textoPlano(cap);
-      const off = x => offsetEn(plano, x.a, 0);
       const cols = pend.map(x => { const rc = [...x.a.getClientRects()].find(r => r.width || r.height); return rc ? col(rc) : Infinity; });
       const c = Math.min(...cols);
       if (c === Infinity) break;
       if (c > hastaCol) return false;
+      let plano = textoPlano(cap);
+      const off = x => offsetEn(plano, x.a, 0);
       let grupo = pend.filter((x, j) => cols[j] === c);
       // Las notas ocupan como máximo el 55 % de la página y no bajan de la línea de su última llamada; lo que no
       // cabe se corta con «...» (armar). Nunca queda una llamada sin su nota en su página.
       // La llamada va en voladita y su borde queda sobre el de la línea: se mide también la letra anterior.
       const base = x => { const u = ubicar(plano, off(x)), v = off(x) > 0 ? ubicar(plano, off(x) - 1) : u; return Math.max(u.y2, v.c === u.c ? v.y2 : 0); };
       const limite = g => { const ys = g.map(base); return Math.min(alto * 0.55, Math.max(alto * 0.2, alto - Math.max(0, ...ys) - 6)); };
-      let caja = armar(grupo, limite(grupo)), h = medir(caja);
+      let { caja, h } = armar(grupo, limite(grupo));
       if (!h) { grupo.forEach(x => pend.splice(pend.indexOf(x), 1)); continue; }
       // El corte se mide con el borde de las letras, pero la línea termina más abajo (el interlineado): con
       // letra grande esos px faltaban, la caja no cabía y saltaba a la página siguiente, lejos de su llamada
@@ -1735,14 +1929,14 @@
         // llamada: subir el corte dejaba líneas en blanco sobre las notas (él, Historia de un alma, 9-dic-2026).
         if (fuera.length) {
           const lim = alto - Math.max(0, ...grupo.map(base)) - 6 - extra;
-          const cj = armar(grupo, lim), hj = medir(cj);
+          const { caja: cj, h: hj } = armar(grupo, lim);
           const kj = primero(plano, u => u.c > c || (u.c === c && u.y2 > alto - hj - 2 - extra));
           if (hj && hj <= lim + 0.5 && grupo.every(x => off(x) < kj)) { caja = cj; h = hj; k = kj; fuera = []; }
         }
         if (fuera.length) {
           grupo = grupo.filter(x => off(x) < k);
           const y = ubicar(plano, off(fuera[0])).y;
-          caja = armar(grupo, limite(grupo)); h = medir(caja);
+          ({ caja, h } = armar(grupo, limite(grupo)));
           k = Math.min(primero(plano, u => u.c > c || (u.c === c && u.y2 > alto - h - 2 - extra)), primero(plano, u => u.c > c || (u.c === c && u.y >= y - 2)));
         }
         // Se parte el bloque donde cae el carácter k, o se pone la caja antes de él si empieza ahí.
@@ -1975,24 +2169,24 @@
   function tituloDe(i){
     // Un archivo sin entrada propia en el índice (un capítulo partido en varios) toma la del anterior.
     const L = lectura;
-    let t = "";
-    for (let k = i; k >= 0 && !t; k--) {
-      const href = L.ep.spine[k].href;
-      const buscar = items => items.forEach(x => { if (!t && x.ruta === href) t = x.titulo; if (x.hijos) buscar(x.hijos); });
-      buscar(L.ep.toc);
+    if (!L.titulos) {
+      const porRuta = new Map();
+      const recorrer = items => items.forEach(x => {
+        if (!porRuta.has(x.ruta)) porRuta.set(x.ruta, x.titulo);
+        if (x.hijos) recorrer(x.hijos);
+      });
+      recorrer(L.ep.toc);
+      let anterior = "";
+      L.titulos = L.ep.spine.map(s => anterior = porRuta.get(s.href) || anterior);
     }
-    return t || `Sección ${i + 1}`;
+    return L.titulos[i] || `Sección ${i + 1}`;
   }
 
   // ---------- buscar en el libro ----------
   // Recorre todos los capítulos sin tildes ni mayúsculas («dios» encuentra «Dios»); cada resultado lleva
   // al capítulo y a la página donde está, con la palabra marcada.
   const sinTilde = c => c.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
-  function plano(s){
-    let t = ""; const mapa = [];
-    for (let k = 0; k < s.length; k++) { const c = sinTilde(s[k]); t += c; for (let n = 0; n < c.length; n++) mapa.push(k); }
-    return { t, mapa };
-  }
+  const letrasBusqueda = new Map();
   // Conservar los límites de párrafo y los saltos sin separar texto inline (cursivas, enlaces, etc.).
   const EN_BLOQUE = /^(P|H[1-6]|LI|DIV|SECTION|ARTICLE|ASIDE|BLOCKQUOTE|DT|DD|PRE|TD|TH|FIGCAPTION|BR|HR)$/;
   function fuenteDeBusqueda(raiz){
@@ -2013,13 +2207,17 @@
     return { texto, nodos };
   }
   function consultaPlana(s){
-    const p = plano(s), mapa = [];
+    const mapa = [];
     let t = "", espacio = false;
-    for (let i = 0; i < p.t.length; i++) {
-      if (/\s/u.test(p.t[i])) {
-        if (t && !espacio) { t += " "; mapa.push(p.mapa[i]); }
-        espacio = true;
-      } else { t += p.t[i]; mapa.push(p.mapa[i]); espacio = false; }
+    for (let i = 0; i < s.length; i++) {
+      let c = letrasBusqueda.get(s[i]);
+      if (c === undefined) { c = sinTilde(s[i]); letrasBusqueda.set(s[i], c); }
+      for (let j = 0; j < c.length; j++) {
+        if (/\s/u.test(c[j])) {
+          if (t && !espacio) { t += " "; mapa.push(i); }
+          espacio = true;
+        } else { t += c[j]; mapa.push(i); espacio = false; }
+      }
     }
     return { t, mapa };
   }
@@ -2055,10 +2253,21 @@
     const aguja = sinTilde(norm(q));
     if (aguja.length < 2) { estado.textContent = "Escribe al menos dos letras."; return; }
     estado.textContent = "Buscando…";
-    const MAX = 300; let total = 0, resultados = "";
+    const MAX = 300; let total = 0, resultados = "", pausa = performance.now();
     for (let i = 0; i < L.ep.spine.length && total < MAX; i++) {
-      if (i % 8 === 7) { await espera(0); if (n !== busquedaN || lectura !== L) return; }
+      if (performance.now() - pausa >= 10) {
+        if (globalThis.scheduler?.yield) await scheduler.yield(); else await espera(0);
+        if (n !== busquedaN || lectura !== L) return;
+        pausa = performance.now();
+      }
+      if (i % 8 === 0) {
+        try { L.ep.extraer(L.ep.spine.slice(i, i + 8).map(s => s.href)); }
+        catch {} // textoCapitulo reintenta los legibles por separado
+      }
       const txt = textoCapitulo(L, i); if (!txt) continue;
+      // La mayoría de los capítulos no coincide. El mapa de caracteres solo se necesita
+      // para recortar el contexto y marcar los resultados que se van a mostrar.
+      if (!txt.includes("Σ") && !sinTilde(txt).replace(/\s+/g, " ").includes(aguja)) continue;
       const p = consultaPlana(txt);
       let desde = 0, k = 0, pos;
       while ((pos = p.t.indexOf(aguja, desde)) >= 0 && total < MAX) {
@@ -2200,7 +2409,7 @@
       const i = L.ep.spine.findIndex(s => s.href === n.href);
       if (i >= 0 && i !== L.i) await mostrarCapitulo(i, 0);
       const m = $(`#texto mark[data-n="${CSS.escape(n.id)}"]`);
-      if (m) { irPagina(paginaDeElemento(m)); m.classList.add("lx-destello"); setTimeout(() => m.classList.remove("lx-destello"), 1700); }
+      if (m) { irPagina(paginaConPies(() => paginaDeElemento(m))); m.classList.add("lx-destello"); setTimeout(() => m.classList.remove("lx-destello"), 1700); }
       mostrarControles(false);
     }
     if (b.dataset.delN) await borrarNota(L.estado.notas.find(x => x.id === b.dataset.delN));

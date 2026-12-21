@@ -113,6 +113,7 @@ main.biblio{max-width:1100px; margin:0 auto; padding:18px 16px 60px}
 .buscar{width:100%; max-width:420px; padding:9px 14px; border-radius:999px; border:1px solid var(--line); background:var(--card)}
 .catalogo{display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); gap:10px}
 .fila{display:flex; gap:12px; align-items:center; padding:8px; border:1px solid var(--line); border-radius:12px; background:var(--card); min-width:0}
+.catalogo .fila{content-visibility:auto; contain-intrinsic-block-size:auto 76px}
 .fila img,.fila .mini{width:44px; height:66px; object-fit:cover; border-radius:4px; background:var(--chip); flex:none}
 .fila .txt{flex:1; min-width:0}
 .fila .t{font-weight:600; font-size:16px; line-height:1.25}
@@ -141,7 +142,7 @@ main.biblio{max-width:1100px; margin:0 auto; padding:18px 16px 60px}
 ::view-transition-old(hoja-lectura),::view-transition-new(hoja-lectura){mix-blend-mode:normal}
 :root[data-vuelta="adelante"]::view-transition-old(hoja-lectura),
 :root[data-vuelta="atras"]::view-transition-new(hoja-lectura){z-index:1; transform-origin:left center;
-  animation:voltear-hoja .13s linear both}
+  animation:voltear-hoja .09s linear both}
 :root[data-vuelta="atras"]::view-transition-new(hoja-lectura){animation-direction:reverse}
 :root[data-arrastre]::view-transition-old(hoja-lectura),
 :root[data-arrastre]::view-transition-new(hoja-lectura){animation-play-state:paused}
