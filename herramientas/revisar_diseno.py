@@ -920,7 +920,7 @@ LLAMADAS_SIN_NOTA_JS = """() => {
   const col = r => Math.floor((r.left - tx.getBoundingClientRect().left + 2) / paso);
   for (const a of cap.querySelectorAll('a[data-ir]')) {
     if (a.closest('.lx-pie') || !/^\\s*\\d{1,3}\\s*$/.test(a.textContent)) continue;
-    const id = (a.dataset.ir || '').split('#')[1], d = id && document.getElementById(id);
+    const id = (a.dataset.ir || '').split('#')[1], d = id && document.getElementById('e_' + id);
     if (!d || !cap.contains(d) || d.contains(a) || !(a.compareDocumentPosition(d) & Node.DOCUMENT_POSITION_FOLLOWING)) continue;
     const r = [...a.getClientRects()].find(x => x.width || x.height); if (!r) continue;
     const n = a.textContent.trim();
@@ -1269,7 +1269,7 @@ def revisar_paginas(nav, base, libro, w, h):
         if est()["pag"] != p0:
             fallas.append(f"{rot}: tocar el borde izquierdo no vuelve la página")
         giros = pg.evaluate("window.hojas")
-        if giros != [["voltear-hoja", "0.13s", d, "none", "none", 0] for d in ("normal", "reverse")]:
+        if giros != [["voltear-hoja", "0.09s", d, "none", "none", 0] for d in ("normal", "reverse")]:
             fallas.append(f"{rot}: retroceder debe invertir el giro y mantener fija la página de abajo ({giros})")
         pg.evaluate("""() => {
           for (const key of ['ArrowRight', 'ArrowRight', 'ArrowLeft']) {

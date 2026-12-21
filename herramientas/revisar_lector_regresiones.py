@@ -9,7 +9,7 @@ from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED
 import sys
 
-from revisar_diseno import servir
+from revisar_diseno import ANCLA_VISIBLE, LLAMADAS_SIN_NOTA_JS, servir
 
 
 def epub():
@@ -213,6 +213,65 @@ def verificar_epub_grande(nav, base, raiz):
         pg.wait_for_function("window.lectorEstado()?.pag === 1")
 
 
+def verificar_reanudacion(nav, base):
+    """Una cita al principio de un capítulo largo no debe esperar los pies de las últimas páginas."""
+    with nav.new_context(viewport={"width": 390, "height": 844}, reduced_motion="reduce",
+                         service_workers="block") as ctx:
+        ctx.route("https://**", lambda r: r.abort())
+        pg = ctx.new_page()
+        pg.goto(base + "lector/#fenix=marmion-vida-del-alma&l=es")
+        pg.wait_for_function("lectorEstado()?.ancla && document.querySelector('#carga').hidden")
+        pg.evaluate("""() => {
+          document.querySelector('#btnIndice').click();
+          document.querySelector('#indice a[data-ruta="OEBPS/c20.xhtml"]').click();
+        }""")
+        pg.wait_for_function("lectorEstado()?.ancla?.href === 'OEBPS/c20.xhtml'")
+        # El marcador lejano tampoco debería forzar el cálculo del capítulo entero.
+        pg.evaluate("""async () => {
+          const mover = key => document.body.dispatchEvent(new KeyboardEvent('keydown', {key, bubbles:true}));
+          for (let i = 0; i < 12; i++) mover('ArrowRight');
+          await document.querySelector('#btnMarcador').onclick();
+          for (let i = 0; i < 10; i++) mover('ArrowLeft');
+          await document.querySelector('#btnMarcador').onclick();
+        }""")
+        antes = pg.evaluate("lectorEstado()")
+        assert antes["pag"] == 2 and antes["ancla"]["cita"]
+        pg.evaluate("document.querySelector('#btnVolver').click()")
+        pg.wait_for_function("document.querySelector('#estante .avance i').style.width !== '0%'")
+        # Salir antes de que se pueda medir el texto tampoco debe reemplazar la cita guardada.
+        pg.evaluate("""() => {
+          Object.defineProperty(document.fonts, 'ready', {configurable:true, value:new Promise(() => {})});
+          const obs = new MutationObserver(() => {
+            if (!document.querySelector('#texto .lx-cap')) return;
+            obs.disconnect();
+            document.querySelector('#btnVolver').click();
+            delete document.fonts.ready;
+            window.interrumpido = true;
+          });
+          obs.observe(document.querySelector('#texto'), {childList:true});
+          document.querySelector('.abrir-tarjeta').click();
+        }""")
+        pg.wait_for_function("window.interrumpido")
+        pg.evaluate("""() => {
+          const obs = new MutationObserver(() => {
+            if (!document.querySelector('#carga').hidden || !lectorEstado()?.ancla) return;
+            obs.disconnect();
+            window.reanudado = lectorEstado();
+          });
+          obs.observe(document.querySelector('#carga'), {attributes:true});
+          document.querySelector('.abrir-tarjeta').click();
+        }""")
+        pg.wait_for_function("window.reanudado")
+        despues = pg.evaluate("window.reanudado")
+        assert despues["piesPendientes"], "Se esperaron todas las notas para mostrar la página 3."
+        assert despues["pag"] == 2 and despues["ancla"]["cita"] == antes["ancla"]["cita"]
+        assert pg.get_attribute("#btnMarcador", "aria-pressed") == "true"
+        assert not pg.evaluate(ANCLA_VISIBLE)
+        pg.wait_for_function("!lectorEstado().piesPendientes", timeout=20000)
+        assert not pg.evaluate(ANCLA_VISIBLE)
+        assert not pg.evaluate(LLAMADAS_SIN_NOTA_JS)
+
+
 def main():
     from playwright.sync_api import sync_playwright
     raiz = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else Path(__file__).resolve().parents[1]
@@ -229,6 +288,8 @@ def main():
             print("Lector: descarga, reintento y catálogo local OK", flush=True)
             verificar_epub_grande(nav, base, raiz)
             print("Lector: EPUB de 33 MB abre y pasa página sin conexión", flush=True)
+            verificar_reanudacion(nav, base)
+            print("Lector: apertura interrumpida, posición, marcadores y notas progresivas OK", flush=True)
             nav.close()
     finally:
         srv.shutdown()
