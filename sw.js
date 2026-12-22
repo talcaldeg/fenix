@@ -1,21 +1,25 @@
 // Service worker de Fénix: deja el sitio instalable como app en el celular y legible sin señal.
 //
-// - Páginas y demás texto: primero la red (así nadie se queda con una ficha vieja); si no
+// - Portada, catálogo y lector: de la última instalación completa, sin esperar a la red.
+// - Otras páginas y demás texto: primero la red (así nadie se queda con una ficha vieja); si no
 //   hay señal o tarda más de 4 s, lo guardado de la última visita.
-// - Imágenes, índice de Delibris, datos-lista.js y fichas/: lo guardado al tiro y se refresca por detrás.
+// - Imágenes, índice de Delibris y fichas/: lo guardado al tiro y se refresca por detrás.
 // - libros/ (EPUB y PDF) no se guarda: se descarga al teléfono, y duplicarlo llenaría la memoria.
 // - Lo de otros sitios (GoatCounter, Delibris) pasa directo.
 // VERSION la reescribe herramientas/gen_estaticos.js cuando cambian index.html, datos.js, img/ o lector/: el
 // navegador ve un sw.js distinto, instala el nuevo y este borra las cachés viejas.
-const VERSION = "fenix-ed6a7a8c55";
+const VERSION = "fenix-366a192a5c";
 // El lector (lector/) entra entero al instalarse: tiene que abrir sin señal aunque nunca se haya visitado.
-const BASICO = ["./", "datos-lista.js", "fichas/_citas.json","manifest.webmanifest", "img/favicon.svg", "img/icono-192.png",
+const BASICO = ["./", "datos-lista.js?v=2", "fichas/_citas.json", "manifest.webmanifest", "img/favicon.svg", "img/icono-192.png",
   "lector/", "lector/lector.js", "lector/epub-worker.js", "lector/manifest.webmanifest", "lector/vendor/fflate.js", "lector/catalogo.json",
   "lector/fuentes/eb-garamond-latin-wght-normal.woff2", "lector/fuentes/eb-garamond-latin-wght-italic.woff2",
   "lector/fuentes/eb-garamond-latin-ext-wght-normal.woff2", "lector/fuentes/eb-garamond-latin-ext-wght-italic.woff2"];
 
 self.addEventListener("install", e => {
-  e.waitUntil(caches.open(VERSION).then(c => c.addAll(BASICO)).then(() => self.skipWaiting()));
+  // Revalidar al instalar: una respuesta HTTP anterior todavía puede tener 10 min de vigencia.
+  // Solo se activa la nueva versión cuando se han guardado juntos la portada y sus datos.
+  const archivos = BASICO.map(ruta => new Request(new URL(ruta, self.registration.scope), { cache: "no-cache" }));
+  e.waitUntil(caches.open(VERSION).then(c => c.addAll(archivos)).then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", e => {
@@ -60,8 +64,8 @@ async function guardadoPrimero(req, cache){
 
 // Lo guardado al instalar esta VERSION, sin refresco por detrás: así el lector nunca mezcla un index.html
 // nuevo con un lector.js viejo. Lo que falte (un archivo agregado después) se pide a la red y se guarda.
-async function soloGuardado(req, cache){
-  const g = await cache.match(req, { ignoreSearch: true });
+async function soloGuardado(req, cache, clave = req){
+  const g = await cache.match(clave, { ignoreSearch: true });
   if (g) return g;
   return redPrimero(req, cache);
 }
@@ -76,12 +80,14 @@ self.addEventListener("fetch", e => {
   if (ruta.startsWith("libros/") || ruta === "sw.js") return;
   // El índice de Delibris cambia pocas veces: como las imágenes, lo guardado al tiro (en el catálogo
   // mundial cada trozo esperaba la revalidación con GitHub, ~0,4 s).
-  // El catálogo (datos-lista.js) y los textos de las fichas (fichas/) también: con poca señal la biblioteca esperaba
-  // hasta 4 s cada visita. Es seguro porque VERSION cambia con datos.js, de donde salen: el sw.js nuevo se instala con
-  // el catálogo nuevo ya guardado. Una ficha abierta queda guardada y se lee sin señal (12-dic-2026).
-  const primeroGuardado = ruta.startsWith("img/") || ruta.startsWith("delibris/") || ruta.startsWith("fichas/") || ruta === "datos-lista.js";
-  // El lector (menos su catálogo) abre siempre con lo guardado, sin esperar a la red: con una rayita de
-  // señal, redPrimero demoraba hasta 4 s por archivo. Se renueva entero cuando cambia la VERSION.
+  const primeroGuardado = ruta.startsWith("img/") || ruta.startsWith("delibris/") || ruta.startsWith("fichas/");
+  // La raíz y /index.html entregan el mismo HTML. El sitio sigue leyendo ?q, ?abrir y ?l
+  // de la barra. La comprobación de sw.js al navegar trae la próxima versión en segundo plano.
+  const inicio = ruta === "" || ruta === "index.html";
   const lector = ruta.startsWith("lector/") && ruta !== "lector/catalogo.json";
-  e.respondWith(caches.open(VERSION).then(c => lector ? soloGuardado(req, c) : primeroGuardado ? guardadoPrimero(req, c) : redPrimero(req, c)));
+  e.respondWith(caches.open(VERSION).then(c => {
+    if (inicio) return soloGuardado(req, c, raiz.href);
+    if (lector || ruta === "datos-lista.js" || ruta === "fichas/_citas.json") return soloGuardado(req, c);
+    return primeroGuardado ? guardadoPrimero(req, c) : redPrimero(req, c);
+  }));
 });

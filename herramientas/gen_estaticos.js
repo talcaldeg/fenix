@@ -10,9 +10,8 @@
 //   - dona/index.html y dona/en/index.html: la página de donaciones, con su propia vista previa al compartir.
 //   - sitemap.xml: la portada, donar y cada libro; lastmod cambia solo si la página cambió.
 //   - llms.txt: el catálogo en texto plano para los sistemas de IA (llmstxt.org).
-//   - index.html: el bloque JSON-LD entre las marcas JSONLD:inicio y JSONLD:fin, y entre
-//     DESCARGAS:inicio y DESCARGAS:fin el nombre con huella con que se guarda cada EPUB, y entre
-//     NOVEDADES:inicio y NOVEDADES:fin la fecha de alta de cada libro (de git) para la fila Novedades.
+//   - index.html: el bloque JSON-LD y el catálogo sin JavaScript, al final de la página.
+//   - datos-lista.js: el catálogo liviano, los nombres de descarga y las fechas de alta.
 //   - sw.js: su VERSION, para que la app instalada se renueve al publicar.
 //
 // Uso (desde la carpeta fenix):  node herramientas/gen_estaticos.js
@@ -253,9 +252,10 @@ const PIE_CSS = (leer("index.html").match(/\/\* PIE:inicio[^*]*\*\/([\s\S]*?)\/\
 if (!PIE_CSS) throw new Error("index.html no tiene el bloque /* PIE:inicio */ ... /* PIE:fin */");
 const PALETA =(leer("index.html").match(/\/\* PALETA:inicio \*\/([\s\S]*?)\/\* PALETA:fin \*\//) || [])[1];
 if (!PALETA){ console.error("index.html no tiene el bloque /* PALETA:inicio */ ... /* PALETA:fin */"); process.exit(1); }
-// La letra de libro (EB Garamond), igual que en index.html.
-const FUENTES = (leer("index.html").match(/<!-- FUENTES:inicio -->[\s\S]*?<!-- FUENTES:fin -->/) || [])[0];
-if (!FUENTES){ console.error("index.html no tiene el bloque <!-- FUENTES:inicio --> ... <!-- FUENTES:fin -->"); process.exit(1); }
+// Las páginas estáticas están a distintas profundidades. La portada usa las fuentes locales del lector.
+const FUENTES = `<!-- FUENTES:inicio --><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&display=swap"><!-- FUENTES:fin -->`;
 const ESTILO = `
   :root{color-scheme:light dark; --bg:#faf6ef; --card:#fffdf8; --line:#e4d8c4; --ink:#2a1f1a; --muted:#6e5d50; --vino:#6b1d24; --oro:#8a5d14; --acento:#6b1d24; --acento-ink:#fff8ec; --chip:#efe4d2}
   @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#16110f; --card:#231b17; --line:#3a2e27; --ink:#f2e9dc; --muted:#bfae9c; --vino:#d26a72; --oro:#e8b04a; --acento:#e8b04a; --acento-ink:#1d1206; --chip:#2e241e}}
@@ -1180,7 +1180,7 @@ const ldInicio = {
 };
 const bloque = `<!-- JSONLD:inicio - lo genera herramientas/gen_estaticos.js desde datos.js; no editar a mano -->
 <script type="application/ld+json">
-${JSON.stringify(ldInicio, null, 2)}
+${JSON.stringify(ldInicio).replace(/</g, "\\u003c")}
 </script>
 <!-- JSONLD:fin -->`;
 // Catálogo en HTML plano dentro de <noscript>: los rastreadores que no ejecutan JavaScript (los de IA)
@@ -1208,12 +1208,6 @@ const conJsonld = conSecciones.replace(/<!-- JSONLD:inicio[\s\S]*?<!-- JSONLD:fi
 if (conJsonld === conSecciones && !INDEX.includes("<!-- JSONLD:inicio")) throw new Error("index.html no tiene las marcas JSONLD:inicio y JSONLD:fin");
 // Nombres con huella de cada EPUB (nombreDescarga), para el botón de descarga de la portada.
 const epubs = [...new Set(JSON.stringify(D).match(/libros\/[^"]+\.epub/g) || [])].filter(u => fs.existsSync(path.join(RAIZ, u))).sort();
-const descargas = `<!-- DESCARGAS:inicio - lo genera herramientas/gen_estaticos.js; no editar a mano -->
-<script>window.DESCARGAS = ${JSON.stringify(Object.fromEntries(epubs.map(u => [u, nombreDescarga(u)])))};</script>
-<!-- DESCARGAS:fin -->`;
-const conDescargas = conJsonld.includes("<!-- DESCARGAS:inicio")
-  ? conJsonld.replace(/<!-- DESCARGAS:inicio[\s\S]*?<!-- DESCARGAS:fin -->/, descargas)
-  : conJsonld.replace("<!-- JSONLD:fin -->", "<!-- JSONLD:fin -->\n" + descargas);
 // Novedades (2-dic-2026, como «Recién agregado» de Netflix): fecha en que cada libro llegó a cada sitio, sacada de
 // git para que nadie tenga que anotarla. ES y EN por separado: la versión en otro idioma de una ficha vieja es
 // novedad en ese sitio desde el día en que se subió su EPUB. Lo que aún no está en git (el libro que se publica
@@ -1248,17 +1242,16 @@ function fechasDeAlta(){
   }
   return res;
 }
-const novedades = `<!-- NOVEDADES:inicio - lo genera herramientas/gen_estaticos.js desde el historial de git; no editar a mano -->
-<script>window.AGREGADOS = ${JSON.stringify(fechasDeAlta())};</script>
-<!-- NOVEDADES:fin -->`;
-const conNovedades = conDescargas.includes("<!-- NOVEDADES:inicio")
-  ? conDescargas.replace(/<!-- NOVEDADES:inicio[\s\S]*?<!-- NOVEDADES:fin -->/, novedades)
-  : conDescargas.replace("<!-- DESCARGAS:fin -->", "<!-- DESCARGAS:fin -->\n" + novedades);
 // Campaña: la banda del inicio (#campana) toma fecha, enlace e ids de las constantes de arriba; la ficha de
 // index.html lee de esa banda si el libro va en la preventa, y deja de avisar cuando la banda se quita.
 const reBanda = /(<div class="caja banda campana" id="campana")[^>]*>([\s\S]*?<a class="btn prim" href=")[^"]*(")/;
-if (!reBanda.test(conNovedades)) throw new Error("index.html no tiene la banda #campana con su botón");
-const indexNuevo = conNovedades.replace(reBanda, `$1 data-hasta="${CAMPANA_HASTA}" data-libros="${CAMPANA_LIBROS.join(",")}">$2${CAMPANA_URL}$3`);
+if (!reBanda.test(conJsonld)) throw new Error("index.html no tiene la banda #campana con su botón");
+// La portada en español ya muestra sus cifras mientras llega el catálogo interactivo.
+const inicioEs = D.libros.map(l => vista(l, "es")).filter(l => visibleEn(l, "es"));
+const citasEs = inicioEs.reduce((n, l) => n + (l.idioma === "es" ? (l.citas || []).length : 0), 0);
+const indexNuevo = conJsonld.replace(reBanda, `$1 data-hasta="${CAMPANA_HASTA}" data-libros="${CAMPANA_LIBROS.join(",")}">$2${CAMPANA_URL}$3`)
+  .replace(/<b id="cLibros">\d*<\/b>/, `<b id="cLibros">${inicioEs.length}</b>`)
+  .replace(/<b id="cCitas">\d*<\/b>/, `<b id="cCitas">${citasEs}</b>`);
 if (escribirSiCambia("index.html", indexNuevo)) cambiadas.add(SITIO);
 
 // Los comentarios ya no se imprimen ni se copian a comentarios/<id>.json (viven en la Google Sheet): se borra lo viejo.
@@ -1285,7 +1278,7 @@ if (fs.existsSync(path.join(RAIZ, "comentarios"))) fs.rmSync(path.join(RAIZ, "co
 // datos.js (3,3 MB) sigue siendo lo único que se edita a mano. index.html carga datos-lista.js, con lo que piden la
 // lista, la búsqueda y la portada (~1/4 del peso); los textos largos van aparte y se piden al usarlos:
 // fichas/<id>.json al abrir la ficha (con la primera oración del resumen de sus parecidos, en `de`), y
-// fichas/_citas.json y fichas/_editorial.json para la cita del día, la sección Citas y la Editorial (12-dic-2026).
+// fichas/_citas.json y fichas/_editorial.json para las secciones Citas y Editorial.
 {
   const fresco = (() => { const w = {}; new Function("window", leer("datos.js"))(w); return w.FENIX; })();
   const LARGOS = ["resumen", "porque", "fuente", "citas", "editorial"];
@@ -1337,8 +1330,27 @@ if (fs.existsSync(path.join(RAIZ, "comentarios"))) fs.rmSync(path.join(RAIZ, "co
     }
     return liviano;
   });
-  escribirSiCambia("datos-lista.js", "// Generado por herramientas/gen_estaticos.js desde datos.js (sin los textos largos, que van en fichas/). No editar a mano.\n"
-    + "window.FENIX = " + JSON.stringify({ ...fresco, libros }) + ";\n");
+  // Una entrada por libro, en el mismo archivo y orden que la lista. Para el EPUB habitual
+  // basta enviar la huella. Las rutas especiales y las demás versiones viajan completas.
+  const altas = fechasDeAlta(), descargas = new Map(epubs.map(u => [u, nombreDescarga(u)]));
+  const extras = libros.map(({ id }) => {
+    const ruta = "libros/" + id + ".epub", nombre = descargas.get(ruta);
+    const huella = nombre && nombre.slice(-11, -5);
+    const normal = nombre && nombre === id + "-" + huella + ".epub";
+    if (normal) descargas.delete(ruta);
+    return [altas.es?.[id], altas.en?.[id], normal ? huella : null];
+  });
+  escribirSiCambia("datos-lista.js", `// Generado por herramientas/gen_estaticos.js desde datos.js. No editar a mano.
+window.FENIX = ${JSON.stringify({ ...fresco, libros })};
+window.DESCARGAS = ${JSON.stringify(Object.fromEntries(descargas))};
+window.AGREGADOS = { es: {}, en: {} };
+${JSON.stringify(extras)}.forEach(([es, en, huella], i) => {
+  const { id } = window.FENIX.libros[i];
+  if (es) window.AGREGADOS.es[id] = es;
+  if (en) window.AGREGADOS.en[id] = en;
+  if (huella) window.DESCARGAS["libros/" + id + ".epub"] = id + "-" + huella + ".epub";
+});
+`);
   for (const [id, f] of Object.entries(fichas)) escribirSiCambia(`fichas/${id}.json`, JSON.stringify(f) + "\n");
   escribirSiCambia("fichas/_citas.json", JSON.stringify(citasEd) + "\n");
   escribirSiCambia("fichas/_editorial.json", JSON.stringify(textoEd) + "\n");
@@ -1352,7 +1364,7 @@ if (fs.existsSync(path.join(RAIZ, "comentarios"))) fs.rmSync(path.join(RAIZ, "co
 // img/ entra porque una imagen rehecha con el mismo nombre (la miniatura de El principito) seguía
 // saliendo de la caché vieja: el service worker sirve las imágenes guardadas primero.
 {
-  const sha = require("crypto").createHash("sha1").update(indexNuevo + leer("datos.js").replace(/\r\n/g, "\n"));
+  const sha = require("crypto").createHash("sha1").update(indexNuevo).update(leer("datos.js")).update(leer("datos-lista.js"));
   const imagenes = dir => fs.readdirSync(dir, { withFileTypes: true }).sort((a, b) => a.name < b.name ? -1 : 1)
     .flatMap(d => d.isDirectory() ? imagenes(path.join(dir, d.name)) : [path.join(dir, d.name)]);
   // lector/ entra porque el service worker lo guarda al instalarse (el lector abre sin señal).

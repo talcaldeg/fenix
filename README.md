@@ -65,7 +65,9 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`).
   portada. También arma lo que carga `index.html`: `datos-lista.js` (el catálogo sin los textos
   largos, ~1/4 del peso) y `fichas/<id>.json` (resumen, porque, citas, fuente, «qué hicimos» y
   crédito de la portada, que la ficha pide al abrirse), más `fichas/_citas.json` y
-  `fichas/_editorial.json` para la cita del día, Citas y Editorial. `datos.js` sigue siendo lo
+  `fichas/_editorial.json` para Citas y Editorial. La portada selecciona la cita del día con
+  los recuentos del catálogo y pide solo la ficha correspondiente y la de la exclusiva.
+  Las fechas de alta y los nombres de descarga se generan junto al catálogo. `datos.js` sigue siendo lo
   único que se edita a mano; los demás scripts lo leen a él. Después de publicar, `node herramientas/indexnow.js` avisa a Bing (y por él a ChatGPT
   y Copilot) de las páginas con fecha de hoy; `--todas` manda el sitemap entero. El `robots.txt` y la señal de contenido para IA
   (`Content-Signal: search=yes,ai-input=yes,ai-train=yes`, igual que verumdata.cl) viven en la

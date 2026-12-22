@@ -158,6 +158,17 @@ def revisar_textos_aparte(nav, base, raiz):
             || (l.imagen || {}).credito || (l.editorial && typeof l.editorial === 'object')) || {}).id || ''""")
         if con_largos:
             fallas.append(f"textos aparte: datos-lista.js trae textos largos (p. ej. {con_largos}); van en fichas/")
+        # Las portadas lejanas cargan al desplazarse. Revisar sus archivos también,
+        # sin descargar miles de imágenes al medir la primera pantalla.
+        portadas = pg.evaluate("""() => window.FENIX.libros.flatMap(l => [l, ...Object.values(l.versiones || {})])
+            .map(l => l.imagen?.src).filter(src => src?.startsWith('img/portadas/'))""")
+        nombres = {os.path.splitext(os.path.basename(src))[0] for src in portadas}
+        for carpeta, ext in (("cuadros/mini", "webp"), ("cuadros/medio", "webp"),
+                             ("portadas/medio", "webp"), ("portadas/og", "jpg")):
+            archivos = set(os.listdir(os.path.join(raiz, "img", carpeta)))
+            faltan = sorted(n for n in nombres if f"{n}.{ext}" not in archivos)
+            if faltan:
+                fallas.append(f"img/{carpeta}: faltan {len(faltan)} miniaturas ({', '.join(faltan[:3])}). Revisar herramientas/miniaturas.py.")
         pg.goto(f"{base}?abrir={lid}")
         try:
             pg.wait_for_function(ver_ficha, timeout=15000)
@@ -185,6 +196,8 @@ def revisar_citas_rapidas(nav, base):
     fallas = []
     ctx = nav.new_context(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True, service_workers="block")
     pg = ctx.new_page()
+    pedidas = []
+    pg.on("request", lambda r: pedidas.append(r.url))
     pg.add_init_script("""window.__largas = []; new PerformanceObserver(l => { for (const e of l.getEntries())
         __largas.push([e.startTime, e.duration]); }).observe({ type: 'longtask', buffered: true });""")
     ctx.new_cdp_session(pg).send("Emulation.setCPUThrottlingRate", {"rate": 4})
@@ -192,6 +205,10 @@ def revisar_citas_rapidas(nav, base):
         pg.goto(f"{base}#inicio")
         esperar_red(pg)
         pg.wait_for_timeout(1500)
+        if any("/fichas/_citas.json" in u for u in pedidas):
+            fallas.append("inicio: carga todas las citas al mostrar solo la del día y la exclusiva")
+        if not pg.locator("#citaDia[href]:not([hidden])").count():
+            fallas.append("inicio: falta la cita del día en la portada")
         t0 = pg.evaluate("performance.now()")
         pg.evaluate("location.hash = '#citas'")
         pg.wait_for_function("() => document.querySelectorAll('#listaCitas .cita').length > 0", timeout=60000)
@@ -526,7 +543,7 @@ def revisar(raiz, capturas=None):
                 const m = (a.getAttribute('href') || '').match(/libro\\/([^/]+)\\//); const o = m && window.FENIX.libros.find(x => x.id === m[1]);
                 return !!(o && (((o.versiones || {})[lang] || {}).editorial || (o.idioma === lang && o.editorial))); }"""
             pg.evaluate("location.hash = '#inicio'")
-            # Las citas llegan aparte (fichas/_citas.json): se espera la cita pintada, salvo un idioma sin citas.
+            # La cita llega aparte en la ficha del día. Se espera salvo en idiomas sin citas.
             pg.wait_for_function("(() => { const d = document.querySelector('#citaDia'); return d && (document.querySelector('#navCitas').hidden ? true : !d.hidden && d.getAttribute('href')); })()", timeout=15000)
             dia = pg.evaluate(f"() => {{ const ed = {ed_js}; const d = document.querySelector('#citaDia'); return d.hidden || ed(d); }}")
             # Un idioma sin citas de la editorial esconde «Citas» del menú en vez de mostrarla vacía.
@@ -563,6 +580,8 @@ def revisar(raiz, capturas=None):
                 fallas.append(f"biblioteca{sufijo}: la vista en cuadros no muestra los mismos libros con portada, o no vuelve a lista")
             if r["alTiro"] < min(r["n"], 12):
                 fallas.append(f"biblioteca{sufijo}: la primera pantalla de libros no aparece al tiro ({r['alTiro']} de {r['n']})")
+            if pg.evaluate("document.querySelector('#catalogo .sin-epub-grupo')?.nextElementSibling != null"):
+                fallas.append(f"biblioteca{sufijo}: el grupo sin EPUB quedó antes de los últimos libros")
             pg.close()
         # Como Netflix (4-nov-2026): lo abierto para leer va a «Seguir leyendo» y lo marcado a «Tus favoritos»
         # en la portada; la ficha abierta desde otra no repite en Parecidos el libro del que se vino.
@@ -572,6 +591,23 @@ def revisar(raiz, capturas=None):
         pg.evaluate("document.querySelector('.fila[data-id]').click()")
         pg.wait_for_timeout(500)
         origen = pg.evaluate("document.querySelector('#dlgLibro').dataset.id")
+        # Sin filtros, cambiar las marcas solo afecta a ese libro. El comentario queda como borrador.
+        error = pg.evaluate("""async () => {
+            const fila = document.querySelector('#catalogo .fila[data-id]');
+            const comentario = () => document.querySelector('#formComentario textarea');
+            comentario().value = 'Borrador sin enviar';
+            for (const [boton, favorito, leido] of [['btnFav', true, false], ['btnLeido', true, true],
+                                                  ['btnFav', false, true], ['btnLeido', false, false]]) {
+                document.getElementById(boton).click();
+                await new Promise(requestAnimationFrame);
+                if (comentario()?.value !== 'Borrador sin enviar') return boton + ' borró el comentario';
+                if (fila !== document.querySelector('#catalogo .fila[data-id]')) return boton + ' reconstruyó la lista';
+                if (!!fila.querySelector('.fav') !== favorito || !!fila.querySelector('.leido') !== leido)
+                    return boton + ' dejó marcas incorrectas en la fila';
+            }
+        }""")
+        if error:
+            fallas.append(f"biblioteca: {error}")
         pg.evaluate("document.querySelector('#dlgLibro a.parecido').click()")
         pg.wait_for_timeout(500)
         if pg.evaluate(f"[...document.querySelectorAll('#dlgLibro a.parecido')].some(a => a.getAttribute('href').includes('/libro/{origen}/'))"):
