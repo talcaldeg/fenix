@@ -4,6 +4,7 @@ Lote de encuadernadores en dos comandos, para que recibirlo cueste ~6 llamadas y
     python herramientas/lote.py recibir      copia lote-AAAAMMDD + recibir_entrega.py --gmail --drive en ella
     python herramientas/lote.py recibir --corregir "un mar, Lo menos=>un mar. Lo menos"   (repetible)
     python herramientas/lote.py recibir --excluir "Clodoveo"   deja fuera esos .zip de la carpeta de Drive
+    python herramientas/lote.py recibir --trabajadores 4   libros armados a la vez (por defecto, núcleos - 1)
 
 Toma los .zip de los correos (14 días) y los de la carpeta «Proyecto Fénix · Entregas por Drive»
 (14 días): el 7-dic-2026 había ~40 paquetes ahí que el lote no vio por no llegar como adjunto.
@@ -55,6 +56,8 @@ def main():
                     help="pasa a recibir_entrega.py: corrige el texto de los paquetes antes de instalarlos")
     ap.add_argument("--excluir", default="", metavar="REGEX",
                     help="pasa a recibir_entrega.py: deja fuera los .zip de Drive cuyo nombre calce")
+    ap.add_argument("--trabajadores", type=int, metavar="N",
+                    help="pasa a recibir_entrega.py: libros que se arman a la vez (por defecto, núcleos - 1)")
     ap.add_argument("--sin-indexar", action="store_true",
                     help="publicar sin pedir la indexación en Google (lote grande): IndexNow y sitemap bastan")
     a = ap.parse_args()
@@ -64,6 +67,7 @@ def main():
         nueva(a.tema)
         sys.exit(subprocess.run([PY, os.path.join("herramientas", "recibir_entrega.py"), "--gmail", "--drive",
                                  *(["--excluir", a.excluir] if a.excluir else []),
+                                 *(["--trabajadores", str(a.trabajadores)] if a.trabajadores else []),
                                  *[x for p in a.corregir for x in ("--corregir", p)]], cwd=ruta).returncode)
     if not os.path.isdir(ruta):
         sys.exit(f"No existe la copia {ruta}: correr antes `lote.py recibir`.")

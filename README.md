@@ -168,7 +168,21 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`).
   Search Console y cierra la copia). Un paquete devuelto por una errata de su texto (p. ej. coma
   por punto, «un mar, Lo menos», que la guardia de mayúsculas de Dios lista entera) se corrige
   con `lote.py recibir --corregir "viejo=>nuevo"` (repetible): toca los .md, el EPUB armado y
-  `sumas.json` antes de instalar, y la instalación rehace el PDF. El mensaje tipo
+  `sumas.json` antes de instalar, y la instalación rehace el PDF.
+  **Arma varios libros a la vez** (22-dic-2026: 895 paquetes de a uno tardaron ~22 horas; con 15
+  trabajadores, 30 paquetes bajaron de 544 a 196 s con resultado idéntico):
+  `--trabajadores N` (por defecto, núcleos menos uno; `1` = de a uno; `lote.py recibir` lo pasa). La
+  bajada de Gmail y Drive, el repetido que gana, las comprobaciones y lo que se escribe en `datos.js`
+  siguen en serie en el proceso principal, en el orden del lote (un paquete ve las fichas de los
+  anteriores); EPUB, portada, ex libris, crédito, PDF y guardia van a los trabajadores, que leen
+  `datos.js` pero no lo escriben. Si un libro falla, el principal saca su ficha; si la recepción se
+  corta, la próxima corrida saca las fichas a medio armar (`.entregas/_en_curso.json`) y las rehace
+  (quedan al final de `libros`, no en su lugar del lote). La salida sale en bloque por libro al
+  terminar ese libro (`-> resultado [k/N]`) y el resumen, en el orden del lote. Lo que escriben varios
+  procesos a la vez va de una vez con `herramientas/atomico.py` (`datos.js`, la caché de
+  `revisar_libros.py`, el ex libris), y `miniaturas.py` mira de nuevo antes de borrar una huérfana.
+  La búsqueda de Gmail pagina todos los correos de la ventana (tope de resguardo 5.000, con aviso
+  «!!!» si se llega; el 21-dic-2026 el tope de 500 se topó justo). El mensaje tipo
   para invitarlos está en `editorial/ENCUADERNADORES.md`; el formulario llega con asunto
   «Fénix - encuadernador».
   **Regla dura: lo que Fénix tenga que arreglarle a un paquete recibido, lo paga el agente del
