@@ -1,0 +1,5 @@
+Se sigue «Gethsemaní» en *Panoramas de la vida*, t. II, de Juana Manuela Gorriti, Buenos Aires, Imprenta y Librerías de Mayo, 1876, pp. [327]–333, según el [facsímil de la Academia Argentina de Letras](https://commons.wikimedia.org/wiki/File:Panoramas_de_la_vida_-_Juana_Manuela_Gorriti_-_v2.pdf). Van la dedicatoria «Á la señorita Ana Pintos» y el cierre «FIN DE GETHSEMANI». El reverso [334] está en blanco y en la página [335] comienza *El día de difuntos*, que no pertenece a esta pieza.
+
+Se acentúa el título conforme al nombre del jardín en la prosa del impreso, que lo da como «Gethsemaní». Se conserva el cierre de imprenta sin tilde, el orden de párrafos, las formas de época y lecturas como «inoxerable» y «mistorioso»; se recomponen los cortes por paginación y se aplican las correcciones mecánicas de Proyecto Fénix.
+
+La cubierta muestra [*Cristo en Getsemaní*](https://commons.wikimedia.org/wiki/File:Ary_Scheffer_-_Christus_in_Gethsemane_-_DM-S-61_-_Dordrechts_Museum.jpg), de Ary Scheffer (1839), Dordrechts Museum. Es una pintura de contexto, no una ilustración de la edición de 1876.

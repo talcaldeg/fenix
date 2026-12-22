@@ -1,0 +1,3 @@
+Reseña de *Haroldo*, leyenda en verso de Amelia Solar de Claro. Apareció en la sección «Revista literaria» de la [*Revista de Artes y Letras*, t. XII, n.º 94, 15 de junio de 1888, pp. 479–483](https://www.memoriachilena.gob.cl/602/w3-article-634670.html), y está firmada por «La Redacción». La mención de Solar de Claro en la cabecera identifica a la autora del poema, no de la reseña.
+
+Se reproduce la reseña íntegra, incluidas las cinco octavas de «La Tempestad» que la revista cita, no el poema completo. Las valoraciones literarias y el lenguaje sobre la enfermedad pertenecen a la reseña histórica y a la ficción que esta comenta.

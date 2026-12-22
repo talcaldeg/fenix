@@ -1,0 +1,3 @@
+En el aniversario de su liceo, Antonia Tarragó recuerda cómo pidió que los exámenes rendidos por mujeres sirvieran para obtener títulos universitarios en Chile. Reproduce el decreto y cuenta qué ocurrió cuando una de sus alumnas se presentó al Instituto Nacional.
+
+Esta edición incluye únicamente la memoria de Tarragó, desde su saludo hasta su firma. Se conserva la escritura del impreso, incluida la fecha anómala «1804» al pie del discurso: la cubierta y la ficha bibliográfica datan la publicación en 1894. Se utilizó inteligencia artificial como apoyo y se cotejó el texto con las imágenes del original.

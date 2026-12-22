@@ -1,0 +1,5 @@
+El texto de Benjamín Vicuña Mackenna se publicó en *El Mercurio* el 3 de junio de 1885. Se reproduce íntegramente a partir del [facsímil de *Páginas olvidadas*, pp. 402–411](https://www.investigacion.patrimoniocultural.gob.cl/sites/www.investigacion.patrimoniocultural.gob.cl/files/2025-07/Pa%CC%81ginas%20olvidadas-%20Vicun%CC%83a%20Mackenna%20en%20El%20Mercurio.pdf#page=394).
+
+El incendio abre una discusión sobre los archivos y la memoria de la ciudad. La lista final contiene catorce referencias, incluidas copias y fechas tentativas. Se conservan los años que propone el autor, aun donde su repertorio y su relato difieren: no se los presenta como un catálogo cartográfico actualizado. Esta edición reproduce el ensayo, que no trae las láminas de los planos que describe.
+
+Se regularizaron tildes mecánicas y se representaron algunos diálogos o incisos con comillas o punto sin alterar las palabras. Edición digital cotejada con el impreso, preparada con ayuda de inteligencia artificial. Texto original de dominio público. Aportes editoriales CC BY-NC-SA 4.0.

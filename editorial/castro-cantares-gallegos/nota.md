@@ -1,0 +1,7 @@
+Esta edición traduce directamente del gallego los *Cantares gallegos* de Rosalía de Castro según la segunda edición, corregida y aumentada, aparecida en Madrid en 1872 en la librería de Leocadio López. Se cotejó con el ejemplar que lleva el sello de la Real Academia Galega. Además de los 35 cantares, conserva el prólogo, la dedicatoria, las dos composiciones sobre la gaita gallega, las tres notas del impreso, el glosario firmado «M.» y el índice.
+
+El castellano de la dedicatoria, la composición de Ventura Ruiz Aguilera y el glosario se transcribe, no se vuelve a traducir. Se mantienen los versos, las estrofas, los estribillos y las voces; la versión no fuerza la rima. Los incipits de los cantares se usan también en los encabezados para facilitar la navegación. En el índice histórico se conservan los folios y la inversión de sus dos rótulos: el cantar 31 del cuerpo comienza «Si a vernos, Marica…» y el 32, «Cómo llueve menudito», al revés de lo que dice el índice de 1872.
+
+Las quejas sobre la emigración y las expresiones históricas de lengua, clase y procedencia pertenecen a la autora, las voces del libro y el glosario impreso; no son juicios de esta edición. La traducción se preparó con ayuda de inteligencia artificial y se cotejó con el original.
+
+El texto de Rosalía de Castro y la composición de Ventura Ruiz Aguilera son de dominio público. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

@@ -1,0 +1,3 @@
+Este folleto describe el Colegio de Santa Teresa que dirigían Antonia e Ignacia Tarragó en Santiago en 1873. Sus páginas dejan ver qué aprendían las alumnas, a qué hora empezaba el día de clases y qué debía llevar una niña que se quedaba en el internado. El proyecto incluía un curso de humanidades de seis años, para el cual las directoras habían pedido autorización.
+
+La edición reproduce el impreso completo, incluidas la portadilla, las listas de cursos, las pensiones y la firma de ambas directoras. Las reglas y los precios corresponden a 1873. Se utilizó inteligencia artificial como apoyo y se cotejó el texto con las imágenes del original.

@@ -1,0 +1,3 @@
+En 1885 Manuel del Palacio publicó por separado en Montevideo este relato en verso, dedicado a Vicente Samaniego. La acción vuelve a Florencia, donde el narrador conoce a Blanca en un baile de máscaras. La dedicatoria pone en relación tres ciudades: las noches florentinas del poeta, las romanas del destinatario y el recuerdo de los días compartidos en Montevideo.
+
+Se sigue la edición separada, con su dedicatoria y los cuatro capítulos. La publicación chilena de 1886, que prescinde de la dedicatoria, se empleó como testigo auxiliar. Las comillas distinguen las intervenciones sin recomponer los renglones breves del diálogo.

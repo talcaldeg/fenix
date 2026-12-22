@@ -1,0 +1,5 @@
+Esta pieza abrió [el número navideño de Household Words](https://upload.wikimedia.org/wikipedia/commons/8/81/Household_words_-_a_weekly_journal_-_conducted_by_Charles_Dickens._Volume_2%2C_September_-_March_1850-1851_%28IA_s1id13378010%29.pdf#page=301) del 21 de diciembre de 1850. No es *A Christmas Carol* (*Cántico de Navidad*), ni reproduce el resto del número. Se cotejaron el impreso y la [edición de Chapman & Hall de 1911](https://www.gutenberg.org/ebooks/1467), transcrita por David Price. Se respetan los cambios de registro: la evocación de los juguetes, las escenas del Evangelio y los cuentos de aparecidos que el narrador imagina contados en torno al hogar.
+
+La escalera de Jacob es aquí un juguete de tablillas articuladas; Punch y Pantalón pertenecen al teatro cómico. El banquete de los barmécidas alude a un festín de manjares imaginarios en *Las mil y una noches*, que reaparecen más adelante. En el abecedario infantil, algunas asociaciones (A con *apple-pie*, Y con *yew*, Z con *zany*) corresponden a palabras inglesas.
+
+Original y facsímil de dominio público. Traducción y edición digital de Proyecto Fénix CC BY-NC-SA 4.0.

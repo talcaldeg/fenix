@@ -1,0 +1,5 @@
+*Edipo en Colono* fue representada póstumamente en Atenas en 401 a. C. La acción comienza cuando Edipo y su hija Antígona entran en el recinto de las Euménides. No debe confundirse con *Edipo, rey* ni con *Antígona*, tragedias autónomas.
+
+Se reproduce la traducción de José Alemany Bolufer (1866-1934), publicada en Madrid por Sucesores de Hernando en 1921, en *Las siete tragedias de Sófocles*, Biblioteca Clásica CCXLVII, pp. 143 a 199. Se conserva la prosa castellana del traductor, incluidos su uso de nombres griegos y latinos, los coros, las indicaciones escénicas, los pasajes entre corchetes y las cuatro notas. Los puntos indican, donde aparecen, lagunas o intervenciones interrumpidas del impreso. Se regularizan las abreviaturas de los parlamentos, erratas de lectura digital, ortografía y puntuación mecánicas, sin suplir las lagunas con otra traducción. El impreso presenta reparto y localización inicial, no un argumento separado.
+
+La cubierta reproduce *Edipo en Colono* (1798), de Fulchran Jean Harriet, óleo sobre lienzo, Cleveland Museum of Art, inv. 2002.3, fondo Mr. and Mrs. William H. Marlatt. Reproducción disponible con CC0.

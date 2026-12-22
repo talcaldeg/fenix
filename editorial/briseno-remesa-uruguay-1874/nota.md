@@ -1,0 +1,7 @@
+Se reproduce la *Lista de las publicaciones chilenas que constituyen la primera remesa que el Gobierno de Chile envía al de la República Oriental del Uruguay, en 1874*, impresa en Santiago por la Imprenta Nacional. Se trata del repertorio firmado con las iniciales R. B., atribuido a Ramón Briseño por la Biblioteca Nacional de Chile. Responde al pacto de canje de impresos de 1873 y corresponde a Uruguay, no a los envíos destinados a Italia o a Buenos Aires.
+
+La transcripción se preparó con ayuda de inteligencia artificial y se cotejó con el facsímil de Memoria Chilena. Se conserva el orden de las entradas, incluidas repeticiones, formatos, cifras y abreviaturas. Las rayas iniciales de repetición se representan por «[Íd.]»; las demás se convierten en separaciones entre campos bibliográficos. Se unieron los renglones y las entradas que cruzan de página. Los tramos por letras facilitan la navegación y son de esta edición.
+
+La cubierta y las muestras proceden del impreso histórico. El PDF tiene 26 caras, de las cuales la segunda es el reverso en blanco de la cubierta. Las dos últimas repiten los guarismos impresos 23 y 24, pero el repertorio prosigue sin repetir entradas y cierra con el resumen fechado y firmado. Las 1.228 piezas o volúmenes de ese resumen son el total declarado de la remesa, no el número de entradas de texto.
+
+El original de Ramón Briseño es patrimonio cultural común y se puede copiar y difundir libremente, según el catálogo de la Biblioteca Nacional de Chile. El trabajo editorial nuevo de Proyecto Fénix se ofrece bajo CC BY-NC-SA 4.0.

@@ -1,0 +1,5 @@
+Esta edición reproduce el folleto publicado por la Academia del Instituto Pedagógico en Santiago de Chile, Imprenta Victoria de H. Izquierdo y Ca., 1890. Contiene los acuerdos de la sesión preparatoria del 13 de junio y las cuatro contribuciones leídas en la apertura del 20 de junio, firmadas por E. Nercasseau y Morán, F. Pinochet Le-Brun, M. Enrique Oyarzún M. y Abraham Valenzuela T.
+
+El texto se preparó con ayuda de inteligencia artificial y se cotejó con el facsímil de la Biblioteca Nacional de Chile. Se recompusieron cortes de línea y página, se regularizaron tildes y comillas, y se preservaron el léxico histórico y las lecturas impresas peculiares. Las dos notas del autor se enlazan al texto; la primera llamada, puesta en el título impreso, pasa al comienzo de la sección I.
+
+La obra de 1890 pertenece al patrimonio cultural común, conforme a la ficha de Memoria Chilena. El original se puede copiar y difundir libremente. El trabajo editorial de esta edición de Proyecto Fénix se ofrece bajo licencia CC BY-NC-SA 4.0.

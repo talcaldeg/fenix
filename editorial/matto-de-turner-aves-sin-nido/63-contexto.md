@@ -1,0 +1,5 @@
+## Nota de contexto (incluye el desenlace)
+
+La novela denuncia el abuso de autoridades civiles y eclesiásticas y el desamparo de las familias indígenas. A la vez, la voz narradora y varios personajes usan ideas, jerarquías y expresiones raciales y de género del siglo XIX. El proemio propone el matrimonio sacerdotal como respuesta social; se conserva esa postura de la autora, sin atribuirla a la edición ni presentar la conducta de personajes concretos como juicio sobre todos los sacerdotes.
+
+Margarita tiene catorce años y Manuel se sitúa en los veinte (segunda parte, pp. 225, 269 y 284). En el último capítulo hay un beso; Manuel pide su mano con un plazo de tres años. No se casan: la revelación de que comparten padre interrumpe el proyecto. Manuel atribuye su nacimiento al abuso de un hombre sobre su madre; no se describe el abuso explícitamente. La edición conserva la crítica del abuso de poder y el desenlace sin convertir en ejemplos la diferencia de edad, la idealización del vínculo ni la conducta de la autoridad.

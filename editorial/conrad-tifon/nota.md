@@ -1,0 +1,5 @@
+Esta es una traducción directa del inglés a partir de la octava impresión de *Typhoon* de G. P. Putnam’s Sons, Nueva York y Londres, con copyright de 1902 y sin año de impresión especificado en este ejemplar. Conserva sus veinticinco capítulos y las seis láminas de Maurice Greiffenhagen (1862–1931), incluido el frontispicio. El ejemplar no trae prólogo del autor; no se han añadido los preliminares ni la división de ediciones posteriores.
+
+Se mantienen las grafías históricas Fu-chau y Fo-Kien, así como el vocabulario de época y la perspectiva colonial de los personajes y del relato. Voces como «culí» pertenecen a ese contexto histórico; reproducirlas no significa hacerlas propias. Se adopta la forma *Nan-Shan* para el nombre del buque. Se traducen los pies de lámina debajo de las imágenes, cuyos créditos permanecen en esta edición.
+
+La obra original y las ilustraciones están en dominio público. La licencia CC BY-NC-SA 4.0 corresponde únicamente a la traducción y a los nuevos aportes editoriales de Clodoveo.

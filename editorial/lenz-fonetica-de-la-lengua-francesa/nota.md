@@ -1,0 +1,5 @@
+Esta edición reúne las dos entregas de los *Anales de la Universidad de Chile*: tomo LXXXII (1892), pp. 837-870, y tomo LXXXV (1893), pp. 231-256. Reproduce en castellano la introduccion y las tres partes, en su orden original. El texto se preparó con ayuda de inteligencia artificial y se cotejó con el impreso.
+
+Se deshicieron los guiones de fin de línea y se conservaron las grafías históricas, los ejemplos en francés y las referencias de Lenz a sus propios apartados. Una remisión entre ⟦ ⟧ lleva al facsímil de la página indicada para los signos que no se componen con seguridad. Los facsímiles de las sesenta páginas reproducen todos los signos, notas y diagramas impresos; son el referente para los detalles tipográficos. La lámina de *Fonética jeneral* viene a continuación de la primera entrega en el tomo y aquí se presenta por separado.
+
+El castellano original de Rodolfo Lenz (1863-1938) y la lámina son de dominio público. Esta edición digital de Proyecto Fénix conserva ese derecho de copia y difusión del original. Las aportaciones editoriales nuevas se ofrecen bajo CC BY-NC-SA 4.0.

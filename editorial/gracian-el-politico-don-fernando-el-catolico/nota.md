@@ -1,0 +1,5 @@
+Baltasar Gracián publicó *El político don Fernando el Católico* en Zaragoza, en 1640, con el nombre de Lorenzo Gracián. Aquí se conserva ese nombre tal como aparece en la portada y al inicio del discurso; Baltasar Gracián figura como autor en la ficha. Se incluyen las dos censuras, la licencia, la fe de erratas, la suma del privilegio y el discurso entero. Se toma como referencia el facsímil del impreso de Diego Dormer.
+
+Se regularizan la ortografía, la acentuación y parte de la puntuación, sin reescribir la sintaxis. Se han restituido lecturas que distinguen la edición de 1640 de transcripciones posteriores: «Opongo» al comienzo, «centro» en vez de «cetro» y «llamarle» en vez de «llamarse» en el cierre. Se aplican las correcciones de la propia fe de erratas. El elogio cortesano y sus juicios religiosos e históricos se conservan como parte del texto del siglo XVII.
+
+La cubierta muestra un retrato póstumo de Fernando II de Aragón, de autor anónimo y del siglo XVII, conservado en el Museo Nacional del Prado. No procede de la edición original ni acredita la apariencia del monarca en vida.

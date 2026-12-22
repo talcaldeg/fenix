@@ -1,0 +1,3 @@
+Armando Donoso publicó esta semblanza en el tomo XIV de la *Revista Chilena* (Santiago, 1922, pp. 225–233). Se ofrece el texto íntegro y el retrato con su pie original. La foliación comienza en una cara sin número impreso; el índice del tomo la identifica como p. 225.
+
+La edición digital se preparó con asistencia de inteligencia artificial y se cotejó con el ejemplar de la Biblioteca Nacional de Chile. Se unieron los cortes tipográficos de fin de renglón y se regularizaron tildes mecánicas; se mantuvieron las grafías características de la fuente. El texto original y la lámina pertenecen al patrimonio cultural común. La edición digital de Proyecto Fénix se licencia bajo CC BY-NC-SA 4.0.

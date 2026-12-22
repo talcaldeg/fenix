@@ -1,0 +1,5 @@
+Se reproduce la versión de *La ciudad de los contrastes* que Juana Manuela Gorriti incluyó en *Panoramas de la vida*, tomo II (Buenos Aires, Imprenta y Librerías de Mayo, 1876, pp. [341]–345). La edición sigue el [facsímil de la Academia Argentina de Letras](https://upload.wikimedia.org/wikipedia/commons/7/7b/Panoramas_de_la_vida_-_Juana_Manuela_Gorriti_-_v2.pdf#page=341), incluido el filete inicial y el rótulo de cierre. No reúne los cuadros vecinos del tomo.
+
+Se mantienen vocabulario y grafías del impreso, salvo los ajustes tipográficos del proyecto, como las comillas que enmarcan «Palacio de Gobierno». El párrafo final conserva las categorías y los juicios raciales de la autora, propios del contexto histórico del texto.
+
+Cubierta: Eugenio Courret, [Construcción del Palacio de la Exposición](https://commons.wikimedia.org/wiki/File:Palacio_expo_lima_construccion.jpg), Lima, 1871. Fotografía de dominio público reproducida por la Municipalidad Metropolitana de Lima y Wikimedia Commons. El edificio forma parte del recorrido de Gorriti.

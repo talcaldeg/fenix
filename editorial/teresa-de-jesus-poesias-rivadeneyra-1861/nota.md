@@ -1,0 +1,5 @@
+Esta edición reproduce las páginas 501 a 518 del primer tomo de *Escritos de Santa Teresa*, editado por Vicente de la Fuente e impreso por M. Rivadeneyra en Madrid en 1861. Incluye el preámbulo firmado por De la Fuente, las poesías numeradas de I a XXVIII y las notas de aquella edición.
+
+Las atribuciones pertenecen a De la Fuente. Clasifica 43 entradas en siete ciertas, quince probables y veintiuna dudosas, y repite el número 42 en las dos últimas. El cuadro consigna 27 piezas publicadas; el corpus impreso contiene 28 piezas numeradas. Se conservan tanto la cifra histórica como la secuencia del corpus. Las menciones de piezas que el editor no encontró no constituyen textos adicionales. Algunas calificaciones de su cuadro y sus notas al pie difieren; se conservan ambas.
+
+Se mantienen las variantes, los estribillos, los versos incompletos, las lagunas señaladas y las fórmulas latinas. Se han reunido las palabras partidas al cambiar de línea o de página y ajustado ciertos acentos mecánicos al criterio de Proyecto Fénix. Las notas originales se enlazan por sección; sus llamadas conservan la correspondencia con el facsímil.

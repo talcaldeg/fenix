@@ -1,0 +1,3 @@
+Es la pieza final del ciclo de Navidad de *The Sketch Book*. Se sigue [el ejemplar ilustrado de Macmillan, de 1894](https://upload.wikimedia.org/wikipedia/commons/0/08/Old_Christmas_-_from_the_sketch_book_of_Washington_Irving_%28IA_oldchristmasfrom00irviiala%29.pdf#page=143), que incluye la preparación de la cena y los versos de Suckling al comienzo. Se conservan todas las notas del autor que corresponden a esta pieza, identificadas con sus letras E–K. Dos láminas y la apertura de la cubierta proceden de dibujos de Randolph Caldecott arreglados y grabados por J. D. Cooper. El relato va completo; no se reproducen todas las viñetas de la edición.
+
+Texto e ilustraciones originales de dominio público. Traducción y edición digital de Proyecto Fénix CC BY-NC-SA 4.0.

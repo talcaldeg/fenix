@@ -1,0 +1,3 @@
+Traducción íntegra del ensayo «Receiving Letters», no del volumen *Hortus Vitae*. Se sigue la segunda edición de 1904 digitalizada por [Project Gutenberg](https://www.gutenberg.org/ebooks/26800); se contrastó el texto con la edición de [Project Gutenberg Canada](https://gutenberg.ca/ebooks/lee-hortus/lee-hortus-00-h.html). Las voces francesas e italianas y la posdata forman parte del original. Se ha conservado la vacilación cómica de la primera carta y el cierre dirigido a los corresponsales.
+
+Texto original de dominio público. Traducción castellana y edición de Proyecto Fénix CC BY-NC-SA 4.0.

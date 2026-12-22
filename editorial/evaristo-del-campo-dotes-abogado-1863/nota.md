@@ -1,0 +1,5 @@
+Evaristo del Campo leyó este discurso el 27 de marzo de 1863 al incorporarse a la Facultad de Leyes i Ciencias Políticas de la Universidad de Chile. Se publicó en el número de mayo de los *Anales de la Universidad de Chile*. El orador recuerda a su antecesor, Diego Arriaran, y a partir de ese recuerdo expone tres deberes del abogado: probidad, instrucción y prudencia.
+
+La transcripción, preparada con ayuda de inteligencia artificial, se cotejó con las ocho páginas del ejemplar. Se conservan la ortografía de la época, la cita atribuida a Dupin y erratas del impreso. Se unieron cortes y se ajustaron los separadores, las comillas de la cita y algunas tildes. La raya antes de «He dicho» se sustituye por un espacio. No se incluyen el discurso anterior, los encabezados repetidos de página ni el florón editorial.
+
+Es un discurso histórico, no asesoría legal. El ejemplo matrimonial refleja un criterio de 1863 y no debe tomarse como recomendación de reconciliación ante el maltrato. La obra está en dominio público. Esta edición de Proyecto Fénix, 2026, se puede copiar y difundir libremente.

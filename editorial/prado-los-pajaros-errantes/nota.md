@@ -1,0 +1,3 @@
+Edición íntegra de los treinta y cinco textos y el preliminar «Obras del autor», cotejada con la [primera edición de 1915](https://www.memoriachilena.gob.cl/602/w3-article-7842.html). Se modernizan las grafías y tildes históricas, se añaden signos de apertura donde corresponde y se normalizan las comillas del diálogo. Se conservan los giros, el orden, el fraseo y la distribución en párrafos y series. El índice digital sustituye los números de página del impreso. La cubierta reproduce la de la fuente, con las marcas de su ejemplar.
+
+Texto original en patrimonio cultural común. Edición digital de Proyecto Fénix CC BY-NC-SA 4.0, sin afectar los derechos del público sobre el original.

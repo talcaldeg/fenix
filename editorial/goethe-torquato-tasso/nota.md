@@ -1,0 +1,7 @@
+# Nota a esta edición
+
+El drama apareció en Leipzig en 1790, en la librería de Georg Joachim Göschen. La traducción nueva, directa del alemán, incluye el reparto y los cinco actos completos, con veinticuatro escenas. Está en verso libre: conserva el diálogo y la separación entre las voces y las indicaciones escénicas sin reproducir de modo mecánico el metro ni los versos repartidos entre personajes.
+
+El testigo principal es el ejemplar de la Bayerische Staatsbibliothek, P.o.germ. 1989 i. En la reproducción de ese ejemplar la imagen de la página impresa 155 da paso a la 158. Para las páginas 156 y 157 se ha controlado el pasaje con la transcripción de un impreso de 1790 de la Berlin-Brandenburgische Akademie der Wissenschaften (Goethe 795), conservada en TextGrid, además de la transcripción alemana de consulta. La portada tipográfica reproduce la del ejemplar bávaro.
+
+Las dos Leonor del reparto no son un solo personaje. «Princesa» designa a Leonor de Este, hermana del duque; «Leonor», a la condesa de Scandiano, Leonor Sanvitale. El diálogo conserva «Leonor» cuando alguien se dirige a cualquiera de las dos por su nombre. En el segundo acto, el contraste entre lo que agrada y lo que conviene enfrenta dos maneras de entender la libertad en la corte. El poema que Tasso ofrece al duque y quiere seguir corrigiendo es la epopeya de la que proceden también las figuras de Tancredo, Clorinda y Armida. La obra dramatiza una crisis de confianza y un rechazo, no relata los hechos como una biografía.

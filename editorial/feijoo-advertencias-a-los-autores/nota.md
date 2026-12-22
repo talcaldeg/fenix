@@ -1,0 +1,5 @@
+Esta edición contiene «Algunas advertencias a los autores de libros, y a los impugnadores, o censores de ellos», carta XII del tomo IV de *Cartas eruditas y curiosas* de Benito Jerónimo Feijoo. El tomo se publicó por primera vez en Madrid en 1753, por los herederos de Francisco del Hierro. Seguimos la nueva impresión madrileña de Pedro Marín, 1774, a costa de la Real Compañía de Impresores y Libreros, páginas 135 a 145 del ejemplar de la Wellcome Collection.
+
+El texto se preparó con ayuda de inteligencia artificial y se revisó contra las once páginas del impreso. Se mantienen la salutación, los 22 párrafos numerados, las citas y la despedida de Oviedo. Se repusieron las palabras cortadas al final de línea y se regularizaron algunas grafías, tildes y signos. No se añadieron notas.
+
+El texto de Benito Jerónimo Feijoo es de dominio público. La edición digital de Proyecto Fénix, 2026, se ofrece con licencia CC BY-NC-SA 4.0. La imagen de Étienne Fessard, según Jean Siméon Chardin, se reproduce con licencia CC0.

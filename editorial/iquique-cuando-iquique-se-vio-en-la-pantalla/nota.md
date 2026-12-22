@@ -1,0 +1,5 @@
+En junio de 1897, dos periódicos iquiqueños dieron noticias distintas de las funciones de Luis Oddó. *El Tarapacá* celebraba que se filmaran y procesaran vistas locales y que los vecinos pudieran reconocerse en ellas. *El Nacional* publicó la cuenta de una función a beneficio de la Filarmónica y el programa de la siguiente. La zamacueca de Cavancha aparece junto a vistas extranjeras.
+
+Las pretensiones de primacía de la primera noticia pertenecen al diario, no se dan por comprobadas aquí. La Cineteca Nacional señala que se desconoce el paradero de *Una cueca en Cavancha*. La cuenta recoge entradas vendidas, no el aforo de la sala. Se cotejaron las dos piezas completas, con la cuenta y las dos tandas, y se regularizaron tildes, puntuación y decimales sin borrar la escritura de época. Esta edición se preparó con ayuda de inteligencia artificial y se revisó contra los recortes.
+
+Los originales son de dominio público. Esta edición digital de Proyecto Fénix, 2026, se puede copiar y difundir libremente.

@@ -1,0 +1,3 @@
+«My Little School-Girl» es el noveno relato del tomo V de *Aunt Jo’s Scrap-Bag*, documentado en 1879. Esta traducción independiente sigue el ejemplar de Boston, Roberts Brothers, con portada de 1880 (pp. 141–153). Los tranvías de caballos circulaban sobre rieles. El Common es el parque público Boston Common. La fotografía de Tremont Street, de hacia 1895, ilustra el transporte de la época y no representa a los personajes ni identifica su parada.
+
+La traducción se preparó con ayuda de inteligencia artificial y se cotejó con la fuente indicada. El texto original es de dominio público. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

@@ -1,0 +1,5 @@
+Nuevo Teatro Crítico, año I, n.º 10, Madrid, octubre de 1891, pp. 69–83, bajo el encabezado Por la España vieja. Transcripción directa cotejada en los 15 folios. Conserva el encabezado de la serie, el título autónomo, la cita de Muñoz Peña con su atribución, los nombres y grafías históricas (por ejemplo, Gregorio Hernández), el habla del sacristán y las dos viñetas. Se adaptaron las rayas incidentales, cortes y tildes mecánicas. La portada evoca el tema del bautismo, pero es un lienzo del Greco, no el relieve que describe Pardo Bazán.
+
+Preparado con ayuda de inteligencia artificial y cotejado contra el impreso. Dominio público para el texto histórico y los ornamentos originales. CC BY-NC-SA 4.0 solo para aportes editoriales originales licenciables.
+
+[Folio inicial](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--26/html/028f2376-82b2-11df-acc7-002185ce6064_72.html) · [Índice de octubre](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--26/html/) · [Ficha del relieve de Gregorio Fernández en el Museo Nacional de Escultura](https://ceres.mcu.es/pages/Main?idt=1931&inventary=CE0504&museum=MNEV&table=FMUS).

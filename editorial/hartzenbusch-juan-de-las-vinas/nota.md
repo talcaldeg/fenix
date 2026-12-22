@@ -1,0 +1,5 @@
+Se reproduce la comedia *Juan de las Viñas*, de Juan Eugenio Hartzenbusch, en su primera edición, impresa en Madrid en 1844 para la Sociedad de Escritores Dramáticos. El facsímil del CSIC conserva los dos actos, el reparto y los versos finales. No se incorporan las glosas ni los ejercicios de ediciones escolares posteriores.
+
+Leocadia declara haber cumplido dieciséis años en el acto primero. La edad de Juan durante la acción no se enuncia: se puede inferir que ronda los veinte a partir de la carta y el recuerdo de Gorgonio. La doble negativa del final responde a la regla cómica de Juan de llevarse la contraria. La autoridad del padre y del rey condiciona lo que pueden decidir los personajes. Que la obra lo utilice en un desenlace cómico no convierte esa presión en modelo de conducta. La boda no se representa.
+
+La transcripción se preparó con ayuda de inteligencia artificial y se cotejó con el facsímil. Se actualizaron tildes y grafías, conservando el vocabulario, los apartes y el verso. El texto de Juan Eugenio Hartzenbusch es de dominio público. Esta edición digital de Proyecto Fénix, 2026, se puede copiar y difundir libremente.

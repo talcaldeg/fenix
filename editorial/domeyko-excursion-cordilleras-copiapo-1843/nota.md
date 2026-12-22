@@ -1,0 +1,7 @@
+## Nota de esta edición
+
+La Imprenta del Estado publicó en Santiago en 1843 la *Excursion a las cordilleras de Copiapó*, de Ignacio Domeyko (1802-1889), con el subtítulo «Con una breve exposicion de los principios fundamentales de la Jeolojia de Chile». El informe está fechado en Coquimbo el 22 de junio de 1843. Su advertencia preliminar explica que el autor dejó para otro estudio la descripción detallada de Chañarcillo. No hay un anexo de esa mina en el impreso.
+
+Esta edición se cotejó con el [ejemplar de la Biblioteca Nacional de Chile](https://www.memoriachilena.gob.cl/602/w3-article-602876.html), MC0075273, que forma parte del patrimonio cultural común. Se reproduce la cubierta original. El texto conserva la advertencia, los dos encabezados internos, las cinco notas de Domeyko, sus medidas y nomenclatura, y su fecha y firma. Se unen los cortes de línea y se regularizan espacios, signos y algunas tildes siguiendo la pauta editorial. Se conservan erratas de la impresión como «sencial», «compcttas» y «correspondel». En la p. 19 se regulariza la remisión a las rocas porfíricas como «(II (b))», a partir de la clasificación de la p. 7.
+
+La clasificación geológica, las apreciaciones sobre pueblos indígenas y las observaciones sobre minería y rutas son las de un autor del siglo XIX. Las cifras de altura no se han convertido ni recalculado, y el itinerario no se ofrece como recomendación de viaje.

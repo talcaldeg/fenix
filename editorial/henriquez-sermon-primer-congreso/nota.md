@@ -1,0 +1,5 @@
+Esta edición reproduce el folleto de 1817 conservado por la Biblioteca del Congreso Nacional de Chile. El impreso fecha la oración en 1811. No se presenta como transcripción literal de lo dicho aquel día: reproduce la forma en que el discurso fue publicado seis años después. Conservamos el aviso anónimo «El editor», el poema de Henríquez al Senado y al pueblo bonaerense y las tres partes de la oración.
+
+Se conservaron las grafías históricas, incluidas varias que difieren del uso de hoy, así como el epígrafe y las citas en latín. Se regularizaron espacios y comillas y se unieron las palabras partidas al final de línea. No se transcribieron ornamentos, signaturas de pliego ni marcas procedentes del reverso. El retrato de portada es de época posterior y muestra a Henríquez como figura de la prensa: no ilustra un momento del discurso.
+
+Se utilizó inteligencia artificial como apoyo para preparar la edición. Se cotejó el texto hoja por hoja con el impreso. El original y la ilustración son de dominio público.

@@ -1,0 +1,5 @@
+Este ensayo apareció en [The Indicator, n.º XV](https://upload.wikimedia.org/wikipedia/commons/9/94/The_indicator_%28serial%29_%28IA_indicatorserial01hunt%29.pdf#page=125) en enero de 1820. Va desde el jesuita Cordara hasta la última respuesta a la lectora. El poema que sigue en la página 120 pertenece a otra pieza del periódico. La [reedición de 1841](https://upload.wikimedia.org/wikipedia/commons/e/e3/Essays_by_Leigh_Hunt._The_Indicator._The_Seer_%28IA_essaysbyleighhun00hun%29.pdf#page=67) atenúa la suma de tres chelines y cuatro peniques a «tres o cuatro peniques» y suprime el diálogo final. Traducimos la primera versión.
+
+Hunt juega con las dos acepciones inglesas de *lie*: estar tendido y mentir; y con *incumbent*, tanto el ocupante como el titular de un beneficio eclesiástico. La frase sobre qué bien se recomienda a los sentidos procede de *Macbeth*; aquí se aplica, con toda seriedad, a la cama.
+
+Original de 1820 y facsímil de dominio público. Traducción y edición digital de Proyecto Fénix CC BY-NC-SA 4.0.

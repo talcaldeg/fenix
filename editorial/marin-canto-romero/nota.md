@@ -1,0 +1,3 @@
+Esta elegía se publicó en Santiago en mayo de 1858, con motivo de las exequias de José Romero en el convento de Agustinos. Mercedes Marín del Solar empieza preguntándose si su lira puede volver a sonar. Cuando por fin canta, la acompaña más la gratitud de los deudos y de quienes el difunto ayudó que el recuerdo de las batallas de la Independencia.
+
+Esta edición conserva la grafía histórica y la nota de la autora sobre Juan de Dios Vial Santelices. Se modernizan algunas tildes de uso antiguo en la versión de lectura. La cubierta reproduce la del folleto conservado por la Biblioteca Nacional de Chile.

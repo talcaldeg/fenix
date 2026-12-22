@@ -1,0 +1,1 @@
+Traducción directa del francés de la impresión parisina de Pierre Promé de 1672. El verso castellano sigue los giros y, en la medida de lo posible, los cortes del impreso, sin imitar sistemáticamente su rima ni su metro. El extracto del privilegio y las cartas dramáticas conservan su forma en prosa. La cubierta reproduce la portada del testigo.

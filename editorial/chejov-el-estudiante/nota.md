@@ -1,0 +1,5 @@
+El cuento se publicó primero con el título «Al anochecer», según el [aparato de la edición rusa](https://feb-web.ru/feb/chekhov/texts/sp0/sp8/sp8-413-.htm?cmd=p). Esta traducción sigue los veinte párrafos del [texto ruso de la edición Nauka](https://feb-web.ru/feb/chekhov/texts/sp0/sp8/sp8-306-.htm?cmd=p) bajo el título posterior «El estudiante». No traslada las notas de esa edición. En la versión inglesa de Constance Garnett, publicada en 1918, la frase de Pedro se aparta del sustantivo ruso; aquí se conserva «a la cárcel», de acuerdo con la palabra que emplea el personaje. El relato sigue su manera de contar la Pasión, sin sustituirla por una traducción bíblica.
+
+Los «Doce Evangelios» son las lecturas de la Pasión en los [maitines ortodoxos de Viernes Santo](https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/holy-friday), que suelen celebrarse la víspera. *Pétel* es la forma eslava eclesiástica que el estudiante aclara en habla corriente como «gallo». La ocurrencia de Vasilisa sobre hacerse rico al no ser reconocido es un dicho popular.
+
+Original ruso de dominio público. Traducción y edición digital de Proyecto Fénix CC BY-NC-SA 4.0.

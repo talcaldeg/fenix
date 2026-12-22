@@ -1,0 +1,5 @@
+Nuevo Teatro Crítico, año I, n.º 6, Madrid, junio de 1891, pp. 45–52. Reseña de Emilia Pardo Bazán publicada bajo la rúbrica «Juicios cortos». Se conservan los dos ornamentos, la nota de la autora (llamada trasladada del título a la primera mención de la novela), las cursivas, la locución latina y el juicio de Edmond de Goncourt en francés. Se actualizan partículas tildadas, incisos y la acentuación evidente de «único», sin modernizar vocabulario. La portada procede de la novela de Pereda que reseña el artículo, no de la revista; la novela no forma parte de esta edición.
+
+Preparado con ayuda de inteligencia artificial y cotejado contra el impreso. Dominio público para el texto histórico y los ornamentos originales. CC BY-NC-SA 4.0 solo para aportes editoriales originales licenciables.
+
+[Folio inicial](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--30/html/028f04d6-82b2-11df-acc7-002185ce6064_48.html) · [Folio final](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--30/html/028f04d6-82b2-11df-acc7-002185ce6064_55.html).

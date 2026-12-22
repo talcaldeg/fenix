@@ -335,12 +335,26 @@ def bajar_cuadro(cuadro: Path, archivo: str) -> None:
     archivo = urllib.parse.quote(urllib.parse.unquote(archivo).replace(" ", "_"))
     baja = f"https://commons.wikimedia.org/wiki/Special:FilePath/{archivo}?width=1600"
     req = urllib.request.Request(baja, headers={"User-Agent": "ProyectoFenix/1.0 (talcaldeg.github.io/fenix)"})
-    try:
-        nuevo = Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=120).read()))
-    except OSError as e:
-        if cuadro.exists():
-            return  # sin red o Commons caído: queda el del paquete
-        raise RuntimeError(f"no se pudo bajar el cuadro de {baja} ({e})")
+    # Con varios trabajadores a la vez, Commons responde 429 (demasiadas solicitudes): se reintenta
+    # con espera creciente, respetando Retry-After (lote 21-dic-2026: dos Alcott fallaron por eso).
+    import time
+    import urllib.error
+    for intento in range(6):
+        try:
+            nuevo = Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=120).read()))
+            break
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 503) and intento < 5:
+                espera = e.headers.get("Retry-After") if e.headers else None
+                time.sleep(int(espera) if espera and espera.isdigit() else 10 * 2 ** intento)
+                continue
+            if cuadro.exists():
+                return
+            raise RuntimeError(f"no se pudo bajar el cuadro de {baja} ({e})")
+        except OSError as e:
+            if cuadro.exists():
+                return  # sin red o Commons caído: queda el del paquete
+            raise RuntimeError(f"no se pudo bajar el cuadro de {baja} ({e})")
     motivo = None
     # Un PDF, DjVu o TIFF de Commons es un libro escaneado: su miniatura es la primera página (en
     # blanco o la tapa), no la lámina que el encuadernador recortó. Si el paquete trae una imagen,

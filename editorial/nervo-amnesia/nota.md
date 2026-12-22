@@ -1,0 +1,5 @@
+Esta edición reproduce *Amnesia*, novela corta de Amado Nervo aparecida en *La Novela Corta*, año III, número 124, Madrid, Imprenta de Prensa Popular, 1918. Se conservan los ocho capítulos y la nota a *Aguas abajo*. No se incluyen las novelas que la acompañan en recopilaciones posteriores.
+
+Se preparó con ayuda de inteligencia artificial y se cotejó con la edición institucional de la Biblioteca Virtual Miguel de Cervantes. Se regularizaron los signos de diálogo y algunas tildes. Para la lectura «de lo que su fantasía había creado» en el pasaje del vendedor se cotejó también la cita documentada en el artículo [«La medicina mental en la novela corta hispana: el caso de Amado Nervo»](https://asclepio.revistas.csic.es/index.php/asclepio/article/download/486/488#page=23). El texto es ficción y las explicaciones médicas reflejan ideas de su época, no recomendaciones clínicas.
+
+La cubierta emplea *Ojos cerrados*, litografía de Odilon Redon, 1890, Metropolitan Museum of Art, 25.80. Es una imagen de contexto, no una ilustración original de la novela. El texto y la litografía son de dominio público. Edición digital de Proyecto Fénix, 2026, con licencia CC BY-NC-SA 4.0.

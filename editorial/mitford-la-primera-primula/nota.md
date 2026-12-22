@@ -1,0 +1,3 @@
+Esta traducción abarca solo [«The First Primrose»](https://www.gutenberg.org/files/2496/2496-h/2496-h.htm#link2H_4_0004), el paseo del 6 de marzo de la serie *Walks in the Country*, incluido en el primer volumen de *Our Village* (1824). Se conservan los seis párrafos del testigo consultado. «Violeting», el paseo siguiente, es una pieza distinta. May y Mayflower son la misma perra. Meg Merrilies es un personaje de la novela *Guy Mannering*, de Walter Scott, al que Mitford alude contando con que sus lectores lo reconozcan.
+
+Texto original de dominio público. Traducción castellana y edición de Proyecto Fénix CC BY-NC-SA 4.0.

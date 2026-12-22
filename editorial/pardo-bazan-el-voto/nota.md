@@ -1,0 +1,3 @@
+El cuento se publicó en octubre de 1892 en [*Nuevo Teatro Crítico*](https://www.cervantesvirtual.com/nd/ark:/59851/bmc4j145). Se reproduce completo, con acentuación y grafías actualizadas sin suprimir los giros dialectales. La alusión a Polícrates remite al tirano de Samos que intentó contrariar su buena fortuna arrojando un anillo al mar y lo recuperó inesperadamente. En el retrato burlesco de una aldeana se conserva una comparación que refleja estereotipos de la época. El retrato de Vaamonde es posterior al cuento y no pertenece a la edición de 1892.
+
+Original de dominio público. Edición digital de Proyecto Fénix CC BY-NC-SA 4.0, sin afectar los derechos del público sobre el original.

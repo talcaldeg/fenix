@@ -48,7 +48,11 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`).
   `datos.js` y correr `node herramientas/revisar_duplicados.js`. Otra traducción o idioma de una
   obra que ya está va en `versiones` de su ficha (cada sitio muestra la versión de su idioma y
   tiene su página en `libro/<id>/<idioma>/`); una ficha fusionada deja su id en `alias`, que
-  redirige el enlace viejo. Dos obras que el revisor confunde se declaran en `distintos`.
+  redirige el enlace viejo. Dos obras que el revisor confunde se declaran en `distintos`. En el
+  mismo idioma, «título parecido» es que las palabras de un título estén todas en el otro
+  («Confesiones» / «Las confesiones de san Agustín»); compartir una palabra no basta (lote
+  21-dic-2026: «Carta a Heródoto» / «Carta a Meneceo» y 70 más). Entre idiomas sigue la mitad de
+  raíces comunes, porque la traducción cambia palabras.
   `gen_estaticos.js` corre la revisión y no genera nada si hay un duplicado.
 - **Regla dura: ningún cuadro repetido.** Dos fichas distintas no comparten cuadro (misma página
   de Commons, misma portada o mismo archivo en `img/cuadros/`), aunque sean del mismo autor o en
@@ -190,7 +194,7 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`).
   **Regla dura: lo que Fénix tenga que arreglarle a un paquete recibido, lo paga el agente del
   encuadernador la próxima vez.** El arreglo se vuelve un ERROR en `revisar_entrega.py` (y parte
   de `--arreglar` si es mecánico) y, si es criterio, va en `editorial/ENCUADERNAR.md`. Salvo lo
-  que dependa de un acceso que su agente puede no tener (hoy, el cuadro de Commons): eso queda
+  que dependa de un acceso que su agente puede no tener (hoy, bajar el cuadro): eso queda
   como «pendiente para Fénix» y lo completa `recibir_entrega.py`, porque al encuadernador nunca
   se le pide nada entre el libro y el visto bueno. El prompt
   del sitio no se toca: solo apunta a ENCUADERNAR.md en `main`, así que el cambio llega solo. Un
@@ -216,8 +220,15 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`).
   libris si el EPUB no tiene portadilla nuestra, y como `dc:contributor` (rol `cov`) en el OPF.
   Va después de `exlibris.py` y antes de `epub_a_pdf.py`; es idempotente. `revisar_libros.py` no
   deja publicar un libro con crédito en su ficha que no lo traiga en el EPUB y en el PDF.
-- `herramientas/portadas.py`: cada libro lleva un cuadro de dominio público (Wikimedia Commons)
-  relacionado con su tema, guardado sin marco en `img/cuadros/<nombre>.jpg` (2:3, de ahí se
+- `herramientas/portadas.py`: cada libro lleva un cuadro de dominio público relacionado con su
+  tema. No tiene que venir de Commons (él, 22-dic-2026): `imagen.url` es la página de origen de la
+  imagen, sea un museo con acceso abierto (Met, NGA, Rijksmuseum, Paris Musées), Gutenberg o una
+  biblioteca, siempre que el paquete traiga `cuadro.jpg` y el crédito. Commons se exige solo si
+  falta `cuadro.jpg`, porque es de donde `recibir_entrega.py` lo baja (con reintentos ante el 429).
+  `revisar_entrega.py` rechaza la obra fechada hace menos de 70 años según el crédito (el primer
+  año suelto; los números de inventario no cuentan), avisa si el crédito no trae año y rechaza
+  una «cubierta tipográfica»: el cuadro va sin texto, porque la portada le pone el título encima.
+  El cuadro va guardado sin marco en `img/cuadros/<nombre>.jpg` (2:3, de ahí se
   regenera todo). Sobre él arma la portada con el marco Fénix (`herramientas/marco.py`): códice
   para Lectura espiritual (vino; azul en los que eran de la antigua categoría Oración), enredadera para lo demás. La deja en
   `img/portadas/<nombre>.jpg` y, con `--epub`, dentro del EPUB, y rehace el PDF. `--todos`

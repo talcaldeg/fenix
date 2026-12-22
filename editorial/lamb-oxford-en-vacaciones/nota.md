@@ -1,0 +1,5 @@
+Charles Lamb (1775–1834) publicó este ensayo firmado como Elia en *The London Magazine*, en octubre de 1820, y lo recogió en *Elia* (Londres, Taylor and Hessey, 1823). Traducimos la versión en libro, según el texto de primera edición reproducido por E. V. Lucas. Las series de asteriscos son del original. La nota de Sir Thomas Browne también figura en el ensayo.
+
+El narrador imagina varios rangos de estudiante. El *sizar* y el *servitor* recibían alguna ayuda y podían prestar servicios al colegio; el *gentleman commoner* disfrutaba de un rango más distinguido como estudiante que costeaba su estancia. *Ad eundem* alude a la admisión en el mismo grado. Bodley es Thomas Bodley, cuyo nombre lleva la biblioteca; G. D. es George Dyer. El Isis es el nombre tradicional del Támesis en Oxford. El Intérprete y las Montañas Deleitables proceden de *El progreso del peregrino*, de John Bunyan.
+
+El grabado de John Le Keux, según Frederick Mackenzie, muestra la biblioteca del duque Humfrey en la Bodleiana. Es contextual y no perteneció a la edición de Lamb. El original inglés es de dominio público. La traducción se ha preparado con ayuda de inteligencia artificial.

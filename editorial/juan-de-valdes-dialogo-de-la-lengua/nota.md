@@ -1,0 +1,5 @@
+Tres amigos han leído las cartas de Juan de Valdés, las han comparado y tienen preguntas. ¿Por qué escribe una palabra de un modo y no de otro? ¿Qué le parecen las novelas de caballería? ¿Tiene el castellano el mismo lustre que el toscano? Valdés responde con lo que lee, pero también con los refranes que oye y con la lengua que aprendió en casa.
+
+El diálogo se escribió en el siglo XVI y no se imprimió hasta 1737. Entonces apareció, sin firma de autor, como *Diálogo de las lenguas*. Seguimos ese primer impreso: su cuarto interlocutor se llama Torres, donde otros testimonios leen Pacheco. Se regularizan signos y tildes para facilitar la lectura, pero se conservan, siempre que el testigo lo permite, las grafías que los interlocutores ponen en discusión. Las teorías sobre la formación del castellano y los juicios sobre los autores antiguos se ofrecen como opiniones de la época.
+
+La cubierta es un detalle de un fresco florentino de Ghirlandaio. Los cuatro humanistas que pintó no son los personajes del libro: su conversación en el fresco acompaña a la que imaginó Valdés.

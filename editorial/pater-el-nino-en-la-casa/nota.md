@@ -1,0 +1,3 @@
+El relato apareció en *Macmillan’s Magazine* en agosto de 1878. Esta traducción íntegra sigue el texto de [*Miscellaneous Studies*](https://archive.org/details/miscellaneousstu01pate), con apoyo del [testigo electrónico](https://www.gutenberg.org/ebooks/4059). Pater atribuye al Predicador la expresión «la concupiscencia de los ojos», de resonancia afín a Eclesiastés 1,8; la fórmula se lee en 1 Juan 2,16. Se conserva su atribución. La portada reproduce una escena galante de Watteau, pintor que el narrador menciona sin identificar el cuadro de la casa.
+
+Texto original de dominio público. Traducción castellana y edición de Proyecto Fénix CC BY-NC-SA 4.0.

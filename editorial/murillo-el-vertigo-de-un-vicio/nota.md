@@ -1,0 +1,3 @@
+Un café de Santiago reúne a dos hombres en noches de juego y bebida. Hernán quiere encontrar a una joven a la que vio en un balcón. Daniel, que conoce su historia, le cuenta por qué él mismo sigue volviendo al café aun después de decidir no beber.
+
+La novela ganó el certamen de La Estrella de Chile de 1870. Esta edición reúne únicamente sus cinco entregas, conserva el epílogo y separa los artículos vecinos. La violencia familiar se presenta desde la perspectiva histórica de la obra. El relato culpa al agresor de lo que hizo y no se presenta como consejo sobre cómo afrontar el abuso. Se utilizó inteligencia artificial como apoyo y se cotejó el texto con las imágenes del impreso.

@@ -1,0 +1,7 @@
+## Nota de esta edición
+
+José Santos Valenzuela presentó este informe a la junta jeneral de la Sociedad Unión de los Tipógrafos de Santiago el 25 de enero de 1874. El volumen, impreso ese año en Santiago por la Imprenta Nacional, reúne el informe con tres reglamentos y los estatutos fechados el 18 de enero de 1874. El reglamento de caja de préstamo y el de administración de la caja son de abril de 1873; el Reglamento interior de sala, del 6 de julio de ese mismo año.
+
+Se reproduce la portada del [ejemplar de la Biblioteca Nacional de Chile](https://www.memoriachilena.gob.cl/602/w3-article-630022.html), MC0076047. Las caras 2 y 10 están en blanco. Las cifras de matrícula e ingresos y egresos se transcriben en renglones para facilitar la lectura, con los cuadros originales junto a su transcripción. En la página 7 se lee un saldo para 1874 de 1.021 pesos y 64 centavos; en el texto de la página 8 se lee «1,021 pesos 4 centavos». La edición conserva ambas formas y no recalcula los balances. En la página 25 del Reglamento interior aparece dos veces el artículo 54 y se pasa a continuación al 56: los dos artículos se transcriben con la numeración impresa.
+
+Se respeta el castellano histórico, con ajustes de espacios, cortes de línea, comillas y algunas tildes ortográficas. Los beneficios, las tasas y las alusiones al Código Civil pertenecen al documento de 1874; la edición no los presenta como prácticas financieras recomendadas ni como reglas vigentes.

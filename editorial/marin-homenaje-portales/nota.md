@@ -1,0 +1,3 @@
+Una campana anuncia la muerte y la voz del poema llama a su musa, no a celebrar victoria alguna, sino a nombrar un duelo. La elegía fue publicada en 1837 y circuló en este folleto de la Imprenta de la Opinión. Esta edición vuelve a aquella impresión, anterior al título con que se ha reeditado el poema, «Canto fúnebre a la muerte de don Diego Portales».
+
+Se mantienen voces y grafías de la época, entre ellas «jenio», «zelo» y «hai». Se ajustan algunos signos y tildes para la lectura. Dos comienzos de verso incompletos en la imagen del epígrafe se restituyen con el texto de Voltaire. La portada es la que reproduce la Biblioteca Nacional de Chile.

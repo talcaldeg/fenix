@@ -1,0 +1,5 @@
+«El colorete», de Manuel Concha, apareció en el *Almanaque nacional para 1877*, impreso en Valparaíso en 1876. La presente edición reproduce las páginas 57 y 58, con el epígrafe, los cinco apartados, las estrofas del cierre y la firma de Serena. No incluye el aviso comercial que sigue a la pieza.
+
+La transcripción se preparó con ayuda de inteligencia artificial y se revisó contra el facsímil de la Biblioteca Nacional de Chile. Se modernizaron tildes, grafías y signos, manteniendo las voces de época. El artículo se ofrece como documento de la polémica decimonónica sobre el adorno y la apariencia: sus generalizaciones sobre las mujeres y sus afirmaciones de higiene pertenecen a la voz del autor y no se presentan como juicios actuales ni como recomendaciones de salud.
+
+La cubierta de Berthe Morisot es una imagen contextual francesa de la misma época, no del almanaque chileno. El texto y la obra pictórica son de dominio público. Edición digital de Proyecto Fénix, 2026, bajo CC BY-NC-SA 4.0.

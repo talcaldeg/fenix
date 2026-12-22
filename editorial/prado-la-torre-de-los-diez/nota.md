@@ -1,0 +1,3 @@
+El texto y las dos láminas se reproducen a partir del [primer número de *Los Diez*](https://www.memoriachilena.gob.cl/602/w3-article-99092.html). La perspectiva de la torre precede al texto, y el alzado, la sección y las seis plantas le siguen. El conjunto es distinto de la sede santiaguina del grupo. El proyecto de Julio Bertrand para el balneario de Las Cruces [no llegó a construirse](https://www.memoriachilena.gob.cl/602/w3-article-316642.html). Se modernizaron grafías y tildes sin alterar el orden, las imágenes literarias ni los giros del original.
+
+Texto y dibujos originales de dominio público. Edición digital de Proyecto Fénix CC BY-NC-SA 4.0, sin afectar los derechos del público sobre el original.

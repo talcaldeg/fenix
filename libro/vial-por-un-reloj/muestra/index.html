@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Por un reloj - primeras páginas | Proyecto Fénix</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%236b1d24%22/%3E%3Cg%20fill%3D%22%23e8b04a%22%3E%3Cpath%20d%3D%22M31%2056C24%2052%2015%2051%207%2053L6.5%2046.5%204.5%2045.5%206%2038.5%203.5%2037%205%2029%202.5%2027.5%202.5%207.5C8%2017%2019%2026%2031%2036.5Z%22/%3E%3Cpath%20d%3D%22M33%2056C40%2052%2049%2051%2057%2053L57.5%2046.5%2059.5%2045.5%2058%2038.5%2060.5%2037%2059%2029%2061.5%2027.5%2061.5%207.5C56%2017%2045%2026%2033%2036.5Z%22/%3E%3Cpath%20d%3D%22M32%2038C29.3%2033%2028.9%2027.6%2029.8%2022.8C30.7%2018.4%2033.4%2015.6%2037.2%2016.1L42.6%2018%2037.6%2020.1C36%2023%2035.7%2028%2034.8%2032.8Z%22/%3E%3Cpath%20d%3D%22M31.4%2019.4C28%2017%2026.6%2013.2%2027.7%209.2C28.8%2012.4%2030.6%2014%2033%2015.2Z%22/%3E%3Cpath%20d%3D%22M33.6%2016.4C32.4%2012.8%2033.2%209.4%2035.4%206.8C35.2%2010.2%2036.1%2012.4%2037.5%2014.4Z%22/%3E%3C/g%3E%3Cpath%20d%3D%22M5%2045.2C13%2042.6%2022%2043.4%2030.4%2048.2M4.6%2036.8C11.6%2033.6%2019.6%2034.2%2027.4%2039.2M59%2045.2C51%2042.6%2042%2043.4%2033.6%2048.2M59.4%2036.8C52.4%2033.6%2044.4%2034.2%2036.6%2039.2%22%20fill%3D%22none%22%20stroke%3D%22%236b1d24%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E">
+<!-- PWA:inicio - Instalable como app en el celular (manifest, íconos de herramientas/logo.py y sw.js). Las rutas son relativas a la
+     carpeta del sitio: herramientas/gen_estaticos.js copia el bloque en cada ficha y les antepone su base. -->
+<link rel="manifest" href="../../../manifest.webmanifest">
+<!-- La barra del sistema (hora, batería) toma el color de fondo de la cabecera, en claro y en oscuro, y lo sigue si se
+     fuerza el tema con ◐; revisar_diseno.py lo exige. -->
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#2f1d12">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1e130b">
+<script>(function(){var r=document.documentElement,m=document.querySelectorAll('meta[name="theme-color"]'),orig=[].map.call(m,function(x){return x.content;});
+new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getPropertyValue("--cabecera").trim();m.forEach(function(x,i){x.content=bg||orig[i];});}).observe(r,{attributes:true,attributeFilter:["data-theme"]});})();</script>
+<link rel="apple-touch-icon" href="../../../img/icono-apple-180.png">
+<meta name="apple-mobile-web-app-title" content="Fénix">
+<meta name="mobile-web-app-capable" content="yes">
+<script>if ("serviceWorker" in navigator) addEventListener("load", function(){ navigator.serviceWorker.register(new URL("sw.js", document.querySelector('link[rel="manifest"]').href)).catch(function(){}); });</script>
+<!-- PWA:fin -->
+<meta name="description" content="Lee gratis en línea las primeras páginas de «Por un reloj» de Román Vial, sin descargar nada.">
+<meta name="color-scheme" content="light dark">
+<!-- FUENTES:inicio --><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&display=swap"><!-- FUENTES:fin -->
+<link rel="canonical" href="https://talcaldeg.github.io/fenix/libro/vial-por-un-reloj/muestra/">
+<!-- Fuera del índice de Google (14-nov-2026): es el comienzo del libro, que en las ediciones ajenas ya está
+     en Gutenberg o Wikisource; la página que debe salir en Google es la ficha. follow: sus enlaces sí cuentan. -->
+<meta name="robots" content="noindex, follow">
+<meta property="og:type" content="book">
+<meta property="og:site_name" content="Proyecto Fénix">
+<meta property="og:title" content="Por un reloj - primeras páginas">
+<meta property="og:description" content="Lee gratis en línea las primeras páginas de «Por un reloj» de Román Vial, sin descargar nada.">
+<meta property="og:url" content="https://talcaldeg.github.io/fenix/libro/vial-por-un-reloj/muestra/">
+<meta property="og:image" content="https://talcaldeg.github.io/fenix/img/portadas/og/vial-por-un-reloj.jpg">
+<!-- Generada por herramientas/gen_estaticos.js desde muestras/ (herramientas/muestras.py). No editar a mano. -->
+<style>
+  :root{color-scheme:light dark; --bg:#faf6ef; --card:#fffdf8; --line:#e4d8c4; --ink:#2a1f1a; --muted:#6e5d50; --vino:#6b1d24; --oro:#8a5d14; --acento:#6b1d24; --acento-ink:#fff8ec; --chip:#efe4d2}
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#16110f; --card:#231b17; --line:#3a2e27; --ink:#f2e9dc; --muted:#bfae9c; --vino:#d26a72; --oro:#e8b04a; --acento:#e8b04a; --acento-ink:#1d1206; --chip:#2e241e}}
+  :root[data-theme="dark"]{--bg:#16110f; --card:#231b17; --line:#3a2e27; --ink:#f2e9dc; --muted:#bfae9c; --vino:#d26a72; --oro:#e8b04a; --acento:#e8b04a; --acento-ink:#1d1206; --chip:#2e241e}
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--ink); font:17px/1.65 var(--letra)}
+  a{color:var(--vino)}
+  a,button{-webkit-tap-highlight-color:transparent}
+  a:active,button:active{opacity:.7}
+  .wrap{max-width:1040px; margin:0 auto; padding:0 16px}
+  header{border-bottom:1px solid var(--line)}
+  .barra{display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:60px}
+  .marca{display:flex; align-items:center; gap:10px; color:var(--ink); text-decoration:none; font-weight:700; font-size:19px}
+  .pildora{border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:999px; min-height:40px; padding:6px 14px; font:600 15px/1.33 var(--letra); font-size-adjust:.46; cursor:pointer}
+  /* Lupa: abre un buscador que lleva a la biblioteca filtrada (index.html lee ?q=). */
+  .ajustes{display:flex; align-items:center; gap:6px}
+  /* El buscador cuelga de la barra y no de la lupa: en el celular no se sale por la izquierda. */
+  .barra{position:relative} details.buscar{position:static}
+  details.buscar summary{list-style:none; display:inline-flex; align-items:center; justify-content:center; padding:6px 11px}
+  details.buscar summary::-webkit-details-marker{display:none}
+  details.buscar summary svg{width:18px; height:18px}
+  details.buscar form{position:absolute; right:16px; top:calc(100% - 4px); z-index:20; display:flex; gap:8px; width:min(380px,calc(100vw - 32px)); padding:10px; background:var(--card); border:1px solid var(--line); border-radius:12px; box-shadow:0 8px 28px rgba(0,0,0,.18)}
+  details.buscar input{flex:1 1 auto; min-width:0; padding:10px 12px; border:1px solid var(--line); border-radius:10px; background:var(--bg); color:var(--ink); font:16px/1.3 var(--letra); font-size-adjust:.46}
+  details.buscar .btn{min-height:0; padding:10px 14px; font-size:15px; cursor:pointer}
+  main.wrap{padding-top:28px; padding-bottom:48px}
+  /* Escritorio: portada grande y descargas fijas a la izquierda, texto a la derecha. Celular: título, portada, descargas y texto. */
+  .ficha{display:grid; grid-template-columns:320px minmax(0,1fr); grid-template-areas:"lado cabeza" "lado cuerpo"; column-gap:44px; align-items:start}
+  .ficha .lado{grid-area:lado; position:sticky; top:20px} .ficha .cabeza{grid-area:cabeza} .ficha .cuerpo{grid-area:cuerpo; max-width:640px}
+  .ficha .lado .botones{flex-direction:column} .ficha .lado .btn{justify-content:center; text-align:center}
+  @media (max-width:760px){.ficha{grid-template-columns:1fr; grid-template-areas:"cabeza" "lado" "cuerpo"} .ficha .lado{position:static} .ficha img{max-width:150px} .ficha .lado .botones{flex-direction:row}}
+  .ficha img{width:100%; height:auto; aspect-ratio:2/3; object-fit:cover; border-radius:10px; background:var(--chip)}
+  h1{font-size:clamp(28px,5vw,38px); line-height:1.15; margin:0 0 8px}
+  h1 .sub{display:block; margin-top:6px; font:600 16px/1.4 var(--letra); font-size-adjust:.46; color:var(--muted)}
+  h2{font-size:20px; margin:28px 0 8px}
+  .meta{font:15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted); margin:0 0 14px}
+  .botones{display:flex; flex-wrap:wrap; gap:10px; margin:18px 0 8px}
+  .btn{display:inline-flex; align-items:center; min-height:46px; padding:10px 18px; border-radius:10px; font:600 16px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none; border:1px solid var(--line); background:var(--card); color:var(--ink)}
+  .btn.prim{background:var(--acento); color:var(--acento-ink); border-color:transparent}
+  .sello{display:inline-block; margin:0 0 10px; padding:1px 10px; border:1.5px solid var(--oro); border-radius:999px; color:var(--oro); font:700 13px/1.33 var(--letra); font-size-adjust:.46}
+  .sello.exclusivo{background:var(--oro); color:var(--bg); border-color:var(--oro)}
+  .aviso{font:15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted); margin:6px 0 0}
+  .aviso:empty{display:none}
+  .ayuda{font:15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted); background:var(--chip); border-radius:10px; padding:10px 14px; margin:8px 0 0}
+  blockquote{margin:0 0 20px; padding:2px 0 2px 16px; border-left:3px solid var(--oro); font-style:italic; line-height:1.6}
+  details.citas summary{cursor:pointer; font:600 15px/1.33 var(--letra); font-size-adjust:.46; color:var(--vino); margin-bottom:14px}
+  .circ{display:inline-flex; gap:4px; vertical-align:middle; margin-right:8px}
+  .circ i{width:12px; height:12px; border-radius:50%; border:1px solid var(--muted); opacity:.45}
+  .circ i.on{background:var(--oro); border-color:var(--oro); opacity:1}
+  /* Enlaces (28-nov-2026, él: «están muy feos los subrayados»): en la prosa, subrayado fino, separado de la letra y
+     tenue, que toma el color entero al pasar el mouse; en listas de títulos, sin subrayado en reposo. */
+  a{text-decoration-thickness:1px; text-underline-offset:.22em; text-decoration-color:color-mix(in srgb, currentColor 35%, transparent); transition:text-decoration-color .15s}
+  a:hover{text-decoration-color:currentColor}
+  ul.parecidos{list-style:none; padding:0; margin:0 0 8px; border-top:1px solid var(--line)}
+  ul.parecidos li{margin:0; padding:9px 0; border-bottom:1px solid var(--line); color:var(--muted); font-size:16px; line-height:1.4}
+  ul.parecidos a{font-weight:600; font-size:17px; text-decoration:none}
+  ul.parecidos a:hover{text-decoration:underline}
+  p.ver-seccion{margin:10px 0 0}
+  p.ver-seccion a{font:600 16px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none}
+  p.ver-seccion a:hover{text-decoration:underline}
+  .creditos{margin-top:28px; padding-top:14px; border-top:1px solid var(--line)}
+  .creditos .meta{margin:0 0 6px; font-size:14px}
+  .creditos a{color:inherit}
+
+  footer{border-top:1px solid var(--line); padding:40px 0 26px; color:var(--muted); font:14px/1.55 var(--letra); font-size-adjust:.46}
+  footer a.auspicio{display:inline-flex; align-items:center; gap:6px; vertical-align:bottom} footer a.auspicio img{border-radius:4px; flex:none}
+  footer button.enlace{background:none; border:0; padding:0; font:inherit; color:inherit; text-decoration:underline; cursor:pointer}
+  footer .pie-cols{display:grid; grid-template-columns:minmax(0,1.7fr) minmax(0,1fr) minmax(0,1fr); gap:28px 48px; padding-bottom:28px}
+  footer .pie-logo{display:inline-flex; align-items:center; gap:10px; font:600 21px/1.2 var(--letra); text-decoration:none}
+  footer .pie-logo img{flex:none}
+  footer .pie-marca p{margin:12px 0 16px; max-width:38ch}
+  footer .pie-red{display:inline-flex; align-items:center; gap:8px; padding:7px 15px 7px 11px; border:1px solid rgba(233,194,106,.5); border-radius:999px; text-decoration:none; font-weight:500; transition:background .15s}
+  footer .pie-red:hover{background:rgba(233,194,106,.14)}
+  footer .pie-red svg{flex:none}
+  footer .pie-tit{margin:4px 0 12px; font:600 15px/14px var(--letra); font-size-adjust:.46; letter-spacing:.14em; font-variant-caps:all-small-caps; opacity:.7}
+  footer .pie-col ul{list-style:none; margin:0; padding:0; display:grid; gap:7px}
+  /* Ningún enlace del pie va subrayado en reposo (el botón «Instalar como app» y Verum Data lo estaban); solo al pasar. */
+  footer a, footer button.enlace{text-decoration:none} footer a:hover, footer button.enlace:hover{text-decoration:underline}
+  footer .pie-base{display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px 28px; border-top:1px solid rgba(233,194,106,.22); padding-top:18px; font-size:13px}
+  footer .pie-base p{margin:0; opacity:.85} footer .pie-base p:first-child{max-width:68ch}
+  @media (max-width:720px){ footer .pie-cols{grid-template-columns:1fr 1fr; gap:26px 24px} footer .pie-marca{grid-column:1 / -1} }
+  
+  /* Menú de la biblioteca (mismas reglas que index.html): en una fila sobre 960 px y bajo «Menú» en el celular. */
+  nav.menu{display:flex; align-items:center; gap:2px; white-space:nowrap; margin-left:auto}
+  nav.menu a, nav.menu summary{font:15px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none; color:var(--muted); padding:6px 10px; border-radius:8px}
+  nav.menu a:hover, nav.menu summary:hover{color:var(--ink); background:var(--chip)}
+  .mas{position:relative} .mas summary{list-style:none; cursor:pointer} .mas summary::-webkit-details-marker{display:none} .mas summary::after{content:" ▾"; font-size:12px}
+  .mas .sub{position:absolute; right:0; top:calc(100% + 6px); z-index:30; min-width:190px; display:flex; flex-direction:column; gap:2px; padding:6px; background:var(--card); border:1px solid var(--line); border-radius:10px; box-shadow:0 8px 28px rgba(0,0,0,.18)}
+  .ajustes-nav{display:flex; gap:6px; margin-left:10px}
+  a.pildora{display:inline-flex; align-items:center; text-decoration:none}
+  #btnMenu{display:none}
+  @media (max-width:960px){
+    #btnMenu{display:inline-block}
+    nav.menu{display:none; position:absolute; left:0; right:0; top:100%; z-index:25; background:var(--bg); border-bottom:1px solid var(--line); padding:8px 16px 12px; flex-direction:column; align-items:stretch}
+    nav.menu.abierto{display:flex}
+    .mas .sub{position:static; box-shadow:none; border:0; padding:0 0 0 12px; background:transparent}
+    .ajustes-nav{margin:8px 0 0; padding-top:12px; border-top:1px solid var(--line)}
+  }
+  /* Ambiente de biblioteca, igual que index.html (9-nov-2026): papel y tinta, cabecera y pie de nogal, EB Garamond.
+     La paleta y las texturas se toman de index.html (PALETA), para no tener dos copias. */
+  
+  :root{
+    color-scheme: light dark;
+    --bg:#f6f0e1; --bg2:#ede4cf; --card:#fbf7ec; --line:#dccfb3; --ink:#1e2230; --muted:#5a4c3e;
+    --vino:#7a1f2b; --oro:#7a5a14; --acento:#7a1f2b; --acento-ink:#fbf3e2; --chip:#ebe0c8;
+    /* Etiquetas de tarjeta: EPUB lleno, «Recomendado» con filete de --oro y «Edición Fénix» en --ed, cada una de su
+       color, de día y de noche (de noche el EPUB va en pergamino: todo en dorado no dejaba ver cuál era cuál). */
+    --epub:var(--acento); --epub-ink:var(--acento-ink); --ed:#8a3a12;
+    --ok:#2f6b3a; --sombra:0 1px 2px rgba(60,40,20,.12), 0 10px 24px -12px rgba(60,40,20,.35);
+    --c-lectura:#6b1d24; --c-oracion:#2c4a6e; --c-novela:#3f5a2e;
+    --c-teatro:#5a3a6b; --c-poesia:#7a4a1f; --c-ensayo:#3d4a52;
+    --cabecera:#2f1d12; --cabecera-2:#22140b; --en-madera:#d8c6a0; --en-madera-2:#f3e6c4; --laton:#d9a441; --filete:#8a6a2a;
+    --repisa:#6b4226; --repisa-luz:#8f5e39; --repisa-2:#4a2c18; --zocalo:#2f1d12; --zocalo-2:#1f1209;
+    --letra:"EB Garamond",Georgia,"Iowan Old Style","Palatino Linotype",serif;
+    /* Texturas en SVG incrustado (ruido de feTurbulence): grano de papel al ~5 % y veta de madera; no se descarga nada. */
+    --papel:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35  0 0 0 0 .25  0 0 0 0 .12  0 0 0 .11 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+    /* Fondo de página (20-nov-2026): papel verjurado en claro (manchas de tono, fibras a lo largo y puntizones
+       horizontales, como el papel de los libros antiguos) y cuero en oscuro. Tesela de 480 px. Sin corondeles: filetes
+       verticales rectos y parejos cada 160 px se leían como rayas de papel mural, no como papel. */
+    --fondo-papel:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.005' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45  0 0 0 0 .32  0 0 0 0 .15  0 0 0 .16 0'/%3E%3C/filter%3E%3Cfilter id='h'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.025 .5' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .4  0 0 0 0 .3  0 0 0 0 .15  0 0 0 .08 0'/%3E%3C/filter%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35  0 0 0 0 .25  0 0 0 0 .12  0 0 0 .1 0'/%3E%3C/filter%3E%3Cpattern id='v' width='480' height='5' patternUnits='userSpaceOnUse'%3E%3Crect y='4' width='480' height='1' fill='%23705030' fill-opacity='.022'/%3E%3C/pattern%3E%3Crect width='100%25' height='100%25' filter='url(%23h)'/%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3Crect width='100%25' height='100%25' fill='url(%23v)'/%3E%3C/svg%3E");
+    --fondo-cuero:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.006' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .6  0 0 0 0 .42  0 0 0 0 .25  0 0 0 .09 0'/%3E%3C/filter%3E%3Cfilter id='o'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.5' numOctaves='1' seed='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.3 -.62'/%3E%3C/filter%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 .9  0 0 0 0 .75  0 0 0 .08 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23o)' opacity='.55'/%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+    --fondo:var(--fondo-papel); --resplandor:rgba(214,140,40,.24);
+    --papel-osc:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .9  0 0 0 0 .75  0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+    /* Nogal: tabla dibujada por herramientas/madera.py (anillos, poros y tono; empalma por los cuatro lados). Se tiñe
+       con --tinte-* según dónde va y el modo. gen_estaticos.js antepone la base de cada página a url("../../../img/. */
+    --veta:url("../../../img/madera/nogal.webp"); --veta-tam:1200px 200px;
+    --tinte-cab:rgba(30,15,6,.50); --tinte-pie:rgba(22,11,4,.60); --tinte-repisa:rgba(40,20,8,.10);
+    /* Cabecera: arriba se funde con --cabecera (el theme-color de la barra del celular, sin corte) y abajo, una moldura. */
+    --madera-cab:linear-gradient(180deg,var(--cabecera) 0,rgba(0,0,0,0) 14px), linear-gradient(0deg,rgba(255,226,180,.10) 0,rgba(255,226,180,0) 3px),
+                 linear-gradient(var(--tinte-cab),var(--tinte-cab)), var(--veta) 0 0/var(--veta-tam), var(--cabecera);
+    --madera-pie:linear-gradient(180deg,rgba(255,226,180,.08) 0,rgba(0,0,0,0) 4px), linear-gradient(var(--tinte-pie),var(--tinte-pie)),
+                 var(--veta) -300px -60px/var(--veta-tam), var(--zocalo);
+    --grano:var(--papel); --luz:linear-gradient(transparent,transparent);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
+      --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
+    --epub:#d8c6a0; --epub-ink:#1b1206; --ed:var(--vino);
+      --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
+      --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
+      --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
+      --cabecera:#1e130b; --cabecera-2:#140c06; --repisa:#4a2c18; --repisa-luz:#6b4226; --repisa-2:#2e1a0d; --zocalo:#1e130b; --zocalo-2:#120a05;
+      --tinte-cab:rgba(12,6,2,.68); --tinte-pie:rgba(10,5,2,.74); --tinte-repisa:rgba(14,7,3,.18);
+      --grano:var(--papel-osc); --luz:radial-gradient(ellipse 900px 520px at 50% -80px,rgba(217,164,65,.09),transparent 70%);
+      --fondo:var(--fondo-cuero); --resplandor:rgba(232,140,50,.3);
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
+    --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
+    --epub:#d8c6a0; --epub-ink:#1b1206; --ed:var(--vino);
+    --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
+    --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
+    --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
+    --cabecera:#1e130b; --cabecera-2:#140c06; --repisa:#4a2c18; --repisa-luz:#6b4226; --repisa-2:#2e1a0d; --zocalo:#1e130b; --zocalo-2:#120a05;
+      --tinte-cab:rgba(12,6,2,.68); --tinte-pie:rgba(10,5,2,.74); --tinte-repisa:rgba(14,7,3,.18);
+    --grano:var(--papel-osc); --luz:radial-gradient(ellipse 900px 520px at 50% -80px,rgba(217,164,65,.09),transparent 70%);
+    --fondo:var(--fondo-cuero); --resplandor:rgba(232,140,50,.3);
+  }
+  
+  body{font-family:var(--letra); font-size-adjust:.46; font-variant-numeric:oldstyle-nums proportional-nums; font-kerning:normal;
+       background:var(--luz) no-repeat, var(--grano) 0 0/180px 180px repeat, var(--bg)}
+  h1,h2{font-weight:600} h2{font-weight:500}
+  header{background:var(--madera-cab);
+         border-bottom:2px solid var(--filete); box-shadow:0 6px 14px -8px rgba(40,20,5,.55)}
+  header .marca{color:var(--en-madera-2); font-weight:600; font-size:21px}
+  nav.menu a, nav.menu summary{font:500 17px/1.25 var(--letra); font-size-adjust:.46; color:var(--en-madera)}
+  nav.menu a:hover, nav.menu summary:hover{color:#fbf1d8; background:rgba(243,230,196,.10); box-shadow:inset 0 -2px 0 var(--laton)}
+  .mas .sub a{color:var(--muted)} .mas .sub a:hover{color:var(--ink); background:var(--chip); box-shadow:none}
+  header .pildora{font:600 16px/1 var(--letra); font-size-adjust:.46; background:rgba(243,230,196,.06); border-color:rgba(243,230,196,.28); color:var(--en-madera-2)}
+  /* «English» es un enlace dentro de nav.menu: sin esto heredaba el radio de 8 px y la letra de los enlaces del menú
+     y no se veía como la píldora de index.html (9-nov-2026). */
+  header nav.menu a.pildora{border-radius:999px; padding:6px 14px; font:600 16px/1 var(--letra); font-size-adjust:.46; color:var(--en-madera-2)}
+  header nav.menu a.pildora:hover{background:rgba(243,230,196,.06); box-shadow:none; border-color:var(--laton)}
+  header details.buscar summary{color:var(--en-madera-2)}
+  @media (max-width:960px){
+    nav.menu{background:linear-gradient(rgba(0,0,0,.18),rgba(0,0,0,.18)), var(--madera-cab); border-bottom:2px solid var(--filete)}
+    .mas .sub a{color:var(--en-madera)} .mas .sub a:hover{color:#fbf1d8; background:rgba(243,230,196,.10)}
+    .ajustes-nav{border-top-color:rgba(243,230,196,.2)}
+  }
+  .btn{font:600 17px/1.2 var(--letra); font-size-adjust:.46; border-radius:6px}
+  .ficha img{border-radius:2px 5px 5px 2px; box-shadow:0 1px 1px rgba(30,15,5,.25), 0 12px 18px -10px rgba(30,15,5,.55)}
+  footer{background:var(--madera-pie); color:var(--en-madera); border-top:3px solid var(--filete)}
+  footer a, footer nav a{color:#e9c26a}
+  .lectura{max-width:680px; margin:0 auto}
+  .lectura .volver{display:inline-block; margin:0 0 18px; font:600 15px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none}
+  .lectura .meta{margin-bottom:28px}
+  .texto{font-size:19px; line-height:1.75; hyphens:auto; -webkit-hyphens:auto; overflow-wrap:break-word}
+  .texto p{margin:0 0 1em}
+  .texto h2,.texto h3,.texto h4,.texto h5,.texto h6{text-align:center; hyphens:manual; -webkit-hyphens:manual; line-height:1.35; margin:2em 0 1em; font-size:22px}
+  .texto h3,.texto h4,.texto h5,.texto h6{font-size:19px}
+  .texto blockquote{font-style:normal; border-left-color:var(--line)}
+  .texto pre{white-space:pre-wrap; font:inherit}
+  .texto hr{border:0; text-align:center; margin:2em 0} .texto hr::after{content:"⁂"; color:var(--muted)}
+  .texto figure{margin:1.5em 0; text-align:center} .texto figure img{max-width:100%; height:auto; border-radius:6px}
+  .texto figcaption{margin-top:6px; font:italic 15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted)}
+  /* Los dibujos con fondo transparente (El principito) son negros: en modo oscuro van sobre papel claro. */
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .texto figure img{background:#faf6ef; padding:8px}}
+  :root[data-theme="dark"] .texto figure img{background:#faf6ef; padding:8px}
+  .fin{margin-top:40px; padding:20px; border:1px solid var(--line); border-radius:12px; background:var(--card)}
+  .fin p{margin:0; font:16px/1.5 var(--letra); font-size-adjust:.46}
+</style>
+</head>
+<body>
+<header><div class="wrap barra"><a class="marca" href="../../../"><img src="../../../img/favicon.svg" alt="" width="28" height="28">Proyecto Fénix</a><button class="pildora" id="btnTema" type="button" aria-label="Cambiar a modo claro u oscuro" title="Cambiar a modo claro u oscuro">◐</button></div></header>
+<main class="wrap"><article class="lectura">
+  <a class="volver" id="volver" href="../">← Volver a la ficha del libro</a>
+  <h1>Por un reloj<span class="sub">Primeras páginas</span></h1>
+  <p class="meta">Román Vial · 1907</p>
+  <div class="texto">
+<h2>Por un reloj</h2>
+<p>Uno de estos días vacíos de noticias locales me decía el editor:</p>
+<p>―¡Vaya que está pobre la crónica!</p>
+<p>―Eso ya lo sabía yo.</p>
+<p>―¿I entónces?</p>
+<p>―Pero si no hai nada.</p>
+<p>―En eso está la gracia: en saber crear de la nada.</p>
+<p>―¿Soi yo acaso el Hacedor Supremo?</p>
+<p>―¿I no posee usted el precioso don que Él le ha dado, el de la inventiva? Invente.</p>
+<p>―Es que yo escribo crónica, hechos…</p>
+<p>―Pues escriba hechos, aunque sean falsos.</p>
+<p>―¡Qué oigo! ¿I las resultas?</p>
+<p>―Dale! En eso está el talento: en saber engañar.</p>
+<p>―¿En el <em>Mercurio</em>, en este diario respetable, voi a permitirme… Lo desconozco, señor; usted me desmoraliza, señor editor.</p>
+<p>―Al contrario, hombre; usted puede moralizar con la mentira mas escandalosa del mundo.</p>
+<p>―No comprendo.</p>
+<p>―¡Válgame Dios!</p>
+<p>―I a mí tambien.</p>
+<p>―¿No tiene usted imajinacion?</p>
+<p>―Me parece que sí.</p>
+<p>―Pues escriba fantasía, novela, en fin, mentiras.</p>
+<p>―Ah! Comprendo ahora.</p>
+<p>―Me alegro.</p>
+<p>―Pero es el caso que yo no sirvo para las ficciones.</p>
+<p>―Se toman de la realidad, i asunto concluido.</p>
+<p>―¿I a dónde voi yo a buscar esas realidades?</p>
+<p>―Iré yo…</p>
+<p>I sin decir mas, algo disgustado dio media vuelta por la derecha i se marchó.</p>
+<p>* * *</p>
+<p>―Buena cosa! quedé diciendo yo para mí. ¡Qué vaya a ponerme ahora a inventar!… ¿I cómo se inventa?… Pensando sin duda… Pues pensemos.</p>
+<p>Hinqué los codos en la mesa, dejé caer la cabeza en mis dos manos, i pensando, pensando… cuando ménos lo pensé quedéme dormido.</p>
+<p>* * *</p>
+<p>Un fuerte grito dado por un amigo vino pronto a despertarme bruscamente.</p>
+<p>―Eh! ¿Así se gana la plata?</p>
+<p>―¿Qué plata? El papel, querrás decir.</p>
+<p>―Lo mismo da.</p>
+<p>―Te equivocas, que hoi da mucho ménos, i en cambio piden por todo mas.</p>
+<p>―Siempre quejándote.</p>
+<p>―Yo no me quejo. Digo la verdad cuando se ofrece.</p>
+<p>―¡La verdad! La verdad es que dormías.</p>
+<p>―Te habrá parecido… Ahhhh!!…</p>
+<p>―I bostezas sin embargo con unas ganas… ¿Qué hacías entónces?</p>
+<p>―Estaba pensando.</p>
+<p>―¿De ese modo? ¿I en qué pensabas?</p>
+<p>―Creo que en nada.</p>
+<p>―Nó, eso no te lo creo. Talvez quieres ocultarme algo.</p>
+<p>―Bien: siéntate i te contaré lo que me pasa. Has de saber que estoi en un serio compromiso.</p>
+<p>―¿De veras?</p>
+<p>―Cuando te digo… Si tú pudieras sacarme… Porque a mí no se me ocurre con mi pobre imajinacion… Tú que eres rico…</p>
+<p>―¡A buen árbol te arrimas! Si supieras cómo me encuentro con tanta suscricion i tanto impuesto i limosnas i…</p>
+<p>―No te alarmes, que lo que yo necesito es mas sencillo…</p>
+<p>―Ni duro ni sencillo…</p>
+<p>―No me interrumpas: se trata de un artículo que me piden…</p>
+<p>―¿Qué clase de artículo? ¿Trigo? ¿Cebada? ¿Mantequilla?…</p>
+<p>―¡Qué tengo yo que ver con todo eso! ¿Soi acaso negociante? Es un artículo de diario.</p>
+<p>―¡Acabáramos!… ¿I de cuándo acá es para tí un compromiso escribir artículos?</p>
+<p>―Desde hace un momento. ¿No se le ha puesto al editor que yo mienta?</p>
+<p>―¿I eso te asusta?</p>
+<p>―Es el caso que yo no sé inventar: carezco de fantasía, de injenio; en fin, soi en esto mui pobre, pero pobre de solemnidad. Tú que eres rico de imajinacion…</p>
+<p>―¿Yo rico de imajinacion? Pero aguarda un poco… Eso es; te contaré lo que acaba de pasarme.</p>
+<p>―¿A tí?</p>
+<p>―Sí, a mí. ¿O te figuras que a mí no me puede pasar nada?</p>
+<p>―¡Cuánto me alegro!</p>
+<p>―I te aseguro que es la pura verdad.</p>
+<p>―Justamente es lo que necesito: realidades.</p>
+<p>―Por supuesto tú lo adornarás como quieras.</p>
+<p>―I así voi a hacer creer a mi editor que todo es obra mia, de mi esclusiva invencion. Voi, pues, a darle gusto, engañándolo, mintiéndole.</p>
+<p>―Pero no vayas a poner mi nombre.</p>
+<p>―Pierde cuidado; empiezo ahora mismo, que hasta se me ha ido el sueño.</p>
+<p>* * *</p>
+<p>―Tú me conoces bien, ¿no es verdad?</p>
+<p>―¿I a qué viene eso ahora?</p>
+<p>―Sabes que mi único defecto,―i perdona la modestia,―es ser uno de los amantes mas consecuentes del bello sexo, sin distincion de clases.</p>
+<p>―I tan consecuente, que ¡eso ya te ha traido mas de un compromiso… Pero, ¿me vas a referir alguna de tus aventuras amorosas?</p>
+<p>―Ni mas ni ménos.</p>
+<p>―¡Hum!</p>
+<p>―Oyeme primero.</p>
+<p>―Continúa hombre, continúa.</p>
+<p>* * *</p>
+<p>―Empezaba a cerrar la noche…</p>
+<p>―¡Qué modo de principiar! Por qué no dices mejor: empezaba a abrir la noche…</p>
+<p>―¿Acaso la noche se abre?</p>
+<p>―Pero si tú tambien la cierras, no hai noche. Eso es claro como la luz del dia.</p>
+<p>―En fin, empezaba la noche…</p>
+<p>―¿Qué noche?</p>
+<p>―Una de la semana pasada; no importa la fecha. Empezaba a cerrar la noche i salía yo del hotel…</p>
+<p>―¿Tampoco dices qué hotel?</p>
+<p>―Pónle el nombre que quieras. Salía yo del hotel para hacer mi paseo de costumbre por el malecon despues de la comida, cuando veo salir de un almacen de la calle de Blanco una muchacha pobre pero bien tratadita, con el manto a la cabeza i llevando un envoltorio o paquete que apénas podía.</p>
+<p>―¡Cómo! ¿Se lo habría robado?</p>
+<p>―Nó; luego me fijé en el almacen, i vi que era el taller militar.</p>
+<p>―¡Ah! ¡ah! alguna de las costureritas porque tú te desvives.</p>
+<p>―Exactamente.</p>
+<p>―Ya decía yo que sería costurera, porque… por la hebra se saca el ovillo.</p>
+<p>―La calle estaba solitaria, como se encuentra siempre a esa hora. Yo traté de acercarme a la muchacha, pero ella como que me huyó el bulto. Luego se detuvo, miró a uno i otro lado, sin duda para ver si se acercaba un coche, i en seguida echó a andar resueltamente con direccion al Almendral.</p>
+<p>Yo seguí tras ella. Me gustaba su porte i tenía curiosidad de verle la carita. Pero luego noté que ella me daba unas miradas de vez en cuando i apretaba mas el paso.</p>
+<p>―Sin duda es una muchacha honrada, me dije; si no, al conocer mi intencion habría hecho todo lo contrario… Tambien puede ser astucia suya. ¡Son tan diablas algunas! Hagamos una prueba.</p>
+<p>Y me volví atrás.</p>
+<p>Ella siguió su camino como si tal cosa: no era, pues, una aventurera.</p>
+<p>Cuando la hube perdido de vista tomé el primer coche que pasó i dije al cochero que tirase pronto por la misma calle.</p>
+<p>―Y si encuentras, agregué, una niña vestida de negro que lleva un gran atado, ofrécele asiento, que yo te lo pago.</p>
+<p>―Güeno, patron, me contestó dando azotes a los caballos, que partieron al galope.</p>
+<p>Antes de llegar, ella se había detenido e hizo señas al cochero para que parase, sin darle tiempo para hacerle el ofrecimiento.</p>
+<p>Se acercó sin cuidado ninguno; pero al ir a subir i verme asomar para recibirle el paquete,―tú sabes que me precio de galante,―medio se sobresaltó la pobrecita.</p>
+<p>Coloqué el paquete en uno de los asientos delanteros, i ella se sentó, en el otro, sin dignarse siquiera darme las buenas noches.</p>
+<p>Sonó el portazo, el coche volvió a partir i―aquí te quiero escopeta―los dos quedamos solitos, enfrente el uno del otro i casi medio perdidos en la oscuridad, en esa dulce oscuridad que es solo interrumpida por los indiscretos pero fugaces resplandores que de vez en cuando van como a levantar el misterioso velo que cubre la deidad que nos hemos imajinado.</p>
+<p>Sin embargo, yo no había podido verle todavía mas que la punta de la nariz, porque al sentarse se había rebujado bien la cabeza con su manto.</p>
+<p>―¿Por qué no toma este otro asiento, señorita? le dije con mi peculiar e idomable galantería; al fin irá mas cómoda i ménos espuesta a la corriente de aire.</p>
+<p>―Gracias, me contestó, pero sin moverse siquiera.</p>
+<p>―Si usted quiere podemos cambiar de sitio. No tenga miedo.</p>
+<p>―No es por eso, señor. ¿Por qué voi a tenerle miedo? No es usted ningun ladron.</p>
+<p>―En ese caso, tenga la bondad…</p>
+<p>―Y entónces la muchacha se sentó a mi lado con toda confianza.</p>
+<p>―Pero, no sé por qué, al oirle pronunciar la palabra <em>ladron</em>, me acordé de mi reloj, e instintivamente llevé la mano hácia él. Sin que ella lo notase, lo desenganché i guardélo en uno de mis bolsillos de mi sobretodo. Luego reflexioné i creí que estaría mas seguro en el del pantalon; pero un fuerte vuelco del coche me hizo olvidarme en ese momento de toda precaucion i no pensé mas en la prenda objeto de mi sobresalto,</p>
+<p>El coche siguió meciéndonos i ―¡cosa rara!―miéntras mas fuertes eran los zangoloteos, mas dulcemente los sentía yo. ¿Creerás que llegué a desear que cada piedra se convirtiese en peñasco para saltar mas?</p>
+<p>No sé si la muchacha tendría en esos momentos los mismos deseos; lo cierto es que no se quejaba de los barquinazos, ya diese yo contra ella, o ella contra mí.</p>
+<p>Al contrario, a veces me parecía que ella se me dejaba caer con todo el cuerpo, i entónces, no obstante las precauciones que había tomado, creía sentir una mano suave i lista aproximándose insensiblemente a mi reloj.</p>
+<p>¡Ilusiones del miedo!</p>
+<p>―Qué bruto soi! decía para mí ¡Imajinarme que esta pobre niña había de ser capaz de ensuciarse en tan poco!…</p>
+<p>―¿Qué hora será, caballero? me dijo ella en ese momento.</p>
+<p>―Voi a ver… dije dando un salto nervioso al pensar que me hablaba de hora cuando yo pensaba en los peligros de mi reloj; pero luego, acordándome de que estábamos a oscuras i que no podría ver la hora, agregué, apelando a mi memoria: serán poco mas de las siete.</p>
+<p>―Muchas gracias.</p>
+<p>―¿Va usted mui léjos, señorita?</p>
+<p>―Nó, señor; me queda poco camino.</p>
+<p>―¿Me permitirá usted hacerle compañía hasta su casa?</p>
+<p>―Se lo agradezco muchísimo, caballero; pero no puedo aceptar ese favor.</p>
+<p>―Lo siento en el alma, porque, francamente, no sé por qué usted me ha interesado tanto.</p>
+<p>―Tuerce a la derecha, cochero, dijo ella en esos momentos, sin dar, al parecer, la menor importancia a mis palabras.</p>
+<p>El cochero entró a saltos por el mal pavimento de una de las calles atravesadas del Almendral.</p>
+<p>―Con que no quiere usted que yo…</p>
+<p>―He dicho, señor, que no puedo, me contestó en un tono casi tan áspero como el empedrado.</p>
+<p>―Nada mas que hasta la puerta de la casa.</p>
+<p>Esto pareció contrariarla mucho, porque en el acto gritó:</p>
+<p>―¡Pára!</p>
+<p>El coche se detuvo, i ella, despidiéndose de mí secamente pero con finura, bajó de un salto, pasándole yo su paquete.</p>
+<p>Iba a pagar al cochero, pero este le dijo que ya estaba pagado.</p>
+<p>Entónces, volviéndose a mí, me dio unas graciosas gracias que me encantaron, i echó a andar casi de carrera.</p>
+<p>Yo asomé la cabeza por la portezuela para ver dónde entraba; pero ella seguía alejándose, i cada vez mas de prisa, hasta que torció una esquina.</p>
+<p>En esos momentos, encontrando estraña su precipitacion, que parecía mas bien una huida, me acuerdo de mi reloj, me toco el bolsillo del pantalon, no lo hallo, me sube como una llamarada a la cabeza, salto coche abajo, echo a correr, i tras de mí el cochero, que gritaba:</p>
+<p>―¿No me paga, patron? ¡Patron! ¡patron! ¿qué no me paga?</p>
+<p>Pero yo, desatentado, casi fuera de mí, no le hacía el menor caso i seguía de carrera en pos de la ladrona, que se me escapaba.</p>
+<p>Entónces el cochero, creyendo que yo era el que me le escapaba a él, pidió ausilio al soldado del punto, que siguió tambien de carrera por la misma calle, reuniendo de paso a los curiosos.</p>
+<p>Yo que doblo la esquina, i la muchacha del paquete que desaparece por una puerta, cuyo golpe al cerrarse alcancé a sentir.</p>
+<p>Iba a dar mas vuelo a mi carrera, cuando me alcanza el policial i me coje de un brazo, pero yo consigo soltarme de un tiron, diciéndole:</p>
+<p>―Lárgame! lárgame! que me llevan el reloj!</p>
+<p>I continúo mi persecucion seguido de mis perseguidores, coche, cochero, soldados, pueblo, etc.</p>
+<p>Al fin llego, o llegamos, a la puerta, que yo no golpeo sino que, ciego, trato de llevarme por delante.</p>
+<p>Se abre en el acto i aparece una mujer</p>
+<p>―Dónde!… dónde está!―esclamo yo medio ahogado por el cansancio i la emocion.</p>
+<p>―Quién!</p>
+<p>―La ladrona!</p>
+<p>―¿Ladrona? ¿Qué ladrona?</p>
+<p>―La que acaba de entrar</p>
+<p>―Aquí no viven mas que mis señoritas, que no son ningunas ladronas, gracias a Dios. Se habrá equivocado.</p>
+<p>―Nó, esta es la puerta. Pero ¿no ha entrado aquí una niña con un…</p>
+<p>―Yo soi, caballero, dijo ella misma presentándose a cara descubierta… Pero ¿qué significan tanta jente i tanto alboroto?</p>
+<p>―Entrégueme usted mi reloj, niña, le dije por lo bajo.</p>
+<p>―Yo!…</p>
+<p>―I le promento no decir nada… O de lo contrario, aquí está la policía, que sabrá cumplir con su deber.</p>
+<p>Un grito agudo fue toda su contestacion i cayó al suelo sin sentido.</p>
+<p>* * *</p>
+<p>Todos acuden en el acto a levantarla.</p>
+<p>Se alborota toda la casa.</p>
+<p>Los vecinos llegan en tropel i se agolpan a la entrada.</p>
+<p>Yo, empapado en sudor con la carrera i el susto, voi a buscar mi pañuelo en el bolsillo del sobretodo i―¡oh sorpresa aterradora!―en lugar del pañuelo encuentro mi reloj, que creía ántes metido en el bolsillo del pantalon!…</p>
+<p>Pareciome que me habían cojido por los cabellos, empezó a dárseme vuelta la tierra i… no recuerdo mas.</p>
+<p>* * *</p>
+<p>Cuando volví en mí me hallé tendido sobre un sofá i a mi derredor varias personas que parecían cuidarme, entre ellas la niña del accidente i del incidente con los ojos i las mejillas encendidos por el llanto.</p>
+<p>Apénas vio que me incorporaba, me dijo con ansiedad:</p>
+<p>―Caballero ¡por el amor de Dios! diga usted la verdad de lo ocurrido.</p>
+<p>En el momento coordinando mis ideas, me acordé de mi reloj, me levanté i llevé la mano al bolsillo del sobretodo; pero por mas que busqué no encontré nada.</p>
+<p>¡Que significa esto!… O habré soñado!… ¿Quién me tomó en la puerta al caer?… ¡Me lo han robado!</p>
+<p>―Nó, señor, me dijo la jóven; hace poco que le ha sido encontrado a usted en su bolsillo.</p>
+<p>―En efecto, aquí lo tenía… Pero ¿en dónde está?</p>
+<p>―En poder de la policía. Le guardó el oficial, que salió no hace mucho.</p>
+<p>―En ese caso…</p>
+<p>I todo corrido me dispuse a partir.</p>
+<p>―¿Pero usted se va? me dijo la jóven.</p>
+<p>―Perdóneme usted.</p>
+<p>―¿No confiesa ántes la verdad para probar mi inocencia?</p>
+<p>―¿Qué mas prueba que el haber sido encontrado en mi bolsillo?</p>
+<p>―Eso no basta: la policía cree―¡atroz injuria!―que para librarme de castigo, el reloj ha sido vuelto a su bolsillo miéntras usted se hallaba sin sentido.</p>
+<p>―Nó, nó, yo lo esplicaré todo. Yo he sido el atolondrado, el único culpable. De nuevo le pido a usted perdon i permiso para irme, porque estoi muerto de vergüenza.</p>
+<p>La niña, miéntras tanto, lloraba de satisfaccion.</p>
+<p>―He sido un bárbaro i no sé cómo reparar este daño…</p>
+<p>―De la manera mas fácil, dijo el oficial que entraba en esos momentos. Usted viene conmigo.</p>
+<p>―A dónde?</p>
+<p>―Al cuartel. Acabo de adquirir los mejores informes: esta es una familia distinguida que ha vivido hasta en la opulencia i que la fatalidad ha puesto en esta situacion.</p>
+<p>―Situacion―¡bárbaro de mí! que yo he venido a amargar mas todavía!</p>
+<p>―I he sabido tambien por el cochero que usted ha venido persiguiendo a esta niña. I ahora usted se hace el robadizo…</p>
+<p>―Nó, señor, dijo la jóven; acaba de confesar su falta, o su error, como un caballero: nada mas quería yo, ni creo que deba exijir mas la justicia.</p>
+<p>I sin decir mas, la jóven nos saludó, desapareciendo por la puerta de una pieza contigua.</p>
+<p>Salimos el oficial i yo, i por él supe luego qué familia era aquella. Tú la conoces.</p>
+<p>―Dime su nombre.</p>
+<p>―Jamás, respetemos la desgracia. Conténtate con haber encontrado lo que necesitabas para tu artículo.</p>
+<p>―Nó, no sirve sin nombre</p>
+<p>―Pónle cualquiera; ¿que no es novela?</p>
+<p>―Es decir que son mentiras tuyas.</p>
+<p>―No, hombre.</p>
+<p>―A ver, mírame de frente.</p>
+<p>―Ya ves que no me rio.</p>
+<p>―Pero en qué quedamos? ¿Es verdad o es mentira?</p>
+<p>―Tómalo como quieras. Lo que conviene es que te dejes de escrúpulos i escribas tu artículo, que presentarás luego a tu editor para que vea si has sabido mentir.</p>
+<p>I dicho esto se marchó.</p>
+<p>Escrito el artículo, compuesto i hasta compajinado, recibo esta cartita de mi amigo:</p>
+<p>«Te suplico que no publiques el artículo sobre el reloj, porque temo mucho que se comente, se averigüe i descubra al fin a los actores de esas escenas».</p>
+<p>Ya es tarde. Todo lo que hemos podido hacer es insertar la carta a fin de que impuesto el lector, nos haga el favor de no andarse con averiguaciones, ni de meterse en cosas que no le importan.</p>
+  </div>
+  <div class="fin">
+    <p>Hasta aquí las primeras páginas. Para seguir leyendo, descarga el libro completo, gratis:</p>
+    <div class="botones"><a class="btn prim" href="../../../libros/vial-por-un-reloj.epub" data-archivo download="vial-por-un-reloj-ba59e3.epub">Descargar EPUB</a><a class="btn prim" href="https://talcaldeg.github.io/fenix-pdf/libros/vial-por-un-reloj.pdf" data-archivo target="_blank" rel="noopener">Descargar PDF</a></div>
+    <p class="ayuda">¿Cuál elegir? El PDF se abre directo en el navegador, en cualquier celular o computador. El EPUB queda en Descargas y se lee con una aplicación de lectura (Google Play Libros en Android, Libros en iPhone, Kindle o Kobo), que deja agrandar la letra.</p>
+  </div>
+</article></main>
+<footer>
+  <div class="wrap pie-cols">
+    <div class="pie-marca"><a class="pie-logo" href="../../../"><img src="../../../img/favicon.svg" alt="" width="34" height="34">Proyecto Fénix</a><p>Biblioteca gratuita de grandes libros de todas las épocas, sin publicidad ni registro.</p><a class="pie-red" href="https://www.instagram.com/proyectofenixcl/" target="_blank" rel="noopener" aria-label="Proyecto Fénix en Instagram"><svg width="18" height="18"viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg>@proyectofenixcl</a></div>
+    <nav class="pie-col" aria-label="Biblioteca"><p class="pie-tit">Biblioteca</p><ul><li><a href="../../../categoria/lectura/">Lectura espiritual</a></li><li><a href="../../../categoria/novela/">Novelas</a></li><li><a href="../../../categoria/teatro/">Teatro</a></li><li><a href="../../../categoria/poesia/">Poesía</a></li><li><a href="../../../categoria/ensayo/">Ensayo e historia</a></li></ul></nav>
+    <nav class="pie-col" aria-label="Proyecto"><p class="pie-tit">Proyecto</p><ul><li><a href="../../../#contacto">Contacto</a></li><li><a href="../../../#error">Avisar un error</a></li><li><a href="../../../dona/">Donar</a></li></ul></nav>
+  </div>
+  <div class="wrap pie-base"><p>Solo publicamos obras de dominio público o con permiso de difusión; las demás se enlazan a donde se pueden leer en línea o comprar.</p><p>Con el auspicio de <a class="auspicio" href="https://verumdata.cl/" target="_blank" rel="noopener"><img src="../../../img/verum-data.svg" alt="" width="18" height="18">Verum Data</a></p></div>
+</footer>
+<script>
+(function(){var r=document.documentElement,k="fenix:tema";try{var g=JSON.parse(localStorage.getItem(k));if(g)r.dataset.theme=g}catch(e){}
+var b=document.querySelector("details.buscar"),n=document.getElementById("menu"),m=document.getElementById("btnMenu"),s=document.getElementById("menuMas");
+function cm(){if(n){n.classList.remove("abierto");m.setAttribute("aria-expanded","false")}}
+if(m)m.addEventListener("click",function(){if(b)b.open=false;m.setAttribute("aria-expanded",n.classList.toggle("abierto"))});
+if(b){b.addEventListener("toggle",function(){if(b.open){cm();setTimeout(function(){b.querySelector("input[name=q]").focus()},0)}})}
+document.addEventListener("click",function(e){if(b&&b.open&&!b.contains(e.target))b.open=false;if(s&&s.open&&!s.contains(e.target))s.open=false;if(n&&n.classList.contains("abierto")&&!n.contains(e.target)&&!m.contains(e.target))cm()});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){if(b)b.open=false;cm()}});
+document.getElementById("btnTema").onclick=function(){var o=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;r.dataset.theme=o?"light":"dark";try{localStorage.setItem(k,JSON.stringify(r.dataset.theme))}catch(e){}};})();
+</script>
+<script>
+// Si se llegó desde la ficha del sitio, Volver regresa ahí (con la biblioteca detrás) en vez de abrir la página suelta.
+document.getElementById("volver").onclick=function(e){try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){e.preventDefault();history.back()}}catch(err){}};
+</script>
+<!-- AVISO_EPUB:inicio - En el celular el EPUB queda en Descargas sin abrirse: este aviso dice con qué aplicación leerlo. El mismo bloque lo pone herramientas/gen_estaticos.js en cada ficha. -->
+<style>
+/* Arriba: abajo lo tapa el mensaje «Descarga completa · Abrir» de Chrome, que es justo el que hay que tocar. */
+.aviso-epub{position:fixed; left:16px; right:16px; top:16px; z-index:1000; max-width:520px; margin:0 auto; display:flex; gap:10px; align-items:flex-start; padding:14px 8px 14px 16px; border:1px solid var(--line); border-left:4px solid var(--acento); border-radius:12px; background:var(--card); color:var(--ink); box-shadow:0 8px 28px rgba(0,0,0,.3); font:15px/1.5 var(--letra); font-size-adjust:.46}
+.aviso-epub p{margin:0; flex:1}
+.aviso-epub a{color:var(--vino); font-weight:600}
+.aviso-epub button{flex:none; width:40px; height:40px; border:0; background:none; color:var(--muted); font-size:24px; line-height:1; cursor:pointer}
+</style>
+<script>
+document.addEventListener("click", function(e){
+  var a = e.target.closest && e.target.closest('a[download][href$=".epub"]');
+  if (!a) return;
+  var ua = navigator.userAgent, android = /Android/.test(ua), ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  if (!android && !ios) return;
+  var en = /^en/.test(document.documentElement.lang), play = "https://play.google.com/store/apps/details?id=com.google.android.apps.books";
+  var html = android
+    ? (en ? 'It does not open by itself: when it finishes, tap <b>Open</b> in the message at the bottom and choose <b>Play Books</b> or your reading app. Missed it? It is in <b>Files › Downloads</b>. No app? <a href="' + play + '" target="_blank" rel="noopener">Install Play Books for free</a>.'
+          : 'No se abre solo: cuando termine de bajar, toca <b>Abrir</b> en el mensaje de abajo y elige <b>Play Libros</b> o tu app de lectura. ¿Se te pasó? Está en <b>Archivos › Descargas</b>. ¿Sin app? <a href="' + play + '" target="_blank" rel="noopener">Instala Play Libros gratis</a>.')
+    : (en ? 'Tap <b>Download</b>. Then open it from Safari\'s downloads (the ↓ arrow), tap Share and choose <b>Books</b>. The PDF, instead, opens straight away.'
+          : 'Toca <b>Descargar</b>. Después ábrelo desde las descargas de Safari (la flecha ↓), toca Compartir y elige <b>Libros</b>. El PDF, en cambio, se abre directo.');
+  var v = document.querySelector(".aviso-epub");
+  if (v) v.remove();
+  v = document.createElement("div");
+  v.className = "aviso-epub"; v.setAttribute("role", "status");
+  v.innerHTML = "<p>" + html + '</p><button type="button" aria-label="' + (en ? "Close" : "Cerrar") + '">×</button>';
+  v.querySelector("button").onclick = function(){ v.remove(); };
+  // Dentro del diálogo abierto (la ficha es modal y tapa todo lo demás).
+  (a.closest("dialog") || document.body).appendChild(v);
+});
+</script>
+<!-- AVISO_EPUB:fin -->
+<!-- MEDICION:inicio - GoatCounter: cuenta visitas y clics de descarga sin cookies ni datos personales. El mismo bloque lo pone herramientas/gen_estaticos.js en cada ficha. -->
+<script>
+window.goatcounter = {path: function(p){ return p + location.hash; }};
+document.addEventListener("click", function(e){
+  var a = e.target.closest && e.target.closest("a.btn[href]");
+  if (!a || !window.goatcounter.count) return;
+  var externo = a.host && a.host !== location.host;
+  if (!a.hasAttribute("download") && !a.hasAttribute("data-archivo") && !externo) return;
+  var libro = (location.hash.match(/libro\/([^/?&]+)/) || location.pathname.match(/libro\/([^/]+)/) || [0, "sin-libro"])[1];
+  goatcounter.count({path: "clic/" + libro + "/" + a.textContent.trim().replace(/\s+/g, " "), title: a.href, event: true});
+});
+</script>
+<script data-goatcounter="https://proyectofenix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<!-- MEDICION:fin -->
+</body>
+</html>

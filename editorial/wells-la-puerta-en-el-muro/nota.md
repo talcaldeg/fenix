@@ -1,0 +1,3 @@
+Traducción íntegra del relato, no de la colección. Se siguió el [texto inglés de Project Gutenberg 456](https://www.gutenberg.org/ebooks/456) y se cotejó con el [testigo de Thomas Nelson de 1913](https://en.wikisource.org/wiki/The_Country_of_the_Blind_and_Other_Stories/The_Door_in_the_Wall), que tiene pequeñas variantes, entre ellas una frase más breve en la conversación inicial. Se mantienen los cuatro apartados y la incertidumbre final del narrador. La cubierta reproduce la primera página del cuento en el facsímil de Nelson, sin ilustraciones de Alvin Langdon Coburn.
+
+Relato y página facsimilar de dominio público. Traducción y edición digital de Proyecto Fénix CC BY-NC-SA 4.0.

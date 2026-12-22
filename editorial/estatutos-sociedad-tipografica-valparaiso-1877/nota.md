@@ -1,0 +1,3 @@
+Edición del ejemplar de la [Biblioteca Nacional de Chile, MC0076046](https://www.memoriachilena.gob.cl/602/w3-article-630021.html), impreso en Valparaiso por la Imprenta de la Patria en 1877. Comprende la anteportada, la portada, los 55 artículos de los Estatutos, la certificación del secretario, los 27 artículos del Reglamento de Sala y la nómina de socios activos en enero de 1877.
+
+Se conserva la ortografía histórica, salvo las tildes mecánicas que normaliza Proyecto Fénix. Las cuotas, socorros y reglas de admisión son las de la sociedad mutual en esa edición histórica, no disposiciones actuales.

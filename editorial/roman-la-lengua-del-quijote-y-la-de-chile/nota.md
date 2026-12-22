@@ -1,0 +1,5 @@
+Reproducimos el discurso que Manuel Antonio Román publicó como pieza III de Homenaje a Cervantes (Imprenta Universitaria, Santiago de Chile, 1916, páginas [55]-77). Se cotejaron sus 23 páginas en el ejemplar de la Biblioteca del Congreso Nacional de Chile. No incluimos las otras intervenciones del homenaje. Las referencias al Quijote remiten a las que da Román, no se reemplazan por las de una edición distinta.
+
+Se reunieron palabras cortadas a fin de línea o entre páginas y se regularizaron acentos y signos que no forman parte de la demostración filológica. Los ejemplos de vocabulario, sintaxis y pronunciación conservan las diferencias del impreso: «descúido» en el comentario frente a «descuido» en el verso; «silguero» y «jilguero» frente a «sílguero» y «jílguero»; «plasa», «varasos» y «varillaso». Los juicios sobre el habla chilena y las denominaciones de los grupos sociales corresponden al punto de vista de Román en 1916; no se ofrecen como descripción lingüística actual.
+
+El original y la cabecera histórica son de dominio público. Los aportes editoriales originales licenciables se ofrecen bajo CC BY-NC-SA 4.0, sin modificar el dominio público del original.

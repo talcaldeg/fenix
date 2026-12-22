@@ -1,0 +1,5 @@
+Traducción completa del texto de Mary Elizabeth Braddon, «The Trail of the Serpent», publicado en [*My First Book*, Londres, Chatto & Windus, 1894, pp. 109–122](https://www.gutenberg.org/cache/epub/33148/pg33148-images.html#THE_TRAIL_OF_THE_SERPENT). La traducción se contrastó también con el [facsímil de la reimpresión de 1897](https://commons.wikimedia.org/wiki/File:California_Digital_Library_(IA_myfirstbookexper00jeroiala).pdf). Esta es una edición del texto, no una reproducción de las ilustraciones del volumen colectivo.
+
+El título inglés también designa la primera novela de Braddon. La pieza que se ofrece aquí es la memoria autobiográfica de 1894, no la novela que ella escribió en Beverley, ni el primer libro de los demás colaboradores de la antología. Se conserva la distinción que la autora establece entre *Three Times Dead* y *The Trail of the Serpent*. Las cantidades en peniques, chelines y libras aparecen sin conversiones modernas.
+
+Traducción del inglés preparada con ayuda de inteligencia artificial y revisada contra los impresos. Original de dominio público. Traducción de Proyecto Fénix CC BY-NC-SA 4.0.

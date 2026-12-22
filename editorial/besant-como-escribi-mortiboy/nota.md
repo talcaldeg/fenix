@@ -1,0 +1,5 @@
+Traducción completa del texto de Walter Besant, «Ready Money Mortiboy», publicado en [*My First Book*, Londres, Chatto & Windus, 1894, pp. 3–14](https://www.gutenberg.org/cache/epub/33148/pg33148-images.html#READY_MONEY_MORTIBOY). La traducción se contrastó también con el [facsímil de la reimpresión de 1897](https://commons.wikimedia.org/wiki/File:California_Digital_Library_(IA_myfirstbookexper00jeroiala).pdf). Esta edición ofrece el texto de la memoria y no reproduce las ilustraciones de la antología.
+
+James Rice fue coautor de la novela, no de esta memoria. El ensayo recuerda los usos y las cifras de la edición victoriana; deja sin traducir la despedida latina y la expresión francesa del original. Se sigue la lectura del texto de 1894 en el pasaje sobre el escritor a sueldo: en el impreso de 1897 se añade que tampoco deseaba escribir mejor, antes de señalar que no aspiraba a ascender.
+
+Traducción del inglés preparada con ayuda de inteligencia artificial y revisada contra los impresos. Original de dominio público. Traducción de Proyecto Fénix CC BY-NC-SA 4.0.

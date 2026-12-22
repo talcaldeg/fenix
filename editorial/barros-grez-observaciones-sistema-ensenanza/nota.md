@@ -1,0 +1,5 @@
+Daniel Barros Grez publicó este ensayo en dos entregas de la *Revista del Pacífico*. La primera, que termina con «Continuará», argumenta que enseñar es un oficio en sí mismo y que los liceos no deben obligar a un niño a elegir su profesión apenas ingresa. La segunda detalla su propuesta: quién debe financiar y supervisar las escuelas, qué debe aprender un alumno antes de especializarse y cuánto costaría reorganizar el profesorado.
+
+El autor pide también liceos nacionales para mujeres. Defiende un acceso que entonces juzga insuficiente, aunque sigue justificando esa educación por el papel doméstico que su época asignaba a las mujeres. Las dos cosas aparecen juntas en su conclusión.
+
+Esta edición reúne las dos entregas y conserva la ortografía de la imprenta, con ajustes tipográficos limitados. Los dos planes de humanidades y el presupuesto se reproducen en facsímil y en texto. Un espacio vacío indica que la imprenta no dio una cifra; los signos de repetición se conservan. La ilustración de cubierta es un dibujo de aula de 1854 de Raymond Pelez, no una vista documental de una escuela chilena.

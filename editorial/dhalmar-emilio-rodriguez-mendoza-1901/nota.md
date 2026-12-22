@@ -1,0 +1,5 @@
+Este es el noveno artículo de «Los 21», la serie de estudios sobre artistas que publicó *Instantáneas de Luz i Sombra* en 1901. Augusto D’Halmar lo fechó el 4 de julio y el semanario lo publicó el 7. El retrato estudia a Emilio Rodríguez Mendoza, también llamado A. de Géry, a partir de su novela, su teatro y su trabajo en la prensa.
+
+La transcripción, preparada con ayuda de inteligencia artificial, se cotejó con la página original. La cabecera escribe «Augusto C. Thomson», mientras que la firma lleva «Augusto G. Thomson», nombre con que la Biblioteca Nacional de Chile registra al autor antes de su seudónimo de Augusto D’Halmar. Se mantienen esta diferencia, las cursivas y las grafías antiguas, incluida la errata inglesa del cierre. Se ajustaron los cortes de renglón, la puntuación tipográfica y algunas tildes. La cubierta reproduce la cabecera del artículo; no se reproducen el resto del semanario ni las obras que el texto comenta.
+
+Es un testimonio de crítica literaria de 1901. Sus juicios políticos pertenecen a su época. El original está en dominio público.

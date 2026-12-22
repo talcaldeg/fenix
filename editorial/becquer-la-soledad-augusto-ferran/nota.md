@@ -1,0 +1,5 @@
+Seis secciones de la reseña que Gustavo Adolfo Bécquer dedicó a los cantares de Augusto Ferrán, aparecida originalmente en [*El Contemporáneo* el 20 de enero de 1861](https://www.cervantesvirtual.com/obra-visor/cronologia-de-gustavo-adolfo-becquer--0/html/00cf1ff0-82b2-11df-acc7-002185ce6064_5.html). No es la colección de Ferrán. Para el texto se cotejaron las pp. [109]–125 (imágenes 115–131) del [ejemplar digitalizado de *Obras*, tomo III](https://commons.wikimedia.org/wiki/File:Obras_de_B%C3%A9cquer_-_Vol._3.djvu), cuarta edición, [Madrid, Fernando Fé, 1885](https://www.cervantesvirtual.com/obra/obras-de-gustavo-a-becquer-tomo-tercero-947662/). La [transcripción de Wikisource](https://es.wikisource.org/wiki/La_soledad_(B%C3%A9cquer)) sirvió de apoyo al cotejo del facsímil.
+
+Se conservan las seis secciones, los ochenta versos citados (diecisiete estrofas) y la última cita en prosa de Ferrán. Se acomodan los cortes de línea y se ajustan algunas tildes, espacios y signos, sin sustituir el vocabulario del impreso.
+
+Texto original de dominio público. Edición de Proyecto Fénix CC BY-NC-SA 4.0.

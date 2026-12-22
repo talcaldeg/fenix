@@ -207,16 +207,20 @@ va en los dos idiomas, aunque el libro sea de uno solo.
   cópialas del EPUB de Gutenberg (`https://www.gutenberg.org/ebooks/<n>.epub3.images`), no de la
   página HTML: la revisión las coteja con ese EPUB, comillas incluidas. Elige palabras del autor:
   no una frase que él atribuye a otro santo, porque esa atribución suele no poder cotejarse.
-- `imagen`: un cuadro de dominio público de Wikimedia Commons relacionado con la obra (su
-  escena, su autor, su época). Guárdalo como `cuadro.jpg`, vertical si se puede y de al menos
-  1.200 px de ancho. Baja la miniatura grande, no el original, que puede pesar decenas de MB y
-  no cabría en el envío: `https://commons.wikimedia.org/wiki/Special:FilePath/<archivo>?width=1600`.
+- `imagen`: un cuadro, grabado o ilustración de dominio público relacionado con la obra (su
+  escena, su autor, su época), de un artista muerto hace más de 70 años, sin texto (nada de
+  cubiertas con el título: la portada se lo pone encima). Puede venir de Wikimedia Commons, de un
+  museo con acceso abierto (Met, NGA, Rijksmuseum), de Gutenberg o de una biblioteca. El crédito
+  (`credito.es` y `credito.en`) da artista, título y año de la obra, y dónde está. Guárdalo como
+  `cuadro.jpg`, vertical si se puede y de al menos 1.200 px de ancho. De Commons, baja la
+  miniatura grande, no el original, que puede pesar decenas de MB y no cabría en el envío:
+  `https://commons.wikimedia.org/wiki/Special:FilePath/<archivo>?width=1600`.
   `cx` y `cy` (0 a 1) dicen dónde centrar el recorte a 2:3. El marco de la portada tapa además
   cerca de un 15 % arriba y abajo de ese recorte: si el rostro o la figura principal queda en esa
   franja (un cuadro casi 2:3 con la cabeza pegada al borde), elige otro. **`imagen.url` es
-  obligatoria siempre**: la página del cuadro en Commons
-  (`https://commons.wikimedia.org/wiki/File:<archivo>`); sin ella la revisión da ERROR y el
-  paquete vuelve. Si no puedes abrir Commons o bajar el cuadro, no se lo pidas a tu usuario:
+  obligatoria siempre**: la página de origen del cuadro (la del museo, la biblioteca o
+  `https://commons.wikimedia.org/wiki/File:<archivo>`). Si no mandas `cuadro.jpg`, tiene que ser
+  la de Commons, porque Fénix lo baja de ahí. Si no puedes bajar el cuadro, no se lo pidas a tu usuario:
   deja fuera `cuadro.jpg`, pon igual la `url` del cuadro que propones (búscala por su nombre de
   archivo, que sale en cualquier buscador) y anótalo en «Pendiente para Fénix»: Fénix lo baja
   desde esa `url` al recibir el paquete.

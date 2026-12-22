@@ -1,0 +1,3 @@
+La *Revista de Artes y Letras* reunió estos tres poemas tras la muerte de José Antonio Soffia. En la breve presentación que precede a los versos, explica que los encontró entre cartas del poeta escritas desde Bogotá. La presentación se conserva aunque el encabezamiento no esté firmado; en la nota al estudio de Lastarria, en la página 161 del mismo tomo, la revista la atribuye a él.
+
+Este cuaderno reproduce las tres composiciones tal como se publicaron en 1886. No es una edición de la poesía completa de Soffia. La cubierta, una acuarela posterior de Mary Vaux Walcott, acompaña la imagen de las violetas en «En la ausencia» sin proponer una identificación botánica.

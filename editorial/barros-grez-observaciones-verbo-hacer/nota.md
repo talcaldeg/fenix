@@ -1,0 +1,5 @@
+Daniel Barros Grez publicó este libro en Santiago en 1877. En las *Observaciones* examina qué pasa cuando *hacer* se combina con nombres, adjetivos, preposiciones u otros verbos. El inventario distingue giros registrados en diccionarios de expresiones que oye en Chile. En *El provinciano en Santiago* pone el verbo a prueba: cuenta el viaje de un hacendado que visita a su hermano y se hace un lugar en la sociedad capitalina.
+
+Sandalio Letelier escribió la introducción y el informe leído en la Academia de Bellas Letras. Su introducción explora las equivalencias de *hacer* con formas de otras lenguas según el conocimiento de 1877. El informe final adopta el mismo juego verbal que el relato. Estas dos piezas se conservan por separado y con su atribución original. Pío Fernández figura como editor de la impresión.
+
+El texto sigue el impreso de la Biblioteca Nacional de Chile. Conserva los chilenismos, la cita de Calderón y una nota de Barros Grez. Se respeta la grafía del impreso, salvo los ajustes de tilde de la edición. Se unen las palabras partidas por el final de línea. La cubierta editorial es un grabado de Santiago de 1872 y no forma parte del libro de 1877.

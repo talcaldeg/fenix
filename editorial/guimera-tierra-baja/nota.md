@@ -1,0 +1,3 @@
+Traducción histórica de José Echegaray, publicada en Madrid en 1896 por los Sucesores de Rodríguez y Odriózola. Se reproduce el drama íntegro, con el reparto y la advertencia de pronunciación de la edición, cotejados con el [ejemplar de la Universidad de Carolina del Norte en Chapel Hill](https://archive.org/details/tierrabajadramae15216guim).
+
+Se modernizan tildes y algunos signos de puntuación, pero se conservan los giros populares y las instrucciones escénicas. El aviso de propiedad se conserva como documento de 1896, sin valor de restricción vigente. La obra de Àngel Guimerà y la traducción de José Echegaray pertenecen al patrimonio cultural común.

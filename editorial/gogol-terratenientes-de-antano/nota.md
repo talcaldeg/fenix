@@ -1,0 +1,7 @@
+Publicado por primera vez en *Mirgorod* en 1835, este relato se traduce aquí del tomo II de las *Obras de Nikolái Gógol*, impreso en San Petersburgo por A. Borodin y Cía. en 1842, en vida del autor. Hemos seguido el relato íntegro, desde su portadilla hasta el remate de la página 54. No es una traducción de toda la colección.
+
+«Pequeña Rusia» y el correspondiente «malorruso» se conservan como denominaciones históricas en la voz del narrador. Designan el ámbito de la actual Ucrania al que remite el relato, no el nombre presente del país. Tovstogúbija es la forma femenina del apellido con que el vecindario se refiere a Puljeria. La *versta* equivale aquí a poco más de un kilómetro, y *petit ouvert* es una expresión de juego de cartas, en francés en el original.
+
+Los *vareniki* son piezas de masa rellena; el *kisiel*, una preparación espesa que en este contexto se toma como bebida o postre; y el *uzvar*, un cocimiento de fruta seca. La *kutia* es una preparación ritual de grano, aquí asociada al entierro. Los *mnishki* son piezas de masa de la cocina local, y la *urda* es un relleno tradicional del que hay distintas variantes. Se conserva el nombre popular *nechúiviter* sin adjudicarle una especie botánica concreta.
+
+El dibujo de cubierta, *Casa de sus padres en Kerelivka* (1843), es de Tarás Shevchenko. Muestra una casa real de la Ucrania de entonces, no la casa de los protagonistas.

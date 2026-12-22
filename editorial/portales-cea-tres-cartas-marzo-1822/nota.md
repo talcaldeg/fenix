@@ -1,0 +1,5 @@
+Se reproducen las cartas completas del 18, 22 y 23 de marzo de 1822 según [*Diego Portales pintado por sí mismo*, pp. 27–29](https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0001801.pdf#page=6). El testigo identifica las dos de Portales como números 7 y 8. La réplica de Cea, repartida entre dos pies de página, se reúne y coloca en su fecha. Se conservan el orden y el texto de cada carta; los encabezados de lectura son editoriales. La fecha final del 18 y la posdata con el nombre del arriero se mantienen en su lugar.
+
+La compilación impresa transmite copias de la correspondencia peruana de 1822, no autógrafos cotejados para esta edición. No se reproducen los comentarios de los compiladores ni se incluye la carta política de marzo que en el mismo volumen lleva fecha sin día. No es una edición del *Epistolario* completo. Se respetó la abreviación «c......» del testigo; se modernizaron unas tildes y se regularizó la puntuación tipográfica.
+
+Texto original de dominio público. Edición de Proyecto Fénix CC BY-NC-SA 4.0.

@@ -1,0 +1,3 @@
+Esta traducción sigue el [impreso neoyorquino de 1925](https://www.columbia.edu/~em36/VirginiaWoolf/A08b%20-%20TheCommonReader-1925-Harcourt.pdf#page=209) de *The Common Reader*, cotejado con [Project Gutenberg](https://www.gutenberg.org/ebooks/64457). Se ofrece el ensayo completo y su nota original, que lo fecha en abril de 1919. De ahí que Woolf hable de *Ulises* como obra en publicación. Los títulos de los ensayos vecinos no se incorporan a esta edición. Los títulos de obras que tienen nombre habitual en castellano se dan en esa forma; los demás se conservan en inglés.
+
+Original inglés de dominio público. Traducción y edición digital de Proyecto Fénix CC BY-NC-SA 4.0.

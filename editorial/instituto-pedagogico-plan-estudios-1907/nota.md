@@ -1,0 +1,5 @@
+Se reproduce el *Plan de estudios del Instituto Pedagójico* publicado en Santiago de Chile por la Imprenta Cervantes, Bandera 50, en 1907. El plan dispone su aplicación gradual desde el 1.º de marzo de 1908. No se confunde con un proyecto de 1890 ni con reglamentos posteriores del Instituto.
+
+La transcripción se preparó con ayuda de inteligencia artificial y se cotejó con el impreso de la Biblioteca Nacional de Chile. Se regularizaron las tildes y los cortes de página, pero se mantuvieron las grafías chilenas del impreso. Para facilitar la lectura, se dan primero en texto los horarios de cada curso: cada línea conserva el orden de primero a cuarto año, los paréntesis y los totales alternativos; los puntos impresos se representan con «…». Los recortes permiten cotejar las cifras y las dos llaves del programa de Historia Universal.
+
+La Biblioteca Nacional de Chile identifica el impreso de 1907 como patrimonio cultural común. Se puede utilizar y reproducir libremente. El trabajo editorial nuevo de Proyecto Fénix se ofrece bajo licencia CC BY-NC-SA 4.0.

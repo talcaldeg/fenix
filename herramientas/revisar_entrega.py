@@ -164,6 +164,28 @@ def medidas_jpeg(ruta):
     return None
 
 
+def dominio_publico(im: dict) -> list:
+    """Lo que se le exige al cuadro según su crédito (es): que sea una pintura, grabado, ilustración o
+    foto con fecha, de un autor muerto hace más de 70 años (Chile y EE.UU.). Con solo el crédito no se
+    sabe la muerte, así que se mide el año de la obra: el primer año suelto del crédito (los números de
+    inventario como «1943.3.2763» o «MC0001969» no cuentan). Obra de hace menos de 70 años = error;
+    sin año queda como aviso, para mirarlo antes de publicar."""
+    import datetime
+    cr = im.get("credito")
+    cr = cr.get("es", "") if isinstance(cr, dict) else (cr or "")
+    if not cr:
+        return []
+    # Una «cubierta tipográfica» es una tapa con el título ya escrito, no un cuadro: portadas.py le
+    # pone el título encima otra vez (lote 21-dic-2026, veinte paquetes de Clodoveo).
+    if re.search(r"cubierta tipogr[aá]fica", cr, re.I):
+        return ["ficha: el cuadro es una cubierta con el título escrito; la portada necesita una pintura, "
+                "grabado o ilustración sin texto (escena de la obra o paisaje de su lugar)"]
+    anios = [int(a) for a in re.findall(r"(?<![\d./])(1[0-9]{3}|20[0-9]{2})(?![\d.]*\d)", cr)]
+    if anios and anios[0] > datetime.date.today().year - 70:
+        return [f"ficha: el cuadro es de {anios[0]}; su autor tiene que haber muerto hace más de 70 años"]
+    return []
+
+
 def revisar(carpeta: Path):
     """Devuelve (errores, avisos, ficha)."""
     E, A = [], []
@@ -253,9 +275,21 @@ def revisar(carpeta: Path):
     im = f.get("imagen") or {}
     if not isinstance(im.get("credito"), dict) or not all(im["credito"].get(k) for k in ("es", "en")):
         A.append("pendiente para Fénix: «imagen.credito» (es y en)")
-    if not re.search(r"commons\.wikimedia\.org/wiki/(File|Archivo):", im.get("url") or ""):
-        E.append("ficha: «imagen.url» debe ser la página del cuadro en Wikimedia Commons "
-                 "(https://commons.wikimedia.org/wiki/File:...), aunque no hayas podido bajar cuadro.jpg")
+    # Commons no es requisito: sirve la página de origen de cualquier imagen de dominio público (museo
+    # con acceso abierto como el Met o la NGA, Gutenberg, una biblioteca). Commons se exige solo si el
+    # paquete no trae cuadro.jpg, porque es lo único de donde recibir_entrega.py sabe bajarlo (él,
+    # 22-dic-2026: se iban a devolver 74 portadas por el enlace, y 73 traían la imagen).
+    url = im.get("url") or ""
+    de_commons = re.search(r"commons\.wikimedia\.org/wiki/(File|Archivo):", url)
+    tiene_cuadro = (carpeta / "cuadro.jpg").exists()
+    if not tiene_cuadro and not de_commons:
+        E.append("ficha: falta cuadro.jpg; mándalo en el paquete o pon en «imagen.url» la página del cuadro "
+                 "en Wikimedia Commons (https://commons.wikimedia.org/wiki/File:...) para que lo bajemos")
+    elif not re.match(r"https?://", url):
+        E.append("ficha: «imagen.url» debe ser la página de origen del cuadro (museo, biblioteca, Gutenberg o Commons)")
+    E.extend(dominio_publico(im))
+    if im.get("credito") and not re.search(r"(?<![\d./])1[0-9]{3}(?![\d.]*\d)", json.dumps(im.get("credito"), ensure_ascii=False)):
+        A.append("el crédito del cuadro no trae año: confirma que el autor murió hace más de 70 años")
     for k in ("cx", "cy"):
         if not isinstance(im.get(k, 0.5), (int, float)) or not 0 <= im.get(k, 0.5) <= 1:
             E.append(f"ficha: «imagen.{k}» va de 0 a 1")

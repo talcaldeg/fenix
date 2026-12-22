@@ -1,0 +1,3 @@
+Un colegio de niñas se presenta a las familias de Santiago en 1914. Su prospecto anuncia cursos de humanidades y clases de adorno, pero también precisa qué debía traer una interna y cuándo podían visitarla. Las diez fotografías muestran los espacios que describe el impreso, desde la fachada hasta la sala de instrumentos.
+
+La edición reproduce la cubierta, la portadilla, todos los apartados del reglamento y los pies de las láminas de 1913. Los precios y datos de contacto son históricos. Se utilizó inteligencia artificial como apoyo y se cotejaron la transcripción y las imágenes con el ejemplar de la Biblioteca Nacional de Chile.

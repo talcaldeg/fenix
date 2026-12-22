@@ -1,0 +1,7 @@
+Esta traducción se hizo a partir de *Non-Catholic Denominations*, publicado en 1910 por Robert Hugh Benson, siguiendo la nueva impresión de Longmans, Green and Co., Londres y otras sedes, de 1921. Se consultó el ejemplar de la Universidad de Toronto digitalizado por Internet Archive. El *nihil obstat* y el *imprimatur* de 1910 se reproducen como datos del impreso inglés, no como aprobación de esta traducción. El Congreso Eucarístico que la introducción llama reciente se celebró en Westminster en septiembre de 1908.
+
+El libro es un manual católico de comienzos del siglo XX, no un retrato de las confesiones actuales. Sus categorías, cifras, apreciaciones polémicas y relatos de supuestos fenómenos psíquicos corresponden a ese contexto. La exposición de la Ciencia Cristiana y de los sanadores mentales no establece la eficacia de las prácticas descritas ni sustituye la atención sanitaria. El Catecismo de la Iglesia Católica (§§ 1527 y 1532) distingue la gracia propia de la Unción de los enfermos de la recuperación corporal, que no da por garantizada. Benson atribuye a Edward Irving una fundación en 1835; Irving había muerto en 1834, antes de la designación formal de los apóstoles para su cometido ese año.
+
+Se conserva íntegro el texto de la obra, incluidos sus preliminares, el apéndice y las notas del impreso. La traducción se preparó con ayuda de inteligencia artificial, se cotejó con el facsímil y se revisó en español. El índice de lectura sigue la estructura del impreso.
+
+Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

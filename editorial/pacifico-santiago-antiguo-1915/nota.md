@@ -1,0 +1,5 @@
+Pacífico Magazine, n.º 32, Zig-Zag, Santiago de Chile, agosto de 1915, pp. [142]–145. Texto íntegro de las cuatro páginas del reportaje, transcrito para lectura. La inicial no lleva cifra y antecede a la 143 de la revista; se consigna como [142]. Se conservan las voces y lecturas del original y se suprimen los cortes de fin de línea. Se conservan literalmente «nos quedará perdido» y «para que puedan sufrir», dos lecturas anómalas de la última página. Los cuatro montajes fotográficos, sin firma individual ni pies independientes, se reproducen al final como páginas facsimilares porque retratos, figuras recortadas y texto se entrecruzan en la composición. La portada del fascículo, que precede al reportaje en el PDF, no forma parte de la edición.
+
+Preparado con ayuda de inteligencia artificial y cotejado contra el impreso. Dominio público para el texto histórico y los ornamentos originales. CC BY-NC-SA 4.0 solo para aportes editoriales originales licenciables.
+
+[Ficha BNC](https://www.memoriachilena.gob.cl/602/w3-article-85214.html) · [Cuatro páginas del reportaje en el facsímil MC0051872](https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0051872.pdf).

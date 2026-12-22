@@ -1,0 +1,7 @@
+Se sigue «Tiflor» en *Cuentos*, de Eduarda Mansilla de García, Buenos Aires, Imprenta de la República, 1880, pp. 95–108, según el [ejemplar de la Academia Argentina de Letras digitalizado en Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cuentos_-_Eduarda_Mansilla_de_Garcia.pdf). La portada general acredita el año 1880 y el texto termina con la fecha «Marzo 27 de 1880». En la página siguiente comienza *La paloma blanca*, que se excluye.
+
+Se mantienen la dedicatoria «Á Rafael», las cursivas, la división de párrafos, el blanco puntuado antes de la invocación a Nemesis y la ortografía del impreso, salvo las intervenciones mecánicas de Proyecto Fénix. El epígrafe termina en *luna* en el impreso; el verso 255 del libro II de la [*Eneida* de Virgilio](https://apps.sas.upenn.edu/vergil/document/word/6453) lee *lunae*. Se conserva la lectura del cuento. También se mantienen grafías como «Banthan» y «una fuerza misterioso».
+
+Los tres detalles gráficos proceden del ejemplar de 1880: el ornamento del título y la dedicatoria, la capitular Q con su orla (p. 95), y el florón de cierre (p. 108). Las palabras reproducidas en las imágenes también están en el texto para facilitar la lectura. No se multiplican los marcos ornamentales comunes a las páginas de la colección.
+
+La cubierta muestra [*Un gallo con gallinas y polluelos*](https://www.rijksmuseum.nl/en/collection/object/A-rooster-with-Hens-and-Chicks--7d6abaf2c08b7bb1a72a9b5420409618), de Albertus Verhoesen (1855), Rijksmuseum. Se usa como imagen de contexto; no ilustra el ejemplar de 1880.

@@ -1,0 +1,5 @@
+Informe de Ramón A. Laval fechado en Santiago el 15 de marzo de 1903 y publicado en el *Boletín de la Biblioteca Nacional*, núms. 18–20 (marzo a mayo), pp. 49–50. El título abreviado de esta edición procede del descriptivo con que lo cataloga la [Biblioteca Nacional de Chile, MC0077415](https://www.memoriachilena.gob.cl/602/w3-article-656182.html).
+
+Se transcribe desde la fecha hasta la firma «R. A. Laval.», con la lista de diez imprentas que figura dentro de la carta. No se incluye la correspondencia precedente ni se reproduce como completa la «Lista de las publicaciones á que se refiere la comunicación anterior», repertorio separado que empieza debajo de la firma y continúa fuera del facsímil digital consultado.
+
+La pesquisa de Laval deja constancia de las lagunas que advertía en el depósito de impresos de la época. Las direcciones, los porcentajes y la referencia a la ley de imprenta de 1872 son históricos; no constituyen información actual sobre el depósito legal ni consejos para cumplirlo.

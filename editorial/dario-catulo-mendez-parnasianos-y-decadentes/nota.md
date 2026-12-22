@@ -1,0 +1,5 @@
+Ensayo completo de Rubén Darío según el [facsímil de *Obras desconocidas de Rubén Darío*, Prensas de la Universidad de Chile, 1934, pp. 166 a 172](https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0077668.pdf#page=2). El volumen indica al pie el periódico: *La Libertad Electoral*, Santiago, 7 de abril de 1888. El artículo anterior y «Los versos de Beaumarchais», que comienza en la última hoja, quedan fuera. En el título se conserva «Catulo Mendez», la grafía del periódico según el editor Raúl Silva Castro: corresponde al escritor francés Catulle Mendès. Se conserva también el giro *sumus* de la anécdota. Las observaciones tipográficas del recopilador no se atribuyen a Darío.
+
+Al final, «Gilbert» alude al seudónimo de Pedro Balmaceda Toro. [Memoria Chilena sitúa el artículo en la colaboración de Darío con la prensa chilena](https://www.memoriachilena.gob.cl/602/w3-article-656291.html). Se mantienen los dos separadores del cuerpo y se ajustan signos y tildes puntuales.
+
+Texto original de dominio público. Edición de Proyecto Fénix CC BY-NC-SA 4.0.

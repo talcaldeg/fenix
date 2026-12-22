@@ -1,0 +1,5 @@
+Se transcriben las páginas 57 a 79 de las Comedias escogidas de Agustín Moreto, editadas por Luis Fernández-Guerra y Orbe (Madrid, M. Rivadeneyra, 1873, Biblioteca de Autores Españoles, tomo 39). También se tituló De fuera vendrá quien de casa nos echará y La tía y la sobrina. La obra reelabora De cuándo acá nos vino, de Lope de Vega.
+
+Se preparó la transcripción con ayuda de inteligencia artificial y se cotejó con las páginas impresas. Se regularizaron tildes y algunas grafías sin sustituir el léxico histórico; se mantuvieron los versos, las acotaciones y las 12 notas históricas de Fernández-Guerra. Se cotejaron reparto de 12 entradas y 49 escenas. Se conservaron las dos cartas de la jornada II, el latín burlesco, los refranes y el remate del Alférez. La escena final termina en un filete, no en la palabra FIN.
+
+Texto de Agustín Moreto y edición histórica de Luis Fernández-Guerra y Orbe de dominio público. Esta edición digital de Proyecto Fénix, 2026, se puede copiar y difundir libremente.

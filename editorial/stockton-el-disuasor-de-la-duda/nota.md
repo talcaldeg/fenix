@@ -1,0 +1,3 @@
+Publicada en [*The Century Magazine* en julio de 1885](https://www.victorianvoices.net/ARTICLES/CENTURY/Century1885B/C1885B-Hesitancy.pdf), esta continuación remite mediante una nota impresa a «¿La dama o el tigre?», del mismo autor (noviembre de 1882). Se reproduce íntegra la continuación con su subtítulo, su nota y su firma. El texto satiriza el empleo del poder arbitrario para obligar a decidir bajo amenaza. No se agrega una solución al dilema anterior ni al que presenta este cuento. La cubierta reproduce el comienzo del relato en la revista.
+
+Texto original y facsímil de dominio público. Traducción y edición digital de Proyecto Fénix CC BY-NC-SA 4.0.

@@ -1,0 +1,5 @@
+*La primera campana de Lima*, de Ricardo Palma, forma parte de *Ropa vieja*, séptima serie de las *Tradiciones peruanas* (1889). La edición sigue el tomo IV de Montaner y Simón, Barcelona, 1896. Incluye los dieciocho párrafos de la tradición, el dibujo del molino y la viñeta final de Nicanor Vázquez Ubach, en su lugar original.
+
+Se preparó con ayuda de inteligencia artificial y se cotejó en dos transcripciones y en las imágenes del ejemplar de 1896. Se modernizaron los signos de diálogo y se corrigieron lecturas de la transcripción que no coincidían con el impreso. Las fechas y anécdotas se reproducen tal como las cuenta Palma; es una tradición literaria, no un informe arqueológico sobre la campana.
+
+La cubierta muestra la Plaza Mayor y la catedral de Lima en una fotografía de Courret Hermanos de 1868, conservada por la Biblioteca del Congreso de Estados Unidos. La fotografía no es contemporánea a los hechos narrados. Texto, dibujos y fotografía son de dominio público. Edición digital de Proyecto Fénix, 2026, CC BY-NC-SA 4.0.

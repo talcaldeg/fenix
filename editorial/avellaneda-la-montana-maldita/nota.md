@@ -1,0 +1,5 @@
+Gertrudis Gómez de Avellaneda (1814–1873) presenta el relato como una «tradición suiza». Marta busca refugio en la propiedad de su hijo Walter, en el Oberland bernés. La montaña del relato, «Blumlisalp» en la edición castellana, corresponde al macizo hoy llamado Blüemlisalp. Se mantienen las formas «Blumlisalp», «Walter Muller», «Nicolas Heber», «Thun» y «Oeschi» del impreso. La nota que traduce «Blumlisalp» como «montaña florida o floreciente» pertenece a la edición histórica, no es una glosa añadida aquí.
+
+Esta edición sigue el tomo V de las [*Obras literarias* de 1871](https://www.cervantesvirtual.com/obra/la-montana-maldita-tradicion-suiza--0/), con el subtítulo de la anteportada, el filete de apertura y el cierre original. Se han unido los cortes de línea y adaptado las rayas de diálogo a comillas. El relato no se presenta como una explicación geológica.
+
+La cubierta procede de *Le Lac d’Oeschinen et la Blumlisalp*, litografía del *Album de la Suisse pittoresque*, ca. 1840-1842, conservada en la [Biblioteca Nacional Suiza](https://www.helveticarchives.ch/detail.aspx?id=1101321).

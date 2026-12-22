@@ -1,0 +1,3 @@
+Eduvijis Casanova de Polanco publicó este artículo el 30 de junio de 1877 en el semanario La Mujer. Interviene en el debate sobre los liceos para niñas tras el decreto de Miguel Luis Amunátegui. Defiende la enseñanza de las ciencias, sin ver en ella una contradicción con la formación religiosa, y pide que el acceso no dependa de la fortuna de la familia. Se conserva la firma abreviada del original.
+
+Texto cotejado en las dos páginas del ejemplar de la Biblioteca Nacional de Chile, con apoyo de inteligencia artificial. Se conservó la ortografía histórica y se regularizaron los cortes y espacios de la imprenta. La portada reproduce una página del periódico de la época, no el contenido de otros artículos.

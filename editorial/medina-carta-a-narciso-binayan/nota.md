@@ -1,0 +1,5 @@
+La carta de José Toribio Medina a Narciso Binayán lleva fecha de junio de 1918. Apareció en la Revista de Derecho, Historia y Letras (Buenos Aires, tomo LXI, septiembre de 1918, páginas 57-60). Se reproduce íntegra según la reedición de Juan Borchert: Opúsculos varios de J. T. Medina, Imprenta El Globo, Santiago de Chile, 1926, tomo I, capítulo XXIX, páginas [289]-293.
+
+Se cotejaron las cinco páginas del texto, con su encabezamiento y la indicación final de procedencia. La sexta cara digital es blanca. Actualizamos acentos y puntuación tipográfica sin reescribir la carta. En la p. 292 el impreso incluye una nota firmada «N. B.» que no pertenece a Medina: se indica su ubicación en una nota editorial, pero no se incorpora el texto ni el ensayo que la revista publicó alrededor de la carta.
+
+El texto de Medina y la cabecera del impreso histórico son de dominio público. Los aportes editoriales originales licenciables se ofrecen bajo CC BY-NC-SA 4.0. La licencia no modifica el dominio público de la carta ni cubre obras de terceros.

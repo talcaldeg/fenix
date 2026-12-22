@@ -138,6 +138,31 @@ class Capitulo:
         self.cap_actual = None
 
 
+VERSO_NOTA = "\x02"  # salto de verso dentro de una nota; pasa a <br/> al escribirla
+
+
+def texto_nota(t: str) -> str:
+    """Texto de una nota en una línea, salvo los versos que trae: cuatro o más líneas seguidas,
+    cortas (hasta 50 caracteres) y casi todas con mayúscula inicial, quedan con su salto. Antes se
+    unían en prosa y cada verso salía como «mayúscula a media oración» (Horacio, *Arte poética*,
+    lote 21-dic-2026: la décima de Iriarte en una nota)."""
+    salida = []
+    for parrafo in re.split(r"\n\s*\n", t):
+        ls = [l.strip() for l in parrafo.split("\n") if l.strip()]
+        verso = (len(ls) >= 4 and max(len(l) for l in ls[1:]) <= 50
+                 and sum(bool(re.match(r"[«¡¿\"“(]?[A-ZÁÉÍÓÚÑ]", l)) for l in ls[1:]) >= 0.7 * (len(ls) - 1))
+        if verso:
+            salida.append(" ".join(ls[0].split()) + VERSO_NOTA + VERSO_NOTA.join(ls[1:])
+                          if len(ls[0]) > 50 else VERSO_NOTA.join(ls))
+        else:
+            salida.append(" ".join(parrafo.split()))
+    # Los versos van en líneas propias también respecto de la prosa que los rodea.
+    t = ""
+    for s in (s for s in salida if s):
+        t += ("" if not t else VERSO_NOTA if VERSO_NOTA in s or VERSO_NOTA in t[-200:] else " ") + s
+    return t
+
+
 def leer(carpeta: Path, imagenes: dict = None):
     """imagenes: si viene, se llena con nombre en el EPUB -> ruta del archivo."""
     imagenes = {} if imagenes is None else imagenes
@@ -151,9 +176,21 @@ def leer(carpeta: Path, imagenes: dict = None):
         for et in set(re.findall(r"(?m)^\[\^([\w-]+)\]:", txt)):
             txt = txt.replace(f"[^{et}]", f"[^{re.sub(r'\W', '_', md.stem)}_{et}]")
         defs = {}
-        for m in re.finditer(r"(?ms)^\[\^([\w-]+)\]:\s*(.*?)(?=^\[\^[\w-]+\]:|\Z)", txt):
-            defs[m.group(1)] = " ".join(m.group(2).split())
-        txt = re.sub(r"(?ms)^\[\^[\w-]+\]:.*", "", txt, count=1) if defs else txt
+        # Una definición sigue hasta la próxima o el fin del archivo (una nota puede tener varios
+        # párrafos), salvo que antes venga un título o un párrafo con llamadas a notas: eso es texto
+        # del libro, y la definición termina en el párrafo anterior sin sangría. Una definición a
+        # media página se llevaba el resto del capítulo (Bergson, La risa) o el capítulo siguiente
+        # (Guimerá, Tierra baja; lote 21-dic-2026).
+        spans = []
+        for m in re.finditer(r"(?ms)^\[\^([\w-]+)\]:[ \t]*(.*?)(?=^\[\^[\w-]+\]:|\Z)", txt):
+            cuerpo, fin = m.group(2), m.end()
+            cortes = list(re.finditer(r"\n[ \t]*\n(?=[^ \t\n])", cuerpo))
+            if cortes and re.search(r"(?m)^#|\[\^[\w-]+\](?!:)", cuerpo[cortes[0].end():]):
+                cuerpo, fin = cuerpo[:cortes[0].start()], m.start(2) + cortes[0].start()
+            defs[m.group(1)] = texto_nota(cuerpo)
+            spans.append((m.start(), fin))
+        for a, b in reversed(spans):
+            txt = txt[:a] + txt[b:]
         recien_titulo = False
         for b in bloques(txt):
             if b.startswith("## "):
@@ -319,7 +356,7 @@ def armar(carpeta: Path, salida: Path, titulo: str, autor: str, subtitulo: str, 
             # va dentro de <em> («San Agustín, .» en vez del título de la obra; Bernadot, 23-oct-2026).
             cuerpo += '\n<aside class="notas" epub:type="footnotes">' + "".join(
                 f'<p id="n{k}" epub:type="footnote"><a href="#r{k}">{k}</a>. '
-                f'{re.sub(r"</?em>", "", enlinea(c.notas.get(n, "")))}</p>'
+                f'{re.sub(r"</?em>", "", enlinea(c.notas.get(n, ""))).replace(VERSO_NOTA, "<br/>")}</p>'
                 for k, n in enumerate(c.orden, 1)) + "</aside>"
             faltan = [n for n in c.orden if n not in c.notas]
             if faltan:

@@ -1,0 +1,5 @@
+Nuevo Teatro Crítico, año II, Madrid, n.º 24, diciembre de 1892, pp. 24–48. Reproducción íntegra de las pp. 24–48 del número de diciembre de 1892. Se conservan el numeral I, el sumario, la nota de autora, los dos ornamentos, la copla y la cita en verso de Moratín padre. No se añade una parte II: el impreso cierra con un ornamento y en la siguiente página comienza otra obra. Se regularizan tildes y signos, sin reescribir el léxico ni enmendar las atribuciones de la cronista.
+
+Preparado con ayuda de inteligencia artificial y cotejado contra el impreso. Dominio público para el texto histórico y los ornamentos originales. CC BY-NC-SA 4.0 solo para aportes editoriales originales licenciables.
+
+[Inicio, p. 24](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--35/html/02974894-82b2-11df-acc7-002185ce6064_27.html) · [Cierre, p. 48](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--35/html/02974894-82b2-11df-acc7-002185ce6064_51.html) · [Índice del fascículo](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--35/html/).

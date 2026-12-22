@@ -1,0 +1,5 @@
+Nuevo Teatro Crítico, año III, n.º 26, Madrid, febrero de 1893, pp. 249–260. Se reproduce la crítica íntegra de Emilia Pardo Bazán, no la novela de Armando Palacio Valdés. Conserva los dos ornamentos, los ocho versos citados de Iriarte con su corte punteado, y la nota bibliográfica original, cuya llamada pasa del encabezado a la primera mención de la novela. Se mantienen las cursivas. Se adaptaron cortes mecánicos y rayas y se corrigieron las erratas tipográficas «presentra» (p. 252) y «dejan» después de «suelen» (p. 260). El retrato es contextual y posterior.
+
+Preparado con ayuda de inteligencia artificial y cotejado contra el impreso. Dominio público para el texto histórico y los ornamentos originales. CC BY-NC-SA 4.0 solo para aportes editoriales originales licenciables.
+
+[Folio inicial](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--19/html/02975870-82b2-11df-acc7-002185ce6064_92.html) · [Folio final](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--19/html/02975870-82b2-11df-acc7-002185ce6064_103.html).

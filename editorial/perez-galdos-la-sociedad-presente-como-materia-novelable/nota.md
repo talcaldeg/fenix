@@ -1,0 +1,3 @@
+El discurso íntegro se leyó el 7 de febrero de 1897. Además de la reflexión sobre la novela, incluye el saludo y el homenaje de Galdós a su antecesor, León Galindo de Vera. La contestación de Marcelino Menéndez y Pelayo, que comienza después, es otro discurso. Esta edición se basa en las páginas 5–16 del [impreso de 1897 conservado por la Real Academia Española](https://www.rae.es/sites/default/files/Discurso_ingreso_Benito_Perez_Galdos.pdf) y actualiza la ortografía sin abreviar el texto.
+
+Texto original de dominio público. Edición digital de Proyecto Fénix CC BY-NC-SA 4.0, sin afectar los derechos del público sobre el original.

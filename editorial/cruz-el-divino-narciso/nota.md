@@ -1,0 +1,5 @@
+Esta edición reúne la loa y el auto de *El divino Narciso* según la primera suelta mexicana, impresa en 1690 por la viuda de Bernardo Calderón. El ejemplar de la Hispanic Society Museum & Library conserva ambas piezas: la loa va de la página [3] a la 11, y el auto de la 13 a la 52. La página 52 continúa los versos de la 51 y contiene el canto final y el «Laus Deo».
+
+El texto se cotejó por páginas con el facsímil. Se han ajustado la puntuación, las tildes y las grafías puramente tipográficas; se conservan lecturas del impreso como «fomosidades», «aora» y «mesma», además de sus llamadas de canto y réplicas de Eco. Se reúnen en una línea los versos partidos por falta de espacio en la columna. No se añade la división en cuadros y escenas que usan otras ediciones.
+
+La loa representa la evangelización de América en el marco retórico y religioso del siglo XVII. El auto lee el mito de Narciso como alegoría, no como relato histórico. El texto original, escrito en castellano, y la pintura de cubierta están en dominio público; la transcripción se preparó con ayuda de inteligencia artificial y cotejo del impreso.

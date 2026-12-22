@@ -1,0 +1,5 @@
+Conferencia completa, no el tomo entero. Se sigue la cuarta edición de *Essays and Lectures* (Methuen, 1913), contrastando la transcripción de [Project Gutenberg](https://www.gutenberg.org/cache/epub/774/pg774-images.html#page157) con la de [University College Cork](https://celt.ucc.ie/document/E800003-003/). Se mantienen los ejemplos de la conferencia, incluido el apellido «Leyland» tal como consta en el impreso. La imagen muestra un detalle de la Sala del Pavo Real de Whistler, citada en el texto.
+
+**Nota de la edición inglesa de 1913, traducida:** Conferencia pronunciada en Estados Unidos durante la gira de Wilde de 1882. Se anunció como «La aplicación práctica de los principios de la teoría estética a la decoración exterior e interior de la casa, con observaciones sobre el vestido y el adorno personal». La fecha más temprana en que consta que se pronunció es el 11 de mayo de 1882.
+
+Texto original de dominio público. Traducción castellana y edición de Proyecto Fénix CC BY-NC-SA 4.0.

@@ -1,0 +1,3 @@
+María Isabel Randolph fechó este artículo en Copiapó, el 28 de agosto de 1877. Apareció el 17 de septiembre en La Mujer. Defiende el estudio frente al temor de que el conocimiento debilite la fe. Sus ejemplos y sus afirmaciones sobre el hogar y el lugar de las mujeres pertenecen al debate de su época. Se conserva la atribución de memoria «Copefigo» tal como aparece en la publicación, sin identificarla a conjetura.
+
+Texto cotejado en las dos páginas del ejemplar de la Biblioteca Nacional de Chile, con apoyo de inteligencia artificial. Se conservó la ortografía histórica y se regularizaron los cortes y espacios de la imprenta. La portada reproduce una página del periódico de la época, no el contenido de otros artículos.

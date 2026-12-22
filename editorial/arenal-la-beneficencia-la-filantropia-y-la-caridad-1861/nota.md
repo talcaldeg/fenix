@@ -1,0 +1,5 @@
+Esta edición reproduce la primera impresión de La beneficencia, la filantropía y la caridad, publicada en Madrid en 1861 después del concurso de 1860. El testigo es el ejemplar de la Biblioteca de la Universidad de Sevilla. No se sustituyó el texto por el de 1894: en el cuadro histórico hay diferencias en fechas y nombres.
+
+Se cotejaron la portada, la dedicatoria, las dos partes y la conclusión, además de las seis notas originales. Se conservaron las 140 entradas del cuadro cronológico en su orden, presentadas en fichas de cuatro campos para que puedan leerse en una pantalla estrecha. Se reunieron las palabras cortadas por los saltos de página y se regularizaron signos y acentos, sin reescribir el ensayo.
+
+Arenal denuncia abusos en establecimientos asistenciales y describe supuestos médicos, categorías sociales y papeles de género propios del siglo XIX. Se conservan como parte del argumento histórico, no como recomendaciones médicas, pautas actuales de atención o legislación vigente. El original y su portada son de dominio público; los aportes editoriales originales licenciables se ofrecen bajo CC BY-NC-SA 4.0.

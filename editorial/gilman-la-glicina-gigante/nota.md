@@ -1,0 +1,5 @@
+El cuento apareció firmado por Charlotte P. Stetson en el [número de junio de 1891 de The New England Magazine](https://upload.wikimedia.org/wikipedia/commons/b/b4/The_New_England_magazine_%28IA_newenglandmagazi1891bost%29.pdf#page=492). En el texto, el breve diálogo de la familia Dwining precede a la llegada de Jenny y George a la casa. Se conserva la separación visual entre las dos épocas. La primera lámina está en la [página 481 del impreso](https://upload.wikimedia.org/wikipedia/commons/b/b4/The_New_England_magazine_%28IA_newenglandmagazi1891bost%29.pdf#page=493); la segunda, de [Stacy Tolman](https://www.metmuseum.org/art/collection/search/12810), se reproduce en esta edición con su leyenda traducida. La cubierta muestra la primera página de la revista.
+
+La broma de Jack ante el pozo alude a una canción de mar y juega con *kick the bucket*, expresión que compara morirse con dar una patada a un cubo. Se conserva la doble lectura con «estirar la pata» y el cubo del que Jack viene hablando.
+
+Original inglés e ilustración de Stacy Tolman de dominio público. Traducción y edición digital de Proyecto Fénix CC BY-NC-SA 4.0.

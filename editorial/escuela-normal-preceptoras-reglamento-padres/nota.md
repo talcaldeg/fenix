@@ -1,0 +1,5 @@
+La portada dice «Escuela Normal de Preceptoras de Santiago», «Imprenta Gutenberg», «38 — Calle del Estado — 38», «Santiago de Chile» y «1890». La ficha de Memoria Chilena describe 25 páginas, pero el facsímil asociado (MC0073551) reproduce una portada y cuatro páginas de reglamento: la inicial sin número visible, las numeradas 2–4 y el cierre fechado y firmado en la última. Se transcribe todo el reglamento visible, de su encabezamiento a ese cierre; no se afirma haber visto las 25 páginas descritas ni se incorporan otros impresos.
+
+Las cantidades, cursivas, divisiones y grafías de época se conservan; los puntos de guía del ajuar pasan a una lista. Se mantienen dos lecturas de imprenta que podrían parecer errores de reconocimiento automático: «ha» en el primer horario de visita y «famila» en la sección final.
+
+La transcripción se preparó con ayuda de inteligencia artificial y se cotejó con el impreso. El original es patrimonio cultural común y se puede copiar y difundir libremente. Los aportes editoriales nuevos de Proyecto Fénix se ofrecen bajo CC BY-NC-SA 4.0.

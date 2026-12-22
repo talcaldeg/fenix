@@ -1,0 +1,5 @@
+## Nota editorial
+
+Una semana después de publicar la crónica del paseo cinematográfico a Playa-Ancha, *Sucesos* publicó esta explicación firmada. Salvador A. Ribera estima la velocidad de la cinta y el largo de las vistas, y luego se detiene en un problema que no da por resuelto: cómo hacer coincidir la voz con los labios de la persona proyectada. En la misma página, antes del artículo, la revista lo presenta como un periodista catalán instalado en Chile desde 1890.
+
+«Biógrafo», «cinematógrafo» y «Wargraph» son, en el artículo, los nombres que un cronista de 1903 oye en los teatros. La equivalencia que traza no debe leerse como una descripción exacta de todos los aparatos: el kinetoscopio que documenta la [Biblioteca del Congreso de Estados Unidos](https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-motion-pictures/origins-of-motion-pictures/) era de visionado individual. Los experimentos de combinar imagen y fonógrafo ya existían; Ribera distingue entre ofrecer esa combinación y conseguir que convinza al espectador.

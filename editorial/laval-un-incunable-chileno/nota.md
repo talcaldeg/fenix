@@ -1,0 +1,5 @@
+Edición de la noticia bibliográfica [*Un incunable chileno. Modo de ganar el Jubileo Santo. Año de 1776*](https://www.memoriachilena.gob.cl/602/w3-article-7772.html), de Ramón A. Laval, Santiago, Imprenta Universitaria, 1910. La transcripción comprende el texto de las pp. [5]–16, sus citas y su nota, con tildes actualizadas, y reproduce las láminas del documento de 1780 y del lomo del volumen de Ramón Briseño.
+
+El folleto anónimo se ofrece con las ocho imágenes del [ejemplar de 1776 de Memoria Chilena](https://www.memoriachilena.gob.cl/602/w3-article-7795.html), en lugar de repetir las mismas ocho imágenes de la reproducción en blanco y negro que hizo Laval. Se usa el término «incunable» en el sentido de los primeros impresos de Chile, no en el restringido de la historia tipográfica europea. Laval presenta las atribuciones y la cronología de los primeros talleres como cuestiones abiertas.
+
+Los dos testimonios pertenecen al patrimonio cultural común de Chile. Originales de dominio público. Edición de Proyecto Fénix CC BY-NC-SA 4.0.

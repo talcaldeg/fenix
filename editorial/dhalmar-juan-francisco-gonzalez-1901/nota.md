@@ -1,0 +1,3 @@
+Octava entrega de «Los 21», serie de perfiles de artistas firmada por Augusto G. Thomson, conocido como Augusto D’Halmar. Se reproduce el artículo sobre el pintor Juan Francisco González, fechado el 20 de junio de 1901 y publicado tres días después en [*Instantáneas de Luz i Sombra*, año II, n.º 66, p. 3](https://www.memoriachilena.gob.cl/602/w3-article-72985.html). No es una edición del libro *Los 21* de 1948 ni un texto escrito por González.
+
+Se conservan la grafía histórica y la nota del autor sobre el personaje de Zola. Las alusiones a la salud se usan como metáforas para describir una manera de pintar.

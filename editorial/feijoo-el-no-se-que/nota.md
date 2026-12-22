@@ -1,0 +1,5 @@
+Este volumen contiene exclusivamente «El no sé qué», discurso XII del tomo sexto del *Teatro crítico universal* de Benito Jerónimo Feijoo, publicado por primera vez en Madrid por los herederos de Francisco del Hierro en 1734. Seguimos la impresión de Andrés Ortega de 1778, realizada a costa de la Real Compañía de Impresores y Libreros, páginas 367 a 380. Se cotejó el ejemplar de la Biblioteca Històrica de la Universitat de València (BH G/0233).
+
+La edición se preparó con ayuda de inteligencia artificial y se contrastó con las catorce páginas. Conserva las ocho secciones, los veintiocho numerales y las citas y remisiones históricas. Se ajustaron tildes, algunas grafías y puntuación para lectura continua. Las erratas claras se cotejaron también con el texto de la impresión pamplonesa de 1785. No se añadieron notas ni se incluyeron los discursos contiguos.
+
+El texto de Benito Jerónimo Feijoo es de dominio público. Esta edición digital de Proyecto Fénix, 2026, se ofrece con licencia CC BY-NC-SA 4.0. La ilustración de cubierta, de Jean Honoré Fragonard, se reproduce con licencia CC0.

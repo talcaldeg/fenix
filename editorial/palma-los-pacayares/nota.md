@@ -1,0 +1,3 @@
+Esta tradición se reproduce íntegra a partir del tomo IV de *Tradiciones peruanas* (Barcelona, Montaner y Simón, 1896), pp. 111–114, donde forma parte de *Ropa vieja*, la séptima serie publicada en 1889. Se mantienen topónimos, variantes de los nombres de las quintas, diálogos y los tres renglones de la inscripción latina.
+
+El facsímil permite restituir «desde hace» y «dueño» donde las ediciones digitales leen «donde hace» y «ducho». Se suprime el artículo duplicado antes de *Pacayar de Premio-Real*. La fotografía de cubierta muestra Chorrillos en 1868 y no identifica ninguna de las quintas del relato.

@@ -1,0 +1,5 @@
+Reproducimos el artículo de Julio Vicuña Cifuentes publicado en la Revista Chilena de Historia y Geografía, año I, número 3, tercer trimestre de 1911, páginas [441]-448, a partir del facsímil de la Biblioteca Nacional de Chile. La página anterior del archivo digital pertenece a otro artículo y no se incluyó.
+
+Se actualizaron la acentuación y la puntuación tipográfica sin cambiar la estructura de los párrafos ni de las coplas. Se corrigió la errata «reconecen» por «reconocen». En los ejemplos orales se conservaron las formas que recoge el autor; en la nota inglesa y en la lista bibliográfica se respetó la escritura de origen. Las categorías étnicas y las generalizaciones del artículo corresponden a un ensayo chileno de comienzos del siglo XX; se reproducen como testimonio histórico, no como descripción actual de las personas ni de la transmisión cultural.
+
+El texto y la cabecera histórica son de dominio público. Los aportes editoriales originales licenciables se ofrecen bajo CC BY-NC-SA 4.0, sin modificar la condición del original.

@@ -1,0 +1,3 @@
+Esta canción apareció en abril de 1859 como una hoja suelta de la Imprenta del Pueblo. La cabecera impresa nombra a Guillermo Matta. El coro pide una Asamblea Constituyente y las seis estrofas oponen la concentración del poder a la elección de autoridades por el pueblo. El llamado se hace en el contexto de la Revolución de 1859 y pide no derramar sangre entre compatriotas.
+
+Se sigue el orden de lectura de la hoja: coro, columna izquierda, columna derecha y pie de imprenta. Se incluye el escudo grabado y se conservan las grafías y los versos. La cubierta editorial muestra un impreso electoral posterior para Manuel Antonio Matta y Pedro León Gallo, no una imagen de Guillermo Matta ni la cubierta original de la canción.

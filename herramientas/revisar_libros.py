@@ -64,20 +64,38 @@ from sin_gutenberg import CORREO  # noqa: E402  (ningún libro lleva correos; é
 # a mano: el detector señala candidatos, nunca reescribe una obra.
 # «Mi Padre» y «Su Hijo» no se excluyen por ir ante un nombre propio.
 MAYUSCULA_VIEJA = re.compile(
-    r"(?<=[a-záéíóúüñ,;)] )(?<!\.\) )(?<!«, )"
-    r"(?!Tu es Petrus\b|Te Deum\b|Su (?:Majestad|Santidad|Excelencia|Alteza|Eminencia|Señoría|Ilustrísima|Reverencia)\b)"
+    # Tras «)» no se marca: en teatro es el fin de una acotación («(busca en la capa) Me la dio»).
+    r"(?<=[a-záéíóúüñ,;] )(?<!«, )"
+    r"(?!Tu es Petrus\b|Te Deum\b)"
+    # «Os» ante mayúscula es artículo gallego o portugués («en Os Portos»), no un pronombre.
+    r"(?!Os [A-ZÁÉÍÓÚÑ])"
+    # Tratamientos de cortesía (Vuestra Merced, Sus Majestades, Tu Majestad): no aluden a Dios. Lote
+    # 21-dic-2026: Gracián, Gogol, Sor Juana y Abbott se devolvían por ellos.
+    r"(?!(?:Su|Sus|Tu|Vuestr[oa]s?) (?i:majestad|santidad|excelencia|alteza|eminencia|señoría|ilustrísima|"
+    r"reverencia|merced|magnificencia|paternidad|beatitud|serenidad|celsitud|grandeza|mercedes)(?:e?s)?\b)"
+    # «Mí» no se marca: es la forma correcta cuando Dios habla («por Mí»), y otro «Mí» a media
+    # oración casi no existe.
     r"(?:(?:Le|Lo|Les)(?! [A-ZÁÉÍÓÚÑ])|Su|Sus|Suy[oa]s?|Tu|Tus|Tuy[oa]s?|Vuestr[oa]s?|"
-    r"Mi|Mis|Mí|Mí[oa]s?|Yo|Me|Se|Nos|Te|Os|Contigo|Conmigo|Consigo)"
+    r"Mi|Mis|Mí[oa]s?|Yo|Me|Se|Nos|Te|Os|Contigo|Conmigo|Consigo)"
     r"\b(?!-)(?! (?:respetuo|afectísim|atent|bagatele|retour))"
     r"|(?<=[a-záéíóúñ])(?:Le|Les|Lo|Te|Os|Se|Me|Nos)\b(?!-)"
 )
 
 
 def texto_para_mayusculas(marcado: str) -> str:
-    """Unir líneas de un mismo párrafo sin mezclar frases de bloques distintos."""
-    marcado = re.sub(r"<br\b[^>]*>|</(?:li|p|h[1-6]|div|section|ol|ul|blockquote)>", "\0", marcado, flags=re.I)
+    """Unir líneas de un mismo párrafo sin mezclar frases de bloques distintos.
+    Lote 21-dic-2026 (28 libros devueltos por falsas alarmas): el <title> del <head> se pegaba al
+    título del cuerpo («Mi chimenea y yo Mi chimenea y yo»); el personaje en negrita al comienzo del
+    párrafo de teatro («**Hovstad** Lo escribió») es un corte; y lo que abre una cursiva es casi
+    siempre un título u otra lengua («de *Le paradis des chats*»), marcado con \\x01 para no calzar."""
+    marcado = re.sub(r"(?is)<head\b.*?</head>", "", marcado)
+    marcado = re.sub(r"(?i)(<p\b[^>]*>\s*<(strong|b)\b[^>]*>[^<]{1,60}</\2>)", "\\1\0", marcado)
+    marcado = re.sub(r"(?i)<(?:i|em|cite)\b[^>]*>", "\x01", marcado)
+    marcado = re.sub(r"<br\b[^>]*>|</(?:li|p|h[1-6]|div|section|ol|ul|blockquote|td|th|tr|dt|dd)>", "\0", marcado, flags=re.I)
     texto = html.unescape(re.sub(r"<[^>]+>", "", marcado))
-    return "\n".join(" ".join(b.split()) for b in texto.split("\0"))
+    # El crédito de la portada cita el cuadro por su título, a veces en otra lengua («Portada: Página
+    # de apertura de Le paradis des chats», Zola, lote 21-dic-2026): no es texto del libro.
+    return "\n".join(" ".join(b.split()) for b in texto.split("\0") if not b.strip().startswith("Portada:"))
 
 
 def elemento(t: str, m) -> str:
@@ -284,7 +302,7 @@ def revisar_epub(ruta: Path, creditos: dict) -> list:
                     for m in MAYUSCULA_VIEJA.finditer(t):
                         divinas += 1
                         if len(ej_d) < 30:
-                            ej_d.append(nombre + ": " + re.sub(r"\s+", " ", t[max(0, m.start() - 30):m.end() + 15]))
+                            ej_d.append(nombre + ": " + re.sub(r"\s+", " ", t[max(0, m.start() - 30):m.end() + 15]).replace("\x01", ""))
     if divinas:
         E.append(f"{divinas} posibles mayúsculas indebidas a media oración (revisar pronombres y posesivos): "
                  + "; ".join(f"«{x}»" for x in ej_d)
@@ -364,6 +382,49 @@ def numeros_del_indice(ruta: Path, d) -> list:
     return []
 
 
+def bloques_para_mayusculas(pagina) -> list:
+    """Texto de cada bloque del PDF con los cortes que importan a MAYUSCULA_VIEJA, como en el EPUB:
+    una línea que no llega al margen derecho termina ahí (verso, nombre del personaje, fin de
+    párrafo), y el comienzo de una negrita al inicio de línea (personaje de teatro) o de una cursiva
+    (título, otra lengua) no calza. Antes se unía el bloque entero y cada verso que empieza con
+    mayúscula salía como error (lote 21-dic-2026: Claudel, Huidobro, Platón, Tirso, Horacio)."""
+    datos = pagina.get_text("dict")
+    lineas = [ln for b in datos["blocks"] if b.get("type") == 0 for ln in b["lines"]]
+    if not lineas:
+        return []
+    derecha = max(ln["bbox"][2] for ln in lineas)
+    izquierda = min(ln["bbox"][0] for ln in lineas)
+    holgura = 0.08 * max(1.0, derecha - izquierda)
+    salida = []
+    for b in datos["blocks"]:
+        if b.get("type") != 0:
+            continue
+        t = ""
+        for k, ln in enumerate(b["lines"]):
+            txt = ""
+            for j, sp in enumerate(ln["spans"]):
+                s = sp["text"]
+                if sp["flags"] & 2 and s.strip():  # cursiva
+                    s = "\x01" + s
+                elif sp["flags"] & 16 and j == 0 and s.strip() and len(s) <= 60:  # negrita al comienzo
+                    s = s + "\n"
+                txt += s
+            if k:
+                previa = b["lines"][k - 1]
+                if t.endswith("-"):
+                    t = t[:-1]
+                elif previa["bbox"][2] < derecha - holgura:
+                    t += "\n"
+                else:
+                    # Comienzo de línea: no calza. Un verso largo llega al margen y se pegaba al
+                    # siguiente (Huidobro, lote 21-dic-2026); la prosa partida ya la revisa el EPUB.
+                    t += " \x03"
+            t += txt
+        salida += [" ".join(x.split()) for x in unicodedata.normalize("NFKC", t).split("\n")
+                   if not x.strip().startswith("Portada:")]
+    return salida
+
+
 def revisar_pdf(ruta: Path, creditos: dict) -> list:
     E = []
     d = fitz.open(str(ruta))
@@ -377,10 +438,9 @@ def revisar_pdf(ruta: Path, creditos: dict) -> list:
            for t in (d[i].get_text() for i in range(min(10, len(d))))):
         casos = []
         for n, pagina in enumerate(d, 1):
-            for bloque in pagina.get_text("blocks"):
-                t = " ".join(bloque[4].replace("-\n", "").split())
+            for t in bloques_para_mayusculas(pagina):
                 for m in MAYUSCULA_VIEJA.finditer(t):
-                    casos.append(f"p. {n}: {t[max(0, m.start()-22):m.end()+18]}")
+                    casos.append(f"p. {n}: " + re.sub("[\x01\x03]", "", t[max(0, m.start()-22):m.end()+18]))
         if casos:
             E.append(f"{len(casos)} posibles mayúsculas indebidas en PDF: " + "; ".join(casos[:30]))
     if (c := falta_credito(ruta, " ".join(d[i].get_text() for i in range(min(6, d.page_count))), creditos)):

@@ -1,0 +1,3 @@
+Ensayo publicado por primera vez en *The Magazine of Art* en 1883. Traducción íntegra cotejada con [el volumen XXII de *The Novels and Tales of Robert Louis Stevenson*](https://archive.org/details/novelstalesofrob22steviala) y con [*Essays in the Art of Writing*](https://www.gutenberg.org/ebooks/492). Ariel, el espíritu de *La tempestad*, presta su nombre al proyecto todavía inmaterial; la costa de Bohemia evoca *Cuento de invierno*, y Beulah, la tierra al cabo del camino del peregrino de Bunyan. La imagen reproduce la primera página del ensayo en el volumen de Scribner.
+
+Texto original de dominio público. Traducción castellana y edición de Proyecto Fénix CC BY-NC-SA 4.0.

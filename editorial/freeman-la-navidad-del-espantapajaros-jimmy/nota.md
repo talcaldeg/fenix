@@ -1,0 +1,5 @@
+La traducción reproduce el cuento completo tal como figura en la [antología con copyright de 1913](https://upload.wikimedia.org/wikipedia/commons/6/69/The_children%27s_book_of_Christmas_stories_%28IA_childrensbookofc00dickrich%29.pdf#page=117), cotejada con la [transcripción de Project Gutenberg](https://www.gutenberg.org/ebooks/5061). Una [noticia del 27 de diciembre de 1894](https://lib-dspace1.ttu.edu/bitstream/handle/20.500.12255/20254/Chase_County_Courant_1894_12_27.pdf?isAllowed=y&sequence=3#page=4) ya nombraba el cuento, anunciaba su publicación en el número navideño de Little Men and Women y decía que continuaría en el número de Año Nuevo; no se ha usado esa versión por entregas como texto base.
+
+La «colcha loca» es una colcha de retazos de formas irregulares. La traducción conserva el juego que convierte la denominación de ese estilo de costura en una cuestión de cordura.
+
+Relato inglés e impreso base de dominio público. Traducción y edición digital de Proyecto Fénix CC BY-NC-SA 4.0.

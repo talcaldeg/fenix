@@ -1,0 +1,5 @@
+## Nota de esta edición
+
+Se transcribe el texto de las pp. 115–124, c2–11 del PDF, no la portada general del volumen. El impreso trae cinco partes (57 quintillas, 285 versos), seis notas y ningún lugar o fecha de composición al pie. La nota que el testigo marca con asterisco al título dice «31 de mayo de 1841»; la lectura OCR «1811» es errónea. No es una crónica del incendio de 1863.
+
+Las notas se conservan íntegras: el asterisco inicial va sin firma y las otras cinco llevan «El autor». Los números 1 y 2 locales se representan mediante llamadas navegables, con un identificador técnico distinto por folio. Se mantienen las referencias latinas del testigo y su numeración; el guion que precedía la rúbrica de autor se adapta tipográficamente. Se conservan los usos de época, como la conjunción «i» y las formas «hai» e «imájen», con la regularización mecánica de las tildes históricas exigida por el validador. La cubierta es una vista de la ciudad publicada después del incendio de 1841, no una reconstrucción del episodio.

@@ -1,0 +1,1 @@
+«¡Gloria!» apareció en la *Revista de Artes y Letras* de Santiago en 1886 y lleva al pie la fecha de 1883. El epígrafe, que la revista atribuye a Bartolomé de Argensola, pregunta si la tierra es el centro de las almas. Después de medir lo que dura un nombre grabado en piedra, el poema vuelve a esa pregunta en su última cuarteta. Se reproduce la publicación completa de la revista.

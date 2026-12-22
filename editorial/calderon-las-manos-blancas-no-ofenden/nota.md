@@ -1,0 +1,5 @@
+Esta edición reproduce la comedia completa en tres jornadas, según la *Octava parte de comedias* de Pedro Calderón de la Barca, edición de Juan de Vera Tassis, impresa en Madrid por Francisco Sanz en 1684. La Biblioteca Virtual Miguel de Cervantes ofrece el facsímil del ejemplar T-1847 de la Biblioteca Nacional de España. Se han incluido las 59 planas impresas que van desde el reparto en la página 46 hasta el «FIN» de la página 104.
+
+Se conservan las formas del impreso, la disposición en versos, los diálogos alternados y las acotaciones de entrada, salida y canto. Se desarrollan las abreviaturas de los interlocutores y se actualiza la acentuación en lo imprescindible. No se repiten las dos planas duplicadas en la descarga digital ni los reclamos que anuncian la plana siguiente. Para aclarar ciertas rúbricas se ha contrastado la edición derivada de Keil, sin trasladar sus variantes al texto.
+
+El texto de Calderón y la impresión de 1684 están en dominio público. El grabado de Friedrich Fleischmann usado en la portada es un retrato posterior del autor, no una escena de la pieza.

@@ -1,0 +1,3 @@
+Memoria leída el 19 de noviembre de 1856 por frai Benjamín Rencoret ante la comisión examinadora de la Facultad de Teología de la Universidad de Chile. Se reproduce completa según los [*Anales de la Universidad de Chile*, tomo XIII, pp. 349–354](https://anales.uchile.cl/index.php/ANUC/article/view/2867), desde la cabecera y el epígrafe hasta la firma «Fr. Benjamin Rencoret.».
+
+Se conservan las grafías y la voz del texto histórico, así como sus dos rúbricas: «La moral» y «La relijion». Los juicios sobre la educación y la sociedad corresponden a la memoria de 1856, no a recomendaciones actuales.

@@ -1,0 +1,5 @@
+José Antonio Torres publicó *La hermosa Cadière* en Santiago de Chile, en 1853. La portada escribe «Cadiére». El autor presenta el caso de Catalina Cadière y Juan Bautista Girard como una leyenda histórica en verso. El prólogo y el poema expresan su posición en una polémica de la época: sus acusaciones y juicios pertenecen a la obra, no a esta edición.
+
+Se transcriben la portada y su viñeta, la dedicatoria, el prólogo con su nota original, los cuatro epígrafes, la introducción y los tres cantos del facsímil de la Biblioteca Nacional de Chile. El escaneo pasa de XIV a la p. 1 del primer canto. Aunque el catálogo cuenta xvi páginas preliminares, no hay imágenes XV–XVI en este archivo. La última cuarteta se ha leído directamente en la imagen en color de la p. 77, debajo del sello de biblioteca.
+
+Se conservan las grafías de época y la división de versos; se prescinde de blancos, folios y encabezados de página. La cubierta reproduce una vista de Tolón pintada por Claude-Joseph Vernet en 1756. No forma parte del impreso original.

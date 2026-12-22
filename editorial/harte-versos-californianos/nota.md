@@ -1,0 +1,5 @@
+Traducción completa del texto de Bret Harte, «Californian Verse», publicado en [*My First Book*, Londres, Chatto & Windus, 1894, pp. 257–267](https://www.gutenberg.org/cache/epub/33148/pg33148-images.html#CALIFORNIAN_VERSE). La traducción se contrastó también con el [facsímil de la reimpresión de 1897](https://commons.wikimedia.org/wiki/File:California_Digital_Library_(IA_myfirstbookexper00jeroiala).pdf). Esta edición ofrece el texto de la memoria y no reproduce las ilustraciones de la antología.
+
+Esta memoria recuerda la compilación de un poemario, pero no reproduce ese poemario. Harte dice al final que los nombres son ficticios y que ha citado varias reseñas de memoria. Se mantienen los nombres de periódicos y seudónimos que usó para contarlo. El «banquete de bodas» alude irónicamente a la comida servida en frío en *Hamlet*.
+
+Traducción del inglés preparada con ayuda de inteligencia artificial y revisada contra los impresos. Original de dominio público. Traducción de Proyecto Fénix CC BY-NC-SA 4.0.

@@ -1,0 +1,3 @@
+Semblanza íntegra según [el impreso de 1889](https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0031644.pdf#page=257). Se ha mantenido el título del original y se conserva su ortografía histórica. Los diálogos van entre comillas y los incisos entre rayas se presentan con la puntuación moderna equivalente. Se regularizan el nombre de Saint-Saëns y las tildes de los monosílabos. «Ito» es el nombre con que el autor recuerda al joven colaborador de *La Época*, entre las tertulias del diario, el almacén de pianos y los paseos por la Alameda.
+
+Texto e impreso de dominio público. Transcripción y edición digital de Proyecto Fénix CC BY-NC-SA 4.0.

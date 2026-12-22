@@ -1,0 +1,3 @@
+El relato de Raymond Macdonald Alden figura con copyright de 1906 en la [antología de 1913](https://upload.wikimedia.org/wikipedia/commons/6/69/The_children%27s_book_of_Christmas_stories_%28IA_childrensbookofc00dickrich%29.pdf#page=127); se cotejó esa versión íntegra con la [transcripción de Project Gutenberg](https://www.gutenberg.org/ebooks/5061). Se distingue de la pieza teatral posterior: existe una [edición independiente de Bobbs-Merrill de 1909](https://commons.wikimedia.org/wiki/File:Why_the_chimes_rang_(IA_whychimesrang0alde).pdf) del cuento. La escena en la nieve pertenece al relato de época, no es una indicación de primeros auxilios.
+
+Relato e impreso base de dominio público. Traducción y edición digital de Proyecto Fénix CC BY-NC-SA 4.0.

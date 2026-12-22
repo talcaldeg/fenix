@@ -1,0 +1,5 @@
+Se reproduce el boletín n.º 2 del Primer Congreso Nacional de Educación Popular, impreso en abril de 1914 por la Imprenta Universitaria de Santiago de Chile. La cubierta anuncia el Congreso para setiembre de 1914. Se sigue el ejemplar MC0074109 del Museo de la Educación Gabriela Mistral, difundido por Memoria Chilena.
+
+El ejemplar contiene la nómina de la Junta Organizadora y los folios [7]–23, con la división del Congreso, sus cinco secciones particulares y los 74 temas con sus relatores. No hay un apartado separado que se titule «Bases», aparte de la indicación en la cubierta. No se incorporan folios de otro número. La segunda imagen del PDF, una fotografía en color sin leyenda, no forma parte del texto reproducido; sí se da la inscripción de la contracubierta.
+
+La transcripción se preparó con ayuda de inteligencia artificial y se revisó contra las imágenes. Se suprimieron ornamentos, sellos y folios del cuerpo, se reunieron las palabras partidas al final de línea y se conservaron las grafías del impreso y de los nombres. El boletín original es de dominio público. Esta edición digital de Proyecto Fénix, 2026, se puede copiar y difundir libremente.

@@ -1,0 +1,3 @@
+Promulgado en Santiago el 27 de mayo de 1843, el plan ordenaba la limpieza de acequias, casas y calles. Distribuía veintiocho carros por sectores, disponía cinco de reserva y fijaba tareas para los carretoneros y el teniente de policía. Lo firmaron el intendente José de la Cavareda y el secretario Andrés Arriarán.
+
+Se reproduce el [impreso de la Biblioteca Nacional de Chile, MC0075108](https://www.memoriachilena.gob.cl/602/w3-article-589141.html), sin las páginas previas del volumen en que se encuadernó. La nómina mantiene los nombres de las calles y sectores tal como aparecen, incluidos «Galves» y «Ghimba». Las disposiciones, sanciones y lugares de descarga se documentan como historia urbana, no como normativa ni recomendaciones sanitarias vigentes.

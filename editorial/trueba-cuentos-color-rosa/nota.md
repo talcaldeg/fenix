@@ -1,0 +1,5 @@
+El texto sigue el tomo cuarto de las *Obras de Don Antonio de Trueba*, publicado por la Librería de Antonio Rubiños en Madrid en 1921, en la reproducción histórica de la Biblioteca Virtual Miguel de Cervantes. Contiene la dedicatoria a Teresa, siete relatos, la comedia *El expósito*, el apéndice y el glosario de la comarca.
+
+El cuadro *El expósito* es de Antonio de Trueba. La nota original que menciona a D. Julio Enciso remite a la comedia distinta que el personaje Antón cuenta haber visto y de la que cita cuatro versos; no atribuye a Enciso el cuadro que los contiene. Se mantienen las indicaciones de escena y los nombres de los personajes. Las nueve notas de la edición histórica acompañan al texto. El lector encontrará voces y usos propios de la época.
+
+Esta preparación se hizo con asistencia de inteligencia artificial y cotejo de los bloques contra la reproducción bibliotecaria. La presente edición reproduce la obra histórica de Antonio de Trueba y conserva la cita teatral y su atribución original a D. Julio Enciso, sin incorporarla como obra autónoma.

@@ -1,0 +1,5 @@
+Gertrudis Gómez de Avellaneda (1814–1873) sitúa este relato en su ciudad natal, Puerto Príncipe, hoy Camagüey. El «aura» del título es el buitre que describe la narradora. La aparición de un ave de plumaje blanco revive el recuerdo del franciscano padre Valencia, fundador del hospital de San Lázaro, y moviliza ayuda para el asilo.
+
+Se reproduce la edición de 1871 del tomo V de las [*Obras literarias*](https://www.cervantesvirtual.com/obra/el-aura-blanca-suceso-extrano-ocurrido-en-nuestros-dias--0/), con el subtítulo original y la nota de imprenta sobre la *jaba*. Las expresiones sobre la lepra y sobre quienes la padecían pertenecen al relato decimonónico; no son una descripción médica actual.
+
+La cubierta utiliza un recorte de *Turkey Buzzard*, lámina 151 de [*The Birds of America*](https://www.audubon.org/art/birds-of-america/turkey-buzzard), dibujo de John James Audubon grabado por Robert Havell Jr. Los ejemplares de la lámina tienen su plumaje ordinario; no representan al ave blanca de la leyenda.

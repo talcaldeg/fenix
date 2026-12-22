@@ -1,0 +1,7 @@
+Esta edición recoge el oficio de Domingo Amunátegui Solar fechado en Santiago el 10 de octubre de 1892, según el folleto de la Imprenta Cervantes (Biblioteca Nacional de Chile, MC0073556). La cubierta original repite el texto de la portada y no se transcribe dos veces. Se conservan la fecha, el saludo, la secuencia continua de párrafos, la despedida y la firma impresa. La Memoria del director de 1895 es otro impreso y queda fuera de esta edición.
+
+Se conserva la grafía chilena del impreso («Pedagójico», «pedagojía», «intelijencia», «colejio», la conjunción «i»), así como las irregularidades «nuesto pais», «dieziocho» y otras que atestigua el facsímil. Se recomponen las palabras partidas por un cambio de renglón, se omiten sellos y signaturas repetitivas y se quitan unas pocas tildes hoy innecesarias en demostrativos, según la pauta de Proyecto Fénix. No se sustituyen formas ni terminaciones del impreso para modernizar el texto.
+
+El texto y los filetes históricos son patrimonio cultural común. La cubierta editorial muestra la Casa Central de la Universidad de Chile en 1884, en una fotografía de autor no identificado conservada por el Museo de Química y Farmacia de la Universidad de Chile. No es una vista de la sede del Instituto Pedagógico. La edición digital se ofrece con licencia CC BY-NC-SA 4.0.
+
+Se emplearon reconocimiento óptico de caracteres y asistencia de IA para la transcripción y su revisión, con cotejo de las imágenes. No es traducción.

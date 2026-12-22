@@ -1,0 +1,5 @@
+Traducción completa del texto de Jerome K. Jerome, «On the Stage and Off», publicado en [*My First Book*, Londres, Chatto & Windus, 1894, pp. 221–238](https://www.gutenberg.org/cache/epub/33148/pg33148-images.html#ON_THE_STAGE_AND_OFF). La traducción se contrastó también con el [facsímil de la reimpresión de 1897](https://commons.wikimedia.org/wiki/File:California_Digital_Library_(IA_myfirstbookexper00jeroiala).pdf). Esta es una edición del texto, no una reproducción de las ilustraciones del volumen colectivo.
+
+Esta memoria se titula como el libro de teatro que desencadena la conversación, pero no es ese libro: es el ensayo breve de 1894. Se conserva la personificación del primer volumen como «Rosadito», y se mantienen la moneda y las referencias de la época: Grub Street evoca en el ensayo al escritor a sueldo y en apuros; las cifras de venta y de ingresos pertenecen al recuerdo y al juicio de Jerome.
+
+Traducción del inglés preparada con ayuda de inteligencia artificial y revisada contra los impresos. Original de dominio público. Traducción de Proyecto Fénix CC BY-NC-SA 4.0.

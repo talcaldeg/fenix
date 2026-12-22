@@ -1,0 +1,3 @@
+Esta edición reúne la memoria leída el 16 de octubre de 1892 y sus conclusiones leídas al día siguiente, según [*Nuevo Teatro Crítico*](https://www.cervantesvirtual.com/nd/ark:/59851/bmc4j145). No incluye el resumen posterior de otras ponencias. Se regularizaron grafías, acentos y comillas, conservando los usos gramaticales, los argumentos y las referencias de la autora. Las opiniones históricas citadas, incluida la comparación con Colón, se conservan como parte del discurso de 1892. La pintura de Fantin-Latour se incorpora como imagen alusiva.
+
+Texto original de dominio público. Edición digital de Proyecto Fénix CC BY-NC-SA 4.0, sin afectar los derechos del público sobre el original.

@@ -1,0 +1,5 @@
+El poema se publicó en Sevilla en 1608, al comienzo de la *Primera parte del Parnaso Antártico* de Diego Mexía de Fernangil. El encabezamiento atribuye su composición a «una señora principal d’este Reino» y dice que su nombre se omite por voluntad suya. «Clarinda» es un nombre convencional, tomado del verso 570. Que allí aparezca ese nombre no demuestra que la autora se esté nombrando a sí misma.
+
+Esta edición transcribe solo el *Discurso*, desde la rúbrica hasta el verso 808. Se conservan los tercetos encadenados y la estrofa final de cuatro versos. Se actualizan tildes, puntuación y grafías de lectura inequívoca; se mantienen voces, elisiones, nombres y formas significativas para la rima o para el testigo, como «impero» y el «dinos» final. No forma parte del poema el soneto con que Mexía responde en el mismo folio.
+
+El grabado de Marcantonio Raimondi según Rafael pertenece a otra tradición material: no acompañó la edición de 1608. Su asamblea de Apolo, las musas y los poetas sirve aquí de contrapunto al Parnaso que el *Discurso* imagina también en las regiones antárticas.

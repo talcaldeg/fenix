@@ -1,0 +1,5 @@
+Esta edición reproduce *Haroldo: episodio del siglo XV*, publicado por Amelia Solar de Claro en Santiago de Chile, Imprenta Victoria, 1887, según el ejemplar MC0075722 de la Biblioteca Nacional de Chile. La portada indica «Tomado del francés» sin identificar el texto de partida; esta edición no propone una atribución. Carlos Walker Martínez firma el prólogo «Dos palabras de introducción».
+
+El texto se preparó con ayuda de inteligencia artificial y se cotejó con las imágenes del ejemplar. Se conservaron la división y el orden de los versos, la dedicatoria, el prólogo y las variantes de nombres propios. Se regularizaron acentuación y signos tipográficos siguiendo el criterio editorial, sin enmendar las palabras ni uniformar los topónimos. Las marcas de la biblioteca y las signaturas de pliego no forman parte del texto.
+
+El texto castellano de Amelia Solar de Claro y el prólogo de Carlos Walker Martínez son de dominio público. Esta edición digital de Proyecto Fénix, 2026, se puede copiar y difundir libremente.

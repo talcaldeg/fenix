@@ -1,0 +1,3 @@
+En este diálogo en verso, un poeta desengañado oye a la Musa, al Anjel del Recuerdo, a la Esperanza y al Jenio del Mal. Guillermo Matta firma el texto al pie de la última página. La edición sigue la *Revista del Pacífico*, tomo I, separada del ensayo de René Moreno sobre Manuel José Tovar que precede físicamente al poema. Los juicios de cada voz pertenecen al diálogo, no se presentan como juicios de la edición.
+
+Se conservan la grafía «vijilia», las estrofas, los cambios de voz y lecturas de época como «vóbeda» y «vendabal». La portada editorial reproduce *El beso de la musa*, de Paul Cézanne, según Félix Nicolas Frillié, en dominio público.

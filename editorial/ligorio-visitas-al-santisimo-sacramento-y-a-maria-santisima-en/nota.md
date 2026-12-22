@@ -1,0 +1,5 @@
+This edition reproduces the English text of *Visits to the Most Holy Sacrament and the Blessed Virgin Mary* published in London by Burns & Lambert in 1855. The title page credits the Rev. R. A. Coffin, C.SS.R., as editor of this historical translation. We retain his advertisement, the author's dedication, the introduction, the prayers for spiritual communion, and all thirty-one paired visits with their closing prayer and verse. Devotional works added after the final visit in the bound volume are not part of this edition.
+
+The edition was prepared with the help of artificial intelligence and checked against the 1855 scan. We have retained the historical English, invocations, verse, and the editor's footnote. Line-end word breaks, spacing around punctuation, page headings, and marks of the particular copy were regularised or removed. The historical frontispiece is reproduced with its caption; the cover is an independent painting.
+
+Saint Alphonsus Liguori's text and the historical English translation are in the public domain. This digital edition by Proyecto Fénix, 2026, may be freely copied and shared.

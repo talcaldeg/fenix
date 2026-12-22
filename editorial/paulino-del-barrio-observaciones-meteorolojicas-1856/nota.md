@@ -1,0 +1,5 @@
+Paulino del Barrio leyó este discurso al incorporarse a la Facultad de Ciencias Físicas i Matemáticas de la Universidad de Chile. El impreso lo fecha en Santiago el 30 de agosto de 1856. Se publicó en los *Anales de la Universidad de Chile*, primera serie, pp. 359–367.
+
+La transcripción, preparada con ayuda de inteligencia artificial, se cotejó con las nueve caras del impreso. Comienza en la cabecera del discurso, después de la firma de Gabriel Izquierdo, y termina con su fecha, antes de la noticia geográfica siguiente. Se conservan la ortografía histórica y los nombres como aparecen impresos, con ajustes de formato y de algunas tildes. La nota (a) está enlazada en el discurso. Su cuadro se incluye después de la fecha final, como imagen y transcripción lineal, con las doce localidades, las marcas de repetición y el interrogante de Serena.
+
+El discurso plantea hipótesis históricas, entre ellas una acerca de los temblores de tierra. No presenta métodos actuales de predicción, higiene o prevención de emergencias. La obra es de dominio público. Esta edición de Proyecto Fénix, 2026, se puede copiar y difundir libremente.

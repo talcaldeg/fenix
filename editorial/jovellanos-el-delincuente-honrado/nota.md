@@ -1,0 +1,5 @@
+Se reproduce la edición conmemorativa de Gijón, de 1891, preparada para la inauguración de la estatua de Jovellanos. Se incluyen sus preliminares, lista de interlocutores, los cinco actos en prosa y el epígrafe final de Beccaria. Los números de página, sellos bibliotecarios y blancos de la imposición no forman parte del texto.
+
+La transcripción, hecha con ayuda de inteligencia artificial y cotejada con el impreso, conserva la composición y el léxico. Se actualizan las tildes antiguas y ciertos signos mecánicos. Los corchetes señalan restituciones pequeñas en dos nombres del reparto y tres letras poco visibles en el impreso. En el reparto de 1891 faltan los finales de las descripciones del corregidor y su hija; se indica la lectura comprobada con la edición de 1787. No se adopta el aparato de ediciones modernas.
+
+La obra de Gaspar Melchor de Jovellanos y la edición de 1891 pertenecen al dominio público. La preparación digital se aporta bajo CC BY-NC-SA 4.0, sin limitar el dominio público del original.

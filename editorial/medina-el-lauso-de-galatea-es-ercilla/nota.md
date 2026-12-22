@@ -1,0 +1,5 @@
+Se reproduce el estudio de José Toribio Medina que apareció en The Romanic Review, volumen X, número 1, enero-marzo de 1919, páginas 16-25. Se cotejaron las diez páginas del impreso y se mantuvieron las trece notas y los pasajes en verso. Dentro de dos notas, la barra indica un cambio de verso.
+
+Medina afirma en la p. 17 que Galatea apareció a fines de 1584. La primera edición lleva fecha de 1585 y la tasa es de marzo de ese año; el privilegio de impresión sí es de 1584. Conservamos el texto de Medina sin corregirle esa fecha. La identificación de Lauso con Ercilla y la lectura de los pasajes biográficos se presentan como hipótesis del ensayista, no como hechos probados. La última cita, incluida por Medina a partir de Paolo Savj López en la traducción de Antonio G. Solalinde, combina palabras de don Quijote con el comentario crítico de Savj López.
+
+El estudio y la cabecera histórica son de dominio público. Los aportes editoriales originales licenciables se ofrecen con licencia CC BY-NC-SA 4.0, sin cambiar la situación del original.

@@ -1,0 +1,5 @@
+Traducción íntegra de [«Does the Race of Man Love a Lord?»](https://www.jstor.org/stable/25119224), publicada en *The North American Review* 174(545), abril de 1902, pp. 433 a 444, y recogida en *The $30,000 Bequest and Other Stories* en 1906. Esta traducción sigue el impreso de [Gabriel Wells, 1923, vol. XXIV](https://archive.org/details/mtworkswrite24twairich), pp. 325 a 341, desde el epígrafe hasta la última frase. Para localizar variantes se consultó también la [transcripción de Project Gutenberg](https://www.gutenberg.org/files/142/142-h/142-h.htm#link2H_4_0054), que omite algunas cláusulas presentes en el testigo impreso.
+
+Twain distingue entre el Poder que alguien posee y la Notoriedad que obtiene por el mero hecho de atraer las miradas. «Lord» empieza como título nobiliario y se convierte en el nombre que el autor da a quien ocupa el rango más alto en cualquier grupo. La sátira incluye la denuncia de una práctica racista de su época.
+
+Original de dominio público. Traducción de Proyecto Fénix CC BY-NC-SA 4.0.

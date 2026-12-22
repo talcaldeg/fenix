@@ -1,0 +1,1 @@
+Matto empieza como si escribiera un cuento de hadas: la boda de la reina es una fiesta que el telégrafo lleva de un país a otro. Después deja hablar a las revistas y a los diarios. Al final, es ese mismo cable el que rompe el encanto. Las noticias sobre la corte se leen aquí como parte de la crónica de 1902, no como una reconstrucción comprobada de lo ocurrido.

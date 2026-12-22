@@ -43,7 +43,9 @@ def rehacer_enlaces(doc, pdf) -> None:
             if l["kind"] == fitz.LINK_GOTO:
                 pag.delete_link(l)
         for l in doc[i].get_links():
-            if l["kind"] == fitz.LINK_GOTO and l.get("page", -1) >= 0:
+            # Un enlace a una página que el PDF no tiene se salta: cortaba el armado entero
+            # («bad page number», Balzac, El baile de Sceaux, lote 21-dic-2026).
+            if l["kind"] == fitz.LINK_GOTO and 0 <= l.get("page", -1) < pdf.page_count:
                 pag.insert_link({"kind": fitz.LINK_GOTO, "from": l["from"],
                                  "page": l["page"], "to": l["to"]})
     pdf.set_toc(doc.get_toc())

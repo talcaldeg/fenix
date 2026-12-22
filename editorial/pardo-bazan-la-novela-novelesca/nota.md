@@ -1,0 +1,5 @@
+Nuevo Teatro Crítico, año I, n.º 6, Madrid, junio de 1891, pp. 34–44. Ensayo autónomo y completo, cotejado contra once folios. Conserva sus cursivas, la nota autorial sobre El Heraldo de Madrid, las dos viñetas, el filete punteado como imagen y las citas en castellano y francés. La llamada de la nota se coloca en la primera aparición del título en el cuerpo. Se regularizan tildes e incisos y se mantienen las formas históricas de los nombres que usa la autora. La fotografía muestra a Prévost décadas después del debate y no procede del impreso.
+
+Preparado con ayuda de inteligencia artificial y cotejado contra el impreso. Dominio público para el texto histórico y los ornamentos originales. CC BY-NC-SA 4.0 solo para aportes editoriales originales licenciables.
+
+[Folio inicial](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--30/html/028f04d6-82b2-11df-acc7-002185ce6064_37.html) · [Folio final](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--30/html/028f04d6-82b2-11df-acc7-002185ce6064_47.html) · [Retrato original en Gallica](https://gallica.bnf.fr/ark:/12148/btv1b9025113c).

@@ -1,0 +1,3 @@
+El ensayo apareció en el tomo II de la *Revista de Santiago* en 1849. Las páginas del artículo no llevan fecha de entrega. Su posición en el tomo, entre la crónica que acaba el 15 de enero y la que anuncia el regreso de la revista el 15 de marzo, permite situarlo probablemente en marzo de 1849. La portada incluida en el facsímil pertenece al comienzo del tomo, no al número de este artículo.
+
+Se transcriben las páginas 337–353, con la nota del autor sobre Francisco Lopez y la firma final. Se conservan la grafía de la época, las citas y la voz latina *maximum*. La cubierta, *Vista de Santiago desde Peñalolén*, es un óleo de Alessandro Ciccarelli pintado en 1853.

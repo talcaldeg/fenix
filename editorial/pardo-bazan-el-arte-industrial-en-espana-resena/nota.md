@@ -1,0 +1,5 @@
+Nuevo Teatro Crítico, año III, n.º 25, Madrid, enero de 1893, pp. 109–121. Cotejo de trece folios. Se conserva el título de la reseña, sus dos viñetas, cursivas, párrafos, cita de Alzola y una nota autorial. La llamada de la nota se desplaza del título a la primera frase para enlazarla en EPUB. Se actualizan tildes e incisos y se enmienda «accción» (último folio) por «acción». La imagen del Met es contextual: ejemplifica los platos hispanoárabes citados por la autora, sin ser una pieza que ella identifique.
+
+Preparado con ayuda de inteligencia artificial y cotejado contra el impreso. Dominio público para el texto histórico y los ornamentos originales. CC BY-NC-SA 4.0 solo para aportes editoriales originales licenciables.
+
+[Folio inicial](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--41/html/029750b4-82b2-11df-acc7-002185ce6064_112.html) · [Folio final](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--41/html/029750b4-82b2-11df-acc7-002185ce6064_124.html) · [Libro de Pablo de Alzola, Bilbao, 1892, no incluido](https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/bib/72843.do).

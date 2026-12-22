@@ -1,0 +1,25 @@
+## Lo que es y para lo que es este librito
+
+Apenas hay quien no guste de versos cantados o leídos o de ambos modos, y apenas hay quien no se haya hecho esta pregunta: «¿Acertaría yo a componer versos?» Y no haya añadido: «Me alegraría mucho de saber componerlos, porque me gustan mucho, pero como no sé las reglas, no los puedo componer». Esta pregunta y este razonamiento que se han hecho casi todos, sin excluir a las gentes que apenas saben leer, y hasta sin excluir a las mujeres, son más generales aún en la muchedumbre de niños y adolescentes que frecuentan desde las escuelas de primera enseñanza hasta las universidades. Más aún: pocos son los estudiantes, particularmente de segunda enseñanza, que no se hayan ensayado en componer versos, aunque no se hayan atrevido a confiar a nadie el resultado de su ensayo.
+
+La cuestión de reglas preocupa mucho a los que desean componer versos. Un «pero como me faltan las reglas...» es lo que les detiene y embaraza en el ensayo.
+
+No pocos de ellos piensan en proporcionarse estas reglas, pero se encuentran por primera dificultad con que un libro que se las proporcione cuesta lo menos dos o tres pesetas y cuando se deciden a comprarle o alguien se le proporciona, se encuentran con otra dificultad mayor, que es la de que no entienden las reglas que el libro les da. En efecto, en estos libros, en estos tratados de Poética y Retórica hay cosas muy buenas y muy útiles, pero es solo para los que las entienden, a cuyo número no pertenecen las gentes a quienes me refiero, entre cuyas gentes hasta comprendo a la juventud campesina y artesana que es aficionada a los versos para cantarlos y que desea componerlos porque los que encuentra compuestos no expresan lo que ella quiere que expresen.
+
+Estas gentes que desean saber componer versos y no los componen porque les faltan las reglas y si los componen resultan muy malos, no quieren ni necesitan esas elevadas y sabias y revesadas teorías que constituyen los tratados de Poética y Retórica donde al arte de componer el verso castellano esencialmente popular y grato al oído y al gusto de nuestro pueblo se da lugar muy mínimo y se enseña en términos incomprensibles para la mayor parte de los que quieren aprender. Lo que necesitan y quieren las gentes a que me refiero son reglas sencillas, claras, prácticas, a macha-martillo, que llamen pan al pan y vino al vino y por consecuencia las entienda y pueda ponerlas en práctica todo el que sepa leer y tenga sentido común.
+
+Yo bien sé que al dar estas reglas, por mucho que me esfuerce en llegar hasta donde deseo, he de quedar muy atrás, porque no es lo mismo tomar materialmente un instrumento músico y enseñar a tañerle que enseñar otra música compuesta de conceptos y de palabras, y por tanto ajeno a todo procedimiento material, pero aun así espero alcanzar, si no todo lo que me propongo, al menos gran parte de ello.
+
+Acaso se me preguntará: «¿Y cómo tú que aunque no tengas pretensiones académicas, las tienes y estás autorizado a tenerlas de escritor concienzudo, formal y no dado a la garrulería, porque has escrito más de veinte libros muy leídos y entre ellos algunos en verso, cuyas ediciones son ya numerosas, desciendes a poner tu nombre y apellido al frente de un librejo cuyo título desdice de la pluma de un escritor serio y formal?»
+
+Me anticipo a contestar a esta pregunta, no tanto porque en la contestación ha de ir el desagravio de mi amor propio (que le tengo, como toda persona decente) como porque en ella ha de ir también la prueba de que este librito aunque en apariencia sea trabajo baladí y falto de seria trascendencia, en realidad es todo lo contrario.
+
+En Durango conocí yo a un maestro de instrucción primaria llamado D. Miguel Liborio de Olano, que siendo ya muy anciano y muy benemérito, le jubiló la villa con toda su asignación, colocando su retrato en la sala consistorial. Un día, paseando con él por la plaza, pregúntele si se consideraba feliz en la villa y me contestó lleno de dulce emoción, indicándome con la mano la muchedumbre de gente que bullía en la plaza y las calles:
+
+«¿No me he de considerar feliz en un pueblo donde no puedo dirigir la vista a ninguna parte sin que vea hombres a quienes he enseñado a serlo?»
+
+Tengo completa seguridad de que este librito ha de enseñar a componer versos a multitud de jóvenes que por falta de reglas a su alcance y bastante eficaces, no hubieran llegado nunca a componerlos, y la tengo de que de entre ellos han de salir muchos que lleguen a adquirir fama de verdaderos poetas, no precisamente porque este librito les haya proporcionado todas las condiciones necesarias para serlo, sino porque les proporcionó las primeras, que son las reglas elementales para componer versos y la afición a componerlos, que es consecuencia de haberlos compuesto. Y entonces al que me pregunte si me considero feliz en la república literaria española, le podré contestar lleno de dulce emoción, parodiando al maestro de Durango:
+
+«¿No me he de considerar feliz en una república literaria donde no puedo dirigir la vista a ninguna parte sin que vea poetas a quienes he enseñado a serlo?»
+
+Esto es y para esto es este librito.

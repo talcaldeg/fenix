@@ -1,0 +1,5 @@
+El texto de Benjamín Vicuña Mackenna se publicó en *El Mercurio* el 28 de septiembre de 1880. Se reproduce íntegramente a partir del [facsímil de *Páginas olvidadas*, pp. 176–185](https://www.investigacion.patrimoniocultural.gob.cl/sites/www.investigacion.patrimoniocultural.gob.cl/files/2025-07/Pa%CC%81ginas%20olvidadas-%20Vicun%CC%83a%20Mackenna%20en%20El%20Mercurio.pdf#page=173).
+
+La carta de 1828 y su posdata se reproducen según las cita Vicuña Mackenna, no según el manuscrito autógrafo. Se conservan formas como «hedexado», «nueba», «tubo» y «Ballejo», que son parte de lo que el cronista comenta. El ensayo contrasta dos fechas de nacimiento; esas propuestas y sus otros recuerdos no se sustituyen por la cronología que utiliza el catálogo contemporáneo. Puede leerse junto a la *Colección de los artículos de Jotabeche* del propio Vallejo, obra distinta.
+
+Se regularizaron tildes mecánicas y se representaron algunos diálogos o incisos con comillas o punto sin alterar las palabras. Edición digital cotejada con el impreso, preparada con ayuda de inteligencia artificial. Texto original de dominio público. Aportes editoriales CC BY-NC-SA 4.0.

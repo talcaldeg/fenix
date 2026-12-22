@@ -1,0 +1,3 @@
+El cuento forma parte de *The Four Million*, recopilación publicada en 1906. Se traduce la pieza completa, cotejada con [el ejemplar de A. L. Burt](https://en.wikisource.org/wiki/Page:The_Four_Million_(1906).djvu/216), pp. 207–213, y [Project Gutenberg 2776](https://www.gutenberg.org/ebooks/2776), sin incorporar el siguiente cuento del libro. Los aparatos de la época transmitían cotizaciones sobre cintas de papel; los avisos y las órdenes llegaban también por teléfono y telegrama. Se conserva la alternancia entre ese lenguaje bursátil y las comparaciones del narrador. La cubierta reproduce el inicio del cuento.
+
+Texto original y facsímil de dominio público. Traducción y edición digital de Proyecto Fénix CC BY-NC-SA 4.0.

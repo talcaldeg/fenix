@@ -1,0 +1,5 @@
+## Nota de esta edición
+ 
+Costumbres chilenas, tomo I. Valparaíso: Imprenta i Estereotipía de la Librería del Mercurio de Tornero Hermanos, 1889. pp. [93]–113 (PDF 109–129), 21 páginas; PDF 130 en blanco. [Facsímil BND MC0073570](https://www.memoriachilena.gob.cl/602/w3-article-546540.html). Se conservan las 10 secciones, la correspondencia y el final. La xilografía original de p. 98 se conserva en la sección III. En el prólogo del volumen (p. XI), Vial atribuye los dibujos del conjunto a Luis F. Rojas y Emilio Soza y el grabado a Carlos Nagel; no se asigna de manera individual el dibujo de esta lámina. Se corrigieron ruido de OCR, folios y división de palabras. Se conservó la lengua histórica, con el formato de diálogo de Fénix.
+ 
+Cubierta de contexto: [Édouard Manet, Baile de máscaras en la Ópera, 1873; National Gallery of Art, NGA 61246](https://commons.wikimedia.org/wiki/File:Edouard_Manet,_Masked_Ball_at_the_Opera,_1873,_NGA_61246.jpg), dominio público; no es parte de la edición de 1889.

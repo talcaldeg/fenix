@@ -1,0 +1,3 @@
+En este poema, la infancia va a oscuras pero confía; la juventud, en cambio, quiere mirar de frente la verdad. Martín José Lira toma esa diferencia y la vuelve una serie de preguntas: ¿es real lo que vemos?, ¿sabemos más despiertos que en sueños?, ¿por qué queremos que nuestra memoria dure?
+
+El texto procede del tomo I de la *Revista del Pacífico*, impreso en Valparaíso y fechado en 1858 en la portada. Conservamos sus veintiocho estrofas y la firma, así como grafías del impreso como «mui», «pájinas», «intelijencia» y «soi». El paisaje de Gustave Doré elegido para la cubierta es posterior y no pertenecía a la revista.

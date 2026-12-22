@@ -1,0 +1,5 @@
+Gertrudis Gómez de Avellaneda (1814–1873) presenta esta leyenda como recuerdo de una excursión por los Pirineos franceses en 1859. Cerca de Bagnères-de-Bigorre, el guía Lorenzo se convierte en narrador de la historia de Gabriel. La leyenda de Avellaneda no es traducción ni adaptación de *Undine* de Friedrich de la Motte Fouqué.
+
+Esta edición parte del ejemplar de 1871 de las *Obras literarias*, tomo V b, que conserva la [Biblioteca Virtual Miguel de Cervantes](https://www.cervantesvirtual.com/obra/la-ondina-del-lago-azul-recuerdo-de-mi-ultima-excursion-por-los-pirineos--0/). Se leen las siete partes con su numeración, incluida la estrofa cantada en la quinta. El título y el subtítulo proceden de la anteportada; se conserva la fórmula impresa de cierre. Se han unificado espacios de puntuación y adaptado rayas de interlocución a comillas según el criterio de la colección, sin rebajar las voces ni modernizar nombres.
+
+La lámina de cubierta es *Le Lac Bleu (Hautes-Pyrénées)*, de Charles Mercereau, en el fondo Ancely de las Bibliothèques de Toulouse. Representa el Lac Bleu de Lesponne, cerca de Bagnères-de-Bigorre.

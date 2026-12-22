@@ -1,0 +1,3 @@
+Semblanza íntegra de Bernardino Guajardo según [el impreso de 1889](https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0031644.pdf#page=264). Se mantienen la ortografía y los usos del testigo, incluida la conjunción «i». Se han reunido las palabras cortadas por el salto de línea. El inciso entre rayas se presenta entre paréntesis. Balmaceda nombra *La Soledad*, el libro de cantares de Augusto Ferrán, antes de pasar a las hojas de poesía vendidas en Santiago. La mirada sobre quienes las leían pertenece al autor y a su época.
+
+Texto e impreso de dominio público. Transcripción y edición digital de Proyecto Fénix CC BY-NC-SA 4.0.

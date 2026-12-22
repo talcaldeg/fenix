@@ -1,0 +1,5 @@
+Traducción íntegra de «A Cold Day at Silchester», publicada en [*Afoot in England*](https://www.gutenberg.org/files/5406/5406-h/5406-h.htm#link2HCH0008), Londres, Hutchinson & Co., 1909, capítulo VIII, pp. 87–94. Se cotejó con el [facsímil de la edición de 1909](https://archive.org/details/afootinengland00hudsgoog/page/n101/mode/1up), digitalización de Google Books conservada en Internet Archive. Se ofrece el capítulo, no el volumen entero.
+
+El título figura como A Cold Day at Silchester en la página 87 del impreso (A Gold Day en la transcripción de Gutenberg). El hipocausto era un sistema de calefacción bajo el piso. Hudson no identifica al poeta español citado. Se preserva el pareado final en dos líneas en la traducción y sus formas arcaicas en esta nota: «Good Ivy, what byrdys hast thou?» / «Non but the Howlet, that How! How!»
+
+Traducción del inglés preparada con ayuda de inteligencia artificial y revisada contra el impreso. Original de dominio público. Traducción de Proyecto Fénix CC BY-NC-SA 4.0.

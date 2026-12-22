@@ -1,0 +1,3 @@
+Este cuento apareció en mayo de 1886 en *The Atlantic Monthly*. Se ofrece íntegro en sus cuatro partes, a partir de [la edición en libro de ese año](https://upload.wikimedia.org/wikipedia/commons/f/f8/A_white_heron%2C_and_other_stories_%28IA_whiteheronothers00jeweiala%29.pdf#page=98), sin incorporar los demás relatos de *A White Heron and Other Stories*. Las dos formas del nombre de la protagonista, Ann y Nancy, alternan en el original. El título conserva la imagen vegetal del inglés: *marsh rosemary* es un nombre común de plantas de la marisma, no del romero de cocina. La cubierta reproduce la primera página del cuento.
+
+Texto original y facsímil de dominio público. Traducción y edición digital de Proyecto Fénix CC BY-NC-SA 4.0.

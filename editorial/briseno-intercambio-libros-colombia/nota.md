@@ -1,0 +1,5 @@
+La Biblioteca Nacional de Chile conserva esta propuesta de Ramón Briseño en la Sala Medina, Archivos documentales, caja 25, volumen 88, documentos 4 y 5 (MC0077619). El título es descriptivo, tomado de la ficha de Memoria Chilena. El manuscrito no trae fecha: «1862 a 65» califica las memorias ministeriales de la lista, no fecha el escrito.
+
+La transcripción se preparó con ayuda de inteligencia artificial y se cotejó línea por línea con las tres caras. Se deshicieron las divisiones de palabra de fin de renglón, se pusieron dos puntos entre las partidas y sus cantidades, y se desarrolló el signo de «etc.». Se conservan las grafías históricas, los números de ejemplares y las abreviaturas de la lista. Se distinguen la firma «R. B.» de la anotación «Ramón Briseño» y de las marcas de archivo que aparecen en el facsímil.
+
+El texto de Ramón Briseño (1814-1910) es de dominio público. El original puede copiarse y difundirse libremente. Las aportaciones editoriales nuevas de Proyecto Fénix se ofrecen bajo CC BY-NC-SA 4.0.

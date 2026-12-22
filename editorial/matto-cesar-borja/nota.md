@@ -1,0 +1,1 @@
+Esta miniatura literaria se publicó en *Boreales, miniaturas y porcelanas* (Buenos Aires, 1902). Clorinda Matto de Turner retrata al médico y poeta ecuatoriano César Borja y cita sus versos sobre la libertad y la memoria de Sucre. Se reproduce la miniatura completa en castellano, no una edición independiente de los poemas citados.

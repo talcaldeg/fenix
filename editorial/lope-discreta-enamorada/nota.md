@@ -1,0 +1,5 @@
+Esta edición sigue el primer impreso conocido de la comedia, publicado en Madrid en 1653 en la *Parte tercera de comedias de los mejores ingenios de España*. Se ha transcrito el ejemplar de la Biblioteca Nacional de España (R/22656), reproducido por la Biblioteca Virtual Miguel de Cervantes, y se ha cotejado con la edición de Juan Eugenio Hartzenbusch (tomo primero, segunda edición, Madrid, 1902, pp. 153–176).
+
+Se conservan las tres jornadas, el reparto tal como lo enumera el impreso, las acotaciones, la canción y la carta. Se regularizan las grafías, las tildes y la puntuación, sin sustituir formas como «agora», «ansí» o «priesa», ni añadir las divisiones en escenas del editor decimonónico. Las abreviaturas de los personajes se desarrollan. En tres lugares se corrige la atribución impresa del parlamento siguiendo el sentido del diálogo y el testimonio de Hartzenbusch. El año indicado corresponde a la publicación, no necesariamente a la composición.
+
+El cuadro de la cubierta, *Joven desconocida* (1567–1570), es obra de Alonso Sánchez Coello y se conserva en el Museo Nacional del Prado. No se conoce la identidad de la retratada.

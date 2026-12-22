@@ -1,0 +1,1 @@
+José Enrique Rodó publicó este estudio en Montevideo en 1899, como segundo opúsculo de *La vida nueva*. Examina el carácter de la poesía de Rubén Darío y se detiene en los poemas de *Prosas profanas*, en sus ritmos y en la tradición estética de la que se alimentan. Al final, Rodó se reconoce modernista, pero distingue la obra de Darío de la de sus imitadores.

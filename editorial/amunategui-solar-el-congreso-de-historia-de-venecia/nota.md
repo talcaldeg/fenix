@@ -1,0 +1,3 @@
+Se reproduce la crónica de Domingo Amunátegui Solar publicada en 1929. El autor examina dos resoluciones del Congreso de Venecia: preparar estudios de historia constitucional y conservar películas de interés histórico. La crónica y las propuestas corresponden a ese momento; sus afirmaciones sobre la industria cinematográfica chilena no describen su historia posterior.
+
+Se sigue la Revista Chilena de Historia y Geografía, tomo LXII, n.º 66, páginas [374]-376, con la firma original y la cita continua del informe de la comisión de iconografía. El texto histórico y la cabecera impresa son de dominio público. CC BY-NC-SA 4.0 solo para los aportes editoriales originales licenciables.

@@ -1,0 +1,3 @@
+Saki era el seudónimo del escritor británico Hector Hugh Munro (1870–1916). Este cuento se tradujo directamente del inglés y se cotejó con las páginas 50–55 de la [edición londinense de 1914](https://archive.org/details/beastssuperbeast00sakirich/page/50/mode/2up). Para contrastar la transcripción se consultó el [texto de Project Gutenberg](https://www.gutenberg.org/ebooks/269). Esta edición contiene únicamente el cuento, no el volumen completo. La cubierta reproduce la portadilla de ese volumen.
+
+Original inglés y portadilla de dominio público. Traducción y edición digital de Proyecto Fénix CC BY-NC-SA 4.0.

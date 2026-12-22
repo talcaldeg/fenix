@@ -1,0 +1,3 @@
+Lagarrigue parte de una escena de aula: los estudiantes llegan a filosofía después de ver cómo se prueba una afirmación en las ciencias, pero en la clase encuentran sistemas que se contradicen. Su respuesta es tomar el método de Comte sin tratarlo como un maestro infalible. Por eso le importa el caso de Lastarria: ambos se reclaman del método positivo, pero no coinciden sobre la libertad.
+
+Esta edición sigue el artículo publicado en 1875 en la *Revista Chilena*. No es la traducción de Comte que Lagarrigue publicó ese mismo año. Se conservan la cita francesa, su nota y la firma «Jorje Lagarrigue». El retrato de cubierta es de Émile Littré, autor del epígrafe, no de Lagarrigue.

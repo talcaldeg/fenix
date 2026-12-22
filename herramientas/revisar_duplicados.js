@@ -61,6 +61,22 @@ function parecidoTitulo(a, b){
   let comunes = 0; for (const r of ra) if (rb.has(r)) comunes++;
   return comunes / Math.min(ra.size, rb.size);
 }
+// En el mismo idioma, el título de la misma obra no cambia de palabras: una forma contiene a la otra
+// («Confesiones» / «Las confesiones de san Agustín»). Compartir una palabra no basta: el lote del
+// 21-dic-2026 marcó 70 obras distintas del mismo autor («Carta a Heródoto» / «Carta a Meneceo»,
+// «Edipo en Colono» / «Edipo rey», «La casa vieja» / «La vieja lápida»). Entre idiomas sigue la mitad
+// de raíces comunes, porque la traducción cambia palabras («Imitación de Cristo» / «Imitation of Christ»).
+function tituloCalza(a, b, mismoIdioma){
+  if (!mismoIdioma) return parecidoTitulo(a, b) >= 0.5;
+  // Palabra entera (sin plural), no la raíz de cuatro letras: «príncipes» / «princesita», «Cristo» /
+  // «Cristiana», «entretenida» / «entremeses» compartían raíz.
+  const enteras = s => new Set(palabras(s).map(w => w.replace(/(es|s)$/, "")));
+  const ra = enteras(a), rb = enteras(b);
+  if (!ra.size || !rb.size) return false;
+  const [corto, largo] = ra.size <= rb.size ? [ra, rb] : [rb, ra];
+  for (const r of corto) if (!largo.has(r)) return false;
+  return true;
+}
 
 // Todas las formas de una ficha: la principal y cada versión (título, autor, archivos, portada).
 function formas(l){
@@ -119,8 +135,7 @@ function revisarDuplicados(D){
     if (a.delibris && b.delibris && a.delibris.url.replace(/^https?:\/\/(www\.)?/, "") === b.delibris.url.replace(/^https?:\/\/(www\.)?/, "")) motivos.push("la misma ficha de Delibris");
     for (const fa of formas(a)) for (const fb of formas(b)){
       if (!mismoAutor(fa.autor, fb.autor)) continue;
-      const p = parecidoTitulo(fa.titulo, fb.titulo);
-      if (p >= 0.5) motivos.push(`mismo autor y título parecido («${fa.titulo}» / «${fb.titulo}»)`);
+      if (tituloCalza(fa.titulo, fb.titulo, fa.idioma === fb.idioma)) motivos.push(`mismo autor y título parecido («${fa.titulo}» / «${fb.titulo}»)`);
       else if (fa.imagen && fb.imagen && fa.imagen.src === fb.imagen.src) motivos.push("mismo autor y la misma portada");
     }
     if (motivos.length) problemas.push(`posible duplicado: ${a.id} [${a.idioma}] y ${b.id} [${b.idioma}]: ${[...new Set(motivos)].join("; ")}. Si es la misma obra, fusionarlas en una ficha con «versiones»; si son obras distintas, declararlo en FENIX.distintos`);
@@ -161,7 +176,7 @@ function revisarFicha(D, f){
     if (f.delibris && l.delibris && sinWww(f.delibris.url) === sinWww(l.delibris.url)) motivos.push("la misma ficha de Delibris");
     for (const fb of formas(l)){
       if (!mismoAutor(f.autor, fb.autor)) continue;
-      if (parecidoTitulo(f.titulo, fb.titulo) >= 0.5) motivos.push(`mismo autor y título parecido («${f.titulo}» / «${fb.titulo}»)`);
+      if (tituloCalza(f.titulo, fb.titulo, (f.idioma || "es") === fb.idioma)) motivos.push(`mismo autor y título parecido («${f.titulo}» / «${fb.titulo}»)`);
       else if (contiene(l, f.titulo, f.autor) || contiene(f, fb.titulo, fb.autor)) motivos.push(`una obra contiene a la otra («${f.titulo}» / «${fb.titulo}»)`);
     }
     if (motivos.length) problemas.push(`posible duplicado de ${l.id}: ${[...new Set(motivos)].join("; ")}. Si es la misma obra, va como versión o no entra; si son distintas, declararlo en FENIX.distintos`);

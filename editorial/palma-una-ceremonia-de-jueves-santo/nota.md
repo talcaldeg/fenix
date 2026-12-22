@@ -1,0 +1,5 @@
+*Una ceremonia de Jueves Santo* pertenece a *Ropa vieja*, séptima serie de las *Tradiciones peruanas* de Ricardo Palma (1889). Se sigue la edición de Barcelona, Montaner y Simón, 1896, tomo IV, y se conservan la dedicatoria, las cinco secciones, los documentos citados y los tres dibujos de la edición ilustrada por Nicanor Vázquez Ubach.
+
+Se preparó con ayuda de inteligencia artificial y se cotejó el cuerpo con dos transcripciones y con las imágenes del impreso. Se ajustaron signos de puntuación y se corrigieron lecturas del visor. Se conserva *confalón*, que es la grafía del impreso. Los usos y cargos coloniales se presentan tal como los reconstruye Palma, no como costumbres litúrgicas actuales.
+
+La cubierta, *¡Para el Santo monumento!*, es una acuarela de Pancho Fierro conservada por la Pinacoteca Municipal Ignacio Merino de Lima. Es una imagen temática de la Semana Santa limeña, no una representación del alférez. Texto e imágenes de dominio público. Edición digital de Proyecto Fénix, 2026, CC BY-NC-SA 4.0.

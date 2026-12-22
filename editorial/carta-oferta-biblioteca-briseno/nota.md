@@ -1,0 +1,5 @@
+Se reproduce una carta fechada en Santiago de Chile el 26 de marzo de 1889, conservada en la Biblioteca Nacional de Chile con la signatura digital MC0077549. El título descriptivo procede de la ficha de Memoria Chilena. La carta está impresa, pero no identifica el taller, al destinatario ni al remitente. Ramón Briseño aparece como anterior dueño de la biblioteca que se ofrece; no se le atribuye la carta.
+
+El ejemplar consta de cuatro caras digitales: las tres primeras llevan el texto y la última es un reverso sin impresión propia. Se conserva la línea punteada que deja por completar el nombre del destino de la colección. No se reproduce el Catálogo adjunto mencionado en la carta, que no forma parte del ejemplar.
+
+La transcripción se preparó con ayuda de inteligencia artificial y se revisó contra el facsímil completo. Se unieron las palabras cortadas al final de línea, se regularizaron algunas tildes y se conservaron cifras, nombres y grafías de época. La carta original es de dominio público. Esta edición digital de Proyecto Fénix, 2026, se puede copiar y difundir libremente.

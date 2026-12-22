@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minos - primeras páginas | Proyecto Fénix</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%236b1d24%22/%3E%3Cg%20fill%3D%22%23e8b04a%22%3E%3Cpath%20d%3D%22M31%2056C24%2052%2015%2051%207%2053L6.5%2046.5%204.5%2045.5%206%2038.5%203.5%2037%205%2029%202.5%2027.5%202.5%207.5C8%2017%2019%2026%2031%2036.5Z%22/%3E%3Cpath%20d%3D%22M33%2056C40%2052%2049%2051%2057%2053L57.5%2046.5%2059.5%2045.5%2058%2038.5%2060.5%2037%2059%2029%2061.5%2027.5%2061.5%207.5C56%2017%2045%2026%2033%2036.5Z%22/%3E%3Cpath%20d%3D%22M32%2038C29.3%2033%2028.9%2027.6%2029.8%2022.8C30.7%2018.4%2033.4%2015.6%2037.2%2016.1L42.6%2018%2037.6%2020.1C36%2023%2035.7%2028%2034.8%2032.8Z%22/%3E%3Cpath%20d%3D%22M31.4%2019.4C28%2017%2026.6%2013.2%2027.7%209.2C28.8%2012.4%2030.6%2014%2033%2015.2Z%22/%3E%3Cpath%20d%3D%22M33.6%2016.4C32.4%2012.8%2033.2%209.4%2035.4%206.8C35.2%2010.2%2036.1%2012.4%2037.5%2014.4Z%22/%3E%3C/g%3E%3Cpath%20d%3D%22M5%2045.2C13%2042.6%2022%2043.4%2030.4%2048.2M4.6%2036.8C11.6%2033.6%2019.6%2034.2%2027.4%2039.2M59%2045.2C51%2042.6%2042%2043.4%2033.6%2048.2M59.4%2036.8C52.4%2033.6%2044.4%2034.2%2036.6%2039.2%22%20fill%3D%22none%22%20stroke%3D%22%236b1d24%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E">
+<!-- PWA:inicio - Instalable como app en el celular (manifest, íconos de herramientas/logo.py y sw.js). Las rutas son relativas a la
+     carpeta del sitio: herramientas/gen_estaticos.js copia el bloque en cada ficha y les antepone su base. -->
+<link rel="manifest" href="../../../manifest.webmanifest">
+<!-- La barra del sistema (hora, batería) toma el color de fondo de la cabecera, en claro y en oscuro, y lo sigue si se
+     fuerza el tema con ◐; revisar_diseno.py lo exige. -->
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#2f1d12">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1e130b">
+<script>(function(){var r=document.documentElement,m=document.querySelectorAll('meta[name="theme-color"]'),orig=[].map.call(m,function(x){return x.content;});
+new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getPropertyValue("--cabecera").trim();m.forEach(function(x,i){x.content=bg||orig[i];});}).observe(r,{attributes:true,attributeFilter:["data-theme"]});})();</script>
+<link rel="apple-touch-icon" href="../../../img/icono-apple-180.png">
+<meta name="apple-mobile-web-app-title" content="Fénix">
+<meta name="mobile-web-app-capable" content="yes">
+<script>if ("serviceWorker" in navigator) addEventListener("load", function(){ navigator.serviceWorker.register(new URL("sw.js", document.querySelector('link[rel="manifest"]').href)).catch(function(){}); });</script>
+<!-- PWA:fin -->
+<meta name="description" content="Lee gratis en línea las primeras páginas de «Minos» de Atribuido a Platón, sin descargar nada.">
+<meta name="color-scheme" content="light dark">
+<!-- FUENTES:inicio --><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&display=swap"><!-- FUENTES:fin -->
+<link rel="canonical" href="https://talcaldeg.github.io/fenix/libro/platon-minos/muestra/">
+<!-- Fuera del índice de Google (14-nov-2026): es el comienzo del libro, que en las ediciones ajenas ya está
+     en Gutenberg o Wikisource; la página que debe salir en Google es la ficha. follow: sus enlaces sí cuentan. -->
+<meta name="robots" content="noindex, follow">
+<meta property="og:type" content="book">
+<meta property="og:site_name" content="Proyecto Fénix">
+<meta property="og:title" content="Minos - primeras páginas">
+<meta property="og:description" content="Lee gratis en línea las primeras páginas de «Minos» de Atribuido a Platón, sin descargar nada.">
+<meta property="og:url" content="https://talcaldeg.github.io/fenix/libro/platon-minos/muestra/">
+<meta property="og:image" content="https://talcaldeg.github.io/fenix/img/portadas/og/platon-minos.jpg">
+<!-- Generada por herramientas/gen_estaticos.js desde muestras/ (herramientas/muestras.py). No editar a mano. -->
+<style>
+  :root{color-scheme:light dark; --bg:#faf6ef; --card:#fffdf8; --line:#e4d8c4; --ink:#2a1f1a; --muted:#6e5d50; --vino:#6b1d24; --oro:#8a5d14; --acento:#6b1d24; --acento-ink:#fff8ec; --chip:#efe4d2}
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#16110f; --card:#231b17; --line:#3a2e27; --ink:#f2e9dc; --muted:#bfae9c; --vino:#d26a72; --oro:#e8b04a; --acento:#e8b04a; --acento-ink:#1d1206; --chip:#2e241e}}
+  :root[data-theme="dark"]{--bg:#16110f; --card:#231b17; --line:#3a2e27; --ink:#f2e9dc; --muted:#bfae9c; --vino:#d26a72; --oro:#e8b04a; --acento:#e8b04a; --acento-ink:#1d1206; --chip:#2e241e}
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--ink); font:17px/1.65 var(--letra)}
+  a{color:var(--vino)}
+  a,button{-webkit-tap-highlight-color:transparent}
+  a:active,button:active{opacity:.7}
+  .wrap{max-width:1040px; margin:0 auto; padding:0 16px}
+  header{border-bottom:1px solid var(--line)}
+  .barra{display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:60px}
+  .marca{display:flex; align-items:center; gap:10px; color:var(--ink); text-decoration:none; font-weight:700; font-size:19px}
+  .pildora{border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:999px; min-height:40px; padding:6px 14px; font:600 15px/1.33 var(--letra); font-size-adjust:.46; cursor:pointer}
+  /* Lupa: abre un buscador que lleva a la biblioteca filtrada (index.html lee ?q=). */
+  .ajustes{display:flex; align-items:center; gap:6px}
+  /* El buscador cuelga de la barra y no de la lupa: en el celular no se sale por la izquierda. */
+  .barra{position:relative} details.buscar{position:static}
+  details.buscar summary{list-style:none; display:inline-flex; align-items:center; justify-content:center; padding:6px 11px}
+  details.buscar summary::-webkit-details-marker{display:none}
+  details.buscar summary svg{width:18px; height:18px}
+  details.buscar form{position:absolute; right:16px; top:calc(100% - 4px); z-index:20; display:flex; gap:8px; width:min(380px,calc(100vw - 32px)); padding:10px; background:var(--card); border:1px solid var(--line); border-radius:12px; box-shadow:0 8px 28px rgba(0,0,0,.18)}
+  details.buscar input{flex:1 1 auto; min-width:0; padding:10px 12px; border:1px solid var(--line); border-radius:10px; background:var(--bg); color:var(--ink); font:16px/1.3 var(--letra); font-size-adjust:.46}
+  details.buscar .btn{min-height:0; padding:10px 14px; font-size:15px; cursor:pointer}
+  main.wrap{padding-top:28px; padding-bottom:48px}
+  /* Escritorio: portada grande y descargas fijas a la izquierda, texto a la derecha. Celular: título, portada, descargas y texto. */
+  .ficha{display:grid; grid-template-columns:320px minmax(0,1fr); grid-template-areas:"lado cabeza" "lado cuerpo"; column-gap:44px; align-items:start}
+  .ficha .lado{grid-area:lado; position:sticky; top:20px} .ficha .cabeza{grid-area:cabeza} .ficha .cuerpo{grid-area:cuerpo; max-width:640px}
+  .ficha .lado .botones{flex-direction:column} .ficha .lado .btn{justify-content:center; text-align:center}
+  @media (max-width:760px){.ficha{grid-template-columns:1fr; grid-template-areas:"cabeza" "lado" "cuerpo"} .ficha .lado{position:static} .ficha img{max-width:150px} .ficha .lado .botones{flex-direction:row}}
+  .ficha img{width:100%; height:auto; aspect-ratio:2/3; object-fit:cover; border-radius:10px; background:var(--chip)}
+  h1{font-size:clamp(28px,5vw,38px); line-height:1.15; margin:0 0 8px}
+  h1 .sub{display:block; margin-top:6px; font:600 16px/1.4 var(--letra); font-size-adjust:.46; color:var(--muted)}
+  h2{font-size:20px; margin:28px 0 8px}
+  .meta{font:15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted); margin:0 0 14px}
+  .botones{display:flex; flex-wrap:wrap; gap:10px; margin:18px 0 8px}
+  .btn{display:inline-flex; align-items:center; min-height:46px; padding:10px 18px; border-radius:10px; font:600 16px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none; border:1px solid var(--line); background:var(--card); color:var(--ink)}
+  .btn.prim{background:var(--acento); color:var(--acento-ink); border-color:transparent}
+  .sello{display:inline-block; margin:0 0 10px; padding:1px 10px; border:1.5px solid var(--oro); border-radius:999px; color:var(--oro); font:700 13px/1.33 var(--letra); font-size-adjust:.46}
+  .sello.exclusivo{background:var(--oro); color:var(--bg); border-color:var(--oro)}
+  .aviso{font:15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted); margin:6px 0 0}
+  .aviso:empty{display:none}
+  .ayuda{font:15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted); background:var(--chip); border-radius:10px; padding:10px 14px; margin:8px 0 0}
+  blockquote{margin:0 0 20px; padding:2px 0 2px 16px; border-left:3px solid var(--oro); font-style:italic; line-height:1.6}
+  details.citas summary{cursor:pointer; font:600 15px/1.33 var(--letra); font-size-adjust:.46; color:var(--vino); margin-bottom:14px}
+  .circ{display:inline-flex; gap:4px; vertical-align:middle; margin-right:8px}
+  .circ i{width:12px; height:12px; border-radius:50%; border:1px solid var(--muted); opacity:.45}
+  .circ i.on{background:var(--oro); border-color:var(--oro); opacity:1}
+  /* Enlaces (28-nov-2026, él: «están muy feos los subrayados»): en la prosa, subrayado fino, separado de la letra y
+     tenue, que toma el color entero al pasar el mouse; en listas de títulos, sin subrayado en reposo. */
+  a{text-decoration-thickness:1px; text-underline-offset:.22em; text-decoration-color:color-mix(in srgb, currentColor 35%, transparent); transition:text-decoration-color .15s}
+  a:hover{text-decoration-color:currentColor}
+  ul.parecidos{list-style:none; padding:0; margin:0 0 8px; border-top:1px solid var(--line)}
+  ul.parecidos li{margin:0; padding:9px 0; border-bottom:1px solid var(--line); color:var(--muted); font-size:16px; line-height:1.4}
+  ul.parecidos a{font-weight:600; font-size:17px; text-decoration:none}
+  ul.parecidos a:hover{text-decoration:underline}
+  p.ver-seccion{margin:10px 0 0}
+  p.ver-seccion a{font:600 16px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none}
+  p.ver-seccion a:hover{text-decoration:underline}
+  .creditos{margin-top:28px; padding-top:14px; border-top:1px solid var(--line)}
+  .creditos .meta{margin:0 0 6px; font-size:14px}
+  .creditos a{color:inherit}
+
+  footer{border-top:1px solid var(--line); padding:40px 0 26px; color:var(--muted); font:14px/1.55 var(--letra); font-size-adjust:.46}
+  footer a.auspicio{display:inline-flex; align-items:center; gap:6px; vertical-align:bottom} footer a.auspicio img{border-radius:4px; flex:none}
+  footer button.enlace{background:none; border:0; padding:0; font:inherit; color:inherit; text-decoration:underline; cursor:pointer}
+  footer .pie-cols{display:grid; grid-template-columns:minmax(0,1.7fr) minmax(0,1fr) minmax(0,1fr); gap:28px 48px; padding-bottom:28px}
+  footer .pie-logo{display:inline-flex; align-items:center; gap:10px; font:600 21px/1.2 var(--letra); text-decoration:none}
+  footer .pie-logo img{flex:none}
+  footer .pie-marca p{margin:12px 0 16px; max-width:38ch}
+  footer .pie-red{display:inline-flex; align-items:center; gap:8px; padding:7px 15px 7px 11px; border:1px solid rgba(233,194,106,.5); border-radius:999px; text-decoration:none; font-weight:500; transition:background .15s}
+  footer .pie-red:hover{background:rgba(233,194,106,.14)}
+  footer .pie-red svg{flex:none}
+  footer .pie-tit{margin:4px 0 12px; font:600 15px/14px var(--letra); font-size-adjust:.46; letter-spacing:.14em; font-variant-caps:all-small-caps; opacity:.7}
+  footer .pie-col ul{list-style:none; margin:0; padding:0; display:grid; gap:7px}
+  /* Ningún enlace del pie va subrayado en reposo (el botón «Instalar como app» y Verum Data lo estaban); solo al pasar. */
+  footer a, footer button.enlace{text-decoration:none} footer a:hover, footer button.enlace:hover{text-decoration:underline}
+  footer .pie-base{display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px 28px; border-top:1px solid rgba(233,194,106,.22); padding-top:18px; font-size:13px}
+  footer .pie-base p{margin:0; opacity:.85} footer .pie-base p:first-child{max-width:68ch}
+  @media (max-width:720px){ footer .pie-cols{grid-template-columns:1fr 1fr; gap:26px 24px} footer .pie-marca{grid-column:1 / -1} }
+  
+  /* Menú de la biblioteca (mismas reglas que index.html): en una fila sobre 960 px y bajo «Menú» en el celular. */
+  nav.menu{display:flex; align-items:center; gap:2px; white-space:nowrap; margin-left:auto}
+  nav.menu a, nav.menu summary{font:15px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none; color:var(--muted); padding:6px 10px; border-radius:8px}
+  nav.menu a:hover, nav.menu summary:hover{color:var(--ink); background:var(--chip)}
+  .mas{position:relative} .mas summary{list-style:none; cursor:pointer} .mas summary::-webkit-details-marker{display:none} .mas summary::after{content:" ▾"; font-size:12px}
+  .mas .sub{position:absolute; right:0; top:calc(100% + 6px); z-index:30; min-width:190px; display:flex; flex-direction:column; gap:2px; padding:6px; background:var(--card); border:1px solid var(--line); border-radius:10px; box-shadow:0 8px 28px rgba(0,0,0,.18)}
+  .ajustes-nav{display:flex; gap:6px; margin-left:10px}
+  a.pildora{display:inline-flex; align-items:center; text-decoration:none}
+  #btnMenu{display:none}
+  @media (max-width:960px){
+    #btnMenu{display:inline-block}
+    nav.menu{display:none; position:absolute; left:0; right:0; top:100%; z-index:25; background:var(--bg); border-bottom:1px solid var(--line); padding:8px 16px 12px; flex-direction:column; align-items:stretch}
+    nav.menu.abierto{display:flex}
+    .mas .sub{position:static; box-shadow:none; border:0; padding:0 0 0 12px; background:transparent}
+    .ajustes-nav{margin:8px 0 0; padding-top:12px; border-top:1px solid var(--line)}
+  }
+  /* Ambiente de biblioteca, igual que index.html (9-nov-2026): papel y tinta, cabecera y pie de nogal, EB Garamond.
+     La paleta y las texturas se toman de index.html (PALETA), para no tener dos copias. */
+  
+  :root{
+    color-scheme: light dark;
+    --bg:#f6f0e1; --bg2:#ede4cf; --card:#fbf7ec; --line:#dccfb3; --ink:#1e2230; --muted:#5a4c3e;
+    --vino:#7a1f2b; --oro:#7a5a14; --acento:#7a1f2b; --acento-ink:#fbf3e2; --chip:#ebe0c8;
+    /* Etiquetas de tarjeta: EPUB lleno, «Recomendado» con filete de --oro y «Edición Fénix» en --ed, cada una de su
+       color, de día y de noche (de noche el EPUB va en pergamino: todo en dorado no dejaba ver cuál era cuál). */
+    --epub:var(--acento); --epub-ink:var(--acento-ink); --ed:#8a3a12;
+    --ok:#2f6b3a; --sombra:0 1px 2px rgba(60,40,20,.12), 0 10px 24px -12px rgba(60,40,20,.35);
+    --c-lectura:#6b1d24; --c-oracion:#2c4a6e; --c-novela:#3f5a2e;
+    --c-teatro:#5a3a6b; --c-poesia:#7a4a1f; --c-ensayo:#3d4a52;
+    --cabecera:#2f1d12; --cabecera-2:#22140b; --en-madera:#d8c6a0; --en-madera-2:#f3e6c4; --laton:#d9a441; --filete:#8a6a2a;
+    --repisa:#6b4226; --repisa-luz:#8f5e39; --repisa-2:#4a2c18; --zocalo:#2f1d12; --zocalo-2:#1f1209;
+    --letra:"EB Garamond",Georgia,"Iowan Old Style","Palatino Linotype",serif;
+    /* Texturas en SVG incrustado (ruido de feTurbulence): grano de papel al ~5 % y veta de madera; no se descarga nada. */
+    --papel:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35  0 0 0 0 .25  0 0 0 0 .12  0 0 0 .11 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+    /* Fondo de página (20-nov-2026): papel verjurado en claro (manchas de tono, fibras a lo largo y puntizones
+       horizontales, como el papel de los libros antiguos) y cuero en oscuro. Tesela de 480 px. Sin corondeles: filetes
+       verticales rectos y parejos cada 160 px se leían como rayas de papel mural, no como papel. */
+    --fondo-papel:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.005' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45  0 0 0 0 .32  0 0 0 0 .15  0 0 0 .16 0'/%3E%3C/filter%3E%3Cfilter id='h'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.025 .5' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .4  0 0 0 0 .3  0 0 0 0 .15  0 0 0 .08 0'/%3E%3C/filter%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35  0 0 0 0 .25  0 0 0 0 .12  0 0 0 .1 0'/%3E%3C/filter%3E%3Cpattern id='v' width='480' height='5' patternUnits='userSpaceOnUse'%3E%3Crect y='4' width='480' height='1' fill='%23705030' fill-opacity='.022'/%3E%3C/pattern%3E%3Crect width='100%25' height='100%25' filter='url(%23h)'/%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3Crect width='100%25' height='100%25' fill='url(%23v)'/%3E%3C/svg%3E");
+    --fondo-cuero:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.006' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .6  0 0 0 0 .42  0 0 0 0 .25  0 0 0 .09 0'/%3E%3C/filter%3E%3Cfilter id='o'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.5' numOctaves='1' seed='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.3 -.62'/%3E%3C/filter%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 .9  0 0 0 0 .75  0 0 0 .08 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23o)' opacity='.55'/%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+    --fondo:var(--fondo-papel); --resplandor:rgba(214,140,40,.24);
+    --papel-osc:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .9  0 0 0 0 .75  0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+    /* Nogal: tabla dibujada por herramientas/madera.py (anillos, poros y tono; empalma por los cuatro lados). Se tiñe
+       con --tinte-* según dónde va y el modo. gen_estaticos.js antepone la base de cada página a url("../../../img/. */
+    --veta:url("../../../img/madera/nogal.webp"); --veta-tam:1200px 200px;
+    --tinte-cab:rgba(30,15,6,.50); --tinte-pie:rgba(22,11,4,.60); --tinte-repisa:rgba(40,20,8,.10);
+    /* Cabecera: arriba se funde con --cabecera (el theme-color de la barra del celular, sin corte) y abajo, una moldura. */
+    --madera-cab:linear-gradient(180deg,var(--cabecera) 0,rgba(0,0,0,0) 14px), linear-gradient(0deg,rgba(255,226,180,.10) 0,rgba(255,226,180,0) 3px),
+                 linear-gradient(var(--tinte-cab),var(--tinte-cab)), var(--veta) 0 0/var(--veta-tam), var(--cabecera);
+    --madera-pie:linear-gradient(180deg,rgba(255,226,180,.08) 0,rgba(0,0,0,0) 4px), linear-gradient(var(--tinte-pie),var(--tinte-pie)),
+                 var(--veta) -300px -60px/var(--veta-tam), var(--zocalo);
+    --grano:var(--papel); --luz:linear-gradient(transparent,transparent);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
+      --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
+    --epub:#d8c6a0; --epub-ink:#1b1206; --ed:var(--vino);
+      --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
+      --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
+      --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
+      --cabecera:#1e130b; --cabecera-2:#140c06; --repisa:#4a2c18; --repisa-luz:#6b4226; --repisa-2:#2e1a0d; --zocalo:#1e130b; --zocalo-2:#120a05;
+      --tinte-cab:rgba(12,6,2,.68); --tinte-pie:rgba(10,5,2,.74); --tinte-repisa:rgba(14,7,3,.18);
+      --grano:var(--papel-osc); --luz:radial-gradient(ellipse 900px 520px at 50% -80px,rgba(217,164,65,.09),transparent 70%);
+      --fondo:var(--fondo-cuero); --resplandor:rgba(232,140,50,.3);
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
+    --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
+    --epub:#d8c6a0; --epub-ink:#1b1206; --ed:var(--vino);
+    --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
+    --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
+    --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
+    --cabecera:#1e130b; --cabecera-2:#140c06; --repisa:#4a2c18; --repisa-luz:#6b4226; --repisa-2:#2e1a0d; --zocalo:#1e130b; --zocalo-2:#120a05;
+      --tinte-cab:rgba(12,6,2,.68); --tinte-pie:rgba(10,5,2,.74); --tinte-repisa:rgba(14,7,3,.18);
+    --grano:var(--papel-osc); --luz:radial-gradient(ellipse 900px 520px at 50% -80px,rgba(217,164,65,.09),transparent 70%);
+    --fondo:var(--fondo-cuero); --resplandor:rgba(232,140,50,.3);
+  }
+  
+  body{font-family:var(--letra); font-size-adjust:.46; font-variant-numeric:oldstyle-nums proportional-nums; font-kerning:normal;
+       background:var(--luz) no-repeat, var(--grano) 0 0/180px 180px repeat, var(--bg)}
+  h1,h2{font-weight:600} h2{font-weight:500}
+  header{background:var(--madera-cab);
+         border-bottom:2px solid var(--filete); box-shadow:0 6px 14px -8px rgba(40,20,5,.55)}
+  header .marca{color:var(--en-madera-2); font-weight:600; font-size:21px}
+  nav.menu a, nav.menu summary{font:500 17px/1.25 var(--letra); font-size-adjust:.46; color:var(--en-madera)}
+  nav.menu a:hover, nav.menu summary:hover{color:#fbf1d8; background:rgba(243,230,196,.10); box-shadow:inset 0 -2px 0 var(--laton)}
+  .mas .sub a{color:var(--muted)} .mas .sub a:hover{color:var(--ink); background:var(--chip); box-shadow:none}
+  header .pildora{font:600 16px/1 var(--letra); font-size-adjust:.46; background:rgba(243,230,196,.06); border-color:rgba(243,230,196,.28); color:var(--en-madera-2)}
+  /* «English» es un enlace dentro de nav.menu: sin esto heredaba el radio de 8 px y la letra de los enlaces del menú
+     y no se veía como la píldora de index.html (9-nov-2026). */
+  header nav.menu a.pildora{border-radius:999px; padding:6px 14px; font:600 16px/1 var(--letra); font-size-adjust:.46; color:var(--en-madera-2)}
+  header nav.menu a.pildora:hover{background:rgba(243,230,196,.06); box-shadow:none; border-color:var(--laton)}
+  header details.buscar summary{color:var(--en-madera-2)}
+  @media (max-width:960px){
+    nav.menu{background:linear-gradient(rgba(0,0,0,.18),rgba(0,0,0,.18)), var(--madera-cab); border-bottom:2px solid var(--filete)}
+    .mas .sub a{color:var(--en-madera)} .mas .sub a:hover{color:#fbf1d8; background:rgba(243,230,196,.10)}
+    .ajustes-nav{border-top-color:rgba(243,230,196,.2)}
+  }
+  .btn{font:600 17px/1.2 var(--letra); font-size-adjust:.46; border-radius:6px}
+  .ficha img{border-radius:2px 5px 5px 2px; box-shadow:0 1px 1px rgba(30,15,5,.25), 0 12px 18px -10px rgba(30,15,5,.55)}
+  footer{background:var(--madera-pie); color:var(--en-madera); border-top:3px solid var(--filete)}
+  footer a, footer nav a{color:#e9c26a}
+  .lectura{max-width:680px; margin:0 auto}
+  .lectura .volver{display:inline-block; margin:0 0 18px; font:600 15px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none}
+  .lectura .meta{margin-bottom:28px}
+  .texto{font-size:19px; line-height:1.75; hyphens:auto; -webkit-hyphens:auto; overflow-wrap:break-word}
+  .texto p{margin:0 0 1em}
+  .texto h2,.texto h3,.texto h4,.texto h5,.texto h6{text-align:center; hyphens:manual; -webkit-hyphens:manual; line-height:1.35; margin:2em 0 1em; font-size:22px}
+  .texto h3,.texto h4,.texto h5,.texto h6{font-size:19px}
+  .texto blockquote{font-style:normal; border-left-color:var(--line)}
+  .texto pre{white-space:pre-wrap; font:inherit}
+  .texto hr{border:0; text-align:center; margin:2em 0} .texto hr::after{content:"⁂"; color:var(--muted)}
+  .texto figure{margin:1.5em 0; text-align:center} .texto figure img{max-width:100%; height:auto; border-radius:6px}
+  .texto figcaption{margin-top:6px; font:italic 15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted)}
+  /* Los dibujos con fondo transparente (El principito) son negros: en modo oscuro van sobre papel claro. */
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .texto figure img{background:#faf6ef; padding:8px}}
+  :root[data-theme="dark"] .texto figure img{background:#faf6ef; padding:8px}
+  .fin{margin-top:40px; padding:20px; border:1px solid var(--line); border-radius:12px; background:var(--card)}
+  .fin p{margin:0; font:16px/1.5 var(--letra); font-size-adjust:.46}
+</style>
+</head>
+<body>
+<header><div class="wrap barra"><a class="marca" href="../../../"><img src="../../../img/favicon.svg" alt="" width="28" height="28">Proyecto Fénix</a><button class="pildora" id="btnTema" type="button" aria-label="Cambiar a modo claro u oscuro" title="Cambiar a modo claro u oscuro">◐</button></div></header>
+<main class="wrap"><article class="lectura">
+  <a class="volver" id="volver" href="../">← Volver a la ficha del libro</a>
+  <h1>Minos<span class="sub">Primeras páginas</span></h1>
+  <p class="meta">Atribuido a Platón (diálogo apócrifo) · Antigüedad clásica</p>
+  <div class="texto">
+<h2>Argumento</h2>
+<p>Este diálogo no deja de tener analogía con el <em>Hiparco</em>. Los interlocutores son también Sócrates y un amigo anónimo; y el título se toma también de un personaje que solo indirecta y accidentalmente figura en él, que es Minos, alabado quizá con exageración y presentado como el legislador por excelencia. Se presume también que el autor sea Simón el Socrático. El asunto es diferente, es la ley; pero es tratado con la misma debilidad. La ley no es lo que es legítimo, como la vista no es lo que es visto. La ley es una resolución del Estado, un juicio del Estado, un juicio verdadero. Siendo un juicio verdadero, la ley puede definirse el descubrimiento de lo que existe o de la realidad. No variando la realidad, la ley no varía. Las leyes variables no son leyes, sino errores del espíritu humano. He aquí una doctrina que vale bien poco, sobre todo si se traen a la memoria el <em>Político</em>, la <em>República</em> y las <em>Leyes</em>.</p>
+<h2>Minos</h2>
+<p>Sócrates y un amigo.</p>
+<p><strong>Sócrates.</strong> ¿Cómo definiremos la ley?</p>
+<p><strong>El amigo.</strong> ¿De qué ley quieres hablar?</p>
+<p><strong>Sócrates.</strong> Pues qué; ¿una ley difiere de otra ley en tanto que ley? Fíjate en lo que te pregunto. Si te preguntase qué es el oro, y me respondieses que de qué oro hablaba, me parece que tu pregunta no estaría en su lugar; porque el oro en nada difiere del oro, en tanto que oro, ni la piedra de la piedra en tanto que piedra. Pues de igual modo la ley no difiere en manera alguna de la ley, y todas las leyes son de la misma esencia; cada ley es igualmente ley y no esta más y aquella menos. Y así lo que yo te pregunto es: ¿Qué es la ley en general? Si tienes una respuesta preparada, dímela.</p>
+<p><strong>El amigo.</strong> ¿Y qué puede ser la ley, Sócrates, sino lo que es legítimo?</p>
+<p><strong>Sócrates.</strong> Entonces, ¿te parecerá que la palabra es lo que es hablado? ¿o la vista lo que es visto? ¿o el oído lo que es escuchado? ¿o acaso la vista es una cosa y lo visto otra, el oído una cosa y lo escuchado otra, y lo mismo la ley una cosa y lo que es legítimo otra? Veamos qué dices a esto.</p>
+<p><strong>El amigo.</strong> Ahora me parece que son cosas diferentes.</p>
+<p><strong>Sócrates.</strong> ¿Luego la ley no es lo que es legítimo?</p>
+<p><strong>El amigo.</strong> No me parece que lo sea.</p>
+<p><strong>Sócrates.</strong> ¿Pues entonces qué es la ley? Procedamos a examinar esta cuestión del siguiente modo. Si alguno, valiéndose de los ejemplos que acabamos de citar, nos dijese: Puesto que aseguráis que por la vista se ve lo que es visto, ¿qué es esta vista que nos hace ver? nosotros responderíamos, que es un sentido que, por el ministerio de los ojos, nos revela los colores. Y si nos volviese a preguntar: puesto que es por medio del oído como se oye lo que es oído, ¿qué es este oído? nosotros responderíamos, que es un sentido que, por el ministerio de las orejas, nos revela los sonidos. De la misma manera si se nos preguntase: puesto que es por medio de la ley como se establece lo que es legítimo, ¿qué es la ley? ¿Es una especie de sentido que nos revela lo que es legítimo, así como aprendemos lo que naturalmente puede ser aprendido por medio de la ciencia, que nos lo revela? ¿Es un descubrimiento como aquellos mediante los que descubrimos todo lo que nos es dado descubrir? Por ejemplo, nosotros descubrimos lo que es sano y lo que es insalubre por la medicina; y lo que piensan los dioses, como dicen los adivinos, por la adivinación; porque el arte es propiamente un descubrimiento; ¿no es así?</p>
+<p><strong>El amigo.</strong> Ciertamente.</p>
+<p><strong>Sócrates.</strong> Pues bien, ¿por medio de cuál de estas ideas definiremos la ley?</p>
+<p><strong>El amigo.</strong> Las resoluciones del gobierno y sus decretos: esto me parece que es la ley. ¿Qué otra cosa puede ser? Nada se arriesga por tanto respondiendo a tu pregunta, que la ley en general es la resolución del Estado.</p>
+<p><strong>Sócrates.</strong> Al parecer dices que la ley es una opinión del Estado.</p>
+<p><strong>El amigo.</strong> Sí.</p>
+<p><strong>Sócrates.</strong> Quizá tienes razón en decirlo, pero sabremos mejor a qué atenernos procediendo de esta manera. ¿Hay hombres a quienes llamas sabios?</p>
+<p><strong>El amigo.</strong> Sí.</p>
+<p><strong>Sócrates.</strong> Los sabios ¿no son sabios a causa de la sabiduría?</p>
+<p><strong>El amigo.</strong> Sin duda.</p>
+<p><strong>Sócrates.</strong> Los justos ¿son justos a causa de la justicia?</p>
+<p><strong>El amigo.</strong> Seguramente.</p>
+<p><strong>Sócrates.</strong> Los observadores de la ley ¿no son observadores de la ley a causa de la ley?</p>
+<p><strong>El amigo.</strong> Sí.</p>
+<p><strong>Sócrates.</strong> Y los infractores de la ley ¿son infractores de la ley a causa de la ilegalidad?</p>
+<p><strong>El amigo.</strong> Sí.</p>
+<p><strong>Sócrates.</strong> ¿Pero los infractores de la ley son injustos?</p>
+<p><strong>El amigo.</strong> Injustos.</p>
+<p><strong>Sócrates.</strong> ¿No son cosas bellas la justicia y la ley?</p>
+<p><strong>El amigo.</strong> En efecto.</p>
+<p><strong>Sócrates.</strong> ¿Y cosas muy feas la injusticia y la ilegalidad?</p>
+<p><strong>El amigo.</strong> Sí.</p>
+<p><strong>Sócrates.</strong> Las unas son la salud del Estado y de todo lo que existe; las otras son su ruina y su trastorno.</p>
+<p><strong>El amigo.</strong> Sí.</p>
+<p><strong>Sócrates.</strong> Luego es preciso considerar la ley como una cosa realmente bella y buscarla como un bien.</p>
+<p><strong>El amigo.</strong> Necesariamente, así debe de hacerse.</p>
+<p><strong>Sócrates.</strong> ¿No hemos dicho que la ley es la resolución del Estado?</p>
+<p><strong>El amigo.</strong> Así lo hemos dicho.</p>
+<p><strong>Sócrates.</strong> Y qué, ¿no hay resoluciones buenas y malas?</p>
+<p><strong>El amigo.</strong> Las hay.</p>
+<p><strong>Sócrates.</strong> Pero la ley no puede ser mala.</p>
+<p><strong>El amigo.</strong> No, ciertamente.</p>
+<p><strong>Sócrates.</strong> Luego no es exacto responder sencillamente, como lo hemos hecho, que la ley es una resolución del Estado.</p>
+<p><strong>El amigo.</strong> Así me lo parece.</p>
+<p><strong>Sócrates.</strong> Es contrario al buen sentido, que la ley sea una mala resolución.</p>
+<p><strong>El amigo.</strong> Ciertamente.</p>
+<p><strong>Sócrates.</strong> Sin embargo, a mí me parece, que la ley es una cierta opinión. Y no siendo la ley una mala opinión, es de toda necesidad que sea buena, puesto que es una opinión.</p>
+<p><strong>El amigo.</strong> Sí.</p>
+<p><strong>Sócrates.</strong> ¿Pero qué es una buena opinión? ¿no es la que está fundada en la verdad?</p>
+<p><strong>El amigo.</strong> Sí.</p>
+<p><strong>Sócrates.</strong> Y la opinión fundada en la verdad, ¿no es un descubrimiento de la realidad?</p>
+<p><strong>El amigo.</strong> Lo es, en efecto.</p>
+<p><strong>Sócrates.</strong> Luego la ley es el descubrimiento de la realidad.</p>
+<p><strong>El amigo.</strong> Siendo la ley el descubrimiento de la realidad, ¿en qué consiste, Sócrates, que no nos gobernamos por las mismas leyes en las mismas circunstancias después de haber descubierto la realidad?</p>
+<p><strong>Sócrates.</strong> La ley siempre es el descubrimiento de la realidad. Si los hombres no se gobiernan siempre por las mismas leyes, como parece suceder, consiste en que no son siempre capaces de descubrir el objeto de la ley, la realidad. Pero examinemos ahora si debe admitirse como cierto que nosotros hemos tenido siempre la misma ley o la hemos mudado, y si todos los pueblos tienen las mismas leyes o si las tienen diferentes.</p>
+<p><strong>El amigo.</strong> He aquí un punto difícil de decidir, Sócrates. Es claro que un pueblo no tiene siempre las mismas leyes, y que los distintos pueblos las tienen diferentes. Así entre nosotros no hay ley que ordene inmolar hombres a los dioses, y antes por el contrario, se tendría por una impiedad. Los cartagineses inmolan víctimas de esta clase y es entre ellos una práctica piadosa prescrita por las leyes, llegando algunos hasta sacrificar sus propios hijos a Saturno, como quizá habrás oído decir. Pero no son solo los bárbaros los que tienen distintas leyes. Los habitantes de Liceo y los descendientes de Atamante ¡qué clase de sacrificios hacen y son griegos! En nuestra misma patria no ignoras las leyes que en otro tiempo se observaban en los funerales; no se esperaba a que fuese enterrado el cadáver para inmolar las víctimas y hacer venir las mujeres encargadas de ofrecer libaciones. En una época más remota se enterraban los muertos en sus propias casas. Nada de esto hacemos nosotros ahora. Podrían citarse mil ejemplos semejantes, porque es inmenso el número de las pruebas que justifican que ni los pueblos ni los individuos se gobiernan por leyes idénticas.</p>
+<p><strong>Sócrates.</strong> Puede muy bien suceder, mi excelente amigo, que tengas razón; por mi parte lo ignoro. Pero si es cosa que vas a pronunciar largos discursos sobre tu modo de pensar en esta materia, y yo hago lo mismo, jamás nos pondremos de acuerdo, o mucho me engaño. Por el contrario, si ambos nos fijamos en un mismo punto, podremos entendernos. Y así, si lo prefieres, dirígeme preguntas, o si te parece mejor, respóndeme tú.</p>
+<p><strong>El amigo.</strong> Sócrates, estoy dispuesto a responder a lo que quieras.</p>
+<p><strong>Sócrates.</strong> Pues bien; ¿qué crees tú? ¿Lo justo es injusto y lo injusto justo, o bien lo justo es justo y lo injusto injusto?</p>
+<p><strong>El amigo.</strong> Sin duda lo justo es justo y lo injusto injusto.</p>
+<p><strong>Sócrates.</strong> ¿No creen lo mismo todos los hombres?</p>
+<p><strong>El amigo.</strong> Sí.</p>
+<p><strong>Sócrates.</strong> ¿También los persas?</p>
+<p><strong>El amigo.</strong> También los persas.</p>
+<p><strong>Sócrates.</strong> ¿Y siempre?</p>
+<p><strong>El amigo.</strong> Siempre.</p>
+<p><strong>Sócrates.</strong> ¿Se cree en este país, que lo que pesa más es más pesado, y que lo que pesa menos es más ligero? ¿o bien sucede todo lo contrario?</p>
+<p><strong>El amigo.</strong> Nada de eso; lo que pesa más es más pesado, y lo que pesa menos es más ligero.</p>
+<p><strong>Sócrates.</strong> ¿Y lo mismo en Cartago y en Liceo?</p>
+<p><strong>El amigo.</strong> Sí.</p>
+<p><strong>Sócrates.</strong> Lo bello, a lo que parece, se encuentra bello en todas partes, y lo feo feo; y en ninguna parte se encuentra lo feo bello, ni lo bello feo.</p>
+<p><strong>El amigo.</strong> Sin duda.</p>
+<p><strong>Sócrates.</strong> ¿No se cree en todos los países, que lo que es es lo que es, y no lo que no es?</p>
+<p><strong>El amigo.</strong> Así me parece.</p>
+<p><strong>Sócrates.</strong> Luego el que se engaña sobre lo que es, se engaña sobre lo que es legítimo.</p>
+<p><strong>El amigo.</strong> Conforme a lo que tú dices, Sócrates, las cosas legítimas son siempre las mismas para nosotros y para los demás países. Pero cuando considero en mis adentros, que no cesamos de hacer y deshacer nuestras leyes, no puedo persuadirme de que suceda de esa manera.</p>
+<p><strong>Sócrates.</strong> Eso consiste quizá en que no consideras, que en medio de todas estas transformaciones la ley subsiste la misma. Pero sigue con atención mi razonamiento. ¿Has leído por casualidad alguna obra sobre el tratamiento de las enfermedades?</p>
+<p><strong>El amigo.</strong> La he leído.</p>
+<p><strong>Sócrates.</strong> ¿Sabes a qué arte pertenece esta clase de escritos?</p>
+<p><strong>El amigo.</strong> Sé que pertenece a la medicina.</p>
+<p><strong>Sócrates.</strong> Luego llamas médicos a los versados en este arte.</p>
+<p><strong>El amigo.</strong> Así los llamo.</p>
+<p><strong>Sócrates.</strong> Y los hombres versados en este arte ¿tienen todos las mismas reglas o tiene cada uno reglas diferentes?</p>
+<p><strong>El amigo.</strong> Yo creo que las mismas.</p>
+<p><strong>Sócrates.</strong> ¿Son solo los griegos los que forman el mismo juicio acerca de las cosas que saben, o también los bárbaros concuerdan igualmente entre sí y con los griegos?</p>
+<p><strong>El amigo.</strong> Es imprescindible que los que saben coincidan en los mismos juicios, sean griegos o bárbaros.</p>
+<p><strong>Sócrates.</strong> Bien contestado. ¿Y eso sucede siempre?</p>
+<p><strong>El amigo.</strong> Sí, siempre.</p>
+<p><strong>Sócrates.</strong> ¿Pero los médicos no escriben sobre la salud lo que juzgan que es verdadero?</p>
+<p><strong>El amigo.</strong> Sí.</p>
+<p><strong>Sócrates.</strong> Luego los escritos de los médicos sobre la medicina son las leyes de la medicina.</p>
+<p><strong>El amigo.</strong> En efecto.</p>
+<p><strong>Sócrates.</strong> Y los escritos sobre la agricultura son las leyes de la agricultura.</p>
+<p><strong>El amigo.</strong> Sí.</p>
+<p><strong>Sócrates.</strong> ¿Quiénes son los que escriben sobre la jardinería y trazan sus reglas?</p>
+<p><strong>El amigo.</strong> Los jardineros.</p>
+<p><strong>Sócrates.</strong> Estas son las leyes de la jardinería.</p>
+<p><strong>El amigo.</strong> Sí.</p>
+<p><strong>Sócrates.</strong> ¿Emanan de gentes que entienden en esto de arreglar jardines?</p>
+<p><strong>El amigo.</strong> Necesariamente.</p>
+<p><strong>Sócrates.</strong> ¿Son solo los jardineros los inteligentes en esto?</p>
+<p><strong>El amigo.</strong> Sin duda.</p>
+<p><strong>Sócrates.</strong> ¿Quiénes son los que escriben sobre la preparación de las viandas y trazan las reglas correspondientes?</p>
+<p><strong>El amigo.</strong> Los cocineros.</p>
+<p><strong>Sócrates.</strong> Luego esas son las leyes de la cocina.</p>
+<p><strong>El amigo.</strong> En efecto.</p>
+<p><strong>Sócrates.</strong> Emanan probablemente de gentes que entienden en la preparación de manjares.</p>
+<p><strong>El amigo.</strong> Sin duda.</p>
+<p><strong>Sócrates.</strong> ¿Pero son los cocineros los que entienden de esto?</p>
+<p><strong>El amigo.</strong> Son los cocineros.</p>
+<p><strong>Sócrates.</strong> Sea así. ¿Quiénes son los que escriben sobre la administración de los Estados y trazan las reglas de la misma? ¿No emanan de los que entienden en el gobierno de los Estados?</p>
+<p><strong>El amigo.</strong> Es cierto, a mi entender.</p>
+<p><strong>Sócrates.</strong> ¿Hay otros que entiendan en esto como no sean los hombres políticos y los reyes?</p>
+<p><strong>El amigo.</strong> No, no hay otros.</p>
+<p><strong>Sócrates.</strong> Estos escritos políticos, que se llaman leyes, son por lo tanto escritos de reyes y de hombres de bien.</p>
+<p><strong>El amigo.</strong> Es verdad.</p>
+<p><strong>Sócrates.</strong> Pero los hombres entendidos ¿pueden escribir diferentemente sobre las mismas cosas?</p>
+<p><strong>El amigo.</strong> No.</p>
+<p><strong>Sócrates.</strong> Ni establecerán tampoco leyes diferentes en unas mismas circunstancias.</p>
+<p><strong>El amigo.</strong> No, ciertamente.</p>
+<p><strong>Sócrates.</strong> Y si vemos a algunos obrar de esta manera ¿qué diremos que son al hacerlo así, sabios o ignorantes?</p>
+<p><strong>El amigo.</strong> Ignorantes.</p>
+<p><strong>Sócrates.</strong> Por consiguiente ¿diremos que todo lo que es exacto es legítimo cualquiera que sea el arte de que se trate, medicina, arte de cocina o jardinería?</p>
+<p><strong>El amigo.</strong> Sí.</p>
+<p><strong>Sócrates.</strong> Diremos que todo lo que no exacto es ilegítimo.</p>
+<p><strong>El amigo.</strong> Necesariamente.</p>
+<p><strong>Sócrates.</strong> Y así en los escritos sobre lo justo y lo injusto, y en general, sobre la organización y el gobierno de los Estados, lo que es verdaderamente es una ley regia, pero jamás lo es lo que no es verdadero; esto puede parecer una ley a los ignorantes, pero no lo es, sino que siempre es ilegítimo.</p>
+<p><strong>El amigo.</strong> Conforme.</p>
+<p><strong>Sócrates.</strong> Luego con razón estamos de acuerdo en que la ley es el descubrimiento de la realidad.</p>
+<p><strong>El amigo.</strong> Al parecer.</p>
+<p><strong>Sócrates.</strong> Para acabar de ilustrarnos, consideremos lo siguiente. ¿Quién es el que sabe distribuir la semilla en la tierra?</p>
+<p><strong>El amigo.</strong> El agricultor.</p>
+<p><strong>Sócrates.</strong> ¿No sabe distribuir en cada especie de tierra la semilla que conviene?</p>
+<p><strong>El amigo.</strong> Sí.</p>
+<p><strong>Sócrates.</strong> El agricultor es por lo tanto un excelente legislador de semillas; son verdaderas sus leyes y sus distribuciones.</p>
+<p><strong>El amigo.</strong> Sí.</p>
+<p><strong>Sócrates.</strong> ¿Y quién es buen legislador en el arte de combinar los sonidos para formar la melodía? ¿De quién proceden en este caso las verdaderas leyes?</p>
+<p><strong>El amigo.</strong> Del tocador de flauta y del tocador de lira.</p>
+<p><strong>Sócrates.</strong> En estas cosas, el mejor legislador es, por consiguiente, el mejor tocador de flauta.</p>
+<p><strong>El amigo.</strong> Sí.</p>
+<p><strong>Sócrates.</strong> ¿Y quién es el que sabe mejor distribuir el alimento a los hombres teniendo en cuenta su salud? ¿No es el que sabe mejor lo que les conviene?</p>
+<p><strong>El amigo.</strong> Sí.</p>
+<p><strong>Sócrates.</strong> Sus distribuciones y sus leyes son por lo mismo las mejores leyes en estas materias, así como él será el mejor legislador.</p>
+<p><strong>El amigo.</strong> Seguramente.</p>
+<p><strong>Sócrates.</strong> ¿Y quién es?</p>
+<p><strong>El amigo.</strong> El que dirige los ejercicios de los jóvenes.</p>
+<p><strong>Sócrates.</strong> Con respecto al cuerpo, ¿no es el que mejor sabe gobernar el gran rebaño de los hombres?</p>
+<p><strong>El amigo.</strong> Sí.</p>
+<p><strong>Sócrates.</strong> ¿Y quién es el que sobresale en gobernar los rebaños de corderos? ¿Cómo se le llama?</p>
+<p><strong>El amigo.</strong> El pastor.</p>
+<p><strong>Sócrates.</strong> Las leyes del pastor son, por consiguiente, las mejores para los ganados.</p>
+<p><strong>El amigo.</strong> Sí.</p>
+<p><strong>Sócrates.</strong> Y las del boyero para los bueyes.</p>
+<p><strong>El amigo.</strong> Sí.</p>
+<p><strong>Sócrates.</strong> ¿Y de quién emanarán las mejores leyes para las almas humanas? ¿No será del rey? Responde.</p>
+<p><strong>El amigo.</strong> Del rey.</p>
+<p><strong>Sócrates.</strong> Perfectamente. ¿Podrías decirme cuál es entre los antiguos el que ha sido buen legislador en el arte de tocar la flauta? Quizá no lo sabes; pero, si quieres, yo te lo recordaré.</p>
+<p><strong>El amigo.</strong> Con mucho gusto.</p>
+<p><strong>Sócrates.</strong> ¿No es Marsias, según se cuenta, y su querido discípulo Olimpo el Frigio?</p>
+<p><strong>El amigo.</strong> Es cierto.</p>
+<p><strong>Sócrates.</strong> Sus composiciones musicales son verdaderamente divinas; solo ellas encuentran el camino del corazón y nos hacen sentir hasta qué punto estamos bajo la dependencia de los dioses; gracias a su protección, son las únicas que subsisten aún hoy.</p>
+<p><strong>El amigo.</strong> Todo eso es exacto.</p>
+<p><strong>Sócrates.</strong> Y bien, ¿quién pasa entre los antiguos reyes por un excelente legislador, y cuyas leyes subsisten aún hoy gracias a su perfección?</p>
+<p><strong>El amigo.</strong> No lo sé.</p>
+<p><strong>Sócrates.</strong> ¿No sabes cuál es el pueblo griego que tiene las leyes más antiguas?</p>
+<p><strong>El amigo.</strong> ¿Quieres hablar de los lacedemonios, o de Licurgo, su legislador?</p>
+<p><strong>Sócrates.</strong> Esas leyes no tienen más que trescientos años, o quizá un poco más. Pero las mejores de esas leyes ¿de dónde proceden? ¿Lo sabes?</p>
+<p><strong>El amigo.</strong> Se dice que vienen de Creta.</p>
+<p><strong>Sócrates.</strong> Los cretenses son, pues, entre todos los griegos, los que tienen las leyes más antiguas.</p>
+<p><strong>El amigo.</strong> Sí.</p>
+<p><strong>Sócrates.</strong> ¿Sabes quiénes han sido sus mejores reyes? ¿No son Minos y Radamanto, hijo de Júpiter y de Europa, autores de las leyes de que hablamos?</p>
+<p><strong>El amigo.</strong> Se dice, Sócrates, que Radamanto fue un hombre justo; pero de Minos se dice que fue feroz, malo e injusto.</p>
+<p><strong>Sócrates.</strong> Esa es una fábula o una tragedia de Atenas, mi querido amigo.</p>
+<p><strong>El amigo.</strong> ¿Cómo? ¿pues no es esto lo que se cuenta de Minos?</p>
+<p><strong>Sócrates.</strong> Por lo menos, no hablan así de él Homero y Hesíodo, y son ciertamente más dignos de fe que todos esos forjadores de tragedias de quienes has tomado esa idea.</p>
+<p><strong>El amigo.</strong> ¿Y qué dicen Homero y Hesíodo de Minos?</p>
+<p><strong>Sócrates.</strong> Voy a contártelo, para que no incurras, como la mayor parte, en semejante impiedad; porque nada más impío y que se deba evitar con mayor cuidado, como ofender a los dioses mismos con palabras o con acciones. Además, es una falta gravísima no guardar el respeto debido a los hombres divinos, y toda precaución es poca para no engañarse cuando se trata de alabar o censurar. Por eso es conveniente aprender a distinguir los buenos de los malos; Dios se indigna cuando se censura a los que se parecen a él y cuando se alaba a los que están en oposición con él, y el que se le parece es el hombre de bien. No creas, te lo suplico, que las piedras, las maderas, los pájaros, las serpientes, sean cosas santas, y no el hombre; lo más santo que hay en el mundo es el hombre de bien; lo más impío es el malo. Ahora, volviendo a Minos, voy a repetirte el elogio que de él hacen Homero y Hesíodo, a fin de que, siendo tú hombre e hijo de hombre, no te atrevas a hablar mal de un héroe, hijo de Júpiter.</p>
+<p>Homero, hablando de Creta, de sus numerosos habitantes y de sus noventa ciudades, dice:</p>
+<blockquote><p><em>Entre ellas está Cnosa, la gran ciudad, donde Minos</em><br><em>Reinó nueve años en familiaridad con el gran Júpiter</em>.</p></blockquote>
+<p>He aquí el elogio que en pocas palabras hace de Minos Homero, elogio que no dispensó a ningún otro de sus héroes. Que Júpiter sea un maestro de sabiduría, y que este arte sea el más precioso de las artes, es cosa que demuestra en mil parajes, y particularmente en este. En efecto declara, que Minos trató a Júpiter por espacio de nueve años, le oyó y recibió sus lecciones como se reciben las de un sofista. El hecho de que Homero no haya concedido a ningún otro de sus héroes este honor de ser instruido por Júpiter, constituye un elogio admirable. En la bajada a los infiernos en la <em>Odisea</em>, Minos es el que Homero presenta juzgando con un cetro de oro en las manos, y no a Radamanto. En este pasaje, no solo no hace a Radamanto juez de los infiernos, sino que en ninguna parte lo presenta como discípulo de Júpiter. Por todas estas razones me atrevo a decir, que Minos es el héroe que Homero ha alabado más. Hijo de Júpiter, educado por él mismo, ¿no es esto el colmo del elogio? Este verso:</p>
+<blockquote><p><em>Reinó nueve años en familiaridad con el gran Júpiter,</em></p></blockquote>
+<p>significa claramente que Minos fue el discípulo de Júpiter; porque la familiaridad consiste en las conversaciones, y vivir en familiaridad con alguno es escucharle. Minos frecuentó durante nueve años el antro de Júpiter, ya para instruirse él mismo, ya para enseñar después a los demás lo que hubiere aprendido de Júpiter en este espacio de los nueve años. Algunos suponen, que familiar de Júpiter quiere decir compañero de mesa y de juego. Pero he aquí una excelente prueba de la falsedad de esta suposición. Entre tantos hombres como hay que se llaman griegos y bárbaros, solo los cretenses y los lacedemonios, que lo han tomado de los cretenses, son los que se abstienen de los placeres de la mesa y de todas las diversiones en las que el vino hace algún papel. En Creta, entre las leyes de Minos, hay una que prohíbe beber en sociedad hasta embriagarse. Es evidente que Minos no ha prescrito en sus leyes a sus conciudadanos nada que considere bueno, porque seguramente no ha imitado a esos hombres despreciables que imponen a los demás reglas que ellos mismos no observan. Su trato con Júpiter, como decía, consistía en conversar con él y en el estudio de la virtud. He aquí cómo le fue posible dar a sus conciudadanos estas leyes, que han hecho en todo tiempo la felicidad de Creta, y hacen hoy la de Lacedemonia desde que han comenzado a adoptarlas como reglas divinas. En cuanto a Radamanto era un hombre de bien; y se educó, en efecto, cerca de Minos. Aprendió no solo el arte real de gobernar en general, sino también bajo este el arte de administrar justicia en los tribunales; y este es el origen de su nombradía como excelente juez. Minos le nombró guardador de las leyes en el interior de la ciudad, y revistió a Talos de las mismas funciones en el resto de toda la Creta. Talos recorría tres veces al año los pueblos de la isla, velando por la ejecución de las leyes, que llevaba grabadas en tablas de bronce, lo cual le granjeó el sobrenombre de Bronce.</p>
+<p>Hesíodo dice poco más o menos lo mismo de Minos. Después de haber citado su nombre, añade:</p>
+<blockquote><p><em>Era el rey más de verdad entre todos los reyes mortales.</em><br><em>Reinó sobre la multitud de los hombres que le rodeaban</em><br><em>Con el cetro de Júpiter en la mano</em><br><em>Y con este cetro gobernaba los Estados</em>.</p></blockquote>
+<p>El cetro de Júpiter no es otra cosa, en el pensamiento de Hesíodo, que la educación que Minos recibió de este dios, y que le permitió gobernar a Creta con tanta sabiduría.</p>
+<p><strong>El amigo.</strong> Pero entonces, Sócrates, ¿cómo se explica esa tradición tan universal, que nos representa a Minos como un hombre ignorante y cruel?</p>
+<p><strong>Sócrates.</strong> Esto debe servirte de advertencia, mi excelente amigo, si te precias de hombre prudente, y lo mismo que a ti a cualquiera otro que estime su reputación, para procurar no enemistarse nunca con un poeta, cualquiera que él sea. Los poetas tienen un gran poder sobre la opinión, ya distribuyan a los hombres la censura o el elogio. Cometió una gran falta Minos cuando hizo la guerra a esta ciudad donde florecían tantos sabios y poetas de todos géneros, especialmente los autores de tragedias. La tragedia es muy antigua entre nosotros; no comienza, como se cree generalmente, ni en Téspis ni en Frínico, sino que si fijas bien la atención, verás que fue descubierta en esta ciudad en una época mucho más remota. Entre todos los géneros de poesía, la tragedia es el más popular y el más acomodado para hacer impresión en los espíritus. Haciendo aparecer a Minos en la escena, nos hemos vengado así de los tributos que nos obligó a pagarle. Tal fue el error de Minos, el enemistarse con nosotros; y he aquí, para responderte, la causa de su mala fama. Pero de que fue hombre de bien, sabio, y, como dijimos antes, excelente legislador, hay una prueba evidente, y es que sus leyes han permanecido inalterables, como las de un hombre que ha sabido descubrir en toda su verdad el arte de gobernar Estados.</p>
+<p><strong>El amigo.</strong> Todo lo que acabas de decir, Sócrates, me parece perfectamente verosímil.</p>
+  </div>
+  <div class="fin">
+    <p>Hasta aquí las primeras páginas. Para seguir leyendo, descarga el libro completo, gratis:</p>
+    <div class="botones"><a class="btn prim" href="../../../libros/platon-minos.epub" data-archivo download="platon-minos-becee5.epub">Descargar EPUB</a><a class="btn prim" href="https://talcaldeg.github.io/fenix-pdf/libros/platon-minos.pdf" data-archivo target="_blank" rel="noopener">Descargar PDF</a></div>
+    <p class="ayuda">¿Cuál elegir? El PDF se abre directo en el navegador, en cualquier celular o computador. El EPUB queda en Descargas y se lee con una aplicación de lectura (Google Play Libros en Android, Libros en iPhone, Kindle o Kobo), que deja agrandar la letra.</p>
+  </div>
+</article></main>
+<footer>
+  <div class="wrap pie-cols">
+    <div class="pie-marca"><a class="pie-logo" href="../../../"><img src="../../../img/favicon.svg" alt="" width="34" height="34">Proyecto Fénix</a><p>Biblioteca gratuita de grandes libros de todas las épocas, sin publicidad ni registro.</p><a class="pie-red" href="https://www.instagram.com/proyectofenixcl/" target="_blank" rel="noopener" aria-label="Proyecto Fénix en Instagram"><svg width="18" height="18"viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg>@proyectofenixcl</a></div>
+    <nav class="pie-col" aria-label="Biblioteca"><p class="pie-tit">Biblioteca</p><ul><li><a href="../../../categoria/lectura/">Lectura espiritual</a></li><li><a href="../../../categoria/novela/">Novelas</a></li><li><a href="../../../categoria/teatro/">Teatro</a></li><li><a href="../../../categoria/poesia/">Poesía</a></li><li><a href="../../../categoria/ensayo/">Ensayo e historia</a></li></ul></nav>
+    <nav class="pie-col" aria-label="Proyecto"><p class="pie-tit">Proyecto</p><ul><li><a href="../../../#contacto">Contacto</a></li><li><a href="../../../#error">Avisar un error</a></li><li><a href="../../../dona/">Donar</a></li></ul></nav>
+  </div>
+  <div class="wrap pie-base"><p>Solo publicamos obras de dominio público o con permiso de difusión; las demás se enlazan a donde se pueden leer en línea o comprar.</p><p>Con el auspicio de <a class="auspicio" href="https://verumdata.cl/" target="_blank" rel="noopener"><img src="../../../img/verum-data.svg" alt="" width="18" height="18">Verum Data</a></p></div>
+</footer>
+<script>
+(function(){var r=document.documentElement,k="fenix:tema";try{var g=JSON.parse(localStorage.getItem(k));if(g)r.dataset.theme=g}catch(e){}
+var b=document.querySelector("details.buscar"),n=document.getElementById("menu"),m=document.getElementById("btnMenu"),s=document.getElementById("menuMas");
+function cm(){if(n){n.classList.remove("abierto");m.setAttribute("aria-expanded","false")}}
+if(m)m.addEventListener("click",function(){if(b)b.open=false;m.setAttribute("aria-expanded",n.classList.toggle("abierto"))});
+if(b){b.addEventListener("toggle",function(){if(b.open){cm();setTimeout(function(){b.querySelector("input[name=q]").focus()},0)}})}
+document.addEventListener("click",function(e){if(b&&b.open&&!b.contains(e.target))b.open=false;if(s&&s.open&&!s.contains(e.target))s.open=false;if(n&&n.classList.contains("abierto")&&!n.contains(e.target)&&!m.contains(e.target))cm()});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){if(b)b.open=false;cm()}});
+document.getElementById("btnTema").onclick=function(){var o=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;r.dataset.theme=o?"light":"dark";try{localStorage.setItem(k,JSON.stringify(r.dataset.theme))}catch(e){}};})();
+</script>
+<script>
+// Si se llegó desde la ficha del sitio, Volver regresa ahí (con la biblioteca detrás) en vez de abrir la página suelta.
+document.getElementById("volver").onclick=function(e){try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){e.preventDefault();history.back()}}catch(err){}};
+</script>
+<!-- AVISO_EPUB:inicio - En el celular el EPUB queda en Descargas sin abrirse: este aviso dice con qué aplicación leerlo. El mismo bloque lo pone herramientas/gen_estaticos.js en cada ficha. -->
+<style>
+/* Arriba: abajo lo tapa el mensaje «Descarga completa · Abrir» de Chrome, que es justo el que hay que tocar. */
+.aviso-epub{position:fixed; left:16px; right:16px; top:16px; z-index:1000; max-width:520px; margin:0 auto; display:flex; gap:10px; align-items:flex-start; padding:14px 8px 14px 16px; border:1px solid var(--line); border-left:4px solid var(--acento); border-radius:12px; background:var(--card); color:var(--ink); box-shadow:0 8px 28px rgba(0,0,0,.3); font:15px/1.5 var(--letra); font-size-adjust:.46}
+.aviso-epub p{margin:0; flex:1}
+.aviso-epub a{color:var(--vino); font-weight:600}
+.aviso-epub button{flex:none; width:40px; height:40px; border:0; background:none; color:var(--muted); font-size:24px; line-height:1; cursor:pointer}
+</style>
+<script>
+document.addEventListener("click", function(e){
+  var a = e.target.closest && e.target.closest('a[download][href$=".epub"]');
+  if (!a) return;
+  var ua = navigator.userAgent, android = /Android/.test(ua), ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  if (!android && !ios) return;
+  var en = /^en/.test(document.documentElement.lang), play = "https://play.google.com/store/apps/details?id=com.google.android.apps.books";
+  var html = android
+    ? (en ? 'It does not open by itself: when it finishes, tap <b>Open</b> in the message at the bottom and choose <b>Play Books</b> or your reading app. Missed it? It is in <b>Files › Downloads</b>. No app? <a href="' + play + '" target="_blank" rel="noopener">Install Play Books for free</a>.'
+          : 'No se abre solo: cuando termine de bajar, toca <b>Abrir</b> en el mensaje de abajo y elige <b>Play Libros</b> o tu app de lectura. ¿Se te pasó? Está en <b>Archivos › Descargas</b>. ¿Sin app? <a href="' + play + '" target="_blank" rel="noopener">Instala Play Libros gratis</a>.')
+    : (en ? 'Tap <b>Download</b>. Then open it from Safari\'s downloads (the ↓ arrow), tap Share and choose <b>Books</b>. The PDF, instead, opens straight away.'
+          : 'Toca <b>Descargar</b>. Después ábrelo desde las descargas de Safari (la flecha ↓), toca Compartir y elige <b>Libros</b>. El PDF, en cambio, se abre directo.');
+  var v = document.querySelector(".aviso-epub");
+  if (v) v.remove();
+  v = document.createElement("div");
+  v.className = "aviso-epub"; v.setAttribute("role", "status");
+  v.innerHTML = "<p>" + html + '</p><button type="button" aria-label="' + (en ? "Close" : "Cerrar") + '">×</button>';
+  v.querySelector("button").onclick = function(){ v.remove(); };
+  // Dentro del diálogo abierto (la ficha es modal y tapa todo lo demás).
+  (a.closest("dialog") || document.body).appendChild(v);
+});
+</script>
+<!-- AVISO_EPUB:fin -->
+<!-- MEDICION:inicio - GoatCounter: cuenta visitas y clics de descarga sin cookies ni datos personales. El mismo bloque lo pone herramientas/gen_estaticos.js en cada ficha. -->
+<script>
+window.goatcounter = {path: function(p){ return p + location.hash; }};
+document.addEventListener("click", function(e){
+  var a = e.target.closest && e.target.closest("a.btn[href]");
+  if (!a || !window.goatcounter.count) return;
+  var externo = a.host && a.host !== location.host;
+  if (!a.hasAttribute("download") && !a.hasAttribute("data-archivo") && !externo) return;
+  var libro = (location.hash.match(/libro\/([^/?&]+)/) || location.pathname.match(/libro\/([^/]+)/) || [0, "sin-libro"])[1];
+  goatcounter.count({path: "clic/" + libro + "/" + a.textContent.trim().replace(/\s+/g, " "), title: a.href, event: true});
+});
+</script>
+<script data-goatcounter="https://proyectofenix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<!-- MEDICION:fin -->
+</body>
+</html>

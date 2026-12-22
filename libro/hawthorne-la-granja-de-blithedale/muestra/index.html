@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La granja de Blithedale - primeras páginas | Proyecto Fénix</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%236b1d24%22/%3E%3Cg%20fill%3D%22%23e8b04a%22%3E%3Cpath%20d%3D%22M31%2056C24%2052%2015%2051%207%2053L6.5%2046.5%204.5%2045.5%206%2038.5%203.5%2037%205%2029%202.5%2027.5%202.5%207.5C8%2017%2019%2026%2031%2036.5Z%22/%3E%3Cpath%20d%3D%22M33%2056C40%2052%2049%2051%2057%2053L57.5%2046.5%2059.5%2045.5%2058%2038.5%2060.5%2037%2059%2029%2061.5%2027.5%2061.5%207.5C56%2017%2045%2026%2033%2036.5Z%22/%3E%3Cpath%20d%3D%22M32%2038C29.3%2033%2028.9%2027.6%2029.8%2022.8C30.7%2018.4%2033.4%2015.6%2037.2%2016.1L42.6%2018%2037.6%2020.1C36%2023%2035.7%2028%2034.8%2032.8Z%22/%3E%3Cpath%20d%3D%22M31.4%2019.4C28%2017%2026.6%2013.2%2027.7%209.2C28.8%2012.4%2030.6%2014%2033%2015.2Z%22/%3E%3Cpath%20d%3D%22M33.6%2016.4C32.4%2012.8%2033.2%209.4%2035.4%206.8C35.2%2010.2%2036.1%2012.4%2037.5%2014.4Z%22/%3E%3C/g%3E%3Cpath%20d%3D%22M5%2045.2C13%2042.6%2022%2043.4%2030.4%2048.2M4.6%2036.8C11.6%2033.6%2019.6%2034.2%2027.4%2039.2M59%2045.2C51%2042.6%2042%2043.4%2033.6%2048.2M59.4%2036.8C52.4%2033.6%2044.4%2034.2%2036.6%2039.2%22%20fill%3D%22none%22%20stroke%3D%22%236b1d24%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E">
+<!-- PWA:inicio - Instalable como app en el celular (manifest, íconos de herramientas/logo.py y sw.js). Las rutas son relativas a la
+     carpeta del sitio: herramientas/gen_estaticos.js copia el bloque en cada ficha y les antepone su base. -->
+<link rel="manifest" href="../../../manifest.webmanifest">
+<!-- La barra del sistema (hora, batería) toma el color de fondo de la cabecera, en claro y en oscuro, y lo sigue si se
+     fuerza el tema con ◐; revisar_diseno.py lo exige. -->
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#2f1d12">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1e130b">
+<script>(function(){var r=document.documentElement,m=document.querySelectorAll('meta[name="theme-color"]'),orig=[].map.call(m,function(x){return x.content;});
+new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getPropertyValue("--cabecera").trim();m.forEach(function(x,i){x.content=bg||orig[i];});}).observe(r,{attributes:true,attributeFilter:["data-theme"]});})();</script>
+<link rel="apple-touch-icon" href="../../../img/icono-apple-180.png">
+<meta name="apple-mobile-web-app-title" content="Fénix">
+<meta name="mobile-web-app-capable" content="yes">
+<script>if ("serviceWorker" in navigator) addEventListener("load", function(){ navigator.serviceWorker.register(new URL("sw.js", document.querySelector('link[rel="manifest"]').href)).catch(function(){}); });</script>
+<!-- PWA:fin -->
+<meta name="description" content="Lee gratis en línea las primeras páginas de «La granja de Blithedale» de Nathaniel Hawthorne, sin descargar nada.">
+<meta name="color-scheme" content="light dark">
+<!-- FUENTES:inicio --><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&display=swap"><!-- FUENTES:fin -->
+<link rel="canonical" href="https://talcaldeg.github.io/fenix/libro/hawthorne-la-granja-de-blithedale/muestra/">
+<!-- Fuera del índice de Google (14-nov-2026): es el comienzo del libro, que en las ediciones ajenas ya está
+     en Gutenberg o Wikisource; la página que debe salir en Google es la ficha. follow: sus enlaces sí cuentan. -->
+<meta name="robots" content="noindex, follow">
+<meta property="og:type" content="book">
+<meta property="og:site_name" content="Proyecto Fénix">
+<meta property="og:title" content="La granja de Blithedale - primeras páginas">
+<meta property="og:description" content="Lee gratis en línea las primeras páginas de «La granja de Blithedale» de Nathaniel Hawthorne, sin descargar nada.">
+<meta property="og:url" content="https://talcaldeg.github.io/fenix/libro/hawthorne-la-granja-de-blithedale/muestra/">
+<meta property="og:image" content="https://talcaldeg.github.io/fenix/img/portadas/og/hawthorne-la-granja-de-blithedale.jpg">
+<!-- Generada por herramientas/gen_estaticos.js desde muestras/ (herramientas/muestras.py). No editar a mano. -->
+<style>
+  :root{color-scheme:light dark; --bg:#faf6ef; --card:#fffdf8; --line:#e4d8c4; --ink:#2a1f1a; --muted:#6e5d50; --vino:#6b1d24; --oro:#8a5d14; --acento:#6b1d24; --acento-ink:#fff8ec; --chip:#efe4d2}
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#16110f; --card:#231b17; --line:#3a2e27; --ink:#f2e9dc; --muted:#bfae9c; --vino:#d26a72; --oro:#e8b04a; --acento:#e8b04a; --acento-ink:#1d1206; --chip:#2e241e}}
+  :root[data-theme="dark"]{--bg:#16110f; --card:#231b17; --line:#3a2e27; --ink:#f2e9dc; --muted:#bfae9c; --vino:#d26a72; --oro:#e8b04a; --acento:#e8b04a; --acento-ink:#1d1206; --chip:#2e241e}
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--ink); font:17px/1.65 var(--letra)}
+  a{color:var(--vino)}
+  a,button{-webkit-tap-highlight-color:transparent}
+  a:active,button:active{opacity:.7}
+  .wrap{max-width:1040px; margin:0 auto; padding:0 16px}
+  header{border-bottom:1px solid var(--line)}
+  .barra{display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:60px}
+  .marca{display:flex; align-items:center; gap:10px; color:var(--ink); text-decoration:none; font-weight:700; font-size:19px}
+  .pildora{border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:999px; min-height:40px; padding:6px 14px; font:600 15px/1.33 var(--letra); font-size-adjust:.46; cursor:pointer}
+  /* Lupa: abre un buscador que lleva a la biblioteca filtrada (index.html lee ?q=). */
+  .ajustes{display:flex; align-items:center; gap:6px}
+  /* El buscador cuelga de la barra y no de la lupa: en el celular no se sale por la izquierda. */
+  .barra{position:relative} details.buscar{position:static}
+  details.buscar summary{list-style:none; display:inline-flex; align-items:center; justify-content:center; padding:6px 11px}
+  details.buscar summary::-webkit-details-marker{display:none}
+  details.buscar summary svg{width:18px; height:18px}
+  details.buscar form{position:absolute; right:16px; top:calc(100% - 4px); z-index:20; display:flex; gap:8px; width:min(380px,calc(100vw - 32px)); padding:10px; background:var(--card); border:1px solid var(--line); border-radius:12px; box-shadow:0 8px 28px rgba(0,0,0,.18)}
+  details.buscar input{flex:1 1 auto; min-width:0; padding:10px 12px; border:1px solid var(--line); border-radius:10px; background:var(--bg); color:var(--ink); font:16px/1.3 var(--letra); font-size-adjust:.46}
+  details.buscar .btn{min-height:0; padding:10px 14px; font-size:15px; cursor:pointer}
+  main.wrap{padding-top:28px; padding-bottom:48px}
+  /* Escritorio: portada grande y descargas fijas a la izquierda, texto a la derecha. Celular: título, portada, descargas y texto. */
+  .ficha{display:grid; grid-template-columns:320px minmax(0,1fr); grid-template-areas:"lado cabeza" "lado cuerpo"; column-gap:44px; align-items:start}
+  .ficha .lado{grid-area:lado; position:sticky; top:20px} .ficha .cabeza{grid-area:cabeza} .ficha .cuerpo{grid-area:cuerpo; max-width:640px}
+  .ficha .lado .botones{flex-direction:column} .ficha .lado .btn{justify-content:center; text-align:center}
+  @media (max-width:760px){.ficha{grid-template-columns:1fr; grid-template-areas:"cabeza" "lado" "cuerpo"} .ficha .lado{position:static} .ficha img{max-width:150px} .ficha .lado .botones{flex-direction:row}}
+  .ficha img{width:100%; height:auto; aspect-ratio:2/3; object-fit:cover; border-radius:10px; background:var(--chip)}
+  h1{font-size:clamp(28px,5vw,38px); line-height:1.15; margin:0 0 8px}
+  h1 .sub{display:block; margin-top:6px; font:600 16px/1.4 var(--letra); font-size-adjust:.46; color:var(--muted)}
+  h2{font-size:20px; margin:28px 0 8px}
+  .meta{font:15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted); margin:0 0 14px}
+  .botones{display:flex; flex-wrap:wrap; gap:10px; margin:18px 0 8px}
+  .btn{display:inline-flex; align-items:center; min-height:46px; padding:10px 18px; border-radius:10px; font:600 16px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none; border:1px solid var(--line); background:var(--card); color:var(--ink)}
+  .btn.prim{background:var(--acento); color:var(--acento-ink); border-color:transparent}
+  .sello{display:inline-block; margin:0 0 10px; padding:1px 10px; border:1.5px solid var(--oro); border-radius:999px; color:var(--oro); font:700 13px/1.33 var(--letra); font-size-adjust:.46}
+  .sello.exclusivo{background:var(--oro); color:var(--bg); border-color:var(--oro)}
+  .aviso{font:15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted); margin:6px 0 0}
+  .aviso:empty{display:none}
+  .ayuda{font:15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted); background:var(--chip); border-radius:10px; padding:10px 14px; margin:8px 0 0}
+  blockquote{margin:0 0 20px; padding:2px 0 2px 16px; border-left:3px solid var(--oro); font-style:italic; line-height:1.6}
+  details.citas summary{cursor:pointer; font:600 15px/1.33 var(--letra); font-size-adjust:.46; color:var(--vino); margin-bottom:14px}
+  .circ{display:inline-flex; gap:4px; vertical-align:middle; margin-right:8px}
+  .circ i{width:12px; height:12px; border-radius:50%; border:1px solid var(--muted); opacity:.45}
+  .circ i.on{background:var(--oro); border-color:var(--oro); opacity:1}
+  /* Enlaces (28-nov-2026, él: «están muy feos los subrayados»): en la prosa, subrayado fino, separado de la letra y
+     tenue, que toma el color entero al pasar el mouse; en listas de títulos, sin subrayado en reposo. */
+  a{text-decoration-thickness:1px; text-underline-offset:.22em; text-decoration-color:color-mix(in srgb, currentColor 35%, transparent); transition:text-decoration-color .15s}
+  a:hover{text-decoration-color:currentColor}
+  ul.parecidos{list-style:none; padding:0; margin:0 0 8px; border-top:1px solid var(--line)}
+  ul.parecidos li{margin:0; padding:9px 0; border-bottom:1px solid var(--line); color:var(--muted); font-size:16px; line-height:1.4}
+  ul.parecidos a{font-weight:600; font-size:17px; text-decoration:none}
+  ul.parecidos a:hover{text-decoration:underline}
+  p.ver-seccion{margin:10px 0 0}
+  p.ver-seccion a{font:600 16px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none}
+  p.ver-seccion a:hover{text-decoration:underline}
+  .creditos{margin-top:28px; padding-top:14px; border-top:1px solid var(--line)}
+  .creditos .meta{margin:0 0 6px; font-size:14px}
+  .creditos a{color:inherit}
+
+  footer{border-top:1px solid var(--line); padding:40px 0 26px; color:var(--muted); font:14px/1.55 var(--letra); font-size-adjust:.46}
+  footer a.auspicio{display:inline-flex; align-items:center; gap:6px; vertical-align:bottom} footer a.auspicio img{border-radius:4px; flex:none}
+  footer button.enlace{background:none; border:0; padding:0; font:inherit; color:inherit; text-decoration:underline; cursor:pointer}
+  footer .pie-cols{display:grid; grid-template-columns:minmax(0,1.7fr) minmax(0,1fr) minmax(0,1fr); gap:28px 48px; padding-bottom:28px}
+  footer .pie-logo{display:inline-flex; align-items:center; gap:10px; font:600 21px/1.2 var(--letra); text-decoration:none}
+  footer .pie-logo img{flex:none}
+  footer .pie-marca p{margin:12px 0 16px; max-width:38ch}
+  footer .pie-red{display:inline-flex; align-items:center; gap:8px; padding:7px 15px 7px 11px; border:1px solid rgba(233,194,106,.5); border-radius:999px; text-decoration:none; font-weight:500; transition:background .15s}
+  footer .pie-red:hover{background:rgba(233,194,106,.14)}
+  footer .pie-red svg{flex:none}
+  footer .pie-tit{margin:4px 0 12px; font:600 15px/14px var(--letra); font-size-adjust:.46; letter-spacing:.14em; font-variant-caps:all-small-caps; opacity:.7}
+  footer .pie-col ul{list-style:none; margin:0; padding:0; display:grid; gap:7px}
+  /* Ningún enlace del pie va subrayado en reposo (el botón «Instalar como app» y Verum Data lo estaban); solo al pasar. */
+  footer a, footer button.enlace{text-decoration:none} footer a:hover, footer button.enlace:hover{text-decoration:underline}
+  footer .pie-base{display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px 28px; border-top:1px solid rgba(233,194,106,.22); padding-top:18px; font-size:13px}
+  footer .pie-base p{margin:0; opacity:.85} footer .pie-base p:first-child{max-width:68ch}
+  @media (max-width:720px){ footer .pie-cols{grid-template-columns:1fr 1fr; gap:26px 24px} footer .pie-marca{grid-column:1 / -1} }
+  
+  /* Menú de la biblioteca (mismas reglas que index.html): en una fila sobre 960 px y bajo «Menú» en el celular. */
+  nav.menu{display:flex; align-items:center; gap:2px; white-space:nowrap; margin-left:auto}
+  nav.menu a, nav.menu summary{font:15px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none; color:var(--muted); padding:6px 10px; border-radius:8px}
+  nav.menu a:hover, nav.menu summary:hover{color:var(--ink); background:var(--chip)}
+  .mas{position:relative} .mas summary{list-style:none; cursor:pointer} .mas summary::-webkit-details-marker{display:none} .mas summary::after{content:" ▾"; font-size:12px}
+  .mas .sub{position:absolute; right:0; top:calc(100% + 6px); z-index:30; min-width:190px; display:flex; flex-direction:column; gap:2px; padding:6px; background:var(--card); border:1px solid var(--line); border-radius:10px; box-shadow:0 8px 28px rgba(0,0,0,.18)}
+  .ajustes-nav{display:flex; gap:6px; margin-left:10px}
+  a.pildora{display:inline-flex; align-items:center; text-decoration:none}
+  #btnMenu{display:none}
+  @media (max-width:960px){
+    #btnMenu{display:inline-block}
+    nav.menu{display:none; position:absolute; left:0; right:0; top:100%; z-index:25; background:var(--bg); border-bottom:1px solid var(--line); padding:8px 16px 12px; flex-direction:column; align-items:stretch}
+    nav.menu.abierto{display:flex}
+    .mas .sub{position:static; box-shadow:none; border:0; padding:0 0 0 12px; background:transparent}
+    .ajustes-nav{margin:8px 0 0; padding-top:12px; border-top:1px solid var(--line)}
+  }
+  /* Ambiente de biblioteca, igual que index.html (9-nov-2026): papel y tinta, cabecera y pie de nogal, EB Garamond.
+     La paleta y las texturas se toman de index.html (PALETA), para no tener dos copias. */
+  
+  :root{
+    color-scheme: light dark;
+    --bg:#f6f0e1; --bg2:#ede4cf; --card:#fbf7ec; --line:#dccfb3; --ink:#1e2230; --muted:#5a4c3e;
+    --vino:#7a1f2b; --oro:#7a5a14; --acento:#7a1f2b; --acento-ink:#fbf3e2; --chip:#ebe0c8;
+    /* Etiquetas de tarjeta: EPUB lleno, «Recomendado» con filete de --oro y «Edición Fénix» en --ed, cada una de su
+       color, de día y de noche (de noche el EPUB va en pergamino: todo en dorado no dejaba ver cuál era cuál). */
+    --epub:var(--acento); --epub-ink:var(--acento-ink); --ed:#8a3a12;
+    --ok:#2f6b3a; --sombra:0 1px 2px rgba(60,40,20,.12), 0 10px 24px -12px rgba(60,40,20,.35);
+    --c-lectura:#6b1d24; --c-oracion:#2c4a6e; --c-novela:#3f5a2e;
+    --c-teatro:#5a3a6b; --c-poesia:#7a4a1f; --c-ensayo:#3d4a52;
+    --cabecera:#2f1d12; --cabecera-2:#22140b; --en-madera:#d8c6a0; --en-madera-2:#f3e6c4; --laton:#d9a441; --filete:#8a6a2a;
+    --repisa:#6b4226; --repisa-luz:#8f5e39; --repisa-2:#4a2c18; --zocalo:#2f1d12; --zocalo-2:#1f1209;
+    --letra:"EB Garamond",Georgia,"Iowan Old Style","Palatino Linotype",serif;
+    /* Texturas en SVG incrustado (ruido de feTurbulence): grano de papel al ~5 % y veta de madera; no se descarga nada. */
+    --papel:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35  0 0 0 0 .25  0 0 0 0 .12  0 0 0 .11 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+    /* Fondo de página (20-nov-2026): papel verjurado en claro (manchas de tono, fibras a lo largo y puntizones
+       horizontales, como el papel de los libros antiguos) y cuero en oscuro. Tesela de 480 px. Sin corondeles: filetes
+       verticales rectos y parejos cada 160 px se leían como rayas de papel mural, no como papel. */
+    --fondo-papel:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.005' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45  0 0 0 0 .32  0 0 0 0 .15  0 0 0 .16 0'/%3E%3C/filter%3E%3Cfilter id='h'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.025 .5' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .4  0 0 0 0 .3  0 0 0 0 .15  0 0 0 .08 0'/%3E%3C/filter%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35  0 0 0 0 .25  0 0 0 0 .12  0 0 0 .1 0'/%3E%3C/filter%3E%3Cpattern id='v' width='480' height='5' patternUnits='userSpaceOnUse'%3E%3Crect y='4' width='480' height='1' fill='%23705030' fill-opacity='.022'/%3E%3C/pattern%3E%3Crect width='100%25' height='100%25' filter='url(%23h)'/%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3Crect width='100%25' height='100%25' fill='url(%23v)'/%3E%3C/svg%3E");
+    --fondo-cuero:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.006' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .6  0 0 0 0 .42  0 0 0 0 .25  0 0 0 .09 0'/%3E%3C/filter%3E%3Cfilter id='o'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.5' numOctaves='1' seed='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.3 -.62'/%3E%3C/filter%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 .9  0 0 0 0 .75  0 0 0 .08 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23o)' opacity='.55'/%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+    --fondo:var(--fondo-papel); --resplandor:rgba(214,140,40,.24);
+    --papel-osc:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .9  0 0 0 0 .75  0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+    /* Nogal: tabla dibujada por herramientas/madera.py (anillos, poros y tono; empalma por los cuatro lados). Se tiñe
+       con --tinte-* según dónde va y el modo. gen_estaticos.js antepone la base de cada página a url("../../../img/. */
+    --veta:url("../../../img/madera/nogal.webp"); --veta-tam:1200px 200px;
+    --tinte-cab:rgba(30,15,6,.50); --tinte-pie:rgba(22,11,4,.60); --tinte-repisa:rgba(40,20,8,.10);
+    /* Cabecera: arriba se funde con --cabecera (el theme-color de la barra del celular, sin corte) y abajo, una moldura. */
+    --madera-cab:linear-gradient(180deg,var(--cabecera) 0,rgba(0,0,0,0) 14px), linear-gradient(0deg,rgba(255,226,180,.10) 0,rgba(255,226,180,0) 3px),
+                 linear-gradient(var(--tinte-cab),var(--tinte-cab)), var(--veta) 0 0/var(--veta-tam), var(--cabecera);
+    --madera-pie:linear-gradient(180deg,rgba(255,226,180,.08) 0,rgba(0,0,0,0) 4px), linear-gradient(var(--tinte-pie),var(--tinte-pie)),
+                 var(--veta) -300px -60px/var(--veta-tam), var(--zocalo);
+    --grano:var(--papel); --luz:linear-gradient(transparent,transparent);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
+      --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
+    --epub:#d8c6a0; --epub-ink:#1b1206; --ed:var(--vino);
+      --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
+      --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
+      --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
+      --cabecera:#1e130b; --cabecera-2:#140c06; --repisa:#4a2c18; --repisa-luz:#6b4226; --repisa-2:#2e1a0d; --zocalo:#1e130b; --zocalo-2:#120a05;
+      --tinte-cab:rgba(12,6,2,.68); --tinte-pie:rgba(10,5,2,.74); --tinte-repisa:rgba(14,7,3,.18);
+      --grano:var(--papel-osc); --luz:radial-gradient(ellipse 900px 520px at 50% -80px,rgba(217,164,65,.09),transparent 70%);
+      --fondo:var(--fondo-cuero); --resplandor:rgba(232,140,50,.3);
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
+    --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
+    --epub:#d8c6a0; --epub-ink:#1b1206; --ed:var(--vino);
+    --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
+    --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
+    --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
+    --cabecera:#1e130b; --cabecera-2:#140c06; --repisa:#4a2c18; --repisa-luz:#6b4226; --repisa-2:#2e1a0d; --zocalo:#1e130b; --zocalo-2:#120a05;
+      --tinte-cab:rgba(12,6,2,.68); --tinte-pie:rgba(10,5,2,.74); --tinte-repisa:rgba(14,7,3,.18);
+    --grano:var(--papel-osc); --luz:radial-gradient(ellipse 900px 520px at 50% -80px,rgba(217,164,65,.09),transparent 70%);
+    --fondo:var(--fondo-cuero); --resplandor:rgba(232,140,50,.3);
+  }
+  
+  body{font-family:var(--letra); font-size-adjust:.46; font-variant-numeric:oldstyle-nums proportional-nums; font-kerning:normal;
+       background:var(--luz) no-repeat, var(--grano) 0 0/180px 180px repeat, var(--bg)}
+  h1,h2{font-weight:600} h2{font-weight:500}
+  header{background:var(--madera-cab);
+         border-bottom:2px solid var(--filete); box-shadow:0 6px 14px -8px rgba(40,20,5,.55)}
+  header .marca{color:var(--en-madera-2); font-weight:600; font-size:21px}
+  nav.menu a, nav.menu summary{font:500 17px/1.25 var(--letra); font-size-adjust:.46; color:var(--en-madera)}
+  nav.menu a:hover, nav.menu summary:hover{color:#fbf1d8; background:rgba(243,230,196,.10); box-shadow:inset 0 -2px 0 var(--laton)}
+  .mas .sub a{color:var(--muted)} .mas .sub a:hover{color:var(--ink); background:var(--chip); box-shadow:none}
+  header .pildora{font:600 16px/1 var(--letra); font-size-adjust:.46; background:rgba(243,230,196,.06); border-color:rgba(243,230,196,.28); color:var(--en-madera-2)}
+  /* «English» es un enlace dentro de nav.menu: sin esto heredaba el radio de 8 px y la letra de los enlaces del menú
+     y no se veía como la píldora de index.html (9-nov-2026). */
+  header nav.menu a.pildora{border-radius:999px; padding:6px 14px; font:600 16px/1 var(--letra); font-size-adjust:.46; color:var(--en-madera-2)}
+  header nav.menu a.pildora:hover{background:rgba(243,230,196,.06); box-shadow:none; border-color:var(--laton)}
+  header details.buscar summary{color:var(--en-madera-2)}
+  @media (max-width:960px){
+    nav.menu{background:linear-gradient(rgba(0,0,0,.18),rgba(0,0,0,.18)), var(--madera-cab); border-bottom:2px solid var(--filete)}
+    .mas .sub a{color:var(--en-madera)} .mas .sub a:hover{color:#fbf1d8; background:rgba(243,230,196,.10)}
+    .ajustes-nav{border-top-color:rgba(243,230,196,.2)}
+  }
+  .btn{font:600 17px/1.2 var(--letra); font-size-adjust:.46; border-radius:6px}
+  .ficha img{border-radius:2px 5px 5px 2px; box-shadow:0 1px 1px rgba(30,15,5,.25), 0 12px 18px -10px rgba(30,15,5,.55)}
+  footer{background:var(--madera-pie); color:var(--en-madera); border-top:3px solid var(--filete)}
+  footer a, footer nav a{color:#e9c26a}
+  .lectura{max-width:680px; margin:0 auto}
+  .lectura .volver{display:inline-block; margin:0 0 18px; font:600 15px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none}
+  .lectura .meta{margin-bottom:28px}
+  .texto{font-size:19px; line-height:1.75; hyphens:auto; -webkit-hyphens:auto; overflow-wrap:break-word}
+  .texto p{margin:0 0 1em}
+  .texto h2,.texto h3,.texto h4,.texto h5,.texto h6{text-align:center; hyphens:manual; -webkit-hyphens:manual; line-height:1.35; margin:2em 0 1em; font-size:22px}
+  .texto h3,.texto h4,.texto h5,.texto h6{font-size:19px}
+  .texto blockquote{font-style:normal; border-left-color:var(--line)}
+  .texto pre{white-space:pre-wrap; font:inherit}
+  .texto hr{border:0; text-align:center; margin:2em 0} .texto hr::after{content:"⁂"; color:var(--muted)}
+  .texto figure{margin:1.5em 0; text-align:center} .texto figure img{max-width:100%; height:auto; border-radius:6px}
+  .texto figcaption{margin-top:6px; font:italic 15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted)}
+  /* Los dibujos con fondo transparente (El principito) son negros: en modo oscuro van sobre papel claro. */
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .texto figure img{background:#faf6ef; padding:8px}}
+  :root[data-theme="dark"] .texto figure img{background:#faf6ef; padding:8px}
+  .fin{margin-top:40px; padding:20px; border:1px solid var(--line); border-radius:12px; background:var(--card)}
+  .fin p{margin:0; font:16px/1.5 var(--letra); font-size-adjust:.46}
+</style>
+</head>
+<body>
+<header><div class="wrap barra"><a class="marca" href="../../../"><img src="../../../img/favicon.svg" alt="" width="28" height="28">Proyecto Fénix</a><button class="pildora" id="btnTema" type="button" aria-label="Cambiar a modo claro u oscuro" title="Cambiar a modo claro u oscuro">◐</button></div></header>
+<main class="wrap"><article class="lectura">
+  <a class="volver" id="volver" href="../">← Volver a la ficha del libro</a>
+  <h1>La granja de Blithedale<span class="sub">Primeras páginas</span></h1>
+  <p class="meta">Nathaniel Hawthorne · 1852</p>
+  <div class="texto">
+<h2>Prefacio</h2>
+<p>Muchos lectores sospecharán probablemente que la «Blithedale» de este volumen es un reflejo tenue y no muy fiel de Brook Farm, en Roxbury, que hace poco más de diez años ocupó y cultivó un grupo de socialistas. El autor no desea negar que tuvo presente esa comunidad y que, habiendo tenido la fortuna de formar parte de ella durante algún tiempo, se ha valido en ocasiones de sus propios recuerdos, con la esperanza de dar un tono más vivo al esbozo imaginario de las páginas que siguen. Ruega que se entienda, sin embargo, que ha considerado tan legítimo someter la institución misma al trato de la ficción como a los personajes imaginarios que ha introducido en ella. La manera de tratar todo este asunto es enteramente accesoria al propósito principal de la novela, y el autor no tiene la menor pretensión de ilustrar una teoría ni de sacar conclusión alguna, favorable o contraria, acerca del socialismo.</p>
+<p>En suma, lo que aquí le interesa de la comunidad socialista es solamente establecer un teatro, algo apartado del camino habitual, donde las criaturas de su imaginación puedan representar sus cabriolas fantasmagóricas sin quedar expuestas a una comparación demasiado estrecha con los sucesos reales de vidas reales. En los países antiguos, con los que la ficción guarda un trato de mucho tiempo, parece concederse cierto privilegio convencional al novelista: no se pone su obra exactamente al lado de la naturaleza, y se le permite tomarse libertades con la verosimilitud de lo cotidiano en atención a los mejores efectos que se obliga así a producir. Entre nosotros, en cambio, todavía no existe ese país de las hadas tan parecido al mundo real que, a conveniente distancia, apenas pueda distinguirse uno de otro, pero rodeado de una atmósfera de extraño encanto a través de la cual sus habitantes tienen una verdad propia. Esa es la atmósfera que necesita el novelista estadounidense. Sin ella, los seres de la imaginación se ven obligados a mostrarse en la misma categoría que los mortales de carne y hueso, necesidad que, por lo general, deja distinguir demasiado a las claras la pintura y el cartón de que están hechos. Para remediar en parte esa dificultad, que siempre le ha pesado mucho, el autor se ha atrevido a tomarse libertades con su antiguo hogar de Brook Farm, que recuerda con cariño, por ser sin duda el episodio más novelesco de su propia vida, en sustancia un ensueño y, sin embargo, un hecho, y ofrecerle así un punto de apoyo entre la ficción y la realidad. Además, el escenario convenía bien a los personajes que deseaba introducir.</p>
+<p>El autor cree justo decir que estos personajes son por entero ficticios. En efecto, teniendo en cuenta las pocas cualidades amables que reparte entre sus criaturas imaginarias, cometería un grave agravio contra sus excelentes compañeros de entonces si permitiera suponer que ha bosquejado el retrato de alguno de ellos. De haberlo intentado, al menos habrían reconocido los trazos de un lápiz amigo. Pero no ha hecho nada parecido. El Filántropo encerrado en sí mismo; la Mujer de ánimo resuelto que se lastima contra los estrechos límites impuestos a su sexo; la Doncella enfermiza, cuyos nervios temblorosos le confieren atributos de sibila; el Poeta Menor que comienza su vida con aspiraciones esforzadas que se apagan al apagarse su fervor juvenil: se habría podido buscar a todos ellos en Brook Farm, pero, por algún azar, nunca aparecieron allí.</p>
+<p>El autor no puede dejar el asunto sin expresar su más vivo deseo de que alguna de las muchas inteligencias cultivadas y reflexivas que se interesaron en aquella empresa dé ahora al mundo su historia. Ripley, a quien corresponde la honrosa paternidad de la institución; Dana, Dwight, Channing, Burton y Parker, por ejemplo, y otros a quienes no se atreve a nombrar porque se sustraen a la mirada pública: entre ellos se encuentra la capacidad de transmitir tanto el relato exterior como la verdad íntima y el espíritu de todo el asunto, junto con las lecciones que aquellos años de reflexión y trabajo habrán elaborado para provecho de futuros experimentadores. Hasta el brillante Howadji podría hallar en sus recuerdos juveniles de Brook Farm un tema tan rico, y más novedoso por tan cercano, que los que después ha ido a buscar en peregrinación tan distante, en Siria y a lo largo del curso del Nilo.</p>
+<p>Concord (Massachusetts), mayo de 1852.</p>
+<h2>I. El viejo Moodie</h2>
+<p>La víspera de mi partida para Blithedale volvía a mis habitaciones de soltero después de asistir a la extraordinaria exhibición de la Dama del Velo, cuando, en un tramo oscuro de la calle, se me acercó un hombre de edad que tenía un aire más bien desastrado.</p>
+<p>«Señor Coverdale», dijo en voz baja, «¿puedo hablar con usted un momento?».</p>
+<p>Ya que he mencionado de pasada a la Dama del Velo, quizá no venga mal advertir, en beneficio de los lectores que no conozcan su celebridad hoy olvidada, que fue un fenómeno del mesmerismo, uno de los primeros indicios del nacimiento de una ciencia nueva o del resurgimiento de un viejo embuste. Desde entonces sus hermanas de oficio se han hecho demasiado numerosas para llamar mucho la atención por separado. Tampoco se ha presentado ninguna de ellas al público en condiciones de tan hábil efecto teatral como las que, en el caso de aquella dama, envolvían a un tiempo en misterio y en luz sus notables exhibiciones. Hoy, al dirigir a su «sujeto», «clarividente» o «médium», el empresario afecta la sencillez y franqueza del experimento científico y, aunque diga que cruza uno o dos pasos los límites del mundo espiritual, lleva consigo las leyes de nuestra vida real y las extiende a sus conquistas sobrenaturales. Doce o quince años atrás, en cambio, se valían de todos los recursos de una disposición misteriosa, de la composición pintoresca y de luces y sombras contrastadas con arte, para poner el milagro aparente en la oposición más marcada con los hechos corrientes. En el caso de la Dama del Velo, además, contribuían a excitar el interés del espectador el enigma de su identidad y el rumor absurdo, probablemente propagado por el empresario y en un tiempo muy extendido, de que una joven hermosa, de familia y fortuna, se ocultaba entre los pliegues brumosos del velo. Era blanco, con cierto brillo de plata apagada, como el lado soleado de una nube. Le caía de la cabeza a los pies y se suponía que la aislaba del mundo material, del tiempo y del espacio, y la dotaba de muchos de los privilegios de un espíritu sin cuerpo.</p>
+<p>Sus pretensiones, sin embargo, milagrosas o no, poco tienen que ver con el presente relato, salvo que yo había propuesto a la Dama del Velo, para que le diera solución profética, una pregunta sobre el éxito de nuestra empresa de Blithedale. La respuesta, dicho sea de paso, era del más puro cuño sibilino: a primera vista un disparate, pero a examen más atento se abría a varias interpretaciones, una de las cuales ciertamente ha concordado con los hechos. Andaba dándole vueltas al enigma y tratando de agarrar por la cola su escurridizo sentido cuando me interrumpió el viejo de quien ya he hablado.</p>
+<p>«¡Señor Coverdale! ¡Señor Coverdale!», dijo, repitiendo dos veces mi nombre para compensar la manera vacilante y apagada en que lo pronunciaba. «Perdone, señor, pero oigo decir que mañana se marcha a Blithedale».</p>
+<p>Reconocí aquel rostro pálido y avejentado, con la punta de la nariz colorada y un parche sobre un ojo. También vi algo característico en el modo en que el viejo se mantenía bajo el arco de un portal, dejando ver de sí apenas lo suficiente para que yo lo reconociera como conocido. Era hombre muy tímido aquel señor Moodie, rasgo tanto más singular cuanto que su manera de ganarse el pan lo llevaba necesariamente al movimiento y bullicio del mundo más que a la generalidad de los hombres.</p>
+<p>«Sí, señor Moodie», respondí, preguntándome qué interés podía tener en el asunto. «Es mi intención salir mañana para Blithedale. ¿Puedo hacer algo por usted antes de marcharme?».</p>
+<p>«Si usted quisiera, señor Coverdale», dijo, «podría hacerme un favor muy grande».</p>
+<p>«¿Muy grande?», repetí en un tono que debía de expresar pocas ganas de hacer el bien, aunque estaba dispuesto a colmar al viejo de atenciones siempre que no me causaran particular molestia. «¿Dice usted que un favor muy grande? Dispongo de poco tiempo, señor Moodie, y tengo muchos preparativos que hacer. Pero tenga la bondad de decirme qué desea».</p>
+<p>«Ah, señor», respondió el viejo Moodie, «eso no me agrada mucho. Y, pensándolo mejor, señor Coverdale, acaso me convenga acudir a algún caballero de más edad o a alguna señora, si tuviera usted la bondad de presentarme a alguien que vaya también a Blithedale. ¡Usted es un hombre joven, señor!».</p>
+<p>«¿Y eso me hace menos útil para lo que se propone?», pregunté. «Con todo, si le conviene alguien mayor, está el señor Hollingsworth, que me lleva tres o cuatro años, es de carácter mucho más sólido y, por añadidura, filántropo. Yo no soy más que un poeta y, según me dicen los críticos, ¡ni aun como poeta soy gran cosa! Pero ¿qué asunto puede ser este, señor Moodie? Empieza a interesarme, sobre todo desde que ha insinuado que acaso convenga la intervención de una señora. Vamos, de veras deseo servirle».</p>
+<p>Pero el viejo, por corteses y recatados que fueran sus modos, era tan antojadizo como obstinado, y acababa de metérsele en la cabeza alguna idea que le hacía vacilar en su primer propósito.</p>
+<p>«Me pregunto, señor», dijo, «si conocerá usted a una señora a la que llaman Zenobia».</p>
+<p>«En persona, no», respondí, «aunque espero tener ese gusto mañana, pues se nos ha adelantado a todos y reside ya en Blithedale. Pero ¿tiene usted afición a las letras, señor Moodie? ¿O se ha puesto a defender los derechos de las mujeres? ¿Qué otra cosa puede haber despertado su interés por esta señora? Zenobia, dicho sea de paso, como supongo que sabe, no es sino su nombre público, una especie de máscara con la que se presenta ante el mundo y conserva todos los privilegios de la vida privada. En suma, un recurso como la tela blanca de la Dama del Velo, solo que un poco más transparente. Pero es tarde. ¿Me dirá qué puedo hacer por usted?».</p>
+<p>«Tenga la bondad de disculparme por esta noche, señor Coverdale», dijo Moodie. «Es usted muy amable, pero temo haberlo molestado cuando, después de todo, quizá no haga falta. Tal vez, con su permiso, pase mañana por la mañana por su alojamiento antes de que salga para Blithedale. Le deseo buenas noches, señor, y perdóneme por haberlo detenido».</p>
+<p>Y así se escabulló. Como no se presentó a la mañana siguiente, solo por sucesos posteriores llegué a formarme una conjetura verosímil sobre cuál podía ser su asunto. Al llegar a mi habitación, eché en la rejilla del hogar un trozo de carbón de llama viva, encendí un cigarro y pasé una hora en cavilaciones de todos los colores, desde los más luminosos hasta los más sombríos. La verdad es que ya no tenía, como en otras ocasiones, tanta confianza en que aquel paso definitivo, que me ligaría de manera irrevocable al asunto de Blithedale, fuese el más prudente de los posibles. Eran ya las doce de la noche cuando me acosté, después de beber una copa de un jerez especialmente fino del que solía enorgullecerme por aquellos días. Era la última botella, y la acabé con un amigo al día siguiente por la mañana, antes de partir para Blithedale.</p>
+<h2>II. Blithedale</h2>
+<p>Difícilmente volverá a alzarse para mí en el hogar (y de veras voy camino de convertirme en un solterón invernal, con otro pelo blanco en el bigote cada semana, más o menos), difícilmente flameará otra vez una lumbre tan alegre como la que recuerdo del día siguiente en Blithedale. Era un fuego de leña, en la sala de una vieja granja, una tarde de abril, pero en la chimenea rugían las rachas caprichosas de una nevada de pleno invierno. ¡Con qué viveza se recompone aquel hogar cuando aparto la ceniza de las brasas de la memoria y las avivo con un suspiro, a falta de soplo más alentador! Vivo por un instante, pero luego con el más tenue resplandor y con tan poco calor para el corazón como para las puntas de los dedos. Los recios leños de roble se consumieron hace mucho. Su grata lumbre, si algo puede representarla, no es sino un fosforescente destello como el que rezuma, más que brilla, de húmedos pedazos de árboles podridos para engañar al caminante a quien se le ha hecho de noche en el bosque. Algunos de nosotros podríamos sentarnos en las hojas secas en torno a tan fría parodia de fuego, extender una palma hacia aquel calor imaginario y hablar de nuestro malogrado plan de empezar de nuevo la vida del Paraíso.</p>
+<p>¡Buen Paraíso! Me atrevo a decir que nadie más en el mundo, nadie al menos en nuestro yermo mundillo de Nueva Inglaterra, había soñado con el Paraíso aquel día sino del modo en que el polo hace pensar en el trópico. Ni, con semejantes materiales a mano, habría podido el más hábil arquitecto construir una imitación de la enramada de Eva mejor que la que se vería en la cabaña de nieve de un esquimal. Pero hicimos de aquello un verano, a despecho de los ventisqueros.</p>
+<p>Era un día de abril, como ya insinué, y bastante cerca de mediados del mes. Cuando me amaneció en la ciudad, la temperatura era tan templada que un inquilino como yo, alojado en una de las casas del centro de una hilera de ladrillo, podía hasta llamarla deliciosa, pues cada casa participaba del calor de las otras, además del bochorno de su propia caldera. Pero hacia mediodía llegó la nieve, arrojada calle abajo por una ráfaga del nordeste, y se puso a blanquear techos y aceras con una aplicación que habría honrado a la más rigurosa de nuestras tempestades de enero. Parecía haberse entregado a la tarea tan en serio como si le hubieran garantizado que no habría deshielo en varios meses. Tanto mayor fue sin duda mi heroísmo cuando, al exhalar la última bocanada del cigarro, dejé mi cómodo par de cuartos de soltero, con buen fuego en la rejilla del hogar y un armario a mano donde aún quedaban una o dos botellas en el cesto del champán y un resto de clarete en una caja; dejé, digo, aquel alojamiento confortable y me interné en el corazón de la nevada despiadada, en busca de una vida mejor.</p>
+<p>¡La vida mejor! Acaso ahora apenas lo parecería. Basta con que lo pareciera entonces. El mayor obstáculo para ser heroico es la duda de si no estará uno a punto de hacer el ridículo; el heroísmo más verdadero es resistir la duda, y la sabiduría más honda, saber cuándo resistirla y cuándo obedecerla.</p>
+<p>Con todo, reconozcamos que es más sabio, si no más sagaz, seguir el propio ensueño hasta su término natural, aunque, si la visión valió la pena, de seguro su único término será el fracaso. ¿Y qué? Sus fragmentos más aéreos, por impalpables que sean, tendrán un valor que no se esconde en las más pesadas realidades de ningún plan practicable. No son desechos de la mente. De cuanto más pueda arrepentirme, pues, no se cuente entre mis pecados ni necedades haber tenido una vez fe y fuerzas bastantes para abrigar esperanzas generosas acerca del destino del mundo, ¡sí!, y para hacer cuanto de mí dependía para realizarlas, hasta el extremo de abandonar un hogar caliente, tirar un cigarro recién encendido y viajar, a través de la nevada que el viento arremolinaba, mucho más allá de donde se oyen las campanadas de los relojes de la ciudad.</p>
+<p>Éramos cuatro los que cabalgábamos juntos en medio de la tormenta. Hollingsworth había convenido en venir con nosotros, pero un contratiempo lo demoró y salió solo más tarde. Cuando atravesábamos las calles, recuerdo cómo los edificios de uno y otro lado parecían estrecharnos tanto que nuestros grandes corazones apenas hallaban sitio para latir entre ellos. También la nevada parecía indeciblemente triste, casi la habría llamado mugrienta, al caer a través de una atmósfera de humo urbano y posarse en la acera solo para tomar la forma de la bota remendada o el chanclo de cualquiera. Así quedaba visible la huella de una vieja convención sobre lo más fresco que caía del cielo. Pero, cuando dejamos el pavimento y el golpe sordo de nuestros cascos empezó a sonar sobre un tramo desolado de camino rural, borrado por la ráfaga sin freno apenas lo marcábamos, hubo un aire mejor que respirar. ¡Aire que no se había respirado ya una y otra vez! ¡Aire que no se había gastado en pronunciar falsedades, fórmulas y errores, como todo el aire de la ciudad sombría!</p>
+<p>«¡Qué agradable!», observé mientras los copos se me metían en la boca apenas la abría. «¡Qué suave y templado es el aire del campo!».</p>
+<p>«¡Ah, Coverdale, no se burle del poco entusiasmo que aún le queda!», dijo uno de mis compañeros. «Sostengo que esta atmósfera nitrosa es de veras estimulante. Y, en todo caso, no podremos llamarnos hombres regenerados hasta que un vendaval del nordeste en febrero nos sea tan grato como la brisa más suave de junio».</p>
+<p>Así que todos cobramos ánimo y cabalgamos ligeros y contentos junto a cercas de piedra medio sepultadas en los montones ondulados de nieve, a través de manchones de bosque donde los troncos ofrecían al nordeste un costado encostrado de nieve, y a la vista de quintas desiertas, sin huellas en sus avenidas. Pasamos también por viviendas dispersas de las que salía el humo de los hogares del campo, bien impregnado del aroma acre de la turba encendida. A veces, cuando encontrábamos a un viajero, le gritábamos un saludo amistoso; y él, descubriéndose los oídos al bramido y al rociar de la nieve, y escuchándonos con avidez, parecía juzgar nuestra cortesía inferior a la molestia que le había costado. ¡El patán! Entendía el silbido agudo del viento, pero no tenía entendimiento para nuestros alegres acentos de fraternidad. La poca fe del viajero en nuestra simpatía cordial era una entre las innumerables señales de cuán difícil era la tarea que nos traíamos entre manos para reformar el mundo. Seguimos, con todo, sin perder el ánimo, e hicimos tan buena compañía a la tempestad que al final del viaje declaramos que casi nos daba pena despedirnos de aquel rudo alborotador. Pero, a decir verdad, yo era poco más que un carámbano y empezaba a sospechar que había pescado un resfriado de miedo.</p>
+<p>Y ya estábamos sentados junto al hogar vivo de la vieja granja, el mismo fuego que brilla tan débilmente entre mis recuerdos al principio de este capítulo. Allí seguíamos, derritiéndose la nieve de nuestro pelo y nuestras barbas, y con la cara toda encendida, entre el rigor de antes y el calor de ahora. Era, en verdad, un fuego excelente el que nos aguardaba, armado con leños grandes y toscos, ramas nudosas y pedazos astillados de roble, de esos que los granjeros suelen guardar para sus propios hogares, porque no hay manera de medir tales ramas torcidas y rebeldes en cuerdas de leña vendibles en el mercado. Una familia de los antiguos Peregrinos podría haber colgado su caldera sobre un fuego exactamente así, solo que, sin duda, mayor. Y al compararlo con mi hogar de carbón sentí con tanta más fuerza que nos habíamos apartado todo un mundo del orden social que nos encadenaba aún a la hora del desayuno.</p>
+<p>La buena y acogedora señora Foster (mujer del robusto Silas Foster, que iba a dirigir la granja por un sueldo decoroso y a enseñarnos el arte de labrar la tierra) nos dio una bienvenida cordial. A sus espaldas, que eran de generosa anchura, aparecieron dos jóvenes que sonreían con suma hospitalidad, pero con cierto embarazo, como si no supieran bien qué lugar les tocaría en el nuevo arreglo que le dábamos al mundo. Nos estrechamos todos las manos con afecto y nos felicitamos de que el venturoso estado de fraternidad entre hombres y mujeres al que aspirábamos bien pudiera fecharse desde aquel instante. Apenas acababan nuestros saludos cuando se abrió la puerta y Zenobia, a quien yo nunca había visto hasta entonces, por importante que fuese su puesto en nuestra empresa, Zenobia entró en la sala.</p>
+<p>No era este su verdadero nombre, como apenas hará falta decirlo a quien conozca algo de nuestras biografías literarias. Lo había adoptado en un principio para firmar en las revistas y, como se ajustaba bien a algo imperial que sus amigos atribuían a la figura y el porte de aquella señora, estos lo adoptaron, medio en broma, para el trato familiar. Ella lo tomó a bien e incluso alentó su uso constante. Y, en efecto, hasta cierto punto le cuadraba: por humilde que pareciera su nueva filosofía, nuestra Zenobia tenía de natural tanto orgullo como habría sabido emplear cualquier reina.</p>
+  </div>
+  <div class="fin">
+    <p>Hasta aquí las primeras páginas. Para seguir leyendo, descarga el libro completo, gratis:</p>
+    <div class="botones"><a class="btn prim" href="../../../libros/hawthorne-la-granja-de-blithedale.epub" data-archivo download="hawthorne-la-granja-de-blithedale-8e5984.epub">Descargar EPUB</a><a class="btn prim" href="https://talcaldeg.github.io/fenix-pdf/libros/hawthorne-la-granja-de-blithedale.pdf" data-archivo target="_blank" rel="noopener">Descargar PDF</a></div>
+    <p class="ayuda">¿Cuál elegir? El PDF se abre directo en el navegador, en cualquier celular o computador. El EPUB queda en Descargas y se lee con una aplicación de lectura (Google Play Libros en Android, Libros en iPhone, Kindle o Kobo), que deja agrandar la letra.</p>
+  </div>
+</article></main>
+<footer>
+  <div class="wrap pie-cols">
+    <div class="pie-marca"><a class="pie-logo" href="../../../"><img src="../../../img/favicon.svg" alt="" width="34" height="34">Proyecto Fénix</a><p>Biblioteca gratuita de grandes libros de todas las épocas, sin publicidad ni registro.</p><a class="pie-red" href="https://www.instagram.com/proyectofenixcl/" target="_blank" rel="noopener" aria-label="Proyecto Fénix en Instagram"><svg width="18" height="18"viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg>@proyectofenixcl</a></div>
+    <nav class="pie-col" aria-label="Biblioteca"><p class="pie-tit">Biblioteca</p><ul><li><a href="../../../categoria/lectura/">Lectura espiritual</a></li><li><a href="../../../categoria/novela/">Novelas</a></li><li><a href="../../../categoria/teatro/">Teatro</a></li><li><a href="../../../categoria/poesia/">Poesía</a></li><li><a href="../../../categoria/ensayo/">Ensayo e historia</a></li></ul></nav>
+    <nav class="pie-col" aria-label="Proyecto"><p class="pie-tit">Proyecto</p><ul><li><a href="../../../#contacto">Contacto</a></li><li><a href="../../../#error">Avisar un error</a></li><li><a href="../../../dona/">Donar</a></li></ul></nav>
+  </div>
+  <div class="wrap pie-base"><p>Solo publicamos obras de dominio público o con permiso de difusión; las demás se enlazan a donde se pueden leer en línea o comprar.</p><p>Con el auspicio de <a class="auspicio" href="https://verumdata.cl/" target="_blank" rel="noopener"><img src="../../../img/verum-data.svg" alt="" width="18" height="18">Verum Data</a></p></div>
+</footer>
+<script>
+(function(){var r=document.documentElement,k="fenix:tema";try{var g=JSON.parse(localStorage.getItem(k));if(g)r.dataset.theme=g}catch(e){}
+var b=document.querySelector("details.buscar"),n=document.getElementById("menu"),m=document.getElementById("btnMenu"),s=document.getElementById("menuMas");
+function cm(){if(n){n.classList.remove("abierto");m.setAttribute("aria-expanded","false")}}
+if(m)m.addEventListener("click",function(){if(b)b.open=false;m.setAttribute("aria-expanded",n.classList.toggle("abierto"))});
+if(b){b.addEventListener("toggle",function(){if(b.open){cm();setTimeout(function(){b.querySelector("input[name=q]").focus()},0)}})}
+document.addEventListener("click",function(e){if(b&&b.open&&!b.contains(e.target))b.open=false;if(s&&s.open&&!s.contains(e.target))s.open=false;if(n&&n.classList.contains("abierto")&&!n.contains(e.target)&&!m.contains(e.target))cm()});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){if(b)b.open=false;cm()}});
+document.getElementById("btnTema").onclick=function(){var o=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;r.dataset.theme=o?"light":"dark";try{localStorage.setItem(k,JSON.stringify(r.dataset.theme))}catch(e){}};})();
+</script>
+<script>
+// Si se llegó desde la ficha del sitio, Volver regresa ahí (con la biblioteca detrás) en vez de abrir la página suelta.
+document.getElementById("volver").onclick=function(e){try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){e.preventDefault();history.back()}}catch(err){}};
+</script>
+<!-- AVISO_EPUB:inicio - En el celular el EPUB queda en Descargas sin abrirse: este aviso dice con qué aplicación leerlo. El mismo bloque lo pone herramientas/gen_estaticos.js en cada ficha. -->
+<style>
+/* Arriba: abajo lo tapa el mensaje «Descarga completa · Abrir» de Chrome, que es justo el que hay que tocar. */
+.aviso-epub{position:fixed; left:16px; right:16px; top:16px; z-index:1000; max-width:520px; margin:0 auto; display:flex; gap:10px; align-items:flex-start; padding:14px 8px 14px 16px; border:1px solid var(--line); border-left:4px solid var(--acento); border-radius:12px; background:var(--card); color:var(--ink); box-shadow:0 8px 28px rgba(0,0,0,.3); font:15px/1.5 var(--letra); font-size-adjust:.46}
+.aviso-epub p{margin:0; flex:1}
+.aviso-epub a{color:var(--vino); font-weight:600}
+.aviso-epub button{flex:none; width:40px; height:40px; border:0; background:none; color:var(--muted); font-size:24px; line-height:1; cursor:pointer}
+</style>
+<script>
+document.addEventListener("click", function(e){
+  var a = e.target.closest && e.target.closest('a[download][href$=".epub"]');
+  if (!a) return;
+  var ua = navigator.userAgent, android = /Android/.test(ua), ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  if (!android && !ios) return;
+  var en = /^en/.test(document.documentElement.lang), play = "https://play.google.com/store/apps/details?id=com.google.android.apps.books";
+  var html = android
+    ? (en ? 'It does not open by itself: when it finishes, tap <b>Open</b> in the message at the bottom and choose <b>Play Books</b> or your reading app. Missed it? It is in <b>Files › Downloads</b>. No app? <a href="' + play + '" target="_blank" rel="noopener">Install Play Books for free</a>.'
+          : 'No se abre solo: cuando termine de bajar, toca <b>Abrir</b> en el mensaje de abajo y elige <b>Play Libros</b> o tu app de lectura. ¿Se te pasó? Está en <b>Archivos › Descargas</b>. ¿Sin app? <a href="' + play + '" target="_blank" rel="noopener">Instala Play Libros gratis</a>.')
+    : (en ? 'Tap <b>Download</b>. Then open it from Safari\'s downloads (the ↓ arrow), tap Share and choose <b>Books</b>. The PDF, instead, opens straight away.'
+          : 'Toca <b>Descargar</b>. Después ábrelo desde las descargas de Safari (la flecha ↓), toca Compartir y elige <b>Libros</b>. El PDF, en cambio, se abre directo.');
+  var v = document.querySelector(".aviso-epub");
+  if (v) v.remove();
+  v = document.createElement("div");
+  v.className = "aviso-epub"; v.setAttribute("role", "status");
+  v.innerHTML = "<p>" + html + '</p><button type="button" aria-label="' + (en ? "Close" : "Cerrar") + '">×</button>';
+  v.querySelector("button").onclick = function(){ v.remove(); };
+  // Dentro del diálogo abierto (la ficha es modal y tapa todo lo demás).
+  (a.closest("dialog") || document.body).appendChild(v);
+});
+</script>
+<!-- AVISO_EPUB:fin -->
+<!-- MEDICION:inicio - GoatCounter: cuenta visitas y clics de descarga sin cookies ni datos personales. El mismo bloque lo pone herramientas/gen_estaticos.js en cada ficha. -->
+<script>
+window.goatcounter = {path: function(p){ return p + location.hash; }};
+document.addEventListener("click", function(e){
+  var a = e.target.closest && e.target.closest("a.btn[href]");
+  if (!a || !window.goatcounter.count) return;
+  var externo = a.host && a.host !== location.host;
+  if (!a.hasAttribute("download") && !a.hasAttribute("data-archivo") && !externo) return;
+  var libro = (location.hash.match(/libro\/([^/?&]+)/) || location.pathname.match(/libro\/([^/]+)/) || [0, "sin-libro"])[1];
+  goatcounter.count({path: "clic/" + libro + "/" + a.textContent.trim().replace(/\s+/g, " "), title: a.href, event: true});
+});
+</script>
+<script data-goatcounter="https://proyectofenix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<!-- MEDICION:fin -->
+</body>
+</html>

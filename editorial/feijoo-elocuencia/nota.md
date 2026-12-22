@@ -1,0 +1,1 @@
+Esta es la carta sexta del tomo II de las *Cartas eruditas y curiosas* (1745). Feijoo le responde a un lector que quiere saber cómo formó su estilo. Discute qué puede enseñar la retórica y por qué, a su juicio, ni el estudio de las reglas ni la imitación reemplazan el talento natural.

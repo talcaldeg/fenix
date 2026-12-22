@@ -1,0 +1,5 @@
+Esta edición reproduce *Feliza*, de Juana Manuela Gorriti, tal como aparece en *Panoramas de la vida*, tomo II (Buenos Aires, Imprenta y Librerías de Mayo, 1876, pp. [387]–420), a partir del [facsímil de la Academia Argentina de Letras](https://upload.wikimedia.org/wikipedia/commons/7/7b/Panoramas_de_la_vida_-_Juana_Manuela_Gorriti_-_v2.pdf#page=387).
+
+Se cotejaron por imagen, con ayuda de inteligencia artificial, los cuatro capítulos, desde la portada propia con su filete hasta el rótulo «FIN DE FELIZA». Se normalizaron la puntuación de los diálogos y grafías y tildes de uso general, sin refundir ni abreviar el relato. Se mantienen los nombres y los usos regionales del impreso.
+
+La cubierta reproduce [Camino de Barracas](https://commons.wikimedia.org/wiki/File:Camino_de_Barracas_(Benito_Panunzi,_1867).jpg), fotografía de Benito Panunzi, ca. 1867. Muestra Barracas desde la quinta de Lezama y es contemporánea a la ambientación del relato; no retrata necesariamente la casa de Feliza. El texto de Gorriti y la fotografía son de dominio público.

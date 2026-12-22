@@ -1,0 +1,7 @@
+Vicente Pérez Rosales (1807–1886) publicó este estudio en el tomo IX de la *Revista Chilena*, en Santiago, en 1877. Aquí se reproduce ese artículo, no el *Ensayo histórico sobre el clima de Chile* de Benjamín Vicuña Mackenna, publicado el mismo año, ni el *Ensayo sobre Chile* anterior que el autor recuerda y cita.
+
+Pérez Rosales propone estudiar el clima de Chile occidental tanto de norte a sur como del mar a la cordillera. Sus comparaciones se apoyan en observaciones disponibles en su época y en testimonios de viajeros. Sus afirmaciones sobre el tiempo, la salud y los cultivos son parte del documento histórico: no se ofrecen como datos o recomendaciones actuales.
+
+Se conserva la ortografía histórica característica del impreso y se deshacen los cortes de renglón. Las cinco notas impresas se mantienen como notas y sus llamadas se numeran correlativamente para la lectura digital. Los cuadros se reproducen en imagen, en su orden y con las cifras y unidades del ejemplar. Las diferencias de valores entre cuadros no se corrigen: en particular, el invierno de Santiago da 7.39 en la p. 237 y 7.37 en la p. 240. Se conserva «Fhar.» en la p. 232, incluso en la fila que dice «Centígrado».
+
+Fuente: [Biblioteca Nacional de Chile, Memoria Chilena, MC0048988](https://www.memoriachilena.gob.cl/602/w3-article-84277.html), pp. [219]–245. La cubierta reproduce un recorte de una acuarela de Edward Gennys Fanshawe, dibujada desde Santa Rosa de Los Andes en 1851; [ficha del National Maritime Museum](https://www.rmg.co.uk/collections/objects/rmgc-object-154598).

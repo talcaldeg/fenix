@@ -1,0 +1,3 @@
+Este texto es la contestación de Juan Valera al discurso de entrada de Isidoro Fernández Flórez en la Real Academia Española, el 13 de noviembre de 1898. Se reproduce únicamente la respuesta de Valera, con su nota, según el tomo II de *Discursos académicos* (Madrid, Imprenta Alemana, 1905, pp. 91–112). El título corresponde a esta edición.
+
+La edición digital se preparó con asistencia de inteligencia artificial y se cotejó con el ejemplar conservado por la University of Toronto. Se reunieron los renglones y se ajustaron tildes mecánicas sin alterar las grafías significativas del impreso. El original está en dominio público. La edición digital de Proyecto Fénix se licencia bajo CC BY-NC-SA 4.0.

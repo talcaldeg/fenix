@@ -1,0 +1,3 @@
+La [bibliografía de Saki](https://www.annotated-saki.info/first-publication/) registra esta pieza en el *Westminster Gazette* del 18 de diciembre de 1901. Se recoge en *Reginald* (1904); la versión utilizada es la tercera edición (1911), transcrita en [Project Gutenberg 2830](https://www.gutenberg.org/ebooks/2830). Se ofrece el texto entero de este monólogo, no el volumen. El libro de oraciones al que Reginald pone objeciones pertenece a la tradición anglicana y la comparación con los rubíes alude a Proverbios 31:10. La cubierta es una acuarela de Carl Larsson, no una ilustración de la edición de Saki.
+
+Texto original y acuarela de Carl Larsson de dominio público. Traducción y edición digital de Proyecto Fénix CC BY-NC-SA 4.0.

@@ -1,0 +1,3 @@
+El opositor de esta cartilla tiene un principio sencillo: si el gobierno dice que sí, él dice que no. Vicente Pérez Rosales le sigue el juego hasta que aparece el verdadero objeto de la disputa. En su metáfora, la política es un gallinero y la pelea es por dormir en la percha más alta.
+
+El artículo salió en 1876 en la *Revista Chilena*. Leído como sátira, su tono de manual deja al descubierto los vicios que ridiculiza. Conservamos las grafías del impreso, entre ellas «i», «lei» y «privilejio». La cubierta es un detalle de una caricatura de Daumier sobre el Parlamento francés; no ilustra una sesión del Congreso chileno.

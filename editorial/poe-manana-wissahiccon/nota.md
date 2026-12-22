@@ -1,0 +1,3 @@
+Poe propone una manera exigente de mirar el paisaje: dejar el camino de coches y aceptar que, a veces, hay que llegar a pie. A orillas del Wissahiccon, cerca de Filadelfia, la excursión acaba confundiendo por un rato el paisaje que tiene delante con el pasado que imagina.
+
+El texto apareció en el anuario *The Opal* para 1844. Su ilustración, *Morning*, precede al artículo en ese volumen y aquí conserva ese lugar. El «alce» del título con el que Poe llamó después a la pieza corresponde al *elk* norteamericano. Salvator es el pintor Salvator Rosa. Las observaciones y alusiones de época son las del narrador.

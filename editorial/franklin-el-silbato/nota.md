@@ -1,0 +1,3 @@
+Carta íntegra según [*The Complete Works*, III](https://www.gutenberg.org/files/48138/48138-h/48138-h.htm#Page_480). La nota del editor de 1806 advierte que la anécdota circulaba sin la apertura ni el final epistolares. Allí no se identifica con certeza a la destinataria; [otro testigo impreso](https://www.gutenberg.org/files/20203/20203-h/20203-h.htm#THE_WHISTLE), cuya versión conserva el cierre pero no el primer párrafo de 1806, encabeza la carta «To Madame Brillon». El retrato de Duplessis, de hacia 1785, fue realizado pocos años después de la carta.
+
+Texto original de dominio público. Traducción castellana y edición de Proyecto Fénix CC BY-NC-SA 4.0.

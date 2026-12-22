@@ -1,0 +1,7 @@
+Se ofrece como pieza independiente el estudio de Rodolfo Lenz publicado en el *Programa de la Sociedad de Folklore Chileno*, Santiago, Imprenta y Encuadernación Lourdes, 1909, pp. [18]–24. La Biblioteca Nacional de Chile conserva el ejemplar digitalizado con el código MC0049639.
+
+Se mantiene la ortografía chilena de Lenz, la letra *i* como conjunción, las grafías dialectales y sus ejemplos tal como fueron escritos. Se reúnen los cortes de línea del impreso y se normalizan solo las tildes diacríticas antiguas en la prosa explicativa. Se preservan los guiones de los modelos. Los tipos especiales se representan con equivalentes Unicode, no con una conversión al alfabeto fonético actual: por ejemplo, *ɹ*, *ŋ*, *a̦*, *k′*, *t·s·*, y las letras voladas en *quⁱeso* o *trraᵇajo*. El asterisco y la daga de Lenz distinguen los registros de pronunciación explicados en el estudio.
+
+La pieza tiene una introducción con tres sistemas de escritura, una sección de fonética con once apartados de consonantes, dos notas originales y un párrafo bibliográfico al cierre. Los modelos son series en prosa; no se han convertido en tablas. El timbre de la Biblioteca Nacional que aparece al pie de la última hoja no es parte del texto. Las categorías sociales y los términos de Lenz corresponden a su época.
+
+La imagen representa el *Molino de Puchacay (Provincia de Concepción)*, litografía de Pierre Frédéric Lehnert según Claudio Gay, *Atlas de la historia física y política de Chile* (1854). Reproducción de la Library of Congress, LCCN 2003670329, de dominio público.

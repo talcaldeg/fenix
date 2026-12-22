@@ -1,0 +1,3 @@
+La historia abre *Kristuslegender* (1904). Se tradujo [del sueco de Litteraturbanken](https://litteraturbanken.se/skolan/wp-content/uploads/2019/04/LagerlofDenHeligaNatten.pdf) y se cotejó con las [seis páginas de Projekt Runeberg](https://runeberg.org/kristleg/0005.html). La abuela de la narradora es la paterna (*farmor*). El «oficio de la madrugada» traduce *ottesång*, el servicio temprano al que los demás han ido la mañana de Navidad. No se reproduce el resto del volumen.
+
+Original sueco y pintura de dominio público; reproducción del Metropolitan Museum of Art Open Access. Traducción y edición digital de Proyecto Fénix CC BY-NC-SA 4.0.

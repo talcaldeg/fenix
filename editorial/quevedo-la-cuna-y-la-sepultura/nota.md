@@ -1,0 +1,7 @@
+La edición se basa en el ejemplar de Valencia de 1635, impreso por Silvestre Esparsa a costa de Juan Sonzonio (Biblioteca Valenciana Nicolau Primitiu, XVII/343). El volumen incluye, además de los preliminares y los cinco capítulos de «Cuna y vida», la «Doctrina para morir», con su propia portada y la oración final del *Pater noster*. No se confunde este texto con la *Doctrina moral* publicada en 1630, una versión anterior que Quevedo revisó.
+
+El ejemplar digitalizado tiene dos pares de hojas del prólogo intercalados. Las primeras palabras de cada hoja, los reclamos impresos al pie de página y las letras manuscritas permiten restituir la continuidad sin incorporar texto de otra edición. Los nombres, referencias y pasajes bíblicos o latinos siguen el testigo; se regularizan usos gráficos para facilitar la lectura. No se añaden las notas de ediciones críticas actuales.
+
+*El sueño del caballero* de Antonio de Pereda, pintado hacia 1650, es una cubierta contextual, no una ilustración de la edición de Quevedo. Su imagen del tiempo reúne en una mesa bienes fugaces, espejo, flores y calavera, en diálogo con la reflexión del libro.
+
+Los corchetes indican letras o palabras suplidas, como «se empieza [el] de la muerte», «muchas [veces]» y «la que yo [toqué] cuando les daba». Conservo lecturas que distinguen al testigo valenciano: «honrando el suelo con los ojos» en la cita de Persio, el castellano «meditarás» en el capítulo V y «prodigio» en el Padre nuestro. El impreso conserva el cierre «para que siempre te alaben. Fin.».

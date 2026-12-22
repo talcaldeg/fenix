@@ -1,0 +1,3 @@
+La pieza se reproduce íntegra a partir del tomo III de las *Obras literarias* de Gertrudis Gómez de Avellaneda, publicado en Madrid por Rivadeneyra en 1870. La portada, la nota de la autora, el reparto y las 37 escenas impresas se cotejaron con dos facsímiles. En el acto I se pasa de la escena XVII a la XIX. Así está numerado el impreso: el diálogo continúa y no hay una hoja ni una escena perdida. Se conservan las acotaciones, los apartes y los versos finales.
+
+Se conservan las formas del texto de base, salvo ajustes de presentación y tildes antiguas, y se retiran folios y encabezados repetidos. *El balcón*, de Édouard Manet, es una cubierta contextual, no una ilustración original de la comedia.
