@@ -1,0 +1,7 @@
+## XXIX. Que se debe perseverar en el trabajo de esta obra, soportar su pena y no juzgar a nadie
+
+Y por eso, quien desee llegar a la pureza que perdió por el pecado y alcanzar aquel bienestar en que no hay desdicha alguna, ha de perseverar en el trabajo de esta obra y soportar su pena, sea quien fuere, tanto si ha sido pecador habitual como si no.
+
+Todos tienen trabajo en esta obra, tanto los pecadores como los inocentes que nunca pecaron gravemente. Mas mucho mayor trabajo tienen quienes han sido pecadores que quienes no lo fueron, y es de toda razón. Con todo, sucede a menudo que algunos que fueron pecadores terribles y habituales llegan antes a la perfección de esta obra que los que no lo fueron. Este es el milagro misericordioso de nuestro Señor, que tan particularmente da su gracia, para asombro de todo este mundo. En verdad, creo que será hermoso el día del Juicio, cuando se verá claramente a Dios y todos sus dones. Entonces, algunos ahora despreciados y tenidos en poco o nada como pecadores comunes, y quizá algunos que son ahora terribles pecadores, se sentarán con gran decoro entre los santos a su vista, mientras que algunos de los que ahora parecen muy santos y son venerados por los hombres como ángeles, y acaso aun algunos que jamás pecaron mortalmente, se sentarán llenos de aflicción entre las cavernas del infierno.
+
+Por aquí puedes ver que en esta vida nadie debe ser juzgado por otro, por el bien o por el mal que haga. Sin embargo, lícito es juzgar los actos, sean buenos o malos, mas no a la persona.

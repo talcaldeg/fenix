@@ -1,0 +1,3 @@
+Esta edición traduce el relato íntegro de Bret Harte según su primera aparición en libro: *The Luck of Roaring Camp, and Other Sketches*, Fields, Osgood, & Co., Boston, 1870, pp. 19–36. El relato había aparecido en enero de 1869 en *The Overland Monthly*. Se conservan las dos apariciones del estribillo y la disposición en líneas del epitafio. Una expresión racial de época aparece en el diálogo del jugador; pertenece al personaje.
+
+Traducción preparada con ayuda de inteligencia artificial y revisada contra la edición de 1870. El original inglés es de dominio público. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0. El óleo de Bierstadt es una cubierta temática, no una ilustración de la edición.

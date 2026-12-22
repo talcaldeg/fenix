@@ -1,0 +1,3 @@
+Frances Hodgson Burnett publicó este diálogo en *Giovanni and the Other: Children Who Have Made Stories* (Charles Scribner’s Sons, Nueva York, 1892, pp. 131–139). Boy y el Socialista son apodos familiares. La cuarteta de Mamá Ganso procede de la tradición inglesa de *Little Boy Blue*; Burnett cita las dos primeras estrofas y la última de *A Psalm of Life*, de Henry Wadsworth Longfellow. Se tradujeron los pasajes que trae el impreso, no los poemas completos ni traducciones castellanas ajenas.
+
+La cubierta es el retrato de Longfellow tomado por Julia Margaret Cameron en 1868. No es una ilustración del libro. Original y fotografía de dominio público. Traducción: CC BY-NC-SA 4.0.

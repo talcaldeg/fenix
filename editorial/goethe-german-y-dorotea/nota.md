@@ -1,0 +1,3 @@
+*Germán y Dorotea* circuló por primera vez en 1797, en un almanaque berlinés para 1798. Esta traducción toma por base la impresión exenta de Friedrich Vieweg fechada en 1798, conservada en la Staatsbibliothek zu Berlin, y contrasta las lecturas difíciles con el ejemplar del almanaque conservado en Weimar. Los nueve cantos llevan los nombres de las musas. Goethe los compuso en hexámetros; aquí cada verso alemán corresponde a un verso libre castellano, sin forzar en español el metro del original.
+
+Los personajes hablan desde un mundo de fines del siglo XVIII. Sus juicios sobre el lugar de las mujeres y la guerra pertenecen a esas voces y a ese momento.

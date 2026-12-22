@@ -1,0 +1,3 @@
+Traducción directa del noruego del folletín publicado en nueve entregas en *Illustreret Folkeblad* (1857), según el texto establecido por Sigurd Aa. Aarnes para el Det norske språk- og litteraturselskap y difundido por Bokselskap. Se conservan los nueve capítulos, sus cartas y sus canciones, sin trasladar el aparato crítico moderno.
+
+Solbakken alude a una ladera soleada y Granliden a una ladera de abetos. Se conservan estos nombres de las haciendas y los nombres propios de los personajes. Los «Lectores» son los haugeanos, seguidores del movimiento luterano noruego asociado a Hans Nielsen Hauge.

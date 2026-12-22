@@ -1,0 +1,3 @@
+Traducción nueva del francés, realizada a partir de la decimocuarta edición de la Nouvelle Revue française (París, 1923). Esta edición presenta el drama en tres actos, el desenlace alternativo que figura en el original, la noticia del estreno y el extracto de una carta de Paul Claudel sobre la variante. Se conservan las cuatro notas del original.
+
+Traducción preparada con ayuda de inteligencia artificial y revisada contra las transcripciones francesas. Los pasajes dudosos se comprobaron de forma selectiva contra el facsímil. El texto de Paul Claudel es de dominio público en las jurisdicciones que aplican el plazo general de vida más 70 años sin excepciones; la traducción se ofrece a Proyecto Fénix bajo CC BY-NC-SA 4.0.

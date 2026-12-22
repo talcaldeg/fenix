@@ -1,0 +1,3 @@
+«Выстрел» se publicó en 1831 dentro de *Los relatos del difunto Iván Petróvich Belkin*. Esta edición reproduce el relato por separado, en traducción directa del ruso a partir del impreso Academia (1937).
+
+Un vershok es una medida rusa de longitud, de unos cuatro centímetros y medio; la versta equivale a poco más de un kilómetro. *Bonnet de police* es el nombre francés de un gorro militar. Los asteriscos y las iniciales conservan las omisiones del impreso; los corchetes indican las restituciones ya señaladas en el testigo. La mención final a Ipsilanti enlaza la figura ficticia de Silvio con la insurrección griega de 1821. La cubierta alude al paisaje suizo mencionado en el cuento: no se presenta como el cuadro ficticio ni como una ilustración de 1937.

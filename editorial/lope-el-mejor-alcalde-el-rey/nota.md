@@ -1,0 +1,7 @@
+## Sobre esta edición
+
+La obra se publicó en Madrid en 1635, en la *Veinte y una parte verdadera de las comedias del Fénix de España*, folios 139r–157v. El texto de esta edición digital procede de *Comedias escogidas de frey Lope Félix de Vega Carpio*, ordenadas por Juan Eugenio Hartzenbusch, tomo I, Madrid, M. Rivadeneyra, 1873, páginas 475–491. El ejemplar digitalizado por la University of Illinois puede consultarse [en Internet Archive](https://archive.org/details/comediasescogida01vega_0/page/n506/mode/2up).
+
+Se mantienen el reparto, los tres actos, el orden de las cincuenta escenas, los versos, las acotaciones y las cuatro notas de Hartzenbusch. Se separan los parlamentos y se reúnen los fragmentos de final de verso que el impreso desplaza de renglón. Se regularizan espacios, algunas tildes mecánicas y signos evidentes de composición; se conservan el léxico, las formas intencionales de Pelayo y la numeración histórica de los actos. No se añaden los versos que Hartzenbusch señaló como posiblemente perdidos ni se incorpora material de las comedias vecinas. Las reimpresiones y otras ediciones no son fuente de enmiendas silenciosas. Las llamadas 2, 3 y 4 de la p. 476 remiten a la misma nota impresa sobre los tercetos.
+
+Advertencia de lectura: la comedia alude a un secuestro, a violencia sexual y a la pena capital. La obra retrata un abuso de poder dentro de los códigos históricos del honor y la justicia de su época.

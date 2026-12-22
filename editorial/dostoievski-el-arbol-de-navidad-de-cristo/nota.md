@@ -1,0 +1,3 @@
+Dostoievski publicó este cuento en el número de enero de 1876 de su *Diario de un escritor*. Es la segunda sección del capítulo II; no debe confundirse con la primera, donde el autor habla de un niño que pide limosna en la calle. La traducción conserva tanto la pregunta con que abre el narrador como la duda con que termina.
+
+La *inclusa* era una institución para niños abandonados que también los entregaba a mujeres para su crianza. El narrador usa para algunas de ellas una denominación antigua y despectiva que los rusos aplicaban a finlandeses y a otros pueblos fineses de la región. Aquí se traduce sin añadir un insulto.

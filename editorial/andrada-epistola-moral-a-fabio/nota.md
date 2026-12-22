@@ -1,0 +1,3 @@
+El poema se reproduce según la edición de Cayetano Alberto de la Barrera publicada en Madrid en 1867, pp. [169]–178. Barrera lo incluyó en un volumen de Francisco de Rioja por la atribución de su tiempo. La ficha lo presenta bajo la atribución a Andrés Fernández de Andrada, defendida por Adolfo de Castro en 1875 a partir de testimonios manuscritos.
+
+Se conserva el texto seleccionado por Barrera, con las variantes y notas de su edición. No se han combinado lecturas de otros impresos. La vista de Sevilla de Joris Hoefnagel, fechada en 1573, acompaña las alusiones al Betis y a Itálica; es una cubierta editorial, no parte del testigo.

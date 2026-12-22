@@ -1,0 +1,5 @@
+Bjørnstjerne Bjørnson publicó *En glad Gut* por entregas en *Aftenbladet* durante el invierno de 1859 a 1860. El relato pasó al libro *Smaastykker*, publicado por Ed. V. Giertsen en Bergen en 1860. Esta traducción sigue el separado publicado en Copenhague en 1868 por iniciativa de la Sociedad para el Fomento de la Ilustración Popular, en comisión con G. E. C. Gad, e impreso por G. S. Wibe.
+
+Se tradujo directamente del noruego histórico a partir del facsímil de la Biblioteca Nacional de Noruega y de la transcripción de Bokselskap, con ayuda de inteligencia artificial. Se conservaron los doce capítulos, las canciones, las cartas y el glosario de la edición de 1868. En el glosario se mantienen los lemas noruegos y se traducen sus definiciones. No se añadieron los paratextos de la edición digital moderna.
+
+El original está en dominio público. Traducción preparada para Proyecto Fénix, con licencia CC BY-NC-SA 4.0. La cubierta reproduce *Paisaje de Vågå*, de Hans Gude (1846), Nasjonalmuseet, NG.M.04184. Obra de dominio público; fotografía de Dag Andre Ivarsøy, CC BY 4.0.

@@ -1,0 +1,3 @@
+El relato se tradujo íntegro del ejemplar de *A Changed Man, The Waiting Supper and Other Tales* publicado por Harper & Brothers en Nueva York y Londres en 1913, pp. 169–183 ([facsímil](https://commons.wikimedia.org/wiki/File:A_Changed_Man_(1913).pdf), caras 185–198). El pie de esa edición atribuye el relato al *Detroit Post* de marzo de 1885. La cubierta reproduce la anteportadilla del cuento, cara 183.
+
+Mai-Dun es el nombre que Hardy da a Maiden Castle, una fortificación de tierra de la Edad del Hierro. El narrador cuenta un encuentro ficticio; sus conjeturas y las de su acompañante no son conclusiones arqueológicas. La «Cuesta de la Dificultad» y el peregrino Cristiano aluden a *El progreso del peregrino* de John Bunyan.

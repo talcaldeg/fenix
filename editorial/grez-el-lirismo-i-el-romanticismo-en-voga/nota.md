@@ -1,0 +1,7 @@
+## Nota de esta edición
+
+El 21 de abril de 1844, la compañía de Rafael Pantanelli se presentó en el Teatro de la Universidad, en Santiago. Teresa Rossi y Clorinda Corradi de Pantanelli cantaron los papeles que Grez describe. La ópera de Bellini, que el artículo llama *Julieta i Romeo*, se conoce también por su título italiano, *I Capuleti e i Montecchi*. En el relato sobre 1830, la zamacueca aparece como un baile incorporado en escena: según la espectadora que cita Grez, Fígaro y Rossina la bailaron durante una función del *Barbero de Sevilla*. El Teatro Municipal abrió años después, en 1857; la imagen de esta edición muestra su entorno hacia 1860, no el escenario de aquella noche.
+
+Grez escribió más de treinta años después. Su recuerdo del público pasa de la música a los peinados, los trajes y los folletines; sus generalizaciones sobre las mujeres corresponden a la mirada del cronista y de su época. California y Chañarcillo, las dos exclamaciones que precipitan el último párrafo, aluden al oro californiano y a la minería de plata chilena.
+
+El texto procede de *Revista Chilena*, tomo XI (1878), pp. 47–54. Se conserva la grafía del encabezado, «voga», aunque el índice de la revista dice «boga». Se han ajustado algunas tildes en formas como «fué» y «vió»; el resto de la grafía y las dos estrofas se mantienen. Grez volvió sobre el episodio en el capítulo VI de *La vida santiaguina* (1879); aquí se publica únicamente el artículo de la revista.

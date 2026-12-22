@@ -1,0 +1,5 @@
+Se traduce directamente del inglés de *A Memoir of Jane Austen*, segunda edición, Londres, Richard Bentley and Son, 1871. Incluimos los preliminares históricos, los catorce capítulos y una lámina con la escritura de Jane Austen. El ejemplar base salta dos páginas del índice; se recuperan de una reproducción de los mismos preliminares de 1871. La paginación del índice se conserva como referencia al impreso.
+
+La memoria contiene escritos de juventud, correspondencia, el capítulo descartado de *Persuasión* y extractos de *Sanditon*. *Lady Susan* y *Los Watson*, aunque se anuncian en los preliminares y comparten el volumen, son obras separadas y no se incluyen. Esta edición tampoco pretende reproducir las ilustraciones de otro tiraje.
+
+El texto conserva los testimonios familiares, las apreciaciones de época y las expresiones en otras lenguas en los pasajes en que aparecen. Las observaciones históricas sobre la salud no son consejo médico. La imagen de cubierta es una ilustración posterior de la casa de Chawton; la lámina interior es el facsímil del impreso de 1871.

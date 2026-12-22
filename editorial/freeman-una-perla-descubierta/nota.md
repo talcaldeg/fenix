@@ -1,0 +1,3 @@
+«A Discovered Pearl» figura en *A New England Nun and Other Stories* (Nueva York, Harper & Brothers, 1891), pp. 253–267. Esta versión es una traducción independiente del cuento completo. Gilman Marlow comparte apellido con su padre; y las dos casas, aunque vecinas, son distintas. Los hilvanes son las puntadas provisionales que se retiran después de coser. El retrato de Mary Eleanor Wilkins Freeman procede del frontispicio de *Jane Field*: no pertenece a la edición de este cuento.
+
+La traducción se preparó con ayuda de inteligencia artificial y se cotejó con la fuente indicada. El texto original es de dominio público. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

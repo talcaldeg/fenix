@@ -1,0 +1,5 @@
+Esta traducción de *Heart of Darkness* sigue la primera edición en libro, publicada en *Youth: A Narrative and Two Other Stories* (William Blackwood & Sons, Edimburgo y Londres, 1902), pp. 51–182. La novela apareció por entregas en *Blackwood’s Magazine* en 1899. Aquí se presentan sus tres partes, sin los otros dos relatos del volumen ni la nota que Conrad escribió para una edición posterior.
+
+Se mantienen los cambios de voz entre Marlow y el narrador del Támesis, así como el vocabulario de época allí donde caracteriza a quien habla. En la última visita se conserva una lectura de la edición de 1902: los brazos de la prometida aparecen vestidos de negro, en contraste con los brazos desnudos de la mujer junto al río.
+
+El original de Joseph Conrad (1857–1924) es de dominio público. La imagen de cubierta, un grabado según Édouard Manduau (1855–1937) publicado en una edición sueca de 1890, no pertenece a la edición de Conrad. La traducción se preparó con ayuda de inteligencia artificial y se revisó contra la fuente. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

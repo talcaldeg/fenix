@@ -1,0 +1,9 @@
+## XXIV. Qué es en sí la caridad y cómo se contiene verdadera y perfectamente en la obra de este libro
+
+Y lo que se ha dicho de la humildad, que está verdadera y perfectamente comprendida en este pequeño y ciego amor que apremia cuando golpea contra esta nube oscura del no saber, dejadas abajo y olvidadas todas las demás cosas, debe entenderse también de todas las demás virtudes, y especialmente de la caridad.
+
+Pues la caridad, para declararla a tu entendimiento, no es sino amar a Dios por él mismo sobre todas las criaturas y al ser humano por Dios como a ti mismo. Y bien se ve que en esta obra se ama a Dios por él mismo y sobre todas las criaturas. Pues, como antes se ha dicho, la sustancia de esta obra no es sino una intención desnuda dirigida a Dios por él mismo.
+
+La llamo intención desnuda. ¿Por qué? Porque en esta obra un aprendiz perfecto no pide alivio de pena, ni aumento de recompensa, ni, para decirlo brevemente, nada sino a Dios mismo. Hasta tal punto que no hace caso ni mira si está en pena o en bienaventuranza, sino que se cumpla la voluntad de aquel a quien ama. Así se ve que en esta obra se ama perfectamente a Dios por él mismo, y por encima de todas las criaturas. Pues en ella un artífice perfecto no soporta el trato ni siquiera del recuerdo de la criatura más santa que Dios haya hecho jamás.
+
+Y por la prueba se ve que también alcanza cumplimiento verdadero y perfecto el segundo y más bajo de los ramos de la caridad, el que se dirige a tu hermano cristiano. ¿Por qué? Porque en esta obra el artífice perfecto no tiene a nadie en particular ante la vista, sea pariente o extraño, amigo o enemigo. Todos le parecen igualmente parientes y nadie extraño. Todos le parecen amigos y ninguno enemigo. Hasta tal punto que tiene por amigos enteros y particulares a todos aquellos que en esta vida lo afligen y le causan penas, y siente que se le mueve a desearles tanto bien como desearía al amigo más íntimo que tenga.

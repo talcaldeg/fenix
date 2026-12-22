@@ -1,0 +1,5 @@
+Esta traducción de *La abadía de Northanger* sigue la primera edición inglesa, impresa para John Murray en Londres, con fecha de 1818 en la portada y en circulación desde diciembre de 1817. Se han cotejado los facsímiles de los dos tomos digitalizados en Toronto. Se incluyen la advertencia escrita por Jane Austen y los treinta y un capítulos de la novela, que reinician su numeración en el segundo tomo. La noticia biográfica de Henry Austen, impresa antes de la advertencia, y los dos tomos de *Persuasión* no forman parte de esta edición.
+
+La traducción es nueva y directa del inglés. Conserva el orden, los párrafos, las cartas, los versos, las cursivas significativas y la nota de Austen a propósito de *The Rambler*. Se ha preparado con ayuda de inteligencia artificial y revisado contra la fuente. Se mantienen los nombres, las medidas, las monedas y los usos de la época. Las expresiones prejuiciosas de algunos personajes pertenecen a su voz en la novela.
+
+El texto inglés de Jane Austen es de dominio público. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

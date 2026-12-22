@@ -1,0 +1,5 @@
+Esta edición reproduce el poemario de Pedro Prado publicado por Nascimento en Santiago de Chile en 1934, a partir del ejemplar de la Biblioteca Nacional Digital de Chile. Conserva el proemio, los sonetos de las doce horas y los títulos impresos en las páginas que los preceden, además de la lista de obras, el índice de 1934 y su ornamento final. El índice impreso rotula «IV» el grupo de la Hora sexta; esta peculiaridad se conserva en ese índice, no en la navegación digital.
+
+Se preparó con ayuda de inteligencia artificial y se revisó verso a verso contra el impreso. Se restituyeron las capitulares como letras de texto; se actualizaron tildes de uso antiguo y se representaron las rayas de inciso con paréntesis, sin cambiar palabras, signos de final de verso, orden ni metro. Las anotaciones manuscritas del ejemplar no se incorporaron. Los números del índice corresponden a las páginas de 1934.
+
+El texto de Pedro Prado es de dominio público en Chile. Esta edición digital de Proyecto Fénix, 2026, se puede copiar y difundir libremente.

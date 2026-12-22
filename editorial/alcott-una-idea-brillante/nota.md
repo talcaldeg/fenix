@@ -1,0 +1,3 @@
+«A Bright Idea» es el séptimo relato del tomo V de *Aunt Jo’s Scrap-Bag*, documentado en 1879. Esta traducción independiente sigue el ejemplar de Boston, Roberts Brothers, con portada de 1880 (pp. 105–118). La blonda es un encaje fino, tradicionalmente de seda. Worth alude a la casa de modas parisina de Charles Frederick Worth. El cuadro de Degas muestra un establecimiento del oficio en la época; no es una ilustración de Clara.
+
+La traducción se preparó con ayuda de inteligencia artificial y se cotejó con la fuente indicada. El texto original es de dominio público. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

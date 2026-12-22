@@ -1,0 +1,3 @@
+«Two Little Travellers» es el segundo relato del tomo V de *Aunt Jo’s Scrap-Bag* (Boston, Roberts Brothers, 1880, pp. 27–37; copyright de 1879). Alcott presenta como verdaderas las dos historias que componen el texto. Faial, escrito «Fayal» en el original, es una isla de las Azores y Horta su puerto. La alusión al búho y la gatita remite al poema de Edward Lear. El dibujo de Horta es de 1844 y muestra el puerto desde el mar; no documenta el viaje de Annie.
+
+La traducción se preparó con ayuda de inteligencia artificial y se cotejó con la fuente indicada. El texto original es de dominio público. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

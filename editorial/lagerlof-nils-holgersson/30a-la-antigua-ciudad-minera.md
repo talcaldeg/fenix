@@ -1,0 +1,47 @@
+## XXX. La parte del hermano
+
+### La antigua ciudad minera
+
+*Viernes 29 de abril.*
+
+No había en toda Suecia un lugar donde Bataki, el cuervo, se sintiera tan a gusto como en Falun. En cuanto, al llegar la primavera, la nieve dejaba al descubierto un poco de tierra, iba para allá y se quedaba varias semanas en los alrededores de la antigua ciudad minera.
+
+Falun está en una hondonada por la que pasa un río corto. Al extremo norte del valle hay un lago pequeño, hermoso y claro, con orillas verdes de muchos promontorios, que se llama Varpan. Al extremo sur hay una ensenada del Runn que parece un lago y se llama Tisken. Tiene aguas sucias y de poca hondura y orillas feas y cenagosas, llenas de toda clase de desperdicios. Al este del valle corre una hermosa cordillera de lomas: en lo alto lleva un magnífico pinar y lozanos abedules, y toda la ladera está vestida de frondosos jardines. Al oeste de la ciudad corre también una loma. En lo alto la cubre un bosque pobre de coníferas, y la ladera entera está pelada, desnuda, sin árboles ni hierba, como un verdadero desierto. Lo único que cubre el suelo son grandes bloques redondos de piedra, esparcidos por todas partes.
+
+La ciudad de Falun, que se asienta en la hondonada a ambos lados del río, parece haberse acomodado al terreno sobre el que se levanta. En el lado verde del valle están todos los edificios que lucen elegantes o majestuosos. Allí se encuentran las dos iglesias, el ayuntamiento, la residencia del gobernador, las oficinas de la compañía minera, los bancos, los hoteles, las muchas escuelas, el hospital y todas las casas y villas hermosas. En el lado negro, en cambio, calle arriba y calle abajo se ven casitas rojas de un piso, largas y desoladas cercas de tablones y grandes edificios fabriles de aspecto pesado. Y más allá de las calles, en medio del gran desierto de piedra, está la mina de Falun, con maquinaria minera, montacargas y bombas; con edificios de otros tiempos, inclinados sobre el terreno socavado; con escarpadas montañas negras de escoria y largas hileras de hornos de tostación.
+
+Por lo que toca a Bataki, nunca solía dirigir la vista hacia la parte oriental de la ciudad, ni siquiera hacia el hermoso lago Varpan. En cambio, más le gustaban el lado occidental y el pequeño lago Tisken.
+
+El cuervo Bataki adoraba todo lo misterioso, todo lo que daba motivo para cavilar y discurrir y ponía en marcha sus pensamientos. Y en el lado negro de la ciudad encontraba mucho de todo eso. Así, se había entretenido enormemente cavilando por qué la vieja ciudad de madera roja no se había quemado como todas las demás ciudades de madera roja del país. También se había preguntado cuánto tiempo podrían seguir en pie las casas inclinadas al borde de la mina. Había discurrido sobre el gran Stöten, la abertura inmensa en la tierra en mitad de la explotación minera, y había volado hasta el fondo para averiguar cómo se había formado ese enorme vacío. Le habían maravillado los escarpados montones de escoria que cercaban el Stöten y los edificios de la mina como murallas. Había intentado explicarse qué decía la campanita de señales que a intervalos regulares, durante todo el año, dejaba oír un toque corto y lúgubre. Y por encima de todo se había preguntado qué aspecto tendría el mundo subterráneo donde llevaban siglos sacando mineral de cobre y donde la tierra estaba tan horadada de galerías como un hormiguero. Cuando al fin consiguió formarse una idea más o menos clara de todo ello, voló al espantoso desierto de piedra a discurrir por qué no crecía hierba entre los bloques, o si no bajó al Tisken. Para él era el lago más maravilloso que había visto. ¿Cómo se explicaba que no tuviera un solo pez y que el agua, cuando la agitaba el temporal, a veces se pusiera toda roja? Resultaba aún más extraño porque un gran arroyo de la mina desembocaba en el lago con las aguas de un amarillo claro y brillante. Le extrañaban los restos de edificios derruidos que quedaban en la ribera y el pequeño Tisksågen, que podía alzarse entre el desierto de piedra y aquel lago extraño, rodeado de huertos verdes y a la sombra de los árboles.
+
+El año en que Nils Holgersson cruzó el país con los gansos silvestres todavía quedaba, a orillas del Tisken, algo fuera de la ciudad, una casa vieja llamada el Cocedero de Azufre, porque cada dos años se preparaba allí azufre durante un par de meses. Era un caserón destartalado que había sido rojo y con el tiempo se había vuelto gris parduzco. No tenía ventanas, sino una fila de ventanucos cerrados con postigos negros, y casi siempre estaba bien atrancado. Nunca había conseguido Bataki echar un vistazo al interior de aquella casa, y por eso le despertaba más curiosidad que ninguna otra cosa. Iba a saltos por el tejado buscando algún agujero y a menudo se sentaba en la chimenea alta a espiar por su angosta abertura.
+
+Un día Bataki se vio en un gran aprieto. Había soplado un viento fuerte. Una ráfaga había abierto el postigo de uno de los ventanucos del viejo Cocedero de Azufre, y Bataki aprovechó para colarse volando y mirar el interior del edificio. Pero apenas hubo entrado, el postigo se cerró de golpe detrás de él y Bataki quedó encerrado. Esperó que el viento volviera a abrirlo, pero no parecía en absoluto que fuera a hacerlo.
+
+Por las rendijas de las paredes entraba bastante luz. Al menos le quedó a Bataki la satisfacción de enterarse de qué había dentro. No había sino un gran horno, con un par de calderas empotradas en la mampostería, y pronto se dio por satisfecho de verlo. Pero cuando quiso volver a salir, se encontró con que seguía siendo imposible. El viento no quería abrir el postigo. No había una sola puerta o abertura libre. El cuervo, sencillamente, estaba en una cárcel.
+
+Bataki empezó a gritar pidiendo auxilio y siguió así todo el día. Es difícil que haya animales tan porfiados como los cuervos a la hora de hacer ruido, y pronto se supo en todo el contorno que había quedado prisionero. El gato atigrado gris de Tisksågen fue el primero en enterarse de la desgracia. Se lo contó a las gallinas y ellas se lo gritaron a los pájaros que pasaban volando. Pronto lo sabían todas las grajillas, palomas, cornejas y gorriones de Falun. Volaron enseguida hasta el viejo Cocedero de Azufre a ver qué podían averiguar. Sentían mucha compasión por el cuervo, pero a ninguno se le ocurría cómo ayudarlo.
+
+De repente, Bataki les gritó con su voz aguda y malhumorada:
+
+—¡Silencio, los de fuera, y escúchenme! Ya que dicen que quieren ayudarme, salgan a buscar a Akka de Kebnekajse, la vieja gansa silvestre, y a su bandada. Me parece que deben de andar por Dalarna en esta época del año. ¡Díganle a Akka cómo estoy! Creo que lleva consigo al único que puede ayudarme.
+
+Agar, la paloma mensajera, que era la mejor portadora de recados de todo el país, dio con la bandada de gansos silvestres allá lejos, a orillas del Dalälven. Cuando cayó el crepúsculo, ella y Akka llegaron volando y se posaron delante del Cocedero de Azufre. Pulgarcito venía en el lomo de Akka, pero habían dejado a los demás compañeros de viaje en una islita del Runn, porque Akka consideró que harían más daño que bien si venían a Falun.
+
+Después de consultar un poco con Bataki, Akka se llevó a Pulgarcito en el lomo hasta una granja que quedaba junto al Cocedero de Azufre. Pasó despacio por encima de la huerta y de los cercados con abedules que rodeaban el pequeño lugar, mientras ella y el muchacho clavaban los ojos en el suelo. Se notaba que allí había niños que jugaban al aire libre, y no tardaron en encontrar lo que necesitaban. En un alegre arroyuelo de primavera repiqueteaba una hilera de pequeños martinetes de juguete, y allí cerca encontró el muchacho un formón. Sobre un par de caballetes descansaba una canoa a medio hacer y, junto a ella, encontró una pequeña madeja de hilo de vela.
+
+Con eso volvieron al Cocedero de Azufre. El muchacho ató el hilo a la chimenea, lo dejó caer por el hondo agujero y se deslizó por él. Después de saludar a Bataki, que le agradeció con muchas palabras hermosas que hubiera venido, empezó a abrir un agujero en la pared con el formón.
+
+Las paredes del Cocedero de Azufre no eran gruesas, pero a cada golpe el muchacho soltaba solo una viruta tan pequeña y delgada que una rata podría haberla arrancado igual con los dientes de delante. Era evidente que tendría que trabajar toda la noche, y quizá más todavía, antes de abrir un agujero por donde pudiera pasar el cuervo.
+
+Bataki tenía tantas ganas de salir libre que no podía dormir y estaba de pie junto al muchacho mientras trabajaba. Al principio el muchacho se aplicó con gran diligencia, pero al cabo de un rato el cuervo notó que los golpes se espaciaban hasta que por fin cesaron del todo.
+
+—Se ve que estás cansado —dijo el cuervo—. ¿Ya no puedes seguir trabajando?
+
+—No, cansado no estoy —dijo el muchacho, y volvió a tomar el formón—. Pero hace tanto que no duermo como es debido. No sé cómo voy a mantenerme despierto.
+
+La faena siguió con brío otro rato, pero otra vez empezó a pasar más y más tiempo entre golpe y golpe. El cuervo volvió a despertar al muchacho, pero comprendió que, si no se le ocurría cómo mantenerlo despierto, no solo tendría que quedarse allí aquella noche, sino también todo el día siguiente.
+
+—Quizá te fuera mejor con el trabajo si te contara una historia —dijo.
+
+—Sí, quizá —dijo el muchacho, pero al mismo tiempo bostezaba y tanto sueño tenía que apenas podía sujetar la herramienta.

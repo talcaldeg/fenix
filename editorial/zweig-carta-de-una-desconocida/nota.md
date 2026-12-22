@@ -1,0 +1,1 @@
+Texto castellano traducido directamente de «Brief einer Unbekannten», relato autónomo publicado en *Amok. Novellen einer Leidenschaft* (Insel-Verlag, Leipzig, 1922). Se conservan los cortes entre la narración exterior y la carta, y los cortes dentro de la carta. No se reproducen los otros relatos del volumen.

@@ -1,0 +1,7 @@
+Marie-Madeleine Pioche de La Vergne, condesa de La Fayette (1634–1693), publicó esta novela anónimamente en París con Claude Barbin en 1678. Esta traducción castellana sigue el texto francés de la edición de Barbin de 1689: conserva el aviso del librero, las cuatro partes, la carta y las voces de los relatos insertos. Traducción nueva preparada con ayuda de inteligencia artificial y cotejada con la edición histórica.
+
+En el relato de la reina delfina, el impreso dice que Ana Bolena llegó a Francia con la hermana de Enrique VII. Se conserva la lectura del impreso. María Tudor, esposa de Luis XII, fue hija de Enrique VII y hermana de Enrique VIII, como consta en su ficha de la [National Portrait Gallery](https://www.npg.org.uk/collections/search/person/mp84890/mary-tudor).
+
+La miniatura de la cubierta es *María Estuardo*, de François Clouet (1558), [Royal Collection Trust, RCIN 401229](https://www.rct.uk/collection/401229/mary-queen-of-scots-1542-87). María Estuardo es la reina delfina de la novela, no la princesa de Clèves. El original francés y la miniatura son de dominio público.
+
+[Edición francesa de base, Barbin, 1689](https://www.gutenberg.org/ebooks/18797). [Los cuatro tomos de 1689 en facsímil](https://fr.wikisource.org/wiki/La_Princesse_de_Cl%C3%A8ves_(%C3%A9dition_originale)/Texte_entier). [Primera edición de 1678, Biblioteca Nacional de Francia](https://www.bnf.fr/fr/mediatheque/mme-de-la-fayette-la-princesse-de-cleves).

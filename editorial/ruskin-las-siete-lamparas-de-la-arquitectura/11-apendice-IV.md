@@ -1,0 +1,3 @@
+## Apéndice IV
+
+P. 97. «Y cúspides de piedra aplanadas». La lámina representa una de las ventanas laterales del tercer piso del palacio Foscari. Se dibujó desde la orilla opuesta del Gran Canal, de modo que las líneas de su tracería se dan tal como se ven desde cierta distancia. Solo muestra segmentos de los cuadrifolios característicos de las ventanas centrales. Hallé, al medirlos, que su construcción es sumamente sencilla. Se trazan cuatro círculos tangentes entre sí dentro del círculo mayor. Se trazan luego dos tangentes a cada pareja opuesta, encerrando los cuatro círculos en una cruz hueca. Un círculo interior trazado por las intersecciones de los círculos con las tangentes trunca las cúspides.

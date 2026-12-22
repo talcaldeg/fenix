@@ -1,0 +1,5 @@
+Esta traducción sigue la primera edición de *Peter Schlemihl's wundersame Geschichte*, de Adelbert von Chamisso, publicada en Núremberg por Johann Leonhard Schrag en 1814 y preparada por Friedrich de la Motte Fouqué. Incluye las dos dedicatorias, las dos cartas del prólogo, los once capítulos y su fórmula final. No incorpora los textos añadidos en ediciones posteriores.
+
+Se preparó una traducción nueva del alemán con ayuda de inteligencia artificial y se revisó contra el testigo de 1814, con la edición de Philipp Reclam como testigo auxiliar. Se conservaron el orden de los párrafos, el poema liminar, el tono de las cartas y los cambios de registro entre la confesión de Schlemihl y los diálogos. Los nombres geográficos se dan en sus formas castellanas habituales donde las hay; se mantuvieron las denominaciones históricas que forman parte de la mirada del narrador.
+
+El original de Adelbert von Chamisso y los textos liminares de Friedrich de la Motte Fouqué son de dominio público. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

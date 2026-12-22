@@ -1,0 +1,107 @@
+### La leyenda de la mina de Falun
+
+—Voy a decirte, Pulgarcito —dijo Bataki—, que llevo mucho tiempo en este mundo. Me han ocurrido cosas buenas y malas, y varias veces me han tenido cautivo los hombres. Así he aprendido no solo a entender su idioma, sino también buena parte de cuanto saben. Y me atrevo a afirmar que no hay otro pájaro en el país que conozca tan bien a los de tu especie como yo.
+
+»Una vez pasé muchos años seguidos enjaulado en casa de un inspector de minas, aquí en Falun, y fue en su casa donde supe lo que ahora voy a contarte.
+
+»Hace mucho tiempo vivía aquí, en Dalarna, un gigante que tenía dos hijas. Cuando se hizo viejo y sintió que iba a morir, llamó a sus hijas para repartir sus dominios entre ellas.
+
+»Sus principales riquezas consistían en unas montañas llenas de cobre que quiso regalar a sus hijas. “Pero antes de dejarles la herencia —dijo—, tienen que prometerme que, si algún forastero descubre por casualidad sus montañas de cobre, lo matarán antes de que pueda mostrarle a nadie su hallazgo.” La mayor era cruel y salvaje y prometió sin vacilar obedecer a su padre. La otra era de índole más apacible, y su padre vio que se lo pensaba antes de dar su palabra. Por eso no le dejó más que un tercio de la herencia, mientras que la mayor recibió exactamente el doble. “Sé que contigo puedo contar como con un varón —dijo el gigante—, y por eso te ha de tocar la parte del hermano.”
+
+»Poco después murió el viejo gigante, y durante mucho tiempo las dos hijas se cuidaron por igual de cumplir su promesa. A más de un pobre leñador o cazador le ocurrió que descubrió el mineral de cobre que afloraba en distintos lugares a la superficie, pero, apenas llegaba a casa y contaba lo que había visto, le sobrevenía una desgracia. O se le venía encima un pino seco o lo sorprendía un derrumbe. Nunca le daba tiempo a mostrarle a otro dónde se hallaba el tesoro en la espesura.
+
+»En aquellos tiempos se acostumbraba en todo el país que, en verano, los campesinos mandaran el ganado a pastar muy adentro en el bosque. Los pastores iban con él para aprovechar la leche y hacer queso y mantequilla. Para que la gente y el ganado tuvieran refugio en aquel despoblado, los campesinos abrían un pequeño claro en el bosque y levantaban allí un par de cabañas, que llamaban *fäbodar*.
+
+»Pues bien, un campesino que vivía junto al Dalälven, en la parroquia de Torsång, tenía sus cabañas de verano a orillas del lago Runn, donde el suelo era tan pedregoso que nadie había intentado cultivarlo. Un otoño el campesino fue con un par de caballos de carga al pastizal del bosque para ayudar a llevar de vuelta el ganado, los cubos de mantequilla y los quesos. Al contar los animales, reparó en que uno de los machos cabríos tenía los cuernos completamente rojos. “¿Qué cuernos son esos que le han salido a Kåre?”, le preguntó a la pastora. “Yo no sé —respondió ella—. Este verano ha vuelto todas las tardes con los cuernos colorados. Seguramente le parece que le quedan bonitos.” “Ah, ¿eso crees?”, dijo el campesino. “Este macho cabrío tiene su genio, y si le limpio el rojo de los cuernos, en seguida va y se los vuelve a pintar.” “Pues límpiale el color otra vez —dijo el campesino—, y así veré cómo se las arregla.”
+
+»Apenas le habían limpiado los cuernos, el macho cabrío echó a correr al bosque. El campesino lo siguió y, cuando lo alcanzó, lo encontró restregándose los cuernos contra unas piedras rojas. Recogió las piedras, las probó y las olió. Le pareció haber dado con alguna clase de mineral.
+
+»Mientras estaba allí discurriendo, un bloque de piedra bajó rodando por un despeñadero muy cerca de él. El campesino saltó a un lado y se salvó, pero el macho cabrío Kåre quedó justo debajo del bloque y murió aplastado. Al mirar hacia lo alto del despeñadero, el campesino vio a una giganta grande y fuerte que se disponía a echar a rodar otra roca contra él. “¿Qué estás haciendo? —gritó—. A ti ni a ninguno de los tuyos les he hecho mal alguno.” “No, eso bien lo sé —dijo la giganta—. Pero tengo que matarte porque has descubierto mi montaña de cobre.” Lo dijo con tanta pena en la voz, como si le repugnara tener que matarlo, que el campesino cobró valor para ponerse a hablarle. Ella le contó lo del viejo gigante, lo de la promesa que había hecho y lo de su hermana, a la que le había tocado la parte del hermano. “Estoy tan harta de matar a todos los pobres inocentes que descubren mi montaña de cobre —dijo—, que quisiera no haber aceptado nunca la herencia. Pero tengo que cumplir lo prometido.” Y volvió a empujar el bloque. “¡No te apresures! —dijo el campesino—. No tienes para qué matarme por esa promesa. No fui yo quien encontró el cobre, sino el macho cabrío, y a él ya lo has matado.” “¿Crees que con eso basta?”, dijo la hija del gigante, y vaciló. “Sí, eso creo —dijo el campesino—. Has cumplido tu palabra tan bien como se te puede pedir.” Y habló con ella con tanto juicio que conservó la vida.
+
+»Lo primero que hizo el campesino fue llevarse las vacas a casa. Luego bajó a los distritos mineros y contrató a unos trabajadores que entendían de minería. Lo ayudaron a abrir una mina en el lugar donde había muerto el macho cabrío. Al principio temía que lo mataran, pero seguramente la hija del gigante se había cansado de guardar su montaña de cobre. Nunca lo molestó.
+
+»La veta que había descubierto el campesino corría por la misma superficie de la montaña, de modo que extraer el mineral no era difícil ni trabajoso. Él y sus mozos arrastraron leña del bosque, levantaron grandes hogueras sobre la roca mineral y les prendieron fuego. El calor quebró la piedra y permitió alcanzar el mineral. Luego hicieron pasar los trozos por un fuego tras otro, hasta sacar el cobre puro y separarlo de la escoria.
+
+»Antiguamente se usaba todavía más cobre para las cosas de todos los días que ahora. Era un artículo útil y muy buscado, y el campesino dueño de la mina se hizo pronto riquísimo. Construyó una gran finca espléndida cerca de la mina y la llamó Kårarvet en recuerdo del macho cabrío. Cuando iba a caballo al oficio religioso de Torsång, su caballo llevaba herraduras de plata. Y para la boda de su hija mandó hacer cerveza con veinte barriles de malta y asar al espetón diez grandes bueyes.
+
+»En aquel tiempo la gente solía quedarse en su rincón del país y las noticias no corrían tan fácilmente como ahora. Pero el rumor de que se había encontrado una gran mina de cobre llegó de todos modos a muchos oídos, y los que no tenían nada mejor que hacer partieron hacia Dalarna. En Kårarvet se recibía bien a todos los caminantes pobres. El campesino los tomaba a su servicio, les pagaba buen jornal y los ponía a sacar mineral. Había mineral más que de sobra, y cuantos más hombres podía poner a trabajar, más rico se hacía.
+
+»Pero dicen que una tarde llegaron a Kårarvet cuatro hombres resueltos, con el pico de minero al hombro. Los recibieron bien, como a todos. Pero cuando el campesino les preguntó si querían trabajar para él, dijeron rotundamente que no. “Queremos sacar mineral por nuestra cuenta”, dijeron. “Pero esta montaña de mineral es mía”, dijo el campesino. “No pensamos trabajar en tu mina —respondieron los forasteros—. La montaña es grande, y a lo que está libre y sin cercar en el despoblado tenemos tanto derecho como tú.”
+
+»No se habló más del asunto, y el campesino siguió tratando con hospitalidad a los recién llegados. Temprano al día siguiente salieron a trabajar, encontraron mineral de cobre un trecho más allá y empezaron a extraerlo. Llevaban unos días en ello cuando el campesino fue a verlos. “En esta montaña abunda el mineral”, les dijo. “Sí, hará falta el trabajo de muchos hombres antes de sacar entero este tesoro”, contestó uno de los forasteros. “Eso bien lo entiendo —dijo el campesino—, pero aun así creo que deberían pagarme un tributo de lo que saquen, porque a mí se debe que aquí se pueda trabajar en la mina.” “Ahora sí que no entendemos lo que quieres decir”, dijeron los hombres. “Pues que con mi buen juicio libré a la montaña”, dijo el campesino. Y les contó lo de las dos hijas del gigante y la parte del hermano.
+
+»Lo escucharon con mucha atención, pero parecieron fijarse en otra cosa que la que esperaba el campesino. “¿Es cierto que la otra giganta es más peligrosa que la que encontraste?”, le preguntaron. “No creo que les mostrara mucha misericordia”, les respondió.
+
+»Con eso los dejó, pero no les quitó el ojo de encima. Al cabo de un rato los vio dejar el trabajo e internarse en el bosque.
+
+»Cuando los de Kårarvet estaban cenando aquel día, se oyó un aullido espantoso de lobos en el bosque. Entre los aullidos se oían gritos humanos. El campesino se levantó enseguida, pero a los trabajadores no parecía hacerles gracia seguirlo. “Bien empleado le está a esa pandilla de ladrones que se la coman los lobos”, dijeron los de la casa. “No vamos a dejar de ayudar a quienes están en apuros”, dijo el campesino, y salió con sus cincuenta mozos.
+
+»Pronto vieron una manada enorme de lobos, que se revolcaban y se despedazaban entre sí por una presa. Los mozos los ahuyentaron y encontraron en el suelo cuatro cadáveres humanos, tan destrozados que no habrían sabido de quiénes eran si no hubieran visto junto a ellos cuatro picos de minero.
+
+»Después de esto, la montaña de cobre siguió en manos de un solo hombre hasta la muerte del campesino, cuando pasó a sus hijos. Estos trabajaron juntos en la mina, pero dividían en montones el mineral que extraían durante el año, sorteaban los montones y fundían luego el cobre cada cual en su propio horno. Todos se hicieron poderosos propietarios mineros y levantaron fincas grandes y señoriales. Después de ellos, sus herederos continuaron la labor, abrieron nuevos pozos y aumentaron la extracción. Año tras año fue creciendo la importancia de la mina, y más y más mineros tuvieron parte en ella. Unos vivían cerca; otros tenían repartidas por la comarca sus fincas y fundiciones. Se levantó allí una próspera comarca, a la que llamaron el distrito minero de Stora Kopparberget, la Gran Montaña de Cobre.
+
+»Hay que advertir que el mineral que podía arrancarse desde arriba, como se saca la piedra de una cantera, empezó a agotarse, y los mineros se vieron obligados a buscarlo en lo hondo de la tierra. Tuvieron que meterse por pozos angostos y largas galerías tortuosas en las entrañas oscuras del suelo, para encender sus fuegos y quebrar la roca. Arrancar roca es siempre una faena pesada y difícil, y a ello se sumaban el tormento del humo, que no encontraba salida al aire libre, y la dificultad de acarrear el mineral por escaleras empinadas hasta la superficie. Cuanto más se hundían, más peligrosa era la extracción. A veces un torrente salía bramando de algún rincón de la mina; otras se hundía el techo de las galerías encima de los trabajadores. Con aquello llegó a temerse tanto el trabajo en la gran mina que nadie quería dedicarse a él por su voluntad. Se ofreció entonces a condenados a muerte y a hombres que andaban proscritos por los bosques el perdón de sus delitos si aceptaban ser mineros en Falun.
+
+»Durante largo tiempo nadie había pensado en buscar la parte del hermano. Pero entre los hombres fuera de la ley que llegaron a Stora Kopparberget había varios que no estimaban su vida en tanto como una aventura, y estos empezaron a recorrer la comarca con la esperanza de encontrarla.
+
+»Nadie sabe cómo les fue a todos los que buscaron. Pero se conserva una historia de dos trabajadores de la mina que una noche volvieron tarde a casa de su amo y le dijeron que habían encontrado en el bosque una veta grande y poderosa. Habían marcado el camino con muescas en los árboles y querían mostrársela al día siguiente. Pero al día siguiente era domingo, y el amo no quiso ir al bosque a buscar mineral en domingo; prefirió ir a la iglesia con toda la gente de su casa. Era invierno, y cruzaron el lago Varpan para llegar a la iglesia. A la ida todo fue bien; a la vuelta, los dos mozos cayeron por un agujero en el hielo y se ahogaron. Entonces la gente empezó a recordar la vieja leyenda de la parte del hermano, y dijo que seguro que era eso lo que habían encontrado.
+
+»Para remediar las deficiencias de la mina, los propietarios llamaron a extranjeros que entendían de minería. Aquellos maestros de fuera les enseñaron a construir maquinaria minera para bombear el agua y sacar el mineral. Los forasteros no tenían mucha fe en la historia de las hijas del gigante, pero sí creían posible que en alguna parte de los alrededores hubiera una gran veta y se pusieron a buscarla con mucho empeño. Una tarde llegó un capataz alemán al albergue de la mina y contó que había descubierto la parte del hermano. Pero pensar en la gran riqueza que iba a ganar lo trastornó por completo. Aquella misma noche organizó un banquete, bebió, bailó y jugó a los dados, y al fin se metió en una riña, llegó a las manos y uno de sus compañeros de bebida lo apuñaló.
+
+»De la Gran Montaña de Cobre siguió sacándose tal cantidad de mineral que la mina llegó a tenerse por la mina de cobre más rica del mundo. No solo enriqueció mucho a la comarca inmediata, sino que los tesoros que sacaron de ella fueron de gran ayuda al reino de Suecia en tiempos de apuro. Gracias a ella se levantó toda la ciudad de Falun. Tan singular y valiosa se tuvo la mina, que los reyes solían viajar a Falun a visitarla y la llamaban la fortuna de Suecia y la cámara del tesoro del reino.
+
+»Si se piensa en las riquezas que habían salido de la vieja mina, no sorprende que quienes creían que cerca había un tesoro de cobre el doble de grande se irritaran al no poder llegar a él. Más de uno arriesgó la vida buscándolo, sin ganar nada con ello.
+
+»Uno de los últimos que vio la parte del hermano fue un joven propietario minero de Falun, de buena y rica familia, que tenía casa y fundición en la ciudad. Quiso casarse con la bella hija de un labrador de Leksand y fue a pie a pedirle la mano. Pero ella se negó a casarse con él porque no quería mudarse a Falun. Allí el humo de los hornos de tostación y de las fundiciones se echaba sobre la ciudad, tan pesado y opresivo que solo de pensarlo sentía angustia.
+
+»El joven la quería mucho y volvió a casa profundamente afligido. Había vivido en Falun toda la vida y nunca había pensado que pudiese ser difícil vivir allí. Pero ahora, al acercarse a la ciudad, le dio espanto. De la enorme abertura de la mina y de los cien hornos de tostación que la rodeaban subía el humo del azufre, pesado y acre, y envolvía la ciudad entera en niebla. El humo impedía que prosperaran las plantas, de manera que grandes extensiones de tierra estaban peladas y desnudas. Por todas partes veía fundiciones que despedían llamas y estaban rodeadas de negros vertederos de escoria, no solo en la ciudad y en sus alrededores, sino en toda la comarca. Las había en Grycksbo, Bengtsarvet, Bergsgården, Stennäset, Korsnäs, Vika y hasta en Aspeboda. Comprendió que una persona acostumbrada a vivir entre luz y verdor a orillas del Siljan resplandeciente no podía sentirse a gusto allá abajo.
+
+»La vista de la ciudad lo entristeció aún más. No tuvo ganas de volver enseguida a casa, sino que se desvió del camino y se internó en el bosque. Anduvo vagando todo el día, sin pensar adónde iba.
+
+»Hacia la tarde vio por casualidad una superficie de roca que relucía como oro. Miró mejor y advirtió que era una veta inmensa de mineral de cobre. Al principio se alegró del hallazgo, pero luego pensó que bien podía ser la parte del hermano que había llevado a tantos a la perdición, y se asustó. “Hoy sí que me persigue la desgracia —pensó—. Quizá ahora tenga que perder la vida por haber encontrado esta riqueza.”
+
+»Dio media vuelta en seguida y tomó el camino de casa. Al poco rato salió a su encuentro una mujer alta y corpulenta. Parecía una matrona de familia minera, acostumbrada a mandar, pero él no recordaba haberla visto antes.
+
+»“Me pregunto qué has andado haciendo en el bosque —dijo la mujer—. Te he visto vagar por aquí todo el día.” “He andado buscando un sitio donde vivir —dijo el joven—, porque la muchacha que quiero no quiere vivir en Falun.” “¿Y no piensas sacar mineral de la montaña de cobre que encontraste hace un momento?”, le preguntó ella. “No. Tendré que dejar el trabajo de la mina o no podré casarme con la que quiero.” “Bueno, cumple tu palabra y no te pasará nada malo”, dijo la mujer.
+
+»En el acto lo dejó. Pero él se apresuró a convertir en verdad lo que había dicho para salir del apuro. Abandonó el cobre y se construyó una casa lejos de Falun. Y entonces la que quería no puso reparos en irse a vivir con él.
+
+Con esto terminó el cuervo su historia. El muchacho se había mantenido despierto todo el tiempo, pero no había manejado el formón con demasiada prisa.
+
+—¿Y qué ha pasado desde entonces? —preguntó el muchacho al callarse el cuervo.
+
+—Pues desde entonces ha ido a menos la producción de cobre. Falun sigue en pie, claro, pero las viejas fundiciones han desaparecido. Toda la comarca está sembrada de antiguas fincas mineras, pero los que viven en ellas tienen que dedicarse al campo o a los bosques. En la mina de Falun se está acabando el mineral. Más falta que nunca haría encontrar la parte del hermano.
+
+—Me pregunto si aquel minero habrá sido el último que la vio —dijo el muchacho.
+
+—Te diré quién ha sido el último en verla cuando hayas abierto el agujero en la pared y me hayas dejado salir —dijo Bataki.
+
+El muchacho se sobresaltó y se puso a trabajar más deprisa. Le pareció que Bataki había dicho aquello en un tono extrañamente intencionado. Casi sonaba como si quisiera dar a entender que él, el cuervo, había visto la gran veta. ¿Habría tenido una intención especial cuando le contó aquella historia?
+
+—Seguro que has andado mucho por estos parajes —dijo el muchacho, para aclararse un poco—. Habrás descubierto una cosa y otra mientras volabas por estos bosques y montañas.
+
+—Muchas cosas extraordinarias te podría mostrar con tal que acabes el trabajo —dijo el cuervo.
+
+El muchacho empezó a golpear con tal brío que las astillas volaban a su alrededor. Ahora estaba seguro de que el cuervo había encontrado la parte del hermano.
+
+—Es una gran lástima que tú, siendo cuervo, no puedas disfrutar de la riqueza que has encontrado —dijo.
+
+—No quiero hablar más de esto hasta ver que puedes hacer un agujero en la pared y dejarme salir —dijo el cuervo.
+
+El muchacho trabajó hasta que el hierro le quemaba. Le pareció fácil adivinar la intención de Bataki. El cuervo, claro está, no podía sacar mineral por su cuenta, así que tendría pensado regalarle el hallazgo a Nils Holgersson. Era lo más probable y lo más razonable. Y si ahora el muchacho se enteraba del secreto, volvería en cuanto recuperara su tamaño de persona y buscaría la gran riqueza. Cuando hubiera ganado bastante dinero, compraría toda la parroquia de Västra Vemmenhög y levantaría allí un castillo tan grande como Vittskövle. Un día invitaría al pequeño labrador Holger Nilsson y a su mujer a visitarlo en el castillo. Y, cuando los viera venir a pie, estaría en la escalinata y les diría: «¡Pasen, por favor, y siéntanse como en su casa!» Ellos, naturalmente, no lo reconocerían y se preguntarían quién sería el caballero tan distinguido que los había invitado. «¿No les gustaría vivir en un lugar como este?», les diría. «Claro que sí, pero esto no es para nosotros», responderían. «Sí que lo es. La idea es que se queden con esta propiedad en pago del gran ganso blanco que salió volando hace unos años», les diría él.
+
+El muchacho manejaba el formón con manos cada vez más hábiles. Lo siguiente que haría con el dinero sería levantarles a Åsa, la pastora de gansos, y al pequeño Mats una casa nueva en el brezal de Sunnerbo. Mucho más grande y hermosa que la vieja, por supuesto. Y luego compraría todo el Tåkern y se lo regalaría a los patos, y después…
+
+—Ahora sí que has trabajado a buen ritmo —dijo el cuervo—. Me parece que el agujero ya es lo bastante grande.
+
+En efecto, el cuervo consiguió pasar por él a duras penas. El muchacho fue tras él y vio a Bataki posado en una piedra, a un par de pasos.
+
+—Ahora voy a cumplir mi promesa contigo, Pulgarcito —dijo Bataki muy solemnemente—, y a decirte que yo he visto la parte del hermano. Pero no te aconsejo que te pongas a buscarla, pues a mí me costó años de trabajo dar con ella.
+
+—Pensé que me dirías dónde estaba, en pago por haberte sacado del encierro —dijo el muchacho.
+
+—Debías de tener mucho sueño mientras te contaba lo de la parte del hermano —dijo Bataki—. Si no, no habrías esperado semejante cosa. ¿No reparaste en que a todos los que han querido revelar dónde estaba la parte del hermano les ha ocurrido una desgracia? ¡No, amigo! Bataki lleva en la tierra el tiempo suficiente para haber aprendido a cerrar el pico.
+
+Dicho esto, alzó las alas y se fue volando.
+
+Akka dormía de pie en el suelo, junto al Cocedero de Azufre, pero pasó mucho rato antes de que el muchacho se acercara a despertarla. Estaba triste y abatido por haberse quedado sin aquella gran riqueza y le parecía no tener nada de qué alegrarse. «No creo que lo de las hijas del gigante sea verdad —se dijo—, y tampoco creo en lobos ni en hielos quebradizos. Pero sí creo que cuando unos pobres mineros encontraron la gran veta en medio del bosque salvaje, la alegría los trastornó a tal punto que después no supieron dar de nuevo con ella. Y creo que el desengaño fue tan grande que no pudieron sobrevivirlo. Así me siento yo.»

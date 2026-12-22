@@ -1,0 +1,5 @@
+Madrid, Alfredo de Carlos, [1883]. Se conserva el prólogo, los 38 capítulos con sus títulos, siete pasajes en verso y la datación de Meirás. La transcripción base de la Biblioteca Virtual Miguel de Cervantes corresponde a la primera edición; el testigo digital de contraste de Project Gutenberg deriva de la misma tradición y no sustituye el cotejo de un impreso. Entre ambos se confirma el orden y el desarrollo de todos los capítulos. Se mantiene la exclamación inicial «¡Cuidado si hace calor!» del capítulo XIX que omite Gutenberg, así como las grafías del habla popular y las variantes de la fuente base. Solo se regularizaron las tildes mecánicas prescritas por Fénix.
+
+Preparado con ayuda de inteligencia artificial y cotejado contra las fuentes indicadas. El texto histórico de Emilia Pardo Bazán (1851–1921) es de dominio público. La licencia CC BY-NC-SA 4.0 solo cubre los aportes editoriales originales licenciables.
+
+[Fuente textual](https://www.cervantesvirtual.com/obra/la-tribuna--0/) · [Texto de contraste](https://www.gutenberg.org/ebooks/17491) · [Referencia histórica](https://casamuseoemiliapardobazan.gal/es/emilia-pardo-bazan/obra/3/la-tribuna).

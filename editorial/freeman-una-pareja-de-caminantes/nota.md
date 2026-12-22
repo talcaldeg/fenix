@@ -1,0 +1,3 @@
+Esta traducción independiente de «A Wayfaring Couple» sigue el texto recogido en *A New England Nun and Other Stories* (Nueva York, Harper & Brothers, 1891), pp. 121–139. El *sulky* que encuentran Minty y David es un coche ligero de dos ruedas tirado por un solo caballo. El canto final recuerda al azulejo de Norteamérica, cuya vuelta anuncia la primavera. El paisaje de George Inness evoca el campo de la época; no representa el trayecto del cuento.
+
+La traducción se preparó con ayuda de inteligencia artificial y se cotejó con la fuente indicada. El texto original es de dominio público. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

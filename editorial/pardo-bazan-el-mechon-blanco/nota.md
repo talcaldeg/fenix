@@ -1,0 +1,5 @@
+Nuevo Teatro Crítico, año II, núms. 15 y 16, Madrid, marzo y abril de 1892, pp. 5–17 y 5–18. Transcripción directa de los 27 folios de las dos entregas. La nota de marzo, p. 5, identifica expresamente ¿Cobardía? como la segunda parte. Las notas de ambas entregas mencionan también publicaciones anteriores; no se postula aquí primera edición. Se conservan las dos notas, ligadas en la edición digital a la entrada de cada capítulo, las cuatro viñetas y el corte punteado de p. 18 (abril). Se adaptaron tildes, cortes de línea y rayas de diálogo. No se reproduce Cuentos de Marineda como volumen.
+
+Preparado con ayuda de inteligencia artificial y cotejado contra el impreso. Dominio público para el texto histórico y los ornamentos originales. CC BY-NC-SA 4.0 solo para aportes editoriales originales licenciables.
+
+[El mechón blanco, marzo](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--21/html/02957212-82b2-11df-acc7-002185ce6064_8.html) · [¿Cobardía?, abril](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--29/html/029579ce-82b2-11df-acc7-002185ce6064_8.html).

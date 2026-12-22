@@ -1,0 +1,1 @@
+Monólogo dramático íntegro, en setenta versos, según Poems, vol. II, Moxon, 1842, pp. 88–91. Tennyson relacionó este poema con la necesidad de seguir adelante tras la muerte de Arthur Hallam. La pintura de Turner representa un episodio anterior del Ulises homérico, no la partida de Ítaca que se anuncia aquí.

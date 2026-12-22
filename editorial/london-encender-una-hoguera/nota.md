@@ -1,0 +1,3 @@
+Esta traducción parte de la versión revisada de «To Build a Fire» publicada en agosto de 1908 en *The Century Magazine*. No se trata del relato homónimo de 1902. Se tomó como base la transcripción de la revista y se cotejó con el texto de la colección *Lost Face*, publicada en 1910, sin sustituir las lecturas de 1908.
+
+El relato conserva las unidades del original. Las temperaturas se expresan en grados Fahrenheit: el agua se congela a 32 °F. Cuando el narrador habla de ciento siete grados de helada, cuenta desde ese punto, no desde cero. La cubierta es una pintura de Cornelius Krieghoff, no una ilustración de la revista.

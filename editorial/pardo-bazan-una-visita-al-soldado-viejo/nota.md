@@ -1,0 +1,5 @@
+Nuevo Teatro Crítico, año I, n.º 7, Madrid, julio de 1891, pp. 57–71. Transcripción directa cotejada en los 15 folios de la crónica. Conserva el subtítulo original, el ornamento de cabecera, las inscripciones y las citas atribuidas. Se adaptaron mecánicamente cortes, tildes y rayas incidentales. Contiene terminología racial y juicios históricos de 1891, reproducidos como parte del documento. La cubierta reproduce el Lope que la autora vio en casa de Nogués, identificado por la proveniencia del Museo Lázaro Galdiano.
+
+Preparado con ayuda de inteligencia artificial y cotejado contra el impreso. Dominio público para el texto histórico y los ornamentos originales. CC BY-NC-SA 4.0 solo para aportes editoriales originales licenciables.
+
+[Folio inicial](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--38/html/028f0c7e-82b2-11df-acc7-002185ce6064_60.html) · [Índice del número](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--38/html/) · [Proveniencia del retrato en CER.es, inventario 07975](https://ceres.mcu.es/pages/Main?idt=132045&inventary=07975&museum=MLGM&table=FMUS).

@@ -1,0 +1,3 @@
+Esta traducción sigue la primera publicación alemana, *Berlinische Monatsschrift*, número de diciembre de 1784, pp. 481–494. Conserva la remisión inicial a diciembre de 1783, la nota final sobre Mendelssohn y la firma fechada en Königsberg. No incorpora la respuesta de Mendelssohn ni el ensayo que Kant publicó en el número anterior.
+
+Se traduce *Unmündigkeit* por «minoría de edad»: el texto desplaza a la vida intelectual la relación entre un menor y su tutor. «Uso público» nombra aquí la intervención escrita ante el público lector; «uso privado», el ejercicio de la razón dentro de un cargo, aunque ese cargo se desempeñe ante mucha gente. Los ejemplos de oficios, confesiones religiosas y distinciones sociales son de Kant y de su época.

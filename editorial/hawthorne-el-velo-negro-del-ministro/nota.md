@@ -1,0 +1,3 @@
+Esta traducción sigue la primera publicación de «The Minister's Black Veil. A Parable» en *The Token and Atlantic Souvenir*, volumen fechado en 1836 (Boston, Charles Bowen, págs. 302–320), y no una edición de *Twice-Told Tales*. El impreso atribuye el relato al autor de «Vistas desde un campanario», fórmula que se ha conservado bajo el título junto con la nota original sobre Joseph Moody.
+
+El texto se presenta como parábola y conserva la distinción entre lo que cuenta el narrador y lo que interpretan o aseguran los personajes. Se mantienen las fórmulas «pastor» y «ministro», y «padre Hooper» como el apelativo que, según el relato, recibió con la edad.

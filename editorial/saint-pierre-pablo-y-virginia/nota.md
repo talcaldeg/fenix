@@ -1,0 +1,5 @@
+Esta edición reproduce la traducción castellana de José Miguel Aléa (Madrid, Pantaleón Aznar, 1798), según el ejemplar de la Biblioteca Nacional de España. Bernardin de Saint-Pierre publicó *Paul et Virginie* en el tomo IV de sus *Études de la nature* (1788). Aléa explica en su preliminar que comenzó con una versión inglesa y cotejó el resultado con una impresión francesa de 1789. Se conserva su traducción histórica, no se traduce de nuevo.
+
+Del impreso se conservan la dedicatoria, la advertencia, los dos prólogos, las dos ilustraciones y todas las notas de la novela. El número 14 se imprimió dos veces, para «Ajupa» y para «Escolopendra»; ambas entradas se mantienen separadas y en su orden. Las reproducciones de la portada y del grabado de la infancia proceden de la Biblioteca Nacional de España. Se regularizaron la ortografía antigua y la puntuación tipográfica, sin sustituir el léxico de época.
+
+La novela y sus notas retratan una colonia esclavista del siglo XVIII y conservan el lenguaje y los prejuicios de su tiempo. Las descripciones naturalistas y los remedios mencionados en las notas son testimonios históricos, no recomendaciones de uso.

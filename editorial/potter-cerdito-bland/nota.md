@@ -1,0 +1,3 @@
+## Nota de esta edición
+
+Traducción íntegra del inglés del impreso de 1913. Se preservan la dedicatoria, los paratextos autorales, las siete coplas y el cierre. El facsímil dio el orden del amanecer, la alusión a Westmorland y la copla del cruce del puente allí donde PG572 altera la secuencia. Se excluyen la cubierta compuesta, un ornamento preliminar y el anuncio publicitario; ninguno es una lámina del relato. Se conservan las demás escenas de Potter en su secuencia, anclando en el párrafo más próximo cuando la página del original corta una frase. Para limitar el peso, las copias de lectura se codificaron en JPEG; las viñetas de tinta en escala de grises, sin modificar la composición ni interpolar dibujos. La portada de Fénix usa el frontispicio de Potter.

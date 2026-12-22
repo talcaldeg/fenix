@@ -1,0 +1,7 @@
+Madrid, Establecimiento Tipográfico de los Sucesores de Rivadeneyra, 1892, pp. 5–30. Esta edición reproduce la conferencia pronunciada en el Ateneo de Madrid el 4 de abril de 1892. Conserva el saludo, las 26 páginas de texto, los pasajes en verso y la nota bibliográfica de la página 29, hasta el cierre «He dicho». Se cotejó el texto página a página con el impreso y otro ejemplar de la misma edición. Se unieron los cortes de renglón y folio y se regularizaron tildes y signos mecánicos sin sustituir el vocabulario histórico.
+
+La conferencia es un documento de 1892. Su interpretación providencial de la conquista, su terminología colonial y la tesis acerca de Raimundo Lulio son de la autora y de su época. En la cita de Bernáldez, el impreso de la página 29 dice «1886»; se conserva esa errata con aviso. El regreso al que alude corresponde a junio de 1496.
+
+Preparada con ayuda de inteligencia artificial y cotejada con los impresos. Dominio público para el texto original y el cuadro histórico. CC BY-NC-SA 4.0 solo para aportes editoriales originales licenciables.
+
+[Ejemplar de Wellcome Collection](https://wellcomecollection.org/works/f7pzsbkt) · [Fascículo digitalizado por la UNIA](https://dspace.unia.es/bitstream/handle/10334/2718/1892_franciscanos.pdf?sequence=1) · [Contraste para la fecha de la nota](https://www.letrasmexicanas.mx/portales/el_colegio_de_mexico/obra-visor/autgrafos-de-cristbal-coln-y-papeles-de-amrica-0/html/00a65426-82b2-11df-acc7-002185ce6064_4.html).

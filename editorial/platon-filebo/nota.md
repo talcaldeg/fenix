@@ -1,0 +1,5 @@
+Se ofrece el diálogo completo en el castellano histórico de Patricio de Azcárate, incluido en [*Obras completas de Platón*, tomo III, Madrid, Medina y Navarro, 1871](https://www.filosofia.org/cla/pla/azf03009.htm). El argumento del traductor (pp. 9–17) se separa del diálogo (pp. 19–141). Las nueve notas de la edición se mantienen y sus llamadas se numeran de corrido para la lectura digital. No se incorpora aparato moderno ni se presenta esta versión como una nueva traducción directa del griego.
+
+Se cotejaron las 132 páginas impresas que contienen el argumento y el diálogo. Se preservan vocabulario y sentido; se regularizan tildes y signos mecánicos y se distinguen las intervenciones de Sócrates, Protarco y Filebo.
+
+La obra, la traducción y su aparato histórico son de dominio público. Cubierta: [*La lección de música*](https://commons.wikimedia.org/wiki/File:Jan_Vermeer_van_Delft_014.jpg), Johannes Vermeer, hacia 1662–1664, Royal Collection, dominio público. Edición de lectura preparada por Clodoveo con ayuda de inteligencia artificial para Proyecto Fénix; la licencia de los nuevos aportes editoriales no altera los derechos del texto ni de la imagen.

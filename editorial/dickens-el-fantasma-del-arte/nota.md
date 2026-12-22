@@ -1,0 +1,3 @@
+Publicado en *Household Words*, volumen I, n.º 17, Londres, 20 de julio de 1850, pp. 385–387. Esta traducción coteja [el impreso de 1850](https://www.djo.org.uk/household-words/volume-i/page-385.html) con las transcripciones de Project Gutenberg. El Temple es el recinto londinense de las sociedades de abogados; el *Spectator* es el periódico de Addison y Steele en que aparece sir Roger de Coverley. El chelín y la media corona son monedas británicas de la época.
+
+La portada reproduce el retrato de Charles Dickens pintado por Daniel Maclise en 1839. Maclise, amigo y retratista del autor, es el pintor mencionado por el narrador; la figura retratada no es el modelo del cuento. Original y retrato de dominio público. Traducción de Proyecto Fénix bajo CC BY-NC-SA 4.0.

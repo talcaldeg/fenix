@@ -1,0 +1,1 @@
+Esta versión castellana se hizo a partir del inglés de Rabindranath Tagore, no directamente del bengalí. El propio autor presenta su versión de 1913 como abreviación o paráfrasis en algunos pasajes. Se conservan la numeración, las voces, los grupos de cada poema y el orden inglés del índice de comienzos. Los renglones que la imprenta estrecha partió se presentan corridos.

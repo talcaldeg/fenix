@@ -1,0 +1,5 @@
+Se reproduce el libro publicado por Pedro Antonio González en Santiago de Chile, Imprenta Cervantes, 1895, a partir del ejemplar de la Biblioteca Nacional de Chile. Quedan en su orden «Noctámbulas», «El Monje» y «Temas», con sus epígrafes, dedicatorias, índice y fe de errata. Los cinco fragmentos de «El Monje» son los que contiene este impreso, no los de ediciones póstumas.
+
+Se conservan los versos, las estrofas, los rótulos de sección y las grafías distintivas de la edición, como «i», «soi» y «virjen». Se regularizan tildes y signos sin sustituir el vocabulario. La fe de errata se reproduce al final y se aplica su enmienda en «Hetaírica»: «Tu alma azul bate el ala i suspira».
+
+Las cabeceras proceden del impreso salvo cuando se usa otra impresión del mismo taco, sin el sello de este ejemplar. Para las viñetas de cierre se reproduce un ejemplar limpio del motivo recurrente. La cubierta es «Salida de la luna sobre el mar», paisaje pintado por Caspar David Friedrich en 1822 que acompaña las imágenes nocturnas y marinas del libro.

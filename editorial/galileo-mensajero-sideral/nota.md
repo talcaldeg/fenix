@@ -1,0 +1,7 @@
+## Nota de esta edición
+
+Traducción castellana directa de *Sidereus nuncius*, Venecia, Tommaso Baglioni, 1610. El texto latino y la licencia veneciana, que alterna el italiano y el latín, siguen el ejemplar de la Library of Congress, rbc.2010gen67904. Las imágenes reproducen sus impresiones, en el mismo orden: tres diagramas geométricos, cinco grabados lunares, cuatro cartas estelares, sesenta y cinco configuraciones jovianas y los elementos ornamentales de las dos portadas y la dedicatoria. Se traducen los pies sin sustituir el rotulado de los grabados; en las configuraciones de Júpiter, «Ori.» es oriente, «Occ.» occidente y «fixa» señala una estrella fija. Los epígrafes de navegación, los pies explicativos y las notas de lectura son editoriales.
+
+En la portada y en la dedicatoria se lee «astros mediceos». El título interior del ejemplar base imprime *Cosmica sydera*, «astros cósmicos». El ejemplar del Smithsonian conserva en ese lugar una corrección impresa con «mediceos». No uniformamos estas dos lecturas. De igual modo, en la apertura el texto dice «diámetros terrestres»; conservamos la unidad histórica en vez de sustituirla por «semidiámetros».
+
+En el diario las horas se cuentan desde el ocaso y no corresponden a horas modernas de reloj. En las separaciones angulares, «minutos» o «minutos primeros» y «segundos» designan minutos y segundos de arco. Las cifras, los nombres históricos y las explicaciones físicas son los del texto de 1610; no se han actualizado. Lo que Galileo llama «planetas» de Júpiter es lo que hoy llamamos satélites.

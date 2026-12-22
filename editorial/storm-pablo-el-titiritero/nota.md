@@ -1,0 +1,5 @@
+Esta traducción íntegra de *Pole Poppenspäler* se preparó con ayuda de inteligencia artificial y se cotejó con la edición alemana de *Waldwinkel. Pole Poppenspäler. Novellen*, publicada en Braunschweig en 1875 por George Westermann. Incluye únicamente *Pole Poppenspäler* (pp. [113]–220) y el epílogo del autor (pp. 221–222). La publicación periódica de 1874 antecede al libro; Storm explica en el epílogo que repuso en este dos pasajes que se habían suprimido.
+
+En el título, «Pablo el titiritero» traduce el apodo bajoalemán *Pole Poppenspäler*. Dentro del relato se mantienen el nombre Paul, el apodo original y las variantes familiares de Kasperl. Las variedades regionales del habla se sugieren sin trasladarlas a una región hispanohablante. En el último acto de la función de títeres, la voz que grita *Fauste, Fauste, in aeternum damnatus es!* dice «¡Fausto, Fausto, estás condenado para siempre!».
+
+El texto alemán de Theodor Storm (1817–1888) es de dominio público. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

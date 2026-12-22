@@ -1,0 +1,3 @@
+La traducción se hizo sobre el texto francés de la recopilación *Naïs Micoulin*, París, G. Charpentier, 1884, pp. 129–182. Se presenta por separado la novela corta completa, con sus cinco capítulos. Se conservan los nombres de los personajes, las referencias parisinas y las voces de los diálogos. El sueldo era una denominación corriente de cinco céntimos de franco en la Francia de la época.
+
+La imagen de cubierta reproduce la página de apertura del impreso. El original y la cubierta son de dominio público. Traducción de Proyecto Fénix, preparada con ayuda de inteligencia artificial y cotejada con el impreso; licencia CC BY-NC-SA 4.0.

@@ -1,0 +1,3 @@
+Esta edición traduce el texto del relato publicado en *The Saturday Evening Post* el 6 de julio de 1907, páginas 8, 9 y 17. Se conserva el subtítulo del impreso y se distingue cada carta del cuerpo narrativo. La edición en libro, *Whirligigs* (1910), sirvió de contraste. Algunas palabras grandilocuentes o equivocadas pertenecen a la forma de hablar de los personajes.
+
+La cubierta es un cuadro de Winslow Homer y no pertenece a la revista. No se reproducen las viñetas de Gustavus Widney. Traducción preparada con ayuda de inteligencia artificial y revisada contra el impreso. El texto de O. Henry es de dominio público. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

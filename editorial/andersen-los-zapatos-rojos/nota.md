@@ -1,0 +1,5 @@
+*Los zapatos rojos* se publicó por primera vez como *De røde Skoe* el 7 de abril de 1845, en *Nye Eventyr. Første Bind. Tredie Samling*, de C. A. Reitzel, Copenhague. La traducción se cotejó con el facsímil de la Biblioteca Real de Dinamarca.
+
+Se conserva el relato íntegro y se mantiene la distinción entre los primeros zapatos de paño y el par rojo que Karen encuentra en la ciudad. El lector encontrará una escena breve de mutilación. La versión anónima de Garnier Hermanos (1889), conocida como *Los zapatos colorados*, reformula pasajes y añade explicaciones que no aparecen en el original; no es la base de esta traducción.
+
+El original de Hans Christian Andersen (1805–1875) y la ilustración de cubierta son de dominio público. Anne Anderson (1874–1952), ilustración de Hans Andersen’s Fairy Tales, Collins’ Clear-Type Press, 1924. Dominio público. La traducción se preparó con ayuda de inteligencia artificial y se revisó contra la fuente. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

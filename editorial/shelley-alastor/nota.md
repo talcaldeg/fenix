@@ -1,0 +1,5 @@
+# Nota a esta edición
+
+Traducción castellana directa del poema de Percy Bysshe Shelley y del prefacio que le corresponde. Se sigue el ejemplar de Duke University Libraries de la primera impresión, Londres, Baldwin, Cradock, and Joy y Carpenter and Son, impresa por S. Hamilton en Weybridge, 1816. El prefacio va de III a VI (caras 11 a 14); la portadilla y el epígrafe están en la cara 15; el poema ocupa las pp. [1] a 49 (caras 17 a 65). En la última página del prefacio no se incluye la noticia tipográficamente separada sobre el fragmento vecino *The Dæmon of the World*, pero sí la fecha impresa al pie, sin agregar una firma. Tampoco se incluyen los demás poemas del volumen.
+
+Se mantienen los renglones impresos y las pausas del verso libre castellano, sin añadir numeración ni forzar el metro o la rima. El latín se reproduce tal como aparece en la portadilla, incluso «amans mare», errata por «amans amare»; la traducción da el sentido de la lectura de san Agustín. Los tres versos del prefacio corresponden a una cita que Shelley imprime sin atribución; no se agregan notas en el cuerpo.

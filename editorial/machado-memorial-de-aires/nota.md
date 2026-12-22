@@ -1,0 +1,5 @@
+Edición de lectura traducida del portugués de la primera edición de H. Garnier, Río de Janeiro y París, 1908. El testigo principal es el ejemplar 2 de la Biblioteca Brasiliana Guita e José Mindlin (USP, BBM 4707). Se mantienen la dedicatoria manuscrita de ese ejemplar, las dos cantigas, la advertencia firmada, las entradas del diario de 1888 y 1889 y el «FIN» del impreso. No se presenta el índice de navegación de esta edición como si fuera una tabla original.
+
+Las fechas y las horas breves son encabezados de diario. Las tres entradas «Sin fecha» conservan su posición, y una carta no se convierte en entrada aparte. Se respetan los nombres portugueses y se dan glosas cuando una cita en otra lengua lo pide. Los puntos aislados de las entradas son blancos deliberados del original.
+
+La cubierta reproduce la portada de otro ejemplar de la misma edición, microfilmado por la University of Illinois Urbana-Champaign. La portada con dedicatoria manuscrita, incluida dentro del libro, es la del ejemplar brasileño. No se integran la reseña encuadernada ni otras marcas y materiales ajenos al libro impreso.

@@ -1,0 +1,1 @@
+Traducción directa del texto francés de la edición de Charles Louandre, Charpentier, 1910. Primera publicación de la comedia en 1819; no se propone año de composición. Se conserva la noticia del impreso como paratexto histórico, con su atribución separada. La práctica del falso médico es burla teatral, no consejo sanitario.

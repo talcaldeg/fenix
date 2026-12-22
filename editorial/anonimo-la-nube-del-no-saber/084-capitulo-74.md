@@ -1,0 +1,11 @@
+## LXXIV. Que un alma dispuesta no lee ni dice la materia de este libro, ni la oye leer o decir, sin sentir verdadera conformidad con el efecto de esta obra, y reiteración del encargo del prólogo
+
+Y si te parece que esta manera de obrar no concuerda con tu disposición de cuerpo y alma, puedes dejarla y tomar otra con seguridad y sin culpa, con buen consejo espiritual. Y entonces te suplico que me tengas por disculpado. Pues, en verdad, con mi sencillo saber quise aprovecharte con este escrito. Tal fue mi intención.
+
+Léelo, por tanto, de cabo a rabo dos o tres veces. Cuanto más a menudo, mejor, y más comprenderás de ello. Hasta el punto de que quizá alguna sentencia que en la primera o segunda lectura te fue muy dura, poco después te parecerá fácil.
+
+Sí, y me parece imposible, según mi entendimiento, que un alma dispuesta para esta obra la lea o la diga, o la oiga leer o decir, sin que esa misma alma sienta por entonces una verdadera conformidad con el efecto de esta obra. Y si entonces te parece que te hace bien, agradece de corazón a Dios y, por amor de Dios, ruega por mí.
+
+Hazlo, pues. Y te ruego por amor de Dios que no dejes ver este libro a nadie sino a quien juzgues de condición conforme al libro, según hallas escrito antes en el libro, donde dice qué personas y cuándo deben trabajar en esta obra. Y si dejas que lo vean tales personas, te ruego entonces que les pidas que se tomen tiempo para verlo entero. Pues acaso hay al principio o en medio alguna materia que queda pendiente y no se declara por completo donde está. Si no se declara allí, se declara poco después o al final. Y así, si uno viese una parte y no otra, acaso se vería fácilmente llevado a error. Te ruego, por tanto, que obres como te digo. Y si crees que en el libro hay materia que quisieras ver más abierta de lo que está, hazme saber cuál es y lo que piensas de ella. Con mi sencillo saber la enmendaré si puedo.
+
+A los parlanchines carnales, aduladores y censores, murmuradores y correveidiles y toda clase de quisquillosos, nunca me ha importado que vean este libro, pues nunca tuve intención de escribirles tal cosa. Por eso no quisiera que lo oyesen, ni ellos ni ninguno de estos curiosos letrados o iletrados, sí, aunque sean hombres muy buenos en la vida activa, pues no les conviene.

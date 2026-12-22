@@ -1,0 +1,5 @@
+Nuevo Teatro Crítico, año I, n.º 11, Madrid, noviembre de 1891, pp. 77–84. Transcripción directa cotejada en ocho folios, con la nota bibliográfica original del título y las dos viñetas. En la edición digital el enlace de nota se ancla a la primera mención de las memorias en la prosa. Se conservaron las grafías del impreso de los títulos operísticos, como Lohengrinn, y se adaptaron las tildes y rayas mecánicas. El ensayo discute la autoría y el mérito de las memorias reseñadas: no reproduce ni se confunde con el libro de Julio Enciso.
+
+Preparado con ayuda de inteligencia artificial y cotejado contra el impreso. Dominio público para el texto histórico y los ornamentos originales. CC BY-NC-SA 4.0 solo para aportes editoriales originales licenciables.
+
+[Folio inicial](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--17/html/028f2b32-82b2-11df-acc7-002185ce6064_80.html) · [Último folio](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--17/html/028f2b32-82b2-11df-acc7-002185ce6064_87.html) · [Índice de noviembre](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--17/html/).

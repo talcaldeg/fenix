@@ -1,0 +1,3 @@
+El gran Michu forma parte de *Nouveaux contes à Ninon*, conjunto publicado en volumen en 1874. La traducción sigue la edición parisina de Charpentier y Fasquelle de 1893, pp. 42–52; se ofrece el relato autónomo, con sus seis secciones. La alusión al 51 remite a la resistencia al golpe de Estado de Luis Napoleón Bonaparte en diciembre de 1851. «Salsa tostada» traduce *sauce rousse*, en contraste con la salsa blanca.
+
+Traducción de Proyecto Fénix, preparada con ayuda de inteligencia artificial y cotejada con el impreso. Licencia CC BY-NC-SA 4.0. Original y facsímil de cubierta de dominio público.

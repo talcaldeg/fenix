@@ -1,0 +1,3 @@
+«Rosa’s Tale» es el quinto relato del tomo V de *Aunt Jo’s Scrap-Bag*, documentado en 1879. Esta traducción independiente sigue el ejemplar de Boston, Roberts Brothers, con portada de 1880 (pp. 67–88). El país de los caballos de Gulliver es el de los houyhnhnms, en la sátira de Jonathan Swift. Henry Bergh fue un defensor estadounidense de los animales; Goldsmith Maid y Flora Temple fueron dos célebres yeguas de trote. El cuadro de Herring representa al caballo de carreras Bay Middleton, no a Rosa.
+
+La traducción se preparó con ayuda de inteligencia artificial y se cotejó con la fuente indicada. El texto original es de dominio público. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

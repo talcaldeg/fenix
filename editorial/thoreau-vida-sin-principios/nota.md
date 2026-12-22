@@ -1,0 +1,3 @@
+*Life without Principle* se publicó póstumamente en el número de octubre de 1863 de *The Atlantic Monthly*. Esta traducción sigue ese testigo y abarca sus doce páginas. La edición recopilada en Boston en 1866 sirve de contraste; no se traslada su paginación, ni se incorporan otros ensayos del volumen.
+
+El texto habla desde el Massachusetts de Thoreau. La fiebre del oro, la prensa diaria, el comercio y la esclavitud son los casos históricos que le sirven para preguntar qué vale el trabajo al que se entrega la vida. Los juicios, los nombres y los usos de época pertenecen al autor y a los textos que cita, no a una guía contemporánea. La nota nueva explica un juego de sonido que se pierde en castellano.

@@ -1,0 +1,5 @@
+Esta edición reproduce íntegramente el diálogo *Laelius de amicitia*, de Marco Tulio Cicerón (44 a. C.), en la traducción castellana de Fernando Casas publicada en Cádiz por la Imprenta de la Revista Médica en 1841. Se han conservado los veintisiete capítulos, la dedicatoria a Tito Pomponio Ático y las ocho notas históricas al diálogo que la edición gaditana imprime al final del volumen, trasladadas a sus pasajes respectivos.
+
+Para facilitar la lectura se han actualizado grafías, tildes y convenciones de puntuación, sin sustituir la traducción ni modernizar su vocabulario. La transcripción se preparó con ayuda de inteligencia artificial y se comprobó contra los facsímiles de la Real Academia Española y, para un folio dañado, de la Biblioteca Virtual de Andalucía. No se incluye el texto latino en páginas enfrentadas ni las piezas independientes reunidas en aquel volumen.
+
+El texto de Marco Tulio Cicerón y la traducción de Fernando Casas son de dominio público. Esta edición digital de Proyecto Fénix, 2026, se puede copiar y difundir libremente.

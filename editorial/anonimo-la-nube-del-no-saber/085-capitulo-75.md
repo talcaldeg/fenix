@@ -1,0 +1,19 @@
+## LXXV. De ciertas señales por las que uno puede probar si Dios lo llama a trabajar en esta obra
+
+Cuantos leen u oyen leer o decir la materia de este libro y, al leer u oír, la tienen por cosa buena y gustosa, no son por eso llamados por Dios a trabajar en esta obra, solo por el movimiento gustoso que sienten durante esta lectura. Pues acaso nace tal movimiento más de una curiosidad natural del entendimiento que de algún llamamiento de la gracia.
+
+Pero si quieren probar de dónde procede ese movimiento, pueden probarlo así, si gustan. Miren primero si han hecho antes lo que está de su parte para disponerse a ello, limpiando su conciencia al juicio de la santa Iglesia, con acuerdo de su consejero. Si así es, bien va hasta ahí. Pero si quieren saber de más cerca, miren si la obra se impone siempre a su recuerdo más habitualmente que cualquier otro ejercicio espiritual. Y si les parece que no hay cosa alguna que hagan, corporal o espiritual, que puedan juzgar suficientemente hecha por testimonio de su conciencia, a menos que este pequeño amor secreto que apremia sea espiritualmente, de algún modo, la parte principal de toda su obra, y si así lo sienten, entonces es señal de que Dios los llama a esta obra, y de otra manera ciertamente no.
+
+No digo que haya de durar siempre y morar continuamente en todas las mentes de aquellos a quienes se llama a trabajar en esta obra. No es así. Pues a un joven aprendiz espiritual en la obra se le quita a menudo su sentir presente, por diversas razones. A veces, para que no presuma demasiado de él y crea que está en gran parte en su poder tenerlo cuando y como guste. Y tal creencia sería soberbia. Y siempre que se retira el sentir de la gracia, la causa es la soberbia, no siempre la que ya hay, sino la que habría si no se retirase aquel sentir de la gracia. Así creen a menudo algunos jóvenes necios que Dios es su enemigo cuando es del todo amigo suyo.
+
+A veces se retira por su descuido, y cuando es así sienten poco después un dolor muy amargo que los golpea fuertemente. A veces nuestro Señor quiere retardarlo por un recurso discreto. Pues, con tal retraso, quiere hacerlo crecer y que se estime por más precioso al hallarlo y sentirlo de nuevo, una vez perdido durante largo tiempo. Y esta es una de las señales más prestas y soberanas por las que un alma puede saber si es o no llamada a trabajar en esta obra: si, después de tal demora y de una larga privación, siente, al venir ella de súbito, como viene, sin conseguirla por medio alguno, un fervor de deseo y un amor anhelante de trabajar en esta obra mayores de los que había tenido jamás. Hasta el punto de que muchas veces, creo, tiene más gozo por hallarla que dolor tuvo por perderla.
+
+Y si así es, ciertamente es señal verdadera, sin error, de que Dios lo llama a trabajar en esta obra, sea lo que fuere o haya sido. Pues Dios no mira con sus ojos misericordiosos lo que eres ni lo que has sido, sino lo que quisieras ser. Y sea san Gregorio testigo de que todos los deseos santos crecen con las demoras, y si menguan con ellas nunca fueron deseos santos. Porque quien, en los nuevos hallazgos y súbitas presentaciones de sus antiguos anhelos, siente cada vez menos gozo, aunque puedan llamarse deseos naturales del bien, no los tuvo nunca santos. De este deseo santo habla san Agustín, y dice que toda la vida de un buen cristiano no es sino santo deseo.[^cloud-75-1]
+
+¡Adiós, amigo espiritual, en la bendición de Dios y la mía! Y ruego a Dios omnipotente que la paz verdadera, el consejo santo y el consuelo espiritual en Dios, con abundancia de gracia, estén siempre contigo y con todos los que aman a Dios en la tierra. Amén.
+
+**Aquí acaba La nube del no saber.**
+
+*Impreso en Gran Bretaña por Neill and Co., Ltd., Edimburgo.*
+
+[^cloud-75-1]: San Gregorio Magno, *Homilías sobre los Evangelios*, XXV, 2; san Agustín, *Tratados sobre la primera carta de san Juan*, IV, 6.

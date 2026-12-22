@@ -1,0 +1,3 @@
+«Cavanelle» apareció en *American Jewess* en abril de 1895. Esta traducción íntegra sigue las páginas 355–366 de *A Night in Acadie*, Way & Williams, Chicago, 1897. Las expresiones francesas forman parte de la conversación de los personajes. *Papabotte* es el nombre local de un ave de caza; la yapa es aquello que el vendedor agrega a la compra. Las generalizaciones sociales y raciales pertenecen a la voz de la narradora.
+
+La cubierta muestra el antiguo mercado francés de Nueva Orleans en una fotografía de William Henry Jackson, de fines del siglo XIX. El original es de dominio público. La traducción se preparó con ayuda de inteligencia artificial y se cotejó con el impreso. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

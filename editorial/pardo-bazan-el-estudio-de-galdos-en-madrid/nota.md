@@ -1,0 +1,5 @@
+Nuevo Teatro Crítico, año I, n.º 8, Madrid, agosto de 1891, pp. 65–74. Transcripción directa cotejada en los diez folios, del ornamento inicial a la viñeta de cierre. Conserva los nombres, la divisa latina, la enumeración de objetos y el vocabulario de 1891. Se recompusieron cortes de folio y se adaptaron las rayas incidentales y las tildes mecánicas. Se trata de la versión de la revista, no del ensayo vecino Ángel Guerra ni de una recopilación moderna.
+
+Preparado con ayuda de inteligencia artificial y cotejado contra el impreso. Dominio público para el texto histórico y los ornamentos originales. CC BY-NC-SA 4.0 solo para aportes editoriales originales licenciables.
+
+[Folio inicial](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--34/html/028f1426-82b2-11df-acc7-002185ce6064_68.html) · [Último folio](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--34/html/028f1426-82b2-11df-acc7-002185ce6064_77.html) · [Índice del número](https://www.letrasgalegas.org/obra-visor/nuevo-teatro-critico--34/html/).

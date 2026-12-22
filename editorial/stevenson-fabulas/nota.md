@@ -1,0 +1,3 @@
+Robert Louis Stevenson, Fables, Longmans, Green & Co., 1901, transcripción Project Gutenberg n.º 343; cotejo con Fables, Nueva York, Charles Scribner’s Sons, 1896, pp. 3–92.
+
+Traducción completa de las veinte fábulas, en el orden fijado en el volumen póstumo de 1896. No se traduce la nota introductoria firmada S. C. ni se incluyen otros relatos de Stevenson. En «La pintura amarilla» se sigue el sujeto masculino del impreso de 1896 frente a una errata de la transcripción electrónica. En «El canto del mañana» se restituye por el contexto «el que viene», repetición mal impresa en 1896 y errónea también en Gutenberg. La cinta azul del misionero alude al movimiento de templanza; las formas de hablar de los personajes no son palabras del editor.

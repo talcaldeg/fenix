@@ -1,0 +1,5 @@
+Esta traducción castellana íntegra se hizo directamente del portugués de la primera edición de *Senhóra. Perfil de mulher*, publicada en dos tomos en Río de Janeiro por B. L. Garnier en 1875. Conserva las cuatro partes de la novela, «Al lector» donde lo sitúa el primer tomo y, después de «FIN», la «Nota» y la carta firmada por Eliza do Valle. No se incluyen anuncios, sellos de procedencia ni aparato de ediciones modernas.
+
+Se aplican las correcciones de las dos fes de erratas impresas y se normalizan dos números de capítulo repetidos en la tercera parte. En la página 74 del primer tomo se restituyen finales de línea cortados en el facsímil con apoyo de Edições Câmara y Wikisource. Las páginas 44 y 45 del segundo tomo, ausentes del ejemplar digitalizado, se recuperan del folletín de *O Despertador* del 27 de junio de 1876. Los importes se conservan en *réis* y *contos de réis*, sin conversión.
+
+La traducción se preparó con ayuda de inteligencia artificial y se revisó contra las fuentes indicadas. El original de José de Alencar está en dominio público. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

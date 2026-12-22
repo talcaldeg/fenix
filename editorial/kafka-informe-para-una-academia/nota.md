@@ -1,0 +1,3 @@
+Este informe apareció en noviembre de 1917 en *Der Jude*, la revista que dirigía Martin Buber. La traducción sigue esa primera impresión, donde el relato lleva el número dos bajo el encabezamiento «Dos historias de animales». No incorpora el otro relato ni intercala pasajes de la recopilación posterior *Un médico rural*.
+
+Pedro el Rojo se llama *Rotpeter* en alemán. En el momento de su primer grito humano, Kafka emplea la grafía «Halloh!», vertida aquí como «¡Hola!». La diferencia que el narrador defiende entre *Ausweg* (salida) y *Freiheit* (libertad) es deliberada y se conserva cada vez que vuelve sobre ella.

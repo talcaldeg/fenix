@@ -1,0 +1,3 @@
+«What a Shovel Did» es el décimo relato del tomo V de *Aunt Jo’s Scrap-Bag*, documentado en 1879. Esta traducción independiente sigue el ejemplar de Boston, Roberts Brothers, con portada de 1880 y copyright de 1879 (pp. 154–167). Dick es el hipocorístico inglés de Richard. La fotografía de J. A. French muestra a C. Dustin limpiando un camino en Keene, Nuevo Hampshire, tras la nevada de marzo de 1888; no ilustra a Richard ni supone que el cuento transcurra allí.
+
+La traducción se preparó con ayuda de inteligencia artificial y se cotejó con la fuente indicada. El texto original es de dominio público. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

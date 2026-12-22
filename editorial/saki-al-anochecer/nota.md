@@ -1,0 +1,5 @@
+Traducción directa del inglés de «Dusk», cuento de Saki (Hector Hugh Munro) recogido en *Beasts and Super-Beasts* (Londres, John Lane, The Bodley Head, 1914, pp. 125-132). El propio autor indica en el prólogo que el cuento había aparecido en el *Morning Post*. Esta edición reproduce solo el cuento completo, cotejado con el ejemplar de la Universidad de California en Los Ángeles; no reproduce el resto del libro.
+
+Se han conservado las denominaciones londinenses. «Rotten Row» es la vía que el original llama abreviadamente «the Row»; el Embankment es el paseo a orillas del Támesis. La corona equivalía a cinco chelines, el chelín a doce peniques y el soberano a una libra. Los dos versos de la página 126 no llevan atribución al pie en el testigo. La cubierta muestra Rotten Row y Hyde Park Corner hacia 1890-1900; no ilustra el suceso ficticio.
+
+Original y cubierta de dominio público. Traducción nueva de Proyecto Fénix, preparada con ayuda de inteligencia artificial y cotejada contra la edición de 1914. La licencia CC BY-NC-SA 4.0 corresponde a la traducción y a las aportaciones editoriales propias.

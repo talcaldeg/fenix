@@ -1,0 +1,7 @@
+# Nota de esta edición
+
+El diálogo de Boecio alterna prosas y poemas. La Filosofía visita al preso y discute con él qué puede perderse, qué bien merece el nombre de felicidad y en qué sentido somos libres si Dios conoce nuestras decisiones. El impreso castellano llama *metros* a los poemas y señala con «BO.» y «FIL.» quién habla.
+
+El texto sigue el tomo II de *Las eróticas y traducción de Boecio*, reimpreso por Sancha en Madrid en 1797. Se reproducen el prólogo de Esteban Manuel de Villegas, los cinco libros y la nota que anuncia, después del segundo metro del libro V, el suplemento de fray Alberto de Aguayo. Esa nota es de la edición histórica, no de Boecio. Se mantiene la alternancia y el renglón poético, la selección léxica antigua y, cuando el testigo permite despejar dudas, sus lecturas particulares. Se regularizan espaciado, uso de tildes y signos y se prescinde de los reclamos tipográficos. No se usa una traducción moderna para rellenar el castellano antiguo.
+
+Dos lecturas pueden sorprender. «Como al presente está muy mental» (libro I, prosa V) figura así también en 1774. En el libro III, prosa I, quedan «por inferior a los golpes» y «no solo tengo miedo», como se imprimieron en ambas ediciones de Sancha. El pasaje latino indica que Boecio ya no se cree inferior a esos golpes y pide remedios más fuertes, sin temerlos. No se sustituye en silencio la lectura de la traducción.

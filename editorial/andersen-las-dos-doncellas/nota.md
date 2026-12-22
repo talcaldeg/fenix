@@ -1,0 +1,3 @@
+En danés, «doncella» (*jomfru*) era también el nombre de un pisón de madera. El nuevo nombre, *stempel*, designa el instrumento, pero también un sello o cuño: de ahí que la carretilla invoque el sello de la ley. El marco de medir leña replica con un juego parecido: en el original, toda cosa tiene su propia medida de leña.
+
+Andersen publicó el cuento en noviembre de 1853, en el calendario danés para 1854. La traducción sigue el tomo II de *Eventyr og Historier* (1903), pp. 305–307, y conserva los dos grabados de Vilhelm Pedersen. El original y las ilustraciones son de dominio público. Traducción: CC BY-NC-SA 4.0.

@@ -1,0 +1,1 @@
+La traducción sigue las cuatro columnas de *Genius* (año 3, fascículo 2, pp. 312–313), no la redacción recogida más tarde en *Un artista del hambre*. Kafka escribió el relato en 1922. La fecha de circulación del fascículo se da como otoño de 1922 en el facsímil de Commons y como enero de 1923 en la ficha del portal literario franzkafka.de.

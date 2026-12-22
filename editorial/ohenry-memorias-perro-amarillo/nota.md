@@ -1,0 +1,3 @@
+## Nota de edición
+
+El cuento está narrado por el perro. Sus generalizaciones sobre el matrimonio y las mujeres forman parte de su caricatura de la vida doméstica. La mención de Kipling alude a la moda de los cuentos de animales; Bryan es el político estadounidense William Jennings Bryan, y lo de Mont Pelée remite a la erupción de 1902 en Martinica. La novelista aparece como «Laura Lean Jibbey» en el original, en alusión cómica a Laura Jean Libbey. «Cachorros perdidos en el bosque» alude al cuento tradicional inglés de dos niños abandonados por su tío. El cuadro de cubierta es un retrato canino independiente, no una ilustración original del relato.

@@ -1,0 +1,11 @@
+## Advertencia
+
+Para dar su completo desenvolvimiento á la idea que sirve de base á este libro, era necesaria la intervención de auxiliares que cooperasen también al propósito que he tenido de revestir mi obra con el carácter esencialmente nacional que distingue á la *Aritmética en el Amor* y á *Martín Rivas*. Por esto he pintado escenas de costumbres, que son en las que reflejan mejor las pasiones humanas sus vaivenes y su incesante transformación; al propio tiempo que ofrecen al escritor la oportunidad de manifestar en acción las consecuencias de utilidad social, que sacan á la novela del campo estéril en que se encierra el mero pasatiempo.
+
+En las dos novelas que acabo de mencionar y en la presente, he observado con escrupulosidad ciertos principios acerca de la parte artística, que son, á mi juicio, indispensables al novelista que aspire á dar á sus creaciones un sello de nacionalidad que las exima de parentesco con las numerosas producciones que el ingenio europeo nos envía. Esos principios, que me atrevo á invocar después de la prueba, pueden resumirse, hablando de Chile, como sigue: «Presentar el estudio de escenas propias de la sociedad chilena, pintando caracteres nacionales, y desarrollar la acción por medio de resortes sacados de nuestro modo de ser, sin acudir á medios extraños, que por serlo dañarían á la verosimilitud del cuadro general.» En este círculo, algo estrecho, si se mira la poca extensión de nuestras sociedades, creo debe limitarse el campo del novelista de costumbres chilenas. Sus vallas ofrecen sin duda serias dificultades; pero mi fé en el talento de los que nos han de seguir en esta vía, me hace esperar que sabrán poblar con útiles y fecundas invenciones, el espacio que nosotros dejamos solo delineado como fundadores.
+
+Una palabra más: la presente novela difiere en algo, en cuanto á la forma, de las otras dos que he nombrado. Su plan exigía cierta variedad de teatros que, al principio de la segunda parte, parece perjudicar á la unidad de la obra. He creído respetar esa exigencia y conciliarla con el interés general de la intriga, reuniendo en la tercera parte la acción separada de las dos primeras.
+
+Ojalá que el público acoja este trabajo con la indulgencia que ha dispensado á otros de la misma pluma.
+
+Santiago, Julio de 1863.

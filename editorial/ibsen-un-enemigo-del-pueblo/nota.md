@@ -1,0 +1,5 @@
+Nueva traducción al castellano de *En folkefiende*, drama de Henrik Ibsen en cinco actos. El original apareció en Copenhague en 1882, en Gyldendalske Boghandels Forlag (F. Hegel & Søn). La traducción incluye el reparto, los cinco actos y las acotaciones. Se preparó con ayuda de inteligencia artificial y se revisó contra la primera edición.
+
+El original de Henrik Ibsen es de dominio público. Traducción de Proyecto Fénix, con licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+Imagen propuesta para la cubierta: Siegwald Dahl, *Desde el puerto de Arendal*, 1848, Nasjonalmuseet (NG.M.01202). Pintura de dominio público; fotografía de Børre Høstland / Nasjonalmuseet bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). La cubierta usa un recorte de la [reproducción disponible en Commons](https://commons.wikimedia.org/wiki/File:Siegwald_Dahl_-_From_the_Harbour_in_Arendal_-_NG.M.01202_-_National_Museum_of_Art,_Architecture_and_Design.jpg). El cuadro ilustra la ambientación costera noruega y no identifica la ciudad de la obra.

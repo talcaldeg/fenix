@@ -1,0 +1,5 @@
+Traducción directa del inglés de «On Approval», cuento de Saki (Hector Hugh Munro) recogido en *Beasts and Super-Beasts* (Londres, John Lane, The Bodley Head, 1914, pp. 303-312). El editor del volumen atribuye la publicación previa al *Morning Post*. Esta edición contiene el cuento completo, no el resto del libro, y se ha cotejado con el facsímil de la Universidad de California en Los Ángeles.
+
+En boca del pintor, «cherdos» conserva el pequeño desajuste de *schwines* en el original. Se mantienen los topónimos de época Stolpmünde y Dantzig y las cantidades en chelines y peniques. La alusión al huésped angelical evoca Hebreos 13, 2. El fotocromo de cubierta muestra Trafalgar Square, lugar de uno de los cuadros imaginarios del relato; la imagen es de época y no pretende reproducir el cuadro del personaje.
+
+El original y el fotocromo son de dominio público. Traducción nueva preparada con ayuda de inteligencia artificial y cotejada contra la edición de 1914. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

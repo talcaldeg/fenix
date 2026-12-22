@@ -1,0 +1,1 @@
+Se sigue la edición de Editorial Losada, Buenos Aires, 1946, conservada por la Biblioteca Nacional de Chile. El soneto inicial precede a los siete ciclos. Los cuatro poemas de mayor extensión cierran el séptimo; el índice y el colofón se reproducen al final. Esta edición no es una antología ni una traducción.
