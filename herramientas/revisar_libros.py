@@ -548,7 +548,16 @@ def main():
             print(f"ERROR {ruta.name}: {e}")
         errores += len(E)
     CACHE.parent.mkdir(parents=True, exist_ok=True)
-    CACHE.write_text(json.dumps(aprobados, ensure_ascii=False), encoding="utf-8")
+    # La recepción en paralelo corre varias guardias a la vez (22-dic-2026): se suma a lo que
+    # otra ya escribió y se escribe de una vez, para no perder sus aprobados ni dejar el JSON a medias.
+    try:
+        actual = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
+    except ValueError:
+        actual = {}
+    if actual.get("guardia") == version:
+        aprobados = {**actual, **aprobados}
+    from atomico import escribir
+    escribir(CACHE, json.dumps(aprobados, ensure_ascii=False))
     if ya:
         print(f"{ya} archivos ya aprobados antes, sin cambios (caché {CACHE}).")
     if errores:

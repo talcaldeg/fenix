@@ -94,16 +94,18 @@ def generar(nombres=None, todas=False) -> int:
             if nombres is None or n in nombres:
                 hechas += hacer(p, fuente / sub / f"{n}.webp", ancho, todas, recortar=sub == "mini")
         for w in (fuente / sub).glob("*.webp"):
-            if w.stem not in jpgs:
-                w.unlink()
+            # Se mira de nuevo antes de borrar: en la recepción en paralelo otro proceso pudo
+            # sumar su cuadro después del glob (22-dic-2026).
+            if w.stem not in jpgs and not (fuente / f"{w.stem}.jpg").exists():
+                w.unlink(missing_ok=True)
                 print(f"borrada {w.relative_to(RAIZ).as_posix()}")
     portadas = {p.stem: p for p in (IMG / "portadas").glob("*.jpg")}
     for n, p in portadas.items():
         if nombres is None or n in nombres:
             hechas += hacer_og(p, IMG / "portadas" / "og" / f"{n}.jpg", todas)
     for j in (IMG / "portadas" / "og").glob("*.jpg"):
-        if j.stem not in portadas:
-            j.unlink()
+        if j.stem not in portadas and not (IMG / "portadas" / f"{j.stem}.jpg").exists():
+            j.unlink(missing_ok=True)
             print(f"borrada {j.relative_to(RAIZ).as_posix()}")
     hechas += hacer(IMG / "inicio-fenix.jpg", IMG / "inicio-fenix.webp", None, todas)
     hechas += hacer(IMG / "inicio-fenix.jpg", IMG / "inicio-fenix-movil.webp", 860, todas)

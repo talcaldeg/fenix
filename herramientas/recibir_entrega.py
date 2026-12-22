@@ -26,6 +26,11 @@ sesion.py publicar.
 4. Portada con el cuadro (portadas.py --epub), exlibris, crédito de la portada, PDF y revisión
    de duplicados.
 
+Arma varios libros a la vez (--trabajadores N; por defecto, núcleos - 1): la bajada, las
+comprobaciones y lo que se escribe en datos.js van en serie en el proceso principal; EPUB, portada,
+ex libris, crédito, PDF y guardia, en paralelo (recibir_todos). Si se corta, la próxima corrida saca
+las fichas de los libros que quedaron a medio armar (.entregas/_en_curso.json) y los rehace.
+
 Una versión en otro idioma (`versionDe`) va igual, pero entra a `versiones` de esa ficha. Lo que
 queda a mano: auditar-teologia sobre resumen y «por qué leerlo» si el libro es de fe, y
 sesion.py publicar.
@@ -33,6 +38,7 @@ sesion.py publicar.
 import argparse
 import hashlib
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -49,6 +55,9 @@ import sin_gutenberg  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
 PY = sys.executable
+# Resguardo de la búsqueda de Gmail y del listado de Drive: se pagina todo hasta acá y, si se
+# llega, se avisa fuerte (el 21-dic-2026 el tope de 500 se topó justo).
+TOPE_BUSQUEDA = 5000
 MESES = "ene feb mar abr may jun jul ago sep oct nov dic".split()
 
 
@@ -73,7 +82,7 @@ def arreglar_notas(epub: Path) -> None:
 def desde_integracion(c: Path):
     """Paquete con `ficha-integracion.json` e `instalar.py` (edición para una ficha con `archivos: {}`,
     con libros/, editorial/<id>/, img/cuadros/ y lecturas/ como en el repo). El instalar.py no se
-    corre: se deja la carpeta como la espera instalar_edicion. 38 ediciones del 4-dic-2026 salían
+    corre: se deja la carpeta como la espera preparar_edicion. 38 ediciones del 4-dic-2026 salían
     «.zip ajenos a Fénix»."""
     fi = c / "ficha-integracion.json"
     if not fi.exists() or (c / "ficha.json").exists():
@@ -241,7 +250,7 @@ def ya_publicado(f: dict) -> bool:
     return bool(tr) and re.search(rf'\n        "?{f["idioma"]}"?: ', t[tr[0]:tr[1]]) is not None
 
 
-def agregar_version(t: str, f: dict, v: dict) -> str:
+def agregar_version(t: str, f: dict, v: dict, deshacer: list | None = None) -> str:
     tr = tramo_ficha(t, f["versionDe"])
     if not tr:
         raise RuntimeError(f"versionDe {f['versionDe']} no está en datos.js")
@@ -249,26 +258,54 @@ def agregar_version(t: str, f: dict, v: dict) -> str:
     linea = f"{f['idioma']}: {js(v)}"
     m = re.search(r"\n      versiones: \{", t[ini:fin])
     if m:
-        p = ini + m.end()
-        return t[:p] + f"\n        {linea}," + t[p:]
-    return t[:fin] + f",\n      versiones: {{\n        {linea}\n      }}" + t[fin:]
+        p, nuevo = ini + m.end(), f"\n        {linea},"
+    else:
+        p, nuevo = fin, f",\n      versiones: {{\n        {linea}\n      }}"
+    if deshacer is not None:
+        deshacer.append([nuevo, ""])
+    return t[:p] + nuevo + t[p:]
 
 
-def agregar_a_datos(f: dict, epub: Path, v: dict | None = None):
-    ruta = RAIZ / "datos.js"
-    t = ruta.read_text(encoding="utf-8")
+def leer_datos() -> str:
+    return (RAIZ / "datos.js").read_text(encoding="utf-8")
+
+
+def escribir_datos(t: str) -> None:
+    """datos.js de una vez: en la recepción en paralelo los trabajadores lo leen (portadas, crédito,
+    guardia) mientras el proceso principal suma fichas. Con los finales de línea de write_text."""
+    from atomico import escribir
+    escribir(RAIZ / "datos.js", t.replace("\n", os.linesep))
+
+
+def deshacer_en(t: str, pares: list) -> tuple[str, int]:
+    """Aplica al revés los cambios anotados (texto nuevo -> texto viejo), cada uno una vez si está."""
+    n = 0
+    for nuevo, viejo in reversed(pares):
+        if nuevo and t.count(nuevo) == 1:
+            t, n = t.replace(nuevo, viejo, 1), n + 1
+    return t, n
+
+
+def agregar_a_datos(f: dict, epub: Path, v: dict | None = None, deshacer: list | None = None):
+    """datos.js con la ficha (o la versión) sumada; no lo escribe. En `deshacer` anota (texto nuevo,
+    texto viejo) de cada cambio, para sacarla si el libro falla después o la recepción se corta."""
+    t = leer_datos()
     if v is None:
         fin = t.rfind("\n  ],", 0, t.index("\n  buscados:"))
-        t = t[:fin] + ",\n" + ficha_js(f, epub) + t[fin:]
+        nuevo = ",\n" + ficha_js(f, epub)
+        if deshacer is not None:
+            deshacer.append([nuevo, ""])
+        t = t[:fin] + nuevo + t[fin:]
     else:
-        t = agregar_version(t, f, v)
+        t = agregar_version(t, f, v, deshacer)
     hoy = date.today()
     t = re.sub(r'actualizado: "[^"]*"', f'actualizado: "{hoy.day}-{MESES[hoy.month - 1]}-{hoy.year}"', t, count=1)
     # En buscados se saca solo el título de ese idioma (la obra se sigue buscando en el otro); sin
     # títulos, la línea entera. Se compara sin subtítulo, como el sitio («...Thursday: A Nightmare»).
     tit, idioma = plano(f["titulo"].split(":")[0]), f["idioma"]
-    lineas = []
-    for ln in t.split("\n"):
+    lineas = t.split("\n")
+    salida = []
+    for k, ln in enumerate(lineas):
         m = re.match(r'(\s*\{ titulo: )(\{[^}]*\})(.*)', ln)
         if m:
             ts = json.loads(m.group(2))
@@ -276,10 +313,16 @@ def agregar_a_datos(f: dict, epub: Path, v: dict | None = None):
                 del ts[idioma]
                 print(f"Sacado de buscados ({idioma}):", f["titulo"])
                 if not ts:
+                    # Para deshacer una línea borrada se ancla en la anterior y la siguiente.
+                    if deshacer is not None and 0 < k < len(lineas) - 1:
+                        deshacer.append([f"{salida[-1]}\n{lineas[k + 1]}", f"{salida[-1]}\n{ln}\n{lineas[k + 1]}"])
                     continue
-                ln = m.group(1) + js(ts) + m.group(3)
-        lineas.append(ln)
-    ruta.write_text("\n".join(lineas), encoding="utf-8")
+                nueva = m.group(1) + js(ts) + m.group(3)
+                if deshacer is not None:
+                    deshacer.append([nueva, ln])
+                ln = nueva
+        salida.append(ln)
+    return "\n".join(salida)  # lo escribe recibir_todos, después de anotarlo en el diario
 
 
 def bajar_cuadro(cuadro: Path, archivo: str) -> None:
@@ -386,11 +429,13 @@ def rearmar_si_prosa_como_verso(c: Path, i: str):
         (c / "sumas.json").write_text(json.dumps(sj, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
-def instalar_edicion(c: Path, f: dict, listos: list) -> str:
+def preparar_edicion(c: Path, f: dict) -> str | dict:
     """Edición propia, ya armada (EPUB y PDF), para una ficha que hasta hoy solo enlazaba afuera
     (`archivos: {}`). Llegan en paquetes de varios libros con `instalar-lote.py`, que no se corre:
     se hace aquí, con las mismas comprobaciones y la regla de la ficha con edición propia (sin
-    `externos`, con `editorial`). 32 ediciones del 4-dic-2026 salían «ya estaba publicado»."""
+    `externos`, con `editorial`). 32 ediciones del 4-dic-2026 salían «ya estaba publicado».
+    Esta es la parte en serie (comprobaciones y ficha en datos.js); devuelve la línea DEVOLVER o
+    el trabajo para armar_edicion."""
     i = f["id"]
     sumas = json.loads((c / "sumas.json").read_text(encoding="utf-8"))
     mal = [n for n, h in sumas.items() if hashlib.sha256((c / n).read_bytes()).hexdigest() != h]
@@ -412,29 +457,16 @@ def instalar_edicion(c: Path, f: dict, listos: list) -> str:
             f["imagen"] = json.loads(m.group(1))
             shutil.copyfile(previo, c / "cuadro.jpg")
     asegurar_cuadro(c, f)
-    ruta = RAIZ / "datos.js"
-    t = ruta.read_text(encoding="utf-8")
+    t = leer_datos()
     ini, fin = tramo_ficha(t, i)
-    bloque = t[ini + 1:fin]
+    bloque = viejo_bloque = t[ini + 1:fin]
     epub = RAIZ / "libros" / f"{i}.epub"
     pdf = epub.with_suffix(".pdf")
-    shutil.copyfile(c / f"{i}.epub", epub)
-    shutil.copyfile(c / f"{i}.pdf", pdf)
-    (RAIZ / "img" / "cuadros").mkdir(exist_ok=True)
-    shutil.copyfile(c / "cuadro.jpg", RAIZ / "img" / "cuadros" / f"{i}.jpg")
-    ed = RAIZ / "editorial" / i
-    if ed.exists():
-        shutil.rmtree(ed)
-    shutil.copytree(c / "texto", ed)
-    if (c / "INFORME.md").exists():
-        shutil.copyfile(c / "INFORME.md", ed / "INFORME.md")
-    for n in f.get("lectura", []):
-        (RAIZ / "lecturas").mkdir(exist_ok=True)
-        shutil.copyfile(c / "lecturas" / n, RAIZ / "lecturas" / n)
     fuente = f["fuente"]["texto"].rstrip(".")
     if f.get("editorial"):
         editorial = f["editorial"]
-    elif re.search(r"traducci[oó]n de proyecto f[eé]nix", texto_epub(epub), re.I):
+    # El del paquete: es el que se copia a libros/ al armar (en el trabajador).
+    elif re.search(r"traducci[oó]n de proyecto f[eé]nix", texto_epub(c / f"{i}.epub"), re.I):
         editorial = {"es": f"Traducción de Proyecto Fénix, directa del original ({fuente}).",
                      "en": f"A Proyecto Fénix translation made directly from the original ({fuente})."}
     else:
@@ -456,7 +488,37 @@ def instalar_edicion(c: Path, f: dict, listos: list) -> str:
         bloque = poner_campo(bloque, k, v)
     # Ficha con edición propia: solo los archivos de Fénix (él, Flos sanctorum, 2-dic-2026).
     bloque = re.sub(r'(?ms),\n      "?externos"?: .+?(?=,\n      "?[A-Za-z_]\w*"?:|\Z)', "", bloque, count=1)
-    ruta.write_text(t[:ini + 1] + bloque + t[fin:], encoding="utf-8")
+    datos = t[:ini + 1] + bloque + t[fin:]  # lo escribe recibir_todos
+    # Lo que la ficha vieja decía de la edición que se dejó (traductor, sitio): se lee a ojo.
+    viejo = []
+    for k in ("resumen", "porque", "autor"):
+        m = re.search(rf'(?ms)^      "?{k}"?: .+?(?=,\n      "?[A-Za-z_]\w*"?:|\Z)', bloque)
+        if k not in f and m and re.search(r"trad\.|traducci|wikisource|gutenberg|cervantes virtual", m.group(0), re.I):
+            viejo.append(k)
+    return {"tipo": "edicion", "c": c, "i": i, "im": im, "lectura": f.get("lectura", []),
+            "deshacer": [[bloque, viejo_bloque]], "borrar": [str(epub), str(pdf)], "datos": datos,
+            "listo": {"id": i, "categoria": "edición nueva", **{k: f[k] for k in ("resumen", "porque") if k in f}},
+            "linea": "listo (edición nueva en ficha existente)" + (f"; revisar en la ficha: {', '.join(viejo)}" if viejo else "")}
+
+
+def armar_edicion(c: Path, i: str, im: dict, lectura: list) -> str | None:
+    """La parte lenta de preparar_edicion, en un trabajador: archivos, portada, ex libris, crédito,
+    PDF y guardia. Devuelve None si quedó listo o la línea DEVOLVER."""
+    epub = RAIZ / "libros" / f"{i}.epub"
+    pdf = epub.with_suffix(".pdf")
+    shutil.copyfile(c / f"{i}.epub", epub)
+    shutil.copyfile(c / f"{i}.pdf", pdf)
+    (RAIZ / "img" / "cuadros").mkdir(exist_ok=True)
+    shutil.copyfile(c / "cuadro.jpg", RAIZ / "img" / "cuadros" / f"{i}.jpg")
+    ed = RAIZ / "editorial" / i
+    if ed.exists():
+        shutil.rmtree(ed)
+    shutil.copytree(c / "texto", ed)
+    if (c / "INFORME.md").exists():
+        shutil.copyfile(c / "INFORME.md", ed / "INFORME.md")
+    for n in lectura:
+        (RAIZ / "lecturas").mkdir(exist_ok=True)
+        shutil.copyfile(c / "lecturas" / n, RAIZ / "lecturas" / n)
     try:
         # Llegan con portada de otro diseño (sin el marco de su categoría), sin ex libris ni
         # crédito: se rehacen como las de un libro nuevo y se rehace el PDF. Va después de
@@ -469,20 +531,12 @@ def instalar_edicion(c: Path, f: dict, listos: list) -> str:
         correr(PY, "herramientas/epub_a_pdf.py", epub.relative_to(RAIZ))
         correr(PY, "herramientas/revisar_libros.py", epub.relative_to(RAIZ), pdf.relative_to(RAIZ))
     except RuntimeError as e:
-        ruta.write_text(t, encoding="utf-8")
         epub.unlink()
         pdf.unlink(missing_ok=True)
         return f"DEVOLVER: {e}"
     import miniaturas
     miniaturas.generar([i])
-    # Lo que la ficha vieja decía de la edición que se dejó (traductor, sitio): se lee a ojo.
-    viejo = []
-    for k in ("resumen", "porque", "autor"):
-        m = re.search(rf'(?ms)^      "?{k}"?: .+?(?=,\n      "?[A-Za-z_]\w*"?:|\Z)', bloque)
-        if k not in f and m and re.search(r"trad\.|traducci|wikisource|gutenberg|cervantes virtual", m.group(0), re.I):
-            viejo.append(k)
-    listos.append({"id": i, "categoria": "edición nueva", **{k: f[k] for k in ("resumen", "porque") if k in f}})
-    return "listo (edición nueva en ficha existente)" + (f"; revisar en la ficha: {', '.join(viejo)}" if viejo else "")
+    return None
 
 
 def corregir_paquete(c: Path, pares: list[tuple[str, str]], usados: set) -> None:
@@ -574,18 +628,21 @@ def antes_de_armar(c: Path, f: dict) -> str | None:
     return None
 
 
-def recibir(c: Path, listos: list) -> str:
-    """Procesa un paquete ya desempacado, suma su ficha a `listos` y devuelve su línea del resumen."""
+def preparar(c: Path) -> str | dict:
+    """La parte en serie de un paquete ya desempacado: comprobaciones contra datos.js (que ya
+    tiene las fichas de los paquetes anteriores del lote: duplicados, versionDe, parecidos), cuadro
+    y la ficha en datos.js. Devuelve la línea del resumen si termina acá, o el trabajo para un
+    trabajador (armar_nuevo o armar_edicion), con lo que hay que deshacer si falla."""
     previa = json.loads((c / "ficha.json").read_text(encoding="utf-8")) if (c / "ficha.json").exists() else {}
     if previa.get("id") and not previa.get("titulo") and (c / f"{previa['id']}.epub").exists():
-        t = (RAIZ / "datos.js").read_text(encoding="utf-8")
+        t = leer_datos()
         tr = tramo_ficha(t, previa["id"])
         # Sin archivos propios: «archivos: {}» o ficha sin la clave (Rimas de Bécquer, 4-dic-2026).
         # Con `editorial` ya es una edición de Fénix: no se reemplaza, se reporta.
         if tr and not re.search(r'(?m)^      "?archivos"?: \{\s*"?\w', t[tr[0]:tr[1]]):
             if re.search(r'(?m)^      "?editorial"?: ', t[tr[0]:tr[1]]):
                 return "NO instalada: la ficha ya tiene `editorial` (edición de Fénix); no se reemplaza"
-            return instalar_edicion(c, previa, listos)
+            return preparar_edicion(c, previa)
     if previa.get("id") and ya_publicado(previa):
         return f"ya estaba publicado ({previa.get('versionDe') or previa['id']}, {previa.get('idioma')})"
     E, A, f = revisar(c)
@@ -597,7 +654,8 @@ def recibir(c: Path, listos: list) -> str:
         return "DEVOLVER: " + motivo
     im = asegurar_cuadro(c, f)
     nombre = f["id"]
-    epub = armar_epub(c, f, nombre)
+    # El EPUB lo arma el trabajador; la ficha solo necesita su nombre.
+    epub = RAIZ / "libros" / f"{nombre}.epub"
     v = None
     if f.get("versionDe"):
         v = {k: f[k] for k in ("titulo", "autor", "anio", "resumen", "porque", "citas", "fuente") if k in f}
@@ -605,8 +663,22 @@ def recibir(c: Path, listos: list) -> str:
         v["archivos"] = {"epub": f"libros/{epub.name}", "pdf": f"libros/{epub.stem}.pdf"}
         if con_credito(f):
             v["editorial"] = con_credito(f)
-    datos_antes = (RAIZ / "datos.js").read_text(encoding="utf-8")
-    agregar_a_datos(f, epub, v)
+    deshacer = []
+    datos = agregar_a_datos(f, epub, v, deshacer)
+    donde = f"versión {f['idioma']} de {f['versionDe']}" if v else "ficha nueva"
+    return {"tipo": "nuevo", "c": c, "f": f, "nombre": nombre, "im": im, "deshacer": deshacer, "datos": datos,
+            "borrar": [str(epub), str(epub.with_suffix(".pdf"))], "listo": f,
+            "linea": f"listo ({donde}): libros/{epub.name}; categoría {f.get('categoria', '-')}"}
+
+
+def armar_nuevo(c: Path, f: dict, nombre: str, im: dict) -> str | None:
+    """La parte lenta de un libro nuevo, en un trabajador: EPUB, portada, ex libris, crédito, PDF y
+    guardia. No escribe datos.js (eso es del proceso principal). None si quedó listo; si no, la
+    línea FALLÓ o DEVOLVER."""
+    try:
+        epub = armar_epub(c, f, nombre)
+    except (Exception, SystemExit) as e:
+        return f"FALLÓ: {e}"
     pdf = epub.with_suffix(".pdf")
     try:
         correr(PY, "herramientas/portadas.py", nombre, "--cuadro", c / "cuadro.jpg",
@@ -621,13 +693,68 @@ def recibir(c: Path, listos: list) -> str:
         # Lote 7-dic-2026: un «Su voluntad» hacía fallar el paso --arreglar (que también revisa)
         # y el libro quedaba con ficha, EPUB a medias y el PDF de portadas.py, sin ex libris ni
         # crédito. Ahora se deshace todo y vuelve como DEVOLVER, para repetir con --corregir.
-        (RAIZ / "datos.js").write_text(datos_antes, encoding="utf-8")
+        # (La ficha la saca de datos.js el proceso principal.)
         epub.unlink(missing_ok=True)
         pdf.unlink(missing_ok=True)
         return f"DEVOLVER: {e}"
-    listos.append(f)
-    donde = f"versión {f['idioma']} de {f['versionDe']}" if v else "ficha nueva"
-    return f"listo ({donde}): libros/{epub.name}; categoría {f.get('categoria', '-')}"
+    return None
+
+
+def trabajar(t: dict) -> tuple[str, str | None]:
+    """Lo que corre en cada trabajador: (lo que imprimió, None o la línea del fallo). La salida se
+    junta acá y la imprime el proceso principal de una vez, para que no se mezclen libros."""
+    import io
+    from contextlib import redirect_stdout
+    buf = io.StringIO()
+    with redirect_stdout(buf):
+        try:
+            if t["tipo"] == "nuevo":
+                r = armar_nuevo(t["c"], t["f"], t["nombre"], t["im"])
+            else:
+                r = armar_edicion(t["c"], t["i"], t["im"], t["lectura"])
+        except (Exception, SystemExit) as e:  # uno que falla no frena a los demás
+            r = f"FALLÓ: {e}"
+    return buf.getvalue(), r
+
+
+DIARIO = RAIZ / ".entregas" / "_en_curso.json"
+
+
+def anotar_diario(en_curso: dict) -> None:
+    """Fichas ya escritas en datos.js cuyo libro aún no termina de armarse: si la recepción se corta
+    (o se mata el proceso), la próxima corrida las saca antes de empezar, y no quedan publicadas
+    fichas sin libro (idempotente aunque se corte)."""
+    from atomico import escribir
+    DIARIO.parent.mkdir(parents=True, exist_ok=True)
+    escribir(DIARIO, json.dumps(list(en_curso.values()), ensure_ascii=False))
+
+
+def deshacer_trabajos(trabajos: list) -> int:
+    """Saca de datos.js las fichas de esos trabajos y borra su EPUB y PDF a medio hacer."""
+    t = leer_datos()
+    n = 0
+    for tr in trabajos:
+        t, k = deshacer_en(t, tr["deshacer"])
+        n += bool(k)
+        for p in tr.get("borrar", []):
+            Path(p).unlink(missing_ok=True)
+    escribir_datos(t)
+    return n
+
+
+def recuperar_corte() -> None:
+    if not DIARIO.exists():
+        return
+    try:
+        pendientes = json.loads(DIARIO.read_text(encoding="utf-8"))
+    except ValueError:
+        pendientes = []
+    if pendientes:
+        deshacer_trabajos(pendientes)
+        print(f"Recepción anterior cortada: {len(pendientes)} libros a medio armar se sacaron de datos.js "
+              f"y se rehacen ahora ({', '.join(p['id'] for p in pendientes[:10])}"
+              + (", ..." if len(pendientes) > 10 else "") + ").")
+    DIARIO.unlink()
 
 
 def bajar_de_gmail(query: str) -> list[tuple]:
@@ -636,7 +763,13 @@ def bajar_de_gmail(query: str) -> list[tuple]:
     sys.path.insert(0, str(next(p / "Gmail" for p in RAIZ.parents if (p / "Gmail").is_dir())))
     from gmail_cuentas import abrir  # noqa: E402
     g = abrir("personal")
-    df = g.buscar(query + " has:attachment filename:zip", maximo=500)  # con 50, un correo nuevo sacaba de la ventana a uno sin publicar (15-dic-2026)
+    # Todos los correos de la ventana: buscar() pagina de a 100 hasta el tope. Con 50, un correo nuevo
+    # sacaba de la ventana a uno sin publicar (15-dic-2026); con 500, el lote del 21-dic-2026 topó
+    # justo 500 correos y pudo dejar fuera los más viejos. El tope queda solo como resguardo.
+    df = g.buscar(query + " has:attachment filename:zip", maximo=TOPE_BUSQUEDA)
+    if len(df) >= TOPE_BUSQUEDA:
+        print(f"\n!!! AVISO: la búsqueda de Gmail llegó al tope de {TOPE_BUSQUEDA} correos: puede haber más"
+              " entregas fuera. Acortar la ventana (--gmail \"newer_than:7d\") y correr de nuevo. !!!\n")
     destino = RAIZ / ".entregas"
     rutas, ajenos = [], []
     # Gmail entrega lo más nuevo primero; se recorre en orden de llegada para que, si un libro
@@ -689,7 +822,10 @@ def bajar_de_drive(carpeta: str, dias: int, excluir: str = "") -> list[tuple]:
     from drive_cuentas import abrir  # noqa: E402
     from datetime import datetime, timedelta, timezone
     d = abrir("personal")
-    df = d.listar(carpeta, 500)
+    df = d.listar(carpeta, TOPE_BUSQUEDA)
+    if len(df) >= TOPE_BUSQUEDA:
+        print(f"\n!!! AVISO: la carpeta de Drive llegó al tope de {TOPE_BUSQUEDA} archivos: puede haber"
+              " entregas fuera. !!!\n")
     desde = datetime.now(timezone.utc) - timedelta(days=dias)
     df = df[df["nombre"].str.lower().str.endswith(".zip") & (df["modificado"] >= desde)]
     if excluir:
@@ -736,6 +872,99 @@ def para_revisar(listos: list):
     print("\nHoja de contacto (3 primeras páginas de cada PDF):", ", ".join(map(str, armar(carpeta)["hojas"])))
 
 
+def recibir_todos(carpetas: list, pares: list, trabajadores: int):
+    """Recepción en paralelo (él, 22-dic-2026: 895 paquetes de a uno tardaron ~22 horas).
+
+    En serie, en este proceso y en el orden del lote: --corregir, comprobaciones contra datos.js y
+    la ficha escrita en datos.js (así un paquete ve las fichas de los anteriores, como antes). Lo
+    lento (EPUB, portada, ex libris, crédito, PDF y guardia) va a `trabajadores` procesos, que
+    leen datos.js pero nunca lo escriben. Si un libro falla, el proceso principal saca su ficha.
+    La salida de cada libro sale junta al terminar ese libro, y el resumen en el orden del lote.
+    Ningún trabajador consulta Gmail ni Drive: la bajada ya ocurrió, en este proceso."""
+    import io
+    from concurrent.futures import FIRST_COMPLETED, ProcessPoolExecutor, wait
+    from contextlib import redirect_stdout
+    n = len(carpetas)
+    resumen, salida, trabajos, usados = [None] * n, [""] * n, {}, set()
+    en_curso, futuros, hechos = {}, {}, [0]
+    pool = None
+    if trabajadores > 1 and n > 1:
+        import exlibris
+        exlibris.imagenes()  # hechas antes: los trabajadores solo las leen
+        pool = ProcessPoolExecutor(max_workers=min(trabajadores, 61))
+        print(f"Armando de a {min(trabajadores, 61)} libros a la vez ({n} paquetes).", flush=True)
+
+    def terminar(k, extra, r):
+        tr = trabajos.get(k)
+        if tr is not None:
+            if r is None:
+                r = tr["linea"]
+            else:
+                deshacer_trabajos([tr])
+            en_curso.pop(k, None)
+            anotar_diario(en_curso)
+        resumen[k] = r
+        hechos[0] += 1
+        print(f"{salida[k]}{extra}-> {r}  [{hechos[0]}/{n}]", flush=True)
+
+    def recoger(bloquear):
+        listos_ya = [fu for fu in futuros if fu.done()]
+        if bloquear and not listos_ya:
+            listos_ya = list(wait(futuros, return_when=FIRST_COMPLETED).done)
+        for fu in listos_ya:
+            k = futuros.pop(fu)
+            try:
+                extra, r = fu.result()
+            except Exception as e:  # el trabajador murió (memoria, etc.)
+                extra, r = "", f"FALLÓ: {e}"
+            terminar(k, extra, r)
+
+    try:
+        for k, c in enumerate(carpetas):
+            buf = io.StringIO()
+            with redirect_stdout(buf):
+                print(f"\n== {c.name}")
+                try:
+                    if pares:
+                        corregir_paquete(c, pares, usados)
+                        fj = c / "ficha.json"
+                        pj = json.loads(fj.read_text(encoding="utf-8")) if fj.exists() else {}
+                        if pj.get("id") and not pj.get("versionDe") and ya_publicado(pj):
+                            corregir_instalado(pj["id"], pares, usados)
+                    r = preparar(c)
+                except (Exception, SystemExit) as e:  # uno que falla no frena a los demás
+                    r = f"FALLÓ: {e}"
+            salida[k] = buf.getvalue()
+            if isinstance(r, str):
+                terminar(k, "", r)
+            else:
+                # Primero el diario y después datos.js: si se corta entre los dos, la próxima
+                # corrida igual saca la ficha.
+                datos = r.pop("datos")
+                trabajos[k] = r
+                en_curso[k] = {"id": r.get("nombre") or r.get("i"), "deshacer": r["deshacer"], "borrar": r["borrar"]}
+                anotar_diario(en_curso)
+                escribir_datos(datos)
+                if pool is None:
+                    terminar(k, *trabajar(r))
+                else:
+                    futuros[pool.submit(trabajar, r)] = k
+                    # Poco adelantado: si se corta, quedan pocas fichas que deshacer.
+                    while len(futuros) >= 2 * trabajadores:
+                        recoger(True)
+            if futuros:
+                recoger(False)
+        while futuros:
+            recoger(True)
+    finally:
+        if pool is not None:
+            pool.shutdown(wait=True, cancel_futures=True)
+    if not en_curso and DIARIO.exists():
+        DIARIO.unlink()
+    listos = [trabajos[k]["listo"] for k in range(n) if k in trabajos and resumen[k] == trabajos[k]["linea"]]
+    return [(c.name, r) for c, r in zip(carpetas, resumen)], listos, usados
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("paquetes", nargs="*", help=".zip o carpeta de cada entrega")
@@ -751,7 +980,10 @@ def main():
     ap.add_argument("--drive-dias", type=int, default=14, help="antigüedad máxima de los .zip de Drive (14)")
     ap.add_argument("--excluir", default="", metavar="REGEX",
                     help="deja fuera los .zip de Drive cuyo nombre calce (p. ej. \"Clodoveo\")")
+    ap.add_argument("--trabajadores", type=int, default=max(1, (os.cpu_count() or 2) - 1), metavar="N",
+                    help="libros que se arman a la vez (por defecto, núcleos - 1; 1 = de a uno, como antes)")
     a = ap.parse_args()
+    recuperar_corte()
     pares = [tuple(x.split("=>", 1)) for x in a.corregir]
     if any(len(p) != 2 for p in pares):
         ap.error('--corregir va como "viejo=>nuevo"')
@@ -784,20 +1016,7 @@ def main():
                 print(f"Repetido {i}: vale el de {llegada[c]}, se descarta el de {llegada[ultimo[i]]}")
             ultimo[i] = c
     carpetas = [c for c in carpetas if not (c / "ficha.json").exists() or c in ultimo.values()]
-    resumen, listos, usados = [], [], set()
-    for c in carpetas:
-        print(f"\n== {c.name}", flush=True)
-        if pares:
-            corregir_paquete(c, pares, usados)
-            fj = c / "ficha.json"
-            pj = json.loads(fj.read_text(encoding="utf-8")) if fj.exists() else {}
-            if pj.get("id") and not pj.get("versionDe") and ya_publicado(pj):
-                corregir_instalado(pj["id"], pares, usados)
-        try:
-            r = recibir(c, listos)
-        except (Exception, SystemExit) as e:  # uno que falla no frena a los demás
-            r = f"FALLÓ: {e}"
-        resumen.append((c.name, r))
+    resumen, listos, usados = recibir_todos(carpetas, pares, a.trabajadores)
     if any(r.startswith("listo") for _, r in resumen):
         # Un duplicado no se lleva el resumen ni la hoja de contacto: con todo el lote instalado, el
         # error cortaba antes de decir qué quedó listo (cuadros repetidos de La Mujer, 9-dic-2026).

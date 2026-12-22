@@ -142,7 +142,14 @@ def imagenes():
     rutas = {}
     for idioma in ("es", "en"):
         ruta = RAIZ / "img" / f"exlibris-{idioma}.jpg"
-        imagen(idioma).save(ruta, "JPEG", quality=85, optimize=True, progressive=True)
+        # Recepción en paralelo (22-dic-2026): varios procesos llaman esto a la vez y uno podía
+        # leer la imagen a medio escribir por otro. Se escribe solo si cambió, y de una vez.
+        import io
+        buf = io.BytesIO()
+        imagen(idioma).save(buf, "JPEG", quality=85, optimize=True, progressive=True)
+        if not ruta.exists() or ruta.read_bytes() != buf.getvalue():
+            from atomico import escribir
+            escribir(ruta, buf.getvalue())
         rutas[idioma] = ruta
     return rutas
 
