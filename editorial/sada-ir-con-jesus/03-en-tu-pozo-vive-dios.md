@@ -65,7 +65,7 @@ Iremos así por el camino de los santos, el que nos descubre María, que aprendi
 [^5]: Etty Hillesum, *Diario*, 97, citado por Benedicto XVI, audiencia general del 13 de febrero de 2013.
 [^6]: Jn 14, 23.
 [^7]: San Josemaría, *Camino*, n. 368.
-[^8]: Cf. san Juan de la Cruz, *Cántico espiritual* (redacción B), canción 1, 6-7. N. del E.: en el audio el padre glosa aquí que «la esencia de tu alma es Dios»; se ha omitido, porque el alma es criatura y no se confunde con Dios. Dios, infinitamente más grande que sus obras, está presente en lo más íntimo de sus criaturas (*Catecismo de la Iglesia Católica*, 300), y habita de modo especial en el alma en gracia (cf. Jn 14, 23; *Catecismo*, 260).
+[^8]: Cf. san Juan de la Cruz, *Cántico espiritual* (redacción B), canción 1, 6-7. N. del E.: el alma es criatura y no se confunde con Dios. Él, infinitamente más grande que sus obras, está presente en lo más íntimo de sus criaturas (*Catecismo de la Iglesia Católica*, 300), y habita de modo especial en el alma en gracia (cf. Jn 14, 23; *Catecismo*, 260).
 [^9]: Jn 15, 4. 9.
 [^10]: N. del E.: la inhabitación es propia de la Santísima Trinidad en el alma en gracia (*Catecismo de la Iglesia Católica*, 260); la Virgen está cerca como Madre, que acompaña e intercede (cf. *Catecismo*, 969).
 [^11]: San Josemaría, *Camino*, n. 283.
