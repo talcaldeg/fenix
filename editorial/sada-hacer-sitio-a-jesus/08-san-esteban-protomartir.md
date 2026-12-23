@@ -30,7 +30,7 @@ Necesito entender eso en lo menudo. Si veo que tengo la costumbre de buscar lo q
 
 ### Por las dificultades, a las estrellas
 
-Javier Echevarría recordaba que san Josemaría hablaba de un clavo para cada potencia del alma, la memoria, el entendimiento y la voluntad.[^clavos] Se trata de un trabajo interior muy concreto. ¿En qué empleo la memoria? Podría dejar de volver una y otra vez sobre un desaire que aumenta mi distancia de alguien. ¿Para qué quiero mi inteligencia? Puedo ponerla a tu servicio, Señor, y reconocer la medida de mis propias razones. ¿Qué hago con mi voluntad? Puedo dar un paso que me cuesta porque te lo he ofrecido a Ti.
+Javier Echevarría recordaba que san Josemaría estaba convencido de que es necesario crucificar la memoria, el entendimiento y la voluntad. Decía que hay un clavo para cada una de esas tres potencias del alma.[^clavos] Así es la mortificación interior, un trabajo muy concreto. ¿En qué empleo la memoria? Podría dejar de volver una y otra vez sobre un desaire que aumenta mi distancia de alguien. ¿Para qué quiero mi inteligencia? Puedo ponerla a tu servicio, Señor, y reconocer la medida de mis propias razones. ¿Qué hago con mi voluntad? Puedo dar un paso que me cuesta porque te lo he ofrecido a Ti.
 
 La memoria me lleva por caminos que conozco muy bien. Si vuelvo siempre a lo que me disgustó, la estoy empleando en alejarme de una persona. El entendimiento también puede encerrarme en mí cuando me basta lo que yo alcanzo a razonar y dejo de mirar las cosas desde la fe. Y la voluntad puede empezar a hacerse más tuya, Señor, en una elección muy pequeña. Voy a hablar con esa persona porque Tú quieres que la trate bien. Voy a dejar de lado lo que me agrada para cumplir lo que te he prometido.
 

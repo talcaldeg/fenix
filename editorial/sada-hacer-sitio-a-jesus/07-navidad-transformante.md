@@ -10,7 +10,7 @@ San Josemaría decía que cada Navidad nos ofrece un encuentro nuevo y especial 
 
 La vida se engrandece por los encuentros. Qué diferente parece todo después de una conversación en la que alguien ha sabido ayudarnos. Mucho más puede cambiar cuando quien sale a nuestro encuentro es Jesús. Tal vez lo buscas y al poco tiempo adviertes que has vuelto a perderlo de vista. Búscalo otra vez. Su luz te permite ver lo que, a solas, apenas alcanzas a entender.
 
-Es posible que hayas celebrado muchas Navidades y que sepas de memoria las cosas que se dicen en esta fecha. También un encuentro puede repetirse y ser nuevo. Depende de que haya alguien delante de ti. Si llegas a la oración pensando que solo vas a repasar cosas que ya conoces, trata de levantar la mirada. Él tiene una gracia para ti ahora. La Navidad te da tiempo para advertirla y para ver qué cambia en tu vida si consientes en recibirla.
+Es posible que hayas celebrado muchas Navidades y que sepas de memoria las cosas que se dicen en esta fecha. También un encuentro puede repetirse y ser nuevo, porque siempre es con alguien: quien viene a tu encuentro es Jesús. Si llegas a la oración pensando que solo vas a repasar cosas que ya conoces, trata de levantar la mirada. Él tiene una gracia para ti ahora. La Navidad te da tiempo para advertirla y para ver qué cambia en tu vida si consientes en recibirla.
 
 Señor, quiero que entres hasta el fondo de mi alma. Puedo estar contigo durante un rato y, al volver a mis cosas, dejar que aquel encuentro se me vaya de las manos. Tú quieres permanecer. Quisiera dejarte obrar ahí donde te cuesta tanto encontrar mi asentimiento. Si necesito recogimiento para hacerlo, tendré que guardarte un tiempo en que pueda atender a lo que quieres.
 
@@ -22,13 +22,13 @@ Fíjate en los dos movimientos de la oración. Primero agradecemos que Dios nos 
 
 Ya es una maravilla que un ser hecho de barro pueda pensar, amar y dirigirse a Dios. Podemos pasar inadvertidamente por esa maravilla mientras vivimos solo de lo que reclaman los sentidos. Entonces toda nuestra atención acaba en qué vamos a comer, qué comodidad nos falta o cómo podremos satisfacer el próximo apetito. Levanta un poco la mirada. No tienes por qué juzgar lo que eres solo por el polvo de tus zapatos. El que te ha dado la vida te ha hecho capaz de conocerlo y de amarlo.
 
-Y ese es todavía el principio. No habríamos podido alcanzar por nosotros mismos la vida divina. Dios nos la ofrece por pura gracia. San Juan, en el prólogo que se lee en la Misa del día, nos lleva al principio, donde el Verbo estaba junto a Dios y era Dios. Todo ha sido hecho por Él. En Él estaba la vida.[^verbo] Del mismo que me sostiene como criatura he recibido algo que supera cuanto puedo pedir por mis solas fuerzas. Él quiere hacerme partícipe de su vida.[^gracia]
+Y ese es todavía el principio. No habríamos podido alcanzar por nosotros mismos la vida divina. Dios nos la ofrece por pura gracia. San Juan, en el prólogo que se lee en la Misa del día, nos lleva al principio, donde el Verbo estaba junto a Dios y era Dios. Todo ha sido hecho por Él. En Él estaba la vida.[^verbo] Del mismo que me sostiene como criatura he recibido algo que supera cuanto puedo pedir por mis solas fuerzas. Él quiere hacerme partícipe de su vida divina.[^gracia]
 
 Puedes preguntarle al Señor cómo es posible que quiera tanto a alguien tan pequeño. Y puedes pedirle que te libre de rebajar su proyecto a la medida de los bienes que se ven. Un hombre puede agitarse durante años y encontrar un poco de diversión sin llegar a la felicidad que busca. Tú me has hecho para algo más grande, Señor. Concédeme tomar en serio lo que me ofreces y dejar que se realice en mí.
 
 ### El intercambio
 
-Qué audaz parece el intercambio que la liturgia pone delante de nosotros. Tú recibes de nosotros la humanidad para comunicarnos tu vida. El Hijo de Dios quiso hacerse hombre. Por Él, el hombre puede participar de la vida de Dios. Repásalo despacio. Si uno se queda en el exterior de la Navidad, puede perderse precisamente esto que el Padre quiere hacerle comprender.
+Qué audaz parece el intercambio que la liturgia pone delante de nosotros. Tú recibes de nosotros la humanidad para comunicarnos tu vida divina. El Hijo de Dios quiso hacerse hombre. Por Él, el hombre puede participar de la vida de Dios. Repásalo despacio. Si uno se queda en el exterior de la Navidad, puede perderse precisamente esto que el Padre quiere hacerle comprender.
 
 Te puede sonar demasiado grande esa promesa. Precisamente por eso la pedimos al Padre. Reconocemos que nos supera y que podemos recibirla porque Tú la has querido, Señor. Ayúdame a no conformarme con una vida que acaba en mí. Quiero que en mi modo de ver, de querer y de hablar se pueda reconocer lo que tu gracia va haciendo. Hay algo de eso que empieza a darse ya cuando te dejo cambiar una reacción que creía inevitable.
 

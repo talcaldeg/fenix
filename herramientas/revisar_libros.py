@@ -67,6 +67,9 @@ MAYUSCULA_VIEJA = re.compile(
     # Tras «)» no se marca: en teatro es el fin de una acotación («(busca en la capa) Me la dio»).
     r"(?<=[a-záéíóúüñ,;] )(?<!«, )"
     r"(?!Tu es Petrus\b|Te Deum\b)"
+    # Títulos franceses citados en una nota, que va sin cursiva: «Les» es artículo (De Jaegher,
+    # 23-dic-2026: Tanquerey y Schryvers). «dogmes» y «principes» no existen en castellano.
+    r"(?!Les[ \x03]+(?:dogmes|principes)\b)"
     # «Os» ante mayúscula es artículo gallego o portugués («en Os Portos»), no un pronombre.
     # En el PDF, «\x03» marca un comienzo de línea: los «[ \x03]+» de abajo calzan igual ahí.
     r"(?!Os[ \x03]+[A-ZÁÉÍÓÚÑ])"

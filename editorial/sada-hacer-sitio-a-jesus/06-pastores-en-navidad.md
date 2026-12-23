@@ -4,7 +4,7 @@
 
 Se cuenta de un niño que, al recibir su dulce preferido, se lo comió con tanta prisa que después lloraba. Apenas había alcanzado a saborearlo. Algo parecido puede sucedernos con la Navidad. Llevamos tiempo preparándola, llega el día y lo pasamos tan deprisa que apenas sabemos lo que hemos recibido. Detente un poco y acércate a los pastores.
 
-Estaban en el campo, guardando sus rebaños por turnos durante la noche. Se les apareció un ángel del Señor y la gloria de Dios los envolvió con su luz. Tuvieron miedo. «Miren, voy a anunciarles una gran alegría, que lo será para todo el pueblo», les dijo.[^anuncio] Había nacido un Salvador en la ciudad de David, y podrían reconocerlo por una señal. Encontrarían a un niño envuelto en pañales y recostado en un pesebre. Entonces oyeron a los ángeles alabar a Dios y anunciar la paz. Cuando volvieron al Cielo, los pastores se pusieron en camino. Querían ver aquello que el Señor les había dado a conocer.
+Estaban en el campo, guardando sus rebaños por turnos durante la noche. Se les apareció un ángel del Señor y la gloria de Dios los envolvió con su luz. Tuvieron miedo. «Miren, voy a anunciarles una gran alegría, que lo será para todo el pueblo», les dijo.[^anuncio] Había nacido el Salvador en la ciudad de David, y podrían reconocerlo por una señal. Encontrarían a un niño envuelto en pañales y recostado en un pesebre. Entonces oyeron a los ángeles alabar a Dios y anunciar la paz. Cuando volvieron al Cielo, los pastores se pusieron en camino. Querían ver aquello que el Señor les había dado a conocer.
 
 ¿Por qué recibieron ellos la noticia antes que otros? Benedicto XVI se fijaba en dos cosas. Estaban despiertos y estaban cerca.[^homi] Las dos nos enseñan a disponer el corazón.
 
@@ -30,7 +30,7 @@ Hay misterios a los que podemos acercarnos desde lo que tienen más a la vista. 
 
 San Josemaría escribió: «Por la senda de la humildad se va a todas partes…, fundamentalmente al Cielo».[^surco] Vale la pena creerlo cuando salta en nosotros el deseo de defender nuestra importancia. Piensa en un pajarillo cogido en una trampa. Cada sacudida que da para salir puede enredarlo más. A veces me pasa eso mismo cuando discuto conmigo o con los demás para demostrar que tengo razón. Señor, llévame por esa senda tuya de la sencillez. Quiero poder acudir a Ti con la prontitud de los pastores.
 
-Contaban de un niño que se pasó la tarde jugando con unos corchos. Para él eran barcas y tenía todo lo que le hacía falta para divertirse. Puedes poner a su lado a otro niño que tiene de todo y preguntarte cuál de los dos sabe alegrarse con lo que ha recibido. Hay una pobreza que deja libres los ojos. Con ella se ve mejor lo que Dios pone cerca y se puede disfrutarlo sin esperar otros regalos más grandes.
+Contaban de un niño que se pasó la tarde jugando con unos corchos. Para él eran barcas y tenía todo lo que le hacía falta para divertirse. Puedes poner a su lado a otro niño que tiene de todo y preguntarte cuál de los dos sabe alegrarse con lo que ha recibido. Hay una pobreza que deja libres los ojos. Con ella se ve mejor lo que Dios pone cerca y se puede disfrutar sin esperar otros regalos más grandes.
 
 ### Recibir lo que cuesta
 

@@ -32,7 +32,7 @@ Mira qué pasa cuando una persona se ha acostumbrado a hablar con brusquedad. Qu
 
 Se cuenta de un hombre al que le arrojaron una piedra. La guardó durante veinte años, esperando el momento de devolvérsela al que lo había herido. Un día vio que se llevaban a aquel hombre al suplicio. Sacó la piedra y se dio cuenta de cuánto tiempo había cargado con ella inútilmente. Al fin la tiró. ¿Cuánto hace que llevas tú esa piedra? Quizá el otro ni se acuerda ya de lo que hizo. Tú, en cambio, has tenido que cargar con la ofensa cada vez que has vuelto a pensar en ella.
 
-San Pablo pide que nos soportemos y nos perdonemos cuando haya quejas, como el Señor nos ha perdonado a nosotros.[^colosensesperdon] A lo mejor tienes motivos para quejarte. Aun así, puedes perdonar. Jesús nos dice que seremos medidos con la medida que usemos con los demás.[^medida] Repite esto despacio si notas que se está haciendo duro tu juicio sobre alguien de casa. Te conviene mucho aprender la medida de Dios.
+San Pablo pide que nos soportemos y nos perdonemos cuando haya quejas, como el Señor nos ha perdonado a nosotros.[^colosensesperdon] A lo mejor tienes motivos para quejarte. Aun así, puedes perdonar. Jesús nos dice que seremos medidos con la medida que usemos con los demás.[^medida] Repite esto despacio si notas que se está haciendo duro tu juicio sobre alguien de tu casa. Te conviene mucho aprender la medida de Dios.
 
 ### Saber querer
 

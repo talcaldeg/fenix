@@ -224,6 +224,14 @@ uno.
     subtítulos dentro de un capítulo (`### ` y `#### `) van en negrita, en el EPUB, el PDF y el Word:
     en redonda y del tamaño del texto se confunden con él. Lo pone `md_a_epub.py` y
     `revisar_libros.py` rechaza el EPUB propio que no lo traiga.
+34. **Doble posesivo y «se lo he dicho»** (De Jaegher, «su vida de Él», «poner a su Jesús»;
+    Marmion, «Se lo he dicho, la acción...»; reporte del 19 y 23-dic). El francés «sa vie à lui»
+    no se calca: «su propia vida» o «la vida de Él», según quede claro de quién es. «Son Jésus»
+    en tercera persona es «Jesús» («mi Jesús» se conserva cuando habla el alma). «Je vous l'ai
+    dit» dicho a los oyentes es «como les he dicho», nunca «se lo he dicho» ni «se los he dicho».
+35. **Paráfrasis tan breve que pierde la idea** (P. Sada, «un clavo para cada potencia del alma»
+    sin decir que se trata de crucificarlas; reporte del 20-dic). Al resumir una cita del audio se
+    conserva lo que la hace entendible, cotejado con la transcripción.
 
 ## Glosario
 
