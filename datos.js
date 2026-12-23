@@ -60648,6 +60648,27 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Traducción íntegra en verso libre del primer testimonio impreso.", "en": "Complete Spanish free-verse translation of the first printed text."},
       parecidos: ["wordsworth-the-prelude", "tennyson-dora", "tennyson-la-hija-del-jardinero"]
+    },
+    {
+      id: "wright-the-shepherd-of-the-hills",
+      titulo: "The Shepherd of the Hills",
+      autor: "Harold Bell Wright",
+      anio: "1907",
+      idioma: "en",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Un desconocido llega a Mutton Hollow, en los montes Ozark, y acepta cuidar un rebaño. Su trato con los Matthews y con Sammy Lane lo enfrenta con una historia que ya lo unía a la familia antes de llegar.", "en": "A stranger arrives in Mutton Hollow in the Ozarks and agrees to tend a flock. His friendship with the Matthews family and Sammy Lane brings him face to face with a history that bound him to the family before his arrival."},
+      porque: {"es": "El mismo sendero sirve para recibir al forastero y para volver a una historia que el pueblo llevaba años contando a medias.", "en": "The same well-worn trail brings the stranger into the valley and leads him back to a story the neighbors have been telling only in part."},
+      imagen: {"src": "img/portadas/wright-the-shepherd-of-the-hills.jpg", "credito": {"es": "George Inness, El arcoíris en las colinas de Berkshire (1869), colección de la Casa Blanca. Pintura de dominio público; evocación paisajística, no vista de los Ozark.", "en": "George Inness, The Rainbow in the Berkshire Hills (1869), White House Collection. Public-domain painting; evocative landscape, not a view of the Ozarks."}, "url": "https://commons.wikimedia.org/wiki/File:The_Rainbow_in_the_Berkshire_Hills_by_George_Inness,_1869.jpg"},
+      citas: [
+        "It was corn-planting time, when the stranger followed the Old Trail into the Mutton Hollow neighborhood.",
+        "Thus does justice live even in the hills.",
+        "And then she told the artist a part of that which I have set down here."
+      ],
+      archivos: {"epub": "libros/wright-the-shepherd-of-the-hills.epub", "pdf": "libros/wright-the-shepherd-of-the-hills.pdf"},
+      fuente: {"texto": "Harold Bell Wright, The Shepherd of the Hills (1907). Original íntegro en inglés, 45 capítulos, Project Gutenberg 4735, EPUB 3. No se usa traducción. Patrimonio cultural común.", "url": "https://www.gutenberg.org/ebooks/4735"},
+      delibris: null,
+      parecidos: ["wright-the-calling-of-dan-matthews", "benson-none-other-gods", "burnett-that-lass-o-lowrie-s"]
     }
   ],
 
