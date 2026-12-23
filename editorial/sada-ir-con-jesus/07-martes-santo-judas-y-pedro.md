@@ -26,7 +26,7 @@ Podemos pensar en lo distinta que fue la reacción de uno y de otro. La reacció
 
 Por eso podemos meditar hoy en que, independientemente de cualquier miseria, de las muchas que tenemos, todas tienen solución si las resolvemos con la humildad. San Josemaría decía que con la humildad vamos a todas partes, y fundamentalmente al cielo. Nos hace reencontrar el camino del cielo, aunque hayamos fallado incontables veces, como Pedro; pero somos humildes y decimos: Señor, Tú eres Dios, yo no soy Dios; Tú eres infalible, yo soy falible; Tú eres perfecto, yo soy imperfecto.
 
-Un día Jesús le dijo a santa Catalina de Siena, para que lo aprendiera de una vez: Yo soy el que es, tú eres la que no es. Como diciéndole: ubícate en tu verdad, que es que eres una nada. Y tienes una gran cualidad, no por ti misma, sino precisamente por tu nada: que Dios te puede llenar. Dios puede hacer contigo una obra suya, puede hacer contigo *opus Dei*, divinizarte. Aprende esto de una vez por todas: solo Dios es Dios, yo no soy Dios. El origen de todo pecado está en el orgullo, y el origen de toda paz y de toda rectificación está en la humildad.
+Un día Jesús le dijo a santa Catalina de Siena, para que lo aprendiera de una vez: Yo soy el que es, tú eres la que no es.[^edcatalina] Como diciéndole: ubícate en tu verdad, que es que eres una nada. Y tienes una gran cualidad, no por ti misma, sino precisamente por tu nada: que Dios te puede llenar. Dios puede hacer contigo una obra suya, puede hacer contigo *opus Dei*, divinizarte. Aprende esto de una vez por todas: solo Dios es Dios, yo no soy Dios. El origen de todo pecado está en el orgullo, y el origen de toda paz y de toda rectificación está en la humildad.
 
 ### La humildad es la pura verdad
 
@@ -69,6 +69,7 @@ Que nos ayuden san Pedro y sus lágrimas. Al pobre san Pedro se lo representa si
 [^3]: Jn 13, 27-30.
 [^4]: Cf. Jn 12, 4-6.
 [^5]: Jn 13, 31-38.
+[^edcatalina]: Cf. Beato Raimundo de Capua, *Vida de santa Catalina de Siena* (*Legenda maior*), parte I, cap. X, n. 92.
 [^6]: Cf. Mt 16, 24.
 [^7]: 1 P 5, 5.
 [^8]: Cf. G. K. Chesterton, *Ortodoxia*, cap. VII.

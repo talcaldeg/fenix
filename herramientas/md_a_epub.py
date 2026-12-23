@@ -45,8 +45,9 @@ h1, h2, h3, h4 { font-weight: normal; text-align: center; break-after: avoid; pa
 h2::after, h3::after, h4::after { content: ""; display: block; height: 6em; margin-bottom: -6em; }
 h1 { font-size: 1.6em; margin: 2.5em 0 0.6em; }
 h2 { font-size: 1.3em; margin: 2em 0 0.4em; letter-spacing: 0.04em; }
-h3 { font-size: 1em; margin: 1.6em 0 0.6em; letter-spacing: 0.08em; }
-h4 { font-size: 1em; font-style: italic; margin: 1.4em 0 0.5em; }
+/* Subtítulos en negrita: en redonda se confundían con el texto (él, Ir con Jesús, 23-dic-2026). */
+h3 { font-size: 1em; font-weight: bold; margin: 1.6em 0 0.6em; letter-spacing: 0.04em; }
+h4 { font-size: 1em; font-weight: bold; font-style: italic; margin: 1.4em 0 0.5em; }
 p { margin: 0; text-indent: 1.4em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
 h1 + p, h2 + p, h3 + p, h4 + p, p.subtitulo + p, p.separador + p, p.verso + p { text-indent: 0; }
 p.subtitulo { text-align: center; text-indent: 0; font-style: italic; margin: 0 1em 2em; }

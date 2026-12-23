@@ -694,19 +694,21 @@ def revisar(raiz, capturas=None):
             if not pg.evaluate("window.__compartido || ''").endswith("/libro/ligorio-the-glories-of-mary/"):
                 fallas.append("compartir (página del libro): el botón no entregó el enlace de la página")
         pg.close()
-        # Libro de audios (medita.cc, 17-nov-2026): el botón dice «Escuchar en línea», no «Leer», y la
-        # ficha enumera las once meditaciones, cada una con su audio; en la página estática y en index.html.
+        # Libro de audios (medita.cc): sin botones «Escuchar en línea», que desordenaban la fila (él,
+        # 23-dic-2026); la ficha enumera las once meditaciones, cada una con su audio; en la página estática y en index.html.
         pg = nav.new_page(viewport={"width": 390, "height": 844})
         revisa_audio = """() => { const d = document.querySelector('#dlgLibro[open]') || document;
             const b = [...d.querySelectorAll('a.btn')].map(a => a.textContent);
-            return b.some(t => t.startsWith('Escuchar en línea')) && !b.some(t => t.startsWith('Leer en línea'))
+            return !b.some(t => t.startsWith('Escuchar en línea')) && !b.some(t => t.startsWith('Leer en línea'))
                 && d.querySelectorAll('ol.audios li a[href$=".mp3"]').length === 11; }"""
-        for url, donde in (("libro/sada-trabajar-para-la-eternidad/", "página del libro"), ("?abrir=sada-trabajar-para-la-eternidad", "ficha de index.html")):
+        for url, donde in [(r.format(i), f"{d}, {i}")
+                           for i in ("sada-trabajar-para-la-eternidad", "sada-hacer-sitio-a-jesus", "sada-ir-con-jesus")
+                           for r, d in (("libro/{}/", "página del libro"), ("?abrir={}", "ficha de index.html"))]:
             pg.goto(base + url)
             esperar_red(pg)
             pg.wait_for_timeout(300)
             if not pg.evaluate(revisa_audio):
-                fallas.append(f"audios ({donde}): falta «Escuchar en línea» o la lista de las 11 meditaciones")
+                fallas.append(f"audios ({donde}): sobra un botón «Escuchar en línea» o falta la lista de las 11 meditaciones")
         # Comentarios (él, 28-nov-2026: se publican al tiro, revisión posterior). En la página del libro y en la ficha:
         # formulario sin inicio de sesión; la lista llega del Apps Script (interceptado acá, sin red) y en la página
         # estática solo al acercarse a #comentarios; el comentario enviado aparece arriba al tiro.

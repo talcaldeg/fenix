@@ -220,6 +220,10 @@ uno.
     <rwj@freeshell.org>»; 21 libros de Gutenberg y LibriVox, 12-dic-2026). Ningún libro lleva
     direcciones de correo, tampoco del transcriptor: se deja su nombre y se quita el correo.
     `sin_gutenberg.py` los saca y `revisar_libros.py` rechaza el EPUB o PDF que traiga uno.
+33. **Subtítulo sin negrita** (*Ir con Jesús*, «Una oportunidad más»; reporte del 23-dic-2026). Los
+    subtítulos dentro de un capítulo (`### ` y `#### `) van en negrita, en el EPUB, el PDF y el Word:
+    en redonda y del tamaño del texto se confunden con él. Lo pone `md_a_epub.py` y
+    `revisar_libros.py` rechaza el EPUB propio que no lo traiga.
 
 ## Glosario
 

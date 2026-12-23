@@ -1831,7 +1831,8 @@ function iniciar(){
       // Hojear: las primeras páginas en una página aparte (gen_estaticos.js la arma para cada EPUB propio).
       ...(l.lecturaCompleta === true ? [`<a class="btn" href="${esc(rutaLibro(l))}?lectura=1#texto-completo">${l.idioma === "en" ? "Read full text" : "Leer el texto completo"}</a>`] : []),
       ...(archivosEn(l).epub ? [`<a class="btn" href="${esc(rutaLibro(l))}muestra/">${esc(t("x.hojear"))}</a>`] : []),
-      ...[...externosEn(l)].sort((a, b) => (b.formato === "epub") - (a.formato === "epub")).map(e => `<a class="btn prim" href="${esc(e.url)}" target="_blank" rel="noopener">${e.formato === "web" ? esc(t(e.escuchar ? "x.escuchar" : "x.enLinea")) : esc(t("x.leer")) + " " + e.formato.toUpperCase()} · ${esc(e.texto)}</a>`),
+      // Libro de audios: los enlaces van en la lista de meditaciones de la ficha, no como botones (él, 23-dic-2026).
+      ...externosEn(l).filter(e => !(e.escuchar && (l.audios||[]).length)).sort((a, b) => (b.formato === "epub") - (a.formato === "epub")).map(e => `<a class="btn prim" href="${esc(e.url)}" target="_blank" rel="noopener">${e.formato === "web" ? esc(t(e.escuchar ? "x.escuchar" : "x.enLinea")) : esc(t("x.leer")) + " " + e.formato.toUpperCase()} · ${esc(e.texto)}</a>`),
       ...comprarEn(l).map(c => `<a class="btn" href="${esc(c.url)}" target="_blank" rel="noopener">${esc(t("x.comprar"))} · ${esc(c.texto)}</a>`)
     ].join("");
     $("#fichaCuerpo").innerHTML = `<div class="ficha">${portada(l)}<div>

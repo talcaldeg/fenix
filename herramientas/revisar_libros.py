@@ -286,6 +286,17 @@ def revisar_epub(ruta: Path, creditos: dict) -> list:
         css = " ".join(z.read(x).decode("utf-8", "replace") for x in nombres if x.endswith(".css"))
         reglas = [s.strip() for s, cuerpo in re.findall(r"([^{}]+)\{([^}]*)\}", css)
                   if re.search(r"footnote|\.notas\b", s) and re.search(r"font-style:\s*italic", cuerpo)]
+        # Subtítulos en negrita (él, Ir con Jesús, 23-dic-2026): solo en lo que arma md_a_epub.py, que
+        # firma la edición; un EPUB viejo se corrige al rearmarlo.
+        if re.search(r"<dc:contributor>[^<]+ \((?:edición|edition)\)", opf):
+            marcado = b" ".join(z.read(x) for x in nombres if x.endswith((".xhtml", ".html", ".htm")))
+            limpio = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
+            for h in ("h3", "h4"):
+                pesos = [m.group(1) for s, cuerpo in re.findall(r"([^{}]+)\{([^}]*)\}", limpio)
+                         if h in [x.strip() for x in s.split(",")]
+                         and (m := re.search(r"font-weight:\s*(\w+)", cuerpo))]
+                if f"<{h}".encode() in marcado and pesos and pesos[-1] not in ("bold", "bolder", "600", "700"):
+                    E.append(f"subtítulos ({h}) sin negrita (rearmar con md_a_epub.py)")
         E += revisar_nav(z, opf_ruta, opf, hrefs, spine)
         pg = [x.rpartition("/")[2] for x in nombres if x.endswith((".xhtml", ".html", ".htm", ".opf", ".ncx"))
               and x.rpartition("/")[2] != "nota.xhtml"  # la nota de Fénix cita la fuente (sin_gutenberg.es_nota)
