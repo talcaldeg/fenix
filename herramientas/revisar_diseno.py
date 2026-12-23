@@ -213,6 +213,14 @@ def revisar_citas_rapidas(nav, base):
         pg.evaluate("location.hash = '#citas'")
         pg.wait_for_function("() => document.querySelectorAll('#listaCitas .cita').length > 0", timeout=60000)
         pg.wait_for_timeout(4000)
+        # Las citas se pintan por tandas: con CPU x4 y 6.483 citas (lote 21-dic-2026) 4 s no
+        # alcanzaban y la cuenta salía corta. Se espera a que termine, sin pasar de 60 s.
+        try:
+            pg.wait_for_function("() => { const c = document.querySelector('#cCuenta'); return c && "
+                                 "document.querySelectorAll('#listaCitas .cita').length === "
+                                 "parseInt(c.textContent.replace(/\\./g, ''), 10); }", timeout=60000)
+        except Exception:
+            pass
         peor = pg.evaluate(f"Math.round(Math.max(0, ...__largas.filter(([t]) => t >= {t0}).map(([, d]) => d)))")
         if peor > 1000:
             fallas.append(f"citas: abrir #citas con CPU x4 deja una tarea larga de {peor} ms (máximo ~1.000)")
