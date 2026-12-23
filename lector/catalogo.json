@@ -57,8 +57,8 @@
    "titulo": "Jesucristo, vida del alma",
    "autor": "Beato Columba Marmion, O.S.B.",
    "epub": "libros/marmion-jesucristo-vida-del-alma.epub",
-   "bytes": 803230,
-   "sha": "cfff377cb544887c6d533ae4e91a2783b0429176383b756912a73790f2406996",
+   "bytes": 803286,
+   "sha": "be8a4a163e7fbdbdd12f60874add79452228b2789bbf5ead7155530bed40addf",
    "portada": "img/portadas/marmion-vida-del-alma.jpg"
   },
   {
@@ -87,8 +87,8 @@
    "titulo": "La vida de identificación con Cristo Jesús",
    "autor": "Paul de Jaegher, S.J.",
    "epub": "libros/de-jaegher-la-vida-de-identificacion.epub",
-   "bytes": 393500,
-   "sha": "878ccee420817e55270f90206c8f98f1aa0e2009678b5c155fa33eca33391576",
+   "bytes": 393569,
+   "sha": "383077ffcacc58749b6430e9f063d254e5b96da8a66d8fbfdaab4a805ca5b034",
    "portada": "img/portadas/one-with-jesus-es.jpg"
   },
   {
@@ -207,8 +207,8 @@
    "titulo": "Hacer sitio a Jesús",
    "autor": "Ricardo Sada Fernández",
    "epub": "libros/sada-hacer-sitio-a-jesus.epub",
-   "bytes": 434874,
-   "sha": "c83b9ac0eed211f0daee674bbb610abf4bc3aac2d070ba30d668677c1cd03ae1",
+   "bytes": 434994,
+   "sha": "10702b75e696c97a4f7e2dcc456d78c8fa955bbf00f7995d126c1eb69e12b2ed",
    "portada": "img/portadas/sada-hacer-sitio-a-jesus.jpg"
   },
   {
@@ -597,8 +597,8 @@
    "titulo": "Castillo interior",
    "autor": "Santa Teresa de Jesús",
    "epub": "libros/teresa-castillo-interior.epub",
-   "bytes": 519414,
-   "sha": "c10edcbbd82c2e253a47a437c20c8b2581bf01a5bb25bcce5c3b409943b175e5",
+   "bytes": 519575,
+   "sha": "bf9590fc5d55601443f045fb6410f9ab1e611cd45ff6ba687baffd851260f164",
    "portada": "img/portadas/teresa-castillo-interior.jpg"
   },
   {
