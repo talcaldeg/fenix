@@ -203,10 +203,13 @@ def leer(carpeta: Path, imagenes: dict = None):
             c.notas.update(defs)
             def llamada(m):
                 n = m.group(1)
+                # Una nota llamada dos veces: el id «r{k}» va solo en la primera (ids repetidos).
+                ident = ""
                 if n not in c.orden:
                     c.orden.append(n)
+                    ident = f' id="r{len(c.orden)}"'
                 k = c.orden.index(n) + 1
-                return f'<a class="ref" epub:type="noteref" href="#n{k}" id="r{k}"><sup>{k}</sup></a>'
+                return f'<a class="ref" epub:type="noteref" href="#n{k}"{ident}><sup>{k}</sup></a>'
             if b.startswith("### "):  # subtítulo dentro del capítulo (Preparación para la muerte: «Punto I»)
                 c.html.append(f"<h3>{re.sub(r'\s*\[\^([\w-]+)\]', llamada, enlinea(b[4:].strip()))}</h3>")
                 recien_titulo = False

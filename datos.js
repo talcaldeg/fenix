@@ -1623,7 +1623,41 @@ window.FENIX = {
       },
       fuente: { texto: "Meditaciones del P. Ricardo Sada Fernández en medita.cc; edición de Proyecto Fénix con autorización del autor, gratis y sin fines comerciales", url: "https://medita.cc" },
       delibris: null,
-      parecidos: ["sada-hacer-sitio-a-jesus", "trabajar-bien-trabajar-por-amor", "escriva-surco", "escriva-amigos-de-dios"]
+      parecidos: ["sada-ir-con-jesus", "sada-hacer-sitio-a-jesus", "trabajar-bien-trabajar-por-amor", "escriva-surco", "escriva-amigos-de-dios"]
+    },
+
+    {
+      id: "sada-ir-con-jesus",
+      leerEnLinea: true,
+      titulo: "Ir con Jesús",
+      autor: "Ricardo Sada Fernández",
+      anio: "2026",
+      idioma: "es",
+      categoria: "lectura",
+      resumen: {"es": "Tercer tomo de las meditaciones de medita.cc en Proyecto Fénix. En once meditaciones, el P. Ricardo Sada Fernández va de la Ceniza a la Pascua. El desierto, la preparación interior y la contrición abren la Cuaresma. La figura del Siervo de Yahvé introduce el Domingo de Ramos, y siguen Judas y Pedro, la institución de la Eucaristía y Cristo traspasado. El Sábado Santo se vive junto a María, y el último capítulo trata de la Resurrección y la fe.", "en": "Volume three of Proyecto Fénix’s edition of the medita.cc meditations. In eleven meditations, Fr. Ricardo Sada Fernández goes from Ash Wednesday to Easter. The desert, interior preparation and contrition open Lent. The figure of the Servant of the Lord leads into Palm Sunday, followed by Judas and Peter, the institution of the Eucharist and the pierced Christ. Holy Saturday is spent beside Mary, and the last chapter is about the Resurrection and faith."},
+      porque: {"es": "Para acompañar la Cuaresma y la Semana Santa con ratos de oración. Puedes leerlo seguido o tomar la meditación que corresponde al día. Las escenas del Evangelio llevan a preguntas concretas sobre cómo confesarte, qué mortificación ofrecer o cómo acompañar a Jesús en su Pasión.", "en": "For times of prayer through Lent and Holy Week. You can read it straight through or take the meditation that fits the day. The Gospel scenes lead to concrete questions about how you go to confession, what sacrifice to offer and how to stay with Jesus in his Passion."},
+      citas: ["Pidamos a Dios que este tiempo de Cuaresma sea lo que espera el Señor de nosotros: un tiempo de conversión, de penitencia, de oración y de deseo de vencer al demonio en nosotros y en muchas otras almas.", "Pensemos en el vientre de María como el más hermoso de todos los sagrarios: ninguno tan amoroso, ni donde Jesús haya estado tan contento, como esos nueve meses que permaneció en ella.", "La fe es el inicio de la contemplación celestial: con la fe nos metemos en el cielo."],
+      externos: [{"formato": "web", "escuchar": true, "texto": "medita.cc (Miércoles de Ceniza)", "url": "https://medita.cc/index.php/meditaciones-sp-1033568393/tiempos-liturgicos/cuaresma/miercoles-de-ceniza"}, {"formato": "web", "escuchar": true, "texto": "medita.cc (Domingo de Ramos)", "url": "https://medita.cc/index.php/meditaciones-sp-1033568393/tiempos-liturgicos/semana-santa/domingo-de-ramos"}, {"formato": "web", "escuchar": true, "texto": "medita.cc (Domingo de Resurrección)", "url": "https://medita.cc/index.php/meditaciones-sp-1033568393/tiempos-liturgicos/pascua/domingo-de-resurreccion"}],
+      audios: [
+        {"titulo": "Ceniza, Desierto, Cuaresma", "url": "https://medita.cc/audios/cuaresma/Ceniza_Desierto_Cuaresma.mp3"},
+        {"titulo": "Calentar motores antes de Cuaresma", "url": "https://medita.cc/audios/cuaresma/Calentar_motores_Cuaresma.mp3"},
+        {"titulo": "En tu pozo vive Dios", "url": "https://medita.cc/audios/cuaresma/En_tu_pozo_vive_Dios.mp3"},
+        {"titulo": "Contrición camino de santidad", "url": "https://medita.cc/audios/cuaresma/Contricion_camino_de_santidad.mp3"},
+        {"titulo": "El Siervo de Yahvé", "url": "https://medita.cc/audios/cuaresma/El_Siervo_de_Yahve.mp3"},
+        {"titulo": "Domingo de Ramos: Ir con Jesús", "url": "https://medita.cc/audios/cuaresma/Dom_Ramos_ir_con_Jesus.mp3"},
+        {"titulo": "Martes Santo: Judas y Pedro", "url": "https://medita.cc/audios/semana_santa/Martes_Santo_Judas_y_Pedro.mp3"},
+        {"titulo": "Jueves Santo: La Sagrada Institución", "url": "https://medita.cc/audios/cuaresma/La_Sagrada_Institucion.mp3"},
+        {"titulo": "Cristo traspasado manifiesta su Amor", "url": "https://medita.cc/audios/cuaresma/Cristotraspasadomanifiestasuamor.mp3"},
+        {"titulo": "Sábado Santo con María", "url": "https://medita.cc/audios/semana_santa/Sabado_Santo_con_Maria.mp3"},
+        {"titulo": "Domingo de Pascua: Resurrección y fe", "url": "https://medita.cc/audios/pascua/Resurreccion_y_fe.mp3"}
+      ],
+      editorial: {"es": "Tomo 3 de medita.cc. Edición de once meditaciones orales con autorización del autor. Reúne al comienzo las oraciones para cada rato de meditación y da las referencias al final de cada capítulo. Preparada con ayuda de inteligencia artificial y cotejo de pasajes del audio y sus fuentes.", "en": "Volume three of medita.cc. Eleven spoken meditations edited with the author’s permission. The customary prayers appear at the start and references at the end of each chapter. Prepared with the help of artificial intelligence and by checking passages against the recordings and cited sources."},
+      fuente: {"texto": "Meditaciones de Cuaresma y Semana Santa del P. Ricardo Sada Fernández en medita.cc. Edición gratuita de Proyecto Fénix con autorización del autor.", "url": "https://medita.cc"},
+      delibris: null,
+      parecidos: ["sada-hacer-sitio-a-jesus", "sada-trabajar-para-la-eternidad", "moro-tratado-sobre-la-pasion"],
+      recomendado: false,
+      imagen: {"src": "img/portadas/sada-ir-con-jesus.jpg", "credito": {"es": "Duccio di Buoninsegna, «Entrada en Jerusalén», panel de la Maestà, 1308-1311", "en": "Duccio di Buoninsegna, “Entry into Jerusalem”, panel of the Maestà, 1308-1311"}, "url": "https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_-_Entry_into_Jerusalem_-_WGA06783.jpg"},
+      archivos: {"epub": "libros/sada-ir-con-jesus.epub", "pdf": "libros/sada-ir-con-jesus.pdf"}
     },
 
     {
@@ -1654,7 +1688,7 @@ window.FENIX = {
       editorial: {"es": "Tomo 2 de medita.cc. Edición de once meditaciones orales con autorización del autor. Reúne al comienzo las oraciones para cada rato de meditación y da las referencias al final de cada capítulo. Preparada con ayuda de inteligencia artificial y cotejo de pasajes del audio y sus fuentes.", "en": "Volume two of medita.cc. Eleven spoken meditations edited with the author’s permission. The customary prayers appear at the start and references at the end of each chapter. Prepared with the help of artificial intelligence and by checking passages against the recordings and cited sources."},
       fuente: {"texto": "Meditaciones de Adviento y Navidad del P. Ricardo Sada Fernández en medita.cc. Edición gratuita de Proyecto Fénix con autorización del autor.", "url": "https://medita.cc"},
       delibris: null,
-      parecidos: ["sada-trabajar-para-la-eternidad", "escriva-es-cristo-que-pasa", "benson-misterio-de-la-natividad"],
+      parecidos: ["sada-ir-con-jesus", "sada-trabajar-para-la-eternidad", "escriva-es-cristo-que-pasa", "benson-misterio-de-la-natividad"],
       recomendado: false,
       imagen: {"src": "img/portadas/sada-hacer-sitio-a-jesus.jpg", "credito": {"es": "Pedro Pablo Rubens, «La adoración de los Reyes Magos» (detalle), 1609 y 1628-1629", "en": "Peter Paul Rubens, “The Adoration of the Magi” (detail), 1609 and 1628-1629"}, "url": "https://commons.wikimedia.org/wiki/File:La_adoraci%C3%B3n_de_los_Reyes_Magos_(Rubens,_Prado).jpg"},
       archivos: {"epub": "libros/sada-hacer-sitio-a-jesus.epub", "pdf": "libros/sada-hacer-sitio-a-jesus.pdf"}
@@ -60666,7 +60700,9 @@ window.FENIX = {
     { ids: ["dario-cantos-de-vida-y-esperanza", "dario-canto-a-la-argentina-oda-a-mitre-y-otros-poemas"], porque: "dos libros de poemas distintos de Darío (1905 y 1914)" },
     { ids: ["alarcon-historietas-nacionales", "castillo-historia-de-la-decadencia-de-espana"], porque: "autores y obras distintos: los relatos de Alarcón y la historia de Cánovas del Castillo" },
     { ids: ["alarcon-viajes-por-espana", "castillo-historia-de-la-decadencia-de-espana"], porque: "autores y obras distintos: los viajes de Alarcón y la historia de Cánovas del Castillo" },
-    { ids: ["alarcon-viajes-por-espana", "cruz-el-viaje-fantastico"], porque: "autores y obras distintos: los viajes de Alarcón y el cuento de Pedro Nolasco Cruz" }
+    { ids: ["alarcon-viajes-por-espana", "cruz-el-viaje-fantastico"], porque: "autores y obras distintos: los viajes de Alarcón y el cuento de Pedro Nolasco Cruz" },
+    { ids: ["sada-ir-con-jesus", "sada-hacer-sitio-a-jesus"], porque: "dos tomos distintos de medita.cc: Cuaresma y Semana Santa, y Adviento y Navidad" },
+    { ids: ["sada-ir-con-jesus", "fernandez-relacion-historial-de-las-misiones-de-indios-chiquitos-que-en-el-paraguay-tienen-los-padres-de-la-compania-de-jesus"], porque: "autores y obras distintos" }
   ],
 
   oraciones: [
