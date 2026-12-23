@@ -68,14 +68,15 @@ MAYUSCULA_VIEJA = re.compile(
     r"(?<=[a-záéíóúüñ,;] )(?<!«, )"
     r"(?!Tu es Petrus\b|Te Deum\b)"
     # «Os» ante mayúscula es artículo gallego o portugués («en Os Portos»), no un pronombre.
-    r"(?!Os [A-ZÁÉÍÓÚÑ])"
+    # En el PDF, «\x03» marca un comienzo de línea: los «[ \x03]+» de abajo calzan igual ahí.
+    r"(?!Os[ \x03]+[A-ZÁÉÍÓÚÑ])"
     # Tratamientos de cortesía (Vuestra Merced, Sus Majestades, Tu Majestad): no aluden a Dios. Lote
     # 21-dic-2026: Gracián, Gogol, Sor Juana y Abbott se devolvían por ellos.
-    r"(?!(?:Su|Sus|Tu|Vuestr[oa]s?) (?i:majestad|santidad|excelencia|alteza|eminencia|señoría|ilustrísima|"
+    r"(?!(?:Su|Sus|Tu|Vuestr[oa]s?)[ \x03]+(?i:majestad|santidad|excelencia|alteza|eminencia|señoría|ilustrísima|"
     r"reverencia|merced|magnificencia|paternidad|beatitud|serenidad|celsitud|grandeza|mercedes)(?:e?s)?\b)"
     # «Mí» no se marca: es la forma correcta cuando Dios habla («por Mí»), y otro «Mí» a media
     # oración casi no existe.
-    r"(?:(?:Le|Lo|Les)(?! [A-ZÁÉÍÓÚÑ])|Su|Sus|Suy[oa]s?|Tu|Tus|Tuy[oa]s?|Vuestr[oa]s?|"
+    r"(?:(?:Le|Lo|Les)(?![ \x03]+[A-ZÁÉÍÓÚÑ])|Su|Sus|Suy[oa]s?|Tu|Tus|Tuy[oa]s?|Vuestr[oa]s?|"
     r"Mi|Mis|Mí[oa]s?|Yo|Me|Se|Nos|Te|Os|Contigo|Conmigo|Consigo)"
     r"\b(?!-)(?! (?:respetuo|afectísim|atent|bagatele|retour))"
     r"|(?<=[a-záéíóúñ])(?:Le|Les|Lo|Te|Os|Se|Me|Nos)\b(?!-)"
@@ -420,7 +421,11 @@ def bloques_para_mayusculas(pagina) -> list:
                     # siguiente (Huidobro, lote 21-dic-2026); la prosa partida ya la revisa el EPUB.
                     t += " \x03"
             t += txt
-        salida += [" ".join(x.split()) for x in unicodedata.normalize("NFKC", t).split("\n")
+        # Solo las ligaduras («Magniﬁcencia»): NFKC entero pasaba «1º» a «1o» y «Art. 1º Se
+        # establece» salía como error.
+        for lig, letras in (("ﬁ", "fi"), ("ﬂ", "fl"), ("ﬀ", "ff"), ("ﬃ", "ffi"), ("ﬄ", "ffl")):
+            t = t.replace(lig, letras)
+        salida += [" ".join(x.split()) for x in t.split("\n")
                    if not x.strip().startswith("Portada:")]
     return salida
 
