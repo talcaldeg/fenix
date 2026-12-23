@@ -30,7 +30,7 @@
 //   libre (p. ej. una fotografía CC BY-SA de Commons): aviso dice la licencia.
 
 window.FENIX = {
-  actualizado: "22-dic-2026", // poner la fecha al cambiar el catálogo
+  actualizado: "23-dic-2026", // poner la fecha al cambiar el catálogo
   contacto: {
     // Destino de los formularios (FormSubmit). Cambiarlo aquí si se usa otra casilla.
     formularios: "https://formsubmit.co/ajax/talcaldeg@gmail.com",
@@ -60471,6 +60471,73 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Traducción nueva de la primera edición francesa en libro, completa con advertencia preliminar, bibliografía histórica, tres capítulos y tabla de materias. No se incorporan el prefacio o el apéndice de ediciones posteriores.", "en": "New complete translation of the first French book edition, with its original foreword, bibliography, three chapters, and table of contents. The preface or appendix from later editions is not included."},
       parecidos: ["aristoteles-poetica", "platon-teetetes", "diderot-el-padre-de-familia"]
+    },
+    {
+      id: "irving-navidad",
+      titulo: "Navidad",
+      autor: "Washington Irving",
+      anio: "1820",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Irving evoca las costumbres navideñas de la Inglaterra rural y lamenta la desaparición de algunas de sus antiguas fiestas. Recuerda el Adviento, los villancicos y la vida familiar en torno al fuego. La reflexión termina con una invitación a participar en la alegría de los demás, incluso cuando se celebra lejos de casa.", "en": "Irving evokes the Christmas customs of rural England and laments the disappearance of some of its old festivities. He recalls Advent, carols and family life gathered around the hearth. The essay ends with an invitation to share in the happiness of others even when celebrating far from home."},
+      porque: {"es": "Para una lectura de diciembre que rescata el sentido de la fiesta, la hospitalidad y la caridad. Sus imágenes del invierno inglés evocan la tradición literaria que precedió a los cuentos navideños de Dickens.", "en": "An Advent reading that recalls the meaning of the feast, hospitality and charity. Its images of the English winter evoke the literary tradition preceding Dickens’s Christmas stories."},
+      imagen: {"src": "img/portadas/irving-navidad.jpg", "credito": {"es": "Randolph Caldecott (dibujo) y J. D. Cooper (grabado), «The poor from the gates were not chidden», Old Christmas, Londres, Macmillan, edición de 1894, p. XVI (cara PDF 18). University of California Libraries; Wikimedia Commons. Dominio público; recorte del grabado original.", "en": "Randolph Caldecott (design) and J. D. Cooper (engraving), “The poor from the gates were not chidden,” Old Christmas, London, Macmillan, 1894 edition, p. XVI (PDF page 18). University of California Libraries; Wikimedia Commons. Public domain; cropped original engraving."}, "url": "https://commons.wikimedia.org/wiki/File:Old_Christmas_-_from_the_sketch_book_of_Washington_Irving_(IA_oldchristmasfrom00irviiala).pdf"},
+      citas: [
+        "El corazón llama al corazón;",
+        "Es, en verdad, la época de los sentimientos renacidos —la época de encender no solo el fuego de la hospitalidad en el salón, sino la llama vivificadora de la caridad en el corazón.",
+        "Ciertamente, la felicidad se refleja como la luz del cielo;"
+      ],
+      archivos: {"epub": "libros/irving-navidad.epub", "pdf": "libros/irving-navidad.pdf"},
+      fuente: {"texto": "Washington Irving, Christmas, The Sketch Book of Geoffrey Crayon, Gent., vol. II, John Murray, Londres, 1820, pp. [27], [29]-40. Ejemplar facsimilar de Google Books en Internet Archive. Original de dominio público.", "url": "https://archive.org/details/sketchbookofgeof02irvirich"},
+      delibris: null,
+      editorial: {"es": "Nueva traducción castellana del ensayo autónomo íntegro según la versión de 1820, cotejada con el facsímil, y con nota de las citas.", "en": "New Spanish translation of the complete standalone essay from the 1820 version, collated against the facsimile, with a note on its quotations."},
+      parecidos: ["irving-la-iglesia-del-campo", "irving-un-domingo-en-londres", "irving-el-novio-fantasma"]
+    },
+    {
+      id: "macdonald-los-dones-del-nino-jesus",
+      titulo: "Los dones del Niño Jesús",
+      autor: "George MacDonald",
+      anio: "1882",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "En el Londres victoriano, la pequeña Phosy oye que el Señor corrige a quien ama y se pregunta por qué nunca la ha corregido a ella. Mientras se acerca la Navidad, su padre y su madrastra se encierran en sus propios desengaños, y Alice, la niñera, cree que una herencia va a cambiarle la vida. La mañana de Navidad, Phosy baja sola a buscar al Niño Jesús.", "en": "In Victorian London, little Phosy hears that the Lord chastens those he loves and wonders why he has never chastened her. As Christmas draws near, her father and stepmother retreat into their own disappointments, while Alice, the nursemaid, believes an inheritance will change her life. On Christmas morning, Phosy goes downstairs alone to look for the Christ Child."},
+      porque: {"es": "MacDonald deja que la niña entienda a su manera palabras que los adultos dan por sabidas. Vale la pena leerlo por lo que empieza a cambiar cuando el padre deja de buscar su propio reflejo en quienes viven con él.", "en": "MacDonald lets the child make her own sense of words the adults take for granted. What begins to change when her father stops looking for his own reflection in the people around him makes this story worth reading."},
+      imagen: {"src": "img/portadas/macdonald-los-dones-del-nino-jesus.jpg", "credito": {"es": "George Reid, «George MacDonald» (1868), National Portrait Gallery, Londres", "en": "George Reid, “George MacDonald” (1868), National Portrait Gallery, London"}, "url": "https://commons.wikimedia.org/wiki/File:George_MacDonald_by_Sir_George_Reid.jpg"},
+      citas: [
+        "Solo el amor da ojos para ver, y el padre no vio en ella sino una edición en miniatura del volumen que creía haber arrumbado para siempre en el polvo del desván de la tierra.",
+        "No se sube al peldaño siguiente sino a partir de aquel en que se está.",
+        "Un hombre puede tener luz en la cabeza y tinieblas en el corazón.",
+        "Hay que haber empezado a adquirir sabiduría para poder ver la propia necedad."
+      ],
+      archivos: {"epub": "libros/macdonald-los-dones-del-nino-jesus.epub", "pdf": "libros/macdonald-los-dones-del-nino-jesus.pdf"},
+      fuente: {"texto": "George MacDonald, «The Gifts of the Child Christ», en Stephen Archer and Other Tales, Edwin Dalton, Londres, 1908, pp. 26–78 (dominio público); nueva traducción del inglés.", "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Works_%28IA_worksmacdonald30macdiala%29.pdf#page=40"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra del relato de 1882 cotejada con la edición londinense de Edwin Dalton de 1908. Incluye los siete capítulos.", "en": "Complete Spanish translation of the 1882 story, checked against the 1908 Edwin Dalton edition published in London. Includes all seven chapters."},
+      parecidos: ["macdonald-stephen-archer", "dickens-el-cantico-de-navidad", "delarue-mardrus-cuento-de-navidad"]
+    },
+    {
+      id: "tolstoi-donde-hay-amor-alli-esta-dios",
+      titulo: "Donde hay amor, allí está Dios",
+      autor: "Lev Tolstói",
+      anio: "1885",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Martín Avdéich, un viejo zapatero, vuelve a encontrar esperanza en el Evangelio después de perder a su hijo. Una misteriosa promesa le hace esperar una visita; mientras trabaja, recibe la oportunidad de socorrer a tres personas. El sentido de su espera se descubre al anochecer.", "en": "After losing his son, an elderly cobbler named Martin Avdeich finds renewed hope in the Gospel. A mysterious promise makes him expect a visitor; meanwhile, his work brings him chances to help three people. At nightfall, he discovers the meaning of his vigil."},
+      porque: {"es": "Una parábola narrativa clásica sobre el amor al prójimo, la hospitalidad y el perdón, que lleva el mensaje de Mateo 25 a la vida cotidiana. Tolstói reelabora un relato previo de Ruben Saillens.", "en": "A classic narrative parable of charity, hospitality, and forgiveness that brings the message of Matthew 25 into everyday life. Tolstoy reworks an earlier tale by Ruben Saillens."},
+      imagen: {"src": "img/portadas/tolstoi-donde-hay-amor-alli-esta-dios.jpg", "credito": {"es": "Francisco Domingo Marqués, El zapatero de viejo (1870-1875), Museo Nacional del Prado, P004488. Dominio público; imagen alusiva.", "en": "Francisco Domingo Marqués, The old-fashioned Cobbler (1870–1875), Museo Nacional del Prado, P004488. Public domain; illustrative image."}, "url": "https://commons.wikimedia.org/wiki/File:El_zapatero_de_viejo_(Domingo_Marqu%C3%A9s).jpg"},
+      citas: [
+        "Para Dios, Martín, hay que vivir.",
+        "Dios ha mandado perdonar",
+        "me has dado sustento para el alma y para el cuerpo"
+      ],
+      archivos: {"epub": "libros/tolstoi-donde-hay-amor-alli-esta-dios.epub", "pdf": "libros/tolstoi-donde-hay-amor-alli-esta-dios.pdf"},
+      fuente: {"texto": "Lev Tolstói, «Где любовь, там и Бог», Полное собрание сочинений, tomo XXV, Moscú, Художественная литература, 1937, pp. 35-45; facsímil en Commons, caras 46-56. Primera redacción 1885, adaptación de Le Père Martin de Ruben Saillens.", "url": "https://tolstoy.ru/online/90/25/"},
+      delibris: null,
+      editorial: {"es": "Nueva traducción castellana íntegra desde el ruso cotejada con la edición jubilar de 1937; se acredita el antecedente de Ruben Saillens y se ofrece nota editorial separada.", "en": "Complete new translation into Spanish from the Russian, checked against the 1937 jubilee edition, acknowledging the antecedent by Ruben Saillens with a separate editorial note."},
+      parecidos: ["tolstoi-cuanta-tierra-necesita-un-hombre", "tolstoi-las-tres-preguntas", "tolstoi-la-muerte-de-ivan-ilich"]
     }
   ],
 
@@ -60587,6 +60654,8 @@ window.FENIX = {
     { id: "juan-de-la-cruz-poesias", porque: "el índice solo cruza con las «Poesías» de Juan Ramón Jiménez, otra obra" }
   ],
   distintos: [
+    {"ids": ["irving-navidad", "irving-la-cena-de-navidad"], "porque": "Ensayos autónomos: Christmas, The Sketch Book II, John Murray 1820, pp. 27–40; The Christmas Dinner, ed. Old Christmas, Macmillan 1894, pp. 117–159."},
+    {"ids": ["irving-navidad", "irving-el-dia-de-navidad"], "porque": "Ensayos autónomos: Christmas, The Sketch Book II, John Murray 1820, pp. 27–40; Christmas Day, mismo tomo, pp. 79–106."},
     {"ids": ["pardo-bazan-el-arte-industrial-en-espana-resena", "pardo-bazan-por-el-arte"], "porque": "Por el arte es un cuento de 1891; la otra es una reseña sobre el arte industrial en España."},
     {"ids": ["bello-el-incendio-de-la-compania", "belloc-a-companion-to-mr-wells"], "porque": "Autores distintos: Andrés Bello e Hilaire Belloc."},
     {"ids": ["cruz-el-divino-narciso", "cruz-obras-selectas-de-la-celebre-monja-de-mejico-sor-juana-ines-de-la-cruz"], "porque": "La selección de Mera (1873) solo nombra El divino Narciso en su estudio preliminar; no trae el auto."},

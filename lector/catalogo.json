@@ -22102,6 +22102,36 @@
    "portada": "img/portadas/bergson-la-risa.jpg"
   },
   {
+   "id": "irving-navidad",
+   "idioma": "es",
+   "titulo": "Navidad",
+   "autor": "Washington Irving",
+   "epub": "libros/irving-navidad.epub",
+   "bytes": 417512,
+   "sha": "fff7d21dddd02f7670596fe621d9f83dadf4fdc8503551e79211b6b573b994b3",
+   "portada": "img/portadas/irving-navidad.jpg"
+  },
+  {
+   "id": "macdonald-los-dones-del-nino-jesus",
+   "idioma": "es",
+   "titulo": "Los dones del Niño Jesús",
+   "autor": "George MacDonald",
+   "epub": "libros/macdonald-los-dones-del-nino-jesus.epub",
+   "bytes": 397484,
+   "sha": "be3da7209202c148d9f6df2a1f743ad301ea6c622bb1c3337edca60ef30a09d1",
+   "portada": "img/portadas/macdonald-los-dones-del-nino-jesus.jpg"
+  },
+  {
+   "id": "tolstoi-donde-hay-amor-alli-esta-dios",
+   "idioma": "es",
+   "titulo": "Donde hay amor, allí está Dios",
+   "autor": "Lev Tolstói",
+   "epub": "libros/tolstoi-donde-hay-amor-alli-esta-dios.epub",
+   "bytes": 373941,
+   "sha": "d45734e0cdce71c53594123c02605b90661e6927edfa066f7f74bcab20f02125",
+   "portada": "img/portadas/tolstoi-donde-hay-amor-alli-esta-dios.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",

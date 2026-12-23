@@ -475,6 +475,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [El baile de Sceaux - Honoré de Balzac (1830)](https://talcaldeg.github.io/fenix/libro/balzac-el-baile-de-sceaux/) - Emilia de Fontaine rechaza a todos sus pretendientes hasta que conoce en un baile campestre a Maximiliano de Longueville. Descarga gratuita en EPUB y PDF.
 - [La casa del gato que pelotea - Honoré de Balzac (1830)](https://talcaldeg.github.io/fenix/libro/balzac-la-casa-del-gato-que-pelotea/) - En una tienda de paños de la calle Saint-Denis, Agustina Guillaume crece entre las cuentas de su padre y las costumbres de la casa. Descarga gratuita en EPUB y PDF.
 - [Una Navidad en el campo - Louisa May Alcott (1882)](https://talcaldeg.github.io/fenix/libro/alcott-una-navidad-en-el-campo/) - Sophie Vaughan pasa unas semanas en una granja de Vermont para decidir si acepta casarse con un millonario. Descarga gratuita en EPUB y PDF.
+- [Donde hay amor, allí está Dios - Lev Tolstói (1885)](https://talcaldeg.github.io/fenix/libro/tolstoi-donde-hay-amor-alli-esta-dios/) - Martín Avdéich, un viejo zapatero, vuelve a encontrar esperanza en el Evangelio después de perder a su hijo. Descarga gratuita en EPUB y PDF.
 
 ## Novelas
 
@@ -1403,6 +1404,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [The Calling of Dan Matthews - Harold Bell Wright (1909)](https://talcaldeg.github.io/fenix/libro/wright-the-calling-of-dan-matthews/) - Dan Matthews comes to the Ozark town of Corinth as a minister. Descarga gratuita en EPUB y PDF.
 - [La novela de un joven pobre - Octave Feuillet (traducción anónima de 1909) (1858)](https://talcaldeg.github.io/fenix/libro/feuillet-la-novela-de-un-joven-pobre/) - Tras la muerte de su padre, Máximo Odiot descubre que ha heredado deudas y se emplea como administrador para sostener a su hermana. Descarga gratuita en EPUB y PDF.
 - [Memorias de un solterón - Emilia Pardo Bazán (1896)](https://talcaldeg.github.io/fenix/libro/pardo-bazan-memorias-de-un-solteron/) - Mauro Pareja, soltero por convicción y narrador de sus propias memorias, describe una vida de pequeñas comodidades. Descarga gratuita en EPUB y PDF.
+- [Los dones del Niño Jesús - George MacDonald (1882)](https://talcaldeg.github.io/fenix/libro/macdonald-los-dones-del-nino-jesus/) - En el Londres victoriano, la pequeña Phosy oye que el Señor corrige a quien ama y se pregunta por qué nunca la ha corregido a ella. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 
@@ -2764,6 +2766,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Nota del Director del Instituto Pedagógico al señor Ministro de Justicia e Instrucción Pública - Domingo Amunátegui Solar (1892)](https://talcaldeg.github.io/fenix/libro/amunategui-solar-nota-director-instituto-pedagogico/) - En este oficio de 1892 al ministro de Justicia e Instrucción Pública, Domingo Amunátegui Solar explica por qué la enseñanza secundaria necesita profesores con formación pedagógica. Descarga gratuita en EPUB y PDF.
 - [Programa de estudios de la Escuela Normal de preceptores de Santiago - Escuela Normal de Preceptores de Santiago (1890)](https://talcaldeg.github.io/fenix/libro/escuela-normal-preceptores-programa-de-estudios/) - El programa oficial de la Escuela Normal de Preceptores de Santiago distribuye 18 ramos por secciones y horas semanales. Descarga gratuita en EPUB y PDF.
 - [La risa: ensayo sobre el significado de lo cómico - Henri Bergson (1900)](https://talcaldeg.github.io/fenix/libro/bergson-la-risa/) - Bergson busca qué tienen en común una caída, una frase hecha y una escena de Molière. Descarga gratuita en EPUB y PDF.
+- [Navidad - Washington Irving (1820)](https://talcaldeg.github.io/fenix/libro/irving-navidad/) - Irving evoca las costumbres navideñas de la Inglaterra rural y lamenta la desaparición de algunas de sus antiguas fiestas. Descarga gratuita en EPUB y PDF.
 
 ## Sitio
 
