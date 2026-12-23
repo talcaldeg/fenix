@@ -22132,6 +22132,56 @@
    "portada": "img/portadas/tolstoi-donde-hay-amor-alli-esta-dios.jpg"
   },
   {
+   "id": "chejov-la-noche-de-pascua",
+   "idioma": "es",
+   "titulo": "La noche de Pascua",
+   "autor": "Antón Chéjov",
+   "epub": "libros/chejov-la-noche-de-pascua.epub",
+   "bytes": 382894,
+   "sha": "5dd895d9aebd6ffdda9cde65cde1d5188337ce93e8c2f55d2c85b8930cc55056",
+   "portada": "img/portadas/chejov-la-noche-de-pascua.jpg"
+  },
+  {
+   "id": "chejov-la-nueva-dacha",
+   "idioma": "es",
+   "titulo": "La nueva dacha",
+   "autor": "Antón Chéjov",
+   "epub": "libros/chejov-la-nueva-dacha.epub",
+   "bytes": 366038,
+   "sha": "2c5d2c05e983e1928557b10102f78408df6564d78fbb0cdb32fef0114bf585eb",
+   "portada": "img/portadas/chejov-la-nueva-dacha.jpg"
+  },
+  {
+   "id": "pellico-de-los-deberes-del-hombre",
+   "idioma": "es",
+   "titulo": "De los deberes del hombre",
+   "autor": "Silvio Pellico",
+   "epub": "libros/pellico-de-los-deberes-del-hombre.epub",
+   "bytes": 444121,
+   "sha": "371993bc4df0a2f265d6956ad67d8543d5957bac07e55d04844f88cfbdc1c098",
+   "portada": "img/portadas/pellico-de-los-deberes-del-hombre.jpg"
+  },
+  {
+   "id": "verne-el-senor-re-sostenido-y-la-senorita-mi-bemol",
+   "idioma": "es",
+   "titulo": "El señor re sostenido y la señorita mi bemol",
+   "autor": "Julio Verne (rev. Michel Verne en 1910)",
+   "epub": "libros/verne-el-senor-re-sostenido-y-la-senorita-mi-bemol.epub",
+   "bytes": 1647667,
+   "sha": "d636df898c6186e712e3751e629d90db90e482b982a526806520c997253080b7",
+   "portada": "img/portadas/verne-el-senor-re-sostenido-y-la-senorita-mi-bemol.jpg"
+  },
+  {
+   "id": "wordsworth-los-hermanos",
+   "idioma": "es",
+   "titulo": "Los hermanos. Poema pastoril",
+   "autor": "William Wordsworth",
+   "epub": "libros/wordsworth-los-hermanos.epub",
+   "bytes": 442530,
+   "sha": "fed8b13ed55a58b17fac86ac587f24c52e6eafb19265bc7e054b2d929ed2ed26",
+   "portada": "img/portadas/wordsworth-los-hermanos.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",

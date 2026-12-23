@@ -3,3 +3,5 @@ Nueva traducción castellana de *M. Ré-Dièze et Mlle Mi-Bémol*, cuento public
 Este es un cuento fantástico de Navidad, narrado retrospectivamente por Joseph. Los episodios de inquietud fantástica de los capítulos VIII y IX se comprenden a la luz de su desenlace en el capítulo X; no son prácticas que se recomienden; la alusión histórica a un instrumento con gatos no constituye un aval del maltrato animal. La teoría musical, las cifras de vibración, las opiniones de los personajes y el relato litúrgico se conservan como rasgos del texto histórico y no como afirmaciones didácticas o doctrinales modernas del editor.
 
 Traducción y edición preparadas con ayuda de inteligencia artificial y revisadas contra el texto histórico. El original y las ilustraciones de la edición de 1910 son de dominio público. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.
+
+El original emplea las notas musicales como apodos de los dos protagonistas; en castellano «re sostenido» y «mi bemol» se escriben en minúscula según la ortotipografía de los nombres de notas musicales.

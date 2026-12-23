@@ -60538,6 +60538,116 @@ window.FENIX = {
       delibris: null,
       editorial: {"es": "Nueva traducción castellana íntegra desde el ruso cotejada con la edición jubilar de 1937; se acredita el antecedente de Ruben Saillens y se ofrece nota editorial separada.", "en": "Complete new translation into Spanish from the Russian, checked against the 1937 jubilee edition, acknowledging the antecedent by Ruben Saillens with a separate editorial note."},
       parecidos: ["tolstoi-cuanta-tierra-necesita-un-hombre", "tolstoi-las-tres-preguntas", "tolstoi-la-muerte-de-ivan-ilich"]
+    },
+    {
+      id: "chejov-la-noche-de-pascua",
+      titulo: "La noche de Pascua",
+      autor: "Antón Chéjov",
+      anio: "1886",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Un viajero cruza un río crecido en la noche de Pascua. Mientras lo lleva al monasterio, el monje Ieronim le habla de su amigo Nikolái, que ha muerto y poseía un don extraordinario para componer himnos litúrgicos.", "en": "A traveller crosses a swollen river on Easter night. As he ferries him to the monastery, the monk Ieronim tells him about his late friend Nikolai, who had an extraordinary gift for composing liturgical hymns."},
+      porque: {"es": "Un relato de notable sensibilidad sobre la amistad, el duelo y la belleza de la poesía litúrgica, en el que conviven la alegría de la fiesta y la pena personal.", "en": "A remarkably sensitive story about friendship, grief, and the beauty of liturgical poetry, in which the joy of the feast coexists with personal sorrow."},
+      imagen: {"src": "img/portadas/chejov-la-noche-de-pascua.jpg", "credito": {"es": "Alekséi Bogoliúbov, Procesión de Pascua en Yaroslavl (1863). Dominio público; recorte alusivo.", "en": "Alexey Bogolyubov, Easter Procession in Yaroslavl (1863). Public domain; illustrative crop."}, "url": "https://commons.wikimedia.org/wiki/File:Bogolubov_Krestn_hod_v.jpg"},
+      citas: [
+        "¿por qué, incluso en medio de un gran gozo, no puede el hombre olvidar sus penas?",
+        "Es necesario que en cada línea haya suavidad, cariño y ternura",
+        "¡Qué noche tan inquieta!"
+      ],
+      archivos: {"epub": "libros/chejov-la-noche-de-pascua.epub", "pdf": "libros/chejov-la-noche-de-pascua.pdf"},
+      fuente: {"texto": "Antón Chéjov, Святою ночью (1886), Полное собрание сочинений и писем, tomo V, Moscú, Nauka, 1976, pp.92–103, transcripción institucional FEB. Comparación con transcripción de 1985 en iLibrary.", "url": "https://feb-web.ru/feb/chekhov/texts/sp0/sp5/sp5-092-.htm?cmd=p"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana íntegra desde el ruso, 86 párrafos cotejados con dos transcripciones de la edición académica; nota editorial separada.", "en": "Complete new Spanish translation from Russian, 86 paragraphs checked against two transcriptions of the academic edition; separate editorial note."},
+      parecidos: ["chejov-una-historia-aburrida", "chejov-vanka", "chejov-la-sala-numero-seis"]
+    },
+    {
+      id: "chejov-la-nueva-dacha",
+      titulo: "La nueva dacha",
+      autor: "Antón Chéjov",
+      anio: "1899",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Un ingeniero que construye un puente y su esposa se instalan cerca de una aldea rusa. Desean convivir en amistad con los campesinos, pero los malentendidos y la desconfianza van enrareciendo la relación.", "en": "An engineer building a bridge and his wife settle near a Russian village. They hope to live in friendship with the peasants, but misunderstandings and distrust gradually poison the relationship."},
+      porque: {"es": "Una mirada compasiva y crítica a la dificultad de entenderse entre mundos sociales diferentes. El puente y la dacha acompañan un relato sin respuestas fáciles.", "en": "A compassionate, critical look at the difficulty of mutual understanding between different social worlds. The bridge and the country house frame a story without easy answers."},
+      imagen: {"src": "img/portadas/chejov-la-nueva-dacha.jpg", "credito": {"es": "Iósif Goffert, puente ferroviario sobre el Volga en Tver (1865), fondo Southern Methodist University; Commons, dominio público. Recorte alusivo.", "en": "Iosif Goffert, Railway bridge over the Volga in Tver (1865), Southern Methodist University collection; Commons, public domain. Illustrative crop."}, "url": "https://commons.wikimedia.org/wiki/File:Railway_bridge_on_Nikolaev_Railway._29.jpg"},
+      citas: [
+        "Los tratamos humanamente, páguennos ustedes con la misma moneda",
+        "Cada persona tiene su propia pena.",
+        "Todo es como un sueño o un cuento."
+      ],
+      archivos: {"epub": "libros/chejov-la-nueva-dacha.epub", "pdf": "libros/chejov-la-nueva-dacha.pdf"},
+      fuente: {"texto": "Antón Chéjov, Новая дача (1899), Полное собрание сочинений и писем, tomo X, Moscú, Nauka, 1977, pp.114–127, transcripción FEB; cotejo textual con Wikisource.", "url": "https://feb-web.ru/feb/chekhov/texts/sp0/spa/spa-114-.htm?cmd=p"},
+      delibris: null,
+      editorial: {"es": "Traducción castellana íntegra desde el ruso, cinco secciones, 115 párrafos cotejados; nota histórica y literaria separada.", "en": "Complete new Spanish translation from Russian, five sections, 115 paragraphs checked; separate historical and literary note."},
+      parecidos: ["chejov-una-historia-aburrida", "chejov-vanka", "chejov-la-sala-numero-seis"]
+    },
+    {
+      id: "pellico-de-los-deberes-del-hombre",
+      titulo: "De los deberes del hombre",
+      autor: "Silvio Pellico",
+      anio: "1834",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "Un discurso dirigido a un joven en treinta y dos capítulos sobre la vida moral, la fe, la amistad, el estudio, el trabajo y la convivencia. Esta edición conserva la traducción castellana histórica de Lope Gisbert y sus preliminares.", "en": "A discourse addressed to a young man in thirty-two chapters on moral life, faith, friendship, study, work and life in society. This edition preserves Lope Gisbert’s historical Spanish translation and its preliminaries."},
+      porque: {"es": "Un clásico italiano de reflexión ética cristiana escrito después de la experiencia carcelaria del autor. Invita a examinar el valor de la virtud y la concordancia entre lo que se cree y lo que se hace, desde el horizonte social del siglo XIX.", "en": "An Italian classic of Christian ethical reflection written after the author’s imprisonment. It invites readers to examine virtue and the consistency between belief and action, within the social horizon of the nineteenth century."},
+      imagen: {"src": "img/portadas/pellico-de-los-deberes-del-hombre.jpg", "credito": {"es": "Auguste Hüssener, retrato de Silvio Pellico (datado por el Rijksmuseum entre 1799 y 1877), inventario RP-P-1909-6019. Dominio público, imagen CC0.", "en": "Auguste Hüssener, portrait of Silvio Pellico (dated by the Rijksmuseum between 1799 and 1877), inventory RP-P-1909-6019. Public domain, CC0 image."}, "url": "https://commons.wikimedia.org/wiki/File:Portret_van_Silvio_Pellico,_RP-P-1909-6019.jpg"},
+      citas: [
+        "El saber solo es dañoso cuando se le junta el orgullo.",
+        "Si creces en prosperidad, crece a la vez en beneficencia.",
+        "Desprecia el falso saber; es malo. Pero estima el saber verdadero, que siempre es útil."
+      ],
+      archivos: {"epub": "libros/pellico-de-los-deberes-del-hombre.epub", "pdf": "libros/pellico-de-los-deberes-del-hombre.pdf"},
+      fuente: {"texto": "Silvio Pellico, De los deberes del hombre: discurso dirigido a un joven, traducción de Lope Gisbert, Barcelona, Librería Religiosa, imprenta Pablo Riera, 1862. Biblioteca Histórica de la Universidad de Murcia, S-XIX 2072.", "url": "https://hdl.handle.net/11169/8007"},
+      delibris: null,
+      editorial: {"es": "Versión histórica íntegra, cotejada ópticamente; se regularizan tildes y puntuación sin cambiar la redacción. Se conservan seis preliminares y treinta y dos capítulos.", "en": "Complete historical translation, visually collated; accents and punctuation regularized without changing the wording. Six preliminary sections and thirty-two chapters are retained."},
+      parecidos: ["seneca-de-la-brevedad-de-la-vida", "imitacion-de-cristo", "introduccion-a-la-vida-devota"]
+    },
+    {
+      id: "verne-el-senor-re-sostenido-y-la-senorita-mi-bemol",
+      titulo: "El señor re sostenido y la señorita mi bemol",
+      autor: "Julio Verne (rev. Michel Verne en 1910)",
+      anio: "1893",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Joseph Müller y Betty Clère cantan en la escolanía de un pequeño pueblo suizo. La llegada de un organero excéntrico pone en vilo los preparativos musicales de Navidad. El narrador recuerda esta aventura de su infancia y el origen de los apodos que llevarán los dos amigos.", "en": "Joseph Müller and Betty Clère sing in the choir of a small Swiss village. The arrival of an eccentric organ builder disrupts the musical preparations for Christmas. The narrator recalls this childhood adventure and the origin of the two friends' musical nicknames."},
+      porque: {"es": "Un cuento navideño poco conocido de Verne en torno a la música sacra, la imaginación infantil y el afecto que madura con el tiempo. Conserva las dos ilustraciones de la edición de 1910.", "en": "A lesser-known Christmas tale by Verne about sacred music, childhood imagination, and affection that matures over time. It retains the two illustrations from the 1910 edition."},
+      imagen: {"src": "img/portadas/verne-el-senor-re-sostenido-y-la-senorita-mi-bemol.jpg", "credito": {"es": "George Roux (1853-1929), «Va, petite...», lámina IV de Hier et demain, Hetzel, 1910, p. 93 (ref. a p. 95). Dominio público.", "en": "George Roux (1853-1929), 'Va, petite...', plate IV of Hier et demain, Hetzel, 1910, p. 93 (referring to p. 95). Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:Verne_-_Hier_et_demain,_1910_0105.jpg"},
+      citas: [
+        "No quiero jactarme, es un mal sentimiento, y aunque fuera uno de los primeros de la clase, no me corresponde decirlo.",
+        "Lo cierto es que nuestras dos voces se unían admirablemente, en espera de que nos casáramos uno con otro.",
+        "Lo que prueba que, a pesar de la diferencia de un octavo de tono, de una «coma», como decía el maestro Effarane, se puede, no obstante, ser feliz en el matrimonio."
+      ],
+      archivos: {"epub": "libros/verne-el-senor-re-sostenido-y-la-senorita-mi-bemol.epub", "pdf": "libros/verne-el-senor-re-sostenido-y-la-senorita-mi-bemol.pdf"},
+      fuente: {"texto": "Jules Verne, M. Ré-Dièze et Mlle Mi-Bémol, en Hier et demain, Hetzel, París, 1910, pp. 63–111; ejemplar Robarts, Universidad de Toronto, IA hieretdemaincont00vernuoft.", "url": "https://fr.wikisource.org/wiki/M._Re-Di%C3%A8ze_et_Mlle_Mi-B%C3%A9mol"},
+      delibris: null,
+      editorial: {"es": "Nueva traducción íntegra del francés de la edición póstuma de 1910, revisada por Michel Verne; diez capítulos, himno latino y dos ilustraciones del testigo.", "en": "Complete new translation from the French of the 1910 posthumous edition, revised by Michel Verne; ten chapters, Latin hymn, and two illustrations from that witness."},
+      parecidos: ["dickens-el-cantico-de-navidad", "verne-la-isla-misteriosa", "verne-la-vuelta-al-mundo-en-80-dias"]
+    },
+    {
+      id: "wordsworth-los-hermanos",
+      titulo: "Los hermanos. Poema pastoril",
+      autor: "William Wordsworth",
+      anio: "1800",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "Un marinero vuelve al valle de Ennerdale para buscar al hermano con quien creció. En el cementerio, el párroco lo toma por forastero y comienza a contarle la historia de su propia familia.", "en": "A sailor returns to the valley of Ennerdale in search of the brother he grew up with. In the churchyard, the parish priest takes him for a stranger and begins to tell him the story of his own family."},
+      porque: {"es": "Wordsworth hace que una conversación sobre tumbas sin nombre termine por revelar por qué Leonard se ha detenido ante una de ellas. Es un poema narrativo sobre el cuidado entre hermanos y la memoria de un valle.", "en": "Wordsworth turns a conversation about unmarked graves into a gradual revelation of why Leonard has paused at one of them. A narrative poem about brotherly care and the memory of a valley."},
+      imagen: {"src": "img/portadas/wordsworth-los-hermanos.jpg", "credito": {"es": "Alfred Heaton Cooper, «El peñasco del Pilar en Ennerdale», 1905. The English Lakes. Dominio público.", "en": "Alfred Heaton Cooper, “The Pillar Rock of Ennerdale,” 1905. The English Lakes. Public domain."}, "url": "https://commons.wikimedia.org/wiki/File:The_Pillar_Rock_of_Ennerdale_-_The_English_Lakes_-_A._Heaton_Cooper.jpg"},
+      citas: [
+        "Hablamos de los muertos junto al fuego.",
+        "Era hijo de todo el valle",
+        "el tiempo es amigo fiel del dolor"
+      ],
+      archivos: {"epub": "libros/wordsworth-los-hermanos.epub", "pdf": "libros/wordsworth-los-hermanos.pdf"},
+      fuente: {"texto": "Lyrical Ballads, II, Longman and Rees, Londres, portada de 1800, pp. 19–45 y notas del autor en p. 226. Dominio público.", "url": "https://archive.org/details/lyricalballadswi03word/page/n26/mode/1up"},
+      delibris: null,
+      editorial: {"es": "Traducción íntegra en verso libre del primer testimonio impreso.", "en": "Complete Spanish free-verse translation of the first printed text."},
+      parecidos: ["wordsworth-the-prelude", "tennyson-dora", "tennyson-la-hija-del-jardinero"]
     }
   ],
 
@@ -60650,10 +60760,12 @@ window.FENIX = {
 
   // Fichas que herramientas/revisar_duplicados.js confunde pero son obras distintas, con el porqué.
   sinDelibris: [
+    {"id": "wordsworth-los-hermanos", "porque": "el índice cruza por el nombre William el poema The Brothers, a Pastoral Poem (William Wordsworth, 1800) con Hermanos de William Goldman (2/6), obra y autor distintos"},
     { id: "stevenson-st-ives", porque: "el índice cruza «St.» con «St. Thomas of Canterbury» de Robert Hugh Benson, otra obra" },
     { id: "juan-de-la-cruz-poesias", porque: "el índice solo cruza con las «Poesías» de Juan Ramón Jiménez, otra obra" }
   ],
   distintos: [
+    {"ids": ["chejov-la-nueva-dacha", "chejov-en-la-dacha"], "porque": "obras rusas distintas: Новая дача (1899, ingeniero y campesinos) y На даче (1886, carta anónima y cita en la glorieta)"} ,
     {"ids": ["irving-navidad", "irving-la-cena-de-navidad"], "porque": "Ensayos autónomos: Christmas, The Sketch Book II, John Murray 1820, pp. 27–40; The Christmas Dinner, ed. Old Christmas, Macmillan 1894, pp. 117–159."},
     {"ids": ["irving-navidad", "irving-el-dia-de-navidad"], "porque": "Ensayos autónomos: Christmas, The Sketch Book II, John Murray 1820, pp. 27–40; Christmas Day, mismo tomo, pp. 79–106."},
     {"ids": ["pardo-bazan-el-arte-industrial-en-espana-resena", "pardo-bazan-por-el-arte"], "porque": "Por el arte es un cuento de 1891; la otra es una reseña sobre el arte industrial en España."},
