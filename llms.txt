@@ -1408,6 +1408,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 - [Memorias de un solterón - Emilia Pardo Bazán (1896)](https://talcaldeg.github.io/fenix/libro/pardo-bazan-memorias-de-un-solteron/) - Mauro Pareja, soltero por convicción y narrador de sus propias memorias, describe una vida de pequeñas comodidades. Descarga gratuita en EPUB y PDF.
 - [Los dones del Niño Jesús - George MacDonald (1882)](https://talcaldeg.github.io/fenix/libro/macdonald-los-dones-del-nino-jesus/) - En el Londres victoriano, la pequeña Phosy oye que el Señor corrige a quien ama y se pregunta por qué nunca la ha corregido a ella. Descarga gratuita en EPUB y PDF.
 - [El señor re sostenido y la señorita mi bemol - Julio Verne (rev. Michel Verne en 1910) (1893)](https://talcaldeg.github.io/fenix/libro/verne-el-senor-re-sostenido-y-la-senorita-mi-bemol/) - Joseph Müller y Betty Clère cantan en la escolanía de un pequeño pueblo suizo. Descarga gratuita en EPUB y PDF.
+- [The Shepherd of the Hills - Harold Bell Wright (1907)](https://talcaldeg.github.io/fenix/libro/wright-the-shepherd-of-the-hills/) - A stranger arrives in Mutton Hollow in the Ozarks and agrees to tend a flock. Descarga gratuita en EPUB y PDF.
 
 ## Teatro
 

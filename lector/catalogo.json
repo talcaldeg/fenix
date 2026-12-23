@@ -26910,6 +26910,16 @@
    "bytes": 616673,
    "sha": "6edf4916bc034b51e00e4122972d9613a2f61b561a805107611e0f64b7cbdb26",
    "portada": "img/portadas/wright-the-calling-of-dan-matthews.jpg"
+  },
+  {
+   "id": "wright-the-shepherd-of-the-hills",
+   "idioma": "en",
+   "titulo": "The Shepherd of the Hills",
+   "autor": "Harold Bell Wright",
+   "epub": "libros/wright-the-shepherd-of-the-hills.epub",
+   "bytes": 862362,
+   "sha": "ef5348b55539e8fc83721059b2fae7a24fdea6d2d6b9aa2ba7996eecfc55d449",
+   "portada": "img/portadas/wright-the-shepherd-of-the-hills.jpg"
   }
  ]
 }
