@@ -2337,7 +2337,7 @@ window.FENIX = {
     {
       id: "shakespeare-enrique-iv",
       titulo: "Enrique IV",
-      autor: "William Shakespeare (trad. Miguel Cané)",
+      autor: "William Shakespeare",
       anio: "1597",
       idioma: "es",
       categoria: "teatro",
@@ -2346,16 +2346,16 @@ window.FENIX = {
       porque: {"es":"Para quien quiere ver cómo se hace un hombre responsable. El príncipe Hal pasa de la taberna al deber, y Falstaff, con todo su encanto, le sirve de espejo de lo que no conviene ser. Es teatro histórico, pero lo que cuenta es el crecimiento de una persona.","en":"For anyone who wants to watch a responsible man being made. The young prince passes from the tavern to duty, and Falstaff, with all his charm, serves as a mirror of what is better not to become. It is historical drama, but what it really tells is a person growing up."},
       imagen: {"src": "img/portadas/shakespeare-enrique-iv.jpg", "credito": {"es": "Eduard von Grützner, «Falstaff», 1906", "en": "Eduard von Grützner, «Falstaff», 1906"}, "url": "https://commons.wikimedia.org/wiki/File:Eduard_von_Gr%C3%BCtzner_-_Falstaff_(1906).jpg"},
       citas: [
-        "¡Inquieta vive la cabeza que lleva una corona!",
-        "Sueño, dulce sueño, suave nodriza de la naturaleza, ¿qué espanto te he causado, que no quieres ya cerrar mis párpados y empapar mis sentidos en el olvido?",
-        "Quiero imitar al sol, que permite a las nubes ínfimas o impuras, que oculten al mundo su belleza, hasta que le plazca volver a su brillo soberano, reapareciendo al disipar las brumas sombrías y los vapores que parecían ahogarle, para ser más admirado.",
-        "Si todo el año fuera fiesta, el placer sería tan fastidioso como el trabajo; pero viniendo aquellas rara vez, son más deseadas y se esperan como un acontecimiento.",
-        "¿Puede el honor reponerme una pierna? No. ¿O un brazo? No. ¿O suprimir el dolor de una herida? No. ¿El honor no es diestro en cirugía? No. ¿Qué es el honor? Un soplo."
+        "Inquieta descansa la cabeza que lleva una corona.",
+        "Si todo el año fueran días de fiesta, divertirse sería tan tedioso como trabajar; pero cuando escasean, llegan deseados, y nada agrada tanto como lo raro.",
+        "Pero en esto imitaré al sol, que permite a las nubes viles y pestilentes ocultar al mundo su hermosura para que, cuando quiera volver a ser él mismo, por haber hecho falta lo admiren más, al abrirse paso entre las brumas sucias y feas de los vapores que parecían ahogarlo.",
+        "¿Puede el honor componer una pierna? No. ¿O un brazo? No. ¿O quitar el dolor de una herida? No. Entonces, ¿el honor no sabe nada de cirugía? No. ¿Qué es el honor? Una palabra.",
+        "La mejor parte del valor es la prudencia, y con esa mejor parte he salvado la vida."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/Enrique%20IV%20%28Can%C3%A9%20tr.%29"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=Enrique%20IV%20%28Can%C3%A9%20tr.%29"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=Enrique%20IV%20%28Can%C3%A9%20tr.%29"}],
-      fuente: {"texto": "Traducción de Miguel Cané (Buenos Aires: La Cultura Argentina, 1918), transcrita en es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/Enrique_IV_(Cané_tr.)"},
+      archivos: {"epub": "libros/shakespeare-enrique-iv.epub", "pdf": "libros/shakespeare-enrique-iv.pdf"},
+      fuente: {"texto": "Texto inglés de King Henry IV, Part 1 y Part 2, según Project Gutenberg, libros n.º 1516 y 1518 (dominio público)", "url": "https://www.gutenberg.org/ebooks/1516"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/enrique-iv-0"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original inglés, con las dos partes íntegras, el prólogo del Rumor y el epílogo. El verso va en verso libre, línea por línea, y la prosa en prosa, con notas que explican alusiones y juegos de palabras. Preparada con ayuda de inteligencia artificial y cotejada con el texto inglés."},
       parecidos: ["shakespeare-como-gusteis", "shakespeare-el-mercader-de-venecia", "shakespeare-hamlet"]
     },
     {

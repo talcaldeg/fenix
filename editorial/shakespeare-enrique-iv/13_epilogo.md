@@ -1,0 +1,9 @@
+## Segunda parte. Epílogo
+
+Primero, mi temor; después, mi reverencia; al final, mi discurso. Mi temor es el disgusto de ustedes; mi reverencia, mi deber; y mi discurso, pedirles perdón. Si esperan ahora un buen discurso, me pierden, porque lo que tengo que decir es de mi propia cosecha; y lo que en verdad debiera decir, me temo que resultará mi propia ruina. Pero al grano, y a la aventura. Sepan, como saben muy bien, que hace poco estuve aquí al final de una comedia que desagradó, para pedirles paciencia con ella y prometerles una mejor. Tenía en verdad la intención de pagarles con esta; y si, como un mal negocio de ultramar, vuelve a puerto con mala fortuna, yo quiebro, y ustedes, mis gentiles acreedores, pierden. Aquí les prometí que estaría, y aquí entrego mi cuerpo a su misericordia. Rebájenme algo, y les pagaré algo, y, como hacen casi todos los deudores, les prometeré infinitamente.
+
+Si mi lengua no puede suplicarles que me absuelvan, ¿me mandan usar las piernas? Y, sin embargo, sería un pago muy liviano, librarse de la deuda bailando. Pero una buena conciencia da toda satisfacción posible, y así lo haré yo. Todas las damas aquí presentes me han perdonado; si los caballeros no quieren, entonces los caballeros no están de acuerdo con las damas, cosa que jamás se vio en una reunión como esta.
+
+Una palabra más, se lo ruego. Si no están demasiado empalagados de carne gorda, nuestro humilde autor continuará la historia, con sir John en ella, y los alegrará con la bella Catalina de Francia; donde, por lo que yo sé, Falstaff morirá de unos sudores, a menos que ya lo hayan matado las duras opiniones de ustedes; porque Oldcastle murió mártir, y este no es aquel hombre.[^ed1507] Mi lengua está cansada; cuando lo estén también mis piernas, les daré las buenas noches.
+
+[^ed1507]: N. del E.: Falstaff se llamó en un principio Oldcastle, como un mártir lolardo; el epílogo se desmarca de él.
