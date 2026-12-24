@@ -39,6 +39,8 @@ VENTANAS = [(1366, 600), (1536, 650), (1280, 720), (1920, 950), (1024, 600), (39
 VISTAS = ["inicio", "biblioteca", "editorial", "oraciones", "citas", "salvar", "contacto"]
 LIBRO = "libro/one-with-jesus/"
 DONA = "dona/"  # página aparte (gen_estaticos.js), para que al compartirla salga su propia imagen
+APP = "descargar/"  # la app del lector (24-dic-2026): Android, iPhone y computador en una sola página
+APP_EN = "descargar/en/"
 CATEGORIA = "categoria/lectura/"  # sección (gen_estaticos.js): enlaces internos a cada ficha
 LECTURAS = {
     "libro/becquer-rimas/": (76, "Volverán las oscuras golondrinas"),
@@ -46,7 +48,7 @@ LECTURAS = {
 }
 HADA = "libro/winter-un-hada-de-navidad-y-otros-cuentos/"
 GALERIA_HADA = "leer/ilustraciones-del-impreso/"
-ESTATICAS = (LIBRO, DONA, CATEGORIA, *LECTURAS, HADA, HADA + GALERIA_HADA)
+ESTATICAS = (LIBRO, DONA, APP, APP_EN, CATEGORIA, *LECTURAS, HADA, HADA + GALERIA_HADA)
 ALTO_BARRA = 80  # px: más que esto es que el menú se partió en dos líneas
 
 
@@ -233,6 +235,45 @@ def revisar_citas_rapidas(nav, base):
     return fallas
 
 
+def revisar_app(nav, base):
+    """La app se encuentra y se descarga fácil (él, 24-dic-2026): cada aparato ve primero lo suyo, con su botón
+    principal entero en la primera pantalla. Android baja el APK; el iPhone, que no lo instala, ve sus pasos."""
+    fallas = []
+    casos = [("Android", 360, 740, "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 Chrome/130.0 Mobile Safari/537.36", ".a"),
+             ("iPhone", 375, 667, "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Version/18.0 Mobile/15E148 Safari/604.1", ".i"),
+             ("computador", 1366, 600, "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/130.0 Safari/537.36", ".c")]
+    for nombre, w, h, ua, sel in casos:
+        ctx = nav.new_context(viewport={"width": w, "height": h}, user_agent=ua, service_workers="block")
+        pg = ctx.new_page()
+        for ruta in (APP, APP_EN):
+            pg.goto(base + ruta)
+            esperar_red(pg)
+            r = pg.evaluate("""() => { const v = [...document.querySelectorAll('.app .para')].filter(e => e.offsetParent);
+                const b = v[0] && v[0].querySelector('.btn.prim');
+                return {n: v.length, clase: v[0] ? v[0].className : '', href: b ? b.href : '', fondo: b ? b.getBoundingClientRect().bottom : 1e9,
+                        rotas: [...document.querySelectorAll('.app img')].filter(i => i.offsetParent && !i.naturalWidth).length}; }""")
+            if r["n"] != 1 or not r["clase"].endswith(sel[1:]):
+                fallas.append(f"{ruta} en {nombre}: no muestra solo lo de ese aparato")
+            if r["fondo"] > h:
+                fallas.append(f"{ruta} en {nombre}: el botón principal queda bajo la primera pantalla ({round(r['fondo'])}px de {h})")
+            if (nombre == "Android") != r["href"].endswith("/releases/latest/download/lector-fenix.apk"):
+                fallas.append(f"{ruta} en {nombre}: el botón principal lleva a {r['href']}")
+            if r["rotas"]:
+                fallas.append(f"{ruta} en {nombre}: una imagen no carga")
+        # Desde la portada: el enlace a la app se ve sin bajar y lleva a la página.
+        pg.goto(base)
+        esperar_red(pg)
+        pg.wait_for_timeout(300)
+        caja = pg.locator("#heroApp").bounding_box()
+        if not caja or caja["y"] + caja["height"] > h:
+            fallas.append(f"portada en {nombre}: «Descargar la app» no se ve en la primera pantalla")
+        else:
+            pg.click("#heroApp")
+            pg.wait_for_url("**/" + APP, timeout=5000)
+        ctx.close()
+    return fallas
+
+
 def revisar(raiz, capturas=None):
     try:
         from playwright.sync_api import sync_playwright
@@ -245,6 +286,7 @@ def revisar(raiz, capturas=None):
         nav = p.chromium.launch()
         if capturas:
             capturar(nav, base, capturas)
+        fallas += revisar_app(nav, base)
         for w, h in VENTANAS:
             pg = nav.new_page(viewport={"width": w, "height": h})
             errores = []

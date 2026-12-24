@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Imagen para la vista previa al compartir el enlace (WhatsApp, redes): img/compartir.jpg, 1200x630.
 
-    python herramientas/imagen_compartir.py [--dona]
+    python herramientas/imagen_compartir.py [--dona] [--encuadernar] [--app]
 
 También deja img/compartir-dona.jpg y img/compartir-dona-en.jpg, para la página de donaciones.
 Toma cuatro portadas de img/portadas/ y les pone al lado el nombre y una línea de qué es el sitio.
@@ -130,12 +130,53 @@ def encuadernar():
         print(f"{salida.relative_to(RAIZ)}: {salida.stat().st_size // 1024} KB")
 
 
+# App del lector (descargar/ y descargar/en/, gen_estaticos.js): la captura del lector (img/app-lector.webp) en
+# un teléfono, y el código QR que lleva a la página desde el computador (img/qr-app*.svg, con segno).
+APP = {
+    "es": ("GRATIS Y SIN CONEXIÓN", ["Los libros de Fénix", "en tu teléfono"], ["Descarga el Lector Fénix", "para Android, iPhone", "o computador."], "descargar/"),
+    "en": ("FREE AND OFFLINE", ["Fénix books", "on your phone"], ["Get Lector Fénix for", "Android, iPhone or", "your computer."], "descargar/en/"),
+}
+
+
+def app():
+    import segno
+    w, h = 1200, 630
+    f_tit = ImageFont.truetype(str(FUENTES / "georgiab.ttf"), 58)
+    f_sub = ImageFont.truetype(str(FUENTES / "georgia.ttf"), 30)
+    f_eti = ImageFont.truetype(str(FUENTES / "georgiab.ttf"), 22)
+    ancho = 330
+    cap = Image.open(RAIZ / "img" / "app-lector.webp").convert("RGB")
+    cap = cap.resize((ancho, round(cap.height * ancho / cap.width)), Image.LANCZOS)
+    redondo = Image.new("L", cap.size, 0)
+    ImageDraw.Draw(redondo).rounded_rectangle((0, 0, cap.width - 1, cap.height - 1), 30, fill=255)
+    for lang, (eti, titulo, lineas, ruta) in APP.items():
+        im = Image.new("RGB", (w, h), GRANATE)
+        d = ImageDraw.Draw(im)
+        x, y = 790, 60  # el teléfono sale por abajo
+        d.rounded_rectangle((x - 12, y - 12, x + ancho + 12, h + 60), 42, fill=(22, 14, 9), outline=(110, 74, 40), width=2)
+        im.paste(cap, (x, y), redondo)
+        d.text((70, 130), eti, font=f_eti, fill=ORO)
+        for i, l in enumerate(titulo):
+            d.text((70, 166 + i * 66), l, font=f_tit, fill=CREMA)
+        for i, l in enumerate(lineas):
+            d.text((70, 330 + i * 44), l, font=f_sub, fill=(240, 222, 196))
+        d.rectangle((70, 486, 190, 490), fill=ORO)
+        suf = "" if lang == "es" else f"-{lang}"
+        salida = RAIZ / "img" / f"compartir-app{suf}.jpg"
+        im.save(salida, "JPEG", quality=85, optimize=True, progressive=True)
+        segno.make("https://talcaldeg.github.io/fenix/" + ruta, error="m").save(
+            str(RAIZ / "img" / f"qr-app{suf}.svg"), border=3, dark="#2a1f1a", light="#ffffff", omitsize=True)
+        print(f"{salida.relative_to(RAIZ)}: {salida.stat().st_size // 1024} KB")
+
+
 if __name__ == "__main__":
-    # --dona o --encuadernar: solo esas (las portadas no cambiaron).
-    solo = [a for a in ("--dona", "--encuadernar") if a in sys.argv]
+    # --dona, --encuadernar o --app: solo esas (las portadas no cambiaron).
+    solo = [a for a in ("--dona", "--encuadernar", "--app") if a in sys.argv]
     if not solo:
         main()
     if not solo or "--dona" in solo:
         dona()
     if not solo or "--encuadernar" in solo:
         encuadernar()
+    if not solo or "--app" in solo:
+        app()

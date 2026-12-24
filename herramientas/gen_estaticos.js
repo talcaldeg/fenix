@@ -139,8 +139,11 @@ const textoNav = (k, lang) => {
 };
 // Donar es página aparte (dona/ y dona/en/, ver paginaDona): se enlaza directo, sin pasar por index.html.
 const urlDona = (lang, B) => `${B}dona/${lang === "en" ? "en/" : ""}`;
+// La app del lector, igual: descargar/ y descargar/en/ (ver paginaApp). No puede ser app/, que es el código del APK.
+const urlApp = (lang, B) => `${B}descargar/${lang === "en" ? "en/" : ""}`;
+const APARTE = { dona: urlDona, app: urlApp };
 const navFicha = (lang, B) => NAV_INDEX
-  .replace(/href="#([^"]*)"/g, (_, v) => `href="${v === "dona" ? urlDona(lang, B) : `${B}${lang === "en" ? "?l=en" : ""}#${v}`}"`)
+  .replace(/href="#([^"]*)"/g, (_, v) => `href="${APARTE[v] ? APARTE[v](lang, B) : `${B}${lang === "en" ? "?l=en" : ""}#${v}`}"`)
   .replace(/(data-i18n="(nav\.\w+)"[^>]*>)[^<]*</g, (_, a, k) => `${a}${esc(textoNav(k, lang))}<`)
   // Como en index.html, Editorial sale solo si ese idioma tiene alguna edición Fénix.
   .replace(/\s*<a [^>]*id="navEditorial"[^>]*>[^<]*<\/a>/, m => D.libros.map(l => vista(l, lang)).some(p => visibleEn(p, lang) && p.editorial) ? m.replace(' id="navEditorial"', "") : "");
@@ -319,7 +322,7 @@ const ESTILO = `
   .creditos .meta{margin:0 0 6px; font-size:14px}
   .creditos a{color:inherit}
 ${PIE_CSS}
-  /* Menú de la biblioteca (mismas reglas que index.html): en una fila sobre 960 px y bajo «Menú» en el celular. */
+  /* Menú de la biblioteca (mismas reglas que index.html): en una fila sobre 1010 px y bajo «Menú» en el celular. */
   nav.menu{display:flex; align-items:center; gap:2px; white-space:nowrap; margin-left:auto}
   nav.menu a, nav.menu summary{font:15px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none; color:var(--muted); padding:6px 10px; border-radius:8px}
   nav.menu a:hover, nav.menu summary:hover{color:var(--ink); background:var(--chip)}
@@ -328,8 +331,8 @@ ${PIE_CSS}
   .ajustes-nav{display:flex; gap:6px; margin-left:10px}
   a.pildora{display:inline-flex; align-items:center; text-decoration:none}
   #btnMenu{display:none}
-  @media (max-width:960px){
-    #btnMenu{display:inline-block}
+  @media (max-width:1010px){
+    #btnMenu{display:inline-block; white-space:nowrap}
     nav.menu{display:none; position:absolute; left:0; right:0; top:100%; z-index:25; background:var(--bg); border-bottom:1px solid var(--line); padding:8px 16px 12px; flex-direction:column; align-items:stretch}
     nav.menu.abierto{display:flex}
     .mas .sub{position:static; box-shadow:none; border:0; padding:0 0 0 12px; background:transparent}
@@ -353,7 +356,7 @@ ${PIE_CSS}
   header nav.menu a.pildora{border-radius:999px; padding:6px 14px; font:600 16px/1 var(--letra); font-size-adjust:.46; color:var(--en-madera-2)}
   header nav.menu a.pildora:hover{background:rgba(243,230,196,.06); box-shadow:none; border-color:var(--laton)}
   header details.buscar summary{color:var(--en-madera-2)}
-  @media (max-width:960px){
+  @media (max-width:1010px){
     nav.menu{background:linear-gradient(rgba(0,0,0,.18),rgba(0,0,0,.18)), var(--madera-cab); border-bottom:2px solid var(--filete)}
     .mas .sub a{color:var(--en-madera)} .mas .sub a:hover{color:#fbf1d8; background:rgba(243,230,196,.10)}
     .ajustes-nav{border-top-color:rgba(243,230,196,.2)}
@@ -460,7 +463,7 @@ const pieDePagina = (lang, B) => {
   const x = TX[lang], inicio = B + (lang === "en" ? "?l=en" : "");
   // Mismo pie que la portada (index.html): marca con Instagram, Biblioteca, Proyecto y la franja de base.
   const secs = CATS.filter(c => c.lang === lang).map(c => `<li><a href="${B}${rutaCat(c.cat, lang)}">${esc(x.cat[c.cat])}</a></li>`).join("");
-  const proy = ["contacto", "error", "dona"].map(v => `<li><a href="${v === "dona" ? urlDona(lang, B) : inicio + "#" + v}">${esc(textoNav("nav." + v, lang))}</a></li>`).join("");
+  const proy = `<li><a href="${urlApp(lang, B)}">${lang === "en" ? "Reading app" : "App para leer"}</a></li>` + ["contacto", "error", "dona"].map(v => `<li><a href="${v === "dona" ? urlDona(lang, B) : inicio + "#" + v}">${esc(textoNav("nav." + v, lang))}</a></li>`).join("");
   return `<footer>
   <div class="wrap pie-cols">
     <div class="pie-marca"><a class="pie-logo" href="${inicio}"><img src="${B}img/favicon.svg" alt="" width="34" height="34">Proyecto Fénix</a><p>${esc(x.lema)}</p>${IG_LINK}</div>
@@ -981,8 +984,134 @@ ${MEDICION}
 `;
 }
 
+// App del lector: descargar/ y descargar/en/. Una sola página para Android (APK del último Release), iPhone
+// (agregar a inicio) y computador (código QR para pasar al teléfono). Muestra primero lo del aparato que la
+// abre; sin JavaScript se ve todo. El QR y la captura: herramientas/imagen_compartir.py --app.
+const APK_URL = "https://github.com/talcaldeg/fenix/releases/latest/download/lector-fenix.apk";
+const APP_TX = {
+  es: {
+    titulo: "App para leer", og: "Descarga la app de Proyecto Fénix", eti: "Lector Fénix · gratis",
+    h1: "Lee los libros de Fénix en tu teléfono",
+    lede: "Elige un libro del catálogo, guárdalo y léelo por páginas, también sin conexión. Subraya, toma notas y sigue donde quedaste.",
+    bajar: "Descargar para Android", bajarNota: "Gratis, unos 4 MB. No está en Google Play: se instala desde aquí.",
+    verIphone: "Instalar en el iPhone", iphoneNota: "Son tres toques en Safari, sin pasar por la App Store.",
+    sinInstalar: "Leer sin instalar", qr: "Escanea este código con la cámara del teléfono para instalarla ahí.", qrAlt: "Código QR que abre esta página en el teléfono", pc: "Leer en este computador",
+    interno: "Estás dentro de otra app y desde aquí no se puede instalar. Abre el menú de esta ventana (⋯ o ⋮) y elige abrir en el navegador.",
+    como: "Cómo se instala", android: "En Android", iphone: "En iPhone y iPad",
+    pasosA: ["Toca «Descargar para Android» y abre el archivo <b>lector-fenix.apk</b> desde Descargas.",
+      "Si Android pide permiso, entra en «Ajustes», activa «Permitir de esta fuente» y vuelve.",
+      "Toca «Instalar» y permite el análisis de Play Protect si lo pide. Si lo marca como dañino, cancela la instalación y <a href=\"{contacto}\">avísanos</a>."],
+    pasosI: ["Abre <a href=\"{lector}\">el lector</a> en Safari.", "Toca Compartir, el cuadrado con la flecha hacia arriba.", "Elige «Agregar a inicio». El ícono de Fénix queda junto a tus otras apps."],
+    captura: "Una página de «Hombre vivo», de Chesterton, abierta en el Lector Fénix",
+    altOg: "El Lector Fénix en un teléfono, junto a la invitación a descargarlo"
+  },
+  en: {
+    titulo: "Reading app", og: "Get the Proyecto Fénix app", eti: "Lector Fénix · free",
+    h1: "Read Fénix books on your phone",
+    lede: "Pick a book from the catalogue, save it and read it page by page, even offline. Highlight, take notes and pick up where you left off. The app's menus are in Spanish.",
+    bajar: "Download for Android", bajarNota: "Free, about 4 MB. It is not on Google Play: you install it from here.",
+    verIphone: "Install on iPhone", iphoneNota: "Three taps in Safari, no App Store needed.",
+    sinInstalar: "Read without installing", qr: "Scan this code with your phone's camera to install it there.", qrAlt: "QR code that opens this page on your phone", pc: "Read on this computer",
+    interno: "You are inside another app, and it cannot be installed from here. Open this window's menu (⋯ or ⋮) and choose to open it in your browser.",
+    como: "How to install it", android: "On Android", iphone: "On iPhone and iPad",
+    pasosA: ["Tap “Download for Android” and open the file <b>lector-fenix.apk</b> from Downloads.",
+      "If Android asks for permission, go to Settings, turn on “Allow from this source” and come back.",
+      "Tap “Install” and allow the Play Protect scan if asked. If it is flagged as harmful, cancel the installation and <a href=\"{contacto}\">let us know</a>."],
+    pasosI: ["Open <a href=\"{lector}\">the reader</a> in Safari.", "Tap Share, the square with the arrow pointing up.", "Choose “Add to Home Screen”. The Fénix icon will sit next to your other apps."],
+    captura: "A page of Chesterton's “Hombre vivo” (Manalive) open in Lector Fénix",
+    altOg: "Lector Fénix on a phone, next to the invitation to download it"
+  }
+};
+function paginaApp(lang){
+  const x = TX[lang], t = APP_TX[lang], B = lang === "en" ? "../../" : "../";
+  const inicio = B + (lang === "en" ? "?l=en" : ""), url = SITIO + urlApp(lang, "");
+  const imagen = SITIO + (lang === "en" ? "img/compartir-app-en.jpg" : "img/compartir-app.jpg");
+  const pasos = xs => `<ol>${xs.map(s => `<li>${s.replace("{lector}", B + "lector/").replace("{contacto}", inicio + "#contacto")}</li>`).join("")}</ol>`;
+  return `<!doctype html>
+<html lang="${lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(t.og)} | Lector Fénix</title>
+${FAVICON}
+${pwaEn(B)}
+<meta name="description" content="${esc(t.lede)}">
+<meta name="color-scheme" content="light dark">
+${FUENTES}
+<link rel="canonical" href="${url}">
+<link rel="alternate" hreflang="es" href="${SITIO}${urlApp("es", "")}">
+<link rel="alternate" hreflang="en" href="${SITIO}${urlApp("en", "")}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Proyecto Fénix">
+<meta property="og:title" content="${esc(t.og)}">
+<meta property="og:description" content="${esc(t.lede)}">
+<meta property="og:url" content="${url}">
+<meta property="og:image" content="${imagen}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${esc(t.altOg)}">
+<meta property="og:locale" content="${lang === "en" ? "en_US" : "es_CL"}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${esc(t.og)}">
+<meta name="twitter:description" content="${esc(t.lede)}">
+<meta name="twitter:image" content="${imagen}">
+<!-- Generada por herramientas/gen_estaticos.js. No editar a mano. -->
+<script>(function(){var u=navigator.userAgent,d=document.documentElement;
+d.classList.add("so",/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1)?"so-ios":/Android/.test(u)?"so-android":"so-pc");
+if(/Instagram|FBAN|FBAV/.test(u))d.classList.add("so-interno");})();</script>
+<style>${estilo(B)}
+  .app{display:grid; grid-template-columns:minmax(0,1fr) 270px; gap:20px 64px; align-items:center}
+  .app .eti{margin:0 0 8px; font:600 16px/1.2 var(--letra); font-size-adjust:.46; color:var(--oro)}
+  .app .lede{font-size:19px; margin:0 0 6px; max-width:34em}
+  .app .nota{margin:0; font-size:16px; color:var(--muted)}
+  .app .interno{display:none; margin:14px 0 0; padding:12px 14px; border-left:3px solid var(--oro); background:var(--chip)}
+  .so-interno .app .interno{display:block}
+  .app .tel{display:block; width:100%; height:auto; border:7px solid color-mix(in srgb, var(--ink) 28%, #1d1510); border-radius:30px; box-shadow:0 18px 30px -16px rgba(30,15,5,.6)}
+  .app .qr{display:flex; align-items:center; gap:18px; margin:20px 0 6px}
+  .app .qr img{flex:none; width:132px; height:132px; border-radius:8px; background:#fff}
+  .app .qr p{margin:0; max-width:16em}
+  .so .para{display:none} .so-android .para.a, .so-ios .para.i, .so-pc .para.c{display:block}
+  .como{display:grid; grid-template-columns:1fr 1fr; gap:8px 48px; margin-top:12px}
+  .como h3{margin:8px 0 0; font-size:19px; font-weight:600} .como ol{margin:8px 0 0; padding-left:22px} .como li{margin:8px 0} .como b{white-space:nowrap}
+  .so-ios .como .b-ios{order:-1}
+  @media (max-width:760px){
+    .app{grid-template-columns:minmax(0,1fr)} .app .tel{width:min(230px,64vw); margin:12px auto 0}
+    .app .botones .btn{flex:1 1 100%; justify-content:center} .como{grid-template-columns:minmax(0,1fr)}
+  }
+</style>
+</head>
+<body>
+${cabecera(lang, B, urlApp(lang === "en" ? "es" : "en", B))}
+<main class="wrap">
+  <div class="app">
+    <div>
+      <p class="eti">${esc(t.eti)}</p>
+      <h1>${esc(t.h1)}</h1>
+      <p class="lede">${esc(t.lede)}</p>
+      <p class="interno">${esc(t.interno)}</p>
+      <div class="para a"><div class="botones"><a class="btn prim" id="bajarApk" href="${APK_URL}" download>${esc(t.bajar)}</a><a class="btn" href="${B}lector/">${esc(t.sinInstalar)}</a></div><p class="nota">${esc(t.bajarNota)}</p></div>
+      <div class="para i"><div class="botones"><a class="btn prim" href="#iphone">${esc(t.verIphone)}</a><a class="btn" href="${B}lector/">${esc(t.sinInstalar)}</a></div><p class="nota">${esc(t.iphoneNota)}</p></div>
+      <div class="para c"><div class="qr"><img src="${B}img/qr-app${lang === "en" ? "-en" : ""}.svg" alt="${esc(t.qrAlt)}" width="132" height="132"><p>${esc(t.qr)}</p></div><div class="botones"><a class="btn prim" href="${B}lector/">${esc(t.pc)}</a><a class="btn" href="${APK_URL}" download>${esc(t.bajar)}</a></div></div>
+    </div>
+    <img class="tel" src="${B}img/app-lector.webp" alt="${esc(t.captura)}" width="540" height="1108">
+  </div>
+  <h2>${esc(t.como)}</h2>
+  <div class="como">
+    <section id="android"><h3>${esc(t.android)}</h3>${pasos(t.pasosA)}</section>
+    <section class="b-ios" id="iphone"><h3>${esc(t.iphone)}</h3>${pasos(t.pasosI)}</section>
+  </div>
+</main>
+${pieDePagina(lang, B)}
+${SCRIPT_TEMA}
+${MEDICION}
+</body>
+</html>
+`;
+}
+
 // ---------- páginas de libro ----------
 const cambiadas = new Set();
+for (const lang of ["es", "en"]) if (escribirSiCambia(urlApp(lang, "") + "index.html", paginaApp(lang))) cambiadas.add(SITIO + urlApp(lang, ""));
 for (const lang of ["es", "en"]) if (escribirSiCambia(urlDona(lang, "") + "index.html", paginaDona(lang))) cambiadas.add(SITIO + urlDona(lang, ""));
 
 // Encuadernar: la sección #encuadernadores (prompts y formulario) vive en index.html, pero un #hash no
@@ -1386,7 +1515,7 @@ const previo = fs.existsSync(path.join(RAIZ, "sitemap.xml")) ? leer("sitemap.xml
 const lastmodPrevio = {};
 for (const m of previo.matchAll(/<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)) lastmodPrevio[m[1]] = m[2];
 // Las muestras no van: llevan noindex (ver paginaMuestra). Las secciones y los capítulos de Leer en línea sí.
-const urls = [SITIO, SITIO + "dona/", SITIO + "dona/en/", ...CATS.map(c => SITIO + rutaCat(c.cat, c.lang)), ...PAGINAS.map(urlLibro), ...conLeer];
+const urls = [SITIO, SITIO + "dona/", SITIO + "dona/en/", SITIO + urlApp("es", ""), SITIO + urlApp("en", ""), ...CATS.map(c => SITIO + rutaCat(c.cat, c.lang)), ...PAGINAS.map(urlLibro), ...conLeer];
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(u => `  <url>
@@ -1415,6 +1544,7 @@ ${ORDEN.map(c => { const xs = PAGINAS.filter(l => l.categoria === c); return xs.
 
 - [Portada y buscador del catálogo](${SITIO}) - biblioteca completa con filtros por categoría y formato, ediciones propias de la Editorial Fénix, una cita del día, oraciones, formularios para proponer un libro o avisar un error, una invitación a ser editor de un libro (#editores) y la lista de libros que Fénix busca, para prepararlos con un agente de IA (#encuadernadores).
 - [Instrucciones para el agente de IA que prepara un libro para Fénix](https://raw.githubusercontent.com/talcaldeg/fenix/main/editorial/ENCUADERNAR.md) - derechos, criterio moral, vía más barata (Gutenberg, texto limpio, escaneo o traducción) y formato del paquete de entrega.
+- [Lector Fénix, la app gratuita para leer los libros en Android, iPhone o computador](${SITIO}${urlApp("es", "")}) - por páginas y sin conexión, con marcadores y notas.
 - [Mapa del sitio](${SITIO}sitemap.xml)
 `;
 escribirSiCambia("llms.txt", llms);

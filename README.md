@@ -350,6 +350,10 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`).
 - Donar es página aparte, `dona/` y `dona/en/` (la arma `gen_estaticos.js`; `#dona` lleva ahí), para
   que al compartirla por WhatsApp salga su imagen (`img/compartir-dona*.jpg`, de
   `imagen_compartir.py --dona`) y no la de la portada. Sus textos van en `DONA_TX`.
+- La app del lector tiene página propia, `descargar/` y `descargar/en/` (`paginaApp` y `APP_TX` en `gen_estaticos.js`;
+  `#app` lleva ahí): muestra primero lo del aparato que la abre (Android, el APK; iPhone, «Agregar a inicio»;
+  computador, código QR). Se llega desde el menú, la portada y el pie de todas las páginas. Imagen para compartir y QR:
+  `imagen_compartir.py --app`. No va en `app/`, que es el código del APK. Lo exige `revisar_app` en `revisar_diseno.py`.
 - Encuadernar se comparte por la puerta `encuadernar/` (y `encuadernar/en/`): página mínima con su
   imagen (`imagen_compartir.py --encuadernar`) que lleva a `#encuadernadores`; la sección tiene un
   botón Compartir que entrega esa puerta. Regla: toda sección que se quiera compartir con vista
