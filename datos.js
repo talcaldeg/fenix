@@ -39,9 +39,14 @@ window.FENIX = {
     // Enlace de donación (Mercado Pago, PayPal, etc.). Vacío = la sección muestra "en preparación".
     donar: "https://ko-fi.com/proyectofenix"
   },
-  // Exclusiva de Fénix: el único libro que no existe en ninguna otra parte (meditaciones del P. Sada,
-  // antes solo en audio). Va destacado bajo el hero y con la etiqueta «Solo en Fénix» en todo el sitio.
-  exclusivoFenix: "sada-trabajar-para-la-eternidad",
+  // Exclusivas de Fénix: los tomos de meditaciones del P. Sada, que medita.cc publica solo en audio. Van todos
+  // en el bloque bajo el hero, en este orden (primero el del tiempo litúrgico), y con la etiqueta «Solo en Fénix».
+  // Un tomo nuevo se suma acá.
+  exclusivosFenix: [
+    { id: "sada-hacer-sitio-a-jesus", tema: "Para Adviento y Navidad" },
+    { id: "sada-ir-con-jesus", tema: "Para Cuaresma y Semana Santa" },
+    { id: "sada-trabajar-para-la-eternidad", tema: "Para el trabajo de cada día" }
+  ],
   // Sello «Recomendados por Fénix»: van primero en la portada y en el catálogo, en este orden.
   // Cada sitio muestra solo los de su idioma (One with Jesus no tiene versión en español).
   recomendadosFenix: ["one-with-jesus", "apologia-de-socrates", "saint-exupery-el-principito", "imitacion-de-cristo", "historia-de-un-alma", "confesiones"],

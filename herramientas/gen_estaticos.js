@@ -650,7 +650,7 @@ ${cabecera(lang, B, otraUrl)}
       ${tieneArchivos && l.idioma === lang ? `<p class="ayuda">${esc(x.ayuda)}</p>` : ""}
     </div>
     <div class="cabeza">
-      ${l.id === D.exclusivoFenix ? `<span class="sello exclusivo">${lang === "en" ? "Only at Fénix" : "Solo en Fénix · Inédito por escrito"}</span> ` : ""}${(D.recomendadosFenix || []).includes(l.id) ? `<span class="sello">✦ ${esc(x.sello)}</span>` : ""}
+      ${(D.exclusivosFenix || []).some(e => e.id === l.id) ? `<span class="sello exclusivo">${lang === "en" ? "Only at Fénix" : "Solo en Fénix"}</span> ` : ""}${(D.recomendadosFenix || []).includes(l.id) ? `<span class="sello">✦ ${esc(x.sello)}</span>` : ""}
       <h1>${esc(l.titulo)}<span class="sub">${esc(of.sub)}</span></h1>
       <p class="meta">${esc(l.autor)} · ${esc(l.anio).replace(/ /g, "\u00a0")} · ${urlCat ? `<a href="${urlCat}">${esc(x.cat[l.categoria])}</a>` : esc(x.cat[l.categoria])}</p>${otra ? `
       <p class="meta">${esc(x.tambien)}: <a href="${otraUrl}" hreflang="${otra.idioma}" lang="${otra.idioma}">${esc(otra.titulo)}</a></p>` : ""}${avisoPreventa(l, lang)}

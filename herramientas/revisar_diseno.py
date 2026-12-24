@@ -806,6 +806,9 @@ def revisar(raiz, capturas=None):
             # Él, 20-nov-2026: en la portada tiene que quedar claro que el libro es de medita.cc.
             if not pg2.evaluate("() => { const c = document.querySelector('#exclusivo'); return !!c && !!c.querySelector('a[href^=\"https://medita.cc\"]') && /medita\\.cc/.test(c.querySelector('.eyebrow')?.textContent || ''); }"):
                 fallas.append(f"exclusiva ({esquema}): el bloque no dice que las meditaciones son de medita.cc (antetítulo y enlace)")
+            # Él, 24-dic-2026: el bloque mostraba un solo tomo; van todos los de D.exclusivosFenix, con portada, título y botón.
+            if not pg2.evaluate("() => { const ids = window.FENIX.exclusivosFenix.map(x => x.id), ts = [...document.querySelectorAll('#exclusivo .tomo')]; return ids.length >= 3 && ts.length === ids.length && ts.every((e, i) => { const a = e.querySelector('a.btn.prim'); return a && a.dataset.id === ids[i] && a.offsetHeight > 0 && e.querySelector('h3').textContent.trim() && e.querySelector('.portada').offsetHeight > 0 && e.scrollWidth <= e.clientWidth + 1; }); }"):
+                fallas.append(f"exclusiva ({esquema}): el bloque del inicio no muestra todos los tomos de medita.cc")
             # Leer en línea (2-dic-2026): la ficha de la exclusiva lista sus capítulos, y cada uno es una página
             # indexable, con sus notas y sin scroll horizontal, para que Google lleve a Fénix desde una frase del libro.
             pg3 = nav.new_page(viewport={"width": 360, "height": 740}, color_scheme=esquema)
