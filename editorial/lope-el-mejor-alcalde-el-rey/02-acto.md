@@ -1443,7 +1443,7 @@ Sabia las voluntades.
 **Don Tello.**
 
 Si nunca os tomó las manos,  
-¿ Cómo puede ser que sea  
+¿Cómo puede ser que sea  
 Matrimonio?  
 
 **Sancho.**
@@ -1575,7 +1575,7 @@ Desterrados de Galicia.
 Pierdo el seso, imaginando  
 Que este no obedezca al Rey  
 Por tener cuatro vasallos.  
-Pues ¡ vive Dios!...  
+Pues ¡vive Dios!...  
 
 **Pelayo.**
 
@@ -1596,7 +1596,7 @@ Que me dio el Rey: vamos luego.
 **Sancho.**
 
 Diréle lo que ha pasado.  
-¡Ay, mi Elvira! ¡ Quién te viera!  
+¡Ay, mi Elvira! ¡Quién te viera!  
 Salid, suspiros, y en tanto  
 Que vuelvo, decid que muero  
 De amores.  

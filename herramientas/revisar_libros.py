@@ -25,6 +25,8 @@ estar al día. Cada ERROR es un defecto que ya llegó publicado:
   Niebla abría con una página legal en inglés, 2-nov-2026).
 - EPUB de una edición de Fénix: los pronombres de Dios con mayúscula solo en Él, Tú y Ti, no en
   «Su», «Le», «Tus» a media oración (regla de opusdei.org, 5-nov-2026).
+- EPUB: cada página es XML bien formado y sin restos de formato a la vista («####», «Eacute;»,
+  «[Ilustración]»; auditoría del catálogo, 24-dic-2026).
 
 Termina con «Libros listos» o con la lista de errores (código 1).
 """
@@ -39,6 +41,7 @@ import unicodedata
 import zipfile
 from collections import Counter
 from pathlib import Path
+from xml.etree import ElementTree
 
 import fitz  # PyMuPDF
 
@@ -75,7 +78,7 @@ MAYUSCULA_VIEJA = re.compile(
     r"(?!Os[ \x03]+[A-ZÁÉÍÓÚÑ])"
     # Tratamientos de cortesía (Vuestra Merced, Sus Majestades, Tu Majestad): no aluden a Dios. Lote
     # 21-dic-2026: Gracián, Gogol, Sor Juana y Abbott se devolvían por ellos.
-    r"(?!(?:Su|Sus|Tu|Vuestr[oa]s?)[ \x03]+(?i:majestad|santidad|excelencia|alteza|eminencia|señoría|ilustrísima|"
+    r"(?!(?:Su|Sus|Tu|Vuestr[oa]s?)[ \x01\x03]+(?i:majestad|santidad|excelencia|alteza|eminencia|señoría|ilustrísima|"
     r"reverencia|merced|magnificencia|paternidad|beatitud|serenidad|celsitud|grandeza|mercedes)(?:e?s)?\b)"
     # «Mí» no se marca: es la forma correcta cuando Dios habla («por Mí»), y otro «Mí» a media
     # oración casi no existe.
@@ -84,6 +87,58 @@ MAYUSCULA_VIEJA = re.compile(
     r"\b(?!-)(?! (?:respetuo|afectísim|atent|bagatele|retour))"
     r"|(?<=[a-záéíóúñ])(?:Le|Les|Lo|Te|Os|Se|Me|Nos)\b(?!-)"
 )
+
+
+RESTO_FORMATO = re.compile(r"(?<=>)\s*#{2,6} |(?<![&\w])[AEIOUaeiouNn](?:acute|grave|tilde|uml|circ);"
+                           r"|\[(?:Ilustración|Illustration)\]")
+
+
+def mal_formado(t: str) -> str:
+    """El error de XML de una página, o vacío. Las entidades HTML con nombre no cuentan."""
+    t = re.sub(r"&(?!(?:amp|lt|gt|quot|apos);)\w+;", " ", re.sub(r"(?is)<!DOCTYPE[^>]*>", "", t, count=1))
+    try:
+        ElementTree.fromstring(t.lstrip("\ufeff").encode("utf-8"))
+    except ElementTree.ParseError as e:
+        return str(e)
+    except (LookupError, ValueError):
+        return ""
+    return ""
+
+
+# Mayúsculas correctas, miradas una por una en la auditoría del 24-dic-2026: tratamientos ingleses,
+# el «Yo» como concepto, latín en redonda, un apellido. Van literales y por libro para que la regla
+# general no se afloje; lo que no está aquí se sigue rechazando.
+MAYUSCULA_VISTA = {
+    "emerson-confianza-en-si-mismo": ("el Yo originario",),
+    "moro-dialogo-sobre-la-conciencia": ("Su Gracia",),
+    "chesterton-orthodoxy-es": ("lo que es Yo y",),
+    "thompson-poemas-nuevos": ("del Yo cíclico",),
+    "chesterton-st-thomas-aquinas-es": ("Yo Soy", "No fundidos dan Yo"),
+    "vicuna-ciudad-encantada-cesares": ("Me. Gen",),
+    "alarcon-el-final-de-norma": ("Carlos Yo",),
+    "chautard-el-alma-de-todo-apostolado": ("in Me", "In Me", "Les degrés", "Tu Ipse", "y Mi resolución"),
+    "shakespeare-la-comedia-de-las-equivocaciones": ("Su Gracia", "Vuestra Gracia"),
+    "shakespeare-macbeth": ("Vuestra Gracia",),
+    "quiroga-cuentos-de-amor-de-locura-y-de-muerte": ("Su Sombra",),
+    "ercilla-la-araucana": ("por Nos", "e Nos", "cabe Nos"),
+    "hugo-los-miserables": ("Nos et res nostras",),
+    "sarmiento-recuerdos-de-provincia": ("Su Exelencia", "Su Exa"),
+    "tolstoi-guerra-y-paz": ("Su Reverendísima",),
+    "ribadeneyra-flos-sanctorum": ("in Mi. cap",),
+    "marin-del-solar-elojio-historico-manuel-vicuna": ("Su Illma",),  # Su Ilustrísima, el arzobispo
+}
+
+
+def mayusculas_viejas(tallo: str, t: str) -> list:
+    """Las mayúsculas indebidas de t, sin las ya vistas y correctas de ese libro."""
+    vistas = MAYUSCULA_VISTA.get(tallo, ())
+    def vista(m):
+        for v in vistas:
+            for o in re.finditer(r"[\s\x01\x03]+".join(map(re.escape, v.split())), t[max(0, m.start() - 40):m.end() + 40]):
+                if o.start() <= min(m.start(), 40) < o.end():
+                    return True
+        return False
+    return [m for m in MAYUSCULA_VIEJA.finditer(t) if not vista(m)]
 
 
 def texto_para_mayusculas(marcado: str) -> str:
@@ -95,7 +150,7 @@ def texto_para_mayusculas(marcado: str) -> str:
     marcado = re.sub(r"(?is)<head\b.*?</head>", "", marcado)
     marcado = re.sub(r"(?i)(<p\b[^>]*>\s*<(strong|b)\b[^>]*>[^<]{1,60}</\2>)", "\\1\0", marcado)
     marcado = re.sub(r"(?i)<(?:i|em|cite)\b[^>]*>", "\x01", marcado)
-    marcado = re.sub(r"<br\b[^>]*>|</(?:li|p|h[1-6]|div|section|ol|ul|blockquote|td|th|tr|dt|dd)>", "\0", marcado, flags=re.I)
+    marcado = re.sub(r"<br\b[^>]*>|</(?:li|p|h[1-6]|div|section|ol|ul|blockquote|figcaption|figure|td|th|tr|dt|dd)>", "\0", marcado, flags=re.I)
     texto = html.unescape(re.sub(r"<[^>]+>", "", marcado))
     # El crédito de la portada cita el cuadro por su título, a veces en otra lengua («Portada: Página
     # de apertura de Le paradis des chats», Zola, lote 21-dic-2026): no es texto del libro.
@@ -256,6 +311,12 @@ def revisar_epub(ruta: Path, creditos: dict) -> list:
             pag = nombre.rpartition("/")[2]
             if (c := CORREO.search(t)):
                 E.append(f"{pag}: correo «{c.group(0)}» en el texto (correr sin_gutenberg.py y rehacer el PDF)")
+            # Auditoría del catálogo, 24-dic-2026: una página mal formada no abre en varios lectores
+            # (Guerra y paz), y quedaban a la vista almohadillas, «Eacute;» y «[Ilustración]».
+            if nombre.endswith(".xhtml") and (roto := mal_formado(t)):
+                E.append(f"{pag}: XHTML mal formado ({roto})")
+            if (res := RESTO_FORMATO.search(t)):
+                E.append(f"{pag}: resto de formato a la vista «{re.sub(r'\s+', ' ', re.sub(r'<[^>]*>?', '', t[max(0, res.start() - 20):res.end() + 30]))}»")
             if (lit := re.search(r"\[\^", t)):
                 E.append(f"{pag}: nota sin convertir «{re.sub(r'\s+', ' ', t[max(0, lit.start() - 20):lit.start() + 40])}»")
             # Enlace Markdown crudo: «[La gitanilla](https://...)» se veía con la URL entera en las
@@ -314,7 +375,7 @@ def revisar_epub(ruta: Path, creditos: dict) -> list:
                 if nombre.endswith((".xhtml", ".html", ".htm")):
                     marcado = z.read(nombre).decode("utf-8", "replace")
                     t = texto_para_mayusculas(marcado)
-                    for m in MAYUSCULA_VIEJA.finditer(t):
+                    for m in mayusculas_viejas(ruta.stem, t):
                         divinas += 1
                         if len(ej_d) < 30:
                             ej_d.append(nombre + ": " + re.sub(r"\s+", " ", t[max(0, m.start() - 30):m.end() + 15]).replace("\x01", ""))
@@ -427,7 +488,9 @@ def bloques_para_mayusculas(pagina) -> list:
             if k:
                 previa = b["lines"][k - 1]
                 if t.endswith("-"):
-                    t = t[:-1]
+                    # La otra mitad de la palabra también es cursiva: sin quitar su marca, «Se-ñor»
+                    # quedaba «Se» suelto y salía como error (24-dic-2026).
+                    t, txt = t[:-1], txt.lstrip("\x01")
                 elif previa["bbox"][2] < derecha - holgura:
                     t += "\n"
                 else:
@@ -458,7 +521,7 @@ def revisar_pdf(ruta: Path, creditos: dict) -> list:
         casos = []
         for n, pagina in enumerate(d, 1):
             for t in bloques_para_mayusculas(pagina):
-                for m in MAYUSCULA_VIEJA.finditer(t):
+                for m in mayusculas_viejas(ruta.stem, t):
                     casos.append(f"p. {n}: " + re.sub("[\x01\x03]", "", t[max(0, m.start()-22):m.end()+18]))
         if casos:
             E.append(f"{len(casos)} posibles mayúsculas indebidas en PDF: " + "; ".join(casos[:30]))

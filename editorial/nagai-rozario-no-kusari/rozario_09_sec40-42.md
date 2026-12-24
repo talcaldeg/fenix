@@ -38,7 +38,7 @@ Pero, sin embargo...
 
 Maestro Ikeda:
 
-Quiero tener a Makoto junto a mi almohada. Quiero ver esa carita por la mañana, al mediodía y por la noche. Quiero oír su voz. Quiero que me frote los pies con sus manos suaves. A medida que se acerca, día tras día, el tiempo que me queda de vida, sea cual sea, se hace más fuerte en mí el deseo de pasar esos pocos meses y días con mi hijo, padre e hijo en una misma habitación. Que el sábado por la tarde llegue gritando: «¡Ya estoy aquí!», que el domingo por la mañana participe en la misa de la iglesia, que pase el día cuidándome, y que el lunes por la mañana, todavía de noche, salga animado diciendo: «¡Me voy!». Y cuando el ruido del primer tren que lleva a Makoto pasa y ya no se oye, a veces pienso, de pronto, que el alma de mi esposa quizá se enfade.
+Quiero tener a Makoto junto a mi almohada. Quiero ver esa carita por la mañana, al mediodía y por la noche. Quiero oír su voz. Quiero que me frote los pies con sus manos suaves. A medida que se acerca, día tras día, el tiempo que me queda de vida, sea cual sea, se hace más fuerte en mí el deseo de pasar esos pocos meses y días con mi hijo, padre e hijo en una misma habitación. Que el sábado por la tarde llegue gritando: «¡Ya estoy aquí!», que el domingo por la mañana participe en la Misa de la iglesia, que pase el día cuidándome, y que el lunes por la mañana, todavía de noche, salga animado diciendo: «¡Me voy!». Y cuando el ruido del primer tren que lleva a Makoto pasa y ya no se oye, a veces pienso, de pronto, que el alma de mi esposa quizá se enfade.
 
 ## El ratón no conoce las estrellas
 

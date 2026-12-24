@@ -8,7 +8,7 @@ Así que San Gregorio de Nysa, que vivía en Grecia el año de nuestro Señor 38
 
 Y San Jerónimo, en el *Epitafio de Paula*, matrona devotísima, la alaba de que, prosternada ante la Cruz, adoraba «lo mismo que si hubiese atentamente mirado al Señor allí pendiente».
 
-San Ambrosio, en el libro de la *Muerte de Teodosio* dice: «No el madero, sino el Rey del cielo es adorado en el madero».
+San Ambrosio, en el libro de la *Muerte de Teodosio* dice: «No el madero, sino el Rey del Cielo es adorado en el madero».
 
 San Agustín, libro II de la *Visita a los enfermos*, cap. III, dice que «la Cruz es digna de veneración, e hizo ante ella su plegaria a Jesucristo».
 

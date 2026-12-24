@@ -52,12 +52,19 @@ Las hijas de esta congregación tienen muy pocas reglas para lo exterior, poca a
 Es también necesario que esta devoción sea fuerte.
 
 1. Lo primero, para sufrir las tentaciones que jamás faltan a los que quieren verdaderamente servir a Dios.
+
 2. Fuerte para tolerar la variedad de los espíritus que se hallarán en la congregación, que es la prueba mayor que se puede ofrecer a los espíritus débiles.
+
 3. Fuerte para sufrir cada una las imperfecciones y no inquietarse por verse sujeta a ellas; porque así como es menester una humildad fuerte para no perder el ánimo, antes levantar nuestra confianza en Dios por medio de nuestras flaquezas, así es necesario un corazón valeroso para emprender la corrección y perfecta enmienda.
+
 4. Fuerte para combatir sus imperfecciones.
+
 5. Fuerte para despreciar las palabras y juicios del mundo, que jamás deja de contradecir los institutos píos, particularmente al principio.
+
 6. Fuerte para mantenerse independiente de las aficiones, amistades o inclinaciones particulares, para no vivir según ellas, sino según la luz de verdadera piedad.
+
 7. Fuerte para desasirse de las ternuras, dulzuras, consolaciones, que provienen tanto de Dios como de las criaturas, para no dejarse llevar de ellas.
+
 8. Fuerte para sustentar una guerra continua contra nuestras malas inclinaciones, humores, hábitos y propensiones.
 
 Conviene finalmente que sea generosa para no espantarse de las dificultades, antes engrandecer el ánimo con ellas; porque, como dice san Bernardo, poco valor tiene aquel a quien no le crece el corazón entre las penas y contradicciones. Generosa para aspirar al más alto punto de la perfección cristiana, no obstante todas las imperfecciones y flaquezas presentes, apoyándose con perfecta confianza en la misericordia divina, a ejemplo de aquella que decía a su amado: «Tiradme, correremos tras vos al olor de vuestros ungüentos».[^cant1] Como si dijera: «Por mí misma soy inmoble; pero si vos me tiráis, yo correré». El divino amante de nuestras almas nos deja muchas veces como ligados en nuestras miserias, para que sepamos que nuestra libertad procede de Él, para que cuando la tengamos la estimemos como don preciso de su bondad.

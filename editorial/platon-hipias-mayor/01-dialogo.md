@@ -108,7 +108,7 @@ No, yo no lo creo.
 
 **Sócrates**
 
-¿Lacedemonia no está gobernada por,buenas leyes?
+¿Lacedemonia no está gobernada por, buenas leyes?
 
 **Hipias**
 
@@ -1174,7 +1174,7 @@ Sí.
 
 **Sócrates**
 
-En igual forma, el placer del oído no es bello porque se goza por el oído; de otra manera el placer de la vista no podría llamársele bello, puesto que no goza por el oído. ¿No confesaremos, Hipias,que un hombre que se explica así, habla racionalmente?
+En igual forma, el placer del oído no es bello porque se goza por el oído; de otra manera el placer de la vista no podría llamársele bello, puesto que no goza por el oído. ¿No confesaremos, Hipias, que un hombre que se explica así, habla racionalmente?
 
 **Hipias**
 

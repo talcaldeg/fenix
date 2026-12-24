@@ -1,6 +1,6 @@
 ## Humildad
 
-El nombre de bautismo de Makoto es Diego Kisai, ¿verdad? San Diego Kisai fue uno de los veintiséis santos mártires de Japón, el que murió mártir aquí en Nagasaki, en la colina de Nishizaka, el 5 de febrero del año 2 de Keichō (1597). Aunque se los llama los veintiséis santos, dentro de Japón los conocen pocos; como la Iglesia católica de todo el mundo celebra su fiesta cada 5 de febrero, son más famosos en el extranjero. Quizá sean, de todos los japoneses de antes y de ahora, los más conocidos. Porque los europeos, por la valerosa conducta de aquellos veintiséis mártires, supieron que los japoneses son un pueblo valiente.
+El nombre de Bautismo de Makoto es Diego Kisai, ¿verdad? San Diego Kisai fue uno de los veintiséis santos mártires de Japón, el que murió mártir aquí en Nagasaki, en la colina de Nishizaka, el 5 de febrero del año 2 de Keichō (1597). Aunque se los llama los veintiséis santos, dentro de Japón los conocen pocos; como la Iglesia católica de todo el mundo celebra su fiesta cada 5 de febrero, son más famosos en el extranjero. Quizá sean, de todos los japoneses de antes y de ahora, los más conocidos. Porque los europeos, por la valerosa conducta de aquellos veintiséis mártires, supieron que los japoneses son un pueblo valiente.
 
 Ahora bien, de este san Diego Kisai no se sabe nada más que esto: que nació en Bizen, que entró en la Compañía de Jesús y trabajaba como portero de la iglesia, y que murió a los sesenta y cuatro años, el más anciano de los veintiséis. Mientras vivió, no debió de ser nada famoso en la sociedad. ¿Por qué será que un viejecito así fue elevado al rango de santo, la mayor gloria a que puede llegar un hombre, y que las personas de buena voluntad de todo el mundo celebran una fiesta en su memoria?
 
@@ -14,7 +14,7 @@ Pero, por diversas circunstancias, la ejecución general no se llevó a cabo, y 
 
 Esta gente creía rectamente desde hacía tiempo en la doctrina de Dios y, dentro de lo que alcanzaba cada uno, aunque en pequeño, se esforzaba siempre en el camino de la perfección. Quienes los rodeaban los reconocían como creyentes sin una sola falta, pero no hacían ninguna gran obra de caridad que dejara boquiabierto al mundo, ni donaban cientos de monedas de oro a la Iglesia, ni se encargaban en las celebraciones de la Iglesia de ningún papel que llamara la atención; es decir, a los ojos de los hombres no se los veía muy grandes. Ellos mismos, cuando oyeron el rumor de la ejecución general de los cristianos, aunque habían resuelto aceptar el martirio, temían, débiles como eran, no poder soportar hasta el final tormentos tan terribles, y llegaron a pedir una ayuda especial de Dios. Estaban lejos de pensar en la gloria de ser santos, y tampoco tenían la seguridad de poder tener un final brillante que llamara la atención. Eran gente débil que solo rezaba, mirando a Dios: «Ayúdanos».
 
-Pero a los que son elevados al rango de santos Dios los veía con claridad. Eran personas que acumulaban en el cielo un tesoro escondido.[^ed2] Eran personas que practicaban sin cesar buenas obras que no llamaban la atención.
+Pero a los que son elevados al rango de santos Dios los veía con claridad. Eran personas que acumulaban en el Cielo un tesoro escondido.[^ed2] Eran personas que practicaban sin cesar buenas obras que no llamaban la atención.
 
 Las palabras de Jesús:
 

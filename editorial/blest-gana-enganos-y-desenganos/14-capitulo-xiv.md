@@ -2,19 +2,19 @@
 
 Dejemos a Ismael en su precipitada marcha y volvamos a Laura, que la sucesion natural de los incidentes de esta historia nos ha hecho abandonar por algún tiempo, y para ponerla al nivel de los Jemas personajes de nuestra escena retrocedamos a la noche de la tertulia de Clara, dando una rápida ojeada al estado de su alma desde aquella ¿poca hasta el momento de la revelacion hecha por Elisa a Ismael.
 
-Como han visto muestros lectores, Lanr: siguió los movimientos de Ismael, que a instancias de Clara se preparaba a cantar. Las primeras notas de la voz del joven, para ella de una armonia celeste, habían caido sobre su alma ulcerada por largos pesares vivificando sus recuerdos y alentando desterradas esperanzas. Laura vivió en los días pasados con ese vigor con que el alma se reparte sobre todas las escenas felices de la vida recibiendo de cada una de ellas doble placer que el que entonces recibiera, pues a la ficcion del goce se añade el poder de embellecerlos a medida del deseo. El brusco cambio de palabras hecho por Ismael en el romance, y su voz vibrando con amargo reproche, la hirieron en medio del poema de sus reminiscencias produciendo en ella una de esas reacciones violentas que destrozan a los fuertes y que en las débiles organizaciones infunden el mas completo desaliento.
+Como han visto nuestros lectores, Lanr: siguió los movimientos de Ismael, que a instancias de Clara se preparaba a cantar. Las primeras notas de la voz del joven, para ella de una armonia celeste, habían caido sobre su alma ulcerada por largos pesares vivificando sus recuerdos y alentando desterradas esperanzas. Laura vivió en los días pasados con ese vigor con que el alma se reparte sobre todas las escenas felices de la vida recibiendo de cada una de ellas doble placer que el que entonces recibiera, pues a la ficcion del goce se añade el poder de embellecerlos a medida del deseo. El brusco cambio de palabras hecho por Ismael en el romance, y su voz vibrando con amargo reproche, la hirieron en medio del poema de sus reminiscencias produciendo en ella una de esas reacciones violentas que destrozan a los fuertes y que en las débiles organizaciones infunden el mas completo desaliento.
 
-A tan funesto golpe suceció un horrible despertar.
+A tan funesto golpe sucedió un horrible despertar.
 
 Laura, al cabo de poco tiempo, supo que las visitas de Ismacl a Elisa se hacían mas frecuentes cada día: con esta noticia, y la voz que por el pueblo circulaba del enlace de los dos jóvenes, sus últimas esperanzas principiaron a abandonarla. Clara fue para ella entonces el único consuelo, el solo corazón amigo donde saciar el deseo que todos los que sufren esperimentan de confiar a otros sus pesares. La historia de su amor fue repetida a la amiga con toda la sinceridad y confianza del infortunio: sus aspiraciones fatalmente combatidas por sn contrario destino; los horrores de la ausencia y de la incertidumbre; las esperanzas de felicidad engañadas; toda la série de sus amarguras, en fin, fue confiada por ella de manera a hacer verter torrentes de lágrimas a su amante compañera.
 
 Clara formó el plan de revelar todo a Ismael, y hemos visto que el éxito había sobrepasado sus deseos,
 
-Laura, prevenida de la marcha de los acontecimientos, esperaba a Clara con el ansia de un prisionero que desde el fondo de su calabozo alcanza a oír los gritos de los amotinados que intentan salvarlo: cada hora era un siglo para ella, porque cada hora encerraba un deseo. Por fin, Clara la anunció la entrevista que nuestros leciores conocen; mas sin poder comunicarla nada de positivo sobre ella. Esto hizo que cuando Ismael se despedia de Elisa, Laura había pasado ya por las innumerables transiciones que ajitan al espíritu cuando se espera alguna decision importante. Su imajinación había subido penosamente la resbaladiza escala de las probabilidades, en la que a todo momento se está a riesgo de perder el equilibrio y perder el camino ganado a duras penas: su corazón, como una persona que vá ahogándose, se sumerjia en dolorosas dudas y reaparecia después a la superficie segun el capricho de sus ajitadas reflexiones.
+Laura, prevenida de la marcha de los acontecimientos, esperaba a Clara con el ansia de un prisionero que desde el fondo de su calabozo alcanza a oír los gritos de los amotinados que intentan salvarlo: cada hora era un siglo para ella, porque cada hora encerraba un deseo. Por fin, Clara la anunció la entrevista que nuestros lectores conocen; mas sin poder comunicarla nada de positivo sobre ella. Esto hizo que cuando Ismael se despedia de Elisa, Laura había pasado ya por las innumerables transiciones que ajitan al espíritu cuando se espera alguna decision importante. Su imajinación había subido penosamente la resbaladiza escala de las probabilidades, en la que a todo momento se está a riesgo de perder el equilibrio y perder el camino ganado a duras penas: su corazón, como una persona que vá ahogándose, se sumerjia en dolorosas dudas y reaparecia después a la superficie segun el capricho de sus ajitadas reflexiones.
 
 Cuando Ismael llegaba a la puerta de su casa, la joven, sintiendo sus fuerzas agotadas en tan desastrosa lucha, se había dejado caer sobre una poltrona, palpitante, pálida y abatida bajo el peso de sus azarosos cuidados. Los nervios, esta alma fisica de la mujer, si nos es permitido llamar así la parte de su organizacion mas delicada e impresionable que tan poderosamente influye sobre las demas; los nervios, decimos, ejercian su imperio sobre el cuerpo agoviado, haciéndolo caer en una especie de letargo para el cual el sufrimiento pierde su terrible poder: una grande y completa alegría era solamente capaz de conmover en aquel instante sus agotadas sensaciones,
 
-Entre tanto Ismael, al atravesar el patio de la casa creía ver en cada puerta la aterradora recomendacion escrita en las puertas del infierno del Dante. Su corazón se reprochaba como un crimen sus antiguas sospechas, y no obstante que Clara acababa de asegurarle que estaba de antemano perdonado, Ismacl se decía que el amor de Laura no habría podido resistir a la dnra y larga prueba a que había estado sometido.
+Entre tanto Ismael, al atravesar el patio de la casa creía ver en cada puerta la aterradora recomendacion escrita en las puertas del infierno del Dante. Su corazón se reprochaba como un crimen sus antiguas sospechas, y no obstante que Clara acababa de asegurarle que estaba de antemano perdonado, Ismacl se decía que el amor de Laura no habría podido resistir a la dura y larga prueba a que había estado sometido.
 
 En esta disposicion de ánimo Ismael se presentó a la puerta del cuarto de Laura.
 
@@ -28,7 +28,7 @@ sus brazos como buscando un apoyo, y el joven, con la velocidad del rayo, se pre
 
 Y estas palabras resonaron con acento de tan rendida y amorosa súplica, con tan suave y apasionada armonia, que la desfallecida Laura fijó en él sus grandes ojos como un niño que no comprende lo que oye, alzolos en seguida al cielo, cual si buscara en su alma el recuerdo de aquella voz melodiosa, y estrechando convulsivamente la mano de Ismael, esclamó con voz apagada pero cariñosa;
 
-«¡ Ismael! Ismael adorado!»
+«¡Ismael! Ismael adorado!»
 
 «Cuatro meses después de los acontecimientos que llevamos referidos, las puertas de la iglesia del Cármen-Bajo de Santiago se hallaban abiertas de par en par, y el patio de entrada ocupado por varias personas, en las que, observando los trajes, se habría podido conocer cierto aire de fiesta inusitado en un día martes, día en que pasó la escena a que convidamos al lector».
 
@@ -52,7 +52,7 @@ Marcos no dio respuesta alguna y afectó buscar con la vista a alguien entre los
 
 «Pero en fin, preguntó el segundo interlocutor, ¿es bonita? ¿es fea?»
 
-«Así, así, dijo Marcos continnando su finjida pesquisa».
+«Así, así, dijo Marcos continuando su finjida pesquisa».
 
 «£Si es fea, esclamó el rubio, está en su derecho y nadie irá a preguntarla los motivos que tiene para encerrarse. Si es bonita, ah, entonces las cosas varian: hai algo oculto, algún misterio que seria mui curioso saber ¿no es así Roberto?»
 
@@ -62,7 +62,7 @@ Marcos no dio respuesta alguna y afectó buscar con la vista a alguien entre los
 
 «Poco a poco, replicó Roberto; la persona que me lo ha dicho es un su pariente que vive en Rancagua y que podemos llamar, pues desde aquí lo diviso».
 
-Marcos bajó la cabeza petrificado con la amenaza del testigo; mas un coche que en aquel instante paró delante de la pnerta vino felizmente a su socorro, pues dejando a sus dos amigos se dirijió a recibir las personas que en él venían.
+Marcos bajó la cabeza petrificado con la amenaza del testigo; mas un coche que en aquel instante paró delante de la puerta vino felizmente a su socorro, pues dejando a sus dos amigos se dirijió a recibir las personas que en él venían.
 
 La puerta del coche se abrió para dar paso a un joven vestido con esmerada elegancia, el que ofreció sa mano a una mujer que pareció no tocar el suelo hasta hallarse al lado de su compañero.
 
@@ -88,13 +88,13 @@ Los tres entraron a una pequeña pieza: algunos momentos reinó entre ellos el m
 
 «¿Y nada sc ha conseguido? dijo la niña dirijiéndose a Marcos».
 
-. Nada, Laura, contestó este con tristeza; imposible ha sido hacerla cambiar de resolución; siempre contesta que su deseo es jrrevocable.
+. Nada, Laura, contestó este con tristeza; imposible ha sido hacerla cambiar de resolución; siempre contesta que su deseo es irrevocable.
 
 «¡Pobre Elisa! murmuró ella».
 
 Los tres volvieron a quedar en silencio, hasta que viendo un gran movimiento entre las personas que allí había salieron del cuarto y atravesando el patio entraron a la iglesia.
 
-Los altares resplandecian con mil luces, y el incienso, en ondas perfumadas, jiraba en torno de las desiertas naves. Todos al entrar, preoeupados con la ceremonia que esperaban, sintieron ese aire frío que baña el rostro cuando se penetra en los panteones. La triste idea del olvido heló todos aquellos corazones indiferentes un momento antes, y todos, dispersándose en diferentes direcciones, cayeron en esc recojimiento relijioso, mezcla de adoracion a Dios, de doradas reminicencias y de temor a la muerte.
+Los altares resplandecian con mil luces, y el incienso, en ondas perfumadas, jiraba en torno de las desiertas naves. Todos al entrar, preocupados con la ceremonia que esperaban, sintieron ese aire frío que baña el rostro cuando se penetra en los panteones. La triste idea del olvido heló todos aquellos corazones indiferentes un momento antes, y todos, dispersándose en diferentes direcciones, cayeron en esc recojimiento relijioso, mezcla de adoracion a Dios, de doradas reminicencias y de temor a la muerte.
 
 Nuestros tres amigos, Laura, Ismael y Marcos, se habían colocado en un lugar desde donde podían perfectamente ver cuanto pasaba.
 

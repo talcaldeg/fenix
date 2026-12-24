@@ -232,7 +232,7 @@
 
 **TEETETES.** Yo no lo sé, Sócrates, y solo puedo decir lo que en mí pasa.
 
-**SÓCRATES.** Pues bien, pobre inocente, ¿ no has oído decir que yo soy hijo de Fenarete, partera muy hábil y de mucha nombradía?
+**SÓCRATES.** Pues bien, pobre inocente, ¿no has oído decir que yo soy hijo de Fenarete, partera muy hábil y de mucha nombradía?
 
 **TEETETES.** Sí, lo he oído.
 
@@ -784,7 +784,7 @@ Recuerda lo que ya se dijo antes: que los alimentos parecen y son amargos al enf
 
 **TEODORO.** Parece que es un resultado necesario de la opinión de Protágoras.
 
-**SÓCRATES.** Con respecto a Protágoras mismo, si no hubiera creído que el hombre es la medida de todas las cosas, y si el pueblo no lo creyese tampoco, como de hecho no lo cree, ¿ no sería una consecuencia necesaria que la verdad, tal como la ha definido, no existe para nadie? Y si ha sido de esta opinión, y la multitud cree lo contrario, ¿no observas, en primer lugar, que tanto como el número de los que son de la opinión del pueblo supere al de sus partidarios, otro tanto la verdad, tal como él la entiende, debe no existir más bien que existir?
+**SÓCRATES.** Con respecto a Protágoras mismo, si no hubiera creído que el hombre es la medida de todas las cosas, y si el pueblo no lo creyese tampoco, como de hecho no lo cree, ¿no sería una consecuencia necesaria que la verdad, tal como la ha definido, no existe para nadie? Y si ha sido de esta opinión, y la multitud cree lo contrario, ¿no observas, en primer lugar, que tanto como el número de los que son de la opinión del pueblo supere al de sus partidarios, otro tanto la verdad, tal como él la entiende, debe no existir más bien que existir?
 
 **TEODORO.** Eso es incontestable, y existe o no existe según la opinión de cada cual.
 
@@ -972,7 +972,7 @@ Recuerda lo que ya se dijo antes: que los alimentos parecen y son amargos al enf
 
 **TEODORO.** Sí.
 
-**SÓCRATES.** Pero como esto no es una cosa estable, ni lo que aparece blanco subsiste blanco, sino que, por el contrario. hay un continuo cambio en este concepto, de suerte que la blancura misma pasa y se hace otro color, temerosa de que se la sorprenda en un estado fijo, ¿«s posible dar nunca a color alguno un nombre conveniente, de modo que no sea posible el engaño ?
+**SÓCRATES.** Pero como esto no es una cosa estable, ni lo que aparece blanco subsiste blanco, sino que, por el contrario. hay un continuo cambio en este concepto, de suerte que la blancura misma pasa y se hace otro color, temerosa de que se la sorprenda en un estado fijo, ¿«s posible dar nunca a color alguno un nombre conveniente, de modo que no sea posible el engaño?
 
 **TEODORO.** ¿Qué medio hay, Sócrates, para determinar el color ni ninguna otra cualidad semejante, puesto que pasando sin cesar, escapa a la palabra con que se la quiere coger y precisar?
 
@@ -1006,7 +1006,7 @@ Recuerda lo que ya se dijo antes: que los alimentos parecen y son amargos al enf
 
 **TEETETES.** Nada de eso, Teodoro; seguid hasta que Sócrates y tú hayáis discutido la opinión de los que dicen que todo está en reposo, seg-unos propusisteis antes.
 
-**TEODORO.** ¿Qué? ¡Teetetes, tú, tan joven, das lecciones de injusticia a los ancianos, enseñándoles a violar sus compromisos ! Prepárate a responder a Sócrates sobre lo que resta por decir.
+**TEODORO.** ¿Qué? ¡Teetetes, tú, tan joven, das lecciones de injusticia a los ancianos, enseñándoles a violar sus compromisos! Prepárate a responder a Sócrates sobre lo que resta por decir.
 
 **TEETETES.** Con mucho gusto, si Sócrates lo consiente. Hubiera oído, sin embargo, con el mayor placer lo que pensáis sobre esta materia.
 

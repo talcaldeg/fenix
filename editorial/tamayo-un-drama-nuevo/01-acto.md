@@ -770,7 +770,7 @@ Y ¿por qué es raro? vamos a ver.
 
 **Yorick.**
 
-Parecía lo más natural que te disgustase perder la ocasión de alcanzar un nuevo triunfo, y que en cambio yO...
+Parecía lo más natural que te disgustase perder la ocasión de alcanzar un nuevo triunfo, y que en cambio yo...
 
 **Walton.**
 

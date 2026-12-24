@@ -182,7 +182,7 @@ Hasta que no salga, no estoy en mí. ¡Cuánto le quiero a este señor Fígaro! 
 
 **Juan Avispa.** Señor, yo estaba… ah, ah, aah.
 
-**Don Bartolo.** Maquinando alguna diablura, regularmente. ¿No le abriste tú la puerta ? ¿no le hablaste?
+**Don Bartolo.** Maquinando alguna diablura, regularmente. ¿No le abriste tú la puerta? ¿no le hablaste?
 
 **Juan Avispa.** Sí le hablé: como que él me dijo que yo estaba entrecadente, según él decía; y sí debía decir verdad, porque me hizo tomar una medecina, y conforme me iba diciendo que así me pondría bueno, me comencé a poner tan malo, con unos dolores y unos esperezos y un hormigueo por aquí y por aquí y por acá… ah, ah, ah.
 
@@ -246,13 +246,13 @@ Hasta que no salga, no estoy en mí. ¡Cuánto le quiero a este señor Fígaro! 
 
 **Don Basilio.** En la plaza de Santo Tomás vive y sale disfrazado todos los días. Ayer mañana le vieron entrar en la Lonja de Mercaderes, y por la tarde en la casa de Pilatos.
 
-**Don Bartolo.** ¡Diantre ! No hay duda; ese es negocio que me concierne. ¿Qué haríamos?
+**Don Bartolo.** ¡Diantre! No hay duda; ese es negocio que me concierne. ¿Qué haríamos?
 
 **Don Basilio.** Si fuese un cualquiera, fácil era quitar el estorbo de en medio.
 
 **Don Bartolo.** Sí, encargando a un gitano que le esperase una noche tras de una esquina, y le partiese la cara…
 
-**Don Basilio.** ¡Bone Deus ! ¡Comprometerse! Si fuera calumniarle, denunciarle a la Inquisición, ponerle a la sombra por toda su vida, eso vaya, concedo.
+**Don Basilio.** ¡Bone Deus! ¡Comprometerse! Si fuera calumniarle, denunciarle a la Inquisición, ponerle a la sombra por toda su vida, eso vaya, concedo.
 
 **Don Bartolo.** ¡Raro modo de deshacerse de un hombre!
 

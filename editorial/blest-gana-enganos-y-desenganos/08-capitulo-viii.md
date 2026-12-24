@@ -14,9 +14,9 @@ Laura por toda respuesta puso el dedo sobre su boca a la manera de la heroína d
 
 «Creo, dijo ella sonriéndose, haber concluido con Vd, tratados de silencio mútuo sobre ese punto».
 
-«Bien está, Vd. puede callarse, repliqué, porque en cuanto a mí veo que es un esfuerzo imposible. Los enamorados, Laura, son como los devotos que siempre invocan al santo de su devocion especial: nosotros debemos precisamente hablar del poder supremo a que obedecemos, so pena de decirselo en alta voz % las paredes de nuestro cuarto, Por lo demas, ¿ho me he sometido con heroico valor a la condicion de esperar ilimitadamente?»
+«Bien está, Vd. puede callarse, repliqué, porque en cuanto a mí veo que es un esfuerzo imposible. Los enamorados, Laura, son como los devotos que siempre invocan al santo de su devocion especial: nosotros debemos precisamente hablar del poder supremo a que obedecemos, so pena de decirselo en alta voz % las paredes de nuestro cuarto. Por lo demas, ¿ho me he sometido con heroico valor a la condicion de esperar ilimitadamente?»
 
-«Es cierto y por ello le doi a Vd. mil graetas, contestó Laura, mirándome enternecida».
+«Es cierto y por ello le doi a Vd. mil gracias, contestó Laura, mirándome enternecida».
 
 Entonces la repetí con la porfia propia de los que aman, los innumerables juramentos de mi amor inestinguible, contentándome con la aprobacion de sus ojos. Tantas reiteradas protestas ¿nacen del temor de nuestra frajilidad o del deseo de infundir en la que amamos una pasión igual a la nuestra? Pal yez de uno y otro: ello es cierto que oyendo la conversación de dos amantes se creeria que Jos juramentos son la moneda con que compran el afecto, tal es el empeño que ponen en ofrecerlos aun cuando ninguno dude de la constancia.
 
@@ -28,19 +28,19 @@ enamorados, seres sublimes que en cada suspiro quieren gastar la fuerza de toda 
 
 «Bajo mi cubierta, me dijo presentándome un papel, tu padre te ha enviado esta carta».
 
-El tono de mi tío me hizo temblar, llenán«lome de funestos presentimientos que por mi mal debian realizarse: la carta me anunciaba
+El tono de mi tío me hizo temblar, llenándome de funestos presentimientos que por mi mal debian realizarse: la carta me anunciaba
 
-ama grave enfermedad de mi madre, llamán«lome a Santiago.
+ama grave enfermedad de mi madre, llamándome a Santiago.
 
 Ah! tendré que dejarla, pensé al momento, con ese sordo egoismo con que el hombre enamorado pesa cuanto puede serle contrario, y al considerar aquella esclamacion, vi con espanto que el amor en los corazones nuevos es una barrera de granito ante la cual se estrellan con agotada fuerza los afectos mas santos de la vida. Dos lágrimas quemantes rodaron sobre mis mejillas encendidas por la fiebre, que, con la rapidez del rayo, ataca a los hombres colocados en una alternativa desesperante. Inmediatamente se operó en mi espíritu una de «aquellas metamórfosis, hijas tan solo del amor, transiciones instantáneas que sacuden el corazón circundándolo de sangre hirviente quelo sofoca, o.abandonándolo
 
-al hielo de un fatigoso desaliento: los celos, espantoso desórdew del cerebro que Shakspeare ha personificado en el cobrizo rostro de Otelo, despertaron en mi pecho, con envenenado aliento, la horrible falanje de sospechas que dormitan en el fondo de todo corazón y que acuden entonces como los demonios el día del sábado: pensé al momento en las frecuentes conversaciones de Laura con aquel joven que desde el día de mi llegada miré como un enemigo; recordé la comcidencia de los paseos a la playa con la interrupcion de las visitas de Adriano y el aparte de ambos al separarse en la tarde. Todas estas reminiscencias se presentaron a mi memoria iluminadas por el rojizo resplandor de esa hoguera que la rabia enciende en los que al ver desvanecidas sus creencias, se consideran heridos en su orgullo.
+al hielo de un fatigoso desaliento: los celos, espantoso desórden del cerebro que Shakspeare ha personificado en el cobrizo rostro de Otelo, despertaron en mi pecho, con envenenado aliento, la horrible falanje de sospechas que dormitan en el fondo de todo corazón y que acuden entonces como los demonios el día del sábado: pensé al momento en las frecuentes conversaciones de Laura con aquel joven que desde el día de mi llegada miré como un enemigo; recordé la comcidencia de los paseos a la playa con la interrupcion de las visitas de Adriano y el aparte de ambos al separarse en la tarde. Todas estas reminiscencias se presentaron a mi memoria iluminadas por el rojizo resplandor de esa hoguera que la rabia enciende en los que al ver desvanecidas sus creencias, se consideran heridos en su orgullo.
 
 «¿Qué otro motivo, me pregunté, puede haberla obligado a sufrir mi amor sino el miedo de un enemigo? Ademas, sus palabras, su finjido misterio, ¿no me revelan una mujer que, temiendo desesperar, acepta a medias por no comprometerse demasiado?»
 
 La lójica ciega y violenta del amor, que siempre tiende hacia la exajeracion, me mostraba a mis propios ojos como el juguete de una intriga burlesca, en la que Laura me prometia su corazón como se dá un dulce a un niño incómodo para hacerlo callar: si mi tío no hubiese entrado en aquel instante, tal vez siguiendo la resbaladiza pendiente de mis raciocinios, habría llegado a persuadirme de haberla oído jurando amor a xi rival,
 
-«De modo, me dijo mi tío, como siguiendo el hilo de una conversación interrumpida, que tu madre se haila, enferma de bastante gravedad».
+«De modo, me dijo mi tío, como siguiendo el hilo de una conversación interrumpida, que tu madre se halla, enferma de bastante gravedad».
 
 «En efecto, contesté sombrío, por la carta que he recibido parece un ataque sério,»
 
@@ -60,7 +60,7 @@ Llegado a la pieza en que todas las noches nos reuníamos, mi primer cuidado fue
 
 «¿Qué hai en Vd., me preguntó ella, que desde esta tarde ha cambiado completamente?»
 
-«Es que al separarme de Vd., la dije, no ereía que me aguardaba una doble desgracia....»
+«Es que al separarme de Vd., la dije, no creía que me aguardaba una doble desgracia....»
 
 «¡Qué ha sucedido? esclamó Laura interrumpiéndome y palideciendo notablemente».
 
@@ -70,7 +70,7 @@ El tono y la esclamacion calmaron como por encanto mis sospechas: al contemplar 
 
 Me callé un momento esperando una respuesta; mas Laura sin contestar bajó los ojos, donde creí divisar fojitivas lágrimas.
 
-«Vd., Laura, prosegui, comprenderá cuánto sufro con este viaje inevitable, que me arrebata la felicidad cuando apenas entraba en posesion de ella. Herido por otra parte en uno de los afectos mas delicados: el amor a los padres, que desde los primeros años de la vida se anida en nuestro pecho, me hallo verdadoramente sin fuerzas contra tamaña desgracia».
+«Vd., Laura, prosegui, comprenderá cuánto sufro con este viaje inevitable, que me arrebata la felicidad cuando apenas entraba en posesion de ella. Herido por otra parte en uno de los afectos mas delicados: el amor a los padres, que desde los primeros años de la vida se anida en nuestro pecho, me hallo verdaderamente sin fuerzas contra tamaña desgracia».
 
 «Tal vez, dijo ella, no sea mas que una enfermedad pasajera y en tal caso Vd. puede volver».
 
@@ -78,7 +78,7 @@ Me callé un momento esperando una respuesta; mas Laura sin contestar bajó los 
 
 «Y sé también; Ismael, replicó Laura, que Vd. es noble y que su pobreza será corta mientras Vd. sea su apoyo: Vd. es joven y tiene un inmenso porvenir; váyase y cuente siempre con nuestros recuerdos. '»
 
-La voz de Laura, al decir estas últimas palabras, me pareció comprimir los sollozos que avudaban su garganta; sus lábios temblabau levemente y sus mejillas se cubrieron de palidez.
+La voz de Laura, al decir estas últimas palabras, me pareció comprimir los sollozos que anudaban su garganta; sus lábios temblaban levemente y sus mejillas se cubrieron de palidez.
 
 «Vd. me ofrece un triste consuelo, la dije con amargura; con la seguridad de su amor me alejaria alegre porque iria acompañado de una esperanza; la memoria no hace un gran esfuerzo en recordar las personas que se han conocido, y es fácil cuando no se ama brindar la amistad que cumple con la política: por otra parte, Vd. habla en nombre de todos y yo he venido a despedirme de Vd. sola».
 
@@ -108,7 +108,7 @@ Por otra parte, mi caprichoso espíritu se acomodaba tan bien con la union moral
 
 la mañana, disiparon el hielo de mis negras sospechas, y con la prontitud con que en algunas imajinaciones se suceden la mas distintas perspectivas, divisé de nuevo, surjiendo
 
-de los presentimientos fatalistas que me asistian al llegar a Constitución, un pauorama distinto de mi vida, luminoso y festivo como un día de primavera.
+de los presentimientos fatalistas que me asistian al llegar a Constitución, un panorama distinto de mi vida, luminoso y festivo como un día de primavera.
 
 «En adelante, Laura, mi porvenir depende de Vd., la dije al despedirme. Miro nuestro amor como un vínculo sagrado, libre de mezquinas preocupaciones y al abrigo de los vulgares contrastes de la distancia y el tiempo. Como creo no poder salir de Santiago, cuento con su promesa».
 
@@ -116,4 +116,4 @@ de los presentimientos fatalistas que me asistian al llegar a Constitución, un 
 
 Estas fueron las últimas palabras afectuosas que oí de su boca; palabras que me daban fuerzas para sobrellevar los males de la ausencia, la que consideré como un tiempo de prueba a que el destino quería sujetarme por haberme dado tan completa y repentina felicidad.
 
-Solo al despedirme de las demas personas que se hallaban en la sala noté que mi tío se había retirado. Tomé mi sombrero; diría Laura una mirada en la que por última vez la juré un amor invariable, y salí con las láorimas en los ojos, sintiéudome ya desfallecer con la idea de no verla al día siguiente.
+Solo al despedirme de las demas personas que se hallaban en la sala noté que mi tío se había retirado. Tomé mi sombrero; diría Laura una mirada en la que por última vez la juré un amor invariable, y salí con las lágrimas en los ojos, sintiéudome ya desfallecer con la idea de no verla al día siguiente.

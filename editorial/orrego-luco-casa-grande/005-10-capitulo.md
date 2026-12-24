@@ -18,7 +18,7 @@ Gabriela, acompañada de Ángel, se había sentado en banco rústico, cerca de u
 
 «—Mañana temprano me alejaré de aquí, en donde he pasado unos días que no se borrarán de mi memoria mientras viva, así como no se podrá borrar de mi alma la Noche-Buena del bautizo de la muñeca». Y luego, por asociación de ideas, Ángel agregó ligeramente: «... ¡Esta Magda tiene unas ocurrencias tan divertidas! y cuando se junta con Javier son impagables...
 
-«¡ Qué buena pareja hubieran hecho!
+«¡Qué buena pareja hubieran hecho!
 
 -«¡Así es... pero papá no ha querido. Ella *también* ha tenido su contratiempo», exclamó Gabriela con voz dolorosa.
 

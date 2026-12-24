@@ -1495,7 +1495,7 @@ Esto es hecho. ¡Ah, triste viejo!
 Desventurado, ¿qué aguardo?
 
 **PATRICIO**  
-¿Es verdad , señor Belardo?
+¿Es verdad, señor Belardo?
 
 **BELARDO**  
 Hijo, en tus manos lo dejo.  

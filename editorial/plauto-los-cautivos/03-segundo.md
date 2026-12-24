@@ -124,7 +124,7 @@
 
 **Filócrates.** ¿Avaro? No hay otro como él. Cuando sacrifica a su genio se vale para la libación de vasos Samios, porque teme que el Genio se los robe. Imagina tú si se fiará de otros.
 
-**Hegión.** Ahora quiero hacer algunas preguntas a este otro. *(A Tyndaro.)* Filócrates, este esclavo tuyo me ha hablado como debe hacerlo un hombre de verdad, Ya sé de qué familia eres. Él me lo ha confesado. También a ti te estará bien el confesarlo. Pero ya sabes que estoy al cabo de todo.
+**Hegión.** Ahora quiero hacer algunas preguntas a este otro. *(A Tyndaro.)* Filócrates, este esclavo tuyo me ha hablado como debe hacerlo un hombre de verdad. Ya sé de qué familia eres. Él me lo ha confesado. También a ti te estará bien el confesarlo. Pero ya sabes que estoy al cabo de todo.
 
 **Tyndaro.** Hizo como quien es, en descubrirte la verdad ¡oh Hegión! aunque yo quería ocultar mi nobleza, familia y riquezas. Pero ya que he perdido la patria y la libertad, ni a él ni a ti os temo. La fuerza de los enemigos igualó mi suerte con la suya. Antes no se atrevía a ofenderme ni de palabra. Ahora me ofende de hecho. ¿Pero qué quieres? Esta es la fortuna que dirige a su arbitrio las cosas humanas. De libre me hizo esclavo; de la cumbre me bajó a lo profundo. Yo, que antes solía mandar, ahora obedezco, y ciertamente que si mi dueño se pareciera a mí cuando yo mandaba, no tendría que temer yo injusticia ni afrenta alguna. Hegión, esto tenía que decirte si es que no lo llevas a mal.
 

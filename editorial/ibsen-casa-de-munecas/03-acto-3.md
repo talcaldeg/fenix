@@ -188,7 +188,7 @@ Dos pueden salvarse mejor que cada uno por sí solo.
 
 **Señora Linde**
 
-Yo necesito trabajar para poder soportar la vida. Desde niña he trabajado constantemente, y esa es mi única y mi mejor alegría, Pero ahora. me encuentro completamente sola en el mundo, tan vacía y tan abandonada... Trabajar para sí misma no es un placer. Krogstad, deme usted alguien para quien poder trabajar.
+Yo necesito trabajar para poder soportar la vida. Desde niña he trabajado constantemente, y esa es mi única y mi mejor alegría. Pero ahora. me encuentro completamente sola en el mundo, tan vacía y tan abandonada... Trabajar para sí misma no es un placer. Krogstad, deme usted alguien para quien poder trabajar.
 
 **Krogstad**
 
@@ -228,7 +228,7 @@ De eso estoy seguro.
 
 **Señora Linde**
 
-Yo necesito de alguien para quien poder vivir, y sus hijos necesitan una madre. Necesitamos el uno del otro. Krogstad, creo que en usted. hay un fondo noble, Con usted me atrevo a todo.
+Yo necesito de alguien para quien poder vivir, y sus hijos necesitan una madre. Necesitamos el uno del otro. Krogstad, creo que en usted. hay un fondo noble. Con usted me atrevo a todo.
 
 **Krogstad**
 
@@ -372,7 +372,7 @@ Sí; perdone usted. Quería ver a Nora con el traje.
 
 **Señora Linde**
 
-Sí; desgraciadamente, no llegué a tiempo, Ya estabas arriba, y no quise marcharme sin verte.
+Sí; desgraciadamente, no llegué a tiempo. Ya estabas arriba, y no quise marcharme sin verte.
 
 **Helmer**
 
@@ -504,7 +504,7 @@ Ni lo más mínimo.
 
 **Helmer**
 
-Absolutamente nada; al contrario, me siento extraordinariamente alegre, Pero ¿y tú? Pareces cansada y con sueño.
+Absolutamente nada; al contrario, me siento extraordinariamente alegre. Pero ¿y tú? Pareces cansada y con sueño.
 
 **Nora**
 
@@ -832,7 +832,7 @@ Dos tarjetas... de Rank.
 
 **Helmer**
 
-Sobre el nombre hay una cruz. Mira, Es una ocurrencia macabra. Parece como si anunciase su propia muerte.
+Sobre el nombre hay una cruz. Mira. Es una ocurrencia macabra. Parece como si anunciase su propia muerte.
 
 **Nora**
 
@@ -1380,7 +1380,7 @@ Trabajaría por ti día y noche. Arrostraría cuidados y miseria. ¡Pero nadie s
 
 **Nora**
 
-Es posible, Pero tú no hablas y piensas como el hombre a quien yo pudiera unirme. Cuando había pasado tu espanto, tu espanto por lo que a ti te amenazaba, no por lo que venía sobre mí, y cuando ya no había nada que temer, para ti fue como si nada hubiese ocurrido. Yo seguía siendo, como antes, tu alondra, tu muñeca, a la que conducirías todavía con más cuidado en lo futuro al verla tan débil y tan delicada. Torvald, en ese momento comprendí claramente que había vivido ocho años con un extraño y que había tenido tres hijos... ¡Oh, no puedo soportar esa idea! ¡Podía destrozarme, deshacerme en pedazos!
+Es posible. Pero tú no hablas y piensas como el hombre a quien yo pudiera unirme. Cuando había pasado tu espanto, tu espanto por lo que a ti te amenazaba, no por lo que venía sobre mí, y cuando ya no había nada que temer, para ti fue como si nada hubiese ocurrido. Yo seguía siendo, como antes, tu alondra, tu muñeca, a la que conducirías todavía con más cuidado en lo futuro al verla tan débil y tan delicada. Torvald, en ese momento comprendí claramente que había vivido ocho años con un extraño y que había tenido tres hijos... ¡Oh, no puedo soportar esa idea! ¡Podía destrozarme, deshacerme en pedazos!
 
 **Helmer**
 

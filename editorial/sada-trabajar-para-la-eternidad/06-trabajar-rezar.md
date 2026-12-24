@@ -60,7 +60,7 @@ San Josemaría contaba: «He llenado las carreteras de Europa de avemarías y de
 
 Aparta, Señor, de mí lo que me aparte de Ti.[^ed-jaculatoria] Cambia las cosas que no me llevan a Ti, las que hago por razones distintas, buscándome a mí mismo. Tú ves mi corazón, sabes lo que hay en él y sabes que, a pesar de mis miserias, lo que quiero es darte alegría y gloria, llevarte almas, que estés contento, desagraviarte, unirme a Ti, tener hambre de comulgar. Todo eso va llenando mi día y me hace contemplativo en las tareas ordinarias. En medio del mundo ejerzo una vocación de contemplativo.
 
-Nuestros modelos son María y José, en quienes esa contemplación se daba sola, como una sola cosa. A esa familia pertenecemos. Piensa en la Virgen dando de comer una papilla al Niño. ¿Qué está haciendo? Trabajando. ¿Y por qué lo hace? Por Cristo, porque se lo da a Él: ¿cómo iba a hacerlo por otra razón? Por eso les salía sola esa contemplación: el cielo estaba bajo su techo.
+Nuestros modelos son María y José, en quienes esa contemplación se daba sola, como una sola cosa. A esa familia pertenecemos. Piensa en la Virgen dando de comer una papilla al Niño. ¿Qué está haciendo? Trabajando. ¿Y por qué lo hace? Por Cristo, porque se lo da a Él: ¿cómo iba a hacerlo por otra razón? Por eso les salía sola esa contemplación: el Cielo estaba bajo su techo.
 
 Esa es nuestra vida: trabajar y rezar, rezar y trabajar. Y eso es lo que nos llena de felicidad, porque nos damos cuenta, como dice san Pablo, de que nuestro trabajo, hecho por amor y para Dios, nunca es vano ante sus ojos.[^ed-pablo2]
 

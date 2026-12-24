@@ -116,7 +116,7 @@ Espero que será así.
 
 **Nora**
 
-Sí, sí que será. Pero ven acá, vas a ver lo que he comprado. ¡Y tan barato!... Mira, aquí hay un traje nuevo para Ivar... y un sable. Aquí, un caballo y una trompeta para Bob. Aquí, una muñeca y una cama de muñeca para Emmy, Es muy sencillo; pero lo hacen todo pedazos en seguida, Y aquí hay vestidos para las criadas.
+Sí, sí que será. Pero ven acá, vas a ver lo que he comprado. ¡Y tan barato!... Mira, aquí hay un traje nuevo para Ivar... y un sable. Aquí, un caballo y una trompeta para Bob. Aquí, una muñeca y una cama de muñeca para Emmy. Es muy sencillo; pero lo hacen todo pedazos en seguida. Y aquí hay vestidos para las criadas.
 
 **Helmer**
 
@@ -184,7 +184,7 @@ Vamos, dilo.
 
 **Helmer**
 
-¿Puedes negarlo, querida Nora? *(Pasándole un brazo por el talle.)* Mi pajarito es encantador, pero gasta un sin fin de dinero, Es increíble lo caro que resulta un animalito semejante.
+¿Puedes negarlo, querida Nora? *(Pasándole un brazo por el talle.)* Mi pajarito es encantador, pero gasta un sin fin de dinero. Es increíble lo caro que resulta un animalito semejante.
 
 **Nora**
 
@@ -380,7 +380,7 @@ Acabo de llegar en el vapor.
 
 **Nora**
 
-Para divertirte durante las Pascuas, naturalmente. ¡Oh, qué gusto! ¡Sí, sí que vamos a divertirnos!... Pero quítate el abrigo y el sombrero. *(Ayudándola.)* ¿No tendrás frío, verdad?... ¡Así!... Ahora sentémonos con comodidad a la chimenea. No, allí en la butaca, En la mecedora me siento yo. *(Cogiéndola las manos.)* Bien, ahora vuelvo a ver tu antigua cara... No fue más que en el primer momento... Estás algo más pálida, Cristina... y también es posible que un poco más delgada,
+Para divertirte durante las Pascuas, naturalmente. ¡Oh, qué gusto! ¡Sí, sí que vamos a divertirnos!... Pero quítate el abrigo y el sombrero. *(Ayudándola.)* ¿No tendrás frío, verdad?... ¡Así!... Ahora sentémonos con comodidad a la chimenea. No, allí en la butaca. En la mecedora me siento yo. *(Cogiéndola las manos.)* Bien, ahora vuelvo a ver tu antigua cara... No fue más que en el primer momento... Estás algo más pálida, Cristina... y también es posible que un poco más delgada,
 
 **Señora Linde**
 
@@ -552,7 +552,7 @@ Sí, era el doctor Rank. Pero no viene aquí a hacer visitas profesionales. Es n
 
 **Señora Linde**
 
-Mi madre vivía todavía, enferma y sin amparo, y, además, tenía que cuidar de mis dos hermanos menores, Me pareció que era mi deber aceptarlo.
+Mi madre vivía todavía, enferma y sin amparo, y, además, tenía que cuidar de mis dos hermanos menores. Me pareció que era mi deber aceptarlo.
 
 **Nora**
 
@@ -568,7 +568,7 @@ Estaba en buena posición, sí; pero eran negocios inseguros. Al morir él, todo
 
 **Señora Linde**
 
-Entonces tuve que ver de sostenerme con un pequeño negocio, con una escuela, con todo lo que encontré a mano. Los últimos tres años fueron para mí una larga jornada sin descanso, Pero ahora se ha acabado. Mi pobre madre ya no me necesita, porque descansa en el cementerio. Y los muchachos tampoco, porque están empleados y pueden ganar para sí.
+Entonces tuve que ver de sostenerme con un pequeño negocio, con una escuela, con todo lo que encontré a mano. Los últimos tres años fueron para mí una larga jornada sin descanso. Pero ahora se ha acabado. Mi pobre madre ya no me necesita, porque descansa en el cementerio. Y los muchachos tampoco, porque están empleados y pueden ganar para sí.
 
 **Nora**
 
@@ -656,7 +656,7 @@ Me miras por encima del hombro, Cristina, y no debías hacerlo. Estás orgullosa
 
 **Señora Linde**
 
-Yo no miro a nadie por encima del hombro, Pero sí es verdad que estoy contenta y orgullosa de haber podido lograr que mi madre viviera libre de cuidados sus últimos años.
+Yo no miro a nadie por encima del hombro. Pero sí es verdad que estoy contenta y orgullosa de haber podido lograr que mi madre viviera libre de cuidados sus últimos años.
 
 **Nora**
 
@@ -828,7 +828,7 @@ Pero, además, tenía otras fuentes de ingresos. El invierno pasado, por ejemplo
 
 **Nora**
 
-Exactamente no puedo decírtelo, En negocios de esta clase, ¿sabes? es difícil llevar orden. No sé más que pagué todo el dinero que pude recoger. A veces no sabía qué hacer. *(Sonriendo.)* Entonces empezaba a fantasear y me figuraba que algún señor viejo se había enamorado de mí...
+Exactamente no puedo decírtelo. En negocios de esta clase, ¿sabes? es difícil llevar orden. No sé más que pagué todo el dinero que pude recoger. A veces no sabía qué hacer. *(Sonriendo.)* Entonces empezaba a fantasear y me figuraba que algún señor viejo se había enamorado de mí...
 
 **Señora Linde**
 
@@ -1076,7 +1076,7 @@ Porque no puedo; es una cosa fea.
 
 **Rank**
 
-Sí, entonces vale más callar, Pero a nosotros puede usted... Vaya, ¿qué es eso que tanto la gustaría decir en presencia de Helmer?
+Sí, entonces vale más callar. Pero a nosotros puede usted... Vaya, ¿qué es eso que tanto la gustaría decir en presencia de Helmer?
 
 **Nora**
 
@@ -1228,7 +1228,7 @@ Venga usted, señora. Esto se pone inaguantable para quien no sea madre. *(Rank,
 
 **Nora**
 
-¡Qué aire más fresco y más alegre traéis! ¡Y qué colorados venís! Como manzanas y rosas. *(Durante lo que sigue los niños hablan con ella.)* ¿De modo que os habéis divertido mucho? Es admirable. ¡Vaya, vaya! ¿Has llevado a Emmy y a Bob en el trineo? ¡Figúrate a los dos a un tiempo! Sí, eres un valiente, Ivar. ¡Oh, déjemela usted un momento, Ana María! *(Le quita la niña a la criada y baila con ella.)* Sí, sí, mamá bailará también con Bob. ¡Cómo! ¿os habéis tirado bolas de nieve? ¡Oh, que no estuviera yo allí! No; deje usted; Ana María; yo les cambiaré los vestidos. Yo lo haré. ¡Es tan divertido! Váyase usted allá adentro. Parece que está usted helada, En la cocina tiene café a calentar. *(La niñera se va por la izquierda. Nora quita los abrigos a los niños mientras hablan y cuentan en confusión.)* ¿De veras? ¿Visteis un perro muy grande que corrió detrás de vosotros? ¡Pero no os mordería! No; los perros no muerden a los niños buenos. ¡No mires en los paquetes, Ivar! ¿Que qué es eso? Sí, en seguida voy a decírtelo. No, no; eso no está bien. ¿Yo? ¿Queréis que juguemos? ¿A qué vamos a jugar? ¿Al escondite? Bueno, juguemos al escondite. Que se esconda Bob el primero... ¿Queréis que me esconda yo? Bien, me esconderé. *(Ella y los niños juegan riendo y alborotando por la habitación y por la inmediata de la derecha. Por último, Nora se esconde debajo de la mesa, los niños vienen corriendo, buscan, pero no pueden encontrarla, oyen como ríe conteniendo la risa, se precipitan sobre la mesa, levantan el tapete y la ven. Regocijo estruendoso. Nora asoma la cabeza como para asustarlos. Nuevo júbilo. Entretanto. han llamado a la puerta sin que nadie oiga. Se entreabre la puerta y se ve a Krogstad. Aguarda un poco; el juego continúa.)*
+¡Qué aire más fresco y más alegre traéis! ¡Y qué colorados venís! Como manzanas y rosas. *(Durante lo que sigue los niños hablan con ella.)* ¿De modo que os habéis divertido mucho? Es admirable. ¡Vaya, vaya! ¿Has llevado a Emmy y a Bob en el trineo? ¡Figúrate a los dos a un tiempo! Sí, eres un valiente, Ivar. ¡Oh, déjemela usted un momento, Ana María! *(Le quita la niña a la criada y baila con ella.)* Sí, sí, mamá bailará también con Bob. ¡Cómo! ¿os habéis tirado bolas de nieve? ¡Oh, que no estuviera yo allí! No; deje usted; Ana María; yo les cambiaré los vestidos. Yo lo haré. ¡Es tan divertido! Váyase usted allá adentro. Parece que está usted helada. En la cocina tiene café a calentar. *(La niñera se va por la izquierda. Nora quita los abrigos a los niños mientras hablan y cuentan en confusión.)* ¿De veras? ¿Visteis un perro muy grande que corrió detrás de vosotros? ¡Pero no os mordería! No; los perros no muerden a los niños buenos. ¡No mires en los paquetes, Ivar! ¿Que qué es eso? Sí, en seguida voy a decírtelo. No, no; eso no está bien. ¿Yo? ¿Queréis que juguemos? ¿A qué vamos a jugar? ¿Al escondite? Bueno, juguemos al escondite. Que se esconda Bob el primero... ¿Queréis que me esconda yo? Bien, me esconderé. *(Ella y los niños juegan riendo y alborotando por la habitación y por la inmediata de la derecha. Por último, Nora se esconde debajo de la mesa, los niños vienen corriendo, buscan, pero no pueden encontrarla, oyen como ríe conteniendo la risa, se precipitan sobre la mesa, levantan el tapete y la ven. Regocijo estruendoso. Nora asoma la cabeza como para asustarlos. Nuevo júbilo. Entretanto. han llamado a la puerta sin que nadie oiga. Se entreabre la puerta y se ve a Krogstad. Aguarda un poco; el juego continúa.)*
 
 **Krogstad**
 
@@ -1584,7 +1584,7 @@ La particularidad de que su padre de usted firmó este recibo tres días despué
 
 **Krogstad**
 
-Su padre de usted murió el veintinueve de septiembre. Y vea usted: Aquí la firma de su padre lleva la fecha de dos de octubre. ¿No es particular esto, señora? *(Nora calla.)* ¿Puede usted explicarme esto? *(Nora sigue callando.)* También es particular que las palabras «dos de octubre», así como el año, no son de letra de su padre, sino de otra letra que creo conocer. Pero, en fin, esto puede explicarse. Su padre se olvidó de la fecha, y alguien la puso sin saber todavía nada de su muerte, En esto no hay nada malo. Lo que importa es la firma misma. ¿Es verdadera la firma, señora Helmer? Fué realmente su padre quien puso aquí de su puño y letra su nombre?
+Su padre de usted murió el veintinueve de septiembre. Y vea usted: Aquí la firma de su padre lleva la fecha de dos de octubre. ¿No es particular esto, señora? *(Nora calla.)* ¿Puede usted explicarme esto? *(Nora sigue callando.)* También es particular que las palabras «dos de octubre», así como el año, no son de letra de su padre, sino de otra letra que creo conocer. Pero, en fin, esto puede explicarse. Su padre se olvidó de la fecha, y alguien la puso sin saber todavía nada de su muerte. En esto no hay nada malo. Lo que importa es la firma misma. ¿Es verdadera la firma, señora Helmer? Fué realmente su padre quien puso aquí de su puño y letra su nombre?
 
 **Nora**
 

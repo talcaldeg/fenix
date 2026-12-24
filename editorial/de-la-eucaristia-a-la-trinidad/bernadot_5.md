@@ -32,7 +32,7 @@ Nuestra alma puede estar así desolada y gozosa: desolada en esa parte inferior 
 
 Permanezcamos en la alegría: será permanecer en el Espíritu Santo. Recordemos que la Comunión nos ha sumergido en Aquel a quien santa Catalina de Siena gustaba llamar el océano de la paz: «Oh Dios eterno, exclamaba ella, Tú eres un océano tranquilo donde viven y se alimentan las almas. Ellas hallan allí su reposo en la unión del amor[^fx12]».
 
-La alegría es un culto que debemos rendir a Dios. Es el barómetro del alma: su grado indica el grado del amor. En la prueba y la persecución perpetuas, la Iglesia, tipo sublime del alma, no deja de alegrarse. Su liturgia es una fiesta que renace cada día. Cuenta sus días por sus fiestas; camina en el dolor, pero con los ojos levantados al cielo, cantando las perfecciones y el amor del Esposo. Vive en alegría: alegría libre, fuerte y serena, fruto del amor.
+La alegría es un culto que debemos rendir a Dios. Es el barómetro del alma: su grado indica el grado del amor. En la prueba y la persecución perpetuas, la Iglesia, tipo sublime del alma, no deja de alegrarse. Su liturgia es una fiesta que renace cada día. Cuenta sus días por sus fiestas; camina en el dolor, pero con los ojos levantados al Cielo, cantando las perfecciones y el amor del Esposo. Vive en alegría: alegría libre, fuerte y serena, fruto del amor.
 
 El cristiano es un sembrador de alegría, y por eso hace grandes cosas. La alegría es uno de los poderes más irresistibles del mundo: apacigua, desarma, conquista, arrastra. El alma gozosa es apóstol: atrae a los hombres a Dios al manifestarles lo que produce en ella la presencia de Dios. Por eso el Espíritu Santo nos da este consejo: *No se entristezcan jamás, pues la alegría en Dios es su fortaleza*[^121].
 

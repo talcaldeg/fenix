@@ -114,7 +114,7 @@
 
 *TYNDARO, HEGIÓN, STALAGMO, FILÓCRATES.*
 
-**Tyndaro.** Muchas veces vi pintados los suplicios del Aqueronte, pero no hay Aqueronte como el que se pasa en las canteras. Allí se rinde el cuerpo de trabajo y de fatiga. Apenas llegué, a la manera que se da a los niños patricios ánades y codornices u otros pájaros para divertirse, a mí me dieron un pico con que deleitarme, Pero aquí está mi amo a la puerta y con él el otro amo mío que ha vuelto de la Elide.
+**Tyndaro.** Muchas veces vi pintados los suplicios del Aqueronte, pero no hay Aqueronte como el que se pasa en las canteras. Allí se rinde el cuerpo de trabajo y de fatiga. Apenas llegué, a la manera que se da a los niños patricios ánades y codornices u otros pájaros para divertirse, a mí me dieron un pico con que deleitarme. Pero aquí está mi amo a la puerta y con él el otro amo mío que ha vuelto de la Elide.
 
 **Hegión.** ¡Salve, hijo mío tan deseado!
 

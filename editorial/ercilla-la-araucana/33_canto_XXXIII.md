@@ -695,7 +695,7 @@ de conquistar en breve las Españas,
 y someter el ártico hemisferio
 al yugo y ley del araucano imperio?
 
-¡ Ay, de mí! ¡Cómo andaba yo engañada
+¡Ay, de mí! ¡Cómo andaba yo engañada
 con mi altiveza y pensamiento ufano,
 viendo que en todo el mundo era llamada
 Fresia, mujer del gran Caupolicano!

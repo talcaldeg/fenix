@@ -232,6 +232,17 @@ uno.
 35. **Paráfrasis tan breve que pierde la idea** (P. Sada, «un clavo para cada potencia del alma»
     sin decir que se trata de crucificarlas; reporte del 20-dic). Al resumir una cita del audio se
     conserva lo que la hace entendible, cotejado con la transcripción.
+36. **Restos de la conversión** (auditoría de los 2.687 libros, 24-dic-2026): espacio antes de coma
+    o punto, palabra pegada («Josédesden»), repetida o partida por un guion de fin de línea,
+    «####», «Eacute;» o «[Ilustración]» a la vista. Se buscan en el EPUB armado, no solo en el
+    fuente. `revisar_libros.py` rechaza los tres últimos y toda página de XML mal formado.
+37. **«él» con tilde que no es Dios ni pronombre** (*Flos sanctorum*: «él infierno», «él mismo
+    Espíritu Santo»): al poner la mayúscula de Dios se mira antes si es el artículo «el».
+38. **Coma donde va punto y signo doble** («Pedro Sánchez», 53 casos; «un alfiler., Me has dicho»;
+    *Fábulas* de Samaniego, «La dijo:, Doña Hormiga»): coma seguida de mayúscula que no es nombre
+    propio ni comienzo de verso es punto; «.,» y «:,» pierden la coma.
+39. **Las mayúsculas de Dios no se imponen a una novela o ensayo escrito en castellano**: rige la
+    ortografía del autor («misa» en Galdós). La norma es para obras espirituales y ediciones propias.
 
 ## Glosario
 

@@ -44,7 +44,7 @@ Nos alcanzó la bomba atómica y fuimos dichosos. Miren la actitud de los habita
 
 La verdadera felicidad es la del alma. La felicidad material solo se alcanza después de tener la paz del alma. Los habitantes de Urakami, en estos dos años, han conseguido por fin, desde el valle de lágrimas, la paz del alma. La radiactividad residual, tan temida, se la llevó lavada cada lluvia, y hoy casi no puede detectarse. Las cosechas de los campos incluso han salido mejor. Se temía que entre los niños que nacieran hubiera algunos con malformaciones, pero han ido dando sus primeros llantos bebés robustos, uno tras otro. El índice de embarazos de las recién casadas tampoco es malo, y a menudo pasan por delante de mi casa mujeres bendecidas. Ya no hay ninguna preocupación.
 
-La iglesia provisional está terminada. Pero como son muchos los que reciben el Bautismo y se hacen fieles, la nueva iglesia ya resulta estrecha y no caben en la misa del domingo, así que han empezado a planear también una iglesia principal, aún más grande que la antigua catedral. Los dos primeros cursos de la Universidad de Medicina volverán este otoño a las ruinas quemadas. El rector Tsunoo dejó dicho «la reconstrucción de la universidad» y expiró. Los huesos del director de la Escuela de Medicina, Takagi, siguen tal cual en esta colina. Aquel amigo, este hijo, cientos de huesos están esperando quietos entre la hierba verde. Rezaban gritando: «Amigos, vuelvan pronto a Urakami».
+La iglesia provisional está terminada. Pero como son muchos los que reciben el Bautismo y se hacen fieles, la nueva iglesia ya resulta estrecha y no caben en la Misa del domingo, así que han empezado a planear también una iglesia principal, aún más grande que la antigua catedral. Los dos primeros cursos de la Universidad de Medicina volverán este otoño a las ruinas quemadas. El rector Tsunoo dejó dicho «la reconstrucción de la universidad» y expiró. Los huesos del director de la Escuela de Medicina, Takagi, siguen tal cual en esta colina. Aquel amigo, este hijo, cientos de huesos están esperando quietos entre la hierba verde. Rezaban gritando: «Amigos, vuelvan pronto a Urakami».
 
 Durante estos dos años yo, solo, acostado en las ruinas de Urakami, recé mañana y tarde por el descanso de mis amigos. A partir de ahora muchos estudiantes y profesores empezarán nuevas clases en el lugar donde se recogieron los huesos de los amigos difuntos. También las almas de los amigos fallecidos asistirán a esas clases y dejarán escapar una sonrisa de satisfacción.
 
@@ -219,4 +219,4 @@ El capitán Deal no me envió el café como una limosna. Menos aún fue esa «pa
 [^ed11]: Cf. Hch 20, 35.
 [^ed12]: Mt 25, 40.
 [^ed13]: Jn 13, 34.
-[^ed14]: N. del E.: Nagai recibió en el bautismo el nombre de Pablo (Paulus).
+[^ed14]: N. del E.: Nagai recibió en el Bautismo el nombre de Pablo (Paulus).

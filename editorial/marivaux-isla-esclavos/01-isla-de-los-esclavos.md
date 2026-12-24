@@ -746,11 +746,11 @@
 
 [^duviquet-27-1]: Nota de Duviquet: «Yo estaba en la habitación». Circunstancia hábilmente dispuesta para atenuar la viveza de la situación. Se salva el decoro de Eufrosina: no estaban a solas.
 
-[^dv35-1]: Nota de Duviquet: «Hélas ! je ne suis que mutin». Es decir, solamente soy hosco, desobediente, difícil de manejar.
+[^dv35-1]: Nota de Duviquet: «Hélas! je ne suis que mutin». Es decir, solamente soy hosco, desobediente, difícil de manejar.
 
 [^dv36-1]: Nota de Duviquet: «Je te demanderai pardon après». Rasgo encantador de sensibilidad ingenua y de bonhomía.
 
-[^dv40-1]: Nota de Duviquet: «Un jour tendre ! je ressemble donc au jour, madame». Es precisamente el mal gusto mezclado con afectación que cabe encontrar en un advenedizo mal educado que quiere hablar una lengua a la que no está habituado. Arlequín vuelve a veces a su tono natural, como les sucede también a otros advenedizos, que olvidan tan pronto como él el punto del que partieron.
+[^dv40-1]: Nota de Duviquet: «Un jour tendre! je ressemble donc au jour, madame». Es precisamente el mal gusto mezclado con afectación que cabe encontrar en un advenedizo mal educado que quiere hablar una lengua a la que no está habituado. Arlequín vuelve a veces a su tono natural, como les sucede también a otros advenedizos, que olvidan tan pronto como él el punto del que partieron.
 
 [^dv44-1]: Nota de Duviquet: «C’est l’ordre». O, mejor, «c’est dans l’ordre».
 

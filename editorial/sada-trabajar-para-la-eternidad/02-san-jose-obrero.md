@@ -14,7 +14,7 @@ Esa es la característica fundamental de este patrono nuestro: su alma siempre e
 
 ### El hijo del carpintero
 
-Jesús tuvo hacia José un orgullo especial, que se manifiesta en una frase: la gente lo conocía como el hijo del carpintero[^5]. Casi como un título nobiliario. No se descarta que Jesús lo siga usando en el cielo, muy complacido de que le digan «tú eres el hijo del carpintero», y que responda: tengo mucho orgullo de ser el hijo del carpintero.
+Jesús tuvo hacia José un orgullo especial, que se manifiesta en una frase: la gente lo conocía como el hijo del carpintero[^5]. Casi como un título nobiliario. No se descarta que Jesús lo siga usando en el Cielo, muy complacido de que le digan «Tú eres el hijo del carpintero», y que responda: tengo mucho orgullo de ser el hijo del carpintero.
 
 San José es, además, el modelo de santificación del trabajo, porque sabe unir de manera totalmente natural la vida activa y la contemplativa. Todo su trabajo era oración. Lijaba la madera o cepillaba la pata de una mesa, y mientras tanto enseñaba a Jesús o conversaba con Él. Terminaban, guardaban las herramientas, se iban a cenar y seguían conversando. Así de sencillo. Se trata de saber unir la vida activa y la contemplativa, y eso es posible porque tienes el encendimiento de la caridad, la fuerza del amor.
 
@@ -32,7 +32,7 @@ Podemos examinar, entonces, si cada cosa que hacemos nos hace crecer en el amor,
 
 ### Un encaje de piedra que nadie ve
 
-Esta es una de las enseñanzas de san Josemaría sobre la santificación del trabajo. En los años treinta, durante su estancia en Burgos, recibía la visita de jóvenes y les hablaba del trabajo con la imagen de la catedral. Le gustaba subirlos a una torre para contemplar de cerca la crestería, «un auténtico encaje de piedra, fruto de una labor paciente, costosa»[^7]. Les hacía notar que aquella maravilla no se veía desde abajo. ¿Cuántas cosas hacemos que nunca nadie va a ver? Trabajos internos, tareas que hicimos sin que nadie nos las encargara. Y les decía: esto es el trabajo de Dios, la obra de Dios. Esto sí cuenta, esto sí llega hasta el cielo, porque lo que mira Dios no es lo externo, sino el amor con que lo haces, la rectitud de intención.
+Esta es una de las enseñanzas de san Josemaría sobre la santificación del trabajo. En los años treinta, durante su estancia en Burgos, recibía la visita de jóvenes y les hablaba del trabajo con la imagen de la catedral. Le gustaba subirlos a una torre para contemplar de cerca la crestería, «un auténtico encaje de piedra, fruto de una labor paciente, costosa»[^7]. Les hacía notar que aquella maravilla no se veía desde abajo. ¿Cuántas cosas hacemos que nunca nadie va a ver? Trabajos internos, tareas que hicimos sin que nadie nos las encargara. Y les decía: esto es el trabajo de Dios, la obra de Dios. Esto sí cuenta, esto sí llega hasta el Cielo, porque lo que mira Dios no es lo externo, sino el amor con que lo haces, la rectitud de intención.
 
 Se trata de acabar la tarea con perfección, con belleza, con el primor de esas delicadas blondas de piedra. Quienes la hicieron sabían que desde las calles de la ciudad nadie apreciaría su esfuerzo; era solo para Dios. Y al hacerlo así, su labor era una oración, un diálogo con Dios. San Josemaría concluía: haz tú lo mismo que aquellos canteros y tu trabajo será también *operatio Dei*, «una labor humana con entrañas y perfiles divinos»[^8].
 

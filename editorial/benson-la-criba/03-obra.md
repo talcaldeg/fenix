@@ -266,7 +266,7 @@ Por un instante se le mudó el rostro y asomó a sus ojos una súplica extraordi
 
 «No… no, Jack».
 
-«Amor mío, tengo que hacerlo… Una sola palabra. ¡Oh! ¿No comprendes? Es real, real. Dios, el cielo, el infierno, el pecado».
+«Amor mío, tengo que hacerlo… Una sola palabra. ¡Oh! ¿No comprendes? Es real, real. Dios, el Cielo, el infierno, el pecado».
 
 «Jack, voy a gritar».
 

@@ -530,7 +530,7 @@ Bien... muy bien.,
 
 **Edmundo.**
 
-Sí, señor... yO Creo...
+Sí, señor... yo Creo...
 
 **Yorick.**
 
@@ -850,7 +850,7 @@ DICHOS y YORICK.
 
 **Alicia.**
 
-, Me buscáis, yo a vos, y parece que andamos huyendo el uno del otro. *(Sonriéndose, y aparentando serenidad.)*
+Me buscáis, yo a vos, y parece que andamos huyendo el uno del otro. *(Sonriéndose, y aparentando serenidad.)*
 
 **Yorick.**
 

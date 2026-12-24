@@ -6,7 +6,7 @@ La señorita Groves, doncella de la señora Weston, fue la primera en advertir q
 
 Otras personas notaron también pequeños indicios: silencios, ensimismamiento y, si hay que confesarlo, una ligera irritabilidad. Es triste que las penas más augustas produzcan tales síntomas.
 
-En el convento se advirtió también, aunque no se dijo palabra, que la encantadora señora Weston ya no venía a ver a las monjas. En la capilla estaba, desde luego, todas las mañanas a misa; de cuando en cuando, a alguna hora insólita del día, se reconocía allí el roce de su vestido; pero ya no pisaba el locutorio. Seguía tan generosa como siempre: llegaban verduras de primavera en cantidades embarazosas; dejó incluso uno o dos recados, diciendo que, si se necesitaba algo, se lo hicieran saber de inmediato. Uno de los carros ligeros de la granja debía pasar tres veces por semana a recibir instrucciones. Pero Mary no aparecía.
+En el convento se advirtió también, aunque no se dijo palabra, que la encantadora señora Weston ya no venía a ver a las monjas. En la capilla estaba, desde luego, todas las mañanas a Misa; de cuando en cuando, a alguna hora insólita del día, se reconocía allí el roce de su vestido; pero ya no pisaba el locutorio. Seguía tan generosa como siempre: llegaban verduras de primavera en cantidades embarazosas; dejó incluso uno o dos recados, diciendo que, si se necesitaba algo, se lo hicieran saber de inmediato. Uno de los carros ligeros de la granja debía pasar tres veces por semana a recibir instrucciones. Pero Mary no aparecía.
 
 La aportación de Sarah a aquel cúmulo de pruebas es insignificante, pues Sarah se había ido con una tía, tal como Jack había predicho, y ambas juntas a Suiza al comenzar junio. Entre las amistades de Sarah corría, además, la impresión de que aquel año las vacaciones del señor James Fakenham se adelantaban más de lo acostumbrado y de que él había mencionado más de una vez las delicias de reponerse en el extranjero cuando los hoteles todavía estaban bastante vacíos, en sitios como el Tirol o la misma Suiza.
 
@@ -176,7 +176,7 @@ Hubo una pausa.
 
 «¿Sí, señora?».
 
-«Bueno, entonces me propuse ahogar aquello. Sarah estaba fuera; yo tenía tiempo de sobra. Iba a tratar de hipnotizarme, sí, delante del sagrario, para convencerme de que todo eran disparates… Hasta empecé a jugar con mi fe, a desear no ser católica. Ay, madre…».
+«Bueno, entonces me propuse ahogar aquello. Sarah estaba fuera; yo tenía tiempo de sobra. Iba a tratar de hipnotizarme, sí, delante del Sagrario, para convencerme de que todo eran disparates… Hasta empecé a jugar con mi fe, a desear no ser católica. Ay, madre…».
 
 «¿Sí, hija mía?».
 

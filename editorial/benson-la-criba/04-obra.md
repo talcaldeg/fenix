@@ -84,7 +84,7 @@ Sarah resopló. Mary prosiguió:
 
 Mary tomó uno sin fijarse. Lo sostuvo sin encenderlo, agitándolo mientras hablaba, y solo cuando le acercaron una cerilla a la cara le dio su uso debido. Ni aun entonces interrumpió su lamentación: iba desgranando horribles proyectos fantasmales de Jack, peores incluso que el imaginario orfanato, y describió la propuesta de irse a vivir a la casita de un guardabosques y todo lo demás.
 
-«Y le ha dado el aviso de despido a su criado», concluyó. «Lleva años con él; pero Jack dice que, sencillamente, ya no puede dejar que le sirvan de esa manera. Ah, y va a misa todas las mañanas, y por lo general tengo que ir yo también; y hace su meditación todas las mañanas, como si fuese devoto. ¡Jack! ¡Meditación! Pero la hace; lo he visto desde la galería, con un pequeño libro de papel. ¡Es espantoso! Y trata de rezar el Oficio divino. El otro día sorprendí en ello a Jack y al padre Banting en el jardín. Se santiguaban como semáforos».
+«Y le ha dado el aviso de despido a su criado», concluyó. «Lleva años con él; pero Jack dice que, sencillamente, ya no puede dejar que le sirvan de esa manera. Ah, y va a Misa todas las mañanas, y por lo general tengo que ir yo también; y hace su meditación todas las mañanas, como si fuese devoto. ¡Jack! ¡Meditación! Pero la hace; lo he visto desde la galería, con un pequeño libro de papel. ¡Es espantoso! Y trata de rezar el Oficio divino. El otro día sorprendí en ello a Jack y al padre Banting en el jardín. Se santiguaban como semáforos».
 
 A Sarah se le escapó una risita breve.
 

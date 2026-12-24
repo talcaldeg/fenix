@@ -99,7 +99,7 @@ Con la voz de otra niña:
 
 «¿Por qué la desgracia se convierte en la felicidad del otro mundo?». La pregunta de una huérfana es acuciante.
 
-«“Bienaventurados cuando los injurien, los persigan y, mintiendo, digan contra ustedes todo tipo de maldad por mi causa. Alégrense y regocíjense, porque su recompensa será grande en el cielo”. Estas son las últimas palabras del famoso Sermón de la Montaña de Jesús. ¡Bienaventurados, alégrense y regocíjense! ¡Qué grande será la recompensa del cielo!».[^ed5]
+«“Bienaventurados cuando los injurien, los persigan y, mintiendo, digan contra ustedes todo tipo de maldad por mi causa. Alégrense y regocíjense, porque su recompensa será grande en el cielo”. Estas son las últimas palabras del famoso Sermón de la Montaña de Jesús. ¡Bienaventurados, alégrense y regocíjense! ¡Qué grande será la recompensa del Cielo!».[^ed5]
 
 Es como si se viera a los niños escuchando con los ojos brillantes.
 
@@ -143,11 +143,11 @@ Después, cuando fue a presentarlo en el templo de Jerusalén, oyó del anciano 
 
 Un ángel le avisó de que el rey Herodes buscaba la vida de Jesús, y huyeron a Egipto, ocultos por la noche. Con el niño de pecho en brazos, aquella huida debió de ser muy dura.[^ed14]
 
-Murió el rey Herodes, regresaron y fueron a vivir a Nazaret. José, el carpintero pobre y trabajador, guardaba como padre adoptivo a la santa madre y al hijo. ¿Cuánto amó María a Jesús y cómo lo crió en esta casa de Nazaret? La Escritura lo dice de manera breve: «El niño iba creciendo y fortaleciéndose lleno de sabiduría, y la gracia de Dios estaba en él»;[^ed15] pero es de suponer que, sin enfermar siquiera una vez, criado con el cariño delicado de María, creció hasta ser un muchacho excelente, sin un solo defecto.
+Murió el rey Herodes, regresaron y fueron a vivir a Nazaret. José, el carpintero pobre y trabajador, guardaba como padre adoptivo a la santa madre y al hijo. ¿Cuánto amó María a Jesús y cómo lo crió en esta casa de Nazaret? La Escritura lo dice de manera breve: «El niño iba creciendo y fortaleciéndose lleno de sabiduría, y la gracia de Dios estaba en Él»;[^ed15] pero es de suponer que, sin enfermar siquiera una vez, criado con el cariño delicado de María, creció hasta ser un muchacho excelente, sin un solo defecto.
 
 ¿No serán las religiosas del Niño Jesús quienes procuran imitar a la Virgen María, que sirvió al Niño Jesús?
 
-Santa María es la más alta del género humano. No es Dios. Es un ser humano. Pero, entre tantos hombres de todos los tiempos y lugares, fue la única elegida para ser Madre de Dios, preservada del pecado original, sin cometer en toda su vida ni un pecado venial, y, tras la muerte, llevada al cielo no solo en el alma, sino incluso en el cuerpo: la más grande de los santos. Basta pensar en cómo esta excelente madre crió a Jesús, con tierna atención y profundo amor, para ver que es algo en extremo venerable. Las religiosas, siguiendo las huellas de la Virgen María, sirven a los huérfanos viendo en ellos al Niño Jesús. En el rostro de estos huérfanos se ve claramente la verdadera felicidad.
+Santa María es la más alta del género humano. No es Dios. Es un ser humano. Pero, entre tantos hombres de todos los tiempos y lugares, fue la única elegida para ser Madre de Dios, preservada del pecado original, sin cometer en toda su vida ni un pecado venial, y, tras la muerte, llevada al Cielo no solo en el alma, sino incluso en el cuerpo: la más grande de los santos. Basta pensar en cómo esta excelente madre crió a Jesús, con tierna atención y profundo amor, para ver que es algo en extremo venerable. Las religiosas, siguiendo las huellas de la Virgen María, sirven a los huérfanos viendo en ellos al Niño Jesús. En el rostro de estos huérfanos se ve claramente la verdadera felicidad.
 
 ## Servir a los huérfanos
 

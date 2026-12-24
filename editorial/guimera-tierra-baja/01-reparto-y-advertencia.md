@@ -25,7 +25,7 @@ Queda hecho el depósito que marca la ley.
 
 [^pronunciacion]: Se pronuncia Manelik.
 
-## Advertencia
+Advertencia
 
 Casi todas las palabras van escritas correctamente; pero los actores deben embastecerlas.
 

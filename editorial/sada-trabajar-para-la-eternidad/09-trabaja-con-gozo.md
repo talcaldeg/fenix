@@ -20,7 +20,7 @@ No era campesino, ni pescador, ni pastor, ni comerciante, aunque habría podido 
 
 Tiene uno muy profundo. Primero, nos dice que el hombre está hecho para trabajar. Lo enseña ya el Génesis: Dios puso al hombre en el paraíso para que lo cultivara, antes del castigo del pecado y no después.[^3] El trabajo no es el castigo; el castigo es la fatiga. El hombre es un ser perfectible y se perfecciona trabajando: se hace más hombre, se hace más proyecto divino en la medida en que trabaja.
 
-En segundo lugar, el Hijo de Dios trabajó para dar una dimensión eterna a las cosas materiales. A san Josemaría le gustaba hablar del rey Midas, que convertía en oro todo lo que tocaba: aquí lo toca alguien divino, que lo hace por amor, y lo convierte en oro.[^4] Y entonces lo que tengo entre manos me está metiendo en el cielo, me está divinizando. Ese es mi ámbito propio.
+En segundo lugar, el Hijo de Dios trabajó para dar una dimensión eterna a las cosas materiales. A san Josemaría le gustaba hablar del rey Midas, que convertía en oro todo lo que tocaba: aquí lo toca alguien divino, que lo hace por amor, y lo convierte en oro.[^4] Y entonces lo que tengo entre manos me está metiendo en el Cielo, me está divinizando. Ese es mi ámbito propio.
 
 ### La causa final de tu trabajo
 
@@ -44,7 +44,7 @@ Qué bonito lo que enseñaba san Josemaría: ya no se puede decir hasta aquí re
 
 ### En la oscuridad de un pueblo pequeño
 
-Jesús vivió en la oscuridad de un pueblo pequeño, perdido entre las montañas de Galilea, en una sociedad sometida al gran poder del imperio romano. Allí trabajaba este niño, este adolescente, este joven, este adulto, y aquel trabajo se convertía en gloria de Dios. Y trabajaba así para enseñarte qué has de hacer: hazlo todo desde el amor, con amor, por amor; con Cristo, por Cristo y en Cristo. El Padre estará complacido, tu trabajo te hará crecer en sabiduría y en gracia, y te irá consiguiendo la eternidad. Que tu nombre no esté escrito solo en los astros, sino más allá: en la realidad del cielo, por toda la eternidad.
+Jesús vivió en la oscuridad de un pueblo pequeño, perdido entre las montañas de Galilea, en una sociedad sometida al gran poder del imperio romano. Allí trabajaba este niño, este adolescente, este joven, este adulto, y aquel trabajo se convertía en gloria de Dios. Y trabajaba así para enseñarte qué has de hacer: hazlo todo desde el amor, con amor, por amor; con Cristo, por Cristo y en Cristo. El Padre estará complacido, tu trabajo te hará crecer en sabiduría y en gracia, y te irá consiguiendo la eternidad. Que tu nombre no esté escrito solo en los astros, sino más allá: en la realidad del Cielo, por toda la eternidad.
 
 [^1]: Lc 2, 52.
 [^2]: Cf. San Josemaría, *Amigos de Dios*, n. 78.

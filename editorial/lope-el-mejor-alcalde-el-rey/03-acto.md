@@ -865,7 +865,7 @@ Botas, espuelas y plumas.
 **Nuño.**
 
 ¡Válgame Dios, si son ellos!  
-Mas ¡ pesquisidor con plumas!  
+Mas ¡pesquisidor con plumas!  
 
 **Pelayo.**
 
@@ -1376,7 +1376,7 @@ No era, porque su miedo
 Le dirá que solo puedo  
 Llamarme Yo en esta parte.  
 
-*(Vuelve Celio )*
+*(Vuelve Celio)*
 
 **Celio.**
 

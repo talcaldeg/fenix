@@ -14,9 +14,9 @@ Dios sabe hasta el número de cabellos de esta niña. Y es natural: porque Dios 
 
 ¿Quién ama más a Makoto? ¿El propio Makoto? ¿Yo, su padre? ¿O Dios, su creador?
 
-El propio Makoto no sabe cuántos cabellos tiene en la cabeza. Yo, ni qué decir de los cabellos: ni siquiera he contado sus caries. Yo, que digo y pienso que quiero a Makoto, en realidad solo tengo un amor así de imperfecto. Si yo, el que más quiere a este niño en la tierra, estoy en esto... En cambio, ¡qué delicadeza, qué profundidad, qué grandeza la del amor de Dios, que hasta a cada cabello ha atado un cariño inolvidable! De veras, para cuando yo falte, a quien puedo encomendarlos con tranquilidad es a Dios, a nuestro Padre que está en el cielo. Y Dios, sin que nosotros tengamos que volver a confiárselos ni a pedírselo, desde el principio tiene en brazos a este niño.
+El propio Makoto no sabe cuántos cabellos tiene en la cabeza. Yo, ni qué decir de los cabellos: ni siquiera he contado sus caries. Yo, que digo y pienso que quiero a Makoto, en realidad solo tengo un amor así de imperfecto. Si yo, el que más quiere a este niño en la tierra, estoy en esto... En cambio, ¡qué delicadeza, qué profundidad, qué grandeza la del amor de Dios, que hasta a cada cabello ha atado un cariño inolvidable! De veras, para cuando yo falte, a quien puedo encomendarlos con tranquilidad es a Dios, a nuestro Padre que está en el Cielo. Y Dios, sin que nosotros tengamos que volver a confiárselos ni a pedírselo, desde el principio tiene en brazos a este niño.
 
-Si lo pienso bien, yo mismo, que me creía absolutamente confiable para estos niños, ¿no soy en realidad un hombre en quien no se puede confiar? ¿No era yo mismo un hombre débil que no podía vivir ni un segundo sin apoyarse en el Padre del cielo? Cuando mi cuerpo estaba sano, pensar que con mi propia fuerza los alimentaba y criaba era, de entrada, algo risible. No eran mis fuerzas las que criaban a los niños.
+Si lo pienso bien, yo mismo, que me creía absolutamente confiable para estos niños, ¿no soy en realidad un hombre en quien no se puede confiar? ¿No era yo mismo un hombre débil que no podía vivir ni un segundo sin apoyarse en el Padre del Cielo? Cuando mi cuerpo estaba sano, pensar que con mi propia fuerza los alimentaba y criaba era, de entrada, algo risible. No eran mis fuerzas las que criaban a los niños.
 
 ![](dibujos/fig49192_06.png){width=55%}
 
@@ -32,7 +32,7 @@ Una gran garantía. Quien oiga esto no puede seguir cavilando, temiendo y dándo
 
 Pero, sin embargo...
 
-El Padre que está en el cielo es algo sobrenatural, religioso, invisible, de voz inaudible. Puede ser un consuelo para el alma, pero ¿podrá también producir y repartir lo necesario de la vida material real, por ejemplo la comida de hoy, la ropa de hoy? A esta pregunta Jesús respondió con claridad:
+El Padre que está en el Cielo es algo sobrenatural, religioso, invisible, de voz inaudible. Puede ser un consuelo para el alma, pero ¿podrá también producir y repartir lo necesario de la vida material real, por ejemplo la comida de hoy, la ropa de hoy? A esta pregunta Jesús respondió con claridad:
 
 «Miren las aves del cielo: no siembran, ni siegan, ni almacenan en graneros, y su Padre celestial las alimenta. ¿Es que no valen ustedes mucho más que ellas? ¿Quién de ustedes, por mucho que cavile, puede añadir un solo codo a su estatura? Y sobre el vestir, ¿por qué se preocupan? Fíjense en los lirios del campo, cómo crecen; no se fatigan ni hilan, y yo les digo que ni Salomón en toda su gloria pudo vestirse como uno de ellos. Y si a la hierba del campo, que hoy es y mañana se echa al horno, Dios la viste así, ¿cuánto más a ustedes, hombres de poca fe? Así pues, no anden preocupados diciendo: “¿qué vamos a comer, qué vamos a beber, con qué nos vamos a vestir?”. Por todas esas cosas se afanan los paganos. Bien sabe su Padre celestial que de todo eso están necesitados. Busquen primero el Reino de Dios y su justicia, y todas estas cosas se les añadirán. Por tanto, no se preocupen por el mañana, porque el mañana traerá su propia preocupación. A cada día le basta su contrariedad».[^ed3]
 
@@ -40,9 +40,9 @@ El Padre que está en el cielo es algo sobrenatural, religioso, invisible, de vo
 
 El traje del gran rey Salomón, que reunió en su persona todo el esplendor del mundo, tuvo sin duda toda la belleza que puede lograr el arte humano, la flor y nata de lo refinado, y aun así no igualó a una flor de lirio del campo. El hermoso traje del gran rey Salomón fue hecho con fuerza humana; la belleza del lirio fue obra de Dios. ¡Qué pequeña es la fuerza del hombre!
 
-El hombre que se apoya en esa pequeña fuerza y se angustia es justamente el de poca fe. ¿De qué sirve confiar en una fuerza humana que ni siquiera puede hacer una sola flor de lirio? El Padre del cielo sabe bien que el hombre no puede vivir sin comer, ni sin beber, ni pasar sin vestido. Y seguro que lo provee.
+El hombre que se apoya en esa pequeña fuerza y se angustia es justamente el de poca fe. ¿De qué sirve confiar en una fuerza humana que ni siquiera puede hacer una sola flor de lirio? El Padre del Cielo sabe bien que el hombre no puede vivir sin comer, ni sin beber, ni pasar sin vestido. Y seguro que lo provee.
 
-Al hombre le basta buscar primero que venga el reino de Dios. Le basta esforzarse con todas sus fuerzas para que la voluntad de Dios se cumpla en la tierra como se cumple en el cielo.[^ed4] Le basta con obrar de modo que Dios lo reconozca como bueno. Si lo hace, con seguridad se le dará todo: la comida, la bebida, el vestido.
+Al hombre le basta buscar primero que venga el reino de Dios. Le basta esforzarse con todas sus fuerzas para que la voluntad de Dios se cumpla en la tierra como se cumple en el Cielo.[^ed4] Le basta con obrar de modo que Dios lo reconozca como bueno. Si lo hace, con seguridad se le dará todo: la comida, la bebida, el vestido.
 
 Mirando a san Francisco de Asís se ve que estas palabras de Jesús son verdaderas. Francisco repartió todos sus bienes propios entre los prójimos pobres y, quedándose sin nada, alabó a Dios sin cesar, oró por el reino de Dios y recorrió los caminos cantando, ebrio del amor de Dios. Y al final no pasó hambre ni sed ni se resfrió, y vivió una vida entera en paz.[^ed5] Sin necesidad de recurrir a un santo italiano de tiempos remotos, hoy mismo en nuestro país, en cualquier convento que se visite, se encontrará uno con ejemplos concretos ante los ojos.
 
@@ -66,7 +66,7 @@ Dejarse mimar. ¿No es esta una actitud que solo se puede tener amando totalment
 
 El hijo del vecino, cuando viene a mi casa, quizá porque me cree un profesor universitario, se sienta muy lejos, derecho, tieso, hablando con rigidez y poniendo en fila palabras dificilísimas a propósito, de modo que sin darme cuenta yo también me vuelvo frío y me veo obligado a responderle: ah, sí, claro, ya lo pensaremos.
 
-También Dios, siendo el Padre del cielo, tendrá probablemente un sentimiento parecido.
+También Dios, siendo el Padre del Cielo, tendrá probablemente un sentimiento parecido.
 
 ¿Qué sentimientos tendrá Dios hacia los fieles que, tiesos, recitan por pura formalidad difíciles oraciones y celebran los ritos con toda solemnidad, pero una vez terminado el rito, al dar un paso hacia los negocios del mundo, barren a Dios de su cabeza y alardean de que fe es fe y negocio es negocio, que hay que marcar bien la separación entre lo público y lo privado? Esas personas se empeñan en pensar que Dios es alguien que está arrellanado, muy ufano, en el fondo de algún templo determinado, que concede favores solo a los que vienen a rezar y a pedir en ese templo, y que además, desde detrás de la reja, con ojos agudos y brillantes, espía para castigar a los hombres si descubre alguna maldad. Por eso, solo cuando se ponen delante de ese dios se muestran muy formales y se postran, y cuando se alejan del templo o cierran las puertas del templo y se aseguran de que el ojo de ese dios no alcanza, hacen lo que se les antoja.
 
@@ -82,7 +82,7 @@ A Jesucristo le gustaban los niños. Siempre los tomaba en brazos, sobre sus rod
 
 «Quien no reciba el Reino de Dios como un niño no entrará en él».[^ed8]
 
-Para entrar en el cielo, para ser habitante del reino de Dios, todos deben hacerse como niños pequeños. Para ser amado por Dios no hace falta buen juicio. No hace falta mucho saber. No hace falta ciencia. No hace falta experiencia ni donativos; basta con la ingenuidad espontánea de un niño. Mis dos hijos son aún pequeños. Ahora, tal como son, son ciudadanos del reino de Dios. Creen en Dios y aman a Dios con total ingenuidad. Aunque vayan cumpliendo años, les basta seguir conservando tal cual esta fe sin malicia.
+Para entrar en el Cielo, para ser habitante del reino de Dios, todos deben hacerse como niños pequeños. Para ser amado por Dios no hace falta buen juicio. No hace falta mucho saber. No hace falta ciencia. No hace falta experiencia ni donativos; basta con la ingenuidad espontánea de un niño. Mis dos hijos son aún pequeños. Ahora, tal como son, son ciudadanos del reino de Dios. Creen en Dios y aman a Dios con total ingenuidad. Aunque vayan cumpliendo años, les basta seguir conservando tal cual esta fe sin malicia.
 
 ![](dibujos/fig49192_07.png){width=55%}
 
@@ -100,7 +100,7 @@ Por muy grave que sea el pecado cometido, Dios aún no abandona. Espera con paci
 
 «¿Quién de ustedes, si tiene cien ovejas y pierde una, no deja las noventa y nueve en el campo y sale en busca de la que se perdió hasta encontrarla? Y, cuando la encuentra, la pone sobre sus hombros gozoso, y, al llegar a casa, reúne a los amigos y vecinos y les dice: “Alégrense conmigo, porque he encontrado la oveja que se me perdió”. Les digo que, del mismo modo, habrá en el cielo mayor alegría por un pecador que se convierta que por noventa y nueve justos que no tienen necesidad de conversión».[^ed11]
 
-Los pastores que, en los campos de Israel, escuchaban a Jesús contar esta parábola, seguramente asentían unos a otros con la cabeza. Porque todos los pastores habían vivido por sí mismos el mismo suceso. Entre un gran rebaño hay ovejas que obran por su cuenta, que desobedecen la guía del cuerno del pastor principal, se dejan engañar por las flores, se dejan arrastrar por el agua y se pierden sin darse cuenta en un peligroso zarzal. El buen pastor deja el rebaño y, sin hacer caso de los caminos peligrosos, va tras esa oveja extraviada para salvarla. La alegría del pastor cuando la rescata sana y salva resuena también en nuestro pecho. En el punto en que ordena a sus amigos: alégrense conmigo, las palabras de Jesús transmiten la escena sin que quede nada por decir. Dicen que cuando un solo pecador se convierte hay gran alegría en el cielo.
+Los pastores que, en los campos de Israel, escuchaban a Jesús contar esta parábola, seguramente asentían unos a otros con la cabeza. Porque todos los pastores habían vivido por sí mismos el mismo suceso. Entre un gran rebaño hay ovejas que obran por su cuenta, que desobedecen la guía del cuerno del pastor principal, se dejan engañar por las flores, se dejan arrastrar por el agua y se pierden sin darse cuenta en un peligroso zarzal. El buen pastor deja el rebaño y, sin hacer caso de los caminos peligrosos, va tras esa oveja extraviada para salvarla. La alegría del pastor cuando la rescata sana y salva resuena también en nuestro pecho. En el punto en que ordena a sus amigos: alégrense conmigo, las palabras de Jesús transmiten la escena sin que quede nada por decir. Dicen que cuando un solo pecador se convierte hay gran alegría en el Cielo.
 
 «No es voluntad de su Padre que está en los cielos que se pierda ni uno solo de estos pequeños».[^ed12]
 

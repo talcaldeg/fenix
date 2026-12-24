@@ -1589,7 +1589,7 @@ conocerala el doctor
 y diráselo a mi abuela.
 
 **LEANDRO**  
-(¡Por Dios,que burla de mí!  
+(¡Por Dios, que burla de mí!  
 Es discreta cuanto bella.  
 Algún misterio hay en ella.)  
 ¿Casada sois?

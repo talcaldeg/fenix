@@ -526,7 +526,7 @@ a las frías cenizas compañía,
 
 diciendo: «¿Es justo, dioses, que yo quede
 en este solitario apartamiento?
-¡ Ay!, que de tibia fe y amor procede
+¡Ay!, que de tibia fe y amor procede
 no acabar de matarme el sentimiento;
 el mal no es grande que sufrir se puede
 y corto al que no basta sufrimiento;
@@ -566,7 +566,7 @@ no por tan duro y áspero camino
 el tesoro alcanzaras pretendido;
 mas el mal cuando viene por destino
 no puede ser a tiempo prevenido.
-¡ Ay!, ¿qué aprovecha el lamentarme ahora?,
+¡Ay!, ¿qué aprovecha el lamentarme ahora?,
 que siempre es tarde ya cuando se llora.
 
 ¿Por qué, fiero enemigo, así quisiste
@@ -600,7 +600,7 @@ quien perdona ligera y fácilmente.
 que el cielo ni la tierra no le tiene,
 y aquel forzoso y último, mi suerte
 (porque padezca más) me le detiene?
-¡ Ay!, que si es malo desear la muerte,
+¡Ay!, que si es malo desear la muerte,
 es peor el temerla, si conviene;
 que no es pena el morir a los cuitados
 sino fin de las penas y cuidados.

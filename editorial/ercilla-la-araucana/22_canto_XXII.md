@@ -6,7 +6,7 @@ Pérfido amor tirano, ¿qué provecho
 piensas sacar de mi desasosiego?
 ¿No estás de mi promesa satisfecho
 que quieres afligirme desde luego?
-¡ Ay!, que ya siento en mi cuidoso pecho
+¡Ay!, que ya siento en mi cuidoso pecho
 labrarme poco a poco un vivo fuego
 y desde allí con movimiento blando
 ir por venas y huesos penetrando.

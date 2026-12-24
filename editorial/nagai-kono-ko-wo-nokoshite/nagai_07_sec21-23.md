@@ -56,7 +56,7 @@ Una vez, en Betsaida, Jesús dio de comer a una multitud de unas diez mil person
 
 Al oír esa voz querida, todos se serenaron. Pedro, ingenuo, tuvo de pronto una idea y dijo:
 
-«Señor, ¿de verdad eres tú? Si es verdad, como prueba concédeme también a mí poder andar sobre el agua. Así iré a recibirte».
+«Señor, ¿de verdad eres Tú? Si es verdad, como prueba concédeme también a mí poder andar sobre el agua. Así iré a recibirte».
 
 «Bien. ¡Ven!», dijo Jesús. Pedro saltó ligero sobre el agua.
 

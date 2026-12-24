@@ -30,13 +30,13 @@ Al cabo de algunos momentos Marcos volvió a pararse delante de Clara. Su frente
 
 «No estoi mui distante de creer que ese plan Cde que me hablas sea en favor mío, dijo interrogando a su hermana con esta retlexion».
 
-«Dificil me parace, contestó ella».
+«Dificil me parece, contestó ella».
 
 «Ningun motivo tienes para pensar así, replicó Marcos, visiblemente contrariado con aquella brusca respuesta».
 
 «Ninguno, pero tal es mi opinión».
 
-«Clara, dijo él en tono de sentencia, reasumamos si mal no te parece; no haicomo alumbrar lo que está oscuro para ver con elaridad».
+«Clara, dijo él en tono de sentencia, reasumamos si mal no te parece; no haicomo alumbrar lo que está oscuro para ver con claridad».
 
 «Con mucho gusto, dijo Clara. ¿A ver?....»
 
@@ -68,7 +68,7 @@ Clara contestó solo por una sonrisa al raciocinio de su hermano: su lójica la 
 
 Aquí Marcos se calló, esperando una respuesta; mas viendo que nada se le contestaba:
 
-«Lo mas importante pór ahora, dijo, me parece es terer algún indicio del plan que ha formado».
+«Lo mas importante pór ahora, dijo, me parece es tener algún indicio del plan que ha formado».
 
 «Todo lo que yo alcanzo a ver, dijo Clara, es que Elisa debe saber que Ismael vuelve mañana».
 
@@ -80,7 +80,7 @@ En la mañana del día tan esperado por Elisa y Marcos, Ismael se hallaba sentad
 
 «sofá de sucuarto recorriendo las pájinas de un libro. Era la misma figura de poética melancolia que hemos visto al principio de esta historia: nada de ella había cambiado, sino que sus mejillas perdiendo un tanto la enfermiza palidez que las cubria, estaban ahora animadas por un fujitivo encarnado que real zaba la belleza de su noble semblante, volviéndole la frescura de la juventud que las profundas heridas de su dolor le robaran a porfia».
 
-«Despues de recorrer todas las pájinas del libro, ora deteniéndose en alguna de ellas, ora pasando rápidamente sobre otras, el joven dejó caer el libro sobre el sofá, como fatigado de aquel pasaticmpo, y sus ojos se fijaron sobre un punto invisible del espacio, en uno de esos reposos que toma la vista mientras Ja imajinación recorre con amante porfia los campos de la memoria o salta caprichosa por entre las sinuosidades del porvenir. Pero si algún observador hubiese contemplado su rostro, exami nando su dolorida espresión, el abatimiento de su actitud, todo en fin lo que Lavater ha tomado por base de sus observaciones; ese observador habría conocido a primera vista que la jmajinacion de Ismael no estaba lanzada en el caos de lo desconocido, sino que, viendo sobre su frente las nubes que las enojosas ideas amontonan; descubriendo en la misteriosa quietud de los ojos la tenaz concentracion del alma que quiere vivir en los días de antes, sufrir de los pasados dolores y cortar sus heridas para renovarlas; habría reconocido en él una victima de los recuerdos».
+«Despues de recorrer todas las pájinas del libro, ora deteniéndose en alguna de ellas, ora pasando rápidamente sobre otras, el joven dejó caer el libro sobre el sofá, como fatigado de aquel pasatiempo, y sus ojos se fijaron sobre un punto invisible del espacio, en uno de esos reposos que toma la vista mientras Ja imajinación recorre con amante porfia los campos de la memoria o salta caprichosa por entre las sinuosidades del porvenir. Pero si algún observador hubiese contemplado su rostro, exami nando su dolorida espresión, el abatimiento de su actitud, todo en fin lo que Lavater ha tomado por base de sus observaciones; ese observador habría conocido a primera vista que la imajinacion de Ismael no estaba lanzada en el caos de lo desconocido, sino que, viendo sobre su frente las nubes que las enojosas ideas amontonan; descubriendo en la misteriosa quietud de los ojos la tenaz concentracion del alma que quiere vivir en los días de antes, sufrir de los pasados dolores y cortar sus heridas para renovarlas; habría reconocido en él una victima de los recuerdos».
 
 Ismaelse hallaba como siempre, frente a frente con sus pesares, olvidado del presente, y lo que es peor, desterrado de la patria del porvenir, que para todos guarda casi siempre alguna flor de- preciosa fragancia. Se hallaba, por su mal, dotado de una de esas organizaciones privilejiadas, esclusiva en el placer y el dolor: para él, como para todos los que viven por el alma, la vida solo tenía dos faces, la una hermosa y radiante, como la salida del sol en el
 
@@ -88,7 +88,7 @@ verano, rosada como el prisma por el cual los
 
 . adolescentes divisan el mundo; faz divina, que reasumia todas las modificaciones de la vida, todas sus riquezas, toda su lozania en una sola y vivida palabra: ¡el amor! Arida la otra, cual las amargas decepciones de la edad madura, sombria y helada por todas partes como una horrible pesadilla, vasta y estrecha, pero siempre triste y comprendida también en un círculo: la indiferencia.
 
-Fuera de estas dos faces, a las que necesatiamente deben circunscribirse las personas de que hemos hablado, Ismael no admitia ninguno de los términos medios, propios de las naturalezas vulgares: ui pequeños dolores ni mezquinas esperanzas, nada, en fin, de los que viven con el día de hoi y la preocupacion de mañana. Su alma, vasta como el deseo, necesitaba, o un pasado para alimentar su memoria, o un porvenir para esplayar anchamente sus aspiraciones: por desgracia, la suerte le había deparado los recuerdos que conocemos.
+Fuera de estas dos faces, a las que necesariamente deben circunscribirse las personas de que hemos hablado, Ismael no admitia ninguno de los términos medios, propios de las naturalezas vulgares: ui pequeños dolores ni mezquinas esperanzas, nada, en fin, de los que viven con el día de hoi y la preocupacion de mañana. Su alma, vasta como el deseo, necesitaba, o un pasado para alimentar su memoria, o un porvenir para esplayar anchamente sus aspiraciones: por desgracia, la suerte le había deparado los recuerdos que conocemos.
 
 Largo rato había permanecido Ismael en la actitud contemplativa en que lo hemos visto cuando unos golpes dados a la puerta le hicieron suspender sus reflexiones para decir, casi maquinalmente,
 
@@ -114,9 +114,9 @@ La puerta se abrió, dando paso a Marcos que, con la sonrisa en los labios, vino
 
 «Marcos hizo un lijero movimiento de impaciencia como si hubiese esperado otra respuesta que la que acababa de oír; púsose de pié y haciendo arder un fósforo encendió un cigarro. Entre tanto Ismacl había hecho lo mismo y recostádose sobre el sofá como para contemplar mejor el jiro ascendente del humo».
 
-Marcos no pudo sustraerse a un pasajero movimiento de envidia al comtemplar la magnífica belleza de su amigo y pensó con desaliento que en caso de teuerlo por rival estaba perdido sin remedio.:
+Marcos no pudo sustraerse a un pasajero movimiento de envidia al contemplar la magnífica belleza de su amigo y pensó con desaliento que en caso de tenerlo por rival estaba perdido sin remedio.:
 
-«¿Y?... dijo como anudando la conversaion, por qué te has vuclto tan pronto?»
+«¿Y?... dijo como anudando la conversacion, por qué te has vuelto tan pronto?»
 
 «Sabes, dijo Ismael, que te has puesto euriosísimo desde que no te he visto?»
 
@@ -162,7 +162,7 @@ sobre su amigo sus ojos penetrantes,
 
 «Voi a decírtelo. Por ciertos antecedentes»
 
-«treo que Elisa desea hablarte».
+«creo que Elisa desea hablarte».
 
 «Bien puede ser, contestó con indiferencia Ismael, y ¿qué hai en ello de estraño?»
 
@@ -182,9 +182,9 @@ sobre su amigo sus ojos penetrantes,
 
 «Perfectamente. Ahora óyeme: antes de tu llegada a Rancagua yo sentía por ella una aficion pacífica, amor tranquilo cifrado en su carácter y en sus prendas morales, y en las fisicas también por supuesto. De este modo esperaba con paciencia la época de redondear mis intereses pecuniarios y ofrecerla mi mano. Mas después este amor pasivo se ha cambiado en una verdadera pasión, tal como no me creí jamás capaz de sentir; mi amor se ha hecho sentir con la fuerza de las pasiones que se des arrollan tarde: se ha trasformado en locura y mil veces he tenido celos de tí».
 
-Al decir estas palabras, Marcos estaba tan conmovido que Ismael ertrechó su mano para Sranquilizarlo. Marcos prosiguió,
+Al decir estas palabras, Marcos estaba tan conmovido que Ismael estrechó su mano para Sranquilizarlo. Marcos prosiguió,
 
-«Ahora, después de una revelacion que yo misino la hice y sobre la cual me ha exijido el mas profundo silencio, Elisa parece haber cambiado de opinión sobre mí; y sea realidad, o lo que mui bien puede ser, una esperanza forjada por mi cerebro, creo que podré volver a conquistar el afecto que antes me manifestaba».
+«Ahora, después de una revelacion que yo mismo la hice y sobre la cual me ha exijido el mas profundo silencio, Elisa parece haber cambiado de opinión sobre mí; y sea realidad, o lo que mui bien puede ser, una esperanza forjada por mi cerebro, creo que podré volver a conquistar el afecto que antes me manifestaba».
 
 Ojalá, dijo Ismael; ta union con ella colmaria mis deseos. Sabes que soi tu amigo y por otra parte acabas de ver el aprecio que hago de ella; de modo que si algo puedo....
 
@@ -206,7 +206,7 @@ Ismael se aproximó a ella y con sus hermosos ojos pareció cubrirla cariñosame
 
 «Le doi, Ismael, las mas sinceras gracias por su exactitud».
 
-«Es, aunque de una manera mui débil, contestó Ismael, el único medio que se me ofrecia para demostrarla mi aprecio. Pero, añadió con solicitud, la encuentro a Vd. párida; ¿ha sufrido Vd. algo?»
+«Es, aunque de una manera mui débil, contestó Ismael, el único medio que se me ofrecia para demostrarla mi aprecio. Pero, añadió con solicitud, la encuentro a Vd. pálida; ¿ha sufrido Vd. algo?»
 
 «Oh, nada, esclamó Elisa levantando al cielo sus bellos ojos».
 
@@ -248,13 +248,13 @@ dijo ella con obstinacion; y notando que Ismael nada decía, continuó;
 
 «¡Pero entonces?.... preguntó Ismael sin poder continuar».
 
-«Pero entonees lo mostró mui mal, quiere Vd. decir ¿no es verdad?»
+«Pero entonces lo mostró mui mal, quiere Vd. decir ¿no es verdad?»
 
 Ismael dijo sí inclinando la cabeza. '
 
 «Y Vd. ignora que en aquel -tiempo ella no podía disponer de su voluntad».
 
-«Asi me lo decía siempre y yo sin insistir en averiguarlo me contentaba con creer; mas después la reflexión ha venido y con la reflexión la duda: la confesaré que ahora me pregunto ¿cómo una viuda, con solo un hijo y disponiendo de una brirlante fortuna no posee completa libertad?»
+«Asi me lo decía siempre y yo sin insistir en averiguarlo me contentaba con creer; mas después la reflexión ha venido y con la reflexión la duda: la confesaré que ahora me pregunto ¿cómo una viuda, con solo un hijo y disponiendo de una brillante fortuna no posee completa libertad?»
 
 «Pues bien, dijo Elisa, yo puedo aclarar esa duda, mui justa a mi entender,»
 
@@ -288,9 +288,9 @@ Ismacl, entre tanto, fijaba en ella sus asombrados ojos creyendo un sueño el de
 
 «Vd. me dispensará, dijo dirijiéndose a Elisa, si no he acertado a decir nada y auna darla las gracias por el marcado interés que Vd. acaba de manifestarme. Gracias a Vd,, vuelvo a la vida de antes, a la vida que durante tres años he abandonado por el doloroso martirio que me ha oprimido sin tregua. Vd,, Elisa, me restituye la creencia borrada de mi alma por la acerada lima del dolor y me hace ver que solo he sido loco cuando he creido ser desgraciado. Ahora solo me resta un deseo, y es el darla a Vd. las mas encarecidas»
 
-«gracias por lo que ha becho; de decirla que mi alma guardará siempre el mas profundo reconocimiento, y de volverla, sise puede, en afecto la parte de mi vida que Vd. acaba de darme».
+«gracias por lo que ha hecho; de decirla que mi alma guardará siempre el mas profundo reconocimiento, y de volverla, sise puede, en afecto la parte de mi vida que Vd. acaba de darme».
 
-Y al decir estas palabras Ismacl estrechó con fervorosa admiración las heladas manos de la niña, cubriéndolas de mil lágrimas de ternnra,
+Y al decir estas palabras Ismacl estrechó con fervorosa admiración las heladas manos de la niña, cubriéndolas de mil lágrimas de ternura,
 
 Al recibir tan ardiente manifestacion, Elisa sintió que toda su sangre, agolpándose precipitada hacia el corazón, parecía querer escaparse, rompiendo las venas que contenian su impulso; pero haciendo un esfuerzo sobrehumano, levantó lentamente su vista sobre el joven y pareció gozarse en las mismas palabras que la dostrozaban, como esos mártires de la fó que sonreían a las devoradoras llamas de la hoguera.
 
@@ -304,11 +304,11 @@ Ismael contestó solamente por un hondo suspiro.
 
 «Lo único que debemos entonces hacerle saber, dijo Clara, es que Adriano y Florentina se han casado hace un año».
 
-Ismael calló sintiéndose mui pequeño ante la jenerosa maguanimidad de Laura.
+Ismael calló sintiéndose mui pequeño ante la jenerosa magnanimidad de Laura.
 
-«Y en qué piensa Vd.? dijo Clara notando la nube que oscurecia la frente del jóyen,»
+«Y en qué piensa Vd.? dijo Clara notando la nube que oscurecia la frente del jóven,»
 
-«Ah, Clara, esclamó él, Vd. que siempre ha sido la amiga, la hermana de Laura, Vd, que debe conocer sus punsamientos, dígame ¡seré perdonado?»
+«Ah, Clara, esclamó él, Vd. que siempre ha sido la amiga, la hermana de Laura, Vd, que debe conocer sus pensamientos, dígame ¡seré perdonado?»
 
 «Estoi segura de ello, contestó Clara rebozando de alegría».
 
@@ -318,6 +318,6 @@ Apenas pasaba la puerta de la casa se sintió detenido por una persona que salí
 
 «Ah, Marcos ¡eres tú! dijo al ver a su amigo».
 
-«Te he esperado hasta ahora ¿y mi encatgo? preguntó Marcos».
+«Te he esperado hasta ahora ¿y mi encargo? preguntó Marcos».
 
 «Veme dentro de dos horas en casa, dijo Ismael estrechando la mano de Marcos y marchándose con precipitacion hacia la casa de Laura».

@@ -136,7 +136,7 @@ Eres muy amable.
 
 **Señora Linde**
 
-*(Cosiendo.)* ¿De modo que quieres disfrazarte mañana, Nora? Entonces vendré un momento para verte vestida, Pero se me había olvidado darte las gracias por la noche tan agradable de ayer.
+*(Cosiendo.)* ¿De modo que quieres disfrazarte mañana, Nora? Entonces vendré un momento para verte vestida. Pero se me había olvidado darte las gracias por la noche tan agradable de ayer.
 
 **Nora**
 
@@ -148,7 +148,7 @@ Y tú también. No en vano eres hija de tu padre. Pero dime: ¿el doctor Rank es
 
 **Nora**
 
-Anoche era más marcado, Pero tiene una enfermedad muy peligrosa: tiene tuberculosis medular el pobre. Su padre, ¿sabes? era un hombre que tenía. queridas y esas cosas... Y por eso su hijo está enfermo desde la infancia.
+Anoche era más marcado. Pero tiene una enfermedad muy peligrosa: tiene tuberculosis medular el pobre. Su padre, ¿sabes? era un hombre que tenía. queridas y esas cosas... Y por eso su hijo está enfermo desde la infancia.
 
 **Señora Linde**
 
@@ -180,7 +180,7 @@ Cuando ayer me lo presentaste, dijo que había oído mi nombre en, esta casa. Pe
 
 **Nora**
 
-Tienes razón, Cristina, Pero la cosa es que Torvald me quiere tanto, que quiere poseerme por completo, como él dice. En los primeros tiempos casi estaba celoso cada vez que le hablaba de las gentes a quienes quiero. Pero con el Doctor hablo muchas veces de eso, porque le gusta mucho oírme charlar.
+Tienes razón, Cristina. Pero la cosa es que Torvald me quiere tanto, que quiere poseerme por completo, como él dice. En los primeros tiempos casi estaba celoso cada vez que le hablaba de las gentes a quienes quiero. Pero con el Doctor hablo muchas veces de eso, porque le gusta mucho oírme charlar.
 
 **Señora Linde**
 
@@ -448,7 +448,7 @@ Querida Nora, entre tu padre y yo hay una diferencia notable. Tu padre no era in
 
 **Helmer**
 
-Pues precisamente porque tú intercedes por él, me es imposible conservarle, Ya se sabe en el Banco que quiero despedir a Krogstad. Y si se supiese que el nuevo director había cambiado de decisión bajo el influjo de su mujer...
+Pues precisamente porque tú intercedes por él, me es imposible conservarle. Ya se sabe en el Banco que quiero despedir a Krogstad. Y si se supiese que el nuevo director había cambiado de decisión bajo el influjo de su mujer...
 
 **Nora**
 
@@ -472,7 +472,7 @@ Es posible que hubiese podido pasar por alto sus defectos morales...
 
 **Helmer**
 
-Y he oído decir que se le podía utilizar perfectamente. Pero es un conocido de mi juventud; es uno de esos conocimientos que tantas veces le molestan a uno después en la vida, Para hablar francamente, nos tuteamos. Y como no tiene tacto, no lo disimula cuando otros están presentes; al contrario, cree que eso le autoriza a tratarme familiarmente, y a cada momento está con su «tú, tú, Helmer», Te aseguro que eso me produce el peor efecto. Me haría insoportable la situación en el Banco,
+Y he oído decir que se le podía utilizar perfectamente. Pero es un conocido de mi juventud; es uno de esos conocimientos que tantas veces le molestan a uno después en la vida. Para hablar francamente, nos tuteamos. Y como no tiene tacto, no lo disimula cuando otros están presentes; al contrario, cree que eso le autoriza a tratarme familiarmente, y a cada momento está con su «tú, tú, Helmer», Te aseguro que eso me produce el peor efecto. Me haría insoportable la situación en el Banco,
 
 **Nora**
 
@@ -556,7 +556,7 @@ Bien; entonces partiremos, Nora. Como marido y mujer. Como debe ser. *(Acariciá
 
 **Nora**
 
-*(Aterrada, se queda como petrificada y murmura.)* ¡Y que haya podido hacer eso!... Sí, lo hizo; lo hizo, a pesar de todo... ¡No, eso no! Prefiero lo otro... ¡Salvación!... ¡Una salida!... *(Suena el timbre.)* El doctor Rank... Prefiero lo otro, sea lo que sea. *(Se serena, va a la puerta y la abre. Durante lo que sigue comienza a obscurecer,)* Buenas noches, Doctor. Le reconocí en la manera de llamar, Pero no entre usted ahora en el despacho, porque creo que Torvald tiene que trabajar.
+*(Aterrada, se queda como petrificada y murmura.)* ¡Y que haya podido hacer eso!... Sí, lo hizo; lo hizo, a pesar de todo... ¡No, eso no! Prefiero lo otro... ¡Salvación!... ¡Una salida!... *(Suena el timbre.)* El doctor Rank... Prefiero lo otro, sea lo que sea. *(Se serena, va a la puerta y la abre. Durante lo que sigue comienza a obscurecer,)* Buenas noches, Doctor. Le reconocí en la manera de llamar. Pero no entre usted ahora en el despacho, porque creo que Torvald tiene que trabajar.
 
 **Rank**
 
@@ -916,7 +916,7 @@ No, realmente no. Pero ¿acaso tengo que marcharme... para siempre?
 
 **Nora**
 
-No, de ningún modo; venga usted a vernos, como antes, Ya sabe que Torvald no puede pasarse sin usted.
+No, de ningún modo; venga usted a vernos, como antes. Ya sabe que Torvald no puede pasarse sin usted.
 
 **Rank**
 
@@ -1080,7 +1080,7 @@ Claro, un hombre que tan mal conoce las leyes...
 
 **Krogstad**
 
-No quiero más que ver cómo está usted. He pensado todo el día en usted, Un pobre escritor como yo, un... tiene también un poco de corazón.
+No quiero más que ver cómo está usted. He pensado todo el día en usted. Un pobre escritor como yo, un... tiene también un poco de corazón.
 
 **Nora**
 
@@ -1648,7 +1648,7 @@ Sí, un banquete con Champaña, hasta que sea día claro. *(Gritando.)* ¡Y yema
 
 **Nora**
 
-Sí, quiero serlo, Pero ahora vete adentro, Y usted también, Doctor. Cristina, tienes que ayudarme a arreglarme el pelo.
+Sí, quiero serlo. Pero ahora vete adentro. Y usted también, Doctor. Cristina, tienes que ayudarme a arreglarme el pelo.
 
 **Rank**
 
@@ -1676,7 +1676,7 @@ No vuelve hasta mañana, Le he dejado unas líneas.
 
 **Nora**
 
-No debías haberlo hecho, No debes impedirlo. Después de todo, es magnífico esperar lo maravilloso...
+No debías haberlo hecho. No debes impedirlo. Después de todo, es magnífico esperar lo maravilloso...
 
 **Señora Linde**
 

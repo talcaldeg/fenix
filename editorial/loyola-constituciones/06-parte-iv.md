@@ -10,9 +10,9 @@ Siendo el scopo que derechamente pretiende la Conpañía, ayudar las ánimas suy
 
 ### Capítulo primero. De la memoria de los fundadores y bienhechores de los collegios
 
-Porque es muy debido corresponder de nuestra parte a la deuotión y beneficentia que vsan con la Conpañía los ministros que toma la diuina bondad para fundar y dotar los collegios della: primeramente cada semana se diga vna misa perpetuamente en qualquiera collegio por el fundador y bienhechores dél uiuos y muertos.
+Porque es muy debido corresponder de nuestra parte a la deuotión y beneficentia que vsan con la Conpañía los ministros que toma la diuina bondad para fundar y dotar los collegios della: primeramente cada semana se diga vna Misa perpetuamente en qualquiera collegio por el fundador y bienhechores dél uiuos y muertos.
 
-Ansí mesmo en el principio de cada mes todos los sacerdotes que fueren en el collegio, sean obligados de celebrar por los mesmos vna misa perpetuamente.
+Ansí mesmo en el principio de cada mes todos los sacerdotes que fueren en el collegio, sean obligados de celebrar por los mesmos vna Misa perpetuamente.
 
 Cada año ansí mesmo el día que se entregó la possessión del collegio, se diga vna missa solenne en él por el fundador y bienhechores, celebrando a la intención misma todos los otros sacerdotes que en él moran.
 
@@ -26,7 +26,7 @@ En el tal día se presente vna candela de zera al fundador o a vno de sus devdos
 
 **Declaración D.** Por esta candela se significa la gratitud que se deue a los fundadores, no *jus patronatus* o derecho alguno a ellos ni a sus successores al collegio o sus bienes temporales, que no le abrá.
 
-Luego en siendo entregado algún collegio a la Conpañía, el prepósito general avise a todas partes della vniuersalmente, para que cada sacerdote diga 3 misas por el fundador uiuiente y bienhechores, para que Dios N. Sor., teniéndolos de su mano, los augmente en su seruitio; y después que los lleuare desta vida a la otra, en sabiéndolo el prepósito general aduierta a los mesmos para que digan 3 otras missas por su ánima.
+Luego en siendo entregado algún collegio a la Conpañía, el prepósito general avise a todas partes della vniuersalmente, para que cada sacerdote diga 3 Misas por el fundador uiuiente y bienhechores, para que Dios N. Sor., teniéndolos de su mano, los augmente en su seruitio; y después que los lleuare desta vida a la otra, en sabiéndolo el prepósito general aduierta a los mesmos para que digan 3 otras missas por su ánima.
 
 Todas las vezes que se dize que se ayan de celebrar missas por los sacerdotes, todos los demás que viuen en los collegios y no lo son, deuen hazer oración a la intentión mesma que los sacerdotes celebran, pues la misma razón de gratitud obliga los vnos y los otros en el Sor. N.
 
@@ -232,7 +232,7 @@ Téngase en las tales scuelas forma cómo los que vinieren de fuera sean bien in
 
 Mirando lo que pretiende con los studios la Conpañía, al fin dellos es bien comenzar a hazerse a las armas spirituales que se han de exercitar en ayudar los próximos, que avnque esto en las casas se haga más propiamente y más a la larga, en los collegios puede comenzarse.
 
-Primeramente los que el superior iuzgare que se hayan de ordenar, se instruyan en el dezir la misa, vltra de la inteligentia y deuotión interna, con buen modo exterior para la edificación de los que oyen, vsando todos los de la Conpañía vnas mismas cerimonias en quanto se puede, conformándose en ellas, quanto la variedad de las regiones sufriere, al vso romano, como a más vniuersal, y specialmente abrazado por la sede apostólica.
+Primeramente los que el superior iuzgare que se hayan de ordenar, se instruyan en el dezir la Misa, vltra de la inteligentia y deuotión interna, con buen modo exterior para la edificación de los que oyen, vsando todos los de la Conpañía vnas mismas cerimonias en quanto se puede, conformándose en ellas, quanto la variedad de las regiones sufriere, al vso romano, como a más vniuersal, y specialmente abrazado por la sede apostólica.
 
 Ansí mesmo se exercitarán en el predicar y leer en modo conueniente para la edificación del pueblo, que es diuerso del scholástico, procurando tomar bien la lengua y tener vistas y a la mano las cosas más vtiles para este officio, y ayudarse de todos medios conuenientes para meior hazerle y con más fructo de las ánimas.
 
@@ -334,9 +334,9 @@ Por la misma razón de charidad con que se açeptan collegios, y se tienen en el
 
 IHUS
 
-##### Declarationes de las Constitutiones açerca de vniuersidades
+Declarationes de las Constitutiones açerca de vniuersidades
 
-##### Sobre el capítulo 11.º
+Sobre el capítulo 11.º
 
 **Declaración A.** Quando el fundador quisiese que la Compañía huuiese de dar tanto número de lectores o tomar algunas otras obligaçiones, aduiértase que si se acceptan, paresciendo que siempre torne bien a la Compañía para sus fines en seruicio de Dios Nro. Señor; que no se deue faltar de cumplirlas, como tampoco fácilmente hazer más en esta parte de lo que es obligatorio (specialmente si se pudiese interpretar como si fuese un induzir sobre sí nueua obligación) sin consensu del general; el qual tanpoco debrá ser fácil, antes consultándolo con sus assistentes, mire por no grauar la Compañía; y ya que se condescienda en algo, que conste no induzirse obligación ninguna, sino ser voluntario lo que se añade.
 
@@ -352,7 +352,7 @@ Como sea el fin de la Compañía y de los studios ayudar a los próximos al cono
 
 Y porque así la doctrina de theología como el vso della requiere **[D]** (specialmente en estos tiempos) cognición de letras de humanidad y de las lenguas latina y griega y hebrea; destas haurá buenos maestros y en número **[E]** sufficiente; y también de otras, como es la caldea, arábiga y indiana, los podrá hauer donde fuesen neccessarias o útiles para el fin dicho, atentas las regiones diuersas y causas que para enseñarlas pueden mouer.
 
-##### Sobre el capítulo 12.º
+Sobre el capítulo 12.º
 
 **Declaración D.** Debaxo de letras de humanidad, sin la gramática se entiende lo que toca a rethórica, poesía y historia.
 
@@ -372,7 +372,7 @@ Para tratar así las facultades inferiores como la theología, aya el conçierto
 
 **[H]** Y aunque según las regiones y tiempos pueda hauer variedad en la orden y horas que se gastan en estos studios, aya conformidad en que se haga en cada parte lo que allí se iuzgare que más conuiene para más aprouechar en las letras.
 
-##### Sobre el capítulo 13.º
+Sobre el capítulo 13.º
 
 **Declaración H.** De las horas de las lectiones y orden y modo, y de los exerçiçios, así de compositiones (que debrán ser emendadas por los maestros) como de disputationes en todas facultades, y pronunçiar públicamente oraçiones y versos, en particular se dirá en un tratado de por sí, al qual se remitte esta Constitución, con dezir que debe aquello accomodarse a los lugares y tiempos y personas, aunque sea bien, en quanto se podrá, llegar a aquella orden.
 
@@ -400,7 +400,7 @@ En general, como se dixo hablando de los collegios, aquellos libros se leerán q
 
 En la theología leeráse el viejo y nueuo testamento y la doctrina **[P]** scholástica de Sancto Thomás; y de lo possitiuo escogerse han los **[Q]** que más conuienen para nuestro fin.
 
-##### Sobre el capítulo 14.º
+Sobre el capítulo 14.º
 
 **Declaración O.** Aunque el libro sea sin sospecha de mala doctrina, quando el auctor es sospechoso, no conuiene que se lea, porque se toma affición por la obra al auctor, y del crédito que se le da en lo que dize bien, se le podría dar algo después en lo que dize mal. Es también cosa rara que algún veneno no se mezcle en lo que sale del pecho lleno dél.
 
@@ -418,7 +418,7 @@ En la lógica y philosophía natural y moral y metaphísica seguirse ha la doctr
 
 **[S]** En las letras de humanidad y lenguas no puede hauer curso determinado de tiempo para acabar el studio dellas, por la diuersidad en los ingenios y doctrina de los que oyen, y muchas otras causas que no permitten otra limitaçión de tiempo, sino la que para cada uno dictare conuenir la prudente consideraçión del rector o cancellario.
 
-##### Sobre el capítulo 15.º
+Sobre el capítulo 15.º
 
 **Declaración S.** Para buenos ingenios que començasen, se vea si bastaría medio año en cada una de las quatro classes más baxas, y dos en la primera, entre la rethórica y las lenguas, pero regla cierta no se podría dar.
 
@@ -442,9 +442,9 @@ También el rector mire que no se consienta a maestros ni otros de la Compañía
 
 #### Capítulo 16.º. De lo que toca a buenas costumbres
 
-Téngase muy particular cuydado que los que vienen a aprender letras a las vniuersidades de la Compañía, juntamente con ellas aprendan buenas **[AA]** y christianas costumbres. Y para esto ayudará mucho que todos se confiesen a lo menos cada mes vna vez, oyan misa cada día, y sermón cada día de fiesta que le huuiere; de lo qual tendrán los maestros cuidado cada vno de los suyos.
+Téngase muy particular cuydado que los que vienen a aprender letras a las vniuersidades de la Compañía, juntamente con ellas aprendan buenas **[AA]** y christianas costumbres. Y para esto ayudará mucho que todos se confiesen a lo menos cada mes vna vez, oyan Misa cada día, y sermón cada día de fiesta que le huuiere; de lo qual tendrán los maestros cuidado cada vno de los suyos.
 
-##### Sobre el capítulo 16.º
+Sobre el capítulo 16.º
 
 **Declaración AA.** Los que pueden fácilmente ser constreñidos, constríñanse a lo que se dize de la confessión, missa y sermón y doctrina christiana y declamaçión. Los otros amorosamente se persuadan, y no se fuercen a ello, ni se expelan de las scuelas por no lo hazer, con que no se vea en ellos dissoluçión o scándalo de otros.
 
@@ -466,7 +466,7 @@ Para los que en algo faltaren así de la diligencia deuida en sus studios, como 
 
 El cargo vniuersal o superintendencia y gouierno de la vniuersidad **[EE]** tendrá el rector, que podrá ser el mismo que lo fuere del collegio principal de la Compañía, y con las partes que dél se han dicho, para poder satisfazer al officio que se le comete, de enderezar en letras y costumbres toda la vniuersidad. La electión dél estará en el general o en otro a quien él lo cometiese, como sería el prouinçial o el visitador, y la **[FF]** confirmación será siempre del general. Y tendrá el rector quatro consiliarios o asistentes, que en las cosas de su officio generalmente le puedan ayudar, y con quienes él trate las cosas de importancia.
 
-##### Sobre el capítulo 17.º
+Sobre el capítulo 17.º
 
 **Declaración EE.** Con esto no mudará los lectores principales ni officiales, como el canciller, sin auisar el prouinçial o general si está más cerca (si a él no se huuiere remittido), al qual de todas cosas deue procurar tener informado.
 

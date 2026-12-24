@@ -27,7 +27,7 @@ Las cifras remiten a la paginación impresa de la edición de 1933.
 - Retrato de don Judas Tadeo Reyes y Borda: 48.
 - Retrato del general don Luis de la Cruz: 48.
 - Retrato del general don Bernardo O'Higgins: 49.
-### Página IV del índice impreso
+Página IV del índice impreso
 
 - El Escudo antiguo de Chile: 49.
 - Retrato de doña Mercedes Alcalde y Bascuñán de Lecaros: 49.

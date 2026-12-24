@@ -28,7 +28,7 @@ b) luego, a perfeccionar esta unión.
 >
 > Deseo ardientemente practicar tus ordenanzas: por tu justicia, hazme vivir[^cita7].
 
-> ¡Conocimiento de Dios! ¡Oh gozo de los gozos, Señor! Es él quien va primero; el amor viene después: el amor transformador. Quien conoce en la verdad, ese ama en el fuego[^ed17].
+> ¡Conocimiento de Dios! ¡Oh gozo de los gozos, Señor! Es Él quien va primero; el amor viene después: el amor transformador. Quien conoce en la verdad, ese ama en el fuego[^ed17].
 
 ### I. Mantener la unión
 
@@ -84,7 +84,7 @@ Siga, pues, el cristiano el consejo de santa Catalina de Siena, que gustaba de r
 >
 > Oh Verbo eterno, Palabra de mi Dios, quiero pasar mi vida escuchándote. Quiero hacerme enteramente enseñable a fin de aprenderlo todo de Ti. Luego, a través de todas las noches, de todos los vacíos, de todas las impotencias, quiero fijar en Ti la mirada siempre y permanecer bajo tu gran luz. Oh mi Astro amado, fascíname para que ya no pueda salir de tu resplandor.
 >
-> Oh Fuego consumidor, Espíritu de amor, desciende sobre mí a fin de que se haga en mi alma como una encarnación del Verbo; que yo sea para Él una humanidad de añadidura en la cual renueve todo su misterio.
+> Oh Fuego consumidor, Espíritu de amor, desciende sobre mí a fin de que se haga en mi alma como una Encarnación del Verbo; que yo sea para Él una humanidad de añadidura en la cual renueve todo su misterio.
 >
 > Y Tú, oh Padre, inclínate sobre tu pequeña criatura, no veas en ella sino al Amado en quien has puesto todas tus complacencias.
 >

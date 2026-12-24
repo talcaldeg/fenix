@@ -44,7 +44,7 @@ Y, haciendo un milagro, hizo que sus ojos vieran.
 
 Lo que el sentido común del mundo considera desgracia y mala suerte, la enfermedad, la pobreza..., todo eso es para que más adelante se manifieste sobre ellos la gloriosa obra de Dios. Si esas personas conservan un corazón dócil, algún día se manifestará la obra de Dios. No solo en quienes nacen desafortunados: aunque los dones naturales que recibe cada uno sean distintos, sin falta algún día se manifestará en su vida la obra de Dios. Hay diversos dones naturales para que la obra de Dios se manifieste de diversas formas. Como quienes manifiestan la gloriosa obra de Dios, cada uno de los hombres es del todo igual.
 
-Que un hombre ascienda y se vuelva un gran político, un gran sabio o un rico no es, a los ojos de Dios, el fin de la vida. Es el fin de la vida a los ojos de quienes no conocen a Dios. El verdadero fin de la vida es «conocer a Dios, amarlo y servirlo, y alcanzar por fin la felicidad del cielo».[^ed4]
+Que un hombre ascienda y se vuelva un gran político, un gran sabio o un rico no es, a los ojos de Dios, el fin de la vida. Es el fin de la vida a los ojos de quienes no conocen a Dios. El verdadero fin de la vida es «conocer a Dios, amarlo y servirlo, y alcanzar por fin la felicidad del Cielo».[^ed4]
 
 Para alcanzar este fin, las diferencias de nacimiento no tienen ninguna relación. Aunque uno no pueda ver, puede alcanzar plenamente este fin. Lo alcanzan igual los de poca capacidad y los genios. No se puede decir que, por ser pobre, no se pueda conocer a Dios.
 
@@ -54,9 +54,9 @@ Makoto y Kayano no tienen nada de genios. Solo se les han dado capacidades corri
 
 ## El oficio
 
-Después de morir, recibimos el juicio de Dios. Entonces, lo que importa no es «¿qué hiciste?» durante la vida, sino «¿cómo lo hiciste?». No se pregunta «¿de quién eras hijo?». Se pregunta «¿cómo serviste a tus padres como hijo?». No se pregunta en absoluto «¿cuál era tu oficio?», sino «¿cómo cumpliste con tu oficio?». Una vez en el cielo, lo alto o bajo de la posición en este mundo, ser sabio o ser necio, ser fuerte o débil... han desaparecido.
+Después de morir, recibimos el juicio de Dios. Entonces, lo que importa no es «¿qué hiciste?» durante la vida, sino «¿cómo lo hiciste?». No se pregunta «¿de quién eras hijo?». Se pregunta «¿cómo serviste a tus padres como hijo?». No se pregunta en absoluto «¿cuál era tu oficio?», sino «¿cómo cumpliste con tu oficio?». Una vez en el Cielo, lo alto o bajo de la posición en este mundo, ser sabio o ser necio, ser fuerte o débil... han desaparecido.
 
-Ya en el cielo, el empleado no baja la cabeza ante el directivo. El empleado que cumplió con rectitud y seriedad su deber ocupará un asiento más alto que un directivo algo descuidado. Y entre sí no pensarán que uno fue directivo y otro empleado.
+Ya en el Cielo, el empleado no baja la cabeza ante el directivo. El empleado que cumplió con rectitud y seriedad su deber ocupará un asiento más alto que un directivo algo descuidado. Y entre sí no pensarán que uno fue directivo y otro empleado.
 
 Ser directivo y darse aires dura hasta la muerte, presumir de profesor universitario solo dura mientras se vive, la distinción entre la señora de un multimillonario y la mujer de una modesta casa de vecindad es solo de este mundo; al llegar al otro, no hay ministro ni oficinista, capitán ni cocinero, princesa ni enfermera, director de escuela ni auxiliar, gran campeón de sumo ni persona con dificultad para caminar, diputado ni artesano. Ante los ojos de Dios no se toma en cuenta la clase de oficio, lo alto o bajo del sueldo, la buena o mala presentación, la popularidad, lo alto o bajo del puesto, lo grande o pequeño de la empresa, sino que se examina si cada uno escogió un oficio en que pusiera plenamente en juego los talentos que se le dieron, si fue fiel a ese oficio y si manifestó la gloria de Dios; y según ese resultado se determina el honor que recibe el alma.
 
@@ -66,13 +66,13 @@ Ante Dios no tienen sentido ni los títulos, ni los honores, ni los bienes; ning
 
 ![](dibujos/fig49192_11.png){width=45%}
 
-Aun siendo alguien que solo puede recorrer las lindes de los arrozales gritando «¡Ho-i, ho-i!» para espantar a los gorriones, si se desempeña con seriedad toda la vida espantando gorriones y trabaja por el pueblo, a los ojos de Dios se le pone la nota máxima en el resultado de su vida. Un hombre al que se le dio talento para llegar a ministro, pero que, por haberse descuidado un poco en el estudio a medio camino, solo llegó a viceministro, recibe a los ojos de Dios noventa puntos. Así, en el cielo el espantador de gorriones se sienta en un asiento más alto que el viceministro. No es que, al llegar al cielo, el espantador de gorriones pase a estar por encima del viceministro: ya en vida está por encima. A nadie se le debe fijar su valor por el oficio. El valor del hombre lo decide si ejerce plenamente los talentos que se le dieron. Por ejemplo, si el presidente de un banco fracasara en una inversión y causara perjuicio a los depositantes, sería más grande el encargado que no se equivoca ni en un par de sandalias.
+Aun siendo alguien que solo puede recorrer las lindes de los arrozales gritando «¡Ho-i, ho-i!» para espantar a los gorriones, si se desempeña con seriedad toda la vida espantando gorriones y trabaja por el pueblo, a los ojos de Dios se le pone la nota máxima en el resultado de su vida. Un hombre al que se le dio talento para llegar a ministro, pero que, por haberse descuidado un poco en el estudio a medio camino, solo llegó a viceministro, recibe a los ojos de Dios noventa puntos. Así, en el Cielo el espantador de gorriones se sienta en un asiento más alto que el viceministro. No es que, al llegar al Cielo, el espantador de gorriones pase a estar por encima del viceministro: ya en vida está por encima. A nadie se le debe fijar su valor por el oficio. El valor del hombre lo decide si ejerce plenamente los talentos que se le dieron. Por ejemplo, si el presidente de un banco fracasara en una inversión y causara perjuicio a los depositantes, sería más grande el encargado que no se equivoca ni en un par de sandalias.
 
 Que alguien sea inteligente no es motivo de orgullo en absoluto. Porque Dios, pensando en la conveniencia de toda la sociedad humana, se lo dio a esa persona para que desplegara esa buena capacidad, así que no es mérito suyo. Haberse hecho doctor, profesor o ministro por ser inteligente tampoco es mérito suyo. Eso también es solo un puesto necesario a la sociedad humana. Y en él hay que poner a la persona adecuada.
 
 ## La vida eterna
 
-Nosotros vivimos. Se nace en tal año, tal mes, tal día, y se muere en tal año, tal mes, tal día. Es decir, vivimos en el tiempo. Se lleva un diario. Se escribe: 29 de abril, levantarse a las cinco y media, misa a las seis, desde las ocho y media competencia deportiva de la iglesia... Esto es la vida del tiempo.
+Nosotros vivimos. Se nace en tal año, tal mes, tal día, y se muere en tal año, tal mes, tal día. Es decir, vivimos en el tiempo. Se lleva un diario. Se escribe: 29 de abril, levantarse a las cinco y media, Misa a las seis, desde las ocho y media competencia deportiva de la iglesia... Esto es la vida del tiempo.
 
 Pero al mismo tiempo que vivimos en el tiempo, también llevamos una vida eterna. Lo eterno no es un tiempo infinitamente largo. Es de naturaleza distinta del tiempo. Lo eterno es la experiencia de tener yo una relación directa con Dios. Es decir, hacer el bien que agrada a Dios es vivir eternamente, y hacer el mal que se opone a la voluntad de Dios es morir eternamente. Dicho con sencillez, lo eterno es que en la libreta de notas que Dios tiene a mano se anoten ◎ o ×.
 
@@ -82,7 +82,7 @@ El tiempo desaparece el día del fin del mundo. El más allá no es una prolonga
 
 Al morir y presentarse ante Dios, cuando se le muestre la libreta de notas de toda la vida, si está en blanco... no se sabrá para qué nació uno como hombre. Se piensa que hay muchos así. Porque incluso lo que el mundo dice que es bueno, si se hace para uno mismo, no se anota como bueno en la libreta de Dios. Estudiar con seriedad no es malo. Pero si se estudia para ser un alumno sobresaliente y ser elogiado, o para aprobar el examen, conseguir el diploma y ganarse la vida, como no tiene relación con Dios, no cuenta como bien. Sudar afanosamente para cultivar arroz, tirar de un carro, cavar carbón: por mucho que se trabaje, si se trabaja para comer uno mismo, es vida del tiempo y no llega a ser vida eterna. Aunque se done mucho dinero a un orfanato, aunque se cure gratis a muchos enfermos, si se hace para dar a conocer el propio nombre al mundo y para que el mundo lo llame filántropo o apóstol del amor, en la libreta de Dios no se anota como bien. Queda en blanco. Son muchos los héroes, los hombres de temple, los artistas, los personajes religiosos, los políticos, las bellezas y los sabios que dejaron su nombre en la historia, pero ¿cuántos de ellos estarán, en efecto, anotados como bien en la libreta de Dios? Es de suponer que la mayoría dedicó la vida a su propia honra, de modo que solo vivieron en el tiempo; aunque su nombre se escribió en grande en la historia humana, desaparecerá sin dejar rastro con el fin del mundo y el fin del tiempo.
 
-Esta vida es el campo de trabajo para acumular tesoros en el cielo.[^ed6] Día tras día, hora tras hora, segundo tras segundo, viviendo en el tiempo, hay que ingeniárselas para vivir eternamente. Hay que acumular pequeños tesoros eternos. Hay que hacer sin cesar pequeñas obras buenas para que Dios las anote en su libreta como bien, bien. ¿Y cómo se pueden hacer entonces los pequeños tesoros?
+Esta vida es el campo de trabajo para acumular tesoros en el Cielo.[^ed6] Día tras día, hora tras hora, segundo tras segundo, viviendo en el tiempo, hay que ingeniárselas para vivir eternamente. Hay que acumular pequeños tesoros eternos. Hay que hacer sin cesar pequeñas obras buenas para que Dios las anote en su libreta como bien, bien. ¿Y cómo se pueden hacer entonces los pequeños tesoros?
 
 Que lo que se hace sea o no un tesoro lo decide la intención con que se hace.
 
@@ -141,7 +141,7 @@ Desde aquí veo a Makoto cargando en un canasto de acarreo fragmentos de teja pa
 [^ed1]: Cf. Mt 6, 29; Lc 12, 27.
 [^ed2]: Cf. Jn 9, 1-2.
 [^ed3]: Cf. Jn 9, 3.
-[^ed4]: Cf. Catecismo de la Iglesia Católica, n. 1721: «Dios nos ha puesto en el mundo para conocerle, servirle y amarle, y así ir al cielo». N. del E.: Nagai cita la respuesta clásica del catecismo.
+[^ed4]: Cf. Catecismo de la Iglesia Católica, n. 1721: «Dios nos ha puesto en el mundo para conocerle, servirle y amarle, y así ir al Cielo». N. del E.: Nagai cita la respuesta clásica del catecismo.
 [^ed5]: Cf. Mt 7, 21.
 [^ed6]: Cf. Mt 6, 20.
 [^ed7]: Cf. Mt 6, 30.34.

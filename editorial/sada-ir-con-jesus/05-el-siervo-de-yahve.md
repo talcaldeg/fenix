@@ -4,7 +4,7 @@
 
 En la quinta semana de Cuaresma la liturgia de la Iglesia cambia de ritmo. Empieza lo que se llama la Semana de Pasión, algo parecido a las ferias privilegiadas de Adviento, que a partir del 16 de diciembre cambian el tono como para dar una urgencia a la preparación, porque ya es inminente la Navidad. Aquí es inminente la Semana Santa. Los prefacios de estos días son prefacios de pasión: nos dicen que se acercan ya los días santos de la pasión salvadora, y nos hablan de la fuerza inefable de la Cruz, que manifiesta el juicio del mundo y el poder del Crucificado.[^1]
 
-Vamos avanzando día con día al encuentro de la pasión de Cristo, y es como si el Espíritu Santo nos dijera: urge que te prepares bien. Tal vez ya te había invitado muchas veces a prepararte, pero ahora te dice: urge que sintonices. Urge, como cuando nos dicen que urge pagar un recibo o terminar un trabajo. Es urgente porque va a pasar Jesús con la Cruz a cuestas, y el Papa Francisco hablaba del miedo de que Jesús pase y se vaya, de que pase sin detenerse y sin que yo reciba los frutos de su paso.
+Vamos avanzando día con día al encuentro de la Pasión de Cristo, y es como si el Espíritu Santo nos dijera: urge que te prepares bien. Tal vez ya te había invitado muchas veces a prepararte, pero ahora te dice: urge que sintonices. Urge, como cuando nos dicen que urge pagar un recibo o terminar un trabajo. Es urgente porque va a pasar Jesús con la Cruz a cuestas, y el Papa Francisco hablaba del miedo de que Jesús pase y se vaya, de que pase sin detenerse y sin que yo reciba los frutos de su paso.
 
 Por eso podemos decirle: Señor, tengo que abrirte más espacio en mi corazón y en tu pasión; tengo que buscar una igualdad de frecuencia entre tu corazón y el mío, entre tus acciones y las mías, para que no haya discordancia. Todos hemos cantado alguna vez en un coro en el que alguien desentonó: si fue muy fuerte, casi se vino abajo toda la canción.
 
@@ -18,7 +18,7 @@ La liturgia de la Semana de Pasión, y de manera más intensa la de los días sa
 
 ### Mirad a mi siervo
 
-En los capítulos 42 a 53 de Isaías empieza a aparecer una figura extraña, el Siervo de Yahvé.[^3] Va cambiando quien habla: a veces es el Padre, a veces su siervo, a veces el pueblo; todo está oculto misteriosamente, hasta que en el Nuevo Testamento queda a la vista y decimos: ah, está hablando de la pasión de Cristo. Casi parece otro Evangelio de la pasión.
+En los capítulos 42 a 53 de Isaías empieza a aparecer una figura extraña, el Siervo de Yahvé.[^3] Va cambiando quien habla: a veces es el Padre, a veces su siervo, a veces el pueblo; todo está oculto misteriosamente, hasta que en el Nuevo Testamento queda a la vista y decimos: ah, está hablando de la Pasión de Cristo. Casi parece otro Evangelio de la pasión.
 
 Comienza hablando el Padre, en el capítulo 42: «Mira a mi siervo, a quien sostengo, mi elegido, en quien se complace mi alma. He puesto mi Espíritu sobre Él: llevará el derecho a las naciones».[^4] Es una primera invitación del Padre: mira a mi siervo; aprende de Él, porque en Él tengo mis complacencias. Ojalá tengas también tú tus complacencias en Él, ojalá sea para Él tu amor. No lo mires de manera aséptica, sino involucrándote.
 
@@ -50,7 +50,7 @@ Por eso los santos, cuando sufren injusticias, tienen una gran semejanza con Cri
 
 La profecía sigue: «Puesto que dio su vida en expiación, verá descendencia, alargará los días, y, por su mano, el designio del Señor prosperará. Por el esfuerzo de su alma verá la luz, se saciará de su conocimiento. El justo, mi siervo, justificará a muchos y cargará con sus culpas. [...] Ofreció su vida a la muerte, y fue contado entre los pecadores, llevó los pecados de las muchedumbres e intercede por los pecadores».[^13] Indefenso se entregó a la muerte.
 
-Ve meditando estas profecías y que te ayuden a sintonizar. Todo lo que dice el Siervo de Yahvé se cumple: leeremos dos veces la pasión del Señor, el Domingo de Ramos y el Viernes Santo, y ya no será una profecía que se adelanta, sino una crónica de lo que pasó.
+Ve meditando estas profecías y que te ayuden a sintonizar. Todo lo que dice el Siervo de Yahvé se cumple: leeremos dos veces la Pasión del Señor, el Domingo de Ramos y el Viernes Santo, y ya no será una profecía que se adelanta, sino una crónica de lo que pasó.
 
 ### Alegría ante la cruz
 
@@ -64,11 +64,11 @@ El título de la exhortación del Papa Francisco, *Amoris laetitia*, nos puede d
 
 El Siervo de Yahvé, este misterioso personaje oculto en los capítulos de Isaías, que después sale como la luz en la pasión, que va al encuentro, que permanece en silencio y que no vuelve el rostro: con Él podré tomar valor y encontraré los frutos de la redención, el valor salvífico. Y entonces cambiará el mundo, porque el santo es el que sigue las huellas de Cristo. El Hijo de Dios no vino a destruir el sufrimiento, sino a sufrir con nosotros. No vino a destruir la cruz, sino a tenderse sobre ella. Nos ha enseñado el camino para salir del dolor y la posibilidad de su transformación.
 
-Hay cosas que seguramente importa mucho que rectifiques, y te ayudará muchísimo ser amigo de la pasión. Hay una orden religiosa fundada por san Pablo de la Cruz, los pasionistas; ser una persona pasionista es que me guste la meditación de la pasión, y no solo en estos días, sino durante todo el año: cada viernes rezar los misterios dolorosos, relacionar lo que me está pasando con un momento de la pasión de Cristo, y así comprender más el sentido de la cruz. Dios sigue ahí: como decía santa Teresa, en la cruz está la vida y el consuelo, y ella sola es el camino para el cielo. ¿Cómo va a estar el consuelo en la cruz? Pues sí, ahí está, porque está el Crucificado, y está María.
+Hay cosas que seguramente importa mucho que rectifiques, y te ayudará muchísimo ser amigo de la pasión. Hay una orden religiosa fundada por san Pablo de la Cruz, los pasionistas; ser una persona pasionista es que me guste la meditación de la pasión, y no solo en estos días, sino durante todo el año: cada viernes rezar los misterios dolorosos, relacionar lo que me está pasando con un momento de la Pasión de Cristo, y así comprender más el sentido de la cruz. Dios sigue ahí: como decía santa Teresa, en la cruz está la vida y el consuelo, y ella sola es el camino para el Cielo. ¿Cómo va a estar el consuelo en la cruz? Pues sí, ahí está, porque está el Crucificado, y está María.
 
 ### María, la primera que sintonizó
 
-María conocería estas profecías, como buena conocedora de la Escritura, y seguramente las relacionaba con la otra profecía que le había dicho Simeón: «y a tu misma alma la traspasará una espada».[^17] Por eso también María nos antecede, nos da ejemplo y nos acompaña a saber sintonizar. Cuando vamos a la cruz nos damos cuenta de que Ella está ahí, está antes. Con esa cercanía y esa dulzura de María al pie de la Cruz nos sentimos animados y decimos: ya se están haciendo dulces mis penas; es más, me parece muy bien que me mandes esto. Voy a tratar de ser generoso con mi penitencia voluntaria, y voy a amar la que me mandes, porque he comprendido que en la cruz está la vida y el consuelo, y ella sola es el camino para el cielo.
+María conocería estas profecías, como buena conocedora de la Escritura, y seguramente las relacionaba con la otra profecía que le había dicho Simeón: «y a tu misma alma la traspasará una espada».[^17] Por eso también María nos antecede, nos da ejemplo y nos acompaña a saber sintonizar. Cuando vamos a la cruz nos damos cuenta de que Ella está ahí, está antes. Con esa cercanía y esa dulzura de María al pie de la Cruz nos sentimos animados y decimos: ya se están haciendo dulces mis penas; es más, me parece muy bien que me mandes esto. Voy a tratar de ser generoso con mi penitencia voluntaria, y voy a amar la que me mandes, porque he comprendido que en la cruz está la vida y el consuelo, y ella sola es el camino para el Cielo.
 
 [^1]: Cf. Misal Romano, Prefacio I de la Pasión del Señor.
 [^2]: Jn 15, 9.

@@ -1331,7 +1331,7 @@ Esta será la iglesia más cercana, si viniere a cuento, y si no póngale una cr
 
 #### Oración de la XV estación
 
-Soberano Señor, que amorosamente hiciste la obra de nuestra redención, bajando después de muerto tu Santísima Alma al limbo a sacar de de aquella santa familia, y después triunfantemente resucitaste de entre los muertos, y así glorioso visitaste a tu Madre Santísima y confortaste a toda la Iglesia honrándola. Suplícote, Señor, por todos estos santos misterios y por la gloria y honra de la Santa Cruz, efectivamente obres en mí todos estos bienes, sacándome de la oscura cárcel de mis culpas, visitándome y dándome fortaleza y resurrección de vida eterna, después de una buena muerte en tu santísima gracia. Amén. *Pater noster* y *Ave Maria*.
+Soberano Señor, que amorosamente hiciste la obra de nuestra redención, bajando después de muerto tu Santísima Alma al limbo a sacar de aquella santa familia, y después triunfantemente resucitaste de entre los muertos, y así glorioso visitaste a tu Madre Santísima y confortaste a toda la Iglesia honrándola. Suplícote, Señor, por todos estos santos misterios y por la gloria y honra de la Santa Cruz, efectivamente obres en mí todos estos bienes, sacándome de la oscura cárcel de mis culpas, visitándome y dándome fortaleza y resurrección de vida eterna, después de una buena muerte en tu santísima gracia. Amén. *Pater noster* y *Ave Maria*.
 
 #### Meditación
 

@@ -98,6 +98,8 @@ def enlinea(t):
     t = re.sub(r"(?<!\\)\[([^\]]+)\]\((https?://(?:[^\s()]|\([^\s()]*\))+)\)",
                lambda m: '<a href="%s">%s</a>' % (m.group(2).replace("*", "%2A").replace('"', "&quot;"), m.group(1)), t)
     t = re.sub(r"\\([*_\[\]])", r"\1", t)
+    # `***x***` junto: por separado salía `<strong><em>x</strong></em>`, XML mal formado (24-dic-2026).
+    t = re.sub(r"\*\*\*(?!\s)(.+?)(?<!\s)\*\*\*", r"<strong><em>\1</em></strong>", t)
     t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
     t = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<em>\1</em>", t)
     return t

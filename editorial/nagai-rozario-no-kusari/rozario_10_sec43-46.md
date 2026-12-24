@@ -34,7 +34,7 @@ Desde entonces han pasado tres años enteros. Largos, largos tres años. No hubo
 
 Pero los dos niños han crecido sanos y fuertes. Si mi esposa hubiera estado, los habría criado todavía mejores; pero, esposa mía, que ya no estás, dime que lo he hecho muy bien, que he llegado hasta aquí con las manos de un solo hombre.
 
-Amaneció. En la catedral suena la campana del ángelus de la mañana. El asunto de la muñeca de Makoto y Kayano parece que también quedó arreglado hablando. Makoto comprará la cabeza de una muñeca y así reparará el daño, y Kayano coserá su ropa. Lo único que yo no sé enseñar es coser, pero Kayano, quizá por herencia de su madre, es aficionada a la costura y con sus manos torpes a menudo sostiene la aguja y cose ropa para la muñeca. Los dos niños, tomados de la mano y bien avenidos, salieron hacia la catedral a oír misa. Hoy también se derramará con abundancia sobre estos niños la bendición de Dios.
+Amaneció. En la catedral suena la campana del ángelus de la mañana. El asunto de la muñeca de Makoto y Kayano parece que también quedó arreglado hablando. Makoto comprará la cabeza de una muñeca y así reparará el daño, y Kayano coserá su ropa. Lo único que yo no sé enseñar es coser, pero Kayano, quizá por herencia de su madre, es aficionada a la costura y con sus manos torpes a menudo sostiene la aguja y cose ropa para la muñeca. Los dos niños, tomados de la mano y bien avenidos, salieron hacia la catedral a oír Misa. Hoy también se derramará con abundancia sobre estos niños la bendición de Dios.
 
 
 ## Kayano y la propuesta de adopción
@@ -173,4 +173,4 @@ pues así lo dice.
 Pronto llegará también la Navidad. ¿Querría usted, hablando con sus amigos, enviar a los niños de su ciudad una muñeca hecha a mano, o aunque sea un pañuelo? Si en todos los pueblos y ciudades de Japón se movieran así pequeñas manos de amor, ¡qué alegría la de los niños! Quizá yo me alegraría más por eso que de que mi Kayano haya recibido una muñeca».
 
 [^ed1]: Mt 25, 40.
-[^ed2]: Cf. Mt 22, 36-40; Rm 13, 8-10. N. del E.: en el evangelio, Jesús llama «el mayor y el primer mandamiento» al amor a Dios, y al amor al prójimo, «semejante a éste»; san Pablo resume toda la Ley en el amor al prójimo: «La caridad es, por tanto, la ley en su plenitud» (Rm 13, 10; cf. Catecismo de la Iglesia Católica, n. 2055).
+[^ed2]: Cf. Mt 22, 36-40; Rm 13, 8-10. N. del E.: en el Evangelio, Jesús llama «el mayor y el primer mandamiento» al amor a Dios, y al amor al prójimo, «semejante a éste»; san Pablo resume toda la Ley en el amor al prójimo: «La caridad es, por tanto, la ley en su plenitud» (Rm 13, 10; cf. Catecismo de la Iglesia Católica, n. 2055).

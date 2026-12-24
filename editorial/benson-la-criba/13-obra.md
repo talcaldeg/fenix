@@ -214,7 +214,7 @@ Bien, aquello de que ella dijera de pronto que estaba dispuesta fue lo que movi�
 
 La carta se le cayó de la rodilla y la recogió. Sí, tenía que contestarla antes de acostarse. Así quedaría resuelto.
 
-¿Mañana? ¿Misa? No, estaba demasiado agotado. Además, no era domingo. La verdad, aquella tontería de ir a misa todos los días era demasiado. No; iría los domingos, claro. Tenía que dar ejemplo. Y quizá los jueves. Bueno, ya lo pensaría. No había prisa. Hoy era lunes.
+¿Mañana? ¿Misa? No, estaba demasiado agotado. Además, no era domingo. La verdad, aquella tontería de ir a Misa todos los días era demasiado. No; iría los domingos, claro. Tenía que dar ejemplo. Y quizá los jueves. Bueno, ya lo pensaría. No había prisa. Hoy era lunes.
 
 Aquella carta. Ah, sí, tenía que contestarla.
 

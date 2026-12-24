@@ -612,7 +612,7 @@ Guardiana soltó el trapo a reír con la mejor voluntad del mundo: Amparo, acord
 
 Amparo, con la cabeza baja, enrollaba a más y mejor, febrilmente. Guardiana se hacía cruces.
 
--Es una una pobre... -murmuraba-. Es una una pobre, y no lo haría aunque le diesen...
+-Es una pobre... -murmuraba-. Es una pobre, y no lo haría aunque le diesen...
 
 -¿Y el otro? -siguió la implacable Comadreja que estaba ya resuelta a vaciar el saco-. ¿Y el amigote, el de los bigotazos, que parece que habla dentro de una olla?
 

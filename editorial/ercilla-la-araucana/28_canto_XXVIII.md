@@ -387,7 +387,7 @@ diciendo: «¡Oh justo Dios!, ¿qué es lo que veo?
 ¿Eres mi dulce esposo? ¡Ay, vida mía!
 En mis brazos te tengo y no lo creo:
 ¿Qué es esto? ¿Estoy soñando o estoy despierta?
-¡ Ay, que tan grande bien no es cosa cierta!»
+¡Ay, que tan grande bien no es cosa cierta!»
 
 Yo atónito de tal acaecimiento,
 alegre tanto dél como admirado,

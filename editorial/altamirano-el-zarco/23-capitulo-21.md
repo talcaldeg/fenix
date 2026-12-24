@@ -232,7 +232,7 @@ Pero el Zarco, con una sonrisa satánica y enronquecido por la ira, la dijo:
 
 El Zarco no la dejó acabar.
 
-«¡Sí, tú se lo has dicho, falsa y embustera; no quieras negarlo! Yo tengo la culpa por fiarme en una catrina y una santularia como tú, que no quería más que alhajas y dinero... Pero, mira», añadió, cogiéndola un brazo y apretándoselo bestialmente, «lo que es de mí no te burlas, ¿me entiendes? Ya te largaste conmigo y ahora ves para qué naciste. ¡ En cuanto al indio herrero, yo he de tener el gusto de traerte su cabeza para que te la comas en barbacoa, y después te morirás tú, pero no te has de quedar riendo de mí!»
+«¡Sí, tú se lo has dicho, falsa y embustera; no quieras negarlo! Yo tengo la culpa por fiarme en una catrina y una santularia como tú, que no quería más que alhajas y dinero... Pero, mira», añadió, cogiéndola un brazo y apretándoselo bestialmente, «lo que es de mí no te burlas, ¿me entiendes? Ya te largaste conmigo y ahora ves para qué naciste. ¡En cuanto al indio herrero, yo he de tener el gusto de traerte su cabeza para que te la comas en barbacoa, y después te morirás tú, pero no te has de quedar riendo de mí!»
 
 Manuela apenas pudo decir al Zarco, en actitud suplicante:
 

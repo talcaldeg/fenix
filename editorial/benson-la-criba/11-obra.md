@@ -100,11 +100,11 @@ Mary estrechó a su amiga entre los brazos.
 
 Mary vaciló. ¿Podía Sarah asimilar en aquel momento el purgatorio? Y, sin embargo, si alguna vez había sido manifiestamente necesario el purgatorio… Vaciló.
 
-«El rector ha venido aquí; me ha hablado del cielo y todo eso; pero… pero, querida Mary, yo… no consigo imaginarme a mamá… de ese modo. ¿De verdad crees?».
+«El rector ha venido aquí; me ha hablado del Cielo y todo eso; pero… pero, querida Mary, yo… no consigo imaginarme a mamá… de ese modo. ¿De verdad crees?».
 
 La voz le flaqueó y se apagó.
 
-Entonces Mary hizo una tentativa. De veras hizo cuanto pudo: sostuvo que serían felices todos los que hubiesen seguido la luz de que disponían; suavizó ciertos puntos que no hace falta discutir; dijo que estaba del todo de acuerdo en que, por el momento, el cielo con sus palmas y sus arpas resultaba algo difícil de concebir como ambiente para lady Carberry; insinuó con delicadeza.
+Entonces Mary hizo una tentativa. De veras hizo cuanto pudo: sostuvo que serían felices todos los que hubiesen seguido la luz de que disponían; suavizó ciertos puntos que no hace falta discutir; dijo que estaba del todo de acuerdo en que, por el momento, el Cielo con sus palmas y sus arpas resultaba algo difícil de concebir como ambiente para lady Carberry; insinuó con delicadeza.
 
 «Y lo que voy a hacer ahora, Dios lo sabe», gimió Sarah.
 

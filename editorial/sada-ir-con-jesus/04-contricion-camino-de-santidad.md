@@ -2,7 +2,7 @@
 
 ### Dos hombres suben al Templo
 
-En estas semanas de Cuaresma la liturgia de la Palabra nos presenta textos muy escogidos, precisamente para ayudarnos a sintonizar con el tiempo litúrgico. Uno de ellos es el capítulo 18 del Evangelio de san Lucas, donde Jesús narra una parábola. Las parábolas nos ayudan a comprender el corazón de Cristo, lo que le gusta y lo que no le gusta, y cómo es el Reino de los cielos, de una manera sencilla y con comparaciones.
+En estas semanas de Cuaresma la liturgia de la Palabra nos presenta textos muy escogidos, precisamente para ayudarnos a sintonizar con el tiempo litúrgico. Uno de ellos es el capítulo 18 del Evangelio de san Lucas, donde Jesús narra una parábola. Las parábolas nos ayudan a comprender el Corazón de Cristo, lo que le gusta y lo que no le gusta, y cómo es el Reino de los cielos, de una manera sencilla y con comparaciones.
 
 > Dijo también esta parábola a algunos que confiaban en sí mismos teniéndose por justos y despreciaban a los demás: Dos hombres subieron al Templo a orar: uno era fariseo y el otro publicano. El fariseo, quedándose de pie, oraba para sus adentros: «Oh Dios, te doy gracias porque no soy como los demás hombres, ladrones, injustos, adúlteros, ni como ese publicano. Ayuno dos veces por semana, pago el diezmo de todo lo que poseo». Pero el publicano, quedándose lejos, ni siquiera se atrevía a levantar los ojos al cielo, sino que se golpeaba el pecho diciendo: «Oh Dios, ten compasión de mí, que soy un pecador». Os digo que éste bajó justificado a su casa, y aquél no. Porque todo el que se ensalza será humillado, y todo el que se humilla será ensalzado.[^1]
 

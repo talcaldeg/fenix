@@ -1,6 +1,6 @@
 """Ejecutar con python herramientas/test_mayusculas.py."""
 import unittest
-from revisar_libros import MAYUSCULA_VIEJA, texto_para_mayusculas
+from revisar_libros import MAYUSCULA_VIEJA, mayusculas_viejas, texto_para_mayusculas
 
 
 class Mayusculas(unittest.TestCase):
@@ -11,7 +11,7 @@ class Mayusculas(unittest.TestCase):
         ejemplos = ["que Se apresura", "que Se acuerda", "que Se había dignado",
                     "corazoncito, Se complació", "así Yo los consolaré", "en Mi seno",
                     "sobre Mis rodillas", "Apacienta Mis corderos", "que Se digne",
-                    "la voluntad de Mi Padre", "Pero Yo les digo", "a Mí mismo"]
+                    "la voluntad de Mi Padre", "Pero Yo les digo"]
         for ejemplo in ejemplos:
             with self.subTest(ejemplo=ejemplo):
                 self.assertEqual(len(self.casos(ejemplo)), 1)
@@ -19,10 +19,15 @@ class Mayusculas(unittest.TestCase):
 
     def test_contextos(self):
         self.assertEqual(self.casos("que <em>Se</em> acerca a&nbsp;Mi Padre y a\nSu Hijo"),
-                         ["Se", "Mi", "Su"])
+                         ["Mi", "Su"])  # lo que abre una cursiva suele ser título u otra lengua
         self.assertEqual(self.casos("para servirLe y entregarMe a Ti"), ["Le", "Me"])
         self.assertEqual(self.casos("que Me ama y Nos guía, con Tus dones y Su amor"),
                          ["Me", "Nos", "Tus", "Su"])
+
+    def test_vistas_por_libro(self):
+        t = "¿Qué desea Vuestra Gracia? Que Se apresura"
+        self.assertEqual([m.group(0) for m in mayusculas_viejas("shakespeare-macbeth", t)], ["Se"])
+        self.assertEqual(len(mayusculas_viejas("otro-libro", t)), 2)
 
     def test_excepciones(self):
         for ejemplo in ["Tú lo sabes, Él confía en Ti.", "con su Padre y su Hijo",
@@ -30,7 +35,8 @@ class Mayusculas(unittest.TestCase):
                         "el Te Deum", "en Les Buissonnets", "en Le Petit Prince",
                         "método Le-Roy", "dice: «Mi vocación es el amor».",
                         "cantó Tu es Petrus", "<p>amor</p><p>Se levantó.</p>",
-                        "Padre. Yo sé que me amas.", "en MI PODER"]:
+                        "Padre. Yo sé que me amas.", "en MI PODER",
+                        "a Mí mismo", "<figcaption>Pipas</figcaption><p>Lo que más</p>"]:
             with self.subTest(ejemplo=ejemplo):
                 self.assertFalse(self.casos(ejemplo))
 

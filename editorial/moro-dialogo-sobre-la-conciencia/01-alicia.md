@@ -20,7 +20,7 @@ Primero el león confesó que había devorado todas las bestias que había podid
 
 Al cabo de poco tiempo de observar ese régimen, el lobo se vio con tanta hambre que un día, al ver pasar una vaca con su ternero, se dijo: «Tengo mucha hambre y bien quisiera comer, pero mi confesor me tiene obligado. Con todo, mi conciencia me juzgará. Y si es así, que sea esta mi conciencia: ahora me parece que la vaca no vale más que cuatro peniques, y si la vaca no vale más que cuatro, el ternero no vale sino dos». Y así se comió a la vaca y al ternero.
 
-Y bien, hermana querida, ¿no me ha contado mi señor dos lindas fábulas? A fe que no me agradan nada, y no supe qué decir, pues su respuesta me dejó desconcertada. No veo mejor recurso que acudir a Dios todopoderoso, pues él consuela todas las penas y no dejará de enviar su consuelo a sus siervos cuando más lo necesiten. Que estés bien, mi buena hermana querida.
+Y bien, hermana querida, ¿no me ha contado mi señor dos lindas fábulas? A fe que no me agradan nada, y no supe qué decir, pues su respuesta me dejó desconcertada. No veo mejor recurso que acudir a Dios todopoderoso, pues Él consuela todas las penas y no dejará de enviar su consuelo a sus siervos cuando más lo necesiten. Que estés bien, mi buena hermana querida.
 
 Escrita de prisa el lunes siguiente a San Lorenzo por
 

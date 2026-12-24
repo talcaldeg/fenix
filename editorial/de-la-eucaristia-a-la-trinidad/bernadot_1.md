@@ -116,7 +116,7 @@ Sin embargo, lo somos más aún en el momento de la Comunión, porque en ese mom
 
 Pero ¿cómo vivirá? *Así como el Padre que me envió vive y yo vivo del Padre, así el que me come vivirá de mí*[^23].
 
-El alma del que comulga se convierte como en el cielo de la Trinidad. En mi alma, como en el Cielo, el Padre pronuncia su eterna palabra, engendra a su Hijo y le repite, al dármelo: Hoy te he engendrado… Tú eres mi Hijo amado: en Ti he puesto todas mis complacencias[^24]. En mi alma, ahora, el Padre y el Hijo intercambian sus mutuas ternuras, permanecen en ese estrechamiento inenarrable, se dan ese abrazo vivo, ese beso inefable, su amor se exhala en ese soplo ardiente, torrente de llama, que es el Espíritu Santo.
+El alma del que comulga se convierte como en el Cielo de la Trinidad. En mi alma, como en el Cielo, el Padre pronuncia su eterna palabra, engendra a su Hijo y le repite, al dármelo: Hoy te he engendrado… Tú eres mi Hijo amado: en Ti he puesto todas mis complacencias[^24]. En mi alma, ahora, el Padre y el Hijo intercambian sus mutuas ternuras, permanecen en ese estrechamiento inenarrable, se dan ese abrazo vivo, ese beso inefable, su amor se exhala en ese soplo ardiente, torrente de llama, que es el Espíritu Santo.
 
 *
 

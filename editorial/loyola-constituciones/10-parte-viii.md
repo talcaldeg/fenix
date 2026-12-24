@@ -48,7 +48,7 @@ De parte del prepósito general lo que ayudará para esta unión de los ánimos 
 
 El vínculo principal de entrambas partes para la vnión de los miembros entre sí y con la cabeça, es el amor de Dios N. S. porque estando el superior y los inferiores muy unidos con la su diuina y summa bondad, se vnirán muy fácilmente entre sí mesmos por el mesmo amor que della descenderá y se estenderá a todos próximos y en special al cuerpo de la Compañía. Así que la charidad y en general toda bondad y virtudes con qe se proceda conforme al spíritu, ayudarán para la unión de una parte y de otra, y por consiguiente todo menosprecio de las cosas temporales, en las quales suele desordenarse el amor proprio, enemigo principal desta unión y bien vniuersal.
 
-Puede tanbién ayudar mucho la vniformidad, así en lo interior de dotK.) trina y juycios y voluntades en quanto sea posible, como la esterior en el vestir, cerimonias de misa y lo demás, quanto lo compadecen las qualidades differentes de las personas y lugares etc.
+Puede tanbién ayudar mucho la vniformidad, así en lo interior de dotK.) trina y juycios y voluntades en quanto sea posible, como la esterior en el vestir, cerimonias de Misa y lo demás, quanto lo compadecen las qualidades differentes de las personas y lugares etc.
 
 **Declaración K.** Con los que no han stuo diado es bien que se procure que todos siguan commúnmente una doctrina, la que fuere escogida en la Compañía por la mejor y más conueniente para los suppósitos della. Quien ubiese ya hecho sus studios, debe tanbién tener aduertencia que la diuersidad no dañe a la unión de la charidad, y accomodarse en lo que se puede a la doctrina que es más común en la Compañía.
 
@@ -130,7 +130,7 @@ El que desto ha de iuzgar será el vicario, llamados tres otros de los más anti
 
 Sí el vicario mesmo fuesse notado o alguno de los más antiguos, juzgarán quattro, siempre de los primeros que hizieron professión, dexado a parte el que fuesse notado; y qualquiera dellos a cuyas orejas viniese tal infamia, llame los otros para conocer della.
 
-El día de la electión, que será el siguiente a estos tres, diga vno misa del Spíritu Sancto, y todos la oyan y se comuniquen en ella.
+El día de la electión, que será el siguiente a estos tres, diga vno Misa del Spíritu Sancto, y todos la oyan y se comuniquen en ella.
 
 Después a son de campana llámense los que tienen uoz al lugar donde se han de congregar, y vno dellos haga vn sermón con que exhorte en general, sin dar señal de tocar en particular ninguno a escoger un prepósito qual conuiene para el mayor seruicio diuino. Y ubiendo dicho juntamente aquel hymno Veni creator Spiritus etc. se encierren en el tal lugar de la congregatión por uno de los prepósitos o rectores o otro alguno de la Compañía, a quien se diere tal cargo en la casa del ayuntamiento, en manera que no puedan salir ni se les dé de comer otra cosa que pan y agoa, hasta que ayan elegido general.
 

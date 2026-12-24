@@ -14,7 +14,7 @@ Y pasan varios años en los que este hombre, solo en su isla, representa ante s�
 
 El director, una vez terminada la obra y desnudado el actor, nos lo mostró.
 
-«¡Miren en qué creían! ¡Ahí lo tienen! ¿Ven ahora que era Yo quien los movía, y no él?»
+«¡Miren en qué creían! ¡Ahí lo tienen! ¿Ven ahora que era yo quien los movía, y no él?»
 
 Pero, cegados por la fuerza del movimiento, los hombres tardaron mucho en comprenderlo.
 
@@ -30,7 +30,7 @@ La meta se ha alcanzado. Después de la última guerra, la de 1815, Alejandro se
 
 Alejandro I, pacificador de Europa, hombre que desde joven solo ha aspirado al bien de sus pueblos, el primero en impulsar innovaciones liberales en su patria, ahora que parece poseer el mayor poder y, por tanto, la posibilidad de procurar el bien de sus pueblos, mientras Napoleón, en el destierro, se forja planes infantiles y falaces sobre cómo haría feliz a la humanidad si tuviera poder, Alejandro I, cumplida su misión y al sentir sobre sí la mano de Dios, reconoce de pronto la insignificancia de ese poder aparente, le vuelve la espalda, lo entrega en manos de hombres a quienes desprecia y que son despreciables, y solo dice:
 
-«¡“No a nosotros, no a nosotros, sino a Tu Nombre”! Yo también soy un hombre, como ustedes. Déjenme vivir como hombre y pensar en mi alma y en Dios».
+«¡“No a nosotros, no a nosotros, sino a tu Nombre”! Yo también soy un hombre, como ustedes. Déjenme vivir como hombre y pensar en mi alma y en Dios».
 
 —————
 

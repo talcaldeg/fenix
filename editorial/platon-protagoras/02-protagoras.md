@@ -4,7 +4,7 @@
 
 *Segundos interlocutores: Hipócrates, Protágoras, Alcibíades, Critias, Pródico e Hipias.*
 
-**El amigo de Sócrates.** ¿De dónde vienes? Sócrates. ¿Pero para qué es preguntarlo? Vienes de,la caza ordinaria a la que te arrastra el hermoso Alcibiades. Te confieso que el otro día me complacía en mirarle, porque me parecía que, a pesar de ser un hombre ya formado, es muy hermoso; porque, acá entre nosotros, puede decirse que no está en su primera juventud, y la barba hace sombrear ya su semblante.
+**El amigo de Sócrates.** ¿De dónde vienes? Sócrates. ¿Pero para qué es preguntarlo? Vienes de, la caza ordinaria a la que te arrastra el hermoso Alcibiades. Te confieso que el otro día me complacía en mirarle, porque me parecía que, a pesar de ser un hombre ya formado, es muy hermoso; porque, acá entre nosotros, puede decirse que no está en su primera juventud, y la barba hace sombrear ya su semblante.
 
 **Sócrates.** ¿Qué tiene que ver eso? ¿Crees que Homero haya cometido un error en haber dicho que la edad de un joven que comienza a tener barba es la más agradable?[^n1] Esta es precisamente la edad de Alcibiades.
 
@@ -280,7 +280,7 @@ Por ahora, Protágoras, le dije, solo falta una pequeña cosa para quedar satisf
 
 > Sí, Sócrates.
 
-> Si después, continuando este hombre preguntándonos, nos dijese: ¿pero qué es lo que habéis dicho hace un momento? ¿habré entendido mal? Me parece que dijisteis que las partes de la virtud eran todas diferentes, y que,la una jamás era como la otra. Yo le respondería: tienes razón, eso se ha dicho; pero si piensas que soy yo el que lo ha dicho has entendido mal; porque es Protágoras el que ha sentado esa proposición; yo no he hecho más que interrogarle. Entonces no dejaría de dirigirse a ti: Protágoras, diría, convienes en que ninguna de las partes de la virtud es semejante a otra? ¿Es esta tu opinión? Qué responderías?:
+> Si después, continuando este hombre preguntándonos, nos dijese: ¿pero qué es lo que habéis dicho hace un momento? ¿habré entendido mal? Me parece que dijisteis que las partes de la virtud eran todas diferentes, y que, la una jamás era como la otra. Yo le respondería: tienes razón, eso se ha dicho; pero si piensas que soy yo el que lo ha dicho has entendido mal; porque es Protágoras el que ha sentado esa proposición; yo no he hecho más que interrogarle. Entonces no dejaría de dirigirse a ti: Protágoras, diría, convienes en que ninguna de las partes de la virtud es semejante a otra? ¿Es esta tu opinión? Qué responderías?:
 
 > Me seria forzoso confesarlo, Sócrates.
 

@@ -60,5 +60,5 @@ Pide por tu familia, con todas las cosas que han pasado en ella. También si te 
 [^colosensesperdon]: Cf. Col 3, 13.
 [^medida]: Cf. Mt 7, 1-2 y Lc 6, 36-38.
 [^colosensesamor]: Cf. Col 3, 14.
-[^agustincrisma]: Cf. Benedicto XVI, homilía de la misa crismal, 5 de abril de 2012, donde cita a san Agustín al hablar a los sacerdotes.
+[^agustincrisma]: Cf. Benedicto XVI, homilía de la Misa crismal, 5 de abril de 2012, donde cita a san Agustín al hablar a los sacerdotes.
 [^abrazo]: Alusión del predicador al abrazo del papa Francisco a Vinicio Riva tras una audiencia general de noviembre de 2013. Vatican News.

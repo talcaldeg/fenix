@@ -130,7 +130,7 @@ Sin embargo, son muchos los trabajadores sociales que piensan que se puede amar 
 
 Pero es un hecho que así ocurre. Los albergues sin religión, los albergues administrados por ateos, acaban fracasando.
 
-La Ciudad de los Muchachos del padre Flanagan. Allí se practican fielmente estos mayores mandamientos, el primero y el segundo. Aman al Señor Dios y administran la ciudad atribuyendo a Dios toda la gloria y la alabanza. La vocación del padre Flanagan era amar a Dios, que está en el cielo, y trabajar para la gloria de Dios. Para cumplir esta vocación se puso, por casualidad, a cuidar de huérfanos. Para él, cuidar de los huérfanos era oración. No amaba a Dios porque amara a los huérfanos, sino que amaba a los huérfanos porque amaba a Dios. En esa ciudad no es un hombre llamado Flanagan quien cuida de los huérfanos. Es un corazón que ama a Dios y alaba a Dios el que cuida de los huérfanos.
+La Ciudad de los Muchachos del padre Flanagan. Allí se practican fielmente estos mayores mandamientos, el primero y el segundo. Aman al Señor Dios y administran la ciudad atribuyendo a Dios toda la gloria y la alabanza. La vocación del padre Flanagan era amar a Dios, que está en el Cielo, y trabajar para la gloria de Dios. Para cumplir esta vocación se puso, por casualidad, a cuidar de huérfanos. Para él, cuidar de los huérfanos era oración. No amaba a Dios porque amara a los huérfanos, sino que amaba a los huérfanos porque amaba a Dios. En esa ciudad no es un hombre llamado Flanagan quien cuida de los huérfanos. Es un corazón que ama a Dios y alaba a Dios el que cuida de los huérfanos.
 
 El padre Flanagan sabe que los elogios del mundo no le corresponden a él, sino que se deben ofrecer enteros a Dios. Sabe que tampoco le corresponde a él el agradecimiento que le ofrecen los muchachos de la ciudad, y se lo hace ofrecer de nuevo a Dios.
 
@@ -142,7 +142,7 @@ Así esta Ciudad de los Muchachos llegó a ser una ciudad de amor que tiene a Di
 
 Esta ciudad de amor es conforme a la voluntad de Dios, fuente del amor, y Dios le concede su recompensa con gracia sin límites.
 
-El amor que se derrama de arriba abajo, el amor que se ofrece de abajo arriba: entre Dios y los muchachos el caudal del amor corre en línea directa. Cuando el huérfano se une directamente con Dios en el amor, es cuando por primera vez deja de ser un niño sin padres. Porque Dios es nuestro Padre que está en el cielo.[^ed10]
+El amor que se derrama de arriba abajo, el amor que se ofrece de abajo arriba: entre Dios y los muchachos el caudal del amor corre en línea directa. Cuando el huérfano se une directamente con Dios en el amor, es cuando por primera vez deja de ser un niño sin padres. Porque Dios es nuestro Padre que está en el Cielo.[^ed10]
 
 «No los dejaré huérfanos».[^ed11]
 

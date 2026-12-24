@@ -631,7 +631,7 @@ Tomad el venablo allá.
 
 **Celio.**
 
-¡ Qué bien te has entretenido!  
+¡Qué bien te has entretenido!  
 
 **Julio.**
 
@@ -1176,7 +1176,7 @@ Quiere que dando se entienda,
 Sin dar ni honrar no pretenda  
 Ningun señor ser señor.  
 NUÑO.:  
-¡Cien ovejas! ¡ Veinte vacas!  
+¡Cien ovejas! ¡Veinte vacas!  
 Será una hacienda gentil,  
 Si por los prados del Sil  
 La primavera los sacas.  
@@ -1384,7 +1384,7 @@ Que tales vasallos tienen!
 **Don Tello.**
 
 Por Dios, que teneis razon,  
-¡ Hermosa moza!  
+¡Hermosa moza!  
 
 **Feliciana.**
 
@@ -1626,7 +1626,7 @@ Yo no entiendo lo que quiere.
 **Sancho.**
 
 ¿Es posible que me quita  
-Que esta noche ¡ ay, bellos ojos!  
+Que esta noche ¡ay, bellos ojos!  
 Tuviesen paz los enojos  
 Que airado me solicita?  
 
@@ -1922,7 +1922,7 @@ Pues ¡es verdad que hallaré
 Justicia fuera del cielo,  
 Siendo un hombre poderoso  
 Y el mas rico deste reino!  
-¡ Vive Dios, que estoy por ir...  
+¡Vive Dios, que estoy por ir...  
 A morir! que no sospecho  
 Que á otra cosa…  
 

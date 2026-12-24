@@ -980,7 +980,7 @@ mi vestido por lo largo.
 Si en danza meterme trato.
 mirando vuestro donaire,
 sin que sea desacato,
-a mí todo  es poco , al aire,
+a mí todo  es poco, al aire,
 lo metéis en un zapato.
 
 **Cintia**

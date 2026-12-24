@@ -656,7 +656,7 @@ Después.
 
 **El Traspunte.**
 
-¡El público está furioso! E: auror. ¡Mi pobre comedia! *(Los tres empujan a Yorick hacia la puerta.)*
+¡El público está furioso! E: autor. ¡Mi pobre comedia! *(Los tres empujan a Yorick hacia la puerta.)*
 
 **Yorick.**
 

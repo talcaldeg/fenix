@@ -86,7 +86,7 @@ Sarah guardó silencio un momento.
 
 «No», dijo, «no de ese modo. En eso te equivocas. Mary es muy sensata. Desde luego, es más religiosa que antes, pero…».
 
-«Va a misa todos los días», observó Jim; «lo dijo en la cena».
+«Va a Misa todos los días», observó Jim; «lo dijo en la cena».
 
 «Sí, ya lo sé; pero eso no…».
 
@@ -108,7 +108,7 @@ Cuando al fin se descorrió la cortina, se dijeron las palabras de rigor y una y
 
 «Reverenda madre», dijo, «quiero preguntarle por madame Weston. ¿Puede decirme qué le pasa?».
 
-«¿Eh? ¿Está enferma?», preguntó el enigma velado. «Creo que madame estuvo en misa…».
+«¿Eh? ¿Está enferma?», preguntó el enigma velado. «Creo que madame estuvo en Misa…».
 
 «Oh, sí; no me refiero a eso. Me refiero al señor Weston y a todo lo demás. Mary parece desdichada… Bueno, desdichada quizá no, pero sí extraña».
 

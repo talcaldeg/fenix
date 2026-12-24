@@ -1,10 +1,10 @@
 ## XII
 
-Como todos los que aman sin ser correspondidos, Elisa había conservado hasta aquel momento, bien oculta en el fondo de su corazón, y tal vez sin confesárselo a ella misma, la esperanza de obtener algún día el amor de Ismael. Esta luz incierta en medio a las tinieblas del porvenir, brilló con mas cercano fulgor desde que el joven venía diaraniente a su casa. Las últimas palabras de Marcos, anmentando la ajitación de su alma con las vacilaciones de su espíritu, acrecentaron también sus deseos de conocer las relaciones entre Lanra e Ismael, pues sintió que en ellas estaba la respuesta de su destino. Si se aman aun, todo está perdido, repetia por la octava o décima vez calculando la última promesa de Marcos.
+Como todos los que aman sin ser correspondidos, Elisa había conservado hasta aquel momento, bien oculta en el fondo de su corazón, y tal vez sin confesárselo a ella misma, la esperanza de obtener algún día el amor de Ismael. Esta luz incierta en medio a las tinieblas del porvenir, brilló con mas cercano fulgor desde que el joven venía diaraniente a su casa. Las últimas palabras de Marcos, aumentando la ajitación de su alma con las vacilaciones de su espíritu, acrecentaron también sus deseos de conocer las relaciones entre Lanra e Ismael, pues sintió que en ellas estaba la respuesta de su destino. Si se aman aun, todo está perdido, repetia por la octava o décima vez calculando la última promesa de Marcos.
 
 En este momento, un lijero ruido interrumpió los raciocinios de la niña, llamando toda su atención hacia la puerta de calle: una sombra, al parecer de un hombre, atravesó dos
 
-veces el espacio de la puerta, detúvose un instante y desapareció. Elisa, que seguía los movimientos de aquella sombra, salió silenciosamente de la pieza en que se hallaba dirjjiéndose a la puerta de calle: a su vuelta, el mas indiferente observador hubiera podido leer en su sembiante las muestras de una ajitación mal reprimida.
+veces el espacio de la puerta, detúvose un instante y desapareció. Elisa, que seguía los movimientos de aquella sombra, salió silenciosamente de la pieza en que se hallaba dirjjiéndose a la puerta de calle: a su vuelta, el mas indiferente observador hubiera podido leer en su semblante las muestras de una ajitación mal reprimida.
 
 A las once de la noche, Elisa leia la carta siguiente, después de haber cerrado cuidadosamente la puerta de su dormitorio:
 
@@ -18,15 +18,15 @@ su grandeza, mui pobres los fragmentos de mi corazón para asociarlos a la lujos
 
 »Desde entonces también y con el transcurso del tiempo me he sentido inhábil para todo jénero de existencia que no sea la que el hábito de mis melancólicos recuerdos me ha formado; de modo que me encuentro en el caso de esos esclavos que renuncian a Ja libertad por la costumbre que han adquirido de obedecer: ¡tal vez no comprendo ya la felicidad!
 
-»Créame, Elisa, que es mui duro empeño para una joven el consolar un corazón que guarda la traza de profundas heridas; mui tosco peso el de cargar con la obligacion de disipar los cuidados de una frente siempre sombría; de hacer resonar los acentos de la felicidad en el desierto de una alma herida en su juventud. La helada sombra del sufrimiento proyectaria su enojoso tinte sobre su corazón de ánjel; el dolor es el mas contajioso de los. males, por ser de nuestras facultades la que mas pronunciada poseemos. Vd., niña de abundante y escojida sensibilidad, creyendo en el amor como a su edad se cree en todo lo bello, querria de mis pesares tomar al menos una parte, y con ello faltaria a la mision pue Vd. tiene: Dios la ha formado buena, pura y hermosa, no para gastar esos dotes en un dolor ajeno, sino para unirlos a otro hombre jgualmente favorecido y hacer una de esas parejas sublimes que realizan la verdadera union sobre la tierra. Cuatro años há yo habría podido ser cse hombre: pardóneme, Elisa, tan orgullosa reminiscencia. Entonces hubiera podido ofrecerla un corazón intacto, una alma joven que ni el pesar, ni el placer habrían hecho vibrar: un pasado sin época alguna dolorosa, y un porvenir sin límites: el porvenir de un enamorado de veinte años. Mas, eumo la he dicho, «desde aquella edad todo ha cambiado, o mas bien, amiga, todo se ha destruido.
+»Créame, Elisa, que es mui duro empeño para una joven el consolar un corazón que guarda la traza de profundas heridas; mui tosco peso el de cargar con la obligacion de disipar los cuidados de una frente siempre sombría; de hacer resonar los acentos de la felicidad en el desierto de una alma herida en su juventud. La helada sombra del sufrimiento proyectaria su enojoso tinte sobre su corazón de ánjel; el dolor es el mas contajioso de los. males, por ser de nuestras facultades la que mas pronunciada poseemos. Vd., niña de abundante y escojida sensibilidad, creyendo en el amor como a su edad se cree en todo lo bello, querria de mis pesares tomar al menos una parte, y con ello faltaria a la mision pue Vd. tiene: Dios la ha formado buena, pura y hermosa, no para gastar esos dotes en un dolor ajeno, sino para unirlos a otro hombre igualmente favorecido y hacer una de esas parejas sublimes que realizan la verdadera union sobre la tierra. Cuatro años há yo habría podido ser cse hombre: perdóneme, Elisa, tan orgullosa reminiscencia. Entonces hubiera podido ofrecerla un corazón intacto, una alma joven que ni el pesar, ni el placer habrían hecho vibrar: un pasado sin época alguna dolorosa, y un porvenir sin límites: el porvenir de un enamorado de veinte años. Mas, como la he dicho, «desde aquella edad todo ha cambiado, o mas bien, amiga, todo se ha destruido.
 
 »No concluiré sino pidiéndola una gracia: consérveme su amistad, Elisa; ya vé Vd. que habiendo andado mui lijero en la vida me veo llegado al término en que se prefiere la amistad al amor. Ismael.»
 
-Concluida la lectura, Elisa inclinó su frente agoviada por el peso de una resignacion dolorosísima: sus ojos recorrieron de nuevo las líncas fatales mientras que su imajinación vagaba perdida entre mil pensamientos incoherentes: un llanto amargo, el llanto del alma sobre las muertas esperanzas, rodó - abundante sobre sus pálidas mejillas.
+Concluida la lectura, Elisa inclinó su frente agoviada por el peso de una resignacion dolorosísima: sus ojos recorrieron de nuevo las líneas fatales mientras que su imajinación vagaba perdida entre mil pensamientos incoherentes: un llanto amargo, el llanto del alma sobre las muertas esperanzas, rodó - abundante sobre sus pálidas mejillas.
 
 Alzose al cabo de larga meditacion, puso la carta en una pequeña caja y fue a arrodillar se ante una dolorosa colocada en la cabecera de la cama. Allí levantó hacia el cielo una de
 
-. esas plegarias de sentido lenguaje, divinas preces que solo Dios entiende, y en las que, por un recojimiento absoluto, el alma eleva al trono del Creador sus quejas, sus gracias y sus aspiraciones. Su voz, como un lejano lamento, se perdió poco a poco, se ajitaron convulsos sus labios descoloridos, y con las manos suplicantos, oró por largo reto como si hubiese olvidado el mundo entero. ¡Pobre alma, viuda de terrestres esperanzas que tornaba al cielo la fuente de esperanzas eternas!
+. esas plegarias de sentido lenguaje, divinas preces que solo Dios entiende, y en las que, por un recojimiento absoluto, el alma eleva al trono del Creador sus quejas, sus gracias y sus aspiraciones. Su voz, como un lejano lamento, se perdió poco a poco, se ajitaron convulsos sus labios descoloridos, y con las manos suplicantes, oró por largo reto como si hubiese olvidado el mundo entero. ¡Pobre alma, viuda de terrestres esperanzas que tornaba al cielo la fuente de esperanzas eternas!
 
 El resto de la noche fue para Elisa uno de esos suplicios morales en los que el corazón se multiplica para abrazar el dolor en todas sus faces.
 
@@ -36,7 +36,7 @@ otras personas, se acercó hacia él dirijiéndole una mirada interrogativa.
 
 «Por mi parte, dijo Marcos, en voz baja y como respondiendo a aquella pregunta, algo se ha avanzado».
 
-Y d: ciendo esto inclinose sobre el sofá con aire de satisfacción.
+Y diciendo esto inclinose sobre el sofá con aire de satisfacción.
 
 «¡Cómo? preguntó Clara».
 
@@ -54,7 +54,7 @@ Marcos la miró esperando las razones de tal esclamacion; mas viendo que Clara s
 
 «Sí, pues, contestó Clara: para hablar con seguridad seria necesario que Elisa te amase».
 
-«Antes de la venida de Ismael creo que no la era in liferente, dijo Marcos».
+«Antes de la venida de Ismael creo que no la era indiferente, dijo Marcos».
 
 «Mui bien; pero ahora, insistió ella,»
 
@@ -100,7 +100,7 @@ Y la sonrisa que trataba de imprimir a sus labios se helaba sobre ellos acusando
 
 «Sí, absoluta, esclamó Elisa».
 
-«Y o, por debilidad tal vez, o por no creer oportuno desengañarte, te he dejado, sin conzejos, entregarte a un amor sin esperanzas».
+«Y o, por debilidad tal vez, o por no creer oportuno desengañarte, te he dejado, sin consejos, entregarte a un amor sin esperanzas».
 
 «¡Clara! tú también vas a hablarme contra él, dijo Elisa en tono de reproche..»
 
@@ -110,7 +110,7 @@ Y la sonrisa que trataba de imprimir a sus labios se helaba sobre ellos acusando
 
 «Bien está, replicó Clara; mas yo veo por tí y creo necesario hacértelo notar. Debes saber que tu amor no es ya un secreto para nadie».
 
-Elisa inelinó la frente como para ocultar las lágrimas que corrian sobre sus mejillas.
+Elisa inclinó la frente como para ocultar las lágrimas que corrian sobre sus mejillas.
 
 «Pero esto, continuó Clara enterneciéndose con la afliccion de su amiga, no es una falta mientras una niña se encierra en el silenelo; mas lo que realmente es perjudicial es que amas sin ser correspondida».
 
@@ -150,13 +150,13 @@ Vd. ha visto a Laura y confesará, con todo el pueblo, que es admirablemente bel
 
 su mujer a perpetua viudez, so pena de dejar al niño en la miseria. Ismael ignoraba todo esto y Laura lo calló por una delicadeza estremada, contentándose con pedirle que esperase algún tiempo, mas sin divisar esperanza ninguna en el porvenir, Durante algún tiempo todo marchó bien, y acaso Ismael habría esperado con evanjélica paciencia si un acontecimiento imprevisto no hubiese venido a echar por tierra la paciencia del uno, las esperanzas de ella y la felicidad de ambos.
 
-Hace un momento la hablé de un joven llamado Adriano que diariamente visitaba en casa del padre de Laura: este joven pretendia la mano de Florentina, pretension que cuadraba mui mal al padre susudicho, quien no veía en él sino el hijo pobre de un pobre comerciante, y no perdonó medio alguno hasta hacer interrumpir las visitas del pretendiente. Esta órden, aun yue obedecida, fue calificada de intempestiva por ambos amantes, los que se hallaron reducidos a verse solamente en los paseos que las jóvenes solian hacer en la tarde, y a poco tiempo fue necesario interrumpir estos paseos por la cautelosa vijilancia del viejo. Con tales contratiempos la casa, antes alegre, se trasformó en un valle de lágrimas, y como nunca deja de suceder en casos semejantes, la separacion redobló el amartelamiento de los niños.
+Hace un momento la hablé de un joven llamado Adriano que diariamente visitaba en casa del padre de Laura: este joven pretendia la mano de Florentina, pretension que cuadraba mui mal al padre susodicho, quien no veía en él sino el hijo pobre de un pobre comerciante, y no perdonó medio alguno hasta hacer interrumpir las visitas del pretendiente. Esta órden, aun yue obedecida, fue calificada de intempestiva por ambos amantes, los que se hallaron reducidos a verse solamente en los paseos que las jóvenes solian hacer en la tarde, y a poco tiempo fue necesario interrumpir estos paseos por la cautelosa vijilancia del viejo. Con tales contratiempos la casa, antes alegre, se trasformó en un valle de lágrimas, y como nunca deja de suceder en casos semejantes, la separacion redobló el amartelamiento de los niños.
 
 Adriano logró hacer llegar a manos de Florentina un billetito en el que como único espediente de salvacion la proponia el ser recibido en la casa después que las visitas se hubiesen retirado: «Si Vd. me ama, concluia diciendo el injenioso amante, sabrá obtener de Laura esta concesion en favor de muestras desgracias. Estando ella presente mis visitas no serán sino un medio inocente de burlar la tirania que nos oprime y poner término a la penosa ausencia a que se quiere injustamente condenarnos.» Esto se pasaba un día después de la última entrevista, día calificado por supuesto de siglo de amargura.
 
 Despues de mil súplicas, Laura se dejó convencer y se convino en recibir al joven en el cuarto de esta; convenio que fue puesto en ejecucion desde la misma noche.
 
-A la tercera o cuarta visita, y cuando los tros infractores de las leyes domésticas se creían seguros de no ser sorprendidos, oyeron furiosos golpes acompañados de la terribie voz del padre que mandaba abrir, acompañando a su órden la intencion manifiesta de echar la puerta por tierra. A esta voz Florentina corrió con Adriano hacia la pieza inmediata, haciéndolo escaparse por una ventana que caia sobre el huerto. Laura abrió la puerta cuando juzgó que Adriano había partido, y tuvo el suficiente valor para arrostrar la cólera paterna en beneficio de su hermana; esperando mejor momento para esclarecer el hecho e interceder por ella, El resultado final fue el enlace entre
+A la tercera o cuarta visita, y cuando los tros infractores de las leyes domésticas se creían seguros de no ser sorprendidos, oyeron furiosos golpes acompañados de la terrible voz del padre que mandaba abrir, acompañando a su órden la intencion manifiesta de echar la puerta por tierra. A esta voz Florentina corrió con Adriano hacia la pieza inmediata, haciéndolo escaparse por una ventana que caia sobre el huerto. Laura abrió la puerta cuando juzgó que Adriano había partido, y tuvo el suficiente valor para arrostrar la cólera paterna en beneficio de su hermana; esperando mejor momento para esclarecer el hecho e interceder por ella, El resultado final fue el enlace entre
 
 Adriano y Florentina, que viven desde un año há en la mas completa felicidad.
 
@@ -172,7 +172,7 @@ Ismael, quién sabe por qué medio, parece que tuvo conocimiento del suceso en l
 
 «Abh, esclamó Elisa estremeciéndose, Vd. piensa que así sucederia?»
 
-Detúvose un momento pensativa y levantando despuos la frente:
+Detúvose un momento pensativa y levantando después la frente:
 
 «Marcos, dijo, voi a pedirle un servicio que espero no me niegue».
 
@@ -196,7 +196,7 @@ dos salieron de la casa dirijiéndose a la de Elisa.
 
 Clara entre tanto respetando el dolor de su amiga permanecia en silencio. Al llegar a las inmediaciones de la casa, Elisa levantó los ojos sobre Clara y estrechándola cariñosamente la mano:
 
-«Mui en cilencio hemos venido, dijo. Pensaba, Clara, en tus consejos y me decía que, fnera del interés que por mí tienes, es imposible que no hayas formado algún plan».
+«Mui en silencio hemos venido, dijo. Pensaba, Clara, en tus consejos y me decía que, fuera del interés que por mí tienes, es imposible que no hayas formado algún plan».
 
 «¿Un plan? y sobre qué? preguntó Clara sorprendida,»
 

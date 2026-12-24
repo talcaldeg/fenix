@@ -431,7 +431,7 @@ Consiguen que el Oyente se confunda
 En pueriles enigmas intrincados  
 En laberintos, fugas cancrizantes,  
 Y cánones perpetuos, ó trocados;  
-( Que hai también en la Música Pedantes.  
+(Que hai también en la Música Pedantes.  
 Luego examina el indiscreto bando  
 De los que, amontonando  
 Notas, harpegíos, trinos y posturas  

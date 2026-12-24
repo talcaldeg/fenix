@@ -12,7 +12,7 @@ Reunimos en un volumen tres artículos sobre la risa (o, más bien, sobre la ris
 - Piderit, *La mimique et la physiognomie*, trad. fr., 1888, p. 136 y ss.
 - Spencer, *Essais*, trad. fr., 1891, vol. I, p. 293 y ss.: *Physiologie du rire*.
 - Penjon, *Le rire et la liberté* (*Revue philosophique*, 1893, t. II).
-- Mélinand, *Pourquoi rit-on ?* (*Revue des Deux-Mondes*, febrero de 1895).
+- Mélinand, *Pourquoi rit-on?* (*Revue des Deux-Mondes*, febrero de 1895).
 - Ribot, *La psychologie des sentiments*, 1896, p. 342 y ss.
 - Lacombe, *Du comique et du spirituel* (*Revue de métaphysique et de morale*, 1897).
 - Stanley Hall y A. Allin, *The psychology of laughing, tickling and the comic* (*American Journal of Psychology*, vol. IX, 1897).

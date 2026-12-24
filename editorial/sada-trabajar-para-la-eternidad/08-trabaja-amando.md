@@ -44,7 +44,7 @@ Cuenta una biografía de san Josemaría que un día, en su despacho, tomó una c
 
 También podemos mirar el trabajo de María, nuestro modelo. Todo lo hacía amando, por amor a su Hijo: preparar la comida, ir por agua, barrer la casa. Preguntado san Josemaría cuál era el trabajo más bonito, respondía que posiblemente el más pequeño, pero hecho con más amor: cerrar una ventana, recoger un papel, barrer la casa, con el corazón lleno de amor a Jesucristo.[^4] «Todo lo que se hace por Amor adquiere hermosura y se engrandece».[^5] Y escribió también: «Es inútil que te afanes en tantas obras exteriores si te falta Amor. —Es como coser con una aguja sin hilo».[^6] Que yo sea el último en todo y el primero en el amor.
 
-¿Cuánto valdría ante el Padre el trabajo de María, el de José, el de Jesús? Piensa en los enamorados: todo el tiempo llevan en la cabeza a la persona que aman, y por eso todo tiene sentido. Así tendríamos que vivir, y entonces todo lo que hagas se estará yendo al cielo.
+¿Cuánto valdría ante el Padre el trabajo de María, el de José, el de Jesús? Piensa en los enamorados: todo el tiempo llevan en la cabeza a la persona que aman, y por eso todo tiene sentido. Así tendríamos que vivir, y entonces todo lo que hagas se estará yendo al Cielo.
 
 Se cuenta que, en una ocasión, en una tertulia con mucha gente, un joven taxista le preguntó a san Josemaría cómo podía encontrar a Dios en su trabajo. Él le explicó, más o menos, lo que hemos dicho: sé un taxista honrado, no cobres de más, mantén limpio el coche. Y sobre todo, ten presencia de Dios, hazlo por amor a Jesucristo, reza por cada pasajero que subas. Y le dijo que así acabaría entrando en el paraíso con su taxi y todo, porque ese era su medio de santificación.
 

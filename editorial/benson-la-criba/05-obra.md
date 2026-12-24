@@ -292,7 +292,7 @@ Se levantó y se aseguró de que estuviera cerrada la puerta que daba a la capil
 
 El sacerdote se quitó las gafas, sacó un pañuelo de seda magenta del bolsillo del pecho de una sotana muy vieja y empezó a frotar cuidadosamente los cristales. Pero siguió sin decir nada. Sarah lo creía verdaderamente muy tonto, y desde luego no parecía muy listo. Tenía lo que se llama una expresión afable. Encanecía rápidamente, y la frente que se alzaba sobre sus ojos (que parecían más débiles que nunca ahora que se había quitado las gafas) era de un rosa suave y húmedo. Llevaba un cuello de celuloide algo amarillento en el borde, observó Sarah.
 
-Algo en su aire de timidez la irritó. Le parecía terrible que aquel viejo estúpido, que ni siquiera era una una de aquellas personalidades fuertes y astutas que, a su juicio, debía tener un sacerdote, ejerciera tanto dominio sobre personas como Jack y su mujer. Debía de ser sencillamente porque era sacerdote, supuso. Bueno, en todo caso, ella no sentía por él ningún temor supersticioso. Así que se mostró un poco más descortés de lo que había pensado.
+Algo en su aire de timidez la irritó. Le parecía terrible que aquel viejo estúpido, que ni siquiera era una de aquellas personalidades fuertes y astutas que, a su juicio, debía tener un sacerdote, ejerciera tanto dominio sobre personas como Jack y su mujer. Debía de ser sencillamente porque era sacerdote, supuso. Bueno, en todo caso, ella no sentía por él ningún temor supersticioso. Así que se mostró un poco más descortés de lo que había pensado.
 
 «Ya sabe usted que, para el vecindario, todo esto es muy serio: todos estos cambios. No creo que su… que su Iglesia gane nada con ello a la larga. La gente empieza a hablar».
 
