@@ -66,7 +66,11 @@ public class LectorFenix extends Plugin {
             JSObject r = new JSObject();
             WindowInsetsCompat w = ViewCompat.getRootWindowInsets(a.getWindow().getDecorView());
             float d = a.getResources().getDisplayMetrics().density;
-            Insets i = w == null ? Insets.NONE : w.getInsets(WindowInsetsCompat.Type.systemBars() | WindowInsetsCompat.Type.displayCutout());
+            // Al entrar en lectura, la animación de las barras puede tardar más que abrir el libro.
+            // Medir desde el inicio el área final, respetando siempre el recorte de la cámara.
+            int tipos = WindowInsetsCompat.Type.displayCutout();
+            if (!completa) tipos |= WindowInsetsCompat.Type.systemBars();
+            Insets i = w == null ? Insets.NONE : w.getInsets(tipos);
             r.put("arriba", Math.round(i.top / d));
             r.put("abajo", Math.round(i.bottom / d));
             r.put("izquierda", Math.round(i.left / d));
