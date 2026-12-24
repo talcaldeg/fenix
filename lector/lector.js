@@ -529,13 +529,14 @@
         aviso("No se pudo abrir el EPUB", 8000, { tipo: "error", detalle: a.nombre });
         continue;
       }
-      const terminar = cargando(`Agregando «${a.nombre}»…`);
+      const n = ++abrirN;
+      const terminar = iniciarApertura(`Agregando «${a.nombre}»…`);
       try {
         const r = await fetch(window.Capacitor.convertFileSrc(a.ruta));
         if (!r.ok) throw new Error("El archivo ya no está disponible.");
         const guardado = await guardarEpub(await r.blob(), { bilingue: /bilingue/i.test(a.nombre) });
         if (!guardado.igual) avisoImportacion(guardado);
-        abrirLibro(guardado.libro.id, null, guardado);
+        if (n === abrirN) abrirLibro(guardado.libro.id, null, guardado);
         pintarBiblioteca();
       } catch (e) {
         aviso("No se pudo abrir el EPUB", 8000, { tipo: "error", detalle: `«${a.nombre}». ${e.message || "No se pudo leer el archivo."}` });
@@ -820,6 +821,21 @@
   const barraAlto = () => $("#vistaLectura header").offsetHeight || 56;
 
   let abrirN = 0, aperturaEnCurso;
+  // Solo la apertura vigente puede descubrir la pantalla. La anterior puede terminar
+  // más tarde si el lector vuelve atrás o pide otro libro mientras se arma la página.
+  function iniciarApertura(texto){
+    aperturaEnCurso?.();
+    document.documentElement.setAttribute("data-abriendo", "");
+    const listo = cargando(texto);
+    const terminar = () => {
+      listo();
+      if (aperturaEnCurso !== terminar) return;
+      aperturaEnCurso = null;
+      document.documentElement.removeAttribute("data-abriendo");
+    };
+    aperturaEnCurso = terminar;
+    return terminar;
+  }
   // Una sola edición reciente, sin DOM, direcciones blob ni datos del lector. La huella
   // y la existencia del archivo se comprueban contra IndexedDB incluso al reabrir enseguida.
   let reciente, soltarReciente;
@@ -840,8 +856,7 @@
   async function abrirLibro(id, ancla, preparado){
     const n = ++abrirN;
     pantallaCompleta(); // antes de cualquier await: el navegador la permite solo en respuesta a un toque
-    aperturaEnCurso?.();
-    const terminar = aperturaEnCurso = cargando("Abriendo libro…");
+    const terminar = iniciarApertura("Abriendo libro…");
     try {
       const [{ libro, ep }, estado] = await Promise.all([preparado || prepararLibro(id), estadoDe(id)]);
       if (n !== abrirN) return;
@@ -874,7 +889,6 @@
       volverBiblioteca();
     } finally {
       terminar();
-      if (aperturaEnCurso === terminar) aperturaEnCurso = null;
     }
   }
   // Se salta la portada y lo que no trae texto (la imagen de tapa no es un buen comienzo).
@@ -902,7 +916,6 @@
   function volverBiblioteca(){
     abrirN++;
     aperturaEnCurso?.();
-    aperturaEnCurso = null;
     cerrarBusqueda();
     cerrarSeleccion();
     cerrarLectura();
@@ -1072,7 +1085,7 @@
     }
     // Dar tiempo a obtener el tamaño de las imágenes locales antes de situar la cita. Una
     // imagen tardía se sigue atendiendo, sin demorar indefinidamente el resto del capítulo.
-    L.imagenesListas = pendientes.length ? Promise.race([Promise.all(pendientes), espera(80)]) : null;
+    L.imagenesListas = pendientes.length ? Promise.race([Promise.all(pendientes), espera(aperturaEnCurso ? 3000 : 80)]) : null;
     // Bloques de texto sin otro bloque adentro (un li con párrafos cuenta por sus párrafos): en orden y
     // sin anidar; las posiciones guardadas antes de las páginas (21-nov-2026) apuntan a uno de ellos.
     const BLOQUE = "p, h1, h2, h3, h4, h5, h6, li, blockquote, pre, dt, dd, td, figcaption";
@@ -1176,7 +1189,7 @@
     // alto y una línea aparecía bajo el pie hasta que se volvía a paginar (él, 3-dic-2026).
     await Promise.all([
       Promise.race([bordesListos, espera(1500)]).catch(() => {}),
-      Promise.race([document.fonts.ready, espera(800)]).catch(() => {}),
+      Promise.race([document.fonts.ready, espera(aperturaEnCurso ? 3000 : 800)]).catch(() => {}),
       L.imagenesListas,
     ]);
     if (lectura !== L || L.cambioCapitulo !== cambio) return;
@@ -1346,7 +1359,7 @@
   const siguiente = () => pasarPagina(1);
   const anterior = () => pasarPagina(-1);
   function pasarPagina(paso){
-    if (!lectura || ocupado || preparandoVuelta()) return;
+    if (!lectura || aperturaEnCurso || ocupado || preparandoVuelta()) return;
     gesto = null;
     const enCurso = !!vuelta;
     terminarVuelta();
@@ -1372,6 +1385,9 @@
   let reajT;
   function reajustar(){
     clearTimeout(reajT);
+    // La primera maquetación ya medirá estos cambios. No iniciar otra sin la cita
+    // mientras se esperan las fuentes, las imágenes o los bordes del teléfono.
+    if (aperturaEnCurso && !lectura?.ancla) return;
     reajT = setTimeout(async () => {
       const L = lectura; if (!L) return;
       if (vuelta?.arrastre) { vuelta.reajustar = true; return; }
@@ -1429,7 +1445,7 @@
   // lugar (él, 26-nov-2026). El CSS usa overflow:clip; esto cubre un WebView que no lo conozca.
   for (const e of [$("#vistaLectura"), hoja, $("#marco")]) e.addEventListener("scroll", () => { if (e.scrollTop || e.scrollLeft) e.scrollTop = e.scrollLeft = 0; });
   hoja.addEventListener("pointerdown", e => {
-    if (!lectura || preparandoVuelta() || !e.isPrimary || (e.pointerType === "mouse" && e.button !== 0)) return;
+    if (!lectura || aperturaEnCurso || preparandoVuelta() || !e.isPrimary || (e.pointerType === "mouse" && e.button !== 0)) return;
     gesto = { id: e.pointerId, libro: lectura.libro, x: e.clientX, y: e.clientY, t: Date.now(), tipo: e.pointerType, arrastre: false,
       flotante: !$("#nota-flotante").hidden, sel: !getSelection().isCollapsed, sobre: !!e.target.closest("a[data-ir], a[href^='http'], mark[data-n]") };
   });
@@ -1508,11 +1524,13 @@
     else if (["ArrowLeft", "ArrowUp", "PageUp"].includes(e.key)) { e.preventDefault(); anterior(); }
   });
   document.addEventListener("keydown", e => {
-    if (lectura && e.key === "Escape" && !$("dialog[open]")) mostrarControles(false, true);
+    if (e.key !== "Escape" || $("dialog[open]")) return;
+    if (aperturaEnCurso) volverBiblioteca();
+    else if (lectura) mostrarControles(false, true);
   });
   // App de Android: volumen abajo, página siguiente; volumen arriba, anterior (MainActivity.dispatchKeyEvent).
   if (APP) addEventListener("lectorVolumen", e => {
-    if (!lectura || $("dialog[open]")) return;
+    if (!lectura || aperturaEnCurso || $("dialog[open]")) return;
     if (e.paso > 0) siguiente(); else anterior();
     setTimeout(() => hito(`volumen ${e.paso}: capítulo ${lectura && lectura.i} página ${lectura && lectura.pag}`), 400);
   });
@@ -1522,7 +1540,13 @@
   const instalado = () => matchMedia("(display-mode: standalone), (display-mode: fullscreen)").matches || navigator.standalone === true;
   function pantallaCompleta(){
     // En la app, la de Android: sin barra de estado ni botones de navegación (vuelven deslizando del borde).
-    if (APP) { if (aj.pantalla !== "no") nativo("pantallaCompleta", { activa: true }).then(() => setTimeout(ajustarBordes, 400)).catch(() => {}); return; }
+    if (APP) {
+      if (aj.pantalla !== "no") {
+        // Medir el área de lectura ya sin barras, en paralelo con la apertura del EPUB.
+        bordesListos = nativo("pantallaCompleta", { activa: true }).then(ajustarBordes).catch(() => {});
+      }
+      return;
+    }
     if (aj.pantalla === "no" || !tactil || !document.fullscreenEnabled || document.fullscreenElement || matchMedia("(display-mode: fullscreen)").matches) return;
     try { document.documentElement.requestFullscreen({ navigationUI: "hide" }).catch(() => {}); } catch {}
   }
@@ -2734,11 +2758,13 @@
   $("#btnBuscarApp").onclick = () => (ultimo && instalada && ultimo.n > instalada.versionCode) ? actualizarApp() : buscarVersionApp(true);
   $$("[data-actualizar]").forEach(b => { b.onclick = actualizarApp; });
   // Bordes de la hora y de los botones de Android (la app se dibuja debajo de ellos).
+  let pedidoBordes = 0;
   async function ajustarBordes(){
     if (!APP) return;
+    const pedido = ++pedidoBordes;
     try {
       const i = await nativo("insets");
-      if (!i) return;
+      if (!i || pedido !== pedidoBordes) return;
       hito(`bordes ${i.arriba} ${i.abajo}`);
       const s = document.documentElement.style;
       s.setProperty("--sa-t", i.arriba + "px"); s.setProperty("--sa-b", i.abajo + "px");
@@ -2787,10 +2813,11 @@
       else {
         const encontrar = cat => cat?.libros.find(x => x.id === id && x.idioma === idioma);
         const c = encontrar(await traerCatalogo()) || (enLinea() && encontrar(await traerCatalogo(true)));
-        if (c) agregarDeFenix(c, true);
+        if (c) await agregarDeFenix(c, true);
         else aviso(enLinea() ? "Ese libro no está en el catálogo del lector." : "Sin conexión: el libro se podrá agregar cuando vuelva la señal.");
       }
     } else if (h.get("leer")) abrirLibro(h.get("leer"));
+    if (!aperturaEnCurso) document.documentElement.removeAttribute("data-abriendo");
     enviarCola();
     const ultima = await conf.leer("ultimaRevision", 0);
     if (Date.now() - ultima > 60e3) buscarActualizaciones(null, revisionInicial === bibliotecaN ? locales : null);
@@ -2800,6 +2827,7 @@
     Nube.sincronizar(false);
   }
   iniciar().catch(e => {
+    if (!aperturaEnCurso) document.documentElement.removeAttribute("data-abriendo");
     console.warn(e);
     aviso("No se pudo iniciar el lector", 9000, { tipo: "error", detalle: "Recarga la página para intentarlo de nuevo." });
   });

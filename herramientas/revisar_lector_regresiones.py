@@ -266,8 +266,45 @@ def verificar_android(nav, base, raiz):
             return tx.call(this, stores, modo, ...args);
           };
         }""")
+        # Retener la carga de letras durante la reanudación. Ningún cuadro debe
+        # mostrar la biblioteca ni el comienzo del capítulo en lugar de la cita.
+        pg.add_init_script("""(() => {
+          const fuentes = new Promise(ok => { window.liberar = () => {
+            delete document.fonts.ready;
+            ok();
+          }; });
+          Object.defineProperty(document.fonts, 'ready', {configurable: true, get() {
+            window.esperando = true;
+            return fuentes;
+          }});
+          window.destellos = [];
+          function observar() {
+            if (window.lectorEstado?.()?.ancla) return;
+            for (const el of document.querySelectorAll('#vistaBiblio, #vistaLectura, #carga, #toast')) {
+              if (el.checkVisibility({visibilityProperty:true, opacityProperty:true})) destellos.push(el.id);
+            }
+            requestAnimationFrame(observar);
+          }
+          requestAnimationFrame(observar);
+        })()""")
         pg.reload()
+        pg.wait_for_function("window.esperando && document.querySelector('#texto .lx-cap')")
+        assert pg.locator("#texto .lx-cap").evaluate("e => e.getClientRects().length > 0")
+        assert not pg.locator("#vistaLectura").is_visible()
+        assert not pg.locator("#carga").is_visible()
+        assert pg.locator("#anuncioCarga").text_content() == "Abriendo libro…"
+        pg.evaluate("""() => {
+          dispatchEvent(new Event('resize'));
+          dispatchEvent(Object.assign(new Event('lectorVolumen'), {paso:1}));
+        }""")
+        pg.keyboard.press("ArrowRight")
+        pg.touchscreen.tap(383, 366)
+        pg.wait_for_timeout(220)
+        assert not pg.evaluate("destellos"), "Se vio una pantalla intermedia al retomar el libro."
+        pg.evaluate("liberar()")
         pg.wait_for_function("lectorEstado()?.ancla && document.querySelector('#carga').hidden")
+        assert pg.locator("#vistaLectura").is_visible()
+        assert not pg.evaluate("destellos")
         despues = pg.evaluate("lectorEstado()")
         assert (despues["i"], despues["pag"]) == (antes["i"], antes["pag"])
         assert despues["ancla"]["cita"] == antes["ancla"]["cita"] and not pg.evaluate(ANCLA_VISIBLE)
@@ -339,6 +376,7 @@ def verificar_reanudacion(nav, base):
           document.querySelector('.abrir-tarjeta').click();
         }""")
         pg.wait_for_function("window.interrumpido")
+        assert pg.locator("#vistaBiblio").is_visible() and pg.locator("#carga").is_hidden()
         pg.evaluate("""() => {
           const obs = new MutationObserver(() => {
             if (!document.querySelector('#carga').hidden || !lectorEstado()?.ancla) return;

@@ -120,6 +120,10 @@ main.biblio{max-width:1100px; margin:0 auto; padding:18px 16px 60px}
 .fila .a{font-size:14px; color:var(--muted)}
 
 /* ---------- lectura ---------- */
+/* La hoja sigue teniendo medidas para localizar la cita. Solo se ve el fondo del tema.
+   Los anuncios de estado para el lector de pantalla siguen disponibles. */
+:root[data-abriendo]{overflow:hidden}
+:root[data-abriendo] body > :not(.oculto){visibility:hidden; opacity:0}
 /* #marco muestra la página actual del texto en columnas. Solo la hoja saliente se anima al pasar. */
 #vistaLectura{--ancho:36em; --tam:20px; --interlineado:1.6; --letra-lectura:var(--letra); --alto-pag:70vh;
   position:fixed; inset:0; overflow:hidden; overflow:clip; background:var(--bg); z-index:10}
@@ -320,6 +324,13 @@ label.campo > span{display:block; font-size:15px; color:var(--muted); margin-bot
 @media print{header.barra,.controles-pie{display:none}}
 h2{break-after:avoid; page-break-after:avoid}
 </style>
+<script>
+// Al recargar una lectura no debe asomarse el estante mientras se abre IndexedDB.
+{
+  const enlace = new URLSearchParams(location.hash.slice(1));
+  if (enlace.get("leer") || enlace.get("fenix")) document.documentElement.setAttribute("data-abriendo", "");
+}
+</script>
 </head>
 <body>
 <noscript><p style="padding:16px">El lector necesita JavaScript.</p></noscript>
@@ -462,6 +473,6 @@ h2{break-after:avoid; page-break-after:avoid}
 </dialog>
 
 <script src="vendor/fflate.js"></script>
-<script src="lector.js"></script>
+<script src="lector.js" onerror="document.documentElement.removeAttribute('data-abriendo')"></script>
 </body>
 </html>
