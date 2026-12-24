@@ -2453,24 +2453,25 @@ window.FENIX = {
     {
       id: "shakespeare-hamlet",
       titulo: "Hamlet",
-      autor: "William Shakespeare (trad. Leandro Fernández de Moratín)",
+      autor: "William Shakespeare",
       anio: "1602",
       idioma: "es",
       categoria: "teatro",
       recomendado: false,
-      resumen: {"es": "Tragedia del príncipe de Dinamarca, a quien el espectro de su padre revela que fue asesinado por su propio hermano, hoy rey y esposo de la reina viuda. Hamlet duda entre vengar el crimen y asegurarse de la verdad, finge locura y prepara una representación teatral para poner a prueba al rey. Alrededor suyo se mueven Ofelia, Polonio, Laertes y los cortesanos, entre espionajes y traiciones. La obra es un clásico sobre la duda, la culpa, la muerte y el deber. Se ofrece en la traducción de Leandro Fernández de Moratín."},
+      resumen: {"es": "Tragedia del príncipe de Dinamarca, a quien el espectro de su padre revela que fue asesinado por su propio hermano, hoy rey y esposo de la reina viuda. Hamlet duda entre vengar el crimen y asegurarse de la verdad, finge locura y prepara una representación teatral para poner a prueba al rey. Alrededor suyo se mueven Ofelia, Polonio, Laertes y los cortesanos, entre espionajes y traiciones. La obra es un clásico sobre la duda, la culpa, la muerte y el deber."},
       porque: {"es":"Es el libro para quien duda: de lo que debe hacer, de lo que es verdad, de lo que vale su propia vida. Leerlo en edad adulta cambia la lectura de juventud, y su monólogo más conocido cobra otro peso cuando uno lo encuentra por fin en su lugar.","en":"The book for anyone who doubts: about what he should do, what is true, what his own life is worth. Reading it as an adult changes the reading of youth, and its best-known soliloquy gains new weight when you finally meet it in its place."},
       imagen: {"src": "img/portadas/shakespeare-hamlet.jpg", "credito": {"es": "Eugène Delacroix, «Hamlet y Horacio en el cementerio», 1839", "en": "Eugène Delacroix, «Hamlet and Horatio in the Graveyard», 1839"}, "url": "https://commons.wikimedia.org/wiki/File:Hamlet_et_Horatio_au_cimeti%C3%A8re_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1942.jpg"},
       citas: [
-        "Existir o no existir, ésta es la cuestión. ¿Cuál es más digna acción del ánimo: sufrir los tiros penetrantes de la fortuna injusta, u oponer los brazos a este torrente de calamidades, y darles fin con atrevida resistencia?",
-        "Ello es, Horacio, que en el cielo y en la tierra hay más de lo que puede soñar tu filosofía.",
-        "Hasta en la muerte de un pajarillo interviene una providencia irresistible. Si mi hora es llegada, no hay que esperarla; si no ha de venir ya, señal que es hora; y si ahora no fuese, habrá de ser después: todo consiste en hallarse prevenido para cuando venga.",
-        "¡Ay, pobre Yorick...! Yo le conocí, Horacio... Era un hombre sumamente gracioso, de la más fecunda imaginación."
+        "Hay más cosas en el cielo y en la tierra, Horacio, / que las que sueña tu filosofía.",
+        "Y sobre todo: sé fiel a ti mismo, / y de ello se seguirá, como la noche al día, / que no podrás ser falso con nadie.",
+        "¿Qué es más noble para el espíritu: sufrir / las pedradas y las flechas de la fortuna atroz, / o tomar las armas contra un mar de desdichas / y, haciéndoles frente, acabar con ellas?",
+        "Mis palabras vuelan alto, mi pensamiento se queda en el suelo: / palabras sin pensamiento nunca llegan al Cielo.",
+        "Hay una especial providencia hasta en la caída de un gorrión."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/56454.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/56454"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 56454: Hamlet, traducción de L. Fernández de Moratín (Casa Editorial Maucci) (dominio público)", "url": "https://www.gutenberg.org/ebooks/56454"},
+      archivos: {"epub": "libros/shakespeare-hamlet.epub", "pdf": "libros/shakespeare-hamlet.pdf"},
+      fuente: {"texto": "Texto inglés de Hamlet, según Project Gutenberg, libro n.º 1524 (dominio público)", "url": "https://www.gutenberg.org/ebooks/1524"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/hamlet"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original inglés, íntegra. El verso va en verso libre, línea por línea, y la prosa en prosa, con notas que explican alusiones y juegos de palabras. Preparada con ayuda de inteligencia artificial y cotejada con el texto inglés."},
       parecidos: ["shakespeare-como-gusteis", "shakespeare-el-mercader-de-venecia", "shakespeare-enrique-iv"]
     },
     {

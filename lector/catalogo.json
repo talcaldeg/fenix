@@ -372,6 +372,16 @@
    "portada": "img/portadas/ruiz-de-alarcon-las-paredes-oyen.jpg"
   },
   {
+   "id": "shakespeare-hamlet",
+   "idioma": "es",
+   "titulo": "Hamlet",
+   "autor": "William Shakespeare",
+   "epub": "libros/shakespeare-hamlet.epub",
+   "bytes": 580636,
+   "sha": "5e3ea5801867531fc8740e2476b60e65677838c4f194dd17b3714aa1a8a869c2",
+   "portada": "img/portadas/shakespeare-hamlet.jpg"
+  },
+  {
    "id": "shakespeare-macbeth",
    "idioma": "es",
    "titulo": "Macbeth",
