@@ -184,7 +184,7 @@ def _texto(ls, x, y_centro, tam, color, anchor="middle", estilo="bd", espaciado=
 
 # La ventana corta ~12 % arriba y abajo del cuadro 2:3. Si lo esencial está pegado al borde
 # superior del original (la paloma de un Pentecostés), --cy no alcanza: estos se alinean arriba.
-ALINEAR_ARRIBA = {
+ALINEAR_ARRIBA = {"sada-en-casa-de-jose", 
     "chautard-el-alma-de-todo-apostolado",
     # Retratos de cuerpo entero: centrados quedaban sin cabeza (lotes de tapas, 24-dic-2026).
     "ohiggins-espanoles-liberales", "galdos-mariucha", "barros-grez-modo-moda-santa-rita",

@@ -45,7 +45,8 @@ window.FENIX = {
   exclusivosFenix: [
     { id: "sada-hacer-sitio-a-jesus", tema: "Para Adviento y Navidad" },
     { id: "sada-ir-con-jesus", tema: "Para Cuaresma y Semana Santa" },
-    { id: "sada-trabajar-para-la-eternidad", tema: "Para el trabajo de cada día" }
+    { id: "sada-trabajar-para-la-eternidad", tema: "Para el trabajo de cada día" },
+    { id: "sada-en-casa-de-jose", tema: "Para tratar a san José" }
   ],
   // Sello «Recomendados por Fénix»: van primero en la portada y en el catálogo, en este orden.
   // Cada sitio muestra solo los de su idioma (One with Jesus no tiene versión en español).
@@ -1628,7 +1629,41 @@ window.FENIX = {
       },
       fuente: { texto: "Meditaciones del P. Ricardo Sada Fernández en medita.cc; edición de Proyecto Fénix con autorización del autor, gratis y sin fines comerciales", url: "https://medita.cc" },
       delibris: null,
-      parecidos: ["sada-ir-con-jesus", "sada-hacer-sitio-a-jesus", "trabajar-bien-trabajar-por-amor", "escriva-surco", "escriva-amigos-de-dios"]
+      parecidos: ["sada-en-casa-de-jose", "sada-ir-con-jesus", "sada-hacer-sitio-a-jesus", "trabajar-bien-trabajar-por-amor", "escriva-surco", "escriva-amigos-de-dios"]
+    },
+
+    {
+      id: "sada-en-casa-de-jose",
+      leerEnLinea: true,
+      titulo: "En casa de José",
+      autor: "Ricardo Sada Fernández",
+      anio: "2026",
+      idioma: "es",
+      categoria: "lectura",
+      resumen: {"es": "Cuarto tomo de las meditaciones de medita.cc en Proyecto Fénix. En once meditaciones, el P. Ricardo Sada Fernández entra en la casa de Nazaret de la mano de san José. Las primeras miran el papel que Dios le confió y la noche en que no entendía lo que pasaba con María. Siguen su humildad, su pureza de corazón, sus dolores y gozos, y su abandono en la voluntad de Dios. Las tres últimas lo presentan como maestro de oración.", "en": "Volume four of Proyecto Fénix’s edition of the medita.cc meditations. In eleven meditations, Fr. Ricardo Sada Fernández enters the house of Nazareth with Saint Joseph as guide. The first ones look at the role God gave him and at the night when he could not understand what was happening with Mary. Then come his humility, his purity of heart, his sorrows and joys, and his abandonment to God’s will. The last three present him as a teacher of prayer."},
+      porque: {"es": "Para conocer a san José y aprender de él a tratar a Jesús y a María en la vida corriente. Puedes leerlo seguido, en los siete domingos que preparan su fiesta o un miércoles cualquiera. Habla al que trabaja, al que cuida una familia y al que no sabe cómo empezar a rezar.", "en": "To get to know Saint Joseph and learn from him how to be with Jesus and Mary in ordinary life. You can read it straight through, during the seven Sundays before his feast, or on any Wednesday. It speaks to those who work, those who care for a family and those who do not know how to begin to pray."},
+      citas: ["Si quieres ver a Dios, ve haciendo tu corazón más y más puro.", "Con tu fe haces que el Cielo esté en la tierra.", "Un amor probado en el dolor es genuino, ya no se puede dudar de su autenticidad.", "Si haces la oración y no te encuentras con la persona, no fue buena tu oración, aunque la hayas preparado, hayas leído mucho o hayas estado viendo las fotos de una revista."],
+      externos: [{"formato": "web", "escuchar": true, "texto": "medita.cc", "url": "https://medita.cc"}],
+      audios: [
+        {"titulo": "Como José, cumple tu papel", "url": "https://api.spreaker.com/download/episode/75358848/10_como_jose_cumple_papel.mp3"},
+        {"titulo": "Solemnidad de San José", "url": "https://api.spreaker.com/v2/episodes/58279538/download.mp3"},
+        {"titulo": "San José vive de la Palabra", "url": "https://medita.cc/audios/por_temas/s/san_jose/Jose_vive_de_la_Palabra.mp3"},
+        {"titulo": "Santo de humildad", "url": "https://api.spreaker.com/v2/episodes/57940866/download.mp3"},
+        {"titulo": "José: corazón puro", "url": "https://medita.cc/audios/por_temas/s/san_jose/Jose_Corazon_puro.mp3"},
+        {"titulo": "Padre, esposo, trabajador: san José", "url": "https://api.spreaker.com/v2/episodes/57940845/download.mp3"},
+        {"titulo": "Los dolores y gozos de san José", "url": "https://api.spreaker.com/download/episode/68103728/01_s_jose_dolores_gozos.mp3"},
+        {"titulo": "San José y el santo abandono", "url": "https://api.spreaker.com/v2/episodes/53519953/download.mp3"},
+        {"titulo": "José enseña a orar", "url": "https://api.spreaker.com/download/episode/73168113/22_jose_ensena_orar.mp3"},
+        {"titulo": "San José: maestro de oración", "url": "https://api.spreaker.com/download/episode/71932094/20_san_jose_y_la_oracion.mp3"},
+        {"titulo": "San José: oración familiar", "url": "https://api.spreaker.com/v2/episodes/58279551/download.mp3"}
+      ],
+      editorial: {"es": "Tomo 4 de medita.cc. Edición de once meditaciones orales con autorización del autor. Reúne al comienzo las oraciones para cada rato de meditación y da las referencias al final de cada capítulo. Preparada con ayuda de inteligencia artificial y cotejo de pasajes del audio y sus fuentes.", "en": "Volume four of medita.cc. Eleven spoken meditations edited with the author’s permission. The customary prayers appear at the start and references at the end of each chapter. Prepared with the help of artificial intelligence and by checking passages against the recordings and cited sources."},
+      fuente: {"texto": "Meditaciones sobre san José del P. Ricardo Sada Fernández en medita.cc. Edición gratuita de Proyecto Fénix con autorización del autor.", "url": "https://medita.cc"},
+      delibris: null,
+      parecidos: ["sada-trabajar-para-la-eternidad", "sada-hacer-sitio-a-jesus", "sada-ir-con-jesus"],
+      recomendado: false,
+      imagen: {"src": "img/portadas/sada-en-casa-de-jose.jpg", "credito": {"es": "Bartolomé Esteban Murillo, «Sagrada Familia del pajarito», c. 1650", "en": "Bartolomé Esteban Murillo, “The Holy Family with a Little Bird”, c. 1650"}, "url": "https://commons.wikimedia.org/wiki/File:Sagrada_Familia_del_pajarito_(Murillo).jpg"},
+      archivos: {"epub": "libros/sada-en-casa-de-jose.epub", "pdf": "libros/sada-en-casa-de-jose.pdf"}
     },
 
     {
@@ -1659,7 +1694,7 @@ window.FENIX = {
       editorial: {"es": "Tomo 3 de medita.cc. Edición de once meditaciones orales con autorización del autor. Reúne al comienzo las oraciones para cada rato de meditación y da las referencias al final de cada capítulo. Preparada con ayuda de inteligencia artificial y cotejo de pasajes del audio y sus fuentes.", "en": "Volume three of medita.cc. Eleven spoken meditations edited with the author’s permission. The customary prayers appear at the start and references at the end of each chapter. Prepared with the help of artificial intelligence and by checking passages against the recordings and cited sources."},
       fuente: {"texto": "Meditaciones de Cuaresma y Semana Santa del P. Ricardo Sada Fernández en medita.cc. Edición gratuita de Proyecto Fénix con autorización del autor.", "url": "https://medita.cc"},
       delibris: null,
-      parecidos: ["sada-hacer-sitio-a-jesus", "sada-trabajar-para-la-eternidad", "moro-tratado-sobre-la-pasion"],
+      parecidos: ["sada-en-casa-de-jose", "sada-hacer-sitio-a-jesus", "sada-trabajar-para-la-eternidad", "moro-tratado-sobre-la-pasion"],
       recomendado: false,
       imagen: {"src": "img/portadas/sada-ir-con-jesus.jpg", "credito": {"es": "Duccio di Buoninsegna, «Entrada en Jerusalén», panel de la Maestà, 1308-1311", "en": "Duccio di Buoninsegna, “Entry into Jerusalem”, panel of the Maestà, 1308-1311"}, "url": "https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_-_Entry_into_Jerusalem_-_WGA06783.jpg"},
       archivos: {"epub": "libros/sada-ir-con-jesus.epub", "pdf": "libros/sada-ir-con-jesus.pdf"}
@@ -1693,7 +1728,7 @@ window.FENIX = {
       editorial: {"es": "Tomo 2 de medita.cc. Edición de once meditaciones orales con autorización del autor. Reúne al comienzo las oraciones para cada rato de meditación y da las referencias al final de cada capítulo. Preparada con ayuda de inteligencia artificial y cotejo de pasajes del audio y sus fuentes.", "en": "Volume two of medita.cc. Eleven spoken meditations edited with the author’s permission. The customary prayers appear at the start and references at the end of each chapter. Prepared with the help of artificial intelligence and by checking passages against the recordings and cited sources."},
       fuente: {"texto": "Meditaciones de Adviento y Navidad del P. Ricardo Sada Fernández en medita.cc. Edición gratuita de Proyecto Fénix con autorización del autor.", "url": "https://medita.cc"},
       delibris: null,
-      parecidos: ["sada-ir-con-jesus", "sada-trabajar-para-la-eternidad", "escriva-es-cristo-que-pasa", "benson-misterio-de-la-natividad"],
+      parecidos: ["sada-en-casa-de-jose", "sada-ir-con-jesus", "sada-trabajar-para-la-eternidad", "escriva-es-cristo-que-pasa", "benson-misterio-de-la-natividad"],
       recomendado: false,
       imagen: {"src": "img/portadas/sada-hacer-sitio-a-jesus.jpg", "credito": {"es": "Pedro Pablo Rubens, «La adoración de los Reyes Magos» (detalle), 1609 y 1628-1629", "en": "Peter Paul Rubens, “The Adoration of the Magi” (detail), 1609 and 1628-1629"}, "url": "https://commons.wikimedia.org/wiki/File:La_adoraci%C3%B3n_de_los_Reyes_Magos_(Rubens,_Prado).jpg"},
       archivos: {"epub": "libros/sada-hacer-sitio-a-jesus.epub", "pdf": "libros/sada-hacer-sitio-a-jesus.pdf"}

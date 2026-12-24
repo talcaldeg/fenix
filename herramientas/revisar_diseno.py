@@ -744,7 +744,7 @@ def revisar(raiz, capturas=None):
             return !b.some(t => t.startsWith('Escuchar en línea')) && !b.some(t => t.startsWith('Leer en línea'))
                 && d.querySelectorAll('ol.audios li a[href$=".mp3"]').length === 11; }"""
         for url, donde in [(r.format(i), f"{d}, {i}")
-                           for i in ("sada-trabajar-para-la-eternidad", "sada-hacer-sitio-a-jesus", "sada-ir-con-jesus")
+                           for i in ("sada-trabajar-para-la-eternidad", "sada-hacer-sitio-a-jesus", "sada-ir-con-jesus", "sada-en-casa-de-jose")
                            for r, d in (("libro/{}/", "página del libro"), ("?abrir={}", "ficha de index.html"))]:
             pg.goto(base + url)
             esperar_red(pg)

@@ -192,6 +192,16 @@
    "portada": "img/portadas/sada-trabajar-para-la-eternidad.jpg"
   },
   {
+   "id": "sada-en-casa-de-jose",
+   "idioma": "es",
+   "titulo": "En casa de José",
+   "autor": "Ricardo Sada Fernández",
+   "epub": "libros/sada-en-casa-de-jose.epub",
+   "bytes": 400897,
+   "sha": "5993d20dc314d18727212ab2c4623f8ebbe6593842641cdfd8f0abe8228e04c4",
+   "portada": "img/portadas/sada-en-casa-de-jose.jpg"
+  },
+  {
    "id": "sada-ir-con-jesus",
    "idioma": "es",
    "titulo": "Ir con Jesús",
