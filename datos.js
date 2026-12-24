@@ -2331,7 +2331,7 @@ window.FENIX = {
     {
       id: "shakespeare-romeo-y-julieta",
       titulo: "Romeo y Julieta",
-      autor: "William Shakespeare (trad. Marcelino Menéndez y Pelayo)",
+      autor: "William Shakespeare",
       anio: "1595",
       idioma: "es",
       categoria: "teatro",
@@ -2340,15 +2340,16 @@ window.FENIX = {
       porque: {"es":"Se cree conocida de oídas y, al leerla, resulta más dura y más humana de lo que se recuerda. Sirve a los jóvenes y a quienes ya no lo son: muestra cuánto cuestan la prisa, el rencor heredado y las decisiones tomadas sin consejo.","en":"Most people think they know it from hearsay, and reading it turns out to be harsher and more human than remembered. It serves the young and those who no longer are: it shows what haste, inherited grudges and decisions taken without counsel can cost."},
       imagen: {"src": "img/portadas/shakespeare-romeo-y-julieta.jpg", "credito": {"es": "Frank Bernard Dicksee, «Romeo y Julieta», 1884", "en": "Frank Bernard Dicksee, «Romeo and Juliet», 1884"}, "url": "https://commons.wikimedia.org/wiki/File:Frank_Bernard_Dicksee_-_Romeo_and_Juliet,_1884.jpg"},
       citas: [
-        "¡Romeo, Romeo! ¿Por qué eres tú Romeo? ¿Por qué no reniegas del nombre de tu padre y de tu madre? Y si no tienes valor para tanto, ámame, y no me tendré por Capuleto.",
-        "¿Y qué quiere decir Montesco? No es pie ni mano ni brazo, ni semblante ni pedazo alguno de la naturaleza humana. ¿Por qué no tomas otro nombre? La rosa no dejaría de ser rosa, y de esparcir su aroma, aunque se llamase de otro modo.",
-        "Triste es la ausencia y tan dulce la despedida, que no sé cómo arrancarme de los hierros de esta ventana.",
-        "Nada violento es duradero: ni el placer ni la pena: ellos mismos se consumen como el fuego y la pólvora al usarse. La excesiva dulcedumbre de la miel empalaga al labio. Ama, pues, con templanza."
+        "¿Qué hay en un nombre? Eso que llamamos rosa / olería igual de dulce con cualquier otro nombre.",
+        "Mi generosidad es sin límites como el mar, / mi amor, igual de hondo; cuanto más te doy, / más tengo, porque ambos son infinitos.",
+        "Estos deleites violentos tienen un final violento / y mueren en su triunfo, como el fuego y la pólvora, / que al besarse se consumen.",
+        "Se burla de las cicatrices quien nunca sintió una herida.",
+        "Con tino y despacio; tropiezan los que corren."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg, volumen 1 (incluye Romeo y Julieta)", "url": "https://www.gutenberg.org/ebooks/53207.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg, volumen 1 (incluye Romeo y Julieta)", "url": "https://www.gutenberg.org/ebooks/53207"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 53207: Dramas de Guillermo Shakspeare, vol. 1, traducción de Marcelino Menéndez y Pelayo (Barcelona, 1881) (dominio público)", "url": "https://www.gutenberg.org/ebooks/53207"},
+      archivos: {"epub": "libros/shakespeare-romeo-y-julieta.epub", "pdf": "libros/shakespeare-romeo-y-julieta.pdf"},
+      fuente: {"texto": "Texto inglés de Romeo y Julieta, según Project Gutenberg, libro n.º 1513 (dominio público)", "url": "https://www.gutenberg.org/ebooks/1513"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/romeo-y-julieta"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original inglés, íntegra. El verso va en verso libre, línea por línea, y la prosa en prosa, con notas que explican alusiones y juegos de palabras. Preparada con ayuda de inteligencia artificial y cotejada con el texto inglés."},
       parecidos: ["shakespeare-como-gusteis", "shakespeare-el-mercader-de-venecia", "shakespeare-enrique-iv"]
     },
     {
