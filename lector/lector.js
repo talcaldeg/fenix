@@ -176,7 +176,7 @@
 
   let workerEpub, abrirZipN = 0;
   const zipsPendientes = new Map();
-  function descomprimirEnSegundoPlano(blob, validar){
+  function iniciarWorkerEpub(){
     if (!workerEpub) {
       workerEpub = new Worker("epub-worker.js");
       workerEpub.onmessage = ({ data }) => {
@@ -191,6 +191,9 @@
         zipsPendientes.clear();
       };
     }
+  }
+  function descomprimirEnSegundoPlano(blob, validar){
+    iniciarWorkerEpub();
     const id = ++abrirZipN;
     return new Promise((resolve, reject) => {
       zipsPendientes.set(id, { resolve, reject });
@@ -466,11 +469,11 @@
   }
 
   let actualizando = false;
-  async function buscarActualizaciones(catExistente){
+  async function buscarActualizaciones(catExistente, bibliotecaInicial){
     if (actualizando || !enLinea()) return;
     actualizando = true;
     try {
-      const [cat, locales] = await Promise.all([catExistente || traerCatalogo(true), DB.todos("libros")]);
+      const [cat, locales] = await Promise.all([catExistente || traerCatalogo(true), bibliotecaInicial || DB.todos("libros")]);
       if (!cat) return;
       pintarCatalogo();
       const libros = locales.filter(l => l.fenix);
@@ -850,7 +853,7 @@
       nativo("volumen", { activo: true }).catch(() => {});
       $("#tituloLectura").textContent = libro.titulo;
       document.title = libro.titulo + " · Lector Fénix";
-      const destino = ancla || lectura.estado.pos;
+      const destino = ancla || posicionGuardada(L);
       if (location.hash !== "#leer=" + encodeURIComponent(id)) history.pushState({ leer: id }, "", "#leer=" + encodeURIComponent(id));
       if (destino) await irAPosicion(destino, true);
       else await mostrarCapitulo(primerCapituloConTexto(), 0);
@@ -1048,6 +1051,10 @@
     // Marca el final del texto: su columna dice cuántas páginas tiene el capítulo.
     const fin = document.createElement("span"); fin.className = "lx-fin"; fin.setAttribute("aria-hidden", "true");
     prep.div.append(fin);
+    // Con el marco vacío fijamos las columnas antes de insertar el capítulo. Así la primera
+    // medición de fuentes no tiene que distribuir todo el texto a un ancho provisional.
+    aplicarAjustes();
+    ajustarColumnas(L);
     texto.append(prep.div);
     fondoPortada(prep.div, i);
     // Sin carga diferida: en columnas las imágenes quedan fuera de la pantalla y no cargarían nunca. La que
@@ -1066,14 +1073,13 @@
     // Dar tiempo a obtener el tamaño de las imágenes locales antes de situar la cita. Una
     // imagen tardía se sigue atendiendo, sin demorar indefinidamente el resto del capítulo.
     L.imagenesListas = pendientes.length ? Promise.race([Promise.all(pendientes), espera(80)]) : null;
-    aplicarAjustes();
     // Bloques de texto sin otro bloque adentro (un li con párrafos cuenta por sus párrafos): en orden y
     // sin anidar; las posiciones guardadas antes de las páginas (21-nov-2026) apuntan a uno de ellos.
     const BLOQUE = "p, h1, h2, h3, h4, h5, h6, li, blockquote, pre, dt, dd, td, figcaption";
     L.bloques = $$(BLOQUE, prep.div).filter(e => !e.querySelector(BLOQUE) && norm(e.textContent));
     pintarMarcas();
     if (!provisional) actualizarCapitulo();
-    await maquetar(typeof pagina === "number" ? pagina + 2 : pagina === "fin" ? Infinity : 2, provisional);
+    await maquetar(pagina === "fin" ? Infinity : pagina || 0, provisional);
     if (lectura !== L || L.cambioCapitulo !== cambio) return false;
     const p = pagina === "fin" ? L.paginas - 1 : (pagina || 0);
     if (provisional) {
@@ -1141,6 +1147,24 @@
   // Mide la hoja y arma las columnas: una página por pantalla, o dos (libro abierto) en pantalla ancha y
   // apaisada. Corre al abrir un capítulo, al girar el teléfono, al cambiar la letra y al cargar una imagen.
   var bordesListos = Promise.resolve();
+  function ajustarColumnas(L){
+    const v = $("#vistaLectura"), hoja = $("#hoja"), marco = $("#marco"), texto = $("#texto");
+    const lado = innerWidth < 500 ? 18 : 28, gap = 2 * lado;
+    L.anchoHoja = hoja.clientWidth;
+    L.altoHoja = hoja.clientHeight;
+    const disp = Math.max(160, L.anchoHoja - 2 * lado);
+    const ladoAlado = v.dataset.bilingue === "lado";
+    const anchoCol = aj.ancho * aj.tam * (ladoAlado ? 1.9 : 1);
+    const dos = !ladoAlado && innerWidth >= 900 && innerWidth > innerHeight && disp >= 1.6 * anchoCol + gap;
+    const col = dos ? Math.min(anchoCol, (disp - gap) / 2) : Math.min(anchoCol, disp);
+    const ancho = Math.floor(dos ? 2 * col + gap : col);
+    marco.style.width = texto.style.width = ancho + "px";
+    texto.style.columnCount = dos ? 2 : 1;
+    texto.style.columnGap = gap + "px";
+    v.style.setProperty("--alto-pag", Math.floor(L.altoHoja * 0.96) + "px");
+    L.paso = ancho + gap;
+    return { texto, col, gap, dos };
+  }
   async function maquetar(hasta = Infinity, provisional = false){
     const L = lectura; if (!L) return;
     const cambio = L.cambioCapitulo;
@@ -1159,26 +1183,12 @@
     // Las fuentes, imágenes y bordes llegados durante la espera ya entran en esta medición.
     clearTimeout(reajT);
     L.imagenesListas = null;
-    const v = $("#vistaLectura"), hoja = $("#hoja"), marco = $("#marco"), texto = $("#texto");
     quitarPies();
-    const lado = innerWidth < 500 ? 18 : 28, gap = 2 * lado;
-    L.anchoHoja = hoja.clientWidth;
-    L.altoHoja = hoja.clientHeight;
-    const disp = Math.max(160, L.anchoHoja - 2 * lado);
-    const ladoAlado = v.dataset.bilingue === "lado";
-    const anchoCol = aj.ancho * aj.tam * (ladoAlado ? 1.9 : 1);
-    const dos = !ladoAlado && innerWidth >= 900 && innerWidth > innerHeight && disp >= 1.6 * anchoCol + gap;
-    const col = dos ? Math.min(anchoCol, (disp - gap) / 2) : Math.min(anchoCol, disp);
-    const ancho = Math.floor(dos ? 2 * col + gap : col);
-    marco.style.width = texto.style.width = ancho + "px";
-    texto.style.columnCount = dos ? 2 : 1;
-    texto.style.columnGap = gap + "px";
-    v.style.setProperty("--alto-pag", Math.floor(L.altoHoja * 0.96) + "px");
-    L.paso = ancho + gap;
+    const { texto, col, gap, dos } = ajustarColumnas(L);
     try { const p = ponerPies(texto.clientHeight, col + gap); L.pies = p ? { seguir: p, cols: dos ? 2 : 1, hasta: -1 } : null; }
     catch (e) { console.warn("Notas al pie:", e); quitarPies(); }
-    // Las notas de las primeras páginas van ya; las demás, de a poco por detrás (él, 25-nov-2026: «se queda pegado
-    // al cambiar de capítulo»; en Marmion ponerlas todas de una tomaba hasta 4 s).
+    // Solo la hoja de destino (una o dos columnas) necesita sus notas antes de mostrarse.
+    // El resto avanza en segundo plano. Al retroceder desde otro capítulo sí hace falta el final.
     if (L.pies) asegurarPies(hasta);
     else contarPaginas();
     if (!provisional) piesDeFondo();
@@ -1241,7 +1251,7 @@
   }
   function aplicarPagina(p, ancla = null){
     const L = lectura; if (!L) return;
-    if (L.pies) asegurarPies((Math.round(p) || 0) + 2);
+    if (L.pies) asegurarPies(Math.round(p) || 0);
     L.pag = Math.max(0, Math.min(L.paginas - 1, Math.round(p) || 0));
     mostrarPagina(L.pag);
     cerrarFlotante();
@@ -1292,7 +1302,7 @@
       if (capitulo !== undefined) {
         actual.vistaPrevia = await previsualizarCapitulo(actual);
       } else if (arrastre) {
-        if (lectura.pies) asegurarPies(p + 2);
+        if (lectura.pies) asegurarPies(p);
         mostrarPagina(p);
         actual.vistaPrevia = true;
       } else {
@@ -1343,7 +1353,9 @@
     const L = lectura;
     const p = L.pag + paso;
     if (p >= 0 && p < L.paginas) {
-      if (enCurso || !puedeGirar()) aplicarPagina(p);
+      // En Android el toque y el volumen cambian de hoja en el mismo evento. El arrastre
+      // conserva el giro que sigue al dedo y se puede cancelar antes de soltar.
+      if (APP || enCurso || !puedeGirar()) aplicarPagina(p);
       else voltearPagina(p, paso);
       return;
     }
@@ -1364,7 +1376,7 @@
       const L = lectura; if (!L) return;
       if (vuelta?.arrastre) { vuelta.reajustar = true; return; }
       const ancla = L.ancla, cambio = L.cambioCapitulo;
-      await maquetar((L.pag || 0) + 2);
+      await maquetar(L.pag || 0);
       if (lectura === L && L.cambioCapitulo === cambio) irPagina(ancla ? paginaDePos(ancla) : L.pag, ancla);
     }, 150);
   }
@@ -1582,7 +1594,7 @@
     const L = lectura;
     let p = medir();
     while (Number.isFinite(p) && L.pies && p > L.pies.hasta) {
-      asegurarPies(p + 1);
+      asegurarPies(p);
       p = medir();
     }
     return p;
@@ -1635,6 +1647,17 @@
     const ancla = pos.cita ? { href: L.ep.spine[i].href, i, cita: pos.cita, prefijo: pos.prefijo, frac: pos.frac, t: Date.now() } : null;
     irPagina(paginaDePos(pos), ancla);
   }
+  // Al recargar o salir, el WebView puede cerrarse antes de confirmar IndexedDB.
+  // Conservar solo la última posición pendiente, nunca las notas ni el archivo.
+  const POS_PENDIENTE = "lector.posicionPendiente";
+  function posicionGuardada(L){
+    const pos = L.estado.pos;
+    try {
+      const copia = JSON.parse(localStorage.getItem(POS_PENDIENTE));
+      if (copia?.id === L.libro.id && copia.sha === L.libro.sha && copia.pos?.t > (pos?.t || 0)) return copia.pos;
+    } catch {}
+    return pos;
+  }
   let guardarT;
   function guardarPosicion(ahora){
     if (!lectura) return;
@@ -1647,10 +1670,18 @@
       // Salir mientras se cargan las fuentes no debe sustituir la posición guardada por la página 1.
       if (L.pag == null || !L.paginas) return;
       const avance = avanceTotal(L);
-      L.estado.pos = L.ancla || posicionActual();
+      const pos = L.estado.pos = L.ancla || posicionActual();
       L.estado.modificado = Date.now();
+      if (ahora) {
+        try { localStorage.setItem(POS_PENDIENTE, JSON.stringify({ id: L.libro.id, sha: L.libro.sha, pos })); } catch {}
+      }
       try { await DB.guardarAvance(L.estado, avance); Nube.pendiente(); }
-      catch (e) { console.warn(e); }
+      catch (e) { console.warn(e); return; }
+      // Otra pestaña o un toque posterior pueden haber guardado una posición más nueva.
+      try {
+        const copia = JSON.parse(localStorage.getItem(POS_PENDIENTE));
+        if (copia?.id === L.libro.id && copia.sha === L.libro.sha && copia.pos?.t <= pos.t) localStorage.removeItem(POS_PENDIENTE);
+      } catch {}
     };
     if (ahora) hacer(); else guardarT = setTimeout(hacer, 700);
   }
@@ -2189,12 +2220,15 @@
   const letrasBusqueda = new Map();
   // Conservar los límites de párrafo y los saltos sin separar texto inline (cursivas, enlaces, etc.).
   const EN_BLOQUE = /^(P|H[1-6]|LI|DIV|SECTION|ARTICLE|ASIDE|BLOCKQUOTE|DT|DD|PRE|TD|TH|FIGCAPTION|BR|HR)$/;
-  function fuenteDeBusqueda(raiz){
+  function fuenteDeBusqueda(raiz, ubicar = true){
     let texto = "";
     const nodos = [];
     function rec(n){
       if (n.nodeType === Node.TEXT_NODE) {
-        if (n.data) { nodos.push({ nodo: n, desde: texto.length }); texto += n.data; }
+        if (n.data) {
+          if (ubicar) nodos.push({ nodo: n, desde: texto.length });
+          texto += n.data;
+        }
         return;
       }
       if (n.nodeType !== Node.ELEMENT_NODE || n.matches(".lx-pie, .lx-fin, script, style, link, head, noscript")) return;
@@ -2229,8 +2263,15 @@
         let doc = new DOMParser().parseFromString(fuente, /html\+xml|xml/.test(it.tipo) ? "application/xhtml+xml" : "text/html");
         if (!doc.body || doc.querySelector("parsererror")) doc = new DOMParser().parseFromString(fuente, "text/html");
         $$(PROHIBIDOS, doc.body).forEach(e => e.remove());
-        L.textos[i] = fuenteDeBusqueda(doc.body).texto;
-      } catch { L.textos[i] = ""; }
+        // No conservar nodos ni un mapa por carácter de todo el libro. En el alfabeto
+        // latino básico y sus acentos los índices coinciden tras reducir los espacios.
+        const txt = fuenteDeBusqueda(doc.body, false).texto.replace(/\s+/g, " ");
+        const directo = !/[^\u0000-\u00ff\u2000-\u206f]/.test(txt);
+        // Σ al final de palabra se convierte en ς al normalizar el texto completo.
+        // El resaltado usa la conversión letra a letra, también para escrituras mixtas.
+        const t = txt.includes("Σ") ? consultaPlana(txt).t : sinTilde(txt);
+        L.textos[i] = { txt, t, directo };
+      } catch { L.textos[i] = { txt: "", t: "", directo: true }; }
     }
     return L.textos[i];
   }
@@ -2254,53 +2295,67 @@
     if (aguja.length < 2) { estado.textContent = "Escribe al menos dos letras."; return; }
     estado.textContent = "Buscando…";
     const MAX = 300; let total = 0, resultados = "", pausa = performance.now();
+    consultaResultados = aguja;
+    libroResultados = L;
+    // Añadir cada lote sin reemplazar los botones que ya se pueden tocar.
+    const mostrar = () => {
+      if (!resultados) return;
+      lista.insertAdjacentHTML("beforeend", resultados);
+      resultados = "";
+    };
     for (let i = 0; i < L.ep.spine.length && total < MAX; i++) {
       if (performance.now() - pausa >= 10) {
-        if (globalThis.scheduler?.yield) await scheduler.yield(); else await espera(0);
-        if (n !== busquedaN || lectura !== L) return;
+        mostrar();
+        // Dejar que la pantalla pinte el lote y responda al toque antes de seguir buscando.
+        if (globalThis.scheduler?.postTask) await scheduler.postTask(() => {}, { priority: "background" });
+        else await espera(0);
+        if (n !== busquedaN || lectura !== L || !$("#dlgBuscar").open) return;
         pausa = performance.now();
       }
       if (i % 8 === 0) {
         try { L.ep.extraer(L.ep.spine.slice(i, i + 8).map(s => s.href)); }
         catch {} // textoCapitulo reintenta los legibles por separado
       }
-      const txt = textoCapitulo(L, i); if (!txt) continue;
-      // La mayoría de los capítulos no coincide. El mapa de caracteres solo se necesita
-      // para recortar el contexto y marcar los resultados que se van a mostrar.
-      if (!txt.includes("Σ") && !sinTilde(txt).replace(/\s+/g, " ").includes(aguja)) continue;
-      const p = consultaPlana(txt);
+      const { txt, t, directo } = textoCapitulo(L, i);
+      if (!t.includes(aguja)) continue;
+      const p = directo ? null : consultaPlana(txt);
       let desde = 0, k = 0, pos;
-      while ((pos = p.t.indexOf(aguja, desde)) >= 0 && total < MAX) {
-        const a = p.mapa[pos], b = p.mapa[pos + aguja.length - 1] + 1;
+      while ((pos = (p ? p.t : t).indexOf(aguja, desde)) >= 0 && total < MAX) {
+        const a = p ? p.mapa[pos] : pos, b = p ? p.mapa[pos + aguja.length - 1] + 1 : pos + aguja.length;
         // Sin espacios agregados junto a lo hallado: «debilidades» se mostraba «debilidad es» (él, 25-nov-2026).
-        const ws = s => s.replace(/\s+/g, " ");
-        const antes = ws(txt.slice(Math.max(0, a - 60), a)).trimStart(), despues = ws(txt.slice(b, b + 80)).trimEnd();
-        resultados += `<li><button type="button" data-i="${i}" data-k="${k}"><span class="etq">${esc(tituloDe(i))}</span>…${esc(antes)}<b>${esc(ws(txt.slice(a, b)))}</b>${esc(despues)}…</button></li>`;
+        const antes = txt.slice(Math.max(0, a - 60), a).trimStart(), despues = txt.slice(b, b + 80).trimEnd();
+        resultados += `<li><button type="button" data-i="${i}" data-k="${k}"><span class="etq">${esc(tituloDe(i))}</span>…${esc(antes)}<b>${esc(txt.slice(a, b))}</b>${esc(despues)}…</button></li>`;
         total++; k++; desde = pos + aguja.length;
       }
     }
     if (n !== busquedaN || lectura !== L || !$("#dlgBuscar").open) return;
-    consultaResultados = aguja;
-    libroResultados = L;
-    lista.innerHTML = resultados;
+    mostrar();
     estado.textContent = total ? (total >= MAX ? `Primeros ${MAX} resultados. Escribe algo más preciso.` : `${total} resultado${total === 1 ? "" : "s"}.`) : "No aparece en este libro.";
+  }
+  function rangosDeBusqueda(cap, aguja, k){
+    const { texto, nodos } = fuenteDeBusqueda(cap), p = consultaPlana(texto);
+    let pos = -1, desde = 0;
+    for (let n = 0; n <= k; n++) { pos = p.t.indexOf(aguja, desde); if (pos < 0) break; desde = pos + aguja.length; }
+    if (pos < 0) return [];
+    const a = p.mapa[pos], b = p.mapa[pos + aguja.length - 1] + 1;
+    return nodos.filter(x => x.desde < b && x.desde + x.nodo.length > a).map(({nodo, desde}) => {
+      const r = document.createRange(); r.setStart(nodo, Math.max(0, a - desde)); r.setEnd(nodo, Math.min(nodo.length, b - desde));
+      return r;
+    });
   }
   // Marca todas las partes de una coincidencia aunque una cursiva o un enlace separe los nodos.
   function marcarBusqueda(aguja, k){
     const cap = $("#texto .lx-cap"); if (!cap) return false;
-    asegurarPies(); // la página de lo hallado se mide con todas las notas ya puestas
-    const { texto, nodos } = fuenteDeBusqueda(cap), p = consultaPlana(texto);
-    let pos = -1, desde = 0;
-    for (let n = 0; n <= k; n++) { pos = p.t.indexOf(aguja, desde); if (pos < 0) break; desde = pos + aguja.length; }
-    if (pos < 0) return false;
-    const a = p.mapa[pos], b = p.mapa[pos + aguja.length - 1] + 1;
-    const rangos = nodos.filter(x => x.desde < b && x.desde + x.nodo.length > a).map(({nodo, desde}) => {
-      const r = document.createRange(); r.setStart(nodo, Math.max(0, a - desde)); r.setEnd(nodo, Math.min(nodo.length, b - desde));
-      return r;
+    // Los pies pueden partir un párrafo y mover el resultado. Reubicar sus rangos
+    // hasta que esté lista la última línea de la frase, sin paginar el resto del capítulo.
+    let rangos, rects;
+    paginaConPies(() => {
+      rangos = rangosDeBusqueda(cap, aguja, k);
+      rects = rangos.flatMap(r => [...r.getClientRects()]).filter(x => x.width && x.height);
+      return rects.length ? paginaDeRect(rects[rects.length - 1]) : Infinity;
     });
-    const rc = rangos.flatMap(r => [...r.getClientRects()]).find(x => x.width && x.height);
-    if (!rc) return false;
-    irPagina(paginaDeRect(rc));
+    if (!rects.length) return false;
+    irPagina(paginaDeRect(rects[0]));
     for (const r of rangos.reverse()) {
       const m = document.createElement("mark"); m.className = "lx-busca";
       r.surroundContents(m);
@@ -2316,7 +2371,7 @@
   $("#dlgBuscar").addEventListener("close", limpiarResultados);
   $("#buscarTexto").addEventListener("input", e => {
     limpiarResultados(); $("#buscarEstado").textContent = "";
-    const q = e.target.value; buscarT = setTimeout(() => buscarEnLibro(q), 250);
+    const q = e.target.value; buscarT = setTimeout(() => buscarEnLibro(q), 120);
   });
   $("#formBuscar").addEventListener("submit", e => { e.preventDefault(); buscarEnLibro($("#buscarTexto").value); });
   $("#buscarLista").addEventListener("click", async e => {
@@ -2710,6 +2765,17 @@
     // En la app el lector ya viene adentro: sin service worker.
     if (!APP && "serviceWorker" in navigator) navigator.serviceWorker.register("../sw.js").catch(() => {});
     const locales = await pintarBiblioteca();
+    const revisionInicial = bibliotecaN;
+    if (APP && locales.length) {
+      // El APK trae las fuentes y el descompresor. Prepararlos al mostrar el estante
+      // permite abrir el primer libro sin esperar su arranque ni leer ningún EPUB.
+      if (document.fonts?.load && (aj.letra === "garamond" || aj.letra === "libro")) {
+        for (const estilo of ["normal", "italic"]) document.fonts.load(estilo + ' 20px "EB Garamond"', "Aač").catch(() => {});
+      }
+      if (locales.some(l => l.bytes >= 1024 * 1024)) {
+        try { iniciarWorkerEpub(); } catch {} // leerEpub también funciona sin Worker
+      }
+    }
     if (APP) { recibirDeAndroid(); buscarVersionApp(); setInterval(buscarVersionApp, CADA_ACTUALIZAR); }
     // Enlace desde la ficha de Fénix: lector/#fenix=<id>&l=<idioma> agrega el libro (si falta) y lo abre.
     const h = new URLSearchParams(location.hash.slice(1));
@@ -2727,7 +2793,7 @@
     } else if (h.get("leer")) abrirLibro(h.get("leer"));
     enviarCola();
     const ultima = await conf.leer("ultimaRevision", 0);
-    if (Date.now() - ultima > 60e3) buscarActualizaciones();
+    if (Date.now() - ultima > 60e3) buscarActualizaciones(null, revisionInicial === bibliotecaN ? locales : null);
     else if (APP && enLinea()) traerCatalogo(true).then(pintarCatalogo);
     setInterval(() => { buscarActualizaciones(); enviarCola(); }, CADA_ACTUALIZAR);
     setInterval(enviarCola, 5 * 60e3);
