@@ -322,6 +322,16 @@
    "portada": "img/portadas/shakespeare-la-comedia-de-las-equivocaciones.jpg"
   },
   {
+   "id": "shakespeare-romeo-y-julieta",
+   "idioma": "es",
+   "titulo": "Romeo y Julieta",
+   "autor": "William Shakespeare",
+   "epub": "libros/shakespeare-romeo-y-julieta.epub",
+   "bytes": 465633,
+   "sha": "b66cdd257cc4d8131d0b5374228d0254319b0b1308a168880caebc3152481534",
+   "portada": "img/portadas/shakespeare-romeo-y-julieta.jpg"
+  },
+  {
    "id": "lope-el-remedio-en-su-desdicha",
    "idioma": "es",
    "titulo": "El remedio en su desdicha",
