@@ -136,7 +136,7 @@ if(/Instagram|FBAN|FBAV/.test(u))d.classList.add("so-interno");})();</script>
   a.pildora{display:inline-flex; align-items:center; text-decoration:none}
   #btnMenu{display:none}
   @media (max-width:1010px){
-    #btnMenu{display:inline-block}
+    #btnMenu{display:inline-block; white-space:nowrap}
     nav.menu{display:none; position:absolute; left:0; right:0; top:100%; z-index:25; background:var(--bg); border-bottom:1px solid var(--line); padding:8px 16px 12px; flex-direction:column; align-items:stretch}
     nav.menu.abierto{display:flex}
     .mas .sub{position:static; box-shadow:none; border:0; padding:0 0 0 12px; background:transparent}
@@ -235,13 +235,13 @@ if(/Instagram|FBAN|FBAV/.test(u))d.classList.add("so-interno");})();</script>
   .app .nota{margin:0; font-size:16px; color:var(--muted)}
   .app .interno{display:none; margin:14px 0 0; padding:12px 14px; border-left:3px solid var(--oro); background:var(--chip)}
   .so-interno .app .interno{display:block}
-  .app .tel{display:block; width:100%; height:auto; border:7px solid #1d1510; border-radius:30px; box-shadow:0 18px 30px -16px rgba(30,15,5,.6)}
+  .app .tel{display:block; width:100%; height:auto; border:7px solid color-mix(in srgb, var(--ink) 28%, #1d1510); border-radius:30px; box-shadow:0 18px 30px -16px rgba(30,15,5,.6)}
   .app .qr{display:flex; align-items:center; gap:18px; margin:20px 0 6px}
   .app .qr img{flex:none; width:132px; height:132px; border-radius:8px; background:#fff}
   .app .qr p{margin:0; max-width:16em}
   .so .para{display:none} .so-android .para.a, .so-ios .para.i, .so-pc .para.c{display:block}
   .como{display:grid; grid-template-columns:1fr 1fr; gap:8px 48px; margin-top:12px}
-  .como h3{margin:8px 0 0; font-size:19px; font-weight:600} .como ol{margin:8px 0 0; padding-left:22px} .como li{margin:8px 0}
+  .como h3{margin:8px 0 0; font-size:19px; font-weight:600} .como ol{margin:8px 0 0; padding-left:22px} .como li{margin:8px 0} .como b{white-space:nowrap}
   .so-ios .como .b-ios{order:-1}
   @media (max-width:760px){
     .app{grid-template-columns:minmax(0,1fr)} .app .tel{width:min(230px,64vw); margin:12px auto 0}
