@@ -1,0 +1,5 @@
+El folleto apareció con el nombre de Umberto Enriques, seudónimo de Carlos Newman, en Santiago de Chile, Imprenta «Santiago», 1914. Esta edición usa el ejemplar MC0074437 de la Biblioteca Nacional de Chile. Además del texto y el *Post scriptum*, reproduce los epígrafes de la cubierta y contracubierta, las veinte notas numeradas en sus dos series y la Nota final del autor.
+
+La transcripción, preparada con ayuda de inteligencia artificial, se revisó contra las imágenes del impreso. Se conservan la ortografía chilena usada por Enriques y la ortografía de las citas, incluso la neografía del pasaje atribuido a Bello. Se unen las palabras partidas al margen; las notas pasan al final de sus secciones. Se omiten sellos, hojas sin impresión y marcas manuscritas del ejemplar. Los epígrafes repetidos se dan una sola vez.
+
+El texto de 1914 está identificado como patrimonio cultural común por Memoria Chilena. La cubierta de esta edición procede del Museo Histórico Nacional y lleva la misma indicación de libre reproducción. La licencia CC BY-NC-SA 4.0 se refiere a los aportes de la edición digital de Proyecto Fénix, no al texto histórico ni a la fotografía.

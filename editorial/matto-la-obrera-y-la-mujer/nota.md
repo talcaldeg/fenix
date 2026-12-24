@@ -1,0 +1,5 @@
+# Nota a esta edición
+
+En 1904, Clorinda Matto de Turner se dirigió al Consejo Nacional de Mujeres de la República Argentina. Comparó la situación de las obreras de América y Europa, defendió la instrucción y el pago justo por el mismo trabajo, y discutió desde su propia posición los efectos de las huelgas. La locomotora le sirve para imaginar cómo se enlazan trabajo y capital. Sus juicios y cifras pertenecen a la conferencia y no se presentan como datos actuales.
+
+Seguimos las páginas [49]–58 de *Cuatro conferencias sobre América del Sur* (Buenos Aires, 1909). Conservamos la data de lectura, la dedicatoria a Joaquín V. González y la viñeta original. No añadimos la dedicatoria general ni las demás conferencias del volumen. En la p. 56 el total de las cifras impresas no concuerda con la base de cien casos declarada; se conservan tal como se imprimieron. La fotografía de Hine muestra a una obrera en Estados Unidos y se usa como imagen de época, no como retrato de la Argentina de la conferencia.

@@ -1,0 +1,5 @@
+Se sigue «Tres noches de una historia», en *Sueños y realidades*, tomo I, Buenos Aires, Imprenta de Mayo de C. Casavalle, 1865, pp. [337]–350, según el facsímil de la Academia Argentina de Letras. La portadilla de [337] da el título, su reverso [338] está en blanco y el texto corre de [339] a 350. Las tres escenas son «La despedida», «Una pajina de Victor Hugo» y «El regreso». La publicación no añade un rótulo de «Fin» después del último párrafo. *El lecho nupcial* y el índice general no forman parte de la pieza.
+
+Se mantienen el léxico, las grafías del impreso y las dos líneas de puntos que marcan transiciones. Se recomponen los cortes de página y se aplican las correcciones mecánicas de Proyecto Fénix. «Una pajina de Victor Hugo» es el título dado por Gorriti a la segunda escena, no una atribución de esa parte al escritor francés.
+
+La cubierta muestra *La llegada de las grandes máscaras al baile de la Ópera*, de Gustave Doré y Louis-Paul-Pierre Dumont (1861), Petit Palais, París. La escena es contemporánea a la escritura del relato, pero el grabado no pertenece al impreso de 1865.

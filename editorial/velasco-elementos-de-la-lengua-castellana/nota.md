@@ -1,0 +1,5 @@
+La base de esta edición es el ejemplar de 1887 de la Biblioteca Nacional de Chile, impreso en Santiago por la Imprenta Cervantes. Se conserva el alcance que indica la portada: «Primera sección del curso secundario (según el sistema de Swinton)». Comprende la lección preliminar y las seis secciones internas; no se ha añadido material de un segundo libro del curso.
+
+La transcripción va de la página [3] a la 111. Se conservan las grafías chilenas, las consignas, las observaciones, las comparaciones de usos y los tres pasajes en verso. Se corrigen errores de lectura automática, se reúnen las palabras partidas al final del renglón y se retiran las marcas de biblioteca y los números de página. Dos caras repetidas de la digitalización se cuentan una sola vez. Los ejemplos dispuestos en cuadros se ofrecen para lectura lineal, acompañados de reproducciones de los cuadros seleccionados.
+
+La cubierta muestra al vicerrector Alfredo Campaña con alumnos internos del Instituto Nacional en 1888. La fotografía anónima fue publicada en el álbum conmemorativo del Instituto en 1916 y se conserva en la Biblioteca Nacional de Chile.

@@ -1,0 +1,5 @@
+Este decreto del Ejecutivo de Chile fue fechado el 29 de abril de 1889 y publicado ese año en Santiago, Imprenta Nacional, Moneda 112. Al cierre figuran Balmaceda y Julio Bañados Espinosa. La edición utiliza el ejemplar MC0073544 de la Biblioteca Nacional de Chile y corresponde al decreto de creación del Instituto Pedagógico, no a los planes de estudios de 1890. Se reproduce como documento histórico, no como norma vigente.
+
+La transcripción, preparada con ayuda de inteligencia artificial, se cotejó con el impreso. Conserva la ortografía de época, los seis títulos del decreto, los dos artículos transitorios y las firmas. Se reunieron palabras cortadas entre líneas y se regularizaron los separadores de algunas listas. No se reproducen blancos, sellos ni marcas de foliación ajenas al texto.
+
+La Biblioteca Nacional identifica tanto el impreso histórico como la fotografía de cubierta como patrimonio cultural común. La licencia CC BY-NC-SA 4.0 corresponde a los aportes de la edición digital de Proyecto Fénix.

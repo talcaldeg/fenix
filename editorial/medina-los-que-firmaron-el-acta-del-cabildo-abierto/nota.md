@@ -1,0 +1,5 @@
+Este estudio se publicó en El Mercurio de Santiago el 18 de septiembre de 1929, p. 5. Se sigue la tercera pieza de Tres estudios históricos (1952), que reproduce el artículo completo y cuatro caras facsimilares: el oficio con que Osorio remitió a España la documentación y tres caras de su copia certificada del acta. El desgaste fotográfico y la franja superior incompleta de la última cara corresponden al testigo. Se conservan las láminas, no se reconstruyen sus trazos.
+
+No se reproduce aquí la otra investigación de Medina, publicada antes con el título El acta del Cabildo Abierto del 18 de septiembre de 1810. El ensayo de 1929 distingue el texto asentado en el libro del Cabildo, donde Medina encontró una sola firma, de la nómina de firmantes que figura en otras copias. La posible pérdida del original es una hipótesis del autor, no una identificación actual de su paradero.
+
+El texto de Medina y los documentos históricos ilustrados son de dominio público en Chile. La licencia CC BY-NC-SA 4.0 cubre únicamente los aportes editoriales originales licenciables.

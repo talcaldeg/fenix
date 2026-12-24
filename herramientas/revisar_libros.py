@@ -68,24 +68,27 @@ from sin_gutenberg import CORREO  # noqa: E402  (ningún libro lleva correos; é
 # «Mi Padre» y «Su Hijo» no se excluyen por ir ante un nombre propio.
 MAYUSCULA_VIEJA = re.compile(
     # Tras «)» no se marca: en teatro es el fin de una acotación («(busca en la capa) Me la dio»).
-    r"(?<=[a-záéíóúüñ,;] )(?<!«, )"
+    r"(?<=[a-záéíóúüñ,;] )(?<!«, )(?<!Alike to )"
     r"(?!Tu es Petrus\b|Te Deum\b)"
     # Títulos franceses citados en una nota, que va sin cursiva: «Les» es artículo (De Jaegher,
     # 23-dic-2026: Tanquerey y Schryvers). «dogmes» y «principes» no existen en castellano.
     r"(?!Les[ \x03]+(?:dogmes|principes)\b)"
+    # Apellido francés partido entre dos páginas («Morgan, Le / Dantec»; lote 24-dic-2026).
+    r"(?!Le[ \x03]*$)"
     # «Os» ante mayúscula es artículo gallego o portugués («en Os Portos»), no un pronombre.
     # En el PDF, «\x03» marca un comienzo de línea: los «[ \x03]+» de abajo calzan igual ahí.
     r"(?!Os[ \x03]+[A-ZÁÉÍÓÚÑ])"
     # Tratamientos de cortesía (Vuestra Merced, Sus Majestades, Tu Majestad): no aluden a Dios. Lote
     # 21-dic-2026: Gracián, Gogol, Sor Juana y Abbott se devolvían por ellos.
-    r"(?!(?:Su|Sus|Tu|Vuestr[oa]s?)[ \x01\x03]+(?i:majestad|santidad|excelencia|alteza|eminencia|señoría|ilustrísima|"
+    # «Su Señoria» sin tilde (Orrego) y «Su Divina Majestad» (Fernán Caballero): lote 24-dic-2026.
+    r"(?!(?:Su|Sus|Tu|Vuestr[oa]s?)[ \x01\x03]+(?i:(?:divina[ \x01\x03]+)?majestad|santidad|excelencia|alteza|eminencia|señor[ií]a|ilustrísima|"
     r"reverencia|merced|magnificencia|paternidad|beatitud|serenidad|celsitud|grandeza|mercedes)(?:e?s)?\b)"
     # «Mí» no se marca: es la forma correcta cuando Dios habla («por Mí»), y otro «Mí» a media
     # oración casi no existe.
     r"(?:(?:Le|Lo|Les)(?![ \x03]+[A-ZÁÉÍÓÚÑ])|Su|Sus|Suy[oa]s?|Tu|Tus|Tuy[oa]s?|Vuestr[oa]s?|"
     r"Mi|Mis|Mí[oa]s?|Yo|Me|Se|Nos|Te|Os|Contigo|Conmigo|Consigo)"
     r"\b(?!-)(?! (?:respetuo|afectísim|atent|bagatele|retour))"
-    r"|(?<=[a-záéíóúñ])(?:Le|Les|Lo|Te|Os|Se|Me|Nos)\b(?!-)"
+    r"|(?<=[a-záéíóúñ])(?<!Alike to )(?:Le|Les|Lo|Te|Os|Se|Me|Nos)\b(?!-)"
 )
 
 
@@ -487,10 +490,12 @@ def bloques_para_mayusculas(pagina) -> list:
                 txt += s
             if k:
                 previa = b["lines"][k - 1]
-                if t.endswith("-"):
-                    # La otra mitad de la palabra también es cursiva: sin quitar su marca, «Se-ñor»
-                    # quedaba «Se» suelto y salía como error (24-dic-2026).
-                    t, txt = t[:-1], txt.lstrip("\x01")
+                # Solo une la palabra partida («pala-/bra»). Un guion suelto cierra un inciso («hoy -»)
+                # y el verso siguiente empieza con mayúscula (Avellaneda, lote 24-dic-2026).
+                if re.search(r"\w-$", t):
+                    t = t[:-1]
+                    # En cursiva, la segunda mitad trae su propia marca y partía la palabra («Se\x01ñor»).
+                    txt = txt.lstrip("\x01")
                 elif previa["bbox"][2] < derecha - holgura:
                     t += "\n"
                 else:
@@ -500,6 +505,7 @@ def bloques_para_mayusculas(pagina) -> list:
             t += txt
         # Solo las ligaduras («Magniﬁcencia»): NFKC entero pasaba «1º» a «1o» y «Art. 1º Se
         # establece» salía como error.
+        t = t.replace("\xad", "")  # guion blando: «Se\xadñor» salía como «Se» (24-dic-2026)
         for lig, letras in (("ﬁ", "fi"), ("ﬂ", "fl"), ("ﬀ", "ff"), ("ﬃ", "ffi"), ("ﬄ", "ffl")):
             t = t.replace(lig, letras)
         salida += [" ".join(x.split()) for x in t.split("\n")

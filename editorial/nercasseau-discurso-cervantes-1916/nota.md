@@ -1,0 +1,5 @@
+Se reproduce el discurso sobre la vida y las obras de Cervantes que leyó Enrique Nercasseau y Morán el 23 de abril de 1916. Es la segunda pieza de *Homenaje a Cervantes* (Santiago, Imprenta Universitaria, 1916), pp. [45]-53. Conservamos el encabezamiento, las citas, los tres versos de la dedicatoria del *Persiles* y la fecha final. No se incluyen las otras intervenciones.
+
+La lectura se preparó con asistencia de inteligencia artificial, se cotejó con el impreso y se ajustó la ortografía y la puntuación. Es un homenaje de 1916: su reconstrucción de la vida de Cervantes, sus juicios sobre distintos pueblos y su lectura de don Quijote pertenecen al orador. Por ejemplo, el discurso da el 23 de abril de 1616 como fecha de la muerte de Cervantes; la cronología del Centro Virtual Cervantes sitúa la muerte el 22 y el entierro al día siguiente. No se modifica la fecha del original.
+
+El discurso y la cabecera histórica se encuentran en dominio público. Los aportes editoriales originales licenciables se ofrecen con licencia CC BY-NC-SA 4.0, sin afectar el dominio público del original.

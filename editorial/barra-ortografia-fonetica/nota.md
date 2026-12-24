@@ -1,0 +1,5 @@
+Reproduce la primera edición de *Ortografía fonética*, preparada por Eduardo de la Barra para el Cuarto Congreso Científico de Chile (Santiago de Chile, Establecimiento Poligráfico Roma, 1897). El prólogo, fechado en Limache el 4 de febrero de 1897, distingue este opúsculo del *Tratado de ortografía reformada*, publicado el mismo año por otra imprenta.
+
+Se conservan los ejemplos, las tildes y la puntuación históricas porque el autor los usa para mostrar su propuesta. Las tablas y los esquemas se disponen en líneas legibles fuera del papel. Los números del índice original remiten a la edición de 1897. La cubierta muestra una imprenta chilena de la época, no el establecimiento que publicó el libro.
+
+La transcripción se preparó con ayuda de inteligencia artificial y se cotejó con la primera edición escaneada por la Biblioteca Nacional de Chile. El texto de Eduardo de la Barra es de dominio público. Esta edición digital de Proyecto Fénix, 2026, se puede copiar y difundir libremente conforme a la licencia CC BY-NC-SA 4.0.

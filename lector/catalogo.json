@@ -22182,6 +22182,576 @@
    "portada": "img/portadas/wordsworth-los-hermanos.jpg"
   },
   {
+   "id": "vives-introduccion-a-la-sabiduria",
+   "idioma": "es",
+   "titulo": "Introducción a la sabiduría",
+   "autor": "Juan Luis Vives (trad. Diego de Astudillo)",
+   "epub": "libros/vives-introduccion-a-la-sabiduria.epub",
+   "bytes": 2513726,
+   "sha": "3ad172e1b35c1fbcee059579e13dd1c6794377ae947836a0fda1404cc2b71976",
+   "portada": "img/portadas/vives-introduccion-a-la-sabiduria.jpg"
+  },
+  {
+   "id": "grez-el-ideal-de-una-esposa",
+   "idioma": "es",
+   "titulo": "El ideal de una esposa",
+   "autor": "Vicente Grez",
+   "epub": "libros/grez-el-ideal-de-una-esposa.epub",
+   "bytes": 517396,
+   "sha": "2833c7dbabff78fca49a9d83a7635cb4ce7276fb67b969a2a0dbf320a0016dd7",
+   "portada": "img/portadas/grez-el-ideal-de-una-esposa.jpg"
+  },
+  {
+   "id": "palma-neologismos-y-americanismos",
+   "idioma": "es",
+   "titulo": "Neologismos y americanismos",
+   "autor": "Ricardo Palma",
+   "epub": "libros/palma-neologismos-y-americanismos.epub",
+   "bytes": 461148,
+   "sha": "2cdf019fb511a76966557c3a50a6cd2e1fbcbddb3fee90045a43c11c0d954e64",
+   "portada": "img/portadas/palma-neologismos-y-americanismos.jpg"
+  },
+  {
+   "id": "cabezon-neografos-kontemporaneos",
+   "idioma": "es",
+   "titulo": "Neógrafos kontemporáneos: tentatiba bibliográfika",
+   "autor": "Carlos Cabezón",
+   "epub": "libros/cabezon-neografos-kontemporaneos.epub",
+   "bytes": 478027,
+   "sha": "1f12b883a59f2863fbe1a993d06fd247dd71a47a6aa7dbe371ffb08b13647616",
+   "portada": "img/portadas/cabezon-neografos-kontemporaneos.jpg"
+  },
+  {
+   "id": "donoso-don-enrique-matta-vial-1922",
+   "idioma": "es",
+   "titulo": "Don Enrique Matta Vial (1922)",
+   "autor": "Armando Donoso",
+   "epub": "libros/donoso-don-enrique-matta-vial-1922.epub",
+   "bytes": 1587561,
+   "sha": "d2161475ac81009696a273c7516c839501fa0d7c952981467918278524cb4d7f",
+   "portada": "img/portadas/donoso-don-enrique-matta-vial-1922.jpg"
+  },
+  {
+   "id": "matto-republica-argentina",
+   "idioma": "es",
+   "titulo": "República Argentina",
+   "autor": "Clorinda Matto de Turner",
+   "epub": "libros/matto-republica-argentina.epub",
+   "bytes": 567375,
+   "sha": "c266cda5f486e480b0c528eaf4c8bd1e03935504d92086ec67fbd8bfe91496bb",
+   "portada": "img/portadas/matto-republica-argentina.jpg"
+  },
+  {
+   "id": "avellaneda-la-aventurera",
+   "idioma": "es",
+   "titulo": "La aventurera",
+   "autor": "Gertrudis Gómez de Avellaneda",
+   "epub": "libros/avellaneda-la-aventurera.epub",
+   "bytes": 537998,
+   "sha": "5f562fc698131894ccf00d266d5a576b6ead52502f30fe99e452d3c8d88c5eae",
+   "portada": "img/portadas/avellaneda-la-aventurera.jpg"
+  },
+  {
+   "id": "orrego-alberto-el-jugador",
+   "idioma": "es",
+   "titulo": "Alberto el jugador",
+   "autor": "Rosario Orrego de Uribe",
+   "epub": "libros/orrego-alberto-el-jugador.epub",
+   "bytes": 1286902,
+   "sha": "a831781fa31d99e6cfa45e84a44d0bccb1d367d77dbad893bab6bccd5459f429",
+   "portada": "img/portadas/orrego-alberto-el-jugador.jpg"
+  },
+  {
+   "id": "villalobos-primera-colonia-escolar",
+   "idioma": "es",
+   "titulo": "La primera colonia escolar: enero–febrero de 1905",
+   "autor": "Domingo Villalobos B.",
+   "epub": "libros/villalobos-primera-colonia-escolar.epub",
+   "bytes": 744776,
+   "sha": "274c1dcb7adecd09f98cde5561ac149bf545e407f74a9c844a113f194a219ad9",
+   "portada": "img/portadas/villalobos-primera-colonia-escolar.jpg"
+  },
+  {
+   "id": "caballero-promesa-soldado-1863",
+   "idioma": "es",
+   "titulo": "Promesa de un soldado a la Virgen del Carmen",
+   "autor": "Fernán Caballero",
+   "epub": "libros/caballero-promesa-soldado-1863.epub",
+   "bytes": 401668,
+   "sha": "7638ff50a074194493e824aa95321785b94419f4374aa1c6a0f804d32ee04e20",
+   "portada": "img/portadas/caballero-promesa-soldado-1863.jpg"
+  },
+  {
+   "id": "avellaneda-la-verdad-vence-apariencias",
+   "idioma": "es",
+   "titulo": "La verdad vence apariencias",
+   "autor": "Gertrudis Gómez de Avellaneda",
+   "epub": "libros/avellaneda-la-verdad-vence-apariencias.epub",
+   "bytes": 462451,
+   "sha": "a8e09fe816c594c88d80a855159ccf06735b5af74fa0b5c93b2d8a33588a1325",
+   "portada": "img/portadas/avellaneda-la-verdad-vence-apariencias.jpg"
+  },
+  {
+   "id": "donoso-hurtado-y-arias-historiador-y-critico",
+   "idioma": "es",
+   "titulo": "Hurtado y Arias, historiador y crítico",
+   "autor": "Armando Donoso",
+   "epub": "libros/donoso-hurtado-y-arias-historiador-y-critico.epub",
+   "bytes": 424011,
+   "sha": "8d7cf27a77cb6455ac2080a0b2ad3a2ed34356a588348dd9486668209bc30298",
+   "portada": "img/portadas/donoso-hurtado-y-arias-historiador-y-critico.jpg"
+  },
+  {
+   "id": "donoso-conversando-con-javier-vial-solar",
+   "idioma": "es",
+   "titulo": "Los antiguos escritores chilenos: conversando con don Javier Vial Solar",
+   "autor": "Armando Donoso",
+   "epub": "libros/donoso-conversando-con-javier-vial-solar.epub",
+   "bytes": 619876,
+   "sha": "f97a1762e91f183335bbfa66bbbe78e26a76eb5c32df0455d43e3ffa0d87cd60",
+   "portada": "img/portadas/donoso-conversando-con-javier-vial-solar.jpg"
+  },
+  {
+   "id": "donoso-aquello-halmar",
+   "idioma": "es",
+   "titulo": "Aquello… Halmar",
+   "autor": "Armando Donoso",
+   "epub": "libros/donoso-aquello-halmar.epub",
+   "bytes": 400218,
+   "sha": "55614f41072dc45f237d9cc7b4c4025f6771eb898cbf369afafabccbf57a366c",
+   "portada": "img/portadas/donoso-aquello-halmar.jpg"
+  },
+  {
+   "id": "prado-somera-iniciacion-al-jelse",
+   "idioma": "es",
+   "titulo": "Somera iniciación al Jelsé",
+   "autor": "Pedro Prado",
+   "epub": "libros/prado-somera-iniciacion-al-jelse.epub",
+   "bytes": 488871,
+   "sha": "3d235d3c90eaed3bc12ba2ae9979a0d9a268e03e379cc6ff4fd6b84a0ea0166f",
+   "portada": "img/portadas/prado-somera-iniciacion-al-jelse.jpg"
+  },
+  {
+   "id": "donoso-pedro-antonio-gonzalez-fragmento",
+   "idioma": "es",
+   "titulo": "Pedro Antonio González",
+   "autor": "Armando Donoso",
+   "epub": "libros/donoso-pedro-antonio-gonzalez-fragmento.epub",
+   "bytes": 639535,
+   "sha": "ca20a38fa05f135a797ece1d29e1a5f25d2e7d0a360eb0d2c307f62660b99962",
+   "portada": "img/portadas/donoso-pedro-antonio-gonzalez-fragmento.jpg"
+  },
+  {
+   "id": "amunategui-reyes-ortografia-razonada",
+   "idioma": "es",
+   "titulo": "Ortografía razonada",
+   "autor": "Miguel Luis Amunátegui Reyes",
+   "epub": "libros/amunategui-reyes-ortografia-razonada.epub",
+   "bytes": 402935,
+   "sha": "e0f9fca240cd67365321a42688d10fed98bd11bdb4c40f136fe3cfbb5db2a24e",
+   "portada": "img/portadas/amunategui-reyes-ortografia-razonada.jpg"
+  },
+  {
+   "id": "lenz-de-la-ortografia-castellana",
+   "idioma": "es",
+   "titulo": "De la ortografía castellana",
+   "autor": "Rodolfo Lenz",
+   "epub": "libros/lenz-de-la-ortografia-castellana.epub",
+   "bytes": 616132,
+   "sha": "429f04a01be887dca985ec16cc8d4bf9e481be0d3731543141747b03eda9a54c",
+   "portada": "img/portadas/lenz-de-la-ortografia-castellana.jpg"
+  },
+  {
+   "id": "lenz-para-que-estudiamos-gramatica",
+   "idioma": "es",
+   "titulo": "¿Para qué estudiamos gramática?",
+   "autor": "Rodolfo Lenz",
+   "epub": "libros/lenz-para-que-estudiamos-gramatica.epub",
+   "bytes": 386314,
+   "sha": "e114c5afd7ed2f587f0cce4b29486d6730abd1409aff26981c74a39ea654b476",
+   "portada": "img/portadas/lenz-para-que-estudiamos-gramatica.jpg"
+  },
+  {
+   "id": "velasco-elementos-de-la-lengua-castellana",
+   "idioma": "es",
+   "titulo": "Elementos de la lengua castellana: gramática y composición",
+   "autor": "Fanor Velasco",
+   "epub": "libros/velasco-elementos-de-la-lengua-castellana.epub",
+   "bytes": 13087875,
+   "sha": "82217f4566c1298590b65c2367342d437a7a96c04d69d59c6be806c94099f12c",
+   "portada": "img/portadas/velasco-elementos-de-la-lengua-castellana.jpg"
+  },
+  {
+   "id": "amunategui-reyes-uso-de-la-g-i-de-la-j",
+   "idioma": "es",
+   "titulo": "Uso de la G. i de la J.",
+   "autor": "Miguel Luis Amunátegui Reyes",
+   "epub": "libros/amunategui-reyes-uso-de-la-g-i-de-la-j.epub",
+   "bytes": 497810,
+   "sha": "05c0f21bf433f00743ba56aeed2f7a6a509f2abd5791ae9629fc64fd30bbd2fe",
+   "portada": "img/portadas/amunategui-reyes-uso-de-la-g-i-de-la-j.jpg"
+  },
+  {
+   "id": "cabezon-notas-sobre-la-reforma-ortografiqa",
+   "idioma": "es",
+   "titulo": "Notas sobre la reforma ortográfiqa",
+   "autor": "Carlos Cabezón",
+   "epub": "libros/cabezon-notas-sobre-la-reforma-ortografiqa.epub",
+   "bytes": 647531,
+   "sha": "6220ba2e61c26a126ad4dfb4145f8b35420173114d014dda1df1b7bd780ff352",
+   "portada": "img/portadas/cabezon-notas-sobre-la-reforma-ortografiqa.jpg"
+  },
+  {
+   "id": "salas-lavaqui-ortografia-y-neografia",
+   "idioma": "es",
+   "titulo": "Ortografía y neografía: Observaciones sobre la ortografía castellana, presentadas al Consejo de Instrucción Pública",
+   "autor": "Manuel Salas Lavaqui",
+   "epub": "libros/salas-lavaqui-ortografia-y-neografia.epub",
+   "bytes": 520274,
+   "sha": "0d69980089ac709f37c3a7fc204d833f6ae0dbce5a435355813c76cdd0162985",
+   "portada": "img/portadas/salas-lavaqui-ortografia-y-neografia.jpg"
+  },
+  {
+   "id": "barra-reforma-ortografica-historia-alcance",
+   "idioma": "es",
+   "titulo": "La reforma ortográfica: su historia i su alcance",
+   "autor": "Eduardo de la Barra",
+   "epub": "libros/barra-reforma-ortografica-historia-alcance.epub",
+   "bytes": 588027,
+   "sha": "aa190e91b070d57d1a74bb09e8907a95ab058b9b18cf5686348a9019490bd626",
+   "portada": "img/portadas/barra-reforma-ortografica-historia-alcance.jpg"
+  },
+  {
+   "id": "instituto-pedagogico-proyecto-plan-de-estudios",
+   "idioma": "es",
+   "titulo": "Proyecto de plan de estudios del Instituto Pedagógico de Chile",
+   "autor": "Cuerpo de profesores del Instituto Pedagógico de Chile",
+   "epub": "libros/instituto-pedagogico-proyecto-plan-de-estudios.epub",
+   "bytes": 343606,
+   "sha": "36945c93b8b34a04566cb5158e05d4a99b6e92d8ba71c925513bf643aff7d9d9",
+   "portada": "img/portadas/instituto-pedagogico-proyecto-plan-de-estudios.jpg"
+  },
+  {
+   "id": "decreto-organico-instituto-pedagogico-1889",
+   "idioma": "es",
+   "titulo": "Decreto orgánico del Instituto Pedagógico",
+   "autor": "Chile. Ministerio de Justicia e Instrucción Pública",
+   "epub": "libros/decreto-organico-instituto-pedagogico-1889.epub",
+   "bytes": 430250,
+   "sha": "0b466cfd61994707a7abcef1c806c0ea36f0ca1a3df04f723d5ccb0376bfdb68",
+   "portada": "img/portadas/decreto-organico-instituto-pedagogico-1889.jpg"
+  },
+  {
+   "id": "dario-salas-nuestra-educacion-i-sus-deficiencias",
+   "idioma": "es",
+   "titulo": "Nuestra educación i sus deficiencias",
+   "autor": "Darío Salas",
+   "epub": "libros/dario-salas-nuestra-educacion-i-sus-deficiencias.epub",
+   "bytes": 520708,
+   "sha": "7c1e56f1041f6af0e3ab8c39c49d7621d56f0cfc7d34f7d1815b306acab932a4",
+   "portada": "img/portadas/dario-salas-nuestra-educacion-i-sus-deficiencias.jpg"
+  },
+  {
+   "id": "larra-el-doncel-de-don-enrique-el-doliente",
+   "idioma": "es",
+   "titulo": "El doncel de don Enrique el Doliente",
+   "autor": "Mariano José de Larra",
+   "epub": "libros/larra-el-doncel-de-don-enrique-el-doliente.epub",
+   "bytes": 695592,
+   "sha": "d208bf4f9811843905318a16abda844e1971fc00503e1087a9d0b76a25f31d4c",
+   "portada": "img/portadas/larra-el-doncel-de-don-enrique-el-doliente.jpg"
+  },
+  {
+   "id": "bello-carta-poema-cid-breton-1863",
+   "idioma": "es",
+   "titulo": "Poema del Cid: carta a Manuel Bretón de los Herreros (1863)",
+   "autor": "Andrés Bello",
+   "epub": "libros/bello-carta-poema-cid-breton-1863.epub",
+   "bytes": 1789773,
+   "sha": "9286e2582f3d628b9762c9111a35101990297fc41f9fa59bfd08687875869652",
+   "portada": "img/portadas/bello-carta-poema-cid-breton-1863.jpg"
+  },
+  {
+   "id": "feijoo-voces-peregrinas",
+   "idioma": "es",
+   "titulo": "Defiende el Autor el uso que hace de algunas voces, o peregrinas, o nuevas en el idioma Castellano",
+   "autor": "Benito Jerónimo Feijoo",
+   "epub": "libros/feijoo-voces-peregrinas.epub",
+   "bytes": 582995,
+   "sha": "34eb32afe53e130157582b5f6d15ab554f59ae564aea2b74ccf5d343755601dc",
+   "portada": "img/portadas/feijoo-voces-peregrinas.jpg"
+  },
+  {
+   "id": "revista-estrella-chile-certamen-literario-1870",
+   "idioma": "es",
+   "titulo": "Certamen Literario de La Estrella de Chile (1870)",
+   "autor": "Los Editores de La Estrella de Chile",
+   "epub": "libros/revista-estrella-chile-certamen-literario-1870.epub",
+   "bytes": 409316,
+   "sha": "d6f5948ac1474331aa6e7cfa57bed3c5cfc18d8de2547fd432ad39398cb33e82",
+   "portada": "img/portadas/revista-estrella-chile-certamen-literario-1870.jpg"
+  },
+  {
+   "id": "nercasseau-discurso-cervantes-1916",
+   "idioma": "es",
+   "titulo": "Discurso de don Enrique Nercasseau y Morán sobre la vida y obras de Cervantes",
+   "autor": "Enrique Nercasseau y Morán",
+   "epub": "libros/nercasseau-discurso-cervantes-1916.epub",
+   "bytes": 506699,
+   "sha": "215737fb990090648b4b1e4dc87ceb508da3d51d1fa19652e5f447f5b8651264",
+   "portada": "img/portadas/nercasseau-discurso-cervantes-1916.jpg"
+  },
+  {
+   "id": "medina-los-que-firmaron-el-acta-del-cabildo-abierto",
+   "idioma": "es",
+   "titulo": "Los que firmaron el acta del Cabildo Abierto del 18 de septiembre de 1810",
+   "autor": "José Toribio Medina",
+   "epub": "libros/medina-los-que-firmaron-el-acta-del-cabildo-abierto.epub",
+   "bytes": 1939665,
+   "sha": "d8e276a04d7d70bbfe4d541a4c912531de689be88fc965b22a9c80977cffb18f",
+   "portada": "img/portadas/medina-los-que-firmaron-el-acta-del-cabildo-abierto.jpg"
+  },
+  {
+   "id": "donoso-bibliografia-sixtine-gourmont",
+   "idioma": "es",
+   "titulo": "Bibliografía: Sixtine, de Remy de Gourmont",
+   "autor": "Armando Donoso",
+   "epub": "libros/donoso-bibliografia-sixtine-gourmont.epub",
+   "bytes": 416756,
+   "sha": "13fef1b418d74c6a91e6ed0429c45dc94f29900ed935d22ba266173aa97e24ef",
+   "portada": "img/portadas/donoso-bibliografia-sixtine-gourmont.jpg"
+  },
+  {
+   "id": "amarilis-epistola-a-belardo",
+   "idioma": "es",
+   "titulo": "Epístola a Belardo",
+   "autor": "Amarilis",
+   "epub": "libros/amarilis-epistola-a-belardo.epub",
+   "bytes": 414854,
+   "sha": "6e9e68eebd27bf63d2c5b1107b1c979024231933e8595aff76a445295ab42721",
+   "portada": "img/portadas/amarilis-epistola-a-belardo.jpg"
+  },
+  {
+   "id": "lope-de-vega-las-bizarrias-de-belisa",
+   "idioma": "es",
+   "titulo": "Las bizarrías de Belisa",
+   "autor": "Lope de Vega",
+   "epub": "libros/lope-de-vega-las-bizarrias-de-belisa.epub",
+   "bytes": 511006,
+   "sha": "cb136a51bd1e5717ce5c9d7dd65082aed13554fdf4e7b9a0be3e513a0054714f",
+   "portada": "img/portadas/lope-de-vega-las-bizarrias-de-belisa.jpg"
+  },
+  {
+   "id": "matto-la-obrera-y-la-mujer",
+   "idioma": "es",
+   "titulo": "La obrera y la mujer",
+   "autor": "Clorinda Matto de Turner",
+   "epub": "libros/matto-la-obrera-y-la-mujer.epub",
+   "bytes": 352936,
+   "sha": "e108171b4e1a870f35b0cd225cedc8fa27ba6e094d5f2903d28bc307b0cd4903",
+   "portada": "img/portadas/matto-la-obrera-y-la-mujer.jpg"
+  },
+  {
+   "id": "mansilla-el-medico-de-san-luis",
+   "idioma": "es",
+   "titulo": "El médico de San Luis",
+   "autor": "Eduarda Mansilla de García",
+   "epub": "libros/mansilla-el-medico-de-san-luis.epub",
+   "bytes": 916244,
+   "sha": "cb9532370e5ed386e4e50d23e1d39b716cc449610746c26410cc9590c2a87e61",
+   "portada": "img/portadas/mansilla-el-medico-de-san-luis.jpg"
+  },
+  {
+   "id": "gorriti-tres-noches-de-una-historia",
+   "idioma": "es",
+   "titulo": "Tres noches de una historia",
+   "autor": "Juana Manuela Gorriti",
+   "epub": "libros/gorriti-tres-noches-de-una-historia.epub",
+   "bytes": 374557,
+   "sha": "53d68004e1a665657ef15205a333c90169cac69d9e72129cbc80ff4913be7be3",
+   "portada": "img/portadas/gorriti-tres-noches-de-una-historia.jpg"
+  },
+  {
+   "id": "matto-abraham-z-lopez-penha",
+   "idioma": "es",
+   "titulo": "Abraham Z. López Penha",
+   "autor": "Clorinda Matto de Turner",
+   "epub": "libros/matto-abraham-z-lopez-penha.epub",
+   "bytes": 534907,
+   "sha": "9cf9a052c043dce29eeb941c60b06ec763fdf7b40e0129eaeb34e3a24a2e511e",
+   "portada": "img/portadas/matto-abraham-z-lopez-penha.jpg"
+  },
+  {
+   "id": "feijoo-sobre-los-sistemas-filosoficos",
+   "idioma": "es",
+   "titulo": "Sobre los sistemas filosóficos",
+   "autor": "Benito Jerónimo Feijoo",
+   "epub": "libros/feijoo-sobre-los-sistemas-filosoficos.epub",
+   "bytes": 438360,
+   "sha": "e803628a5462dff840a7d831231dccfdef57dae1694957c44c3a7b9db8a8792e",
+   "portada": "img/portadas/feijoo-sobre-los-sistemas-filosoficos.jpg"
+  },
+  {
+   "id": "montt-exposicion-manuscritos-rozas",
+   "idioma": "es",
+   "titulo": "Exposición sobre la compra de los manuscritos de Ramón Ricardo Rozas",
+   "autor": "Luis Montt Montt",
+   "epub": "libros/montt-exposicion-manuscritos-rozas.epub",
+   "bytes": 1540146,
+   "sha": "587b84645075efe8072f80606a43df6522ffec90a782aab3f68f20bb72d25072",
+   "portada": "img/portadas/montt-exposicion-manuscritos-rozas.jpg"
+  },
+  {
+   "id": "medina-sucinto-paralelo-colon-magallanes",
+   "idioma": "es",
+   "titulo": "Sucinto paralelo entre Colón y Magallanes",
+   "autor": "José Toribio Medina",
+   "epub": "libros/medina-sucinto-paralelo-colon-magallanes.epub",
+   "bytes": 414128,
+   "sha": "3ca147016005bf6a89cf00006de58110c5a890b800d5bb3240ae2536412e110f",
+   "portada": "img/portadas/medina-sucinto-paralelo-colon-magallanes.jpg"
+  },
+  {
+   "id": "avellaneda-la-dama-de-amboto",
+   "idioma": "es",
+   "titulo": "La dama de Amboto",
+   "autor": "Gertrudis Gómez de Avellaneda",
+   "epub": "libros/avellaneda-la-dama-de-amboto.epub",
+   "bytes": 439852,
+   "sha": "9ade1737b10882efd8be54dec97d8ef55dffc822722d20a4ffa39818a99fd5fb",
+   "portada": "img/portadas/avellaneda-la-dama-de-amboto.jpg"
+  },
+  {
+   "id": "tennyson-el-roble-que-habla",
+   "idioma": "es",
+   "titulo": "El roble que habla",
+   "autor": "Alfred Tennyson",
+   "epub": "libros/tennyson-el-roble-que-habla.epub",
+   "bytes": 516438,
+   "sha": "85a7a46c94f3f1f2801c32673f128030803b806952ecf7ee515bf6f0708236df",
+   "portada": "img/portadas/tennyson-el-roble-que-habla.jpg"
+  },
+  {
+   "id": "tennyson-dama-shalott",
+   "idioma": "es",
+   "titulo": "La dama de Shalott",
+   "autor": "Alfred Tennyson",
+   "epub": "libros/tennyson-dama-shalott.epub",
+   "bytes": 415757,
+   "sha": "cdb252e11463ffa19c695e3505f1d9a522664a3ee24465ca0e1ae296ef304daa",
+   "portada": "img/portadas/tennyson-dama-shalott.jpg"
+  },
+  {
+   "id": "arnold-estudiante-entre-gitanos",
+   "idioma": "es",
+   "titulo": "El estudiante entre los gitanos",
+   "autor": "Matthew Arnold",
+   "epub": "libros/arnold-estudiante-entre-gitanos.epub",
+   "bytes": 393956,
+   "sha": "6d6b561e3f460c3c41ddf769760ff12f1c8dc0ef9b93118759cbfeae80ae27f6",
+   "portada": "img/portadas/arnold-estudiante-entre-gitanos.jpg"
+  },
+  {
+   "id": "dickens-reflexiones-sobre-la-gente",
+   "idioma": "es",
+   "titulo": "Reflexiones sobre la gente",
+   "autor": "Charles Dickens",
+   "epub": "libros/dickens-reflexiones-sobre-la-gente.epub",
+   "bytes": 460747,
+   "sha": "28d6c40404ddac63ceb3040342d6b661a7b4bb458e07f0858fd7eed85b0d25cd",
+   "portada": "img/portadas/dickens-reflexiones-sobre-la-gente.jpg"
+  },
+  {
+   "id": "enriques-la-ortografia-i-los-cuatro-senadores",
+   "idioma": "es",
+   "titulo": "La ortografía i los cuatro senadores",
+   "autor": "Umberto Enriques",
+   "epub": "libros/enriques-la-ortografia-i-los-cuatro-senadores.epub",
+   "bytes": 471977,
+   "sha": "bb34cc26cc713d1046259984e621ef0cf327d32ff92863cb6ab265060e0b032e",
+   "portada": "img/portadas/enriques-la-ortografia-i-los-cuatro-senadores.jpg"
+  },
+  {
+   "id": "barra-ortografia-fonetica",
+   "idioma": "es",
+   "titulo": "Ortografía fonética para el Cuarto Congreso Científico de Chile",
+   "autor": "Eduardo de la Barra",
+   "epub": "libros/barra-ortografia-fonetica.epub",
+   "bytes": 583132,
+   "sha": "0420072a75ab7e540f87c2b4b821735c6bc394f010c197f68a17f26b2c195005",
+   "portada": "img/portadas/barra-ortografia-fonetica.jpg"
+  },
+  {
+   "id": "barra-tratado-de-ortografia-reformada",
+   "idioma": "es",
+   "titulo": "Tratado de ortografía reformada",
+   "autor": "Eduardo de la Barra",
+   "epub": "libros/barra-tratado-de-ortografia-reformada.epub",
+   "bytes": 446731,
+   "sha": "ebb0f2625327fc37301b5d5d6ae88ad222d71e6ee84c4a4a9a08d688a8967eed",
+   "portada": "img/portadas/barra-tratado-de-ortografia-reformada.jpg"
+  },
+  {
+   "id": "vicuna-mackenna-el-paseo-de-santa-lucia-segunda-memoria",
+   "idioma": "es",
+   "titulo": "El paseo de Santa Lucía: lo que es i lo que deberá ser",
+   "autor": "Benjamín Vicuña Mackenna",
+   "epub": "libros/vicuna-mackenna-el-paseo-de-santa-lucia-segunda-memoria.epub",
+   "bytes": 11503932,
+   "sha": "74006f0ca4ec0e6c0cfb30612fb83f4a62af7bbdc226f3f6e0019e8af1685474",
+   "portada": "img/portadas/vicuna-mackenna-el-paseo-de-santa-lucia-segunda-memoria.jpg"
+  },
+  {
+   "id": "reglamento-escuelas-normales-preceptores-1890",
+   "idioma": "es",
+   "titulo": "Reglamento para las Escuelas Normales de Preceptores (1890)",
+   "autor": "Chile. Ministerio de Instrucción Pública",
+   "epub": "libros/reglamento-escuelas-normales-preceptores-1890.epub",
+   "bytes": 481627,
+   "sha": "2531431c2961d217728a0d76d65d8b94a3767bda1348e55fe19c584d81c54691",
+   "portada": "img/portadas/reglamento-escuelas-normales-preceptores-1890.jpg"
+  },
+  {
+   "id": "teresa-de-jesus-poesias-rivadeneyra-1861",
+   "idioma": "es",
+   "titulo": "Poesías de Santa Teresa: edición histórica de Vicente de la Fuente (1861)",
+   "autor": "Santa Teresa de Jesús",
+   "epub": "libros/teresa-de-jesus-poesias-rivadeneyra-1861.epub",
+   "bytes": 478079,
+   "sha": "153edb4629b736b8a5947e38e9aab99a1a72b23e743143072191d4b57c0e8774",
+   "portada": "img/portadas/teresa-de-jesus-poesias-rivadeneyra-1861.jpg"
+  },
+  {
+   "id": "enriques-persekuzion-ortografika",
+   "idioma": "es",
+   "titulo": "Persekuzion ortográfika",
+   "autor": "Umberto Enriques",
+   "epub": "libros/enriques-persekuzion-ortografika.epub",
+   "bytes": 439311,
+   "sha": "e306f39f4287311bace0d01ad4433caab97c93bc8552aa13e628e5986c6183c9",
+   "portada": "img/portadas/enriques-persekuzion-ortografika.jpg"
+  },
+  {
+   "id": "claudel-cinco-grandes-odas",
+   "idioma": "es",
+   "titulo": "Cinco grandes odas",
+   "autor": "Paul Claudel",
+   "epub": "libros/claudel-cinco-grandes-odas.epub",
+   "bytes": 452208,
+   "sha": "282aee475d35b98643df6fa8d5cd87391d8169f430bfc2194f78d4853350f598",
+   "portada": "img/portadas/claudel-cinco-grandes-odas.jpg"
+  },
+  {
+   "id": "ohenry-coles-y-reyes",
+   "idioma": "es",
+   "titulo": "Coles y reyes",
+   "autor": "O. Henry",
+   "epub": "libros/ohenry-coles-y-reyes.epub",
+   "bytes": 565025,
+   "sha": "91b90812084d8e37103e5d90d9fc75949d61d1b027022b13becb85102ff82606",
+   "portada": "img/portadas/ohenry-coles-y-reyes.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",

@@ -29,6 +29,13 @@ ANTIGUAS = re.compile(
 SIN_TILDE = str.maketrans("áéíóúÁÉÍÓÚ", "aeiouAEIOU")
 
 
+def sin_ejemplos(t: str, f: dict) -> str:
+    """El texto sin las cursivas cortas, si la obra trata de ortografía o gramática."""
+    if not re.search(r"ortogr|gram[aá]tica|reforma", f.get("titulo") or "", re.I):
+        return t
+    return re.sub(r"\*[^*\n]{1,120}\*", "", t)
+
+
 def arreglar(carpeta: Path):
     """Quita las tildes antiguas del texto (solo en español) y de las citas de la ficha; en inglés,
     pasa a «Saint» el autor que llegó como «San»/«Santa»."""
@@ -180,6 +187,10 @@ def dominio_publico(im: dict) -> list:
     if re.search(r"cubierta tipogr[aá]fica", cr, re.I):
         return ["ficha: el cuadro es una cubierta con el título escrito; la portada necesita una pintura, "
                 "grabado o ilustración sin texto (escena de la obra o paisaje de su lugar)"]
+    # Foto reciente que su autor liberó (CC0 o «cedida al dominio público»): se puede usar (Claudel y
+    # La dama de Amboto, lote 24-dic-2026).
+    if re.search(r"\bCC0\b|cedida al dominio público", cr):
+        return []
     anios = [int(a) for a in re.findall(r"(?<![\d./])(1[0-9]{3}|20[0-9]{2})(?![\d.]*\d)", cr)]
     if anios and anios[0] > datetime.date.today().year - 70:
         return [f"ficha: el cuadro es de {anios[0]}; su autor tiene que haber muerto hace más de 70 años"]
@@ -380,7 +391,9 @@ def revisar(carpeta: Path):
             n = len(re.findall(r"“[^”«»\n]*»|«[^»“”\n]*”", t))
             if n:
                 A.append(f"{p.name}: {n} citas que abren con un tipo de comilla y cierran con otro (“...» o «...”)")
-            antiguas += ANTIGUAS.findall(t)
+            # En un tratado de ortografía o gramática, la forma antigua en cursiva es el ejemplo mismo
+            # («*dió, pié, fuí*»): no se toca (lote 24-dic-2026).
+            antiguas += ANTIGUAS.findall(sin_ejemplos(t, f))
         for patron, que in ((r"Project Gutenberg|\*\*\* ?(START|END) OF", "restos de Gutenberg"),
                             (r"\[Illustration|\[Ilustraci", "marcas de ilustración"),
                             (r"^\s*\d{1,4}\s*$", "líneas que son solo un número (¿páginas?)"),
