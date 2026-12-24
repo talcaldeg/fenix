@@ -1208,7 +1208,11 @@ def revisar_lector(nav, base, raiz):
     fallas += revisar_notas_largas(nav, base, 390, 844)
     fallas += revisar_bordes_tardios(nav, base, 390, 844)
     fallas += revisar_seleccion(nav, base, 390, 844)
-    from revisar_lector_regresiones import verificar
+    from revisar_lector_regresiones import verificar, verificar_llamadas_juntas
+    try:
+        verificar_llamadas_juntas(nav, base)
+    except Exception as e:
+        fallas.append(f"lector: llamadas de nota seguidas ({str(e).splitlines()[0] if str(e) else type(e).__name__})")
     for w, h in [(360, 740), (768, 1024), (1366, 768)]:
         try:
             verificar(nav, base, w, h)

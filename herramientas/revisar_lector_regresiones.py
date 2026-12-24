@@ -462,6 +462,36 @@ def verificar_hoja(nav, base):
         ctx.close()
 
 
+def verificar_llamadas_juntas(nav, base, captura=None):
+    """Dos llamadas de nota seguidas se leen «1, 2» y no «12» (24-dic-2026); una sola no lleva coma."""
+    ref = lambda n: f'<a class="ref" href="#n{n}"><sup>{n}</sup></a>'
+    otra = lambda n: f'<sup><a href="#n{n}">{n}</a></sup>'
+    cap = ('<html xmlns="http://www.w3.org/1999/xhtml"><head><style>sup{font-size:.7em;line-height:0}</style></head><body>'
+           f"<h1>Prueba</h1><p>Cristo vive en mí».{ref(1)}{ref(2)} Sigue el texto.</p>"
+           f"<p>Otra forma{otra(3)}{otra(4)} y una suelta{ref(5)} y otra{ref(6)}.</p><section>"
+           + "".join(f'<p id="n{n}"><a href="#r{n}">{n}</a>. Nota {n}.</p>' for n in range(1, 7)) + "</section></body></html>")
+    ctx = nav.new_context(viewport={"width": 393, "height": 851}, reduced_motion="reduce")
+    pg = ctx.new_page()
+    ctx.route("**/*", lambda route: route.continue_() if route.request.url.startswith(base) else route.abort())
+    try:
+        pg.goto(base + "lector/")
+        pg.locator("#archivoEpub").set_input_files(epub(cap))
+        pg.locator(".abrir-tarjeta").press("Space")
+        pg.wait_for_function("lectorEstado()?.ancla && document.querySelector('#carga').hidden")
+        pg.wait_for_function("document.querySelectorAll('#texto .lx-pie-nota').length === 6")
+        comas = pg.evaluate("""() => [...document.querySelectorAll('#texto .lx-cap *')]
+          .filter(e => getComputedStyle(e, '::before').content === '", "').map(e => e.textContent)""")
+        assert comas == ["2", "4"], f"Llamadas de nota seguidas sin su coma, o coma de más: {comas}"
+        assert "».12 Sigue" in pg.evaluate("document.querySelector('#texto .lx-cap').textContent"), "La coma no debe entrar al texto."
+        # La última palabra del capítulo queda en su página, con su nota, aunque el EPUB no traiga blancos entre bloques.
+        assert not pg.evaluate(LLAMADAS_SIN_NOTA_JS), "Quedó una llamada sin su nota."
+        assert not pg.evaluate("document.querySelector('#texto .lx-sigue')"), "La última palabra pasó a la página siguiente."
+        if captura:
+            pg.screenshot(path=captura)
+    finally:
+        ctx.close()
+
+
 def main():
     from playwright.sync_api import sync_playwright
     raiz = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else Path(__file__).resolve().parents[1]
@@ -475,6 +505,8 @@ def main():
                 print(f"Lector: regresiones OK en {w}x{h}", flush=True)
             verificar_hoja(nav, base)
             print("Lector: página llena, notas al pie a todo el ancho y barra fuera de la selección OK", flush=True)
+            verificar_llamadas_juntas(nav, base)
+            print("Lector: llamadas de nota seguidas separadas por coma OK", flush=True)
             verificar_descarga(nav, base)
             verificar_catalogo_local(nav, base)
             print("Lector: descarga, reintento y catálogo local OK", flush=True)

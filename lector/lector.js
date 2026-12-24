@@ -1017,7 +1017,21 @@
     div.className = "lx-cap";
     if (doc.documentElement.getAttribute("lang") || doc.documentElement.getAttribute("xml:lang")) div.lang = doc.documentElement.getAttribute("lang") || doc.documentElement.getAttribute("xml:lang");
     div.append(...[...cuerpo.childNodes].map(n => document.importNode(n, true)));
+    separarLlamadas(div);
     return { div, css };
+  }
+  // Dos llamadas seguidas (15 y 16) se leían «1516»: la segunda lleva una coma delante (él, 24-dic-2026). Va
+  // por CSS (.lx-coma) y no como texto: no mueve subrayados, marcadores ni búsquedas.
+  function separarLlamadas(raiz){
+    const entera = a => a.parentElement.localName === "sup" && norm(a.parentElement.textContent) === norm(a.textContent) ? a.parentElement : a;
+    for (const a of $$("a[data-ir]", raiz)) {
+      if (!/^\s*\d+\s*$/.test(a.textContent) || !esLlamada(a)) continue;
+      let ant = entera(a).previousSibling;
+      while (ant && !norm(ant.textContent)) ant = ant.previousSibling;
+      if (!ant || ant.nodeType !== 1 || !/^\s*\d+\s*$/.test(ant.textContent)) continue;
+      const previa = ant.matches("a[data-ir]") ? ant : $("a[data-ir]", ant);
+      if (previa && esLlamada(previa)) ($("sup", a) || a).classList.add("lx-coma");
+    }
   }
 
   // Edición bilingüe de Fénix: cada <p class="orig" lang="xx"> sigue a su párrafo traducido. Se arma
@@ -2004,7 +2018,10 @@
         // corte caía donde no hay sílaba («contrar-», él, 2-dic-2026). La palabra va con sus comillas y signos
         // pegados: el «» de apertura quedaba solo al pie («insiste: «», Marmion, 10-dic-2026).
         const pega = ch => ch === " " || /\S/.test(ch);
-        while (k > 0 && k < plano.texto.length && pega(plano.texto[k - 1]) && pega(plano.texto[k])) k--;
+        // Solo dentro del mismo bloque: sin un blanco entre dos párrafos del EPUB, la última palabra del primero
+        // se iba a la página siguiente, y su llamada quedaba sin nota (24-dic-2026).
+        const bloque = i => { let e = plano.nodos[nodoEn(plano, i)[0]].n.parentElement; while (e && e !== cap && /^(inline|contents|ruby)/.test(getComputedStyle(e).display)) e = e.parentElement; return e; };
+        while (k > 0 && k < plano.texto.length && pega(plano.texto[k - 1]) && pega(plano.texto[k]) && bloque(k - 1) === bloque(k)) k--;
         // Un título nunca queda último de su página, sobre las notas: pasa a la siguiente con el texto que
         // encabeza (él, Otro Cristo, 3-dic-2026). Corte justo después de un título o dentro de él: sube a su comienzo.
         for (let vez = 0; vez < 4 && k > 0 && k < plano.texto.length; vez++) {
@@ -2021,9 +2038,13 @@
         if (k >= plano.texto.length) fin.before(caja);
         else {
           const [idx, o] = nodoEn(plano, k), nodo = plano.nodos[idx].n;
-          let blk = nodo.parentElement;
+          let blk = nodo.parentElement, oculta = null;
+          for (let e = blk; e && e !== cap; e = e.parentElement) if (e.classList.contains("lx-oculta")) oculta = e;
+          // El corte cae en las notas ocultas del final del capítulo: la caja va antes de ellas, no dentro.
+          if (oculta) blk = null;
           while (blk && blk !== cap && !/^(block|list-item|flow-root)$/.test(getComputedStyle(blk).display)) blk = blk.parentElement;
-          if (!blk || blk === cap) { nodo.splitText(o).before(caja); }
+          if (oculta) oculta.before(caja);
+          else if (!blk || blk === cap) { nodo.splitText(o).before(caja); }
           // Corte en el blanco entre dos párrafos: la caja va ahí, sin partir el contenedor (partir un section
           // le pasaba sus clases a todo el capítulo y corría las páginas ya armadas: nota lejos de su llamada,
           // línea en blanco a media página; él, 25-nov-2026).
