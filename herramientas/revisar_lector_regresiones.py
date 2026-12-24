@@ -12,7 +12,7 @@ import sys
 from revisar_diseno import ANCLA_VISIBLE, LLAMADAS_SIN_NOTA_JS, servir
 
 
-def epub():
+def epub(capitulo=None):
     mem = BytesIO()
     with ZipFile(mem, "w", ZIP_DEFLATED) as z:
         z.writestr("mimetype", "application/epub+zip")
@@ -27,7 +27,7 @@ def epub():
           </package>""")
         z.writestr("OPS/nav.xhtml", """<html xmlns="http://www.w3.org/1999/xhtml"><body>
           <nav role="doc-toc"><ol><li><a href="cap.xhtml#seccion%fin">Capítulo de prueba</a></li></ol></nav></body></html>""")
-        z.writestr("OPS/cap.xhtml", """<html xmlns="http://www.w3.org/1999/xhtml"><body><h1 id="seccion%fin">Capítulo de prueba</h1>
+        z.writestr("OPS/cap.xhtml", capitulo or """<html xmlns="http://www.w3.org/1999/xhtml"><body><h1 id="seccion%fin">Capítulo de prueba</h1>
           <nav class="indice"><ol><li><a id="indice-epub" href="#seccion%25fin">Índice propio del libro</a></li></ol></nav>
           <p>Una   frase <em>singular</em> con acento: corazón.</p><p>Otra línea.</p>""" +
           "<p>Corazo\u0301n y ΟΣ.</p>" +
@@ -397,6 +397,71 @@ def verificar_reanudacion(nav, base):
         assert not pg.evaluate(LLAMADAS_SIN_NOTA_JS)
 
 
+def verificar_hoja(nav, base):
+    """Pedidos del 24-dic-2026: la página se llena, el pie no hereda la sangría y la barra no tapa la selección."""
+    frase = "Las alumnas cantaban himnos entre las llamas y fueron cayendo una tras otra en el suelo del colegio. "
+    cuerpo = notas = ""
+    for n in range(1, 25):
+        cuerpo += f"<p>{frase * (1 + n % 4)}{'Fin de la clase. ' * (n % 3)}</p>"
+        cuerpo += (f'<blockquote><p>Cantando en medio de las llamas<a href="#n{n}" class="noteref">{n}</a> del holocausto,<br/>'
+                   f"¡ay, las muchachas, blancos lirios, ardieron!<br/>{frase}</p></blockquote>")
+        notas += f'<p id="n{n}">{n}. Cf. Lv 1, 9-10 (el holocausto de corderos sin defecto, «de suave aroma»).</p>'
+    cap = ('<html xmlns="http://www.w3.org/1999/xhtml"><head><style>p{text-align:justify;margin:0 0 1em} '
+           'blockquote{margin:1em 2em;font-size:.95em;font-style:italic}</style></head><body><h1>Prueba</h1>'
+           + cuerpo + "<div id='corrido'>" + "".join(f"<p style='margin:0'>{frase * (1 + n % 3)}{'Fin. ' * (n % 7)}</p>" for n in range(60)) + "</div>" + f"<section>{notas}</section></body></html>")
+    ctx = nav.new_context(viewport={"width": 393, "height": 851}, has_touch=True, reduced_motion="reduce")
+    pg = ctx.new_page()
+    ctx.route("**/*", lambda route: route.continue_() if route.request.url.startswith(base) else route.abort())
+    try:
+        pg.goto(base + "lector/")
+        pg.locator("#archivoEpub").set_input_files(epub(cap))
+        pg.locator(".abrir-tarjeta").press("Space")
+        pg.wait_for_function("lectorEstado()?.ancla && document.querySelector('#carga').hidden")
+        pg.wait_for_timeout(1500)
+        r = pg.evaluate("""() => {
+          const t = document.querySelector('#texto'), T = t.getBoundingClientRect(), cap = t.querySelector('.lx-cap');
+          const paso = t.clientWidth + parseFloat(getComputedStyle(t).columnGap), col = x => Math.floor((x.left - T.left + 2) / paso);
+          const pies = [...t.querySelectorAll('.lx-pie')].map(e => { const r = e.getBoundingClientRect(), n = e.firstElementChild;
+            return { c: col(r), x: r.left - T.left - col(r) * paso, w: r.width - t.clientWidth, baja: n ? n.getBoundingClientRect().bottom - T.bottom : 0,
+              estilo: getComputedStyle(e).fontStyle, tam: getComputedStyle(e).fontSize === getComputedStyle(cap).fontSize }; });
+          // Último renglón de cada página de los párrafos corridos del final, sin notas, títulos ni espacios.
+          const p = cap.querySelector('#e_corrido');
+          const rg = document.createRange(); rg.selectNodeContents(p);
+          const linea = parseFloat(getComputedStyle(p.querySelector('p')).lineHeight), aire = (linea - [...rg.getClientRects()].at(-1).height) / 2; // del borde de las letras al del renglón
+          const fondo = new Map(); for (const x of rg.getClientRects()) fondo.set(col(x), Math.max(fondo.get(col(x)) || 0, x.bottom + aire));
+          const cs = [...fondo.keys()].sort((a, b) => a - b).slice(1, -1);
+          return { pies, linea, libres: cs.map(c => T.bottom - fondo.get(c)) };
+        }""")
+        assert len(r["pies"]) >= 8 and len(r["libres"]) >= 2, r
+        malos = [x for x in r["pies"] if abs(x["x"]) > 1 or abs(x["w"]) > 1 or x["baja"] > 1 or x["estilo"] != "normal" or not x["tam"]]
+        assert not malos, f"Notas al pie corridas, con otra letra o fuera de la página: {malos}"
+        assert all(x < r["linea"] + 0.5 for x in r["libres"]), f"Cabía otra línea abajo: {r['libres']} (línea {r['linea']})"
+        assert not pg.evaluate(LLAMADAS_SIN_NOTA_JS), "Quedó una llamada sin su nota."
+
+        # La barra de acciones se corre de donde está la selección, también mientras se arrastra.
+        def elegir(y0, y1):
+            pg.evaluate("getSelection().removeAllRanges()")
+            pg.locator("#seleccion").wait_for(state="hidden")
+            pg.evaluate("""([a, b]) => { const p = y => document.caretRangeFromPoint(innerWidth / 2, y), i = p(a), f = p(b);
+              getSelection().setBaseAndExtent(i.startContainer, i.startOffset, f.startContainer, f.startOffset); }""", [y0, y1])
+            pg.wait_for_timeout(350)
+            caja = pg.locator("#seleccion").bounding_box()
+            return caja["y"], caja["y"] + caja["height"]
+        pg.evaluate("getSelection().removeAllRanges()")
+        for _ in range(80):
+            if not pg.evaluate("[...document.querySelectorAll('.lx-pie')].some(e => { const r = e.getBoundingClientRect(); return r.right > 0 && r.left < innerWidth; })") \
+                    and pg.evaluate("lectorEstado().pag") > 1:
+                break
+            pg.keyboard.press("ArrowRight")
+            pg.wait_for_timeout(120)
+        assert elegir(150, 230)[0] > 700, "Con la selección arriba, la barra va abajo."
+        assert elegir(740, 800)[1] < 150, "La barra tapa las últimas líneas."
+        assert elegir(150, 790)[1] < 150, "Al bajar la selección, la barra debe subir."
+        assert elegir(790, 60)[0] > 700, "Al subir la selección, la barra debe bajar."
+    finally:
+        ctx.close()
+
+
 def main():
     from playwright.sync_api import sync_playwright
     raiz = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else Path(__file__).resolve().parents[1]
@@ -408,6 +473,8 @@ def main():
             for w, h in [(360, 740), (768, 1024), (1366, 768)]:
                 verificar(nav, base, w, h)
                 print(f"Lector: regresiones OK en {w}x{h}", flush=True)
+            verificar_hoja(nav, base)
+            print("Lector: página llena, notas al pie a todo el ancho y barra fuera de la selección OK", flush=True)
             verificar_descarga(nav, base)
             verificar_catalogo_local(nav, base)
             print("Lector: descarga, reintento y catálogo local OK", flush=True)

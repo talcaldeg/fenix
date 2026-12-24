@@ -1929,6 +1929,11 @@
       const n = document.createElement("div"); n.className = "lx-pie-notas";
       n.append(...grupo.map(nota)); caja.append(n);
       fin.before(caja);
+      // La caja va siempre a todo el ancho de la columna y con la letra del capítulo, aunque el corte caiga dentro
+      // de una cita o un poema: heredaba su sangría y su letra (él, 24-dic-2026).
+      const r0 = caja.getBoundingClientRect(), cs = getComputedStyle(fin.parentElement);
+      caja.lxX = r0.left - tl().left - col(r0) * pasoCol;
+      for (const [p, v] of [["width", r0.width + "px"], ["max-width", "none"], ["font-size", cs.fontSize], ["font-style", cs.fontStyle], ["font-weight", cs.fontWeight]]) caja.style.setProperty(p, v, "important");
       const alto = () => caja.getBoundingClientRect().height;
       let h = alto();
       if (h > lim) {
@@ -2030,13 +2035,17 @@
               const resto = document.createRange(); resto.setStart(nodo, o); resto.setEnd(blk, blk.childNodes.length);
               const sigue = blk.cloneNode(false); sigue.removeAttribute("id"); sigue.classList.add("lx-sigue");
               sigue.append(resto.extractContents());
-              if (getComputedStyle(blk).textAlign === "justify") blk.classList.add("lx-justo");
+              // Un verso que termina en su propio salto de línea no se estira hasta el margen.
+              const ult = [...blk.childNodes].filter(x => x.nodeType === 1 || norm(x.data || "")).pop();
+              if (getComputedStyle(blk).textAlign === "justify" && ult?.localName !== "br") blk.classList.add("lx-justo");
               blk.classList.add("lx-corta"); blk.after(caja, sigue);
               caja.lxCorta = blk; caja.lxSigue = sigue;
             }
           }
         }
-        const r = caja.getBoundingClientRect();
+        let r = caja.getBoundingClientRect();
+        const corrida = caja.lxX === undefined ? 0 : r.left - tl().left - col(r) * pasoCol - caja.lxX;
+        if (Math.abs(corrida) > 0.5) { caja.style.setProperty("margin-left", -corrida + "px", "important"); r = caja.getBoundingClientRect(); }
         if (!grupo.length || intento >= 8 || (col(r) === c && r.top - tl().top + h <= alto + 0.5)) break;
         const ant = caja.previousElementSibling, ra = ant ? [...ant.getClientRects()].filter(x => col(x) === c).pop() : null;
         const falta = ra ? ra.bottom - tl().top + h - alto : 0;
@@ -2162,6 +2171,25 @@
     if (!cita || !cita.exacto.trim()) { cerrarSeleccion(); return; }
     seleccion = { cita, href: lectura.ep.spine[lectura.i].href };
     $("#seleccion").hidden = false;
+    ubicarSeleccion();
+  }
+  // La barra va abajo, pero sube si la selección llega a la mitad de abajo: tapaba las últimas líneas y no dejaba
+  // seleccionarlas (él, 24-dic-2026). Si la selección ocupa los dos lados, se aleja del extremo que se arrastra.
+  function ubicarSeleccion(){
+    const b = $("#seleccion"), s = getSelection();
+    if (b.hidden || !s.rangeCount || s.isCollapsed) return;
+    const m = $("#marco").getBoundingClientRect();
+    const rs = [...s.getRangeAt(0).getClientRects()].filter(r => r.width && r.right > m.left && r.left < m.right);
+    if (!rs.length) return;
+    const medio = innerHeight / 2, abajo = Math.max(...rs.map(r => r.bottom)) > medio;
+    const arriba = Math.min(...rs.map(r => r.top)) < b.offsetHeight + 90;
+    let subir = abajo;
+    if (abajo && arriba) {
+      const rg = document.createRange(); rg.setStart(s.focusNode, s.focusOffset);
+      const f = rg.getClientRects()[0];
+      subir = f ? f.bottom > medio : true;
+    }
+    b.classList.toggle("arriba", subir);
   }
   function cerrarSeleccion(){ seleccion = null; $("#seleccion").hidden = true; }
   // La selección no sale de la página que se ve: arrastrada hacia arriba pasaba a la anterior, que no está a la
@@ -2179,7 +2207,7 @@
     if (a === f) s.collapse(...en(a)); else s.setBaseAndExtent(...en(a), ...en(f));
   }
   let selT;
-  document.addEventListener("selectionchange", () => { selEnPagina(); clearTimeout(selT); selT = setTimeout(revisarSeleccion, 250); });
+  document.addEventListener("selectionchange", () => { selEnPagina(); ubicarSeleccion(); clearTimeout(selT); selT = setTimeout(revisarSeleccion, 250); });
   // En el celular el menú nativo tapa arriba; la barra va abajo y no le roba la selección.
   $("#seleccion").addEventListener("pointerdown", e => e.preventDefault());
   $("#seleccion").addEventListener("click", async e => {

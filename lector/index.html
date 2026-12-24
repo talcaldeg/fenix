@@ -165,6 +165,8 @@ main.biblio{max-width:1100px; margin:0 auto; padding:18px 16px 60px}
 #texto .lx-cap :is(div,figure,p,img,svg){float:none !important}
 #texto table{display:block; overflow-x:auto}
 #texto pre{white-space:pre-wrap}
+/* La página se llena hasta la última línea que cabe: evitar líneas viudas dejaba un renglón vacío abajo (él, 24-dic-2026). */
+#texto :is(p,li,blockquote,div,section,dd,dt){orphans:1 !important; widows:1 !important}
 #texto p,#texto li,#texto blockquote{line-height:var(--interlineado) !important}
 #vistaLectura:not([data-letra="libro"]) #texto :is(p,li,blockquote,h1,h2,h3,h4,h5,h6,div,span,em,i,b,strong,a,td,th,dd,dt){font-family:var(--letra-lectura) !important}
 /* Subtítulos dentro del capítulo en negrita: con letra normal se perdían entre los párrafos (él, 24-nov-2026). */
@@ -177,10 +179,9 @@ main.biblio{max-width:1100px; margin:0 auto; padding:18px 16px 60px}
 #texto .lx-pie-nota *{font-size:inherit !important; line-height:inherit !important; margin:0 !important; text-indent:0 !important; display:inline}
 #texto .lx-pie-num{color:var(--vino) !important; font-variant-numeric:tabular-nums}
 #texto .lx-corta{margin-bottom:0 !important}
-#texto :is(.lx-corta,.lx-sigue){orphans:1; widows:1}
 #texto .lx-justo{text-align-last:justify}
 /* Si lo partido es un contenedor, lo de adentro no hereda el corte: correría las páginas ya armadas. */
-#texto :is(.lx-corta,.lx-sigue,.lx-justo) :is(p,li,blockquote,div,section,dd,dt){orphans:2; widows:2; text-align-last:auto}
+#texto :is(.lx-corta,.lx-sigue,.lx-justo) :is(p,li,blockquote,div,section,dd,dt){text-align-last:auto}
 #texto .lx-sigue{margin-top:0 !important; text-indent:0 !important; list-style:none}
 #texto .lx-oculta{display:none !important}
 /* Portada: la pantalla entera del color del borde de la imagen (lector.js, fondoPortada). */
@@ -268,6 +269,7 @@ label.campo > span{display:block; font-size:15px; color:var(--muted); margin-bot
 
 #seleccion{position:fixed; left:50%; transform:translateX(-50%); bottom:calc(18px + var(--sa-b)); z-index:30; display:flex; gap:4px;
   background:var(--ink); color:var(--bg); border-radius:999px; padding:5px; box-shadow:0 6px 24px rgba(0,0,0,.3); max-width:calc(100vw - 20px); overflow-x:auto}
+#seleccion.arriba{bottom:auto; top:calc(18px + var(--sa-t))}
 #seleccion button{border:0; background:none; color:var(--bg); padding:8px 12px; border-radius:999px; cursor:pointer; font-size:16px; white-space:nowrap}
 #seleccion button:hover{background:rgba(255,255,255,.14)}
 #nota-flotante{position:fixed; z-index:31; max-width:min(420px, calc(100vw - 20px)); background:var(--card); border:1px solid var(--line); border-radius:12px;
