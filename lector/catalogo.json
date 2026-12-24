@@ -22298,7 +22298,7 @@
    "autor": "Armando Donoso",
    "epub": "libros/donoso-hurtado-y-arias-historiador-y-critico.epub",
    "bytes": 424011,
-   "sha": "8d7cf27a77cb6455ac2080a0b2ad3a2ed34356a588348dd9486668209bc30298",
+   "sha": "25e5786e3a47fa8d1b9eac4093dc7c7e521ec5eb917533175bb756d541aeda43",
    "portada": "img/portadas/donoso-hurtado-y-arias-historiador-y-critico.jpg"
   },
   {
@@ -22337,8 +22337,8 @@
    "titulo": "Pedro Antonio González",
    "autor": "Armando Donoso",
    "epub": "libros/donoso-pedro-antonio-gonzalez-fragmento.epub",
-   "bytes": 639535,
-   "sha": "ca20a38fa05f135a797ece1d29e1a5f25d2e7d0a360eb0d2c307f62660b99962",
+   "bytes": 639506,
+   "sha": "9df696dd101476ee6710296f4a38ae77a612de98a1d7e81a5cb140af7900957f",
    "portada": "img/portadas/donoso-pedro-antonio-gonzalez-fragmento.jpg"
   },
   {
@@ -22557,8 +22557,8 @@
    "titulo": "El médico de San Luis",
    "autor": "Eduarda Mansilla de García",
    "epub": "libros/mansilla-el-medico-de-san-luis.epub",
-   "bytes": 916244,
-   "sha": "cb9532370e5ed386e4e50d23e1d39b716cc449610746c26410cc9590c2a87e61",
+   "bytes": 984638,
+   "sha": "07ee13d060147bda50c9c6b0ca045956f4af3521a67dbc5b425d40b6dcdf3eaa",
    "portada": "img/portadas/mansilla-el-medico-de-san-luis.jpg"
   },
   {
