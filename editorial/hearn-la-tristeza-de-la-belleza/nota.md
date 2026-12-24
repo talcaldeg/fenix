@@ -1,0 +1,1 @@
+Este ensayo apareció en Exotics and Retrospectives en 1898, inmediatamente después de Beauty is Memory, del que es distinto. Hearn compara la emoción de una noche estrellada con la tristeza de mirar un valle al sol. Su respuesta, que imagina una añoranza transmitida desde los muertos, es una hipótesis literaria de su tiempo.

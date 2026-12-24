@@ -112,6 +112,8 @@ def mal_formado(t: str) -> str:
 # el «Yo» como concepto, latín en redonda, un apellido. Van literales y por libro para que la regla
 # general no se afloje; lo que no está aquí se sigue rechazando.
 MAYUSCULA_VISTA = {
+    "mitchell-caso-george-dedlow": ("Yo unitario",),
+    "stevenson-teatro-papel": ("Su Graciosa Majes",),
     "belloc-sobre-el-te": ("Su Pedestal",),
     "field-ratoncita-rayo-luna": ("Almita Mía",),
     "diaz-monja-alferez": ("Su Sacra Real Maj",),

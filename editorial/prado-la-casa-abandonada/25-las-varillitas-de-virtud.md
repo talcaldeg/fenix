@@ -1,0 +1,7 @@
+## Las varillitas de virtud
+
+Acaso escribo para vosotros los jóvenes. Para los retoños del bosque que se alimentan de la tierra grasa, formada por las hojas que los mayores dieron a los vientos. Ved que el suelo hostil se ha hecho, así, cada vez mas jeneroso. I que, a semejanza del aire callado que sale al estremo de la flauta hecho música de viento, el agua de la tierra, que penetra i sube por los troncos, destila, hácia el otro estremo, las hojas verdes, la maravilla de las flores, las frutas jugosas i blandas. Cada árbol es así una varillita de virtud para con el agua oculta.
+
+Cuando erais niños, os embelesasteis oyendo la historia del dichoso poseedor de la varillita de virtud, que, tocándolas, transformaba en oro las piedras del camino. ¿Quién no ha deseado poseer una para sí? I cada una de las yerbas i de los árboles, i cada uno de los insectos i de los pequeños i grandes animales, i cada uno de vosotros es una varillita de virtud, que transforma en vida todo lo que por ella pasa. ¿Habria álguien capaz de reconocer en sus múltiples frutos el oríjen humilde?
+
+Si alguna vez vuestros ojos alcanzan estas pájinas, quiera mi buena suerte que me sienta absorbido como el agua de la tierra. Con qué prisa mis palabras ascenderán lijeras por vuestras almas, para convertirse, al cabo de su peregrinacion, en algo tan vivo i hermoso como una lijera inquietud, acaso fecunda en nuevos pensamientos para el juicio i para la accion.

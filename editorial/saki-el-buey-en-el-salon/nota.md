@@ -1,0 +1,1 @@
+Theophil Eshley pinta vacas y Adela Pingsford supone que por eso sabrá sacar a un buey de su jardín. En inglés, el título The Stalled Ox retoma el buey cebado de Proverbios 15:17, que Eshley cita a medias en el momento menos oportuno. El cuento apareció en Beasts and Super-Beasts en 1914.

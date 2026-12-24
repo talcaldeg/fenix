@@ -1,0 +1,3 @@
+Sophie Chattel-Monkheim tiene opiniones muy firmes sobre la distribución de la riqueza y un interés aún más firme en que la cena salga bien. Está a punto de recibir a un duque en su mesa. Entonces surge un problema que para otros organizadores habría sido bastante menor: el cocinero que sabe hacer la tortilla prometida no es quien debería estar en aquella cocina.
+
+El relato figura en *Beasts and Super-Beasts* (1914). Las conferencias fabianas aluden a la Fabian Society británica. «Dejar las herramientas» conserva la frase que repiten los empleados y que Sophie obliga a traducir, en la primera escena, al lenguaje llano de la huelga.

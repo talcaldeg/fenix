@@ -1,0 +1,1 @@
+Esta conferencia se publicó en Interpretations of Literature en 1915 y volvió a aparecer en Talks to Writers en 1920. Hearn no propone que los libros se escriban para moralizar: le interesa el efecto que una obra puede tener en quien la lee, la oye o la contempla. Su conferencia sobre Tolstói es una pieza separada.

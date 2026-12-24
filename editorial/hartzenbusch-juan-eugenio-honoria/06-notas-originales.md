@@ -1,0 +1,5 @@
+## Notas originales
+
+1.ª Este drama va dividido en dos partes, no porque el autor crea que comprende dos acciones, sino porque abraza dos épocas y corresponde en cierto modo a dos géneros. Los tres primeros actos pertenecen algo más a la comedia que al drama; en los dos últimos casi todo es drama y nada es comedia. El lector a quien incomode ese renglón de primera y segunda parte, considérelo como una errata y bórrelo de su ejemplar.
+
+2.ª El desenlace producido por la nulidad de los votos religiosos, es una imitación de En el mayor imposible nada pierda la esperanza, comedia de Moreto, el cual tomó esta idea de una anécdota o cuento que se halla repetido en varias obras, y en el acto 5.º de Romeo y Julieta; y en cuanto al trueque de los distintivos de ambas huérfanas (medio comunísimo sin ir a copiarlo de La Recherche d'un père), hay que prevenir que, cuando se empezó a escribir este drama, el autor creía que no debería representarse El Bachiller Mendarias, por lo cual no reparó en echar mano de un recurso que le resulta empleado dos veces de seguido.

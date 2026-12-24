@@ -1,0 +1,1 @@
+El título inglés cambia sweet por suite, sonido casi idéntico: del «dulce hogar» se pasa al hogar en un departamento. John Howard Payne escribió la letra de Home! Sweet Home! Se ha dejado intacta la atribución que hace Turpin en el diálogo: Thanatopsis es un poema de William Cullen Bryant, no de Longfellow.

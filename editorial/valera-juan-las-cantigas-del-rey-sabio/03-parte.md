@@ -1,0 +1,38 @@
+## III
+
+Aunque, según hemos dicho y es fuerza confesar, los más bellos milagros de las Cantigas han peregrinado por todas las literaturas y son propios de toda la cristiandad, hay no pocos exclusivamente españoles. El Rey Sabio ponía a contribución todos los libros y todas las tradiciones, así nacionales como extranjeras, para ensalzar a la Santísima Virgen, mística Señora de sus pensamientos. Ya refiere de un monasterio que la tierra se tragó en la Gran Bretaña, y donde vivieron los monjes, mejor aunque sobre la tierra, con sol y luna y árboles y frutos expresamente creados para ellos durante un año, al cabo del cual vuelven a salir a la superficie de nuestro globo; ya otros milagros acaecidos en Sicilia en una erupción del Etna; ya otros ocurridos en Constantinopla o más lejos, y ya, por último, no pocos prodigios obrados por la Virgen en favor de la nación o de la familia o de la propia persona del Rey poeta.
+
+Las imágenes de María Santísima en los más famosos y frecuentados santuarios de España tienen en don Alfonso X su encomiador. De Nuestra Señora de Atocha cuenta dos milagros, y de las Vírgenes de Terena, Laredo, Salamanca, Salas, Castrojeriz, Montserrat, Villasirga, Toledo y Lugo, infinitos. Ya resucitan los muertos, ya andan los cojos y tullidos, ya ven los ciegos, ya sanan los enfermos, ya se halla lo que se pierde y ya llueve cuando hay sequía.
+
+Un ricohombre impone tributo a los monjes de Montserrat por el agua que bebían: la Virgen hace brotar una fuente mejor y más abundante en el monasterio; las cabras monteses acuden, además, a la puerta para que los monjes tomen y beban su leche.
+
+La Virgen de Salas, enojada una vez, da un grito y hace temblar la tierra.
+
+El rey poeta tuvo, sin duda, en los últimos años de su vida, mayor devoción que a ninguna otra imagen a la Virgen del Puerto de Santa María, pues a ella dedica muchos cantares y de ella refiere los mayores portentos. Encomendándose a esta Virgen, sanó de una gravísima enfermedad. Al edificar su santuario se obraron estupendos prodigios. La imagen de la Virgen apareció pintada en los peñascos que se rompieron; las piedras talladas vinieron a colocarse en el edificio; las vigas que hacían falta para la fábrica bajaron, sin intervención humana, por el río. El puerto mismo, que se llamaba antes Alcanate, quiso la Virgen que se llamase de Santa María, a pesar de las reclamaciones de los moros, e hizo para ello no pocas cosas sobrenaturales.
+
+En las guerras contra los moros también se muestra la Virgen gran valedora de don Alfonso y de sus súbditos: ya liberta cautivos, ya defiende ciudades, ya ahuyenta a los infieles, ya mata moros por medio de un fantasma que toma la forma de un caballero, mientras este oye varias misas.
+
+La misma imagen de la Virgen se salva a veces de los insultos por medios milagrosos. Cerca de Martos, según la cantiga CCXV, toman los moros una imagen de la Virgen. Procuran herirla, y se hieren ellos mismos; la apedrean, y se vuelven las piedras contra ellos; quieren quemarla, y no arde; la echan al río, y sobrenada. La imagen fue llevada entonces por los mismos moros al rey, quien la recibió en Segovia, donde está aún.
+
+La Santa Virgen da la salud a los enfermos. Don Alfonso X declara que la Virgen lo curó varias veces en Vitoria, en Valladolid y en Sevilla. También la vida del rey San Fernando se salvó milagrosamente en Oña merced a la Virgen cuando San Fernando era niño aún, como cuenta la cantiga CCXXI.
+
+El rey da las gracias a la Virgen por los grandes favores que le dispensa, siendo su amparo y consuelo en todas las cuitas y tribulaciones, hasta cuando los ricoshombres y magnates y su propio hijo
+
+> se juraron contra ele,
+> todos que non fosse rey
+> sendo os mais seus parentes.
+
+Creemos que con lo dicho hasta aquí se formará una idea aproximada del gran valer del contenido épico en las Cantigas.
+
+Al merecimiento de la parte lírica no se puede ni se debe dar imparcialmente tanta alabanza. Sin ponernos ahora a investigar las causas, es lo cierto que la lírica, al menos entre los pueblos indoeuropeos, florece de un modo más espontáneo, bello y hermoso en las épocas de gran refinamiento y cultura, siendo por contraposición más natural y sencilla entonces, mientras que en las edades semibárbaras, cuando en las costumbres no hay refinamiento, sino rudeza, el refinamiento suele refugiarse en la poesía lírica con tal empeño, abundancia e ímpetu, que la transforma en pedantesca y amanerada.
+
+¿Por qué negarlo? La gran poesía lírica es propia de los más brillantes momentos de las civilizaciones: del siglo de Pericles, del de Augusto, y más aún de la edad en que vivimos. ¿Por qué no confesar, además, con franqueza que, prescindiendo del interés y de la curiosidad que nos inspiran los sentimientos, las ideas, las creencias y los nobles afectos, aunque ruda a par que alambicadamente expresados por nuestros mayores, apenas pueden sufrirse las poesías líricas de la Edad Media en el lenguaje vulgar? El anticuario, el filósofo, el filólogo, el historiador, hallan en ellas sin duda un tesoro inagotable de noticias y de revelaciones; pero al hombre de buen gusto, que no pretende desentrañar lo pasado, le cansan y le hastían. La misma rudeza del lenguaje, apenas formado, en combinación con cierto rebuscamiento artificioso, fatiga sobre manera.
+
+Pocas, muy pocas poesías líricas antiguas castellanas donde no haya nada de narrativo pueden leerse con placer por quien busca solo poesía en los versos, salvo las coplas de Jorge Manrique. El mayor elogio que debe hacerse y que hacemos de las cantigas meramente líricas, que no pasan de la décima parte en número, y que son casi todas mucho más cortas que las narraciones, es decir, que son sencillas y llenas de candor, como inspiradas por un verdadero sentimiento religioso, y que todavía se leen con más ardor que los discreteos prosaicos, aunque rimados, de los Cancioneros de Estúñiga, Baena, rey don Dionís y Resende; curiosísimos documentos, por otra parte, y abundantes tesoros para los que estudian el habla, las costumbres, las ideas y los afectos de las edades en que se escribieron.
+
+En cambio, repetimos, es de amena, de apacible, de deleitosa lectura cuanto hay de épico en las Cantigas. La misma rudeza del idioma, las mismas dificultades de expresión con que lucha el poeta, la sencillez rápida y pintoresca con que todo lo refiere, y la viveza enérgica de colorido y de contornos con que lo pinta todo, como si lo viera y tocara, tal es la fuerza de su fe, dan a las Cantigas un encanto superior a cualquiera otra narración de casos sobrehumanos que reflexiva y siempre algo artificiosamente pueda escribir el más singular poeta de nuestros días; días tan diferentes de aquellos en que, cuando no la mayor virtud y pureza de costumbres, la mayor vitalidad de las creencias hacía que lo inmortal y lo divino viviesen familiar y constantemente mezclados con los indignos mortales en esta baja tierra, sirviendo, si no de freno eficaz a sus malas pasiones, de dulcísimo e irreemplazable consuelo para sus miserias e infortunios.
+
+Si el poeta gentil, en un siglo de escepticismo, lamentaba la pérdida de aquella piedad por quien los dioses se hacían visibles a los hombres y vivían con ellos y no desdeñaban su trato, con harta más razón podemos nosotros en medio de las innegables ventajas de la civilización presente y de los milagros de la ciencia y de la industria, lamentar la pérdida de aquella fe profunda y poderosa que obraba mayores y más hermosos milagros y por quien los moradores del cielo se complacían en habitar entre nosotros y mostrarnos el soberano resplandor de su gloria, mientras que en el día
+
+> ... nec tales dignatur visere coetus,
+> Nec se contingi patiuntur lumine claro.

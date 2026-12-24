@@ -27392,6 +27392,2346 @@
    "portada": "img/portadas/hartzenbusch-juan-eugenio-caracteres-distintivos-de-alarcon.jpg"
   },
   {
+   "id": "allende-a-la-senorita-marta",
+   "idioma": "es",
+   "titulo": "A la señorita Marta",
+   "autor": "Juan Rafael Allende",
+   "epub": "libros/allende-a-la-senorita-marta.epub",
+   "bytes": 462975,
+   "sha": "5ee258434b7d1a7147ecb3aa8c89011f4a884dab52620b26d0aafd050e487eb6",
+   "portada": "img/portadas/allende-a-la-senorita-marta.jpg"
+  },
+  {
+   "id": "allende-ranchos",
+   "idioma": "es",
+   "titulo": "Ranchos i pesebreras",
+   "autor": "Juan Rafael Allende",
+   "epub": "libros/allende-ranchos.epub",
+   "bytes": 348561,
+   "sha": "18b7f059eba9af2035035bea2a440802ac84392d7eb70c87c571c179ef9ff7d0",
+   "portada": "img/portadas/allende-ranchos.jpg"
+  },
+  {
+   "id": "valera-juan-consideraciones-sobre-el-quijote",
+   "idioma": "es",
+   "titulo": "Consideraciones sobre el Quijote",
+   "autor": "Juan Valera",
+   "epub": "libros/valera-juan-consideraciones-sobre-el-quijote.epub",
+   "bytes": 625221,
+   "sha": "ea91f4139bb77e1a58e2c67515862ccfd07d0f76041c866e651e61ace539f9e2",
+   "portada": "img/portadas/valera-juan-consideraciones-sobre-el-quijote.jpg"
+  },
+  {
+   "id": "valera-juan-cuentos-y-fabulas-de-hartzenbusch",
+   "idioma": "es",
+   "titulo": "Cuentos y fábulas de don Juan Eugenio Hartzenbusch",
+   "autor": "Juan Valera",
+   "epub": "libros/valera-juan-cuentos-y-fabulas-de-hartzenbusch.epub",
+   "bytes": 532129,
+   "sha": "228203b0639193f6689c88af9ecea858141af2979c53612176a60634e42c1c98",
+   "portada": "img/portadas/valera-juan-cuentos-y-fabulas-de-hartzenbusch.jpg"
+  },
+  {
+   "id": "valera-juan-del-misticismo-en-la-poesia-espanola",
+   "idioma": "es",
+   "titulo": "Del misticismo en la poesía española",
+   "autor": "Juan Valera",
+   "epub": "libros/valera-juan-del-misticismo-en-la-poesia-espanola.epub",
+   "bytes": 499287,
+   "sha": "1fdefc6ef633a1879190bff5210f0efdafd28543e96d13931bd7dfb9dc9708de",
+   "portada": "img/portadas/valera-juan-del-misticismo-en-la-poesia-espanola.jpg"
+  },
+  {
+   "id": "valera-juan-el-renacimiento-de-la-poesia-lirica-espanola",
+   "idioma": "es",
+   "titulo": "El renacimiento de la poesía lírica española",
+   "autor": "Juan Valera",
+   "epub": "libros/valera-juan-el-renacimiento-de-la-poesia-lirica-espanola.epub",
+   "bytes": 434720,
+   "sha": "219a7b38dfe978b8bff5a279bedb9dd89340b0c16e397cc32b653a7a2a1015e8",
+   "portada": "img/portadas/valera-juan-el-renacimiento-de-la-poesia-lirica-espanola.jpg"
+  },
+  {
+   "id": "valera-juan-elogio-de-antonio-canovas-del-castillo",
+   "idioma": "es",
+   "titulo": "Elogio de don Antonio Cánovas del Castillo",
+   "autor": "Juan Valera",
+   "epub": "libros/valera-juan-elogio-de-antonio-canovas-del-castillo.epub",
+   "bytes": 445471,
+   "sha": "54886122030e016a9bcf8ee2a463eeecb8b9dfa7be9ad08392bf2a00b3816488",
+   "portada": "img/portadas/valera-juan-elogio-de-antonio-canovas-del-castillo.jpg"
+  },
+  {
+   "id": "valera-juan-elogio-de-gaspar-nunez-de-arce",
+   "idioma": "es",
+   "titulo": "Elogio de don Gaspar Núñez de Arce",
+   "autor": "Juan Valera",
+   "epub": "libros/valera-juan-elogio-de-gaspar-nunez-de-arce.epub",
+   "bytes": 499147,
+   "sha": "406c7af81fd94b9389b7c9b287714556f0c7460560f02bf77336778aab14ffc2",
+   "portada": "img/portadas/valera-juan-elogio-de-gaspar-nunez-de-arce.jpg"
+  },
+  {
+   "id": "valera-juan-genio-y-figura",
+   "idioma": "es",
+   "titulo": "Genio y figura",
+   "autor": "Juan Valera",
+   "epub": "libros/valera-juan-genio-y-figura.epub",
+   "bytes": 536513,
+   "sha": "34119441af17b6f6434746cfc6d92c1f2dd7cf94058ce4523560d8c6bfd036cf",
+   "portada": "img/portadas/valera-juan-genio-y-figura.jpg"
+  },
+  {
+   "id": "valera-juan-la-cordobesa",
+   "idioma": "es",
+   "titulo": "La cordobesa",
+   "autor": "Juan Valera",
+   "epub": "libros/valera-juan-la-cordobesa.epub",
+   "bytes": 438581,
+   "sha": "fa008cb09f6347bfee58ae1cbb4d6d4b15ad83745c722733ac9b92d7f0cf968d",
+   "portada": "img/portadas/valera-juan-la-cordobesa.jpg"
+  },
+  {
+   "id": "valera-juan-la-labor-literaria-de-ortega-y-munilla",
+   "idioma": "es",
+   "titulo": "La labor literaria de don José Ortega y Munilla",
+   "autor": "Juan Valera",
+   "epub": "libros/valera-juan-la-labor-literaria-de-ortega-y-munilla.epub",
+   "bytes": 479675,
+   "sha": "7e826db8a95153571f6d9a8a06960f283f5f91f2063e7c15e5f7e58820c78f5a",
+   "portada": "img/portadas/valera-juan-la-labor-literaria-de-ortega-y-munilla.jpg"
+  },
+  {
+   "id": "valera-juan-la-libertad-en-el-arte",
+   "idioma": "es",
+   "titulo": "La libertad en el arte",
+   "autor": "Juan Valera",
+   "epub": "libros/valera-juan-la-libertad-en-el-arte.epub",
+   "bytes": 434808,
+   "sha": "01f00b96d2bf9a15946a8e31fc0091981a003841c907d9772c959f66089c013d",
+   "portada": "img/portadas/valera-juan-la-libertad-en-el-arte.jpg"
+  },
+  {
+   "id": "valera-juan-la-novela-en-espana",
+   "idioma": "es",
+   "titulo": "La novela en España",
+   "autor": "Juan Valera",
+   "epub": "libros/valera-juan-la-novela-en-espana.epub",
+   "bytes": 428327,
+   "sha": "54ca474dd9818ec15922a42660c0001d58aa66dbef8b38f2238d7d15aff18cf1",
+   "portada": "img/portadas/valera-juan-la-novela-en-espana.jpg"
+  },
+  {
+   "id": "valera-juan-la-poesia-popular",
+   "idioma": "es",
+   "titulo": "La poesía popular",
+   "autor": "Juan Valera",
+   "epub": "libros/valera-juan-la-poesia-popular.epub",
+   "bytes": 489363,
+   "sha": "5d20580bc78038976dd2ddfd21796b3d15bd95ddb847832bb90669f1a5bb41db",
+   "portada": "img/portadas/valera-juan-la-poesia-popular.jpg"
+  },
+  {
+   "id": "valera-juan-las-cantigas-del-rey-sabio",
+   "idioma": "es",
+   "titulo": "Las Cantigas del Rey Sabio",
+   "autor": "Juan Valera",
+   "epub": "libros/valera-juan-las-cantigas-del-rey-sabio.epub",
+   "bytes": 446466,
+   "sha": "c82e83da282f4ca5a623eaa3cdb7d7c22a00ba3477215c9c09f21d084e804018",
+   "portada": "img/portadas/valera-juan-las-cantigas-del-rey-sabio.jpg"
+  },
+  {
+   "id": "valera-juan-las-ilusiones-del-doctor-faustino",
+   "idioma": "es",
+   "titulo": "Las ilusiones del doctor Faustino",
+   "autor": "Juan Valera",
+   "epub": "libros/valera-juan-las-ilusiones-del-doctor-faustino.epub",
+   "bytes": 742739,
+   "sha": "9c29562769bdcf44d88cc6d9eece03505473c899d30eb2462fc5336b1ba8a74d",
+   "portada": "img/portadas/valera-juan-las-ilusiones-del-doctor-faustino.jpg"
+  },
+  {
+   "id": "valera-juan-sobre-el-diccionario-rae",
+   "idioma": "es",
+   "titulo": "Sobre el Diccionario de la Real Academia Española",
+   "autor": "Juan Valera",
+   "epub": "libros/valera-juan-sobre-el-diccionario-rae.epub",
+   "bytes": 586789,
+   "sha": "5601dfeb81994a349aee54ce6f577d2af1f50bacefd9f9b0e1102ceb429613a6",
+   "portada": "img/portadas/valera-juan-sobre-el-diccionario-rae.jpg"
+  },
+  {
+   "id": "valera-juan-sobre-el-quijote-y-como-juzgarlo",
+   "idioma": "es",
+   "titulo": "Sobre el Quijote y sobre las diferentes maneras de comentarlo y juzgarlo",
+   "autor": "Juan Valera",
+   "epub": "libros/valera-juan-sobre-el-quijote-y-como-juzgarlo.epub",
+   "bytes": 683643,
+   "sha": "358e6b887e4752211596fc131110ae3301ea2a5db32f16a721c6fb8d7b13aa01",
+   "portada": "img/portadas/valera-juan-sobre-el-quijote-y-como-juzgarlo.jpg"
+  },
+  {
+   "id": "valera-juan-sobre-la-ciencia-del-lenguaje",
+   "idioma": "es",
+   "titulo": "Sobre la ciencia del lenguaje",
+   "autor": "Juan Valera",
+   "epub": "libros/valera-juan-sobre-la-ciencia-del-lenguaje.epub",
+   "bytes": 453553,
+   "sha": "44c901286eeaaf1b5cb1c86d13769c5707679cb9f5ada685dd9638759a87bd4c",
+   "portada": "img/portadas/valera-juan-sobre-la-ciencia-del-lenguaje.jpg"
+  },
+  {
+   "id": "ewing-el-ciego-y-el-perro",
+   "idioma": "es",
+   "titulo": "El ciego y el perro que hablaba",
+   "autor": "Juliana Horatia Ewing",
+   "epub": "libros/ewing-el-ciego-y-el-perro.epub",
+   "bytes": 366331,
+   "sha": "0c51fffc1c40437375010d703459a31193002eb324dfeed2157899bcc9c16622",
+   "portada": "img/portadas/ewing-el-ciego-y-el-perro.jpg"
+  },
+  {
+   "id": "ewing-mas-o-menos",
+   "idioma": "es",
+   "titulo": "Más o Menos",
+   "autor": "Juliana Horatia Ewing",
+   "epub": "libros/ewing-mas-o-menos.epub",
+   "bytes": 366518,
+   "sha": "5aa9aaddf2ca4c9a398d499c4a42e4be60e0efa78f1816cdd0e4fd3401b3c7bd",
+   "portada": "img/portadas/ewing-mas-o-menos.jpg"
+  },
+  {
+   "id": "vicuna-cifuentes-el-caleuche",
+   "idioma": "es",
+   "titulo": "El Caleuche",
+   "autor": "Julio Vicuña Cifuentes",
+   "epub": "libros/vicuna-cifuentes-el-caleuche.epub",
+   "bytes": 331672,
+   "sha": "d0dc21c5679436eb363863a623e7f0fe8ec27bf9145eb6e83a915b08ea107aac",
+   "portada": "img/portadas/vicuna-cifuentes-el-caleuche.jpg"
+  },
+  {
+   "id": "wiggin-atalaya-del-pueblo",
+   "idioma": "es",
+   "titulo": "La atalaya del pueblo",
+   "autor": "Kate Douglas Wiggin",
+   "epub": "libros/wiggin-atalaya-del-pueblo.epub",
+   "bytes": 344402,
+   "sha": "fa986dcf6d9f7d947243b57bdd5abf1f84b3768d3a1b26f7bd9bb724baf62c34",
+   "portada": "img/portadas/wiggin-atalaya-del-pueblo.jpg"
+  },
+  {
+   "id": "wiggin-tom",
+   "idioma": "es",
+   "titulo": "Tom de los llanos de arándanos",
+   "autor": "Kate Douglas Wiggin",
+   "epub": "libros/wiggin-tom.epub",
+   "bytes": 348182,
+   "sha": "11489121565006c058b2affa20755aa88b9835c20682b8cc2614b9763ac2f707",
+   "portada": "img/portadas/wiggin-tom.jpg"
+  },
+  {
+   "id": "grahame-al-margen-de-los-libros",
+   "idioma": "es",
+   "titulo": "Al margen de los libros",
+   "autor": "Kenneth Grahame",
+   "epub": "libros/grahame-al-margen-de-los-libros.epub",
+   "bytes": 366689,
+   "sha": "72107354cbedae8736bc6d334e0f23e6422834729ea1d853bcc8344fa784ff41",
+   "portada": "img/portadas/grahame-al-margen-de-los-libros.jpg"
+  },
+  {
+   "id": "grahame-pan-campestre",
+   "idioma": "es",
+   "titulo": "El Pan campestre",
+   "autor": "Kenneth Grahame",
+   "epub": "libros/grahame-pan-campestre.epub",
+   "bytes": 411572,
+   "sha": "10ea680c10073135cce86014b0a2894e9c354c8e6ba99fac1d9f87105cf9406a",
+   "portada": "img/portadas/grahame-pan-campestre.jpg"
+  },
+  {
+   "id": "baum-hombre-de-la-luna",
+   "idioma": "es",
+   "titulo": "El hombre de la Luna",
+   "autor": "L. Frank Baum",
+   "epub": "libros/baum-hombre-de-la-luna.epub",
+   "bytes": 369216,
+   "sha": "98cdc73d8802b6c82f93521d805283652bae40089d6bfda606e7219efc51ff99",
+   "portada": "img/portadas/baum-hombre-de-la-luna.jpg"
+  },
+  {
+   "id": "hearn-la-belleza-es-memoria",
+   "idioma": "es",
+   "titulo": "La belleza es memoria",
+   "autor": "Lafcadio Hearn",
+   "epub": "libros/hearn-la-belleza-es-memoria.epub",
+   "bytes": 466168,
+   "sha": "115e7d314c5c50eafdddcba2cfa4ef191e7c73d92092231e49ddae74a9b2216c",
+   "portada": "img/portadas/hearn-la-belleza-es-memoria.jpg"
+  },
+  {
+   "id": "hearn-la-cuestion-del-arte-supremo",
+   "idioma": "es",
+   "titulo": "La cuestión del arte supremo",
+   "autor": "Lafcadio Hearn",
+   "epub": "libros/hearn-la-cuestion-del-arte-supremo.epub",
+   "bytes": 369086,
+   "sha": "79a05030de5646cfc98088a3bf6cbcb8ff08c7f4e34ee55b9c017cacaf48be6d",
+   "portada": "img/portadas/hearn-la-cuestion-del-arte-supremo.jpg"
+  },
+  {
+   "id": "hearn-la-tristeza-de-la-belleza",
+   "idioma": "es",
+   "titulo": "La tristeza de la belleza",
+   "autor": "Lafcadio Hearn",
+   "epub": "libros/hearn-la-tristeza-de-la-belleza.epub",
+   "bytes": 334546,
+   "sha": "4acc40facb3ed7c5b6280e6d6a0faab762ad86ddba4678aee1065c8b23d88e18",
+   "portada": "img/portadas/hearn-la-tristeza-de-la-belleza.jpg"
+  },
+  {
+   "id": "hearn-teoria-del-arte-de-tolstoi",
+   "idioma": "es",
+   "titulo": "La teoría del arte de Tolstói",
+   "autor": "Lafcadio Hearn",
+   "epub": "libros/hearn-teoria-del-arte-de-tolstoi.epub",
+   "bytes": 380205,
+   "sha": "03b12425a216d42b6119cbb701b6833cd4184590031b4c0fecda04caee4cd59d",
+   "portada": "img/portadas/hearn-teoria-del-arte-de-tolstoi.jpg"
+  },
+  {
+   "id": "richards-el-pequeno-benjamin",
+   "idioma": "es",
+   "titulo": "El pequeño Benjamín",
+   "autor": "Laura E. Richards",
+   "epub": "libros/richards-el-pequeno-benjamin.epub",
+   "bytes": 370434,
+   "sha": "b72dced2efbb748ebf043400b8cb9fe9935e4dbf8bdd47b3c7e2e9e30b468b83",
+   "portada": "img/portadas/richards-el-pequeno-benjamin.jpg"
+  },
+  {
+   "id": "richards-vestido-raso-verde",
+   "idioma": "es",
+   "titulo": "El vestido de raso verde",
+   "autor": "Laura E. Richards",
+   "epub": "libros/richards-vestido-raso-verde.epub",
+   "bytes": 375771,
+   "sha": "c7bbec7120037568c2624bc5112c6ea9b06c02c10ba727a0deec398d64e8b6f0",
+   "portada": "img/portadas/richards-vestido-raso-verde.jpg"
+  },
+  {
+   "id": "moratin-leandro-la-mojigata",
+   "idioma": "es",
+   "titulo": "La mojigata",
+   "autor": "Leandro Fernández de Moratín",
+   "epub": "libros/moratin-leandro-la-mojigata.epub",
+   "bytes": 404447,
+   "sha": "b74fa7d92b5bdaef42a2bbb151a829304141344b157f6b45e8ef3eecba2fb76d",
+   "portada": "img/portadas/moratin-leandro-la-mojigata.jpg"
+  },
+  {
+   "id": "carroll-alicia-a-traves-del-espejo",
+   "idioma": "es",
+   "titulo": "Alicia a través del espejo",
+   "autor": "Lewis Carroll",
+   "epub": "libros/carroll-alicia-a-traves-del-espejo.epub",
+   "bytes": 19171504,
+   "sha": "915a8c328ffd3ce2154d0bf829eb00d8cb45ac52e21e67030db064fb26823748",
+   "portada": "img/portadas/carroll-alicia-a-traves-del-espejo.jpg"
+  },
+  {
+   "id": "louisa-lawson-una-experiencia-en-el-monte",
+   "idioma": "es",
+   "titulo": "Una experiencia en el monte",
+   "autor": "Louisa Lawson",
+   "epub": "libros/louisa-lawson-una-experiencia-en-el-monte.epub",
+   "bytes": 494213,
+   "sha": "76e7aca79be7c6c83076c2e7a62870c77ae66159610382f5005af3b7bb61960f",
+   "portada": "img/portadas/louisa-lawson-una-experiencia-en-el-monte.jpg"
+  },
+  {
+   "id": "alcott-caja-hadas",
+   "idioma": "es",
+   "titulo": "La caja de las hadas",
+   "autor": "Louisa May Alcott",
+   "epub": "libros/alcott-caja-hadas.epub",
+   "bytes": 393672,
+   "sha": "c5e86e48ca0dd326431a2dc3b9a81ebb573a13818448bc4c3f84ec68e0e0db59",
+   "portada": "img/portadas/alcott-caja-hadas.jpg"
+  },
+  {
+   "id": "alcott-sueno-de-navidad",
+   "idioma": "es",
+   "titulo": "Un sueño de Navidad y cómo se hizo realidad",
+   "autor": "Louisa May Alcott",
+   "epub": "libros/alcott-sueno-de-navidad.epub",
+   "bytes": 384217,
+   "sha": "43e6685876965484d65412eda0a0b421c2d5689f641c88f8b23799ae51631f8f",
+   "portada": "img/portadas/alcott-sueno-de-navidad.jpg"
+  },
+  {
+   "id": "montgomery-el-jardin-de-las-especias",
+   "idioma": "es",
+   "titulo": "El jardín de las especias",
+   "autor": "Lucy Maud Montgomery",
+   "epub": "libros/montgomery-el-jardin-de-las-especias.epub",
+   "bytes": 427755,
+   "sha": "fddeabd6be078cf4204956c4f39555e1e9704afec3ef00ac8b8529e8b3eb2dd7",
+   "portada": "img/portadas/montgomery-el-jardin-de-las-especias.jpg"
+  },
+  {
+   "id": "guimaraes-rodriguez-velasco",
+   "idioma": "es",
+   "titulo": "Luis Rodríguez Velasco",
+   "autor": "Luís Guimarães Júnior",
+   "epub": "libros/guimaraes-rodriguez-velasco.epub",
+   "bytes": 824429,
+   "sha": "7c30e5357825bdb0e3aa472d8c84efa9aa350d524a25eb93f70558eacccace1e",
+   "portada": "img/portadas/guimaraes-rodriguez-velasco.jpg"
+  },
+  {
+   "id": "blanco-cuartin-a-la-patria",
+   "idioma": "es",
+   "titulo": "A la patria (18 de setiembre de 1860)",
+   "autor": "Manuel Blanco Cuartín",
+   "epub": "libros/blanco-cuartin-a-la-patria.epub",
+   "bytes": 468707,
+   "sha": "652b219aad1c5e6e7ed2d7ad1cab85ebe33fc9e1158d195645630455a1dc8ac9",
+   "portada": "img/portadas/blanco-cuartin-a-la-patria.jpg"
+  },
+  {
+   "id": "blanco-cuartin-a-mercedes-marin",
+   "idioma": "es",
+   "titulo": "A la célebre i amable poetisa",
+   "autor": "Manuel Blanco Cuartín",
+   "epub": "libros/blanco-cuartin-a-mercedes-marin.epub",
+   "bytes": 559206,
+   "sha": "6bad40090339e94d26bfd8747134faaae902fe13330c5ed1094476cd35920738",
+   "portada": "img/portadas/blanco-cuartin-a-mercedes-marin.jpg"
+  },
+  {
+   "id": "blanco-cuartin-estatua-portales",
+   "idioma": "es",
+   "titulo": "A la estatua de Portales",
+   "autor": "Manuel Blanco Cuartín",
+   "epub": "libros/blanco-cuartin-estatua-portales.epub",
+   "bytes": 331602,
+   "sha": "fb5f60d8b4126ee6cb5f3f8cf755f364398e37ece1c167f477dd3195857a0ca2",
+   "portada": "img/portadas/blanco-cuartin-estatua-portales.jpg"
+  },
+  {
+   "id": "breton-manuel-a-madrid-me-vuelvo",
+   "idioma": "es",
+   "titulo": "A Madrid me vuelvo",
+   "autor": "Manuel Bretón de los Herreros",
+   "epub": "libros/breton-manuel-a-madrid-me-vuelvo.epub",
+   "bytes": 504604,
+   "sha": "2841232bbc69f871b8e851e7998606e781c43b407378d587d957acf35bb570c9",
+   "portada": "img/portadas/breton-manuel-a-madrid-me-vuelvo.jpg"
+  },
+  {
+   "id": "breton-manuel-cuentas-atrasadas",
+   "idioma": "es",
+   "titulo": "Cuentas atrasadas",
+   "autor": "Manuel Bretón de los Herreros",
+   "epub": "libros/breton-manuel-cuentas-atrasadas.epub",
+   "bytes": 459460,
+   "sha": "5b57d8bc63d0fd87c32901c4952f3393a519556b196f1a25134f7badd75d562f",
+   "portada": "img/portadas/breton-manuel-cuentas-atrasadas.jpg"
+  },
+  {
+   "id": "breton-manuel-dios-los-cria-y-ellos-se-juntan",
+   "idioma": "es",
+   "titulo": "Dios los cría y ellos se juntan",
+   "autor": "Manuel Bretón de los Herreros",
+   "epub": "libros/breton-manuel-dios-los-cria-y-ellos-se-juntan.epub",
+   "bytes": 502672,
+   "sha": "27be2ea4161ed45cbdb19116d4d8904b38df7df9fc9ab3d8a4673184ee350de1",
+   "portada": "img/portadas/breton-manuel-dios-los-cria-y-ellos-se-juntan.jpg"
+  },
+  {
+   "id": "breton-manuel-don-frutos-en-belchite",
+   "idioma": "es",
+   "titulo": "Don Frutos en Belchite",
+   "autor": "Manuel Bretón de los Herreros",
+   "epub": "libros/breton-manuel-don-frutos-en-belchite.epub",
+   "bytes": 480300,
+   "sha": "346d5d8483f37d6342375c5bee9ff11403e5c4dc4168efffdea1fe310b77eedc",
+   "portada": "img/portadas/breton-manuel-don-frutos-en-belchite.jpg"
+  },
+  {
+   "id": "breton-manuel-el-cuarto-de-hora",
+   "idioma": "es",
+   "titulo": "El cuarto de hora",
+   "autor": "Manuel Bretón de los Herreros",
+   "epub": "libros/breton-manuel-el-cuarto-de-hora.epub",
+   "bytes": 494004,
+   "sha": "9be10abbb68d7d1c947cfcc067bf7d2447367662f7cbbf173c88682c8ec02c84",
+   "portada": "img/portadas/breton-manuel-el-cuarto-de-hora.jpg"
+  },
+  {
+   "id": "breton-manuel-el-hombre-pacifico",
+   "idioma": "es",
+   "titulo": "El hombre pacífico",
+   "autor": "Manuel Bretón de los Herreros",
+   "epub": "libros/breton-manuel-el-hombre-pacifico.epub",
+   "bytes": 393211,
+   "sha": "61d2df3f490aecd5770e8a5fae9327e52759e3335b6058b563ba013f88cb1561",
+   "portada": "img/portadas/breton-manuel-el-hombre-pacifico.jpg"
+  },
+  {
+   "id": "breton-manuel-el-novio-y-el-concierto",
+   "idioma": "es",
+   "titulo": "El novio y el concierto",
+   "autor": "Manuel Bretón de los Herreros",
+   "epub": "libros/breton-manuel-el-novio-y-el-concierto.epub",
+   "bytes": 412360,
+   "sha": "f562dd2e8df6a2a7999ab55f23fcf3728072bde7f36e385ad790dfb6ad754467",
+   "portada": "img/portadas/breton-manuel-el-novio-y-el-concierto.jpg"
+  },
+  {
+   "id": "breton-manuel-el-pelo-de-la-dehesa",
+   "idioma": "es",
+   "titulo": "El pelo de la dehesa",
+   "autor": "Manuel Bretón de los Herreros",
+   "epub": "libros/breton-manuel-el-pelo-de-la-dehesa.epub",
+   "bytes": 460145,
+   "sha": "37fb07f523819d83b96714e2352e09b0c9fc524b023ce457ea48d88140beb750",
+   "portada": "img/portadas/breton-manuel-el-pelo-de-la-dehesa.jpg"
+  },
+  {
+   "id": "breton-manuel-el-poeta-y-la-beneficiada",
+   "idioma": "es",
+   "titulo": "El poeta y la beneficiada",
+   "autor": "Manuel Bretón de los Herreros",
+   "epub": "libros/breton-manuel-el-poeta-y-la-beneficiada.epub",
+   "bytes": 464576,
+   "sha": "31390055062c55007604592ca275f3c787d06358b9ea9a9608017c93fb9e144a",
+   "portada": "img/portadas/breton-manuel-el-poeta-y-la-beneficiada.jpg"
+  },
+  {
+   "id": "breton-manuel-el-pro-y-el-contra",
+   "idioma": "es",
+   "titulo": "El pro y el contra",
+   "autor": "Manuel Bretón de los Herreros",
+   "epub": "libros/breton-manuel-el-pro-y-el-contra.epub",
+   "bytes": 401976,
+   "sha": "df5382e95e2438f8ffbef28bbc4b0f2283e29dc6c037ac24076b45330fea7959",
+   "portada": "img/portadas/breton-manuel-el-pro-y-el-contra.jpg"
+  },
+  {
+   "id": "breton-manuel-el-que-diran-y-el-que-se-me-da-a-mi",
+   "idioma": "es",
+   "titulo": "El qué dirán y el qué se me da a mí",
+   "autor": "Manuel Bretón de los Herreros",
+   "epub": "libros/breton-manuel-el-que-diran-y-el-que-se-me-da-a-mi.epub",
+   "bytes": 526221,
+   "sha": "8654992b77678f9496b7e30520347d66ed272a2924cf09d274409b607adf4d05",
+   "portada": "img/portadas/breton-manuel-el-que-diran-y-el-que-se-me-da-a-mi.jpg"
+  },
+  {
+   "id": "breton-manuel-ella-es-el",
+   "idioma": "es",
+   "titulo": "Ella es él",
+   "autor": "Manuel Bretón de los Herreros",
+   "epub": "libros/breton-manuel-ella-es-el.epub",
+   "bytes": 424161,
+   "sha": "dfa5e2710c27372e2366aaadea585d6bfb239bd495742c036ecdca2756743d66",
+   "portada": "img/portadas/breton-manuel-ella-es-el.jpg"
+  },
+  {
+   "id": "breton-manuel-flaquezas-ministeriales",
+   "idioma": "es",
+   "titulo": "Flaquezas ministeriales",
+   "autor": "Manuel Bretón de los Herreros",
+   "epub": "libros/breton-manuel-flaquezas-ministeriales.epub",
+   "bytes": 470236,
+   "sha": "ee9549f1c33e0235cfc81d1329f5a3ece60d5ad4ef9484a74b8d3d7daed17592",
+   "portada": "img/portadas/breton-manuel-flaquezas-ministeriales.jpg"
+  },
+  {
+   "id": "breton-manuel-la-escuela-del-matrimonio",
+   "idioma": "es",
+   "titulo": "La escuela del matrimonio",
+   "autor": "Manuel Bretón de los Herreros",
+   "epub": "libros/breton-manuel-la-escuela-del-matrimonio.epub",
+   "bytes": 450909,
+   "sha": "b98fb42d4af62365a246d265d54b068182780540920188db8a5b944a5634df90",
+   "portada": "img/portadas/breton-manuel-la-escuela-del-matrimonio.jpg"
+  },
+  {
+   "id": "breton-manuel-la-redaccion-de-un-periodico",
+   "idioma": "es",
+   "titulo": "La redacción de un periódico",
+   "autor": "Manuel Bretón de los Herreros",
+   "epub": "libros/breton-manuel-la-redaccion-de-un-periodico.epub",
+   "bytes": 505637,
+   "sha": "133356839939539683bec6c09b93728503322a5e71c77c0b7744df0bf50f9560",
+   "portada": "img/portadas/breton-manuel-la-redaccion-de-un-periodico.jpg"
+  },
+  {
+   "id": "breton-manuel-lances-de-carnaval",
+   "idioma": "es",
+   "titulo": "Lances de carnaval",
+   "autor": "Manuel Bretón de los Herreros",
+   "epub": "libros/breton-manuel-lances-de-carnaval.epub",
+   "bytes": 460132,
+   "sha": "9c01bd16b696441ea2d1098ebd51662528ff81ad58be755d863994717db764ff",
+   "portada": "img/portadas/breton-manuel-lances-de-carnaval.jpg"
+  },
+  {
+   "id": "breton-manuel-los-dos-sobrinos-o-la-escuela-de-los-parientes",
+   "idioma": "es",
+   "titulo": "Los dos sobrinos o La escuela de los parientes",
+   "autor": "Manuel Bretón de los Herreros",
+   "epub": "libros/breton-manuel-los-dos-sobrinos-o-la-escuela-de-los-parientes.epub",
+   "bytes": 445950,
+   "sha": "f7058f2f1089650d8e37e471a93172b0ae6bc74378ec7fbee0caf93e19634510",
+   "portada": "img/portadas/breton-manuel-los-dos-sobrinos-o-la-escuela-de-los-parientes.jpg"
+  },
+  {
+   "id": "breton-manuel-me-voy-de-madrid",
+   "idioma": "es",
+   "titulo": "Me voy de Madrid",
+   "autor": "Manuel Bretón de los Herreros",
+   "epub": "libros/breton-manuel-me-voy-de-madrid.epub",
+   "bytes": 505485,
+   "sha": "f9bd9c30e869b2df409cfe06c3b84e88bbde2acf168c3bf3ad7cb961e52b95f5",
+   "portada": "img/portadas/breton-manuel-me-voy-de-madrid.jpg"
+  },
+  {
+   "id": "breton-manuel-medidas-extraordinarias-o-los-parientes-de-mi-mujer",
+   "idioma": "es",
+   "titulo": "Medidas extraordinarias, o Los parientes de mi mujer",
+   "autor": "Manuel Bretón de los Herreros",
+   "epub": "libros/breton-manuel-medidas-extraordinarias-o-los-parientes-de-mi-mujer.epub",
+   "bytes": 415608,
+   "sha": "55c8bdda346ea81cee7e62a907d5138fa23c7b38aaa717d0f060ff8347a27428",
+   "portada": "img/portadas/breton-manuel-medidas-extraordinarias-o-los-parientes-de-mi-mujer.jpg"
+  },
+  {
+   "id": "breton-manuel-mi-secretario-y-yo",
+   "idioma": "es",
+   "titulo": "Mi secretario y yo",
+   "autor": "Manuel Bretón de los Herreros",
+   "epub": "libros/breton-manuel-mi-secretario-y-yo.epub",
+   "bytes": 432960,
+   "sha": "4d70b58ae7977ce6f0f911197e6868c03b50b7a860ad8c76452d5f8f30b185f4",
+   "portada": "img/portadas/breton-manuel-mi-secretario-y-yo.jpg"
+  },
+  {
+   "id": "breton-manuel-pruebas-de-amor-conyugal",
+   "idioma": "es",
+   "titulo": "Pruebas de amor conyugal",
+   "autor": "Manuel Bretón de los Herreros",
+   "epub": "libros/breton-manuel-pruebas-de-amor-conyugal.epub",
+   "bytes": 446521,
+   "sha": "7d8587d90a9ceda860f990c8789647e98ab06347fd1a890902c0178ded05e728",
+   "portada": "img/portadas/breton-manuel-pruebas-de-amor-conyugal.jpg"
+  },
+  {
+   "id": "breton-manuel-un-tercero-en-discordia",
+   "idioma": "es",
+   "titulo": "Un tercero en discordia",
+   "autor": "Manuel Bretón de los Herreros",
+   "epub": "libros/breton-manuel-un-tercero-en-discordia.epub",
+   "bytes": 486455,
+   "sha": "71e7a04bca56451808e5ea2de4bd9aede6c9f07fda8b4857edd0ac63b073f7c4",
+   "portada": "img/portadas/breton-manuel-un-tercero-en-discordia.jpg"
+  },
+  {
+   "id": "breton-manuel-una-de-tantas",
+   "idioma": "es",
+   "titulo": "Una de tantas",
+   "autor": "Manuel Bretón de los Herreros",
+   "epub": "libros/breton-manuel-una-de-tantas.epub",
+   "bytes": 415925,
+   "sha": "5d3db0b53765092b09b5025f8cf009582424f38a87f02b0215ea96b3c0f8dfbe",
+   "portada": "img/portadas/breton-manuel-una-de-tantas.jpg"
+  },
+  {
+   "id": "breton-manuel-una-vieja",
+   "idioma": "es",
+   "titulo": "¡Una vieja!",
+   "autor": "Manuel Bretón de los Herreros",
+   "epub": "libros/breton-manuel-una-vieja.epub",
+   "bytes": 480764,
+   "sha": "40bb9a519b8d6a0659b44cfae52d267771d0fafd1891d77d700f5ae40bdbdc68",
+   "portada": "img/portadas/breton-manuel-una-vieja.jpg"
+  },
+  {
+   "id": "mila-fontanals-compendio-de-arte-poetica",
+   "idioma": "es",
+   "titulo": "Compendio de arte poética",
+   "autor": "Manuel Milá y Fontanals",
+   "epub": "libros/mila-fontanals-compendio-de-arte-poetica.epub",
+   "bytes": 1818658,
+   "sha": "97de05869af51744bcc8c8228fa4c1175f57aaf10f26facdaa7c59932a03b805",
+   "portada": "img/portadas/mila-fontanals-compendio-de-arte-poetica.jpg"
+  },
+  {
+   "id": "miquel-utilidad-caracter-subjetivo",
+   "idioma": "es",
+   "titulo": "La utilidad en su carácter subjetivo",
+   "autor": "Manuel Miquel",
+   "epub": "libros/miquel-utilidad-caracter-subjetivo.epub",
+   "bytes": 467939,
+   "sha": "174a7945c4bdec7433c0287f8e3e84ecff82f2e8c785b0e1db8f446897d64f29",
+   "portada": "img/portadas/miquel-utilidad-caracter-subjetivo.jpg"
+  },
+  {
+   "id": "edgeworth-noble-ciencia",
+   "idioma": "es",
+   "titulo": "Ensayo sobre la noble ciencia de justificarse",
+   "autor": "Maria Edgeworth",
+   "epub": "libros/edgeworth-noble-ciencia.epub",
+   "bytes": 543830,
+   "sha": "47fc96b232ba83efab32bab38065085ddbed180148dba7e18dafc7996a7b6cbb",
+   "portada": "img/portadas/edgeworth-noble-ciencia.jpg"
+  },
+  {
+   "id": "larra-mariano-jose-no-mas-mostrador",
+   "idioma": "es",
+   "titulo": "No más mostrador",
+   "autor": "Mariano José de Larra",
+   "epub": "libros/larra-mariano-jose-no-mas-mostrador.epub",
+   "bytes": 450602,
+   "sha": "bdb766ef6e43388b682f3896d7d2f6898efad9af7539e56f462a7b5cd6651f09",
+   "portada": "img/portadas/larra-mariano-jose-no-mas-mostrador.jpg"
+  },
+  {
+   "id": "twain-domar-bicicleta",
+   "idioma": "es",
+   "titulo": "Domar la bicicleta",
+   "autor": "Mark Twain",
+   "epub": "libros/twain-domar-bicicleta.epub",
+   "bytes": 308446,
+   "sha": "5a5588ef485d04a9f1608b1e09c2545d28d3a5c7540eb372a6c3a8728dc14256",
+   "portada": "img/portadas/twain-domar-bicicleta.jpg"
+  },
+  {
+   "id": "twain-el-relato-del-californiano",
+   "idioma": "es",
+   "titulo": "El relato del californiano",
+   "autor": "Mark Twain",
+   "epub": "libros/twain-el-relato-del-californiano.epub",
+   "bytes": 357805,
+   "sha": "190978ed3225e97d0f89a7ba3e10b3da091bf6ec57033fbc51c649a03e5761df",
+   "portada": "img/portadas/twain-el-relato-del-californiano.jpg"
+  },
+  {
+   "id": "twain-primeras-maquinas",
+   "idioma": "es",
+   "titulo": "Las primeras máquinas de escribir",
+   "autor": "Mark Twain",
+   "epub": "libros/twain-primeras-maquinas.epub",
+   "bytes": 352376,
+   "sha": "0f92c762e4eb0bc6f835723e9483e008f41a5a67352c3c9e4c8a569ce5f92036",
+   "portada": "img/portadas/twain-primeras-maquinas.jpg"
+  },
+  {
+   "id": "barros-recuerdos-schiller",
+   "idioma": "es",
+   "titulo": "Recuerdos de Schiller",
+   "autor": "Martina Barros Borgoño",
+   "epub": "libros/barros-recuerdos-schiller.epub",
+   "bytes": 390345,
+   "sha": "04a2a7439f4f1a22dbdfd376f6e92318d410311f31a5681f63832e405d446f51",
+   "portada": "img/portadas/barros-recuerdos-schiller.jpg"
+  },
+  {
+   "id": "lira-un-rizo-de-pelo-de-mi-madre",
+   "idioma": "es",
+   "titulo": "A un rizo de pelo de mi madre",
+   "autor": "Martín José Lira",
+   "epub": "libros/lira-un-rizo-de-pelo-de-mi-madre.epub",
+   "bytes": 449967,
+   "sha": "242bfe2e2cbef66d2b471cf853c69247c85dbc8f10980234389799ce2d384de3",
+   "portada": "img/portadas/lira-un-rizo-de-pelo-de-mi-madre.jpg"
+  },
+  {
+   "id": "cholmondeley-danvers",
+   "idioma": "es",
+   "titulo": "Las joyas de los Danvers",
+   "autor": "Mary Cholmondeley",
+   "epub": "libros/cholmondeley-danvers.epub",
+   "bytes": 421392,
+   "sha": "2c6a3a5ec25d8b05cfb2454817a4299694021d9822cc7d832b53bc5ee0f7848e",
+   "portada": "img/portadas/cholmondeley-danvers.jpg"
+  },
+  {
+   "id": "freeman-dos-viejos-enamorados",
+   "idioma": "es",
+   "titulo": "Dos viejos enamorados",
+   "autor": "Mary E. Wilkins Freeman",
+   "epub": "libros/freeman-dos-viejos-enamorados.epub",
+   "bytes": 344920,
+   "sha": "68f5d4d5a7deec919e1f83b2d06c25f3c2374e9e564aa96bb73a0704d496211c",
+   "portada": "img/portadas/freeman-dos-viejos-enamorados.jpg"
+  },
+  {
+   "id": "freeman-jenny-de-navidad",
+   "idioma": "es",
+   "titulo": "Jenny de Navidad",
+   "autor": "Mary E. Wilkins Freeman",
+   "epub": "libros/freeman-jenny-de-navidad.epub",
+   "bytes": 443684,
+   "sha": "44f7c9010292d2631c81337c498302d482885b95e3d03738bd967a31cf870d63",
+   "portada": "img/portadas/freeman-jenny-de-navidad.jpg"
+  },
+  {
+   "id": "freeman-la-duodecima-invitada",
+   "idioma": "es",
+   "titulo": "La duodécima invitada",
+   "autor": "Mary E. Wilkins Freeman",
+   "epub": "libros/freeman-la-duodecima-invitada.epub",
+   "bytes": 536316,
+   "sha": "849ee0a729854f4d39760481aeb2f129353d93563de2325cccc7ebbe4b1d29c1",
+   "portada": "img/portadas/freeman-la-duodecima-invitada.jpg"
+  },
+  {
+   "id": "freeman-un-vestido-de-gala",
+   "idioma": "es",
+   "titulo": "Un vestido de gala",
+   "autor": "Mary E. Wilkins Freeman",
+   "epub": "libros/freeman-un-vestido-de-gala.epub",
+   "bytes": 406957,
+   "sha": "7175f677d770c14a01695ae19af6ea41aa6d7f6370fc7e63e956ef910c0d9c6c",
+   "portada": "img/portadas/freeman-un-vestido-de-gala.jpg"
+  },
+  {
+   "id": "wilkins-caridad-desacertada",
+   "idioma": "es",
+   "titulo": "Una caridad desacertada",
+   "autor": "Mary E. Wilkins Freeman",
+   "epub": "libros/wilkins-caridad-desacertada.epub",
+   "bytes": 379563,
+   "sha": "6d41e574dcbe9d3c4de18d74755fcab2bad64af387ab571bb96d038a769693db",
+   "portada": "img/portadas/wilkins-caridad-desacertada.jpg"
+  },
+  {
+   "id": "wilkins-sinfonia-lavanda",
+   "idioma": "es",
+   "titulo": "Una sinfonía en lavanda",
+   "autor": "Mary E. Wilkins Freeman",
+   "epub": "libros/wilkins-sinfonia-lavanda.epub",
+   "bytes": 390483,
+   "sha": "8f7c72dd3a145e89cd0f48596ad7dc8ed88993ce938457611bacd2f4e88bc4f2",
+   "portada": "img/portadas/wilkins-sinfonia-lavanda.jpg"
+  },
+  {
+   "id": "freeman-accion-gracias-tardia",
+   "idioma": "es",
+   "titulo": "Una Acción de Gracias tardía",
+   "autor": "Mary Eleanor Wilkins Freeman",
+   "epub": "libros/freeman-accion-gracias-tardia.epub",
+   "bytes": 350904,
+   "sha": "6bd62e399550c489956587bc7be4e77b49ad7904c4cc24a573ebc3c07a357137",
+   "portada": "img/portadas/freeman-accion-gracias-tardia.jpg"
+  },
+  {
+   "id": "freeman-calas-y-hannah",
+   "idioma": "es",
+   "titulo": "Las calas y Hannah",
+   "autor": "Mary Eleanor Wilkins Freeman",
+   "epub": "libros/freeman-calas-y-hannah.epub",
+   "bytes": 425722,
+   "sha": "adce752a12ab7ee2913f4d6d9e3b0e1f041da0719024d896d8a9fc7559947c48",
+   "portada": "img/portadas/freeman-calas-y-hannah.jpg"
+  },
+  {
+   "id": "freeman-fantasma-apacible",
+   "idioma": "es",
+   "titulo": "Un fantasma apacible",
+   "autor": "Mary Eleanor Wilkins Freeman",
+   "epub": "libros/freeman-fantasma-apacible.epub",
+   "bytes": 396558,
+   "sha": "c3677223eb5b40a7ceab82f1ad2722ba662da11390410d1c54816543dab68b45",
+   "portada": "img/portadas/freeman-fantasma-apacible.jpg"
+  },
+  {
+   "id": "freeman-hermana-liddy",
+   "idioma": "es",
+   "titulo": "La hermana Liddy",
+   "autor": "Mary Eleanor Wilkins Freeman",
+   "epub": "libros/freeman-hermana-liddy.epub",
+   "bytes": 376412,
+   "sha": "73270a5bb2870d4f0687ab517759e4d499f8916c5ac2eed916bbe2aea2e529c2",
+   "portada": "img/portadas/freeman-hermana-liddy.jpg"
+  },
+  {
+   "id": "freeman-una-navidad-robada",
+   "idioma": "es",
+   "titulo": "Una Navidad robada",
+   "autor": "Mary Eleanor Wilkins Freeman",
+   "epub": "libros/freeman-una-navidad-robada.epub",
+   "bytes": 397240,
+   "sha": "eb1eaf40cc6282071389ff028f0fc802fd9e384f9e261f4cc1ffa982382cf825",
+   "portada": "img/portadas/freeman-una-navidad-robada.jpg"
+  },
+  {
+   "id": "mitford-el-bosquecillo",
+   "idioma": "es",
+   "titulo": "El bosquecillo",
+   "autor": "Mary Russell Mitford",
+   "epub": "libros/mitford-el-bosquecillo.epub",
+   "bytes": 2031941,
+   "sha": "95ffd525be54ffd879035547e0e8c42d3dc5ba38653b552a9a95e3ceb3246ce2",
+   "portada": "img/portadas/mitford-el-bosquecillo.jpg"
+  },
+  {
+   "id": "mitford-hannah-bint",
+   "idioma": "es",
+   "titulo": "Hannah Bint",
+   "autor": "Mary Russell Mitford",
+   "epub": "libros/mitford-hannah-bint.epub",
+   "bytes": 2270546,
+   "sha": "10a7883357ba25d220fe19180f5b69029db7cc1034dc9dd4b40b91c7ab4446fe",
+   "portada": "img/portadas/mitford-hannah-bint.jpg"
+  },
+  {
+   "id": "marin-a-avellaneda",
+   "idioma": "es",
+   "titulo": "A la Sra. Da. Gertrudis G. de Avellaneda",
+   "autor": "Mercedes Marín del Solar",
+   "epub": "libros/marin-a-avellaneda.epub",
+   "bytes": 338898,
+   "sha": "14a4c4c7ca835dba7adc81bb533e29defd1dbfcb2d16bd47d69f9116975abb6d",
+   "portada": "img/portadas/marin-a-avellaneda.jpg"
+  },
+  {
+   "id": "marin-novia-carta",
+   "idioma": "es",
+   "titulo": "La novia i la carta",
+   "autor": "Mercedes Marín del Solar",
+   "epub": "libros/marin-novia-carta.epub",
+   "bytes": 328544,
+   "sha": "a8f9439817d2678cb0cacb02227d27ea7872452756ae9cf76a5a84c40d005ee5",
+   "portada": "img/portadas/marin-novia-carta.jpg"
+  },
+  {
+   "id": "marin-rasgo-jose-miguel",
+   "idioma": "es",
+   "titulo": "Rasgo biográfico que consagra a la memoria del arcediano don José Miguel del Solar",
+   "autor": "Mercedes Marín del Solar",
+   "epub": "libros/marin-rasgo-jose-miguel.epub",
+   "bytes": 433857,
+   "sha": "9abc3d0b1b193d562e5f5291976d612b87fa9edb6c38df82e41e0eea9dd89fd9",
+   "portada": "img/portadas/marin-rasgo-jose-miguel.jpg"
+  },
+  {
+   "id": "marin-escepticismo-i-fe",
+   "idioma": "es",
+   "titulo": "Escepticismo i fé",
+   "autor": "Mercedes Marín del Solar y Enrique del Solar",
+   "epub": "libros/marin-escepticismo-i-fe.epub",
+   "bytes": 350407,
+   "sha": "80b7ef54bbd1df1f42a857d02b26b96c76bdfc211f96fdbabe9073092da3ca3b",
+   "portada": "img/portadas/marin-escepticismo-i-fe.jpg"
+  },
+  {
+   "id": "unamuno-alma-vasca",
+   "idioma": "es",
+   "titulo": "Alma vasca",
+   "autor": "Miguel de Unamuno",
+   "epub": "libros/unamuno-alma-vasca.epub",
+   "bytes": 448836,
+   "sha": "90fcfe4a132784075e3d09d843df41dbc12011fa7b6535b15c36c9a29add5c6c",
+   "portada": "img/portadas/unamuno-alma-vasca.jpg"
+  },
+  {
+   "id": "vargas-lances-de-noche-buena",
+   "idioma": "es",
+   "titulo": "Lances de Noche Buena",
+   "autor": "Moisés Vargas",
+   "epub": "libros/vargas-lances-de-noche-buena.epub",
+   "bytes": 541693,
+   "sha": "6a7f40ae190e6cc349ce3b9606c0edbfd6efd28b60367994f148a30855a3c65f",
+   "portada": "img/portadas/vargas-lances-de-noche-buena.jpg"
+  },
+  {
+   "id": "hawthorne-dos-anos-hermanas",
+   "idioma": "es",
+   "titulo": "Dos años, dos hermanas",
+   "autor": "Nathaniel Hawthorne",
+   "epub": "libros/hawthorne-dos-anos-hermanas.epub",
+   "bytes": 355754,
+   "sha": "9836b0a5da4d00b77ffc03f61b3e9203b542da9d8808c7a86d17865989641eae",
+   "portada": "img/portadas/hawthorne-dos-anos-hermanas.jpg"
+  },
+  {
+   "id": "hawthorne-higginbotham",
+   "idioma": "es",
+   "titulo": "La catástrofe del señor Higginbotham",
+   "autor": "Nathaniel Hawthorne",
+   "epub": "libros/hawthorne-higginbotham.epub",
+   "bytes": 408033,
+   "sha": "85f8372d1fb207d964d39fbd4cc47041193da5da50156f97507f616b8f0c0833",
+   "portada": "img/portadas/hawthorne-higginbotham.jpg"
+  },
+  {
+   "id": "hawthorne-la-mente-asediada",
+   "idioma": "es",
+   "titulo": "La mente asediada",
+   "autor": "Nathaniel Hawthorne",
+   "epub": "libros/hawthorne-la-mente-asediada.epub",
+   "bytes": 330792,
+   "sha": "58d26de1e614f43df6b7eb1d439721ce2aa6fe9dec4f9c7a972265a04f4ac533",
+   "portada": "img/portadas/hawthorne-la-mente-asediada.jpg"
+  },
+  {
+   "id": "hawthorne-los-siete-vagabundos",
+   "idioma": "es",
+   "titulo": "Los siete vagabundos",
+   "autor": "Nathaniel Hawthorne",
+   "epub": "libros/hawthorne-los-siete-vagabundos.epub",
+   "bytes": 491903,
+   "sha": "729dc2f0bfdfa5178e69ae3f38f074540af32321e9b332740c92ff2b00fc4737",
+   "portada": "img/portadas/hawthorne-los-siete-vagabundos.jpg"
+  },
+  {
+   "id": "hawthorne-paseo-annie",
+   "idioma": "es",
+   "titulo": "El paseo de la pequeña Annie",
+   "autor": "Nathaniel Hawthorne",
+   "epub": "libros/hawthorne-paseo-annie.epub",
+   "bytes": 345223,
+   "sha": "782ce4937182c8a71d184c126118c2197841feff2698c7b8ffe675be4fce6531",
+   "portada": "img/portadas/hawthorne-paseo-annie.jpg"
+  },
+  {
+   "id": "hawthorne-tio-del-pueblo",
+   "idioma": "es",
+   "titulo": "El tío del pueblo",
+   "autor": "Nathaniel Hawthorne",
+   "epub": "libros/hawthorne-tio-del-pueblo.epub",
+   "bytes": 391000,
+   "sha": "d26f24996205f10e967cdb224bf519d9a2669b44a632dd89b0de2764c47a141a",
+   "portada": "img/portadas/hawthorne-tio-del-pueblo.jpg"
+  },
+  {
+   "id": "hawthorne-vision-fuente",
+   "idioma": "es",
+   "titulo": "La visión de la fuente",
+   "autor": "Nathaniel Hawthorne",
+   "epub": "libros/hawthorne-vision-fuente.epub",
+   "bytes": 327052,
+   "sha": "c5e84b439668c6e1de03413ed52825267b4353998863b51be97f3c88b77419ff",
+   "portada": "img/portadas/hawthorne-vision-fuente.jpg"
+  },
+  {
+   "id": "hawthorne-vistas-campanario",
+   "idioma": "es",
+   "titulo": "Vistas desde un campanario",
+   "autor": "Nathaniel Hawthorne",
+   "epub": "libros/hawthorne-vistas-campanario.epub",
+   "bytes": 322768,
+   "sha": "2996929569e0ca24c40c980e947882695fbcda7af9bdaed8380bcd4f528ad525",
+   "portada": "img/portadas/hawthorne-vistas-campanario.jpg"
+  },
+  {
+   "id": "henry-hogares-de-alquiler",
+   "idioma": "es",
+   "titulo": "Hogares de alquiler y sus amoríos",
+   "autor": "O. Henry",
+   "epub": "libros/henry-hogares-de-alquiler.epub",
+   "bytes": 422573,
+   "sha": "79a01efa1ef9761331e7f0af12f43ff97d4f727a244f18332ae2172fe17edc4a",
+   "portada": "img/portadas/henry-hogares-de-alquiler.jpg"
+  },
+  {
+   "id": "henry-mes-casamentero",
+   "idioma": "es",
+   "titulo": "Mayo, el mes casamentero",
+   "autor": "O. Henry",
+   "epub": "libros/henry-mes-casamentero.epub",
+   "bytes": 426040,
+   "sha": "5037eeb4940c3ae052010eac80cbe50649482ff49be7e734a2beae6080af2568",
+   "portada": "img/portadas/henry-mes-casamentero.jpg"
+  },
+  {
+   "id": "henry-un-cuento-de-periodico",
+   "idioma": "es",
+   "titulo": "Un cuento de periódico",
+   "autor": "O. Henry",
+   "epub": "libros/henry-un-cuento-de-periodico.epub",
+   "bytes": 384858,
+   "sha": "9ac169249ec80f6c965c7f6c95b3f204ee766de70cb5b45dd45cdb4ee2c4fa23",
+   "portada": "img/portadas/henry-un-cuento-de-periodico.jpg"
+  },
+  {
+   "id": "ohenry-el-califa-y-el-canalla",
+   "idioma": "es",
+   "titulo": "El califa y el canalla",
+   "autor": "O. Henry",
+   "epub": "libros/ohenry-el-califa-y-el-canalla.epub",
+   "bytes": 337826,
+   "sha": "b3b17213d895b8753ad070e13fd4700628cd345bb5f8c2e6e1c1bf1973145b6c",
+   "portada": "img/portadas/ohenry-el-califa-y-el-canalla.jpg"
+  },
+  {
+   "id": "ohenry-informe-municipal",
+   "idioma": "es",
+   "titulo": "Un informe municipal",
+   "autor": "O. Henry",
+   "epub": "libros/ohenry-informe-municipal.epub",
+   "bytes": 438210,
+   "sha": "4f5b56ecf73f608c0fb6c5a017a570662fd2d74181d269916b77ee9c662d0095",
+   "portada": "img/portadas/ohenry-informe-municipal.jpg"
+  },
+  {
+   "id": "ohenry-la-iglesia-del-molino",
+   "idioma": "es",
+   "titulo": "La iglesia del molino",
+   "autor": "O. Henry",
+   "epub": "libros/ohenry-la-iglesia-del-molino.epub",
+   "bytes": 408238,
+   "sha": "4b8f53f59e973c1758dcdb4aca02ae3ccfb8c1b0a5c51eb647090ef75e2cd99a",
+   "portada": "img/portadas/ohenry-la-iglesia-del-molino.jpg"
+  },
+  {
+   "id": "ohenry-octubre-y-junio",
+   "idioma": "es",
+   "titulo": "Octubre y junio",
+   "autor": "O. Henry",
+   "epub": "libros/ohenry-octubre-y-junio.epub",
+   "bytes": 361679,
+   "sha": "64e31f671d1f9ce686ac5b3e0873a1db1fcef02dbd07ecfc7f96cee76f85020a",
+   "portada": "img/portadas/ohenry-octubre-y-junio.jpg"
+  },
+  {
+   "id": "ohenry-un-coney-mas-grande",
+   "idioma": "es",
+   "titulo": "Un Coney más grande",
+   "autor": "O. Henry",
+   "epub": "libros/ohenry-un-coney-mas-grande.epub",
+   "bytes": 367628,
+   "sha": "a1f874b99c3fb78a3bee7a5f733cab2de7ef81b21bfe2ea6f4bfb572fb2b7a2a",
+   "portada": "img/portadas/ohenry-un-coney-mas-grande.jpg"
+  },
+  {
+   "id": "holmes-el-viejo-suena",
+   "idioma": "es",
+   "titulo": "El viejo sueña",
+   "autor": "Oliver Wendell Holmes (padre)",
+   "epub": "libros/holmes-el-viejo-suena.epub",
+   "bytes": 426922,
+   "sha": "4f06c91986257355ee623047a706f94ee60269a9334abdb9508d4e0897b1862c",
+   "portada": "img/portadas/holmes-el-viejo-suena.jpg"
+  },
+  {
+   "id": "balmaceda-romanticos-i-bohemios",
+   "idioma": "es",
+   "titulo": "Románticos i bohemios",
+   "autor": "Pedro Balmaceda Toro",
+   "epub": "libros/balmaceda-romanticos-i-bohemios.epub",
+   "bytes": 409699,
+   "sha": "07d22c96f1e8e6c8201ba81c1626608f7464fc6b4703c918cb1159c5d3748116",
+   "portada": "img/portadas/balmaceda-romanticos-i-bohemios.jpg"
+  },
+  {
+   "id": "cruz-casamiento-magico",
+   "idioma": "es",
+   "titulo": "El casamiento májico",
+   "autor": "Pedro Nolasco Cruz",
+   "epub": "libros/cruz-casamiento-magico.epub",
+   "bytes": 447264,
+   "sha": "1f5071de2047d02d767f0c195a932ff07c0abef3223729552e4f2d0e74dce470",
+   "portada": "img/portadas/cruz-casamiento-magico.jpg"
+  },
+  {
+   "id": "prado-a-los-estudiantes-de-arquitectura",
+   "idioma": "es",
+   "titulo": "A los estudiantes de arquitectura",
+   "autor": "Pedro Prado",
+   "epub": "libros/prado-a-los-estudiantes-de-arquitectura.epub",
+   "bytes": 442117,
+   "sha": "aed025c1916cdcdf31c585835b32cc549eb9513ae9e3c22a919b6c2b4e1f20ea",
+   "portada": "img/portadas/prado-a-los-estudiantes-de-arquitectura.jpg"
+  },
+  {
+   "id": "prado-el-llamado-del-mundo",
+   "idioma": "es",
+   "titulo": "El llamado del mundo",
+   "autor": "Pedro Prado",
+   "epub": "libros/prado-el-llamado-del-mundo.epub",
+   "bytes": 422127,
+   "sha": "1032991fb1020643e49751b66ab9441f1b0a6f271d2ca1cc1ff596ff705c67e9",
+   "portada": "img/portadas/prado-el-llamado-del-mundo.jpg"
+  },
+  {
+   "id": "prado-flores-de-cardo",
+   "idioma": "es",
+   "titulo": "Flores de cardo",
+   "autor": "Pedro Prado",
+   "epub": "libros/prado-flores-de-cardo.epub",
+   "bytes": 469185,
+   "sha": "281431670fae97e390a3f53be941a70fc09aeb0b1dd5072274a5ca0a5f502f10",
+   "portada": "img/portadas/prado-flores-de-cardo.jpg"
+  },
+  {
+   "id": "prado-la-casa-abandonada",
+   "idioma": "es",
+   "titulo": "La casa abandonada",
+   "autor": "Pedro Prado",
+   "epub": "libros/prado-la-casa-abandonada.epub",
+   "bytes": 455096,
+   "sha": "4155c748523d284ba86f75e945c44dd89dec1a04ceabec613772daf0c9a0e8c3",
+   "portada": "img/portadas/prado-la-casa-abandonada.jpg"
+  },
+  {
+   "id": "portales-instrucciones-estanco",
+   "idioma": "es",
+   "titulo": "Instrucciones que deben observar los administradores de especies estancadas",
+   "autor": "Portales, Cea i Compañía",
+   "epub": "libros/portales-instrucciones-estanco.epub",
+   "bytes": 420728,
+   "sha": "1ac0c86bde028328173ca25ec7dc3fa066624837a9e18c4d881b7cad887e0ce4",
+   "portada": "img/portadas/portales-instrucciones-estanco.jpg"
+  },
+  {
+   "id": "mulford-escuela",
+   "idioma": "es",
+   "titulo": "La escuela de nuestro pueblo",
+   "autor": "Prentice Mulford",
+   "epub": "libros/mulford-escuela.epub",
+   "bytes": 451465,
+   "sha": "86eef812e63dbbe3b67bd699f0e359a3644b8b1395f3eaa463f41d08973dffd9",
+   "portada": "img/portadas/mulford-escuela.jpg"
+  },
+  {
+   "id": "maiquez-rafael-mal-de-ojo",
+   "idioma": "es",
+   "titulo": "¡¡Mal de ojo!!",
+   "autor": "Rafael Maiquez",
+   "epub": "libros/maiquez-rafael-mal-de-ojo.epub",
+   "bytes": 447464,
+   "sha": "016958bd6e3ed6afdbc7873783a81382e16be2a9589afc260085a19c195e7d0c",
+   "portada": "img/portadas/maiquez-rafael-mal-de-ojo.jpg"
+  },
+  {
+   "id": "laval-delgadina",
+   "idioma": "es",
+   "titulo": "Delgadina y el Culebrón",
+   "autor": "Ramón A. Laval",
+   "epub": "libros/laval-delgadina.epub",
+   "bytes": 382889,
+   "sha": "b650d0dd65daa403d78b1064dc36d65f94ffa2c066e891b0bb6dcb1a59972578",
+   "portada": "img/portadas/laval-delgadina.jpg"
+  },
+  {
+   "id": "laval-la-laguna-del-espejo",
+   "idioma": "es",
+   "titulo": "La laguna del Espejo",
+   "autor": "Ramón A. Laval (recopilador)",
+   "epub": "libros/laval-la-laguna-del-espejo.epub",
+   "bytes": 466375,
+   "sha": "7776d8d47ba3cfb295319c0d715fd36360e47d9716ac033762404db423e2c934",
+   "portada": "img/portadas/laval-la-laguna-del-espejo.jpg"
+  },
+  {
+   "id": "laval-los-pregones",
+   "idioma": "es",
+   "titulo": "Los pregones de los cuatro vendedores",
+   "autor": "Ramón A. Laval (recopilador)",
+   "epub": "libros/laval-los-pregones.epub",
+   "bytes": 389195,
+   "sha": "c47abc2383a98c29897acfb6ed70c4bd34f084fa0de00c1d87372185154301b2",
+   "portada": "img/portadas/laval-los-pregones.jpg"
+  },
+  {
+   "id": "briseno-el-senor-de-mayo",
+   "idioma": "es",
+   "titulo": "El Señor de Mayo",
+   "autor": "Ramón Briseño",
+   "epub": "libros/briseno-el-senor-de-mayo.epub",
+   "bytes": 387037,
+   "sha": "e78cfd166cfab9d37004ad58e70b06bc0f9adbe91e8efc71d56f3194fdfc0f7e",
+   "portada": "img/portadas/briseno-el-senor-de-mayo.jpg"
+  },
+  {
+   "id": "cruz-ramon-de-la-donde-las-dan-las-toman",
+   "idioma": "es",
+   "titulo": "Donde las dan las toman o Los zapateros y el renegado",
+   "autor": "Ramón de la Cruz",
+   "epub": "libros/cruz-ramon-de-la-donde-las-dan-las-toman.epub",
+   "bytes": 442486,
+   "sha": "d03bb220993095775230b46baf5af169b34011167726f57845ce5bac94b5ef5f",
+   "portada": "img/portadas/cruz-ramon-de-la-donde-las-dan-las-toman.jpg"
+  },
+  {
+   "id": "cruz-ramon-de-la-el-fandango-de-candil",
+   "idioma": "es",
+   "titulo": "El fandango de candil",
+   "autor": "Ramón de la Cruz",
+   "epub": "libros/cruz-ramon-de-la-el-fandango-de-candil.epub",
+   "bytes": 482692,
+   "sha": "f564008125db00e2e90c5f6f581a1599f434e7ba7dca1f3ea342e50052f0b26a",
+   "portada": "img/portadas/cruz-ramon-de-la-el-fandango-de-candil.jpg"
+  },
+  {
+   "id": "cruz-ramon-de-la-el-poeta-aburrido",
+   "idioma": "es",
+   "titulo": "El poeta aburrido",
+   "autor": "Ramón de la Cruz",
+   "epub": "libros/cruz-ramon-de-la-el-poeta-aburrido.epub",
+   "bytes": 445258,
+   "sha": "afb6cd990aefdb04ff3b34976a094910277826edb0edd94bb176412fd43ed4ae",
+   "portada": "img/portadas/cruz-ramon-de-la-el-poeta-aburrido.jpg"
+  },
+  {
+   "id": "cruz-ramon-de-la-el-pueblo-quejoso",
+   "idioma": "es",
+   "titulo": "El pueblo quejoso",
+   "autor": "Ramón de la Cruz",
+   "epub": "libros/cruz-ramon-de-la-el-pueblo-quejoso.epub",
+   "bytes": 456855,
+   "sha": "496974b00e3c58919b0237a5f27387047eeabb3f5a0e83c1e89d717efbf6295a",
+   "portada": "img/portadas/cruz-ramon-de-la-el-pueblo-quejoso.jpg"
+  },
+  {
+   "id": "cruz-ramon-de-la-el-teatro-por-dentro",
+   "idioma": "es",
+   "titulo": "El teatro por dentro",
+   "autor": "Ramón de la Cruz",
+   "epub": "libros/cruz-ramon-de-la-el-teatro-por-dentro.epub",
+   "bytes": 420568,
+   "sha": "a35a83321c354cf9936bf0f4ca41c8ac6d050e838e88262f0c961546db1de6b9",
+   "portada": "img/portadas/cruz-ramon-de-la-el-teatro-por-dentro.jpg"
+  },
+  {
+   "id": "cruz-ramon-de-la-la-embarazada-ridicula",
+   "idioma": "es",
+   "titulo": "La embarazada ridícula",
+   "autor": "Ramón de la Cruz",
+   "epub": "libros/cruz-ramon-de-la-la-embarazada-ridicula.epub",
+   "bytes": 373202,
+   "sha": "228a03c627d99c5f23e32fb790a2c778777ed55e649ef6a8aa7da20ac3ebd364",
+   "portada": "img/portadas/cruz-ramon-de-la-la-embarazada-ridicula.jpg"
+  },
+  {
+   "id": "cruz-ramon-de-la-la-falsa-devota",
+   "idioma": "es",
+   "titulo": "La falsa devota",
+   "autor": "Ramón de la Cruz",
+   "epub": "libros/cruz-ramon-de-la-la-falsa-devota.epub",
+   "bytes": 428148,
+   "sha": "19a9ba9061f2181047b05c7f3f10d5f1695db8767a36360e847882c8c8b39eec",
+   "portada": "img/portadas/cruz-ramon-de-la-la-falsa-devota.jpg"
+  },
+  {
+   "id": "cruz-ramon-de-la-la-fantasma-del-lugar",
+   "idioma": "es",
+   "titulo": "La fantasma del lugar",
+   "autor": "Ramón de la Cruz",
+   "epub": "libros/cruz-ramon-de-la-la-fantasma-del-lugar.epub",
+   "bytes": 481455,
+   "sha": "fb18151ad94202c8f835790ee9bdbbe7407a21c32b5c93d0ed78eef05caaccbd",
+   "portada": "img/portadas/cruz-ramon-de-la-la-fantasma-del-lugar.jpg"
+  },
+  {
+   "id": "cruz-ramon-de-la-la-petra-y-la-juana",
+   "idioma": "es",
+   "titulo": "La Petra y la Juana",
+   "autor": "Ramón de la Cruz",
+   "epub": "libros/cruz-ramon-de-la-la-petra-y-la-juana.epub",
+   "bytes": 502780,
+   "sha": "16ae985a9b2b37e35a318e277ce0a6571fb20563b9b59eeebd41baded5b5f4d5",
+   "portada": "img/portadas/cruz-ramon-de-la-la-petra-y-la-juana.jpg"
+  },
+  {
+   "id": "chile-lei-alumbrado-por-gas-santiago-1856",
+   "idioma": "es",
+   "titulo": "Lei sobre el alumbrado por gas en Santiago (1856)",
+   "autor": "República de Chile",
+   "epub": "libros/chile-lei-alumbrado-por-gas-santiago-1856.epub",
+   "bytes": 392858,
+   "sha": "d4ad92f668d4cbace2e6056263b70abb7e0aa0f32019eea685ae54cde878db5a",
+   "portada": "img/portadas/chile-lei-alumbrado-por-gas-santiago-1856.jpg"
+  },
+  {
+   "id": "chile-porte-del-correo-1852",
+   "idioma": "es",
+   "titulo": "Porte de las cartas i de los impresos por el correo (1852)",
+   "autor": "República de Chile",
+   "epub": "libros/chile-porte-del-correo-1852.epub",
+   "bytes": 584849,
+   "sha": "b2de366c06512363811cfd8f092957cf3db875a89a9e16c01c8cdfc9a8517baf",
+   "portada": "img/portadas/chile-porte-del-correo-1852.jpg"
+  },
+  {
+   "id": "puente-ricardo-santo-y-peana",
+   "idioma": "es",
+   "titulo": "Santo y peana",
+   "autor": "Ricardo Puente y Brañas",
+   "epub": "libros/puente-ricardo-santo-y-peana.epub",
+   "bytes": 374392,
+   "sha": "687290ac5d5392efb9cdec5ab902d27ea66383d3e10ce77f22b36be168d97fdc",
+   "portada": "img/portadas/puente-ricardo-santo-y-peana.jpg"
+  },
+  {
+   "id": "stevenson-conversaciones-conversadores",
+   "idioma": "es",
+   "titulo": "La conversación y los conversadores",
+   "autor": "Robert Louis Stevenson",
+   "epub": "libros/stevenson-conversaciones-conversadores.epub",
+   "bytes": 413093,
+   "sha": "fdfa1e9ab149699c49c8ad37d5307c8a5804a1e57a2fe4d06c307db4caf71934",
+   "portada": "img/portadas/stevenson-conversaciones-conversadores.jpg"
+  },
+  {
+   "id": "stevenson-en-defensa-faroles-de-gas",
+   "idioma": "es",
+   "titulo": "En defensa de los faroles de gas",
+   "autor": "Robert Louis Stevenson",
+   "epub": "libros/stevenson-en-defensa-faroles-de-gas.epub",
+   "bytes": 460063,
+   "sha": "23ada351768a9d3e454485bba9ecc3eb354266e47ae16f95a4a905d8bcfa7f8d",
+   "portada": "img/portadas/stevenson-en-defensa-faroles-de-gas.jpg"
+  },
+  {
+   "id": "stevenson-lugares-desagradables",
+   "idioma": "es",
+   "titulo": "Cómo disfrutar de los lugares desagradables",
+   "autor": "Robert Louis Stevenson",
+   "epub": "libros/stevenson-lugares-desagradables.epub",
+   "bytes": 362314,
+   "sha": "3e6d3be43e14565425e77b83707c867f9ab61badb6b0e709d0da8dd6fd2d211f",
+   "portada": "img/portadas/stevenson-lugares-desagradables.jpg"
+  },
+  {
+   "id": "stevenson-notas-bosque",
+   "idioma": "es",
+   "titulo": "Notas del bosque",
+   "autor": "Robert Louis Stevenson",
+   "epub": "libros/stevenson-notas-bosque.epub",
+   "bytes": 493158,
+   "sha": "240ed01f2a634fa85163f3a0359d6670901d0904b4d0148d7420a0c413b48300",
+   "portada": "img/portadas/stevenson-notas-bosque.jpg"
+  },
+  {
+   "id": "stevenson-novela-dumas",
+   "idioma": "es",
+   "titulo": "Una charla sobre una novela de Dumas",
+   "autor": "Robert Louis Stevenson",
+   "epub": "libros/stevenson-novela-dumas.epub",
+   "bytes": 377941,
+   "sha": "94bf8138750c782f45034f6d534728872cd158f62a8e2eb279a7938391743d1f",
+   "portada": "img/portadas/stevenson-novela-dumas.jpg"
+  },
+  {
+   "id": "stevenson-un-viejo-jardinero-escoces",
+   "idioma": "es",
+   "titulo": "Un viejo jardinero escocés",
+   "autor": "Robert Louis Stevenson",
+   "epub": "libros/stevenson-un-viejo-jardinero-escoces.epub",
+   "bytes": 393865,
+   "sha": "817d52e0bf9328e3fb9bcf3c62e60f6da1ac6b9962556f1395a09e0952a4028a",
+   "portada": "img/portadas/stevenson-un-viejo-jardinero-escoces.jpg"
+  },
+  {
+   "id": "stevenson-una-humilde-objecion",
+   "idioma": "es",
+   "titulo": "Una humilde objeción",
+   "autor": "Robert Louis Stevenson",
+   "epub": "libros/stevenson-una-humilde-objecion.epub",
+   "bytes": 328979,
+   "sha": "9b60eda3a17994c023ed670d1826d6039a1ce20cec23b538c30835dc6ee5ecee",
+   "portada": "img/portadas/stevenson-una-humilde-objecion.jpg"
+  },
+  {
+   "id": "stevenson-una-revista-universitaria",
+   "idioma": "es",
+   "titulo": "Una revista universitaria",
+   "autor": "Robert Louis Stevenson",
+   "epub": "libros/stevenson-una-revista-universitaria.epub",
+   "bytes": 355126,
+   "sha": "d9778bb189d1f9b745bf3013e20ff0d0a68bfc7f78ef9e6dcc438244a5c78bc8",
+   "portada": "img/portadas/stevenson-una-revista-universitaria.jpg"
+  },
+  {
+   "id": "philippi-animales-introducidos-chile",
+   "idioma": "es",
+   "titulo": "Sobre los animales introducidos en Chile desde su conquista por los españoles",
+   "autor": "Rodolfo Amando Philippi",
+   "epub": "libros/philippi-animales-introducidos-chile.epub",
+   "bytes": 412658,
+   "sha": "f3db0adf1e20509ae9befc9d57d7021e7b6a8aaaa87508235b6c26c432a153c2",
+   "portada": "img/portadas/philippi-animales-introducidos-chile.jpg"
+  },
+  {
+   "id": "philippi-espedicion-volcan-osorno",
+   "idioma": "es",
+   "titulo": "Espedicion al volcan de Osorno",
+   "autor": "Rodulfo Amando Philippi",
+   "epub": "libros/philippi-espedicion-volcan-osorno.epub",
+   "bytes": 1094859,
+   "sha": "ffcdd8be2890fc23ae28ae1dc81bf2951853dd85200a051ea8e0961c2cded124",
+   "portada": "img/portadas/philippi-espedicion-volcan-osorno.jpg"
+  },
+  {
+   "id": "philippi-las-tortugas-chilenas",
+   "idioma": "es",
+   "titulo": "Las tortugas chilenas",
+   "autor": "Rodulfo Amando Philippi",
+   "epub": "libros/philippi-las-tortugas-chilenas.epub",
+   "bytes": 470200,
+   "sha": "fc60956acb0dd01fe83a4d22c5fbc1a508c1a35dc53f1aefd33e5355eacaa581",
+   "portada": "img/portadas/philippi-las-tortugas-chilenas.jpg"
+  },
+  {
+   "id": "philippi-observaciones-pajaros-chilenos",
+   "idioma": "es",
+   "titulo": "Observaciones críticas sobre algunos pájaros chilenos",
+   "autor": "Rodulfo Amando Philippi",
+   "epub": "libros/philippi-observaciones-pajaros-chilenos.epub",
+   "bytes": 585804,
+   "sha": "09eff93304afb3ed8a3a984656f20e78a0a9ae78d0497fbe606bf8d9091c2b85",
+   "portada": "img/portadas/philippi-observaciones-pajaros-chilenos.jpg"
+  },
+  {
+   "id": "araneda-ignorancia-de-los-cantores",
+   "idioma": "es",
+   "titulo": "Versos de la ignorancia de los cantores",
+   "autor": "Rosa Araneda",
+   "epub": "libros/araneda-ignorancia-de-los-cantores.epub",
+   "bytes": 680380,
+   "sha": "ab26d29bcf213e535fbc2d26a38bad5ed9a42bb63b00b8ca7922e9156394b1f7",
+   "portada": "img/portadas/araneda-ignorancia-de-los-cantores.jpg"
+  },
+  {
+   "id": "orrego-a-los-jovenes",
+   "idioma": "es",
+   "titulo": "A los jóvenes del Colejio Salvador",
+   "autor": "Rosario Orrego de Uribe",
+   "epub": "libros/orrego-a-los-jovenes.epub",
+   "bytes": 870149,
+   "sha": "bfb65351a7e8df690f8426c25ece07a1fbf4d7b9500224f2c7ad3f329b9e0074",
+   "portada": "img/portadas/orrego-a-los-jovenes.jpg"
+  },
+  {
+   "id": "orrego-a-una-joven-loca-de-pesar",
+   "idioma": "es",
+   "titulo": "A una joven loca de pesar",
+   "autor": "Rosario Orrego de Uribe",
+   "epub": "libros/orrego-a-una-joven-loca-de-pesar.epub",
+   "bytes": 625830,
+   "sha": "5b75679c00e48e83514a290bba5cb7d013318065e481621c84140e28cb16fb28",
+   "portada": "img/portadas/orrego-a-una-joven-loca-de-pesar.jpg"
+  },
+  {
+   "id": "kipling-alnaschar-y-los-bueyes",
+   "idioma": "es",
+   "titulo": "Alnaschar y los bueyes",
+   "autor": "Rudyard Kipling",
+   "epub": "libros/kipling-alnaschar-y-los-bueyes.epub",
+   "bytes": 483650,
+   "sha": "bce76676d205194e536ec4449f861cb408c42b7eca8963eef3f1b1a162a4055c",
+   "portada": "img/portadas/kipling-alnaschar-y-los-bueyes.jpg"
+  },
+  {
+   "id": "kipling-cancion-de-los-caminos-de-francia",
+   "idioma": "es",
+   "titulo": "Canción de los caminos de Francia",
+   "autor": "Rudyard Kipling",
+   "epub": "libros/kipling-cancion-de-los-caminos-de-francia.epub",
+   "bytes": 469708,
+   "sha": "a02202cea3f846f7b4602785ea3cc8c9c92a9b2db9a6a7bc822ea92b71f76632",
+   "portada": "img/portadas/kipling-cancion-de-los-caminos-de-francia.jpg"
+  },
+  {
+   "id": "kipling-dimbula",
+   "idioma": "es",
+   "titulo": "El barco que se encontró a sí mismo",
+   "autor": "Rudyard Kipling",
+   "epub": "libros/kipling-dimbula.epub",
+   "bytes": 623570,
+   "sha": "ddd0778a7d75b73b1309ea2827bbde853983368ade081fff64a3e3f769b99175",
+   "portada": "img/portadas/kipling-dimbula.jpg"
+  },
+  {
+   "id": "kipling-gloria-jardin",
+   "idioma": "es",
+   "titulo": "La gloria del jardín",
+   "autor": "Rudyard Kipling",
+   "epub": "libros/kipling-gloria-jardin.epub",
+   "bytes": 395702,
+   "sha": "1a58bcdd48f67222ad161d7ad5495c3a020c848687b3854c4d5718a94be95879",
+   "portada": "img/portadas/kipling-gloria-jardin.jpg"
+  },
+  {
+   "id": "irisarri-destino-ciudades",
+   "idioma": "es",
+   "titulo": "Del destino de las ciudades",
+   "autor": "Saint-Marc Girardin; versión de Hermógenes de Irisarri",
+   "epub": "libros/irisarri-destino-ciudades.epub",
+   "bytes": 451107,
+   "sha": "58166c4565c6aa399c383d43914770483c24fa5c3590924a6dcf62b48544b2db",
+   "portada": "img/portadas/irisarri-destino-ciudades.jpg"
+  },
+  {
+   "id": "saki-dia-de-su-santo",
+   "idioma": "es",
+   "titulo": "El día de su santo",
+   "autor": "Saki",
+   "epub": "libros/saki-dia-de-su-santo.epub",
+   "bytes": 383744,
+   "sha": "759688b1682dac74fb4ce03dd4ec374a406102b7e7c8042f3616b58063928cca",
+   "portada": "img/portadas/saki-dia-de-su-santo.jpg"
+  },
+  {
+   "id": "saki-el-buey-en-el-salon",
+   "idioma": "es",
+   "titulo": "El buey en el salón",
+   "autor": "Saki",
+   "epub": "libros/saki-el-buey-en-el-salon.epub",
+   "bytes": 359906,
+   "sha": "b21817d58dfe7bfcd9b4aebd4874a307da7ccd3d431cd2fe5a927549a5976908",
+   "portada": "img/portadas/saki-el-buey-en-el-salon.jpg"
+  },
+  {
+   "id": "saki-el-descuido",
+   "idioma": "es",
+   "titulo": "El descuido",
+   "autor": "Saki",
+   "epub": "libros/saki-el-descuido.epub",
+   "bytes": 338432,
+   "sha": "3f1e5b08d3589744945730b9ee8cd3d3e799dd4f4e7f331d158891baf5ff035a",
+   "portada": "img/portadas/saki-el-descuido.jpg"
+  },
+  {
+   "id": "saki-el-estratega",
+   "idioma": "es",
+   "titulo": "El estratega",
+   "autor": "Saki",
+   "epub": "libros/saki-el-estratega.epub",
+   "bytes": 364350,
+   "sha": "131c26e7b14da0a9e6b18d35e911b0293b93a4ef08cba533ed1a14e3e42a6ccf",
+   "portada": "img/portadas/saki-el-estratega.jpg"
+  },
+  {
+   "id": "saki-el-membrillero",
+   "idioma": "es",
+   "titulo": "El membrillero",
+   "autor": "Saki",
+   "epub": "libros/saki-el-membrillero.epub",
+   "bytes": 324814,
+   "sha": "b647ddf346d3b9825b6c9777ee350ab8d6d36031090b945d38ea67ae1a977e07",
+   "portada": "img/portadas/saki-el-membrillero.jpg"
+  },
+  {
+   "id": "saki-encargo-de-vacaciones",
+   "idioma": "es",
+   "titulo": "Un encargo de vacaciones",
+   "autor": "Saki",
+   "epub": "libros/saki-encargo-de-vacaciones.epub",
+   "bytes": 365472,
+   "sha": "3c970e34c2f27f709c76c7bf6c97643cbead27b3c2d19a2e2d51154f3ced199c",
+   "portada": "img/portadas/saki-encargo-de-vacaciones.jpg"
+  },
+  {
+   "id": "saki-judkin-el-de-los-paquetes",
+   "idioma": "es",
+   "titulo": "Judkin, el de los paquetes",
+   "autor": "Saki",
+   "epub": "libros/saki-judkin-el-de-los-paquetes.epub",
+   "bytes": 364048,
+   "sha": "731dfae0d55c6f6deb25b9531d6615bbb4f0e2b7afc364bfecfa0a23f66ceb2b",
+   "portada": "img/portadas/saki-judkin-el-de-los-paquetes.jpg"
+  },
+  {
+   "id": "saki-la-vida-a-lo-mappin",
+   "idioma": "es",
+   "titulo": "La vida a lo Mappin",
+   "autor": "Saki",
+   "epub": "libros/saki-la-vida-a-lo-mappin.epub",
+   "bytes": 469623,
+   "sha": "46c4c30e4a9901e687e158c17aedef6cd9cdb4db8e17da7194954db2e61f3569",
+   "portada": "img/portadas/saki-la-vida-a-lo-mappin.jpg"
+  },
+  {
+   "id": "saki-silencio-lady-anne",
+   "idioma": "es",
+   "titulo": "El silencio de lady Anne",
+   "autor": "Saki",
+   "epub": "libros/saki-silencio-lady-anne.epub",
+   "bytes": 303551,
+   "sha": "7805a6a90bf9d345747c7c39296775033e62a9f5ad10bd21ef34762148b2c5f6",
+   "portada": "img/portadas/saki-silencio-lady-anne.jpg"
+  },
+  {
+   "id": "saki-tortilla-bizantina",
+   "idioma": "es",
+   "titulo": "La tortilla bizantina",
+   "autor": "Saki",
+   "epub": "libros/saki-tortilla-bizantina.epub",
+   "bytes": 375162,
+   "sha": "12316731021048124ee0d56e93fc36626a70182d3e7a215ddb1a613790348806",
+   "portada": "img/portadas/saki-tortilla-bizantina.jpg"
+  },
+  {
+   "id": "saki-docena-panadero",
+   "idioma": "es",
+   "titulo": "La docena del panadero",
+   "autor": "Saki (H. H. Munro)",
+   "epub": "libros/saki-docena-panadero.epub",
+   "bytes": 504884,
+   "sha": "ead929b6a33a47f193d437308bb2fbb8a90d368e16123aab2944ca84c65b649b",
+   "portada": "img/portadas/saki-docena-panadero.jpg"
+  },
+  {
+   "id": "saki-el-barco-del-tesoro",
+   "idioma": "es",
+   "titulo": "El barco del tesoro",
+   "autor": "Saki (H. H. Munro)",
+   "epub": "libros/saki-el-barco-del-tesoro.epub",
+   "bytes": 334576,
+   "sha": "14fc36110b2cade01c2c4f8ee1c83a17688a788cadbc219dfaa5778bc6a3cc31",
+   "portada": "img/portadas/saki-el-barco-del-tesoro.jpg"
+  },
+  {
+   "id": "saki-los-fabuladores",
+   "idioma": "es",
+   "titulo": "Los fabuladores",
+   "autor": "Saki (H. H. Munro)",
+   "epub": "libros/saki-los-fabuladores.epub",
+   "bytes": 382238,
+   "sha": "bbbf590ac89b9f8b2b2a4b5ee695c74abaa80426916845e528ba2e12d38b80bd",
+   "portada": "img/portadas/saki-los-fabuladores.jpg"
+  },
+  {
+   "id": "saki-prima-teresa",
+   "idioma": "es",
+   "titulo": "La prima Teresa",
+   "autor": "Saki (H. H. Munro)",
+   "epub": "libros/saki-prima-teresa.epub",
+   "bytes": 370005,
+   "sha": "58e6dfd1ed1131fda87c2e5820ebdd4088dfccfa63fc5f213a1691ed3944a6c3",
+   "portada": "img/portadas/saki-prima-teresa.jpg"
+  },
+  {
+   "id": "saki-reginald-rusia",
+   "idioma": "es",
+   "titulo": "Reginald en Rusia",
+   "autor": "Saki (H. H. Munro)",
+   "epub": "libros/saki-reginald-rusia.epub",
+   "bytes": 310196,
+   "sha": "c416b7c59363399fc8c132cbaf3cd400d0e24e2af17365dbcebec5517eebd8dd",
+   "portada": "img/portadas/saki-reginald-rusia.jpg"
+  },
+  {
+   "id": "johnson-como-escribir-una-biografia",
+   "idioma": "es",
+   "titulo": "Cómo escribir una biografía",
+   "autor": "Samuel Johnson",
+   "epub": "libros/johnson-como-escribir-una-biografia.epub",
+   "bytes": 418248,
+   "sha": "c60ff50f045fdf562fcd206331a357571a95302c4753bbf20c2c01c5bba16ee9",
+   "portada": "img/portadas/johnson-como-escribir-una-biografia.jpg"
+  },
+  {
+   "id": "lindsay-a-la-libertad-de-chile",
+   "idioma": "es",
+   "titulo": "A la libertad de Chile",
+   "autor": "Santiago Lindsay Font",
+   "epub": "libros/lindsay-a-la-libertad-de-chile.epub",
+   "bytes": 3253556,
+   "sha": "b499b2ef6637860c3cbcc93470498571503639dd33d99981e497a5e06790518d",
+   "portada": "img/portadas/lindsay-a-la-libertad-de-chile.jpg"
+  },
+  {
+   "id": "lindsay-el-comulgatorio",
+   "idioma": "es",
+   "titulo": "El comulgatorio",
+   "autor": "Santiago Lindsay Font",
+   "epub": "libros/lindsay-el-comulgatorio.epub",
+   "bytes": 389282,
+   "sha": "e2742bebb98507bf245cc9f1f93932bfe7de1570bfdf22c4da95cc263860e8c1",
+   "portada": "img/portadas/lindsay-el-comulgatorio.jpg"
+  },
+  {
+   "id": "lindsay-jorje",
+   "idioma": "es",
+   "titulo": "Jorje",
+   "autor": "Santiago Lindsay Font",
+   "epub": "libros/lindsay-jorje.epub",
+   "bytes": 354911,
+   "sha": "d5c888675e8313c068ca4bba69ce093b5158ab7d1db748b5e0d2a0ee42167bdf",
+   "portada": "img/portadas/lindsay-jorje.jpg"
+  },
+  {
+   "id": "lindsay-mujer-soldado",
+   "idioma": "es",
+   "titulo": "La mujer de un soldado",
+   "autor": "Santiago Lindsay Font",
+   "epub": "libros/lindsay-mujer-soldado.epub",
+   "bytes": 449605,
+   "sha": "6c02442987772e78a16084d8bf1fcde6fbaa08767cfcdc46c89440ec422f6e1c",
+   "portada": "img/portadas/lindsay-mujer-soldado.jpg"
+  },
+  {
+   "id": "cooper-amistad",
+   "idioma": "es",
+   "titulo": "La amistad entre hombres y mujeres",
+   "autor": "Sarah B. Cooper",
+   "epub": "libros/cooper-amistad.epub",
+   "bytes": 459851,
+   "sha": "1c175bc2228cedd070d15b31d619a6e714ea527adbd265491f5f4d4cccdea249",
+   "portada": "img/portadas/cooper-amistad.jpg"
+  },
+  {
+   "id": "jewett-dulham",
+   "idioma": "es",
+   "titulo": "Las señoras de Dulham",
+   "autor": "Sarah Orne Jewett",
+   "epub": "libros/jewett-dulham.epub",
+   "bytes": 358124,
+   "sha": "44cf772f4497ad76981c802eddf546bbb40af9502295ea23234d5cce0145e8cb",
+   "portada": "img/portadas/jewett-dulham.jpg"
+  },
+  {
+   "id": "sociedad-cosmopolita-estatutos-punta-arenas-1894",
+   "idioma": "es",
+   "titulo": "Estatutos y reglamento de la Sociedad Cosmopolita de Socorros Mutuos de Punta Arenas (1894)",
+   "autor": "Sociedad Cosmopolita de Socorros Mutuos (Punta Arenas, Chile)",
+   "epub": "libros/sociedad-cosmopolita-estatutos-punta-arenas-1894.epub",
+   "bytes": 608250,
+   "sha": "cd43d53cc6d21b283b7c2fed25ae0828679a2e79f668a264c012214ef5017cf9",
+   "portada": "img/portadas/sociedad-cosmopolita-estatutos-punta-arenas-1894.jpg"
+  },
+  {
+   "id": "leacock-como-ganar-un-millon-de-dolares",
+   "idioma": "es",
+   "titulo": "Cómo ganar un millón de dólares",
+   "autor": "Stephen Leacock",
+   "epub": "libros/leacock-como-ganar-un-millon-de-dolares.epub",
+   "bytes": 375513,
+   "sha": "7bc57b9f9ecdaf7f7903d05017e070ad11cf649fa0dcf68bcdbc81009a430b64",
+   "portada": "img/portadas/leacock-como-ganar-un-millon-de-dolares.jpg"
+  },
+  {
+   "id": "glaspell-el-motivo-absurdo",
+   "idioma": "es",
+   "titulo": "El motivo absurdo",
+   "autor": "Susan Glaspell",
+   "epub": "libros/glaspell-el-motivo-absurdo.epub",
+   "bytes": 462712,
+   "sha": "3ea1e115de098de8a39cc267b2353b864e94fb3a5e4dfa35055a9b6f61a3cb88",
+   "portada": "img/portadas/glaspell-el-motivo-absurdo.jpg"
+  },
+  {
+   "id": "glaspell-su-america",
+   "idioma": "es",
+   "titulo": "Su América",
+   "autor": "Susan Glaspell",
+   "epub": "libros/glaspell-su-america.epub",
+   "bytes": 414234,
+   "sha": "5a2663dfb2a54a1f34db5fab4a5baa6badbc37a7d0a09430806c72e81c4fe40d",
+   "portada": "img/portadas/glaspell-su-america.jpg"
+  },
+  {
+   "id": "otelo-de-la-calle",
+   "idioma": "es",
+   "titulo": "Otelo, ó el moro de Venecia",
+   "autor": "Teodoro de la Calle (adaptación de Jean-François Ducis y William Shakespeare)",
+   "epub": "libros/otelo-de-la-calle.epub",
+   "bytes": 446214,
+   "sha": "a66e0f1ae562521ce743040b567c82996ed92ea3bb4d8305268036be6f4c22b8",
+   "portada": "img/portadas/otelo-de-la-calle.jpg"
+  },
+  {
+   "id": "dreiser-febe-perdida",
+   "idioma": "es",
+   "titulo": "La búsqueda de Phoebe",
+   "autor": "Theodore Dreiser",
+   "epub": "libros/dreiser-febe-perdida.epub",
+   "bytes": 342772,
+   "sha": "3e072a900724552a62efeb09d85d9fde7bc320cbb9d8cb8188026f9d32c546a8",
+   "portada": "img/portadas/dreiser-febe-perdida.jpg"
+  },
+  {
+   "id": "hardy-jornalero-dorset",
+   "idioma": "es",
+   "titulo": "El jornalero de Dorset",
+   "autor": "Thomas Hardy",
+   "epub": "libros/hardy-jornalero-dorset.epub",
+   "bytes": 463229,
+   "sha": "818a64a1dba0db11fe6dd612235cc18eb25325d9628b243389aa3007d3d9f554",
+   "portada": "img/portadas/hardy-jornalero-dorset.jpg"
+  },
+  {
+   "id": "hardy-los-tres-desconocidos",
+   "idioma": "es",
+   "titulo": "Los tres desconocidos",
+   "autor": "Thomas Hardy",
+   "epub": "libros/hardy-los-tres-desconocidos.epub",
+   "bytes": 374625,
+   "sha": "2aa4f2b9fff1b8a9441a814070e82047686ffd1f0591510ae73c55a7c4afac85",
+   "portada": "img/portadas/hardy-los-tres-desconocidos.jpg"
+  },
+  {
+   "id": "banville-un-debut-literario",
+   "idioma": "es",
+   "titulo": "Un debut literario",
+   "autor": "Théodore de Banville",
+   "epub": "libros/banville-un-debut-literario.epub",
+   "bytes": 382069,
+   "sha": "4eac28db1a406baac75f783c1fe47fbf950f8dc240a445bd7e39ab717e38de66",
+   "portada": "img/portadas/banville-un-debut-literario.jpg"
+  },
+  {
+   "id": "allende-poncio",
+   "idioma": "es",
+   "titulo": "Palabra de aliento",
+   "autor": "Turculipe",
+   "epub": "libros/allende-poncio.epub",
+   "bytes": 342288,
+   "sha": "0795c33785e3da87c7e163fadc6b5cbdd85a860c5f679e6871bcea46d46f741d",
+   "portada": "img/portadas/allende-poncio.jpg"
+  },
+  {
+   "id": "vega-ventura-don-fernando-el-de-antequera",
+   "idioma": "es",
+   "titulo": "Don Fernando el de Antequera",
+   "autor": "Ventura de la Vega",
+   "epub": "libros/vega-ventura-don-fernando-el-de-antequera.epub",
+   "bytes": 576267,
+   "sha": "dfd20ea0bcdc53d8ec387aef9faed47292c36acf035696c04ed7de3bd7d5672b",
+   "portada": "img/portadas/vega-ventura-don-fernando-el-de-antequera.jpg"
+  },
+  {
+   "id": "vega-ventura-el-hombre-de-mundo",
+   "idioma": "es",
+   "titulo": "El hombre de mundo",
+   "autor": "Ventura de la Vega",
+   "epub": "libros/vega-ventura-el-hombre-de-mundo.epub",
+   "bytes": 464458,
+   "sha": "b615a82b6e93f979e1f022ab4beebbd34164ab9320a29a1ff121aaac0e131b9f",
+   "portada": "img/portadas/vega-ventura-el-hombre-de-mundo.jpg"
+  },
+  {
+   "id": "vega-ventura-fantasia-dramatica-para-el-aniversario-de-lope-de-vega",
+   "idioma": "es",
+   "titulo": "Fantasía dramática para el aniversario de Lope de Vega",
+   "autor": "Ventura de la Vega",
+   "epub": "libros/vega-ventura-fantasia-dramatica-para-el-aniversario-de-lope-de-vega.epub",
+   "bytes": 413920,
+   "sha": "96187369cb4016cd3aba53cf7ecf14a704023ac30fe484ffba452eaea3578899",
+   "portada": "img/portadas/vega-ventura-fantasia-dramatica-para-el-aniversario-de-lope-de-vega.jpg"
+  },
+  {
+   "id": "vega-ventura-la-critica-de-el-si-de-las-ninas",
+   "idioma": "es",
+   "titulo": "La crítica de El Sí de las Niñas",
+   "autor": "Ventura de la Vega",
+   "epub": "libros/vega-ventura-la-critica-de-el-si-de-las-ninas.epub",
+   "bytes": 352753,
+   "sha": "cff9978d8ad72d1fbb477e1b9a5038ddf80d853c63ffb978f00e89b106d2a908",
+   "portada": "img/portadas/vega-ventura-la-critica-de-el-si-de-las-ninas.jpg"
+  },
+  {
+   "id": "vega-ventura-la-tumba-salvada",
+   "idioma": "es",
+   "titulo": "La tumba salvada",
+   "autor": "Ventura de la Vega",
+   "epub": "libros/vega-ventura-la-tumba-salvada.epub",
+   "bytes": 445919,
+   "sha": "9d6706667e08354389af2340b5dfb4f8e89528c96c050cb85d41a664b09e801d",
+   "portada": "img/portadas/vega-ventura-la-tumba-salvada.jpg"
+  },
+  {
+   "id": "vega-ventura-quiero-ser-comico",
+   "idioma": "es",
+   "titulo": "Quiero ser cómico",
+   "autor": "Ventura de la Vega",
+   "epub": "libros/vega-ventura-quiero-ser-comico.epub",
+   "bytes": 466266,
+   "sha": "08728074326fed2e740e1ffc282913735be40ba708f4791eb06ef634e19ddffd",
+   "portada": "img/portadas/vega-ventura-quiero-ser-comico.jpg"
+  },
+  {
+   "id": "vega-ventura-un-ministro",
+   "idioma": "es",
+   "titulo": "¡Un ministro!",
+   "autor": "Ventura de la Vega",
+   "epub": "libros/vega-ventura-un-ministro.epub",
+   "bytes": 467119,
+   "sha": "cfb7c023c3b57f83ede61d3c8b4c59fa416c59db636a4995f27e6b39f45aed51",
+   "portada": "img/portadas/vega-ventura-un-ministro.jpg"
+  },
+  {
+   "id": "blasco-alma-valenciana",
+   "idioma": "es",
+   "titulo": "Alma valenciana",
+   "autor": "Vicente Blasco Ibáñez",
+   "epub": "libros/blasco-alma-valenciana.epub",
+   "bytes": 741244,
+   "sha": "50f7f4e5fc2b1d3ae2fa3770db09cd294935287463373ccd2021a71f6ed92a8b",
+   "portada": "img/portadas/blasco-alma-valenciana.jpg"
+  },
+  {
+   "id": "chacon-tumba-rosa",
+   "idioma": "es",
+   "titulo": "La tumba dice a la rosa",
+   "autor": "Victor Hugo; versión de Jacinto Chacón",
+   "epub": "libros/chacon-tumba-rosa.epub",
+   "bytes": 381317,
+   "sha": "45aaa9bed77909f502a5bf4723b4755fce73e5d4144fdeb2c8adfd4f8dbd1c2c",
+   "portada": "img/portadas/chacon-tumba-rosa.jpg"
+  },
+  {
+   "id": "yeats-el-reloj-de-arena",
+   "idioma": "es",
+   "titulo": "El reloj de arena",
+   "autor": "W. B. Yeats",
+   "epub": "libros/yeats-el-reloj-de-arena.epub",
+   "bytes": 368060,
+   "sha": "56ed4d33b861954989e28889de8d59cfa2b9848138e4bf7a5edabf1fcca69c8c",
+   "portada": "img/portadas/yeats-el-reloj-de-arena.jpg"
+  },
+  {
+   "id": "yeats-el-violinista-de-dooney",
+   "idioma": "es",
+   "titulo": "El violinista de Dooney",
+   "autor": "W. B. Yeats",
+   "epub": "libros/yeats-el-violinista-de-dooney.epub",
+   "bytes": 398590,
+   "sha": "52b0a751985c381b8ae14ed8a9536c0a119d9017c02166e350345ebaf15304ee",
+   "portada": "img/portadas/yeats-el-violinista-de-dooney.jpg"
+  },
+  {
+   "id": "hudson-el-mosquitero-silbador-de-wells",
+   "idioma": "es",
+   "titulo": "Un mosquitero silbador en Wells",
+   "autor": "W. H. Hudson",
+   "epub": "libros/hudson-el-mosquitero-silbador-de-wells.epub",
+   "bytes": 411681,
+   "sha": "66b2b5f54c6e1668f50d1e0d226d1328c196daa9235f13989019f307b9f8c463",
+   "portada": "img/portadas/hudson-el-mosquitero-silbador-de-wells.jpg"
+  },
+  {
+   "id": "jacobs-sentencia-aplazada",
+   "idioma": "es",
+   "titulo": "Sentencia aplazada",
+   "autor": "W. W. Jacobs",
+   "epub": "libros/jacobs-sentencia-aplazada.epub",
+   "bytes": 325545,
+   "sha": "c4be6615cb79def79624912381d8066bb183a703b80114626232c361f0296411",
+   "portada": "img/portadas/jacobs-sentencia-aplazada.jpg"
+  },
+  {
+   "id": "jacobs-un-negocio-de-oro",
+   "idioma": "es",
+   "titulo": "Un negocio de oro",
+   "autor": "W. W. Jacobs",
+   "epub": "libros/jacobs-un-negocio-de-oro.epub",
+   "bytes": 768250,
+   "sha": "71413f899e875a09a62c8f0642fc0b348d88623c4b3501dcca7ced505126a025",
+   "portada": "img/portadas/jacobs-un-negocio-de-oro.jpg"
+  },
+  {
+   "id": "irving-arte-hacer-libros",
+   "idioma": "es",
+   "titulo": "El arte de hacer libros",
+   "autor": "Washington Irving",
+   "epub": "libros/irving-arte-hacer-libros.epub",
+   "bytes": 325905,
+   "sha": "37216c504ddcbfc38d0a6c0e29f13bf07d9c8fd12ddff1d25dcc3754d3de74d9",
+   "portada": "img/portadas/irving-arte-hacer-libros.jpg"
+  },
+  {
+   "id": "irving-cabeza-jabali",
+   "idioma": "es",
+   "titulo": "La taberna de la Cabeza del Jabalí",
+   "autor": "Washington Irving",
+   "epub": "libros/irving-cabeza-jabali.epub",
+   "bytes": 382535,
+   "sha": "06df7033c59ee91d59ab463cd1574d954baefdd246917ec6aa06cd4a6ac78cff",
+   "portada": "img/portadas/irving-cabeza-jabali.jpg"
+  },
+  {
+   "id": "irving-la-vispera-de-navidad",
+   "idioma": "es",
+   "titulo": "La víspera de Navidad",
+   "autor": "Washington Irving",
+   "epub": "libros/irving-la-vispera-de-navidad.epub",
+   "bytes": 321083,
+   "sha": "d9986a0dee0a4c437e17dcad9bd9b8e97cc90e1fc2d8c0028f78ae99d2d13036",
+   "portada": "img/portadas/irving-la-vispera-de-navidad.jpg"
+  },
+  {
+   "id": "irving-little-britain",
+   "idioma": "es",
+   "titulo": "Little Britain, un barrio de Londres",
+   "autor": "Washington Irving",
+   "epub": "libros/irving-little-britain.epub",
+   "bytes": 388277,
+   "sha": "cadbd05751c69af9dcc4d44485f5ae76e5a408c8a9b2e0417bf9fb14557de410",
+   "portada": "img/portadas/irving-little-britain.jpg"
+  },
+  {
+   "id": "irving-mutabilidad-literatura",
+   "idioma": "es",
+   "titulo": "La mutabilidad de la literatura",
+   "autor": "Washington Irving",
+   "epub": "libros/irving-mutabilidad-literatura.epub",
+   "bytes": 360986,
+   "sha": "b0f100084609f64efa9e55d83a713510c940394a396924918e1c76d5e5bcb520",
+   "portada": "img/portadas/irving-mutabilidad-literatura.jpg"
+  },
+  {
+   "id": "cather-navidad-del-ladron",
+   "idioma": "es",
+   "titulo": "La Navidad del ladrón",
+   "autor": "Willa Cather",
+   "epub": "libros/cather-navidad-del-ladron.epub",
+   "bytes": 337197,
+   "sha": "eb1d4374e383059459c538bdc274324b5c108dee7150cbf39dd71e7f1cc48353",
+   "portada": "img/portadas/cather-navidad-del-ladron.jpg"
+  },
+  {
+   "id": "bryant-cuadro-invierno",
+   "idioma": "es",
+   "titulo": "Cuadro de invierno",
+   "autor": "William Cullen Bryant",
+   "epub": "libros/bryant-cuadro-invierno.epub",
+   "bytes": 393400,
+   "sha": "b0ffe4806587ea9e84e6423edcf7a40949c531dbeee58b47f7f0b080afb490d7",
+   "portada": "img/portadas/bryant-cuadro-invierno.jpg"
+  },
+  {
+   "id": "bryant-plantemos-el-manzano",
+   "idioma": "es",
+   "titulo": "Plantemos el manzano",
+   "autor": "William Cullen Bryant",
+   "epub": "libros/bryant-plantemos-el-manzano.epub",
+   "bytes": 445838,
+   "sha": "7673c225e7b7907a3400d2faba348fc78589db8bacfc02e540682def025689b9",
+   "portada": "img/portadas/bryant-plantemos-el-manzano.jpg"
+  },
+  {
+   "id": "howells-calabaza",
+   "idioma": "es",
+   "titulo": "La calabagloria",
+   "autor": "William Dean Howells",
+   "epub": "libros/howells-calabaza.epub",
+   "bytes": 388046,
+   "sha": "d6358d725ee6c5d5871fa8623c829a21d332eded388bad37b9b9963cf0f81994",
+   "portada": "img/portadas/howells-calabaza.jpg"
+  },
+  {
+   "id": "hazlitt-del-amor-al-campo",
+   "idioma": "es",
+   "titulo": "Del amor al campo",
+   "autor": "William Hazlitt",
+   "epub": "libros/hazlitt-del-amor-al-campo.epub",
+   "bytes": 425885,
+   "sha": "95d0cba012c67a43c1dbda85d7859e2defa061bcb4d5e42e290901f0254231f9",
+   "portada": "img/portadas/hazlitt-del-amor-al-campo.jpg"
+  },
+  {
+   "id": "hazlitt-la-campanilla-del-cartero",
+   "idioma": "es",
+   "titulo": "La campanilla del cartero",
+   "autor": "William Hazlitt",
+   "epub": "libros/hazlitt-la-campanilla-del-cartero.epub",
+   "bytes": 429303,
+   "sha": "99c78f89063b9aec95e1a378b2169527a598c6df17c07818e97c9680c38c848d",
+   "portada": "img/portadas/hazlitt-la-campanilla-del-cartero.jpg"
+  },
+  {
+   "id": "hazlitt-la-timidez-de-los-eruditos",
+   "idioma": "es",
+   "titulo": "La timidez de los eruditos",
+   "autor": "William Hazlitt",
+   "epub": "libros/hazlitt-la-timidez-de-los-eruditos.epub",
+   "bytes": 516313,
+   "sha": "eb656bfc448c6fa378f6ada103cf1f300d70bb14c720ef504dfd36fe4ec8ab54",
+   "portada": "img/portadas/hazlitt-la-timidez-de-los-eruditos.jpg"
+  },
+  {
+   "id": "maginn-el-hombre-en-la-campana",
+   "idioma": "es",
+   "titulo": "El hombre en la campana",
+   "autor": "William Maginn",
+   "epub": "libros/maginn-el-hombre-en-la-campana.epub",
+   "bytes": 440962,
+   "sha": "0511d80e333830ac3f76aab5d09b98760434a21a8cad1a8173eff4041bd602e8",
+   "portada": "img/portadas/maginn-el-hombre-en-la-campana.jpg"
+  },
+  {
+   "id": "roberts-las-marcas-de-impresor",
+   "idioma": "es",
+   "titulo": "Algunos aspectos de la marca del impresor",
+   "autor": "William Roberts",
+   "epub": "libros/roberts-las-marcas-de-impresor.epub",
+   "bytes": 679369,
+   "sha": "7d51330610255b6e53f5ad5dba9a91bf0a0a8e90f5aa784da9e81bef12713132",
+   "portada": "img/portadas/roberts-las-marcas-de-impresor.jpg"
+  },
+  {
+   "id": "wheelwright-plan-pacifico",
+   "idioma": "es",
+   "titulo": "Plan general de la navegación a vapor en el Pacífico (1838)",
+   "autor": "William Wheelwright",
+   "epub": "libros/wheelwright-plan-pacifico.epub",
+   "bytes": 342762,
+   "sha": "ee46565b63295525e559fd777037ff92d2d36438b629ec7da4cd5538b1279f77",
+   "portada": "img/portadas/wheelwright-plan-pacifico.jpg"
+  },
+  {
+   "id": "zigzag-juguetes-pascua",
+   "idioma": "es",
+   "titulo": "Personajes y cosas del día: los juguetes de Pascua (1906)",
+   "autor": "Zig-Zag (redacción sin firma)",
+   "epub": "libros/zigzag-juguetes-pascua.epub",
+   "bytes": 369346,
+   "sha": "d29173c299cda1283700b14fc7e22e269b16ad0c5c6ebeb8a458e4a021b81049",
+   "portada": "img/portadas/zigzag-juguetes-pascua.jpg"
+  },
+  {
+   "id": "amunategui-sobre-sanfuentes",
+   "idioma": "es",
+   "titulo": "Leyendas i obras dramáticas de don Salvador Sanfuentes",
+   "autor": "Miguel Luis Amunátegui",
+   "epub": "libros/amunategui-sobre-sanfuentes.epub",
+   "bytes": 501657,
+   "sha": "f9c3bdd92f4d48bc40545752327fe2c3ad4332f0fcf56650be5ceec3c8e70d3d",
+   "portada": "img/portadas/amunategui-sobre-sanfuentes.jpg"
+  },
+  {
+   "id": "hartzenbusch-juan-eugenio-derechos-postumos",
+   "idioma": "es",
+   "titulo": "Derechos póstumos",
+   "autor": "Juan Eugenio Hartzenbusch",
+   "epub": "libros/hartzenbusch-juan-eugenio-derechos-postumos.epub",
+   "bytes": 465498,
+   "sha": "df04bbe7d5784ef4dfc881d7a16b3c60474b453236921febfa576950872e8a47",
+   "portada": "img/portadas/hartzenbusch-juan-eugenio-derechos-postumos.jpg"
+  },
+  {
+   "id": "hartzenbusch-juan-eugenio-dona-mencia",
+   "idioma": "es",
+   "titulo": "Doña Mencía",
+   "autor": "Juan Eugenio Hartzenbusch",
+   "epub": "libros/hartzenbusch-juan-eugenio-dona-mencia.epub",
+   "bytes": 484645,
+   "sha": "24a4b8c323c4abfe45a61234093cb8db881a66857c95b79936ec9a94b70bd152",
+   "portada": "img/portadas/hartzenbusch-juan-eugenio-dona-mencia.jpg"
+  },
+  {
+   "id": "hartzenbusch-juan-eugenio-el-bachiller-mendarias",
+   "idioma": "es",
+   "titulo": "El bachiller Mendarias",
+   "autor": "Juan Eugenio Hartzenbusch",
+   "epub": "libros/hartzenbusch-juan-eugenio-el-bachiller-mendarias.epub",
+   "bytes": 473293,
+   "sha": "4a8740f259d851fcb1bbed6fcaf394f4d8fab4bac397251b4cd627fcd3b72da0",
+   "portada": "img/portadas/hartzenbusch-juan-eugenio-el-bachiller-mendarias.jpg"
+  },
+  {
+   "id": "hartzenbusch-juan-eugenio-honoria",
+   "idioma": "es",
+   "titulo": "Honoria",
+   "autor": "Juan Eugenio Hartzenbusch",
+   "epub": "libros/hartzenbusch-juan-eugenio-honoria.epub",
+   "bytes": 511737,
+   "sha": "a3c2264f6f77250dbe9e5f6786ddda1f51c1e91984f8cbd31fa727a4b4f2b7be",
+   "portada": "img/portadas/hartzenbusch-juan-eugenio-honoria.jpg"
+  },
+  {
+   "id": "hartzenbusch-juan-eugenio-la-redoma-encantada",
+   "idioma": "es",
+   "titulo": "La redoma encantada",
+   "autor": "Juan Eugenio Hartzenbusch",
+   "epub": "libros/hartzenbusch-juan-eugenio-la-redoma-encantada.epub",
+   "bytes": 479929,
+   "sha": "28120721eb158bd267c3d4c100fec7aec758e8a8d8d8c2cf0def660d181d539d",
+   "portada": "img/portadas/hartzenbusch-juan-eugenio-la-redoma-encantada.jpg"
+  },
+  {
+   "id": "hartzenbusch-juan-eugenio-la-visionaria",
+   "idioma": "es",
+   "titulo": "La Visionaria",
+   "autor": "Juan Eugenio Hartzenbusch",
+   "epub": "libros/hartzenbusch-juan-eugenio-la-visionaria.epub",
+   "bytes": 447698,
+   "sha": "84d36faf64467c4afe339dcaf5f76ae4acf65d549d82a3d028cbc5bb2373bd7f",
+   "portada": "img/portadas/hartzenbusch-juan-eugenio-la-visionaria.jpg"
+  },
+  {
+   "id": "hartzenbusch-juan-eugenio-las-batuecas",
+   "idioma": "es",
+   "titulo": "Las Batuecas",
+   "autor": "Juan Eugenio Hartzenbusch",
+   "epub": "libros/hartzenbusch-juan-eugenio-las-batuecas.epub",
+   "bytes": 479136,
+   "sha": "d5114daa51720c25d1666b4416d28c8a4f8a9da7d302e2e62662cc31d4f79152",
+   "portada": "img/portadas/hartzenbusch-juan-eugenio-las-batuecas.jpg"
+  },
+  {
+   "id": "hartzenbusch-juan-eugenio-los-polvos-de-la-madre-celestina",
+   "idioma": "es",
+   "titulo": "Los polvos de la Madre Celestina",
+   "autor": "Juan Eugenio Hartzenbusch",
+   "epub": "libros/hartzenbusch-juan-eugenio-los-polvos-de-la-madre-celestina.epub",
+   "bytes": 533190,
+   "sha": "918d0f65a85bc74e44d1c9dab44dc4af9a90d2fdf06de8028077ea6470225b40",
+   "portada": "img/portadas/hartzenbusch-juan-eugenio-los-polvos-de-la-madre-celestina.jpg"
+  },
+  {
+   "id": "hartzenbusch-juan-eugenio-primero-yo",
+   "idioma": "es",
+   "titulo": "Primero yo",
+   "autor": "Juan Eugenio Hartzenbusch",
+   "epub": "libros/hartzenbusch-juan-eugenio-primero-yo.epub",
+   "bytes": 491220,
+   "sha": "f2d58fa4171af9d8922453e1d00e3884420f14b69a057d0f1d0ffaaccced5464",
+   "portada": "img/portadas/hartzenbusch-juan-eugenio-primero-yo.jpg"
+  },
+  {
+   "id": "magallanes-moure-maese-salomon",
+   "idioma": "es",
+   "titulo": "Maese Salomón",
+   "autor": "Manuel Magallanes Moure",
+   "epub": "libros/magallanes-moure-maese-salomon.epub",
+   "bytes": 459503,
+   "sha": "614eb25f7f1a35a3981e04af8eed2f134688975a403c3fd4329694ee09ec2900",
+   "portada": "img/portadas/magallanes-moure-maese-salomon.jpg"
+  },
+  {
+   "id": "mitchell-caso-george-dedlow",
+   "idioma": "es",
+   "titulo": "El caso de George Dedlow",
+   "autor": "Silas Weir Mitchell",
+   "epub": "libros/mitchell-caso-george-dedlow.epub",
+   "bytes": 409990,
+   "sha": "f1339bcd7d131753d85e90356483802544b1a0bdf1763f3c5283c93040a512dd",
+   "portada": "img/portadas/mitchell-caso-george-dedlow.jpg"
+  },
+  {
+   "id": "prado-del-sacrificio-y-la-salvacion-en-la-belleza",
+   "idioma": "es",
+   "titulo": "Del sacrificio y la salvación en la belleza",
+   "autor": "Pedro Prado",
+   "epub": "libros/prado-del-sacrificio-y-la-salvacion-en-la-belleza.epub",
+   "bytes": 500751,
+   "sha": "394ca481741b537bb0bf83ab47d0921d92580c62337fe3d463513ca6bea9bc6e",
+   "portada": "img/portadas/prado-del-sacrificio-y-la-salvacion-en-la-belleza.jpg"
+  },
+  {
+   "id": "stevenson-teatro-papel",
+   "idioma": "es",
+   "titulo": "Un penique sin colorear, dos en color",
+   "autor": "Robert Louis Stevenson",
+   "epub": "libros/stevenson-teatro-papel.epub",
+   "bytes": 383353,
+   "sha": "846a6025c16ba1897d5d19680091da168ef8ccbc6da6806388a67ef329dd508e",
+   "portada": "img/portadas/stevenson-teatro-papel.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",

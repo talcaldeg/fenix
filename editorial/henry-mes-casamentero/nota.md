@@ -1,0 +1,1 @@
+El título retuerce la expresión inglesa the merry month of May, «el alegre mes de mayo»: marry es casarse. Puck y Circe señalan desde el comienzo que aquí la primavera se dedica a enredar parejas. Los personajes hablan con la voz de una comedia de época, no como autoridad médica.

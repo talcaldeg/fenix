@@ -1,0 +1,1 @@
+Hawthorne escribe en segunda persona. Primero coloca al lector en una habitación helada a medianoche; después le devuelve sus propios recuerdos como visitas que no han sido invitadas. Esta estampa pertenece a Cuentos contados dos veces.

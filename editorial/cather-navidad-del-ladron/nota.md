@@ -1,0 +1,5 @@
+Willa Cather, The Burglar’s Christmas, The Home Monthly VI, diciembre de 1896, pp. 8–10, publicado con la firma Elizabeth L. Seymour. Texto completo de la transcripción cat.ss031 del Willa Cather Archive (University of Nebraska–Lincoln), republicado por Classics Library; contraste con una segunda edición digital completa.
+
+Traducción nueva de las 65 unidades de la transcripción, incluida la firma seudónima. Se mantienen el orden, el diálogo, la alusión de Browning a su Childe Roland y la pregunta final, sin copiar aparato crítico o ilustraciones de otras ediciones. El original contiene un insulto racial de época en boca del compañero de Crawford; se mantiene la referencia racial sin reproducir el insulto. La segunda edición solo difiere sustancialmente en puntuación, capitalización y algunas lecturas y acomodaciones léxicas; se sigue la transcripción de 1896. No se ha tenido acceso directo a las imágenes de las tres páginas de Home Monthly; su cotejo queda como pendiente documental, no como falta de texto.
+
+Texto original de dominio público. Traducción y edición digital de Proyecto Fénix bajo CC BY-NC-SA 4.0.

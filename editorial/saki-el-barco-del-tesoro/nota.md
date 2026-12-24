@@ -1,0 +1,1 @@
+El título lleva guion en la edición impresa de 1914. La duquesa cree tener derecho al galeón por su ascendencia, no porque el cuento establezca su propiedad. Henry Raeburn fue un pintor escocés conocido por sus retratos; se conserva su nombre en la conversación final.

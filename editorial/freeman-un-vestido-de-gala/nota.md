@@ -1,0 +1,1 @@
+Las hermanas Babcock casi nunca salen juntas. El pueblo tiene sus teorías; a Matilda Jennings, en cambio, se le ocurre mirarles el vestido. En este cuento de Mary E. Wilkins Freeman, el encaje y el terciopelo dicen más sobre una familia que todos los rumores.

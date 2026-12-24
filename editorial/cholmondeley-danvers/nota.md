@@ -1,0 +1,3 @@
+Mary Cholmondeley publicó *The Danvers Jewels* en 1887. Seguimos la edición londinense de Richard Bentley and Son de 1898, impresa por Billing and Sons, Guildford. Esta novela es independiente de *Sir Charles Danvers*, que figura entre las obras de la autora, pero no va incluida aquí.
+
+El coronel Middleton cuenta lo que ve y también lo que cree haber visto. Conviene escucharle con la misma atención en ambos casos. La numeración del quinto y el noveno mandamiento en boca de los personajes sigue la tradición anglicana. Bradshaw es la guía de horarios ferroviarios, y la Row, el paseo londinense de Rotten Row. No se añade al nombre de un lugar de la India lo que el impreso prefirió callar.

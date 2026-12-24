@@ -1,0 +1,5 @@
+Firmado en Santiago, 24 de agosto de 1824. Texto base: Sesiones de los Cuerpos Lejislativos, recopilación de Valentín Letelier, Imprenta Cervantes, Santiago, 1889, t. XI, sesión de 23 de marzo de 1825, anexo 160, pp. 104–106. Cotejo con t. XVIII, sesión de 15 de julio de 1830, anexo 545, pp. 387–389.
+
+Son instrucciones provisionales de la firma Portales, Cea i Compañía para sus administradores, no una ley ni el reglamento definitivo. Se restituyen los trece artículos numerados, la firma y la nota al pie del recopilador del tomo XI. El pago de las cuentas del bimestre es continuación del artículo 13. Se sigue el tomo XI; el tomo XVIII lee «Se presentarán» en el artículo 1, añade «lejítimos» en el 2 y dice «se encarga» en vez de «es encargo» en el 9. No se combina el texto de los dos testigos ni se afirma haber visto el pliego original de 1824. Se regularizan tildes y signos; se conserva la ortografía histórica. Transcripción asistida por inteligencia artificial.
+
+Texto histórico en dominio público; transcripción cotejada para Proyecto Fénix.

@@ -1,0 +1,1 @@
+La familia Childs ha puesto un plato de más para la comida de Navidad. Entonces llaman a la puerta. En este cuento de Mary E. Wilkins Freeman, la gente que discute si hay sitio para una desconocida tarda en darse cuenta de cuánto sitio le ha hecho en su vida.

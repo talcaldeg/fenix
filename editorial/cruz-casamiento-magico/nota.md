@@ -1,0 +1,3 @@
+Este cuento cierra *Fantasías humorísticas*, el primer libro de Pedro Nolasco Cruz. El príncipe parte a buscar remedio a su inconstancia y acaba en un país que se parece, por momentos, a cualquier república de su tiempo. Un dragón se interesa por el precio del trigo; un jurisconsulto enseña al rey cómo doblar una ley sin tocarla; ciento veinticinco poetas preparan un homenaje.
+
+Se mantiene la grafía de la edición de 1881, incluso en el título. Solo se actualizan las tildes antiguas previstas por las normas de Fénix y la puntuación del diálogo. Las narraciones y alusiones del príncipe y del jurisconsulto forman parte de una sátira, no de una exposición de economía ni de derecho romano.

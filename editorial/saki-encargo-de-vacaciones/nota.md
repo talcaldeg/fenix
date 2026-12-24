@@ -1,0 +1,1 @@
+En el comedor de un hotel, Kenelm Jerton averigua enseguida el nombre de unas rosas. Averiguar el nombre de la señora que se lo dijo le ocupa el resto del día. El cuento apareció en Beasts and Super-Beasts en 1914.

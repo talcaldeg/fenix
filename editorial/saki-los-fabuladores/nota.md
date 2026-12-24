@@ -1,0 +1,1 @@
+Cuento de Bestias y superbestias. Los lugares, recuerdos y reglas de hospitalidad que cuenta Crosby pertenecen a las historias que los personajes improvisan, no a un relato de viajes. Se conserva la alusión al sabueso de Conan Doyle y la fecha con que Crosby remata su historia.
