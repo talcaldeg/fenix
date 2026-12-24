@@ -1,0 +1,5 @@
+Pollock’s Juvenile Drama, The Miller and His Men, in Two Acts, Londres, B. Pollock, 73 Hoxton Street, s. f.; McGill University, CA RBD RS001-III-T2-2-B.
+
+El texto que sigue es la adaptación anónima para figuras de papel publicada por B. Pollock. La obra en que se basa se estrenó en 1813 y se atribuye a Isaac Pocock; la edición de juguete no es su libreto escénico completo. La impresión de McGill no trae fecha. Brander Matthews describe ya esta adaptación y la dirección editorial en 1916 (A Book about the Theater, pp. 40–42). Los números de las escenas y los de lámina pertenecen a series distintas. El último cambio se hace a un decorado impreso, la escena 11, y no es una indicación de efectos reales. Las figuras no forman parte del presente libreto; se conserva un [álbum complementario](https://archivalcollections.library.mcgill.ca/index.php/b6px-htwm-xs73) en McGill. Se corrigen dos erratas transparentes del impreso: Kothair por Lothair y where por were. Traducción asistida por inteligencia artificial y cotejada con el impreso.
+
+Libreto histórico en dominio público; traducción al castellano de Proyecto Fénix, CC BY-NC-SA 4.0.

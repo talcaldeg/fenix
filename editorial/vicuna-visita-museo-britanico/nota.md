@@ -1,0 +1,3 @@
+Vicuña Mackenna fue al Museo Británico a buscar manuscritos sobre Chile. El boleto que transcribe, válido entre el 9 y el 14 de mayo de 1870, le permite contar cómo se entraba, dónde se pedían los libros y hasta qué ruido hacían al llegar. La descripción no termina en Londres: de los papeles sudamericanos pasa a una esquela de Juan Manuel de Rosas, cuyos acentos son parte de lo que quiere mostrar.
+
+La crónica se recoge en el tomo primero de *Miscelánea* (1872), al pie con «Mercurio». Las cantidades y las apreciaciones sobre las colecciones son las de su visita. Se respetan las grafías que dan carácter al original, como la conjunción *i*, *hoi* y *jeógrafo*, y los acentos de la carta tal como los presenta el impreso.

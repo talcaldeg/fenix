@@ -1,0 +1,5 @@
+## Nota de esta edición
+
+Se conserva la carta completa desde el saludo a Roberto Robert hasta la firma R. Pérez Galdós, tal como aparece en la edición histórica. Se omiten los encabezados corridos y las signaturas de pliego; no se incorpora el resto del tomo. Se ajustan la acentuación mecánica y las rayas según el criterio de Fénix.
+
+Fuente: [registro bibliográfico](https://www.lluisvives.com/descargaPdf/las-espanolas-pintadas-por-los-espanoles-coleccion-de-estudios-acerca-de-los-aspectos-estados-costumbres-y-cualidades-generales-de-nuestras-contemporaneas-tomo-ii--0/#page=94) · [testigo](https://www.cervantesvirtual.com/obra-visor/galds-y-las-colecciones-costumbristas-del-xix-0/html/01e5202e-82b2-11df-acc7-002185ce6064_8.html) · [referencia histórica](https://www.cervantesvirtual.com/portales/manuscritos_america_colecciones_reales/obra/las-espanolas-pintadas-por-los-espanoles-coleccion-de-estudios-acerca-de-los-aspectos-estados-costumbres-y-cualidades-generales-de-nuestras-contemporaneas-tomo-ii--0/).

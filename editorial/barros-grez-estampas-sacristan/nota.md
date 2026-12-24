@@ -1,0 +1,1 @@
+Esta fábula de 1888 distingue, con bastante malicia, entre vender y trocar. Se conserva la nota XVII completa del autor: sus dos entradas explican «empaque» y «por un chico». Las etimologías son propuestas históricas de Barros Grez, no notas del editor.

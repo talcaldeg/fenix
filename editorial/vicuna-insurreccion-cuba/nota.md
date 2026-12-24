@@ -1,0 +1,5 @@
+Benjamín Vicuña Mackenna, «La insurrección de Cuba», La Voz de la América, n.º 9, Nueva York, 10 de marzo de 1866, portada, Biblioteca Nacional de Chile MC0069379 (PDF 53). Texto base: Miscelánea II, Imprenta de la Librería del Mercurio, Santiago, portada de 1872, pp. 389–396 (PDF 391–398).
+
+Se transcribe íntegra la reedición de Miscelánea, con sus grafías históricas, las cursivas, la firma del diario y la nota que en el impreso remite al título. El ejemplar dice 1872 en portada y 1874 dentro de esa nota, fechas que no se armonizan aquí. El periódico original confirma el encabezado y el 10 de marzo de 1866, y se empleó para aclarar lecturas de un pasaje dañado. No es el artículo de título semejante que el Museo muestra en el n.º 10. Es un alegato de su tiempo: sus generalizaciones sobre las poblaciones, el clima y la esclavitud son del autor, no hechos refrendados por esta edición. Transcripción asistida y cotejada.
+
+Texto original perteneciente al patrimonio cultural común; transcripción cotejada para Proyecto Fénix.

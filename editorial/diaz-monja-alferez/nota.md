@@ -1,0 +1,5 @@
+Aurelio Díaz Meza, Doña Catalina de Erauzo, la monja Alférez, Pacífico Magazine, Santiago, n.º 68, agosto de 1918, pp. 151–164; facsímil de la Biblioteca Nacional de Chile, MC0051855.
+
+Se transcribe el artículo completo, con el sumario, las citas y su nota al pie; se añaden siete subtítulos de lectura en las separaciones del impreso. Conservamos la grafía «Erauzo» del título (la forma de catálogo suele ser «Erauso»). Se regularizan tildes y signos y se corrigen dos erratas: 1907 por 1607 al narrar la fuga (p. 152), y «afotunado» por «afortunado» (p. 156). En p. 154 se elimina una línea de composición adelantada y repetida, y [por] señala una restitución editorial. Las divergencias históricas entre las fuentes no se corrigen en silencio. En p. 163 Díaz Meza atribuye a Felipe III actos posteriores a su reinado. No es la autobiografía atribuida a Erauso. Se conserva el retrato que reproducía la revista con su atribución histórica; no se incluyen los dibujos de Pedro Subercaseaux.
+
+Texto original de dominio público. Edición digital de Proyecto Fénix bajo CC BY-NC-SA 4.0.

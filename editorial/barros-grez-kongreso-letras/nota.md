@@ -1,0 +1,1 @@
+La A convoca a las demás letras a una junta y, en cuanto se concede la palabra, la Z y la K denuncian que les roban sus sonidos. Las mayúsculas en mitad de las palabras, como en «proKlama», y grafías como «estreha» y «soziedad» son parte del experimento del impreso: no son erratas de digitalización.

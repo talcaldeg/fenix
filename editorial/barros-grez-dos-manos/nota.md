@@ -1,0 +1,1 @@
+La mano derecha se ha cansado de que todos los miembros le pidan ayuda. Una pulga le demuestra que ella también necesita de los demás. Se conserva la moraleja final en cursiva y se respetan grafías del impreso como «acupada» y «axilio».

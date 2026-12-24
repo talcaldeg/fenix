@@ -1,0 +1,3 @@
+Esta reseña, fechada el 20 de junio de 1849, lee la fundación del Instituto Nacional como una promesa de la Independencia. A la proclamación y los discursos les siguen asuntos concretos: quién iba a impartir cada cátedra, a quiénes se concederían becas y de qué color llevaría cada alumno su distintivo. Su retrato del orden colonial es el juicio polémico del autor, no una descripción neutral.
+
+Seguimos la reimpresión de *Miscelánea* (1872), que conserva el pie de *La Tribuna*. Está incluida la circular gubernamental y la parte de la *Canción del Instituto* que la reseña transcribe, no el himno entero. La nota del impreso menciona un estudio posterior de Emilio Bello, que no se confunde con este.

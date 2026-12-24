@@ -1,0 +1,13 @@
+## XII · Basta.
+
+Ha llegado la hora de desandar lo andado, poniendo fin por ahora á nuestra expedición. Otra vez será más larga, y arrancando de esta villa de Potes no terminará sino allí, en el más alto pico practicable de las Peñas de Europa, donde se forja el rayo y están en acecho las tempestades, aguardando el momento en que viven más divertidos los hombres para caer sobre ellos.
+
+Volvemos á recorrer la garganta de la Hermida, esta vez á la luz de la luna, qué la alumbra con tristísima claridad, asemejando los tajos á gigantescos sepulcros de siglos, donde duermen el sueño eterno las edades pasadas. Pernoctamos en Panes; saludamos de lejos á Unquera, deseando muy buenas noches á los que se albergan en el parador, y pasado el río Nansa y los dos puentes de San Vicente, llegamos á la bifurcación del camino. Preferimos el del interior, y visitamos á Treceño, Cabezón de la Sal, Casar de Periedo, Barcenaciones, Quijas y otros amenos lugares de esta deliciosa, comarca, la más risueña de la Cantabria occidental.
+
+He descrito á grandes rasgos este viaje tan solo por complacer á cariñosos amigos montañeses, y seguro de que no podría en manera alguna reproducir en el lenguaje escrito las bellezas y el inmenso atractivo del país cantábrico. Después de hecha la prueba, siento que mi primera resistencia hubiera flaqueado poniéndome en la tentación de probar fortuna. Tiene la provincia de Santander grandísimo estorbo para escribir acerca de ella, y es que los eminentes literatos montañeses han tratado con singular destreza cuantos elementos atesora, no dejando nada para los intrusos. Esto debe poner gran recelo en el ánimo de todo el que quiera escribir de cosas santanderinas.
+
+La naturaleza y el suelo todo de la Cantabria ha sido descrito con poético y gallardo estilo por el insigne escritor D. Amós de Escalante, y las costumbres rurales y urbanas de tan encantador país, han sido pintadas magistralmente por la inimitable y seductora pluma de D. José María de Pereda, á cuya generosa amistad debo las delicias de este viaje, realizado en su grata compañía, juntamente con la del Sr. D. Andrés Crespo.
+
+En lo relativo á erudición y arqueología montañesa, hay muchos y muy buenos escritos del mismo Escalante, de Asas, de Ríos y Ríos, de Menéndez, de Leguina, Casa-Mena y otros. De modo que para los advenedizos queda muy poco. Bien sé, pues, que no añado nada, absolutamente nada á lo que los montañeses saben de su país, y que muy poco enseño á los extraños que no lo conocen; pero no estaba en mí escoger la prueba de consideración más apropiada á preciosas amistades de aquella tierra, y he tenido que tomar esta que fácilmente se me venía á la mano, y cuyo único valor consiste solo en la gratitud que representa.
+
+Septiembre de 1879.

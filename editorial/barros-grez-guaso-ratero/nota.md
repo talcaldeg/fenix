@@ -1,0 +1,1 @@
+En esta fábula, el narrador invierte la figura del guaso ingenuo que llega a la capital. Se conserva «Guaso» en el título, tal como aparece impreso en 1888. La moraleja se conserva como parte de la sátira histórica, no como una recomendación de conducta.

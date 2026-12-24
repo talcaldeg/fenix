@@ -1,0 +1,1 @@
+La dedicatoria a José Toribio Medina pertenece a esta fábula. Medina es el interlocutor del remate en cursiva: se compara lo que recogió en bibliotecas con el néctar que la abeja convierte en miel. Se conserva la grafía de época en palabras características.

@@ -1,0 +1,5 @@
+Lodoiska Maapaká (Celeste Lassabe), «La Torre Eiffel. Historia verdadera», La Familia, Santiago, Imprenta Cervantes, año I, n.º 17, 15 de abril de 1891, pp. 135–137, y n.º 18, 1 de mayo de 1891, pp. 142–143. Grabados de Jorge Copsey. Biblioteca Nacional de Chile, MC0076147.
+
+Edición íntegra de las dos entregas de La Familia. La primera termina con «Continuará» a mitad del capítulo V; la segunda lo completa antes de pasar al VI. Se conserva la leve variación en las firmas impresas: Lodoisca Maapaká y Lodoiska Maapaká. El subtítulo Historia verdadera es el del relato. Se regularizan las tildes, los signos de apertura y las comillas; se conservan los localismos, las réplicas en habla de época, los cinco versos y las dos versiones del pasaje del diario que lee Panchita. Las iniciales figuradas y dos viñetas se reproducen del facsímil. No se incorporan portadas del periódico, figurines de moda ni una ornamentación floral superpuesta a las columnas.
+
+Texto original de dominio público. Edición digital de Proyecto Fénix bajo CC BY-NC-SA 4.0.

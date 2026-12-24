@@ -22752,6 +22752,2326 @@
    "portada": "img/portadas/ohenry-coles-y-reyes.jpg"
   },
   {
+   "id": "chacon-una-mirada",
+   "idioma": "es",
+   "titulo": "Una mirada",
+   "autor": "A. Ch. (probablemente Andrés Chacón)",
+   "epub": "libros/chacon-una-mirada.epub",
+   "bytes": 443388,
+   "sha": "3eb30aa26d767517dfea48e19fb8b87cd7c4397718b7be6e71d75f12675c4687",
+   "portada": "img/portadas/chacon-una-mirada.jpg"
+  },
+  {
+   "id": "valparaiso-sombrero-vestido",
+   "idioma": "es",
+   "titulo": "El sombrero alto y el vestido bajo",
+   "autor": "A. Villamil",
+   "epub": "libros/valparaiso-sombrero-vestido.epub",
+   "bytes": 362823,
+   "sha": "a36a0f3230089861d149626bf3880b5e5426a994896a2460ba49b8840b6930ba",
+   "portada": "img/portadas/valparaiso-sombrero-vestido.jpg"
+  },
+  {
+   "id": "cifuentes-conferencia-obreros",
+   "idioma": "es",
+   "titulo": "Las asociaciones católicas",
+   "autor": "Abdón Cifuentes Espinosa",
+   "epub": "libros/cifuentes-conferencia-obreros.epub",
+   "bytes": 381246,
+   "sha": "495c2518bca782aeebad2d95c30aa3baea0a9da719f384e648aaae3639fd17cb",
+   "portada": "img/portadas/cifuentes-conferencia-obreros.jpg"
+  },
+  {
+   "id": "pollock-molinero-hombres",
+   "idioma": "es",
+   "titulo": "El molinero y sus hombres",
+   "autor": "Adaptación anónima, B. Pollock (a partir de Isaac Pocock)",
+   "epub": "libros/pollock-molinero-hombres.epub",
+   "bytes": 418784,
+   "sha": "62e42f1b92ef547632b44e385fa81b7322d9b2829471d470232f949f722c8dd2",
+   "portada": "img/portadas/pollock-molinero-hombres.jpg"
+  },
+  {
+   "id": "repplier-el-ocio",
+   "idioma": "es",
+   "titulo": "El ocio",
+   "autor": "Agnes Repplier",
+   "epub": "libros/repplier-el-ocio.epub",
+   "bytes": 441665,
+   "sha": "6334a9506491bdb562d1c77c66f2dd7c0cc53fe4b0ccf89771418a475724594e",
+   "portada": "img/portadas/repplier-el-ocio.jpg"
+  },
+  {
+   "id": "repplier-las-palabras",
+   "idioma": "es",
+   "titulo": "Las palabras",
+   "autor": "Agnes Repplier",
+   "epub": "libros/repplier-las-palabras.epub",
+   "bytes": 410516,
+   "sha": "b0e2661a0d39dae78d4d3f973198e837a2ad86863fada6749ada25ea23b1ea51",
+   "portada": "img/portadas/repplier-las-palabras.jpg"
+  },
+  {
+   "id": "blest-gana-algunos-matrimonios",
+   "idioma": "es",
+   "titulo": "Algunos matrimonios",
+   "autor": "Alberto Blest Gana",
+   "epub": "libros/blest-gana-algunos-matrimonios.epub",
+   "bytes": 418432,
+   "sha": "325f164d6e5e90eb933592ece495ec88290629ed772d8f63a5f015e31c3c72eb",
+   "portada": "img/portadas/blest-gana-algunos-matrimonios.jpg"
+  },
+  {
+   "id": "blest-gana-las-baraturas",
+   "idioma": "es",
+   "titulo": "Las baraturas",
+   "autor": "Alberto Blest Gana",
+   "epub": "libros/blest-gana-las-baraturas.epub",
+   "bytes": 406732,
+   "sha": "e9672ef870d85dd5374ddfd25c9f59324af2679ed3ee0fb43593489af603b292",
+   "portada": "img/portadas/blest-gana-las-baraturas.jpg"
+  },
+  {
+   "id": "blest-gana-las-elecciones",
+   "idioma": "es",
+   "titulo": "Las elecciones",
+   "autor": "Alberto Blest Gana",
+   "epub": "libros/blest-gana-las-elecciones.epub",
+   "bytes": 452561,
+   "sha": "29c4aac0ccd2be286afe658bcd6fc616040ba3af5fb474661f0680d7a2047509",
+   "portada": "img/portadas/blest-gana-las-elecciones.jpg"
+  },
+  {
+   "id": "blest-gana-los-banquetes-patrioticos",
+   "idioma": "es",
+   "titulo": "Los banquetes patrióticos",
+   "autor": "Alberto Blest Gana",
+   "epub": "libros/blest-gana-los-banquetes-patrioticos.epub",
+   "bytes": 423763,
+   "sha": "bff1d71584f3cb274e444600f31af70e0c3dfcabfc2b9be0470d247f1dc729d1",
+   "portada": "img/portadas/blest-gana-los-banquetes-patrioticos.jpg"
+  },
+  {
+   "id": "blest-gana-los-novios",
+   "idioma": "es",
+   "titulo": "Los novios",
+   "autor": "Alberto Blest Gana",
+   "epub": "libros/blest-gana-los-novios.epub",
+   "bytes": 402908,
+   "sha": "b0a5a0d91ddb503745840f6fcb04909fc4e22e2baba64f992e7ac26653b7ff8e",
+   "portada": "img/portadas/blest-gana-los-novios.jpg"
+  },
+  {
+   "id": "blest-gana-los-padres-i-los-padrinos",
+   "idioma": "es",
+   "titulo": "Los padres i los padrinos",
+   "autor": "Alberto Blest Gana",
+   "epub": "libros/blest-gana-los-padres-i-los-padrinos.epub",
+   "bytes": 437547,
+   "sha": "3c85f1a0c6a598db7eb7cb09114c6e4d0ba7f95945b08462a21ef53308a4fa1c",
+   "portada": "img/portadas/blest-gana-los-padres-i-los-padrinos.jpg"
+  },
+  {
+   "id": "blest-gana-los-placeres-de-santiago",
+   "idioma": "es",
+   "titulo": "Los placeres de Santiago",
+   "autor": "Alberto Blest Gana",
+   "epub": "libros/blest-gana-los-placeres-de-santiago.epub",
+   "bytes": 447264,
+   "sha": "5f8d858224b40f153c3c5399089a623bfef1a2e7620713c46c5d732d4ce8ed0b",
+   "portada": "img/portadas/blest-gana-los-placeres-de-santiago.jpg"
+  },
+  {
+   "id": "meynell-sargent",
+   "idioma": "es",
+   "titulo": "Retrato y vida en la pintura de Sargent",
+   "autor": "Alice Meynell",
+   "epub": "libros/meynell-sargent.epub",
+   "bytes": 1897952,
+   "sha": "2303e273870fb29d4582f3355708908c132b39fba26681238484c4b306461611",
+   "portada": "img/portadas/meynell-sargent.jpg"
+  },
+  {
+   "id": "chacon-el-occidente",
+   "idioma": "es",
+   "titulo": "El Occidente",
+   "autor": "Alphonse de Lamartine; versión de Jacinto Chacón",
+   "epub": "libros/chacon-el-occidente.epub",
+   "bytes": 339066,
+   "sha": "35a798b81cc010b4f316b976dee51f4784084d4110915d47d96563762c9525f1",
+   "portada": "img/portadas/chacon-el-occidente.jpg"
+  },
+  {
+   "id": "amalia-nochebuena-en-belen",
+   "idioma": "es",
+   "titulo": "Nochebuena y Navidad en Belén",
+   "autor": "Amalia Errázuriz de Subercaseaux",
+   "epub": "libros/amalia-nochebuena-en-belen.epub",
+   "bytes": 326342,
+   "sha": "fec05d417c7fdfc7860319cb6ada0b87fbaf90cc983675a37aafb704aa85ab0b",
+   "portada": "img/portadas/amalia-nochebuena-en-belen.jpg"
+  },
+  {
+   "id": "solar-canto-de-los-bomberos",
+   "idioma": "es",
+   "titulo": "Canto de los bomberos",
+   "autor": "Amelia Solar de Claro y Fabio de Petris",
+   "epub": "libros/solar-canto-de-los-bomberos.epub",
+   "bytes": 4586787,
+   "sha": "d7f560b9e235610bfb9af533a1a9c4781ac255cec0ad1c423ea68a96c7b7653a",
+   "portada": "img/portadas/solar-canto-de-los-bomberos.jpg"
+  },
+  {
+   "id": "lang-como-fracasar-en-literatura",
+   "idioma": "es",
+   "titulo": "Cómo fracasar en literatura",
+   "autor": "Andrew Lang",
+   "epub": "libros/lang-como-fracasar-en-literatura.epub",
+   "bytes": 469869,
+   "sha": "67d8e7dc1204d6e7773d54395efb2cf8d63ffe34d0a280bfc1afc8eff62d075f",
+   "portada": "img/portadas/lang-como-fracasar-en-literatura.jpg"
+  },
+  {
+   "id": "lang-las-novelas-de-la-senora-radcliffe",
+   "idioma": "es",
+   "titulo": "Las novelas de la señora Radcliffe",
+   "autor": "Andrew Lang",
+   "epub": "libros/lang-las-novelas-de-la-senora-radcliffe.epub",
+   "bytes": 403287,
+   "sha": "5b199229cf9aca63ab434eb22d4b9302199a646a1e87c290f281885d05d4e7b7",
+   "portada": "img/portadas/lang-las-novelas-de-la-senora-radcliffe.jpg"
+  },
+  {
+   "id": "palomino-luisa-roldan",
+   "idioma": "es",
+   "titulo": "Doña Luisa Roldán, eminente escultora",
+   "autor": "Antonio Palomino y Velasco",
+   "epub": "libros/palomino-luisa-roldan.epub",
+   "bytes": 443105,
+   "sha": "7ec2470f1451fe38bf7774e3eac665408e078682f837430f01fc7b927aed87fc",
+   "portada": "img/portadas/palomino-luisa-roldan.jpg"
+  },
+  {
+   "id": "rojas-la-serpiente-agradecida",
+   "idioma": "es",
+   "titulo": "La serpiente agradecida",
+   "autor": "Antonio Rojas; recopilación de Sperata Revillo de Saunière",
+   "epub": "libros/rojas-la-serpiente-agradecida.epub",
+   "bytes": 372004,
+   "sha": "5cf33943bc9423330bc2aaa9f0f81e65e44431259af9c8f0b9df3e1133d0535d",
+   "portada": "img/portadas/rojas-la-serpiente-agradecida.jpg"
+  },
+  {
+   "id": "capmany-antonio-filosofia-de-la-elocuencia",
+   "idioma": "es",
+   "titulo": "Filosofía de la elocuencia",
+   "autor": "Antonio de Capmany",
+   "epub": "libros/capmany-antonio-filosofia-de-la-elocuencia.epub",
+   "bytes": 713722,
+   "sha": "28088afa9cd3e585e0f8e5c077db42dd31557adc9803bca600281782cc6d7dfa",
+   "portada": "img/portadas/capmany-antonio-filosofia-de-la-elocuencia.jpg"
+  },
+  {
+   "id": "donoso-vida-viajes-medina",
+   "idioma": "es",
+   "titulo": "Vida y viajes de un erudito",
+   "autor": "Armando Donoso",
+   "epub": "libros/donoso-vida-viajes-medina.epub",
+   "bytes": 1400991,
+   "sha": "15d60802a6533164ae2199421217f506a98ab96146201d6d34b8ab8451e46e95",
+   "portada": "img/portadas/donoso-vida-viajes-medina.jpg"
+  },
+  {
+   "id": "morrison-en-la-escalera",
+   "idioma": "es",
+   "titulo": "En la escalera",
+   "autor": "Arthur Morrison",
+   "epub": "libros/morrison-en-la-escalera.epub",
+   "bytes": 495054,
+   "sha": "93c6c9911d38675f5eaafae74ed08df149bacf64eb29081f48df526a9cccd7c8",
+   "portada": "img/portadas/morrison-en-la-escalera.jpg"
+  },
+  {
+   "id": "quiller-couch-juan-y-los-fantasmas",
+   "idioma": "es",
+   "titulo": "Juan y los fantasmas",
+   "autor": "Arthur Quiller-Couch",
+   "epub": "libros/quiller-couch-juan-y-los-fantasmas.epub",
+   "bytes": 362810,
+   "sha": "9627be68c50267d2cc57161d28e3be0ee398cb0acaa5dd3c77904a55885c0eba",
+   "portada": "img/portadas/quiller-couch-juan-y-los-fantasmas.jpg"
+  },
+  {
+   "id": "quiller-couch-lastre",
+   "idioma": "es",
+   "titulo": "Lastre",
+   "autor": "Arthur Quiller-Couch",
+   "epub": "libros/quiller-couch-lastre.epub",
+   "bytes": 377678,
+   "sha": "1b967d509faaf100e2ab46bb9aba33fc349d1c03bdcaada1c25749899c0527e5",
+   "portada": "img/portadas/quiller-couch-lastre.jpg"
+  },
+  {
+   "id": "quiller-couch-senior-fellow",
+   "idioma": "es",
+   "titulo": "El más antiguo del colegio",
+   "autor": "Arthur Quiller-Couch",
+   "epub": "libros/quiller-couch-senior-fellow.epub",
+   "bytes": 448770,
+   "sha": "243be7ee7a053ed88be7641dafb47226de720bc796efa886a481db8966aa4efe",
+   "portada": "img/portadas/quiller-couch-senior-fellow.jpg"
+  },
+  {
+   "id": "quiller-couch-tres-fotografias",
+   "idioma": "es",
+   "titulo": "Tres fotografías",
+   "autor": "Arthur Quiller-Couch",
+   "epub": "libros/quiller-couch-tres-fotografias.epub",
+   "bytes": 435389,
+   "sha": "716e7cfbb7704cc29198444244b33743894373c70605fd7f0fe0dbe49977c6ed",
+   "portada": "img/portadas/quiller-couch-tres-fotografias.jpg"
+  },
+  {
+   "id": "quiller-cox-pretyman",
+   "idioma": "es",
+   "titulo": "Cox contra Pretyman",
+   "autor": "Arthur Quiller-Couch",
+   "epub": "libros/quiller-cox-pretyman.epub",
+   "bytes": 532257,
+   "sha": "7ef16846f29f131a10d990b9748e345a457b63265c1ddd68324e3c624219db69",
+   "portada": "img/portadas/quiller-cox-pretyman.jpg"
+  },
+  {
+   "id": "quiller-el-club-de-los-robos",
+   "idioma": "es",
+   "titulo": "El club de los robos",
+   "autor": "Arthur Quiller-Couch",
+   "epub": "libros/quiller-el-club-de-los-robos.epub",
+   "bytes": 405844,
+   "sha": "16188ebb9d05d24a9d2d5b26f916a8a495176389c2864d6b4a85e867dd13116c",
+   "portada": "img/portadas/quiller-el-club-de-los-robos.jpg"
+  },
+  {
+   "id": "prat-iquique-11-mayo",
+   "idioma": "es",
+   "titulo": "Carta desde Iquique a Carmela Carvajal (11 de mayo de 1879)",
+   "autor": "Arturo Prat Chacón",
+   "epub": "libros/prat-iquique-11-mayo.epub",
+   "bytes": 328865,
+   "sha": "d214d91c55ffdf8b5ad36a4c6950e2b954824e4514f6d3fb8f3aefd8768d9b45",
+   "portada": "img/portadas/prat-iquique-11-mayo.jpg"
+  },
+  {
+   "id": "lillo-en-la-rueda",
+   "idioma": "es",
+   "titulo": "En la rueda",
+   "autor": "Baldomero Lillo",
+   "epub": "libros/lillo-en-la-rueda.epub",
+   "bytes": 379329,
+   "sha": "2d39e4eda62c158edfa79eeaf570b8a7794957e8c6ff31a17d0c593cd732c2ce",
+   "portada": "img/portadas/lillo-en-la-rueda.jpg"
+  },
+  {
+   "id": "lillo-la-chascuda",
+   "idioma": "es",
+   "titulo": "La Chascuda",
+   "autor": "Baldomero Lillo",
+   "epub": "libros/lillo-la-chascuda.epub",
+   "bytes": 441457,
+   "sha": "a230c20f167578dc6f9622d13ef52e4b6a49de5fa77a75470533f344ce48b91a",
+   "portada": "img/portadas/lillo-la-chascuda.jpg"
+  },
+  {
+   "id": "galdos-aita-tettauen",
+   "idioma": "es",
+   "titulo": "Aita Tettauen",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-aita-tettauen.epub",
+   "bytes": 697041,
+   "sha": "eb02c33eb8088c5c42c0e34aad13130039abb4d22f95259ddbebfeb20e1fb95c",
+   "portada": "img/portadas/galdos-aita-tettauen.jpg"
+  },
+  {
+   "id": "galdos-amadeo-i",
+   "idioma": "es",
+   "titulo": "Amadeo I",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-amadeo-i.epub",
+   "bytes": 664781,
+   "sha": "c51c0499f75fe5fb96ed28a7827d7bf944eb616e9ea387a6e48f935948b1c4c5",
+   "portada": "img/portadas/galdos-amadeo-i.jpg"
+  },
+  {
+   "id": "galdos-angel-guerra",
+   "idioma": "es",
+   "titulo": "Ángel Guerra",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-angel-guerra.epub",
+   "bytes": 1058942,
+   "sha": "6a78e0f14bc484a17af06aa5fdb9f79b80a35d794ac9b690a1e6869fa34e0668",
+   "portada": "img/portadas/galdos-angel-guerra.jpg"
+  },
+  {
+   "id": "galdos-aquel",
+   "idioma": "es",
+   "titulo": "Aquel",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-aquel.epub",
+   "bytes": 442712,
+   "sha": "f1329048a788c96edb58f6aaece8eb42ac361585f72b0834e87ca610c6945027",
+   "portada": "img/portadas/galdos-aquel.jpg"
+  },
+  {
+   "id": "galdos-bodas-reales",
+   "idioma": "es",
+   "titulo": "Bodas reales",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-bodas-reales.epub",
+   "bytes": 716949,
+   "sha": "aaa6795e208ae9a4529ab8a453f63d20c6ba46c7c6f2b8cf9eb844608debae49",
+   "portada": "img/portadas/galdos-bodas-reales.jpg"
+  },
+  {
+   "id": "galdos-carlos-vi-en-la-rapita",
+   "idioma": "es",
+   "titulo": "Carlos VI en la Rápita",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-carlos-vi-en-la-rapita.epub",
+   "bytes": 593460,
+   "sha": "31e17a582ea9d4ae055a3371ad05f913d78bfcdb9f1431f4ecaba1b760e2d95e",
+   "portada": "img/portadas/galdos-carlos-vi-en-la-rapita.jpg"
+  },
+  {
+   "id": "galdos-celin",
+   "idioma": "es",
+   "titulo": "Celín",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-celin.epub",
+   "bytes": 457673,
+   "sha": "50bc0521ef037a53acd77ed55bb357f8d41d1e183f1561525b581964cd8fd0e6",
+   "portada": "img/portadas/galdos-celin.jpg"
+  },
+  {
+   "id": "galdos-ciudades-viejas-el-toboso",
+   "idioma": "es",
+   "titulo": "Ciudades viejas: El Toboso",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-ciudades-viejas-el-toboso.epub",
+   "bytes": 475246,
+   "sha": "640849be2a1cf68b77610b0d090d98f42256d573a51c70e06dde500726023176",
+   "portada": "img/portadas/galdos-ciudades-viejas-el-toboso.jpg"
+  },
+  {
+   "id": "galdos-cronicas-futuras-de-gran-canaria",
+   "idioma": "es",
+   "titulo": "Crónicas futuras de Gran Canaria",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-cronicas-futuras-de-gran-canaria.epub",
+   "bytes": 473716,
+   "sha": "961777597802aadfdff49ac0720f92ac2162614ca0655b65fe5a67581e5f24fc",
+   "portada": "img/portadas/galdos-cronicas-futuras-de-gran-canaria.jpg"
+  },
+  {
+   "id": "galdos-cuarenta-leguas-por-cantabria",
+   "idioma": "es",
+   "titulo": "Cuarenta leguas por Cantabria",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-cuarenta-leguas-por-cantabria.epub",
+   "bytes": 509561,
+   "sha": "338740bad9ae1a1acefe6cd55039b08299da40e7613747fb868c67ba0e893d7b",
+   "portada": "img/portadas/galdos-cuarenta-leguas-por-cantabria.jpg"
+  },
+  {
+   "id": "galdos-de-cartago-a-sagunto",
+   "idioma": "es",
+   "titulo": "De Cartago a Sagunto",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-de-cartago-a-sagunto.epub",
+   "bytes": 585902,
+   "sha": "c775b35bebb8d469845cda851547ca4c172837662578f1b5a579d0874f7bfadf",
+   "portada": "img/portadas/galdos-de-cartago-a-sagunto.jpg"
+  },
+  {
+   "id": "galdos-de-vuelta-de-italia",
+   "idioma": "es",
+   "titulo": "De vuelta de Italia",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-de-vuelta-de-italia.epub",
+   "bytes": 501717,
+   "sha": "18f6204e60624f34cbb6720c961fb9e58a5a504da47fa3a4d88a8dca4e8f22ca",
+   "portada": "img/portadas/galdos-de-vuelta-de-italia.jpg"
+  },
+  {
+   "id": "galdos-don-ramon-de-la-cruz-y-su-epoca",
+   "idioma": "es",
+   "titulo": "Don Ramón de la Cruz y su época",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-don-ramon-de-la-cruz-y-su-epoca.epub",
+   "bytes": 448000,
+   "sha": "14a2602232ef925568df1d1b576c53d6f059d502cda8d65917f972ff213ac5e6",
+   "portada": "img/portadas/galdos-don-ramon-de-la-cruz-y-su-epoca.jpg"
+  },
+  {
+   "id": "galdos-donde-esta-mi-cabeza",
+   "idioma": "es",
+   "titulo": "¿Dónde está mi cabeza?",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-donde-esta-mi-cabeza.epub",
+   "bytes": 558705,
+   "sha": "88d93d9f21d93ef9b8d330da96ae5ff934772e8a4cda4d211feac761de8bbdb5",
+   "portada": "img/portadas/galdos-donde-esta-mi-cabeza.jpg"
+  },
+  {
+   "id": "galdos-espana-sin-rey",
+   "idioma": "es",
+   "titulo": "España sin rey",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-espana-sin-rey.epub",
+   "bytes": 629622,
+   "sha": "aabd912b8e7ebdea19b67d335f111734c20f1a6a253e05734cdecada03b97d13",
+   "portada": "img/portadas/galdos-espana-sin-rey.jpg"
+  },
+  {
+   "id": "galdos-espana-tragica",
+   "idioma": "es",
+   "titulo": "España trágica",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-espana-tragica.epub",
+   "bytes": 672575,
+   "sha": "9473a86b7c14409ae296f1a5b5da4154ca60fd02255effc4f6b22555619ef849",
+   "portada": "img/portadas/galdos-espana-tragica.jpg"
+  },
+  {
+   "id": "galdos-ferreras",
+   "idioma": "es",
+   "titulo": "Ferreras",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-ferreras.epub",
+   "bytes": 501233,
+   "sha": "f6a002531ce37987064527d0d880766f037af2c7fc54a9c05f53f3662b162d56",
+   "portada": "img/portadas/galdos-ferreras.jpg"
+  },
+  {
+   "id": "galdos-gerona",
+   "idioma": "es",
+   "titulo": "Gerona",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-gerona.epub",
+   "bytes": 622915,
+   "sha": "7b5404b5607b3b72b09899cf95c829d294eefc7aea014534398869799682f927",
+   "portada": "img/portadas/galdos-gerona.jpg"
+  },
+  {
+   "id": "galdos-la-casa-de-shakespeare",
+   "idioma": "es",
+   "titulo": "La casa de Shakespeare",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-la-casa-de-shakespeare.epub",
+   "bytes": 464421,
+   "sha": "1941f7d7f31f0af0ca16c2075ab8ae3e1c956a37ea6da8e03e79de60c04d4f25",
+   "portada": "img/portadas/galdos-la-casa-de-shakespeare.jpg"
+  },
+  {
+   "id": "galdos-la-de-los-tristes-destinos",
+   "idioma": "es",
+   "titulo": "La de los tristes destinos",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-la-de-los-tristes-destinos.epub",
+   "bytes": 625962,
+   "sha": "deb8b2103e33f9af3e02f2bd7967b0d4fa793c154975af0c52e5a4f94307e382",
+   "portada": "img/portadas/galdos-la-de-los-tristes-destinos.jpg"
+  },
+  {
+   "id": "galdos-la-fiera",
+   "idioma": "es",
+   "titulo": "La fiera",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-la-fiera.epub",
+   "bytes": 503685,
+   "sha": "c82db4fe1f8fc7901baaca857881f0dc17a145a4b0ef3798a9436e20055f0867",
+   "portada": "img/portadas/galdos-la-fiera.jpg"
+  },
+  {
+   "id": "galdos-la-mujer-del-filosofo",
+   "idioma": "es",
+   "titulo": "La mujer del filósofo",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-la-mujer-del-filosofo.epub",
+   "bytes": 389689,
+   "sha": "f64d9ce1eed0d317c4e8eb80a98ec60ec96cea531dff1f974187108b1bfacc4f",
+   "portada": "img/portadas/galdos-la-mujer-del-filosofo.jpg"
+  },
+  {
+   "id": "galdos-la-primera-republica",
+   "idioma": "es",
+   "titulo": "La Primera República",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-la-primera-republica.epub",
+   "bytes": 607293,
+   "sha": "9c8d9b76d7136c7bc67bfd008d0273986b0d9601bf90c7b4fe59251ffd187627",
+   "portada": "img/portadas/galdos-la-primera-republica.jpg"
+  },
+  {
+   "id": "galdos-la-razon-de-la-sinrazon",
+   "idioma": "es",
+   "titulo": "La razón de la sinrazón",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-la-razon-de-la-sinrazon.epub",
+   "bytes": 579685,
+   "sha": "11d05bc4db8056ffa6c066188d4779ade19c7d41aba6a776ab39c98f2bf3bc06",
+   "portada": "img/portadas/galdos-la-razon-de-la-sinrazon.jpg"
+  },
+  {
+   "id": "galdos-la-reina-isabel",
+   "idioma": "es",
+   "titulo": "La reina Isabel",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-la-reina-isabel.epub",
+   "bytes": 470363,
+   "sha": "7adac16d4f1b7d1355d6dd436154e95489ce4fea23ede74ccd027e776d6cb4d1",
+   "portada": "img/portadas/galdos-la-reina-isabel.jpg"
+  },
+  {
+   "id": "galdos-la-republica-de-las-letras",
+   "idioma": "es",
+   "titulo": "La República de las Letras",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-la-republica-de-las-letras.epub",
+   "bytes": 519219,
+   "sha": "5cead9ce8b5e833cf06e704a7babb4650499181f5b7dedc07d2f1f0a656d5ea2",
+   "portada": "img/portadas/galdos-la-republica-de-las-letras.jpg"
+  },
+  {
+   "id": "galdos-la-revolucion-de-julio",
+   "idioma": "es",
+   "titulo": "La revolución de julio",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-la-revolucion-de-julio.epub",
+   "bytes": 616027,
+   "sha": "112aebdbd55633dcf2f95f7c6f175f665e993814a2dedc231e75570da4af4ee4",
+   "portada": "img/portadas/galdos-la-revolucion-de-julio.jpg"
+  },
+  {
+   "id": "galdos-la-sombra",
+   "idioma": "es",
+   "titulo": "La sombra",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-la-sombra.epub",
+   "bytes": 474672,
+   "sha": "d4c4a45abe0a295f4edd30b41724d4d84a5bd46604130408ab7020bfb55e0b1f",
+   "portada": "img/portadas/galdos-la-sombra.jpg"
+  },
+  {
+   "id": "galdos-la-vuelta-al-mundo-en-la-numancia",
+   "idioma": "es",
+   "titulo": "La vuelta al mundo en la Numancia",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-la-vuelta-al-mundo-en-la-numancia.epub",
+   "bytes": 590855,
+   "sha": "7ca2799777cee099758fc103de96a937340b437c078d0318b4661e66fb810b90",
+   "portada": "img/portadas/galdos-la-vuelta-al-mundo-en-la-numancia.jpg"
+  },
+  {
+   "id": "galdos-las-tormentas-del-48",
+   "idioma": "es",
+   "titulo": "Las tormentas del 48",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-las-tormentas-del-48.epub",
+   "bytes": 611645,
+   "sha": "7cad2ba8649f276d725ac2132ee85af9f81f81be87e40a89e3c7f28de5809843",
+   "portada": "img/portadas/galdos-las-tormentas-del-48.jpg"
+  },
+  {
+   "id": "galdos-lo-prohibido",
+   "idioma": "es",
+   "titulo": "Lo prohibido",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-lo-prohibido.epub",
+   "bytes": 814765,
+   "sha": "b02f040c717aedc7d03ff44e61712220d4cf2b1d00c0e278087b6b314f6ae3d3",
+   "portada": "img/portadas/galdos-lo-prohibido.jpg"
+  },
+  {
+   "id": "galdos-los-ayacuchos",
+   "idioma": "es",
+   "titulo": "Los Ayacuchos",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-los-ayacuchos.epub",
+   "bytes": 635073,
+   "sha": "da3ac463a0723791fca76c31032f8615cd5afe78e59f066709c5af0dfd5c957c",
+   "portada": "img/portadas/galdos-los-ayacuchos.jpg"
+  },
+  {
+   "id": "galdos-los-condenados",
+   "idioma": "es",
+   "titulo": "Los condenados",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-los-condenados.epub",
+   "bytes": 480123,
+   "sha": "77980e8b755ae138c4e6d3f4caa4bf422ed138f390d023141dc774291ed7d4f7",
+   "portada": "img/portadas/galdos-los-condenados.jpg"
+  },
+  {
+   "id": "galdos-los-duendes-de-la-camarilla",
+   "idioma": "es",
+   "titulo": "Los duendes de la camarilla",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-los-duendes-de-la-camarilla.epub",
+   "bytes": 635435,
+   "sha": "7084b30d7babde117d5a824632dcae878eb2771e2d6829d2d3238abbe257945e",
+   "portada": "img/portadas/galdos-los-duendes-de-la-camarilla.jpg"
+  },
+  {
+   "id": "galdos-madrid-guia-espiritual",
+   "idioma": "es",
+   "titulo": "Madrid",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-madrid-guia-espiritual.epub",
+   "bytes": 462603,
+   "sha": "c405b22c5ffe630831c2a41a8f4eb7e4842aba88013df3d4dffb2cf3fe7a4aca",
+   "portada": "img/portadas/galdos-madrid-guia-espiritual.jpg"
+  },
+  {
+   "id": "galdos-mas-paciencia",
+   "idioma": "es",
+   "titulo": "¿Más paciencia?",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-mas-paciencia.epub",
+   "bytes": 399906,
+   "sha": "0353d23c27d7445ab2ab12077cc63334e480c3aa14265dd657614847dc9747a7",
+   "portada": "img/portadas/galdos-mas-paciencia.jpg"
+  },
+  {
+   "id": "galdos-montes-de-oca",
+   "idioma": "es",
+   "titulo": "Montes de Oca",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-montes-de-oca.epub",
+   "bytes": 724894,
+   "sha": "e581ba483deaba1225adab7861636a64a9f1f4dd59d0d5ac5c1c5333e7774f3b",
+   "portada": "img/portadas/galdos-montes-de-oca.jpg"
+  },
+  {
+   "id": "galdos-narvaez",
+   "idioma": "es",
+   "titulo": "Narváez",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-narvaez.epub",
+   "bytes": 729463,
+   "sha": "d9b6eb9035a7146f3896bc1bd8c7d21aa2feb81400346b076230744de880c051",
+   "portada": "img/portadas/galdos-narvaez.jpg"
+  },
+  {
+   "id": "galdos-necrologia-de-un-prototipo",
+   "idioma": "es",
+   "titulo": "Necrología de un prototipo",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-necrologia-de-un-prototipo.epub",
+   "bytes": 482597,
+   "sha": "0f41f601a64b31e1f41e385a3dfb2a487ab5f906129ae87a028fabf9ba06e579",
+   "portada": "img/portadas/galdos-necrologia-de-un-prototipo.jpg"
+  },
+  {
+   "id": "galdos-odonnell",
+   "idioma": "es",
+   "titulo": "O’Donnell",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-odonnell.epub",
+   "bytes": 628959,
+   "sha": "cdd0b20e5dd103119fa62462ae8a47698ee8c671061f4d1ff48fd1e624c14631",
+   "portada": "img/portadas/galdos-odonnell.jpg"
+  },
+  {
+   "id": "galdos-paco-navarro",
+   "idioma": "es",
+   "titulo": "Paco Navarro",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-paco-navarro.epub",
+   "bytes": 598634,
+   "sha": "688e6dfaa17ee7dc1ccc66c4c74ee2c26c66373ac75a5edc9a05e1c33c908d15",
+   "portada": "img/portadas/galdos-paco-navarro.jpg"
+  },
+  {
+   "id": "galdos-portugal",
+   "idioma": "es",
+   "titulo": "Portugal",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-portugal.epub",
+   "bytes": 405139,
+   "sha": "3dab6a9eb1dbcda57b95f706af4729f101c3cc04095acdac1a36a69b363c9de6",
+   "portada": "img/portadas/galdos-portugal.jpg"
+  },
+  {
+   "id": "galdos-prim",
+   "idioma": "es",
+   "titulo": "Prim",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-prim.epub",
+   "bytes": 689150,
+   "sha": "63c3e7e5fc33e8eb6356d9055f31d55d774855ac9e85390074a7b4b350ee4d9d",
+   "portada": "img/portadas/galdos-prim.jpg"
+  },
+  {
+   "id": "galdos-prologo-a-ninerias",
+   "idioma": "es",
+   "titulo": "Prólogo a Niñerías",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-prologo-a-ninerias.epub",
+   "bytes": 392326,
+   "sha": "ed7b34568cf9199bdf31ffeadf8286e5d5dafdba7af3bb17328897f84fabe787",
+   "portada": "img/portadas/galdos-prologo-a-ninerias.jpg"
+  },
+  {
+   "id": "galdos-rura",
+   "idioma": "es",
+   "titulo": "Rura",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-rura.epub",
+   "bytes": 399888,
+   "sha": "f6202151ad61a9c70473975d2910c1b10c644702b58300764896ffe1c7b33cd0",
+   "portada": "img/portadas/galdos-rura.jpg"
+  },
+  {
+   "id": "galdos-sonemos-alma-sonemos",
+   "idioma": "es",
+   "titulo": "Soñemos, alma, soñemos",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-sonemos-alma-sonemos.epub",
+   "bytes": 475653,
+   "sha": "aa1d32c4503186dbfa4b726a0b7c570f4d7b2d8f8ef1917623d14cc92a802850",
+   "portada": "img/portadas/galdos-sonemos-alma-sonemos.jpg"
+  },
+  {
+   "id": "galdos-theros",
+   "idioma": "es",
+   "titulo": "Theros",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-theros.epub",
+   "bytes": 431107,
+   "sha": "46f212c645e5235a3b2c4f1a85ddd46b938e15251abc06225a2c0b753b73806c",
+   "portada": "img/portadas/galdos-theros.jpg"
+  },
+  {
+   "id": "galdos-tropiquillos",
+   "idioma": "es",
+   "titulo": "Tropiquillos",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-tropiquillos.epub",
+   "bytes": 410807,
+   "sha": "42eb2cdb52f887620e0073f72bad5241d3d44b4a8076cbbacaefe2ea9e1c9eee",
+   "portada": "img/portadas/galdos-tropiquillos.jpg"
+  },
+  {
+   "id": "galdos-una-historia-que-parece-cuento",
+   "idioma": "es",
+   "titulo": "Una historia que parece cuento o un cuento que parece historia",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-una-historia-que-parece-cuento.epub",
+   "bytes": 469746,
+   "sha": "1829b4b0f915ed6f4d620c406932b9b4a6bd77e092725f465a1ee375f4cdcae8",
+   "portada": "img/portadas/galdos-una-historia-que-parece-cuento.jpg"
+  },
+  {
+   "id": "galdos-una-industria-que-vive-de-la-muerte",
+   "idioma": "es",
+   "titulo": "Una industria que vive de la muerte",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-una-industria-que-vive-de-la-muerte.epub",
+   "bytes": 433778,
+   "sha": "16c919e13aa6f22b6219dea8875e533266841218afee442a0a905994d8678e23",
+   "portada": "img/portadas/galdos-una-industria-que-vive-de-la-muerte.jpg"
+  },
+  {
+   "id": "galdos-una-noche-a-bordo",
+   "idioma": "es",
+   "titulo": "Una noche a bordo",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-una-noche-a-bordo.epub",
+   "bytes": 399014,
+   "sha": "baa5d80883cad9d2e3d8b9ba749c65a932694bae4e7adaca88896eddacfd00ce",
+   "portada": "img/portadas/galdos-una-noche-a-bordo.jpg"
+  },
+  {
+   "id": "perez-galdos-benito-la-de-san-quintin",
+   "idioma": "es",
+   "titulo": "La de San Quintín",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/perez-galdos-benito-la-de-san-quintin.epub",
+   "bytes": 487706,
+   "sha": "90009ad756dfbb0b1e934be10dd508e75e7ff606555e28ba001efd7781f44710",
+   "portada": "img/portadas/perez-galdos-benito-la-de-san-quintin.jpg"
+  },
+  {
+   "id": "perez-galdos-benito-la-loca-de-la-casa",
+   "idioma": "es",
+   "titulo": "La loca de la casa",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/perez-galdos-benito-la-loca-de-la-casa.epub",
+   "bytes": 537714,
+   "sha": "01f0e9134e4e8faa3be2de1d351be248ffd0f53ba10a3b8209ae507f180ff778",
+   "portada": "img/portadas/perez-galdos-benito-la-loca-de-la-casa.jpg"
+  },
+  {
+   "id": "perez-galdos-benito-voluntad",
+   "idioma": "es",
+   "titulo": "Voluntad",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/perez-galdos-benito-voluntad.epub",
+   "bytes": 445838,
+   "sha": "67b92485ef38963be6b00dce70e83174f04685e7fce5ae683f7e72b94226c298",
+   "portada": "img/portadas/perez-galdos-benito-voluntad.jpg"
+  },
+  {
+   "id": "vicuna-apuntes-laguna-negra",
+   "idioma": "es",
+   "titulo": "Apuntes e instrucciones del intendente de Santiago",
+   "autor": "Benjamín Vicuña Mackenna",
+   "epub": "libros/vicuna-apuntes-laguna-negra.epub",
+   "bytes": 392505,
+   "sha": "15b834db0048dc05918b3be51e3cdeaa5d09e8ba9ccd4b3a9416e619a320e597",
+   "portada": "img/portadas/vicuna-apuntes-laguna-negra.jpg"
+  },
+  {
+   "id": "vicuna-bibliografia-americana",
+   "idioma": "es",
+   "titulo": "La bibliografía americana en Europa",
+   "autor": "Benjamín Vicuña Mackenna",
+   "epub": "libros/vicuna-bibliografia-americana.epub",
+   "bytes": 463052,
+   "sha": "8cf3ad6ee542a1bc4e40ddb03332dcd8dd6e6d4167dc8f4c41cff1f5652cd5bb",
+   "portada": "img/portadas/vicuna-bibliografia-americana.jpg"
+  },
+  {
+   "id": "vicuna-discurso-tiltil",
+   "idioma": "es",
+   "titulo": "Discurso en Tiltil por Manuel Rodríguez",
+   "autor": "Benjamín Vicuña Mackenna",
+   "epub": "libros/vicuna-discurso-tiltil.epub",
+   "bytes": 346675,
+   "sha": "83f0e15f06c6356703393795e234b28f42417968a28afdd7e13a45d7db345ad5",
+   "portada": "img/portadas/vicuna-discurso-tiltil.jpg"
+  },
+  {
+   "id": "vicuna-elecciones-republica",
+   "idioma": "es",
+   "titulo": "Las elecciones de la República",
+   "autor": "Benjamín Vicuña Mackenna",
+   "epub": "libros/vicuna-elecciones-republica.epub",
+   "bytes": 353265,
+   "sha": "2387326604079770844c8a755dc64d20101446242e7a0a0de39991304404b3fc",
+   "portada": "img/portadas/vicuna-elecciones-republica.jpg"
+  },
+  {
+   "id": "vicuna-fundacion-instituto-nacional",
+   "idioma": "es",
+   "titulo": "Reseña sobre la fundación del Instituto Nacional de Chile",
+   "autor": "Benjamín Vicuña Mackenna",
+   "epub": "libros/vicuna-fundacion-instituto-nacional.epub",
+   "bytes": 562197,
+   "sha": "ded633c9fb631d4ef03a5a6263cd6f6c1c5451478594ae3f8b29149429b8d937",
+   "portada": "img/portadas/vicuna-fundacion-instituto-nacional.jpg"
+  },
+  {
+   "id": "vicuna-historia-archivo-indias",
+   "idioma": "es",
+   "titulo": "La historia de Chile en el Archivo de Indias",
+   "autor": "Benjamín Vicuña Mackenna",
+   "epub": "libros/vicuna-historia-archivo-indias.epub",
+   "bytes": 443639,
+   "sha": "d3c83b5d12d5de48b42bab520c0857994c2b91fb40eb38abffeec3c3ee22e4ef",
+   "portada": "img/portadas/vicuna-historia-archivo-indias.jpg"
+  },
+  {
+   "id": "vicuna-insurreccion-cuba",
+   "idioma": "es",
+   "titulo": "La insurrección de Cuba",
+   "autor": "Benjamín Vicuña Mackenna",
+   "epub": "libros/vicuna-insurreccion-cuba.epub",
+   "bytes": 408269,
+   "sha": "d27036f04cdaebf7654689ca432a3c8d5ab2a25b75b5a2c3cbbe53941420a31c",
+   "portada": "img/portadas/vicuna-insurreccion-cuba.jpg"
+  },
+  {
+   "id": "vicuna-joaquin-carbacho",
+   "idioma": "es",
+   "titulo": "Joaquín Carbacho",
+   "autor": "Benjamín Vicuña Mackenna",
+   "epub": "libros/vicuna-joaquin-carbacho.epub",
+   "bytes": 329037,
+   "sha": "1ccbc99670a42d32b276b5614fa46f0b79aa7bdc7b1e2dfc70a45a5aac58c708",
+   "portada": "img/portadas/vicuna-joaquin-carbacho.jpg"
+  },
+  {
+   "id": "vicuna-jugadores-chile",
+   "idioma": "es",
+   "titulo": "Los jugadores en Chile",
+   "autor": "Benjamín Vicuña Mackenna",
+   "epub": "libros/vicuna-jugadores-chile.epub",
+   "bytes": 398567,
+   "sha": "913e013cf8d2e1eab42966bdafdc2e1e7fed8c61efb4fc2464c61141cbf46afd",
+   "portada": "img/portadas/vicuna-jugadores-chile.jpg"
+  },
+  {
+   "id": "vicuna-portales-montt",
+   "idioma": "es",
+   "titulo": "Portales i Montt",
+   "autor": "Benjamín Vicuña Mackenna",
+   "epub": "libros/vicuna-portales-montt.epub",
+   "bytes": 342606,
+   "sha": "76f22309df766d512c0f0911e7d96e92e30574e2117da2c85b0da9c180196459",
+   "portada": "img/portadas/vicuna-portales-montt.jpg"
+  },
+  {
+   "id": "vicuna-resena-templo-compania",
+   "idioma": "es",
+   "titulo": "Reseña histórica del templo de la Compañía",
+   "autor": "Benjamín Vicuña Mackenna",
+   "epub": "libros/vicuna-resena-templo-compania.epub",
+   "bytes": 333007,
+   "sha": "c6880367a88585ade8c8b4f09681a84f6680d70c85443714ce3d23131bf391b7",
+   "portada": "img/portadas/vicuna-resena-templo-compania.jpg"
+  },
+  {
+   "id": "vicuna-vina-ciudad-de-invierno",
+   "idioma": "es",
+   "titulo": "Viña del Mar como ciudad de invierno",
+   "autor": "Benjamín Vicuña Mackenna",
+   "epub": "libros/vicuna-vina-ciudad-de-invierno.epub",
+   "bytes": 329573,
+   "sha": "0ade2ba656e947f56ad4b0a1b8a6e5182da918048d7451fc7fed9163391011fe",
+   "portada": "img/portadas/vicuna-vina-ciudad-de-invierno.jpg"
+  },
+  {
+   "id": "vicuna-visita-museo-britanico",
+   "idioma": "es",
+   "titulo": "Una visita a la biblioteca del Museo Británico",
+   "autor": "Benjamín Vicuña Mackenna",
+   "epub": "libros/vicuna-visita-museo-britanico.epub",
+   "bytes": 403860,
+   "sha": "5fba21a5e5621c67e967bb54bcd49792b81d3a2554d306a54c3aa6c47f986cb1",
+   "portada": "img/portadas/vicuna-visita-museo-britanico.jpg"
+  },
+  {
+   "id": "matthews-moraleja-teatro",
+   "idioma": "es",
+   "titulo": "Una moraleja del teatro de juguete",
+   "autor": "Brander Matthews",
+   "epub": "libros/matthews-moraleja-teatro.epub",
+   "bytes": 1806952,
+   "sha": "e425a956c3b6a68a2fcf7d11b0a4070e4fc2d4eb4b50baba0560105ed840c3ac",
+   "portada": "img/portadas/matthews-moraleja-teatro.jpg"
+  },
+  {
+   "id": "foz-braulio-vida-de-pedro-saputo",
+   "idioma": "es",
+   "titulo": "Vida de Pedro Saputo",
+   "autor": "Braulio Foz",
+   "epub": "libros/foz-braulio-vida-de-pedro-saputo.epub",
+   "bytes": 669540,
+   "sha": "2147d182e3ae182a4115c619d211bc4cf0b3949dde88ca9aed549015d7a13688",
+   "portada": "img/portadas/foz-braulio-vida-de-pedro-saputo.jpg"
+  },
+  {
+   "id": "harte-las-ruinas-de-san-francisco",
+   "idioma": "es",
+   "titulo": "Las ruinas de San Francisco",
+   "autor": "Bret Harte",
+   "epub": "libros/harte-las-ruinas-de-san-francisco.epub",
+   "bytes": 341205,
+   "sha": "ce9b7c6916194331065d6718036edeb097e8d301a5e1e41faeaf25d640e8658f",
+   "portada": "img/portadas/harte-las-ruinas-de-san-francisco.jpg"
+  },
+  {
+   "id": "harte-regalo-navidad-rupert",
+   "idioma": "es",
+   "titulo": "El regalo de Navidad que recibió Rupert",
+   "autor": "Bret Harte",
+   "epub": "libros/harte-regalo-navidad-rupert.epub",
+   "bytes": 365785,
+   "sha": "c79ab35d682340ce55027dc504926048a8964e971b14a8e2012fde51dd932652",
+   "portada": "img/portadas/harte-regalo-navidad-rupert.jpg"
+  },
+  {
+   "id": "portales-contrata-estanco",
+   "idioma": "es",
+   "titulo": "Contrata sobre estanco de varias especies",
+   "autor": "Caja Nacional de Descuentos y Portales, Cea i Compañía",
+   "epub": "libros/portales-contrata-estanco.epub",
+   "bytes": 427597,
+   "sha": "37df747190a9cacbfec610aed97adc0eaf341b1dbf62d991938686ddd8820b2c",
+   "portada": "img/portadas/portales-contrata-estanco.jpg"
+  },
+  {
+   "id": "lemonnier-navidad-pequeno-violinista",
+   "idioma": "es",
+   "titulo": "La Navidad del pequeño violinista",
+   "autor": "Camille Lemonnier",
+   "epub": "libros/lemonnier-navidad-pequeno-violinista.epub",
+   "bytes": 419695,
+   "sha": "2f7015510637008b329bf263b11833155420c8bcb77ab0035c43055d0b733dec",
+   "portada": "img/portadas/lemonnier-navidad-pequeno-violinista.jpg"
+  },
+  {
+   "id": "henriquez-inocencia-en-el-asilo",
+   "idioma": "es",
+   "titulo": "La inocencia en el asilo de las virtudes",
+   "autor": "Camilo Henríquez",
+   "epub": "libros/henriquez-inocencia-en-el-asilo.epub",
+   "bytes": 469462,
+   "sha": "a7a5a600f41a922fa84eb4f5f8057ea729283b3406f2fd15894e7766676bf107",
+   "portada": "img/portadas/henriquez-inocencia-en-el-asilo.jpg"
+  },
+  {
+   "id": "bello-carlos-el-adios",
+   "idioma": "es",
+   "titulo": "El adiós",
+   "autor": "Carlos Bello Boyland",
+   "epub": "libros/bello-carlos-el-adios.epub",
+   "bytes": 479531,
+   "sha": "4a7601750295d6868b295a198b5418da966f3e1c9735e778085608cf9f95101d",
+   "portada": "img/portadas/bello-carlos-el-adios.jpg"
+  },
+  {
+   "id": "moesta-eclipse-1853",
+   "idioma": "es",
+   "titulo": "Informe sobre el eclipse solar del 30 de noviembre de 1853",
+   "autor": "Carlos Moesta",
+   "epub": "libros/moesta-eclipse-1853.epub",
+   "bytes": 3256693,
+   "sha": "fffce901714b01682737a5e596cda2d5101530020911be1f35bb25020251438f",
+   "portada": "img/portadas/moesta-eclipse-1853.jpg"
+  },
+  {
+   "id": "pezoa-en-el-pesebre",
+   "idioma": "es",
+   "titulo": "En el pesebre",
+   "autor": "Carlos Pezoa Véliz",
+   "epub": "libros/pezoa-en-el-pesebre.epub",
+   "bytes": 384081,
+   "sha": "c99d81e2693f1f0ab1991d21c2023a5a83f00ffa491f922325594a0b0cb40f64",
+   "portada": "img/portadas/pezoa-en-el-pesebre.jpg"
+  },
+  {
+   "id": "pezoa-tarde-en-el-hospital",
+   "idioma": "es",
+   "titulo": "Tarde en el hospital",
+   "autor": "Carlos Pezoa Véliz",
+   "epub": "libros/pezoa-tarde-en-el-hospital.epub",
+   "bytes": 589635,
+   "sha": "7266641fbbf3b296d067361726369017cec1e07bd05139af78eef9e7b5b34984",
+   "portada": "img/portadas/pezoa-tarde-en-el-hospital.jpg"
+  },
+  {
+   "id": "suricalday-cayetano-el-domine-y-el-montero",
+   "idioma": "es",
+   "titulo": "El dómine y el montero",
+   "autor": "Cayetano de Suricalday",
+   "epub": "libros/suricalday-cayetano-el-domine-y-el-montero.epub",
+   "bytes": 506184,
+   "sha": "4bf18385622aae8c17ab8869c40a9a94d615d2e423e6eda2ebbca82be979a435",
+   "portada": "img/portadas/suricalday-cayetano-el-domine-y-el-montero.jpg"
+  },
+  {
+   "id": "lassabe-un-viaje-submarino",
+   "idioma": "es",
+   "titulo": "Un viaje submarino",
+   "autor": "Celeste Lassabe",
+   "epub": "libros/lassabe-un-viaje-submarino.epub",
+   "bytes": 338466,
+   "sha": "46b0c43acb6894f1fbe41562836965c9684c0eb7744d0f2e409a1f7dc40797f8",
+   "portada": "img/portadas/lassabe-un-viaje-submarino.jpg"
+  },
+  {
+   "id": "darwin-elevacion-reciente-costa-de-chile",
+   "idioma": "es",
+   "titulo": "Pruebas de la elevación reciente de la costa de Chile",
+   "autor": "Charles Darwin",
+   "epub": "libros/darwin-elevacion-reciente-costa-de-chile.epub",
+   "bytes": 383230,
+   "sha": "034317f1cf4398d4f2e642517fdb4f12830f56943f9c0062fbeae866171c5e70",
+   "portada": "img/portadas/darwin-elevacion-reciente-costa-de-chile.jpg"
+  },
+  {
+   "id": "dickens-cartas-de-limosna",
+   "idioma": "es",
+   "titulo": "El escritor de cartas de limosna",
+   "autor": "Charles Dickens",
+   "epub": "libros/dickens-cartas-de-limosna.epub",
+   "bytes": 399385,
+   "sha": "4d968e8ce3358e8a9f18c3a6aefa60bb133f1c3d574162460b6e7cc56588d8cb",
+   "portada": "img/portadas/dickens-cartas-de-limosna.jpg"
+  },
+  {
+   "id": "dickens-el-oficio-de-pegar-carteles",
+   "idioma": "es",
+   "titulo": "El oficio de pegar carteles",
+   "autor": "Charles Dickens",
+   "epub": "libros/dickens-el-oficio-de-pegar-carteles.epub",
+   "bytes": 422626,
+   "sha": "ea81e24304b3eabbd1274e45f27936c91f6f52406ca814f81a350d25c38d7353",
+   "portada": "img/portadas/dickens-el-oficio-de-pegar-carteles.jpg"
+  },
+  {
+   "id": "dickens-escena-nocturna",
+   "idioma": "es",
+   "titulo": "Una escena nocturna en Londres",
+   "autor": "Charles Dickens",
+   "epub": "libros/dickens-escena-nocturna.epub",
+   "bytes": 378022,
+   "sha": "c2e82f2dffb6497ea2af3f5e4aa6f06f6b957db51f9ae2fd254accd0d505d746",
+   "portada": "img/portadas/dickens-escena-nocturna.jpg"
+  },
+  {
+   "id": "dickens-historia-de-nadie",
+   "idioma": "es",
+   "titulo": "La historia de Nadie",
+   "autor": "Charles Dickens",
+   "epub": "libros/dickens-historia-de-nadie.epub",
+   "bytes": 374779,
+   "sha": "349e907bf2bee6da67eb3aa673c0b0b07cb5e47f694e7ac64b8586735143ce28",
+   "portada": "img/portadas/dickens-historia-de-nadie.jpg"
+  },
+  {
+   "id": "dickens-nuestro-balneario-ingles",
+   "idioma": "es",
+   "titulo": "Nuestro balneario inglés",
+   "autor": "Charles Dickens",
+   "epub": "libros/dickens-nuestro-balneario-ingles.epub",
+   "bytes": 404153,
+   "sha": "9d72151d9901e3e3ced2c8955e1b30fb77f6858a897523953d3c89995fd1755c",
+   "portada": "img/portadas/dickens-nuestro-balneario-ingles.jpg"
+  },
+  {
+   "id": "dickens-nuestro-honorable-amigo",
+   "idioma": "es",
+   "titulo": "Nuestro honorable amigo",
+   "autor": "Charles Dickens",
+   "epub": "libros/dickens-nuestro-honorable-amigo.epub",
+   "bytes": 523091,
+   "sha": "032b078daece746784e37ffb448fbe3b1982b8cdbbbde5234bc14f1a5783bdcb",
+   "portada": "img/portadas/dickens-nuestro-honorable-amigo.jpg"
+  },
+  {
+   "id": "lamb-bendecir-mesa",
+   "idioma": "es",
+   "titulo": "Bendecir la mesa",
+   "autor": "Charles Lamb",
+   "epub": "libros/lamb-bendecir-mesa.epub",
+   "bytes": 353542,
+   "sha": "81847957ccb5491f4fb7f1bc70688882fd7d3b0b9c8a8eab8efe5d47e7fd698f",
+   "portada": "img/portadas/lamb-bendecir-mesa.jpg"
+  },
+  {
+   "id": "lamb-senora-battle",
+   "idioma": "es",
+   "titulo": "Lo que opinaba la señora Battle del whist",
+   "autor": "Charles Lamb",
+   "epub": "libros/lamb-senora-battle.epub",
+   "bytes": 362404,
+   "sha": "c763ea9e367b08c59459acff1710c78df5f1a152d06e21c3a9e3af933d21c19e",
+   "portada": "img/portadas/lamb-senora-battle.jpg"
+  },
+  {
+   "id": "stoddard-comicos-stratford",
+   "idioma": "es",
+   "titulo": "Los cómicos ambulantes de Stratford",
+   "autor": "Charles Warren Stoddard",
+   "epub": "libros/stoddard-comicos-stratford.epub",
+   "bytes": 404309,
+   "sha": "9cbfe3ca5f0245da3a51f08a37a1fc9a07a6cc410f12832ecb43931a42cb7bae",
+   "portada": "img/portadas/stoddard-comicos-stratford.jpg"
+  },
+  {
+   "id": "valdes-don-manuel-rodriguez",
+   "idioma": "es",
+   "titulo": "Don Manuel Rodríguez",
+   "autor": "Cristóbal Valdés Ugalde",
+   "epub": "libros/valdes-don-manuel-rodriguez.epub",
+   "bytes": 435396,
+   "sha": "6a435e74638241616d0c3ec1ccc934cacea12e684680d789e8d5ce751e7d8650",
+   "portada": "img/portadas/valdes-don-manuel-rodriguez.jpg"
+  },
+  {
+   "id": "valdes-los-dos-punales",
+   "idioma": "es",
+   "titulo": "Los dos puñales",
+   "autor": "Cristóbal Valdés Ugalde",
+   "epub": "libros/valdes-los-dos-punales.epub",
+   "bytes": 390537,
+   "sha": "b72156f44cccebda496d800f0c2e00fa9631b35bb4cef91cd2129df96e37797a",
+   "portada": "img/portadas/valdes-los-dos-punales.jpg"
+  },
+  {
+   "id": "barros-caballero-huaso",
+   "idioma": "es",
+   "titulo": "El Caballero i el Huaso",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-caballero-huaso.epub",
+   "bytes": 538400,
+   "sha": "82dc89232b072ecdee5fe39da1888dd580574dcb1b3c0a7ea474c897f69ec3e4",
+   "portada": "img/portadas/barros-caballero-huaso.jpg"
+  },
+  {
+   "id": "barros-grez-abeja-mariposa",
+   "idioma": "es",
+   "titulo": "La Abeja i la Mariposa",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-abeja-mariposa.epub",
+   "bytes": 378519,
+   "sha": "80b4a1a2aacc76d164e09f7a4de0a9dd41d18f1ed80a9d63c7b672b711330662",
+   "portada": "img/portadas/barros-grez-abeja-mariposa.jpg"
+  },
+  {
+   "id": "barros-grez-acequia-canal-rio",
+   "idioma": "es",
+   "titulo": "La Acequia, el Canal, el Río, los Afluentes, la Nieve, la Nube, el Mar i Júpiter",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-acequia-canal-rio.epub",
+   "bytes": 347667,
+   "sha": "6102805707fa8c34929bcc0ef4ea6343b01bbd4f7836a041729519ba5f9c2b44",
+   "portada": "img/portadas/barros-grez-acequia-canal-rio.jpg"
+  },
+  {
+   "id": "barros-grez-arrepentimiento-borracho",
+   "idioma": "es",
+   "titulo": "El arrepentimiento de un Borracho",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-arrepentimiento-borracho.epub",
+   "bytes": 354584,
+   "sha": "4492dd74382a9825fe7df4433db1150d7e23febad4bc6a08731ea007f945a9f3",
+   "portada": "img/portadas/barros-grez-arrepentimiento-borracho.jpg"
+  },
+  {
+   "id": "barros-grez-arrieros-recua",
+   "idioma": "es",
+   "titulo": "Los Arrieros i la Recua",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-arrieros-recua.epub",
+   "bytes": 419888,
+   "sha": "5d94cbb650bbeaddb34d2d3d76db2c4cbcf25a959b8b0dc42057f41a894988c3",
+   "portada": "img/portadas/barros-grez-arrieros-recua.jpg"
+  },
+  {
+   "id": "barros-grez-buei-amo",
+   "idioma": "es",
+   "titulo": "El Buei i su Amo",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-buei-amo.epub",
+   "bytes": 339195,
+   "sha": "85ce90b6374378dead7acca7347d2ec26f85222eb33b2b5cfaac12a88077997c",
+   "portada": "img/portadas/barros-grez-buei-amo.jpg"
+  },
+  {
+   "id": "barros-grez-burro-y-molinero",
+   "idioma": "es",
+   "titulo": "El Burro i el Molinero",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-burro-y-molinero.epub",
+   "bytes": 407681,
+   "sha": "5afe6c969502fe6684d8f476ed24817142caade549e800b540615524e30cd32f",
+   "portada": "img/portadas/barros-grez-burro-y-molinero.jpg"
+  },
+  {
+   "id": "barros-grez-caballo-camello",
+   "idioma": "es",
+   "titulo": "El Caballo i el Camello",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-caballo-camello.epub",
+   "bytes": 349611,
+   "sha": "6d27d35c8e383063cb44d191adc26684c5336f5d87f51cc1b6a765f518f851eb",
+   "portada": "img/portadas/barros-grez-caballo-camello.jpg"
+  },
+  {
+   "id": "barros-grez-cardenal-pardal",
+   "idioma": "es",
+   "titulo": "El Cardenal i el Pardal",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-cardenal-pardal.epub",
+   "bytes": 304715,
+   "sha": "1627af04eaf925b4fe915939af5e795b91d93b9afd2d0358a557ae3d5d693e7d",
+   "portada": "img/portadas/barros-grez-cardenal-pardal.jpg"
+  },
+  {
+   "id": "barros-grez-castellana-caballero",
+   "idioma": "es",
+   "titulo": "La Castellana i el Caballero",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-castellana-caballero.epub",
+   "bytes": 410102,
+   "sha": "0aece11048f83f074809640449be6311621847257589f5ecb35458759ded2720",
+   "portada": "img/portadas/barros-grez-castellana-caballero.jpg"
+  },
+  {
+   "id": "barros-grez-cernicalo",
+   "idioma": "es",
+   "titulo": "El Cernícalo, la Lagartija i el Aguila",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-cernicalo.epub",
+   "bytes": 340278,
+   "sha": "ebac83b576ce6a88dc9500739f3d5bd29982f47ba1523f84370d2116c72987a5",
+   "portada": "img/portadas/barros-grez-cernicalo.jpg"
+  },
+  {
+   "id": "barros-grez-chalupa-timon",
+   "idioma": "es",
+   "titulo": "La Chalupa i el Timón",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-chalupa-timon.epub",
+   "bytes": 348639,
+   "sha": "3c4d4590076cd7d133e22692d7a9dd6fa95be91976870e48107ba7519547b0f3",
+   "portada": "img/portadas/barros-grez-chalupa-timon.jpg"
+  },
+  {
+   "id": "barros-grez-ciervo-asno",
+   "idioma": "es",
+   "titulo": "El Ciervo i el Asno",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-ciervo-asno.epub",
+   "bytes": 350012,
+   "sha": "8f6d105c5a3bb7d9a0cd216a077eb28f6e5696c95c688857c31c46d23879ffa2",
+   "portada": "img/portadas/barros-grez-ciervo-asno.jpg"
+  },
+  {
+   "id": "barros-grez-ciervo-temeroso",
+   "idioma": "es",
+   "titulo": "El Ciervo temeroso",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-ciervo-temeroso.epub",
+   "bytes": 448525,
+   "sha": "187ac0fd6d6d3ec3ed52491360cd575bb7cf61c957f0db660c5ab724d776a313",
+   "portada": "img/portadas/barros-grez-ciervo-temeroso.jpg"
+  },
+  {
+   "id": "barros-grez-condor-lechuza",
+   "idioma": "es",
+   "titulo": "El Cóndor i la Lechuza",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-condor-lechuza.epub",
+   "bytes": 402571,
+   "sha": "67366867d6bc1f5e0e5962de716591191b314ebd53bbbdbd53296e79d89b9c45",
+   "portada": "img/portadas/barros-grez-condor-lechuza.jpg"
+  },
+  {
+   "id": "barros-grez-creso-dodona",
+   "idioma": "es",
+   "titulo": "Creso i el Oráculo de Dodona",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-creso-dodona.epub",
+   "bytes": 353766,
+   "sha": "07a38d6b5e58ded022f6118c52f0402cd7b441403fc3a8dcd6c0a78efb6e9966",
+   "portada": "img/portadas/barros-grez-creso-dodona.jpg"
+  },
+  {
+   "id": "barros-grez-despachero-y-cajista",
+   "idioma": "es",
+   "titulo": "El Despachero i el Cajista",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-despachero-y-cajista.epub",
+   "bytes": 498966,
+   "sha": "58ccc7d2a1698b75da4df94753133b1d4878e5b5a5974363db4361582f553960",
+   "portada": "img/portadas/barros-grez-despachero-y-cajista.jpg"
+  },
+  {
+   "id": "barros-grez-divinizacion-humana",
+   "idioma": "es",
+   "titulo": "La divinización humana",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-divinizacion-humana.epub",
+   "bytes": 372112,
+   "sha": "8bd3e7cf1de39e73e665ad8d8ef45e6d334df03bd1ba21a48c99b8c514130ba9",
+   "portada": "img/portadas/barros-grez-divinizacion-humana.jpg"
+  },
+  {
+   "id": "barros-grez-dos-criticos",
+   "idioma": "es",
+   "titulo": "El Crítico que no había leído y El Crítico que había leído",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-dos-criticos.epub",
+   "bytes": 381359,
+   "sha": "983827a4626d69ddfab315e4ed121b21b4f0fbc1ea420797aeb658ea681ff0fd",
+   "portada": "img/portadas/barros-grez-dos-criticos.jpg"
+  },
+  {
+   "id": "barros-grez-dos-gallos",
+   "idioma": "es",
+   "titulo": "Los dos Gallos",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-dos-gallos.epub",
+   "bytes": 377016,
+   "sha": "982a96b717a340d563dbc6981e1d34001fd46df6928b3f9642b3b98d261f5655",
+   "portada": "img/portadas/barros-grez-dos-gallos.jpg"
+  },
+  {
+   "id": "barros-grez-dos-lenadores",
+   "idioma": "es",
+   "titulo": "Los dos Leñadores",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-dos-lenadores.epub",
+   "bytes": 385460,
+   "sha": "b6f2c331c8ba6e294c185942eeb08a635f80cedb282a6bcb512be830d9fbe01d",
+   "portada": "img/portadas/barros-grez-dos-lenadores.jpg"
+  },
+  {
+   "id": "barros-grez-dos-machos-burro",
+   "idioma": "es",
+   "titulo": "Los dos Machos i el Burro",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-dos-machos-burro.epub",
+   "bytes": 381535,
+   "sha": "95425d7f88815f21eb8e5f6149a7e89e163621948efa6bfb11d6bdc90b9fdf44",
+   "portada": "img/portadas/barros-grez-dos-machos-burro.jpg"
+  },
+  {
+   "id": "barros-grez-dos-manos",
+   "idioma": "es",
+   "titulo": "Las dos Manos",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-dos-manos.epub",
+   "bytes": 343244,
+   "sha": "d1df1f7473c7a60d654904fb2f37674ca413cfb077b8a33b7b3ff6a7def601d9",
+   "portada": "img/portadas/barros-grez-dos-manos.jpg"
+  },
+  {
+   "id": "barros-grez-dos-solicitantes",
+   "idioma": "es",
+   "titulo": "Los dos Solicitantes i la Dama",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-dos-solicitantes.epub",
+   "bytes": 322013,
+   "sha": "fb01fbc1c82e1bf700566d5212985f868b309fa6848444e35bef77e02bc8d943",
+   "portada": "img/portadas/barros-grez-dos-solicitantes.jpg"
+  },
+  {
+   "id": "barros-grez-el-enganado",
+   "idioma": "es",
+   "titulo": "El Engañado",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-el-enganado.epub",
+   "bytes": 314822,
+   "sha": "d167a7de31242bca5deb54d470f2881624bb9c0c635a9938515b50426a8fb3cd",
+   "portada": "img/portadas/barros-grez-el-enganado.jpg"
+  },
+  {
+   "id": "barros-grez-el-zorzal",
+   "idioma": "es",
+   "titulo": "El Zorzal",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-el-zorzal.epub",
+   "bytes": 388608,
+   "sha": "ed586c6bb7f887aac27ca82939a9fcea3bd2ad1c06d3c9bf3be1111df0fe4f5c",
+   "portada": "img/portadas/barros-grez-el-zorzal.jpg"
+  },
+  {
+   "id": "barros-grez-embustero-mujer",
+   "idioma": "es",
+   "titulo": "El Embustero i su Mujer",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-embustero-mujer.epub",
+   "bytes": 336330,
+   "sha": "e7731193db7279ca83e008e4f3f63564f974d82b3643b12caf3f82c60a4e16d0",
+   "portada": "img/portadas/barros-grez-embustero-mujer.jpg"
+  },
+  {
+   "id": "barros-grez-escultor-aprendiz",
+   "idioma": "es",
+   "titulo": "El Escultor i el Aprendiz",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-escultor-aprendiz.epub",
+   "bytes": 304142,
+   "sha": "dd2d40d506b0fbbbc9ab40c757848b0e53c8a40cb5cf8ab923f5e10f1d420e3b",
+   "portada": "img/portadas/barros-grez-escultor-aprendiz.jpg"
+  },
+  {
+   "id": "barros-grez-estampas-sacristan",
+   "idioma": "es",
+   "titulo": "El Vendedor de estampas i el Sacristan",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-estampas-sacristan.epub",
+   "bytes": 387783,
+   "sha": "3da564be3569242c66248ef2851301a3dd4944c9d978987b7dda30817a475ff5",
+   "portada": "img/portadas/barros-grez-estampas-sacristan.jpg"
+  },
+  {
+   "id": "barros-grez-estudiante-obispo",
+   "idioma": "es",
+   "titulo": "El Estudiante i el Obispo",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-estudiante-obispo.epub",
+   "bytes": 338268,
+   "sha": "0d80074aea649ed12b7f9a7e6440dd816ee14b821a72e0d7b2b2b2b49f2b5d8c",
+   "portada": "img/portadas/barros-grez-estudiante-obispo.jpg"
+  },
+  {
+   "id": "barros-grez-excelencia-de-la-necedad",
+   "idioma": "es",
+   "titulo": "Excelencia de la necedad humana",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-excelencia-de-la-necedad.epub",
+   "bytes": 430170,
+   "sha": "bc33c8a5f8340caeea5a7f94c0e25280c42b548cd34c08ec30010d4aff030827",
+   "portada": "img/portadas/barros-grez-excelencia-de-la-necedad.jpg"
+  },
+  {
+   "id": "barros-grez-familia-camello",
+   "idioma": "es",
+   "titulo": "La familia árabe i su Camello",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-familia-camello.epub",
+   "bytes": 418924,
+   "sha": "37282e9e7503a8001d436e1d256f3d21a4ebfbd42aeab2a4e0004e5daa34506e",
+   "portada": "img/portadas/barros-grez-familia-camello.jpg"
+  },
+  {
+   "id": "barros-grez-fe-caridad-espada",
+   "idioma": "es",
+   "titulo": "La Fe, la Caridad, la Esperanza i la Espada",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-fe-caridad-espada.epub",
+   "bytes": 331928,
+   "sha": "93125991bb6f2fe3294ca0d220e9e2dd3b7d6cd764a20cb64e1048d8296908a4",
+   "portada": "img/portadas/barros-grez-fe-caridad-espada.jpg"
+  },
+  {
+   "id": "barros-grez-filosofo-ateo",
+   "idioma": "es",
+   "titulo": "El Filósofo i el Ateo",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-filosofo-ateo.epub",
+   "bytes": 347587,
+   "sha": "dc828657fceb992b8c9181c45955d724e04b8facce1f5d7ff12d959899054433",
+   "portada": "img/portadas/barros-grez-filosofo-ateo.jpg"
+  },
+  {
+   "id": "barros-grez-fuelles",
+   "idioma": "es",
+   "titulo": "El que movía los fuelles",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-fuelles.epub",
+   "bytes": 328266,
+   "sha": "961948f2db147b91e952032df2b033120459afbbc65b6edc380db282bc3c75b2",
+   "portada": "img/portadas/barros-grez-fuelles.jpg"
+  },
+  {
+   "id": "barros-grez-globo-aerostatico",
+   "idioma": "es",
+   "titulo": "El globo aerostático",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-globo-aerostatico.epub",
+   "bytes": 403204,
+   "sha": "611d9c3e0a4ebf84956b640e04abdfe65a5cf811b088d58ccbfd48619deef6ce",
+   "portada": "img/portadas/barros-grez-globo-aerostatico.jpg"
+  },
+  {
+   "id": "barros-grez-gozque-asno",
+   "idioma": "es",
+   "titulo": "El Gozque i el Asno",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-gozque-asno.epub",
+   "bytes": 352534,
+   "sha": "f4a230f53de0fd974674e7a9f0a160335fddbbe7011672fa1978a3a8232925b6",
+   "portada": "img/portadas/barros-grez-gozque-asno.jpg"
+  },
+  {
+   "id": "barros-grez-guaso-ratero",
+   "idioma": "es",
+   "titulo": "El Guaso i el Ratero",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-guaso-ratero.epub",
+   "bytes": 396056,
+   "sha": "e528eb370b498cc732d2c82eff87a3ba1cb8f1567b15e335b36960d11c16f638",
+   "portada": "img/portadas/barros-grez-guaso-ratero.jpg"
+  },
+  {
+   "id": "barros-grez-hombre-escalera",
+   "idioma": "es",
+   "titulo": "El Hombre i la Escalera",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-hombre-escalera.epub",
+   "bytes": 334179,
+   "sha": "6e0962e7cada0a1d4f0959f27f98786a49e316bdec48f584674a52ce9194825c",
+   "portada": "img/portadas/barros-grez-hombre-escalera.jpg"
+  },
+  {
+   "id": "barros-grez-juan-calancha",
+   "idioma": "es",
+   "titulo": "Juan Calancha i Pancho",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-juan-calancha.epub",
+   "bytes": 405118,
+   "sha": "529eec691067922acd7c299902586950216f23f8b77c8418f074afbc86c6ef9c",
+   "portada": "img/portadas/barros-grez-juan-calancha.jpg"
+  },
+  {
+   "id": "barros-grez-jumento-presidente",
+   "idioma": "es",
+   "titulo": "El Jumento Presidente",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-jumento-presidente.epub",
+   "bytes": 446671,
+   "sha": "812daf4f34114fa9af1f5bca589eaf39a9ffe35d81ce4d35ce8b3b0cfaf284eb",
+   "portada": "img/portadas/barros-grez-jumento-presidente.jpg"
+  },
+  {
+   "id": "barros-grez-kongreso-letras",
+   "idioma": "es",
+   "titulo": "El Kongreso de las Letras",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-kongreso-letras.epub",
+   "bytes": 387322,
+   "sha": "87a1b9e1d06d311b56d4ce78e47fd6e5028addffd607d51cd61cce96cc3c68e1",
+   "portada": "img/portadas/barros-grez-kongreso-letras.jpg"
+  },
+  {
+   "id": "barros-grez-la-mentira",
+   "idioma": "es",
+   "titulo": "La Mentira",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-la-mentira.epub",
+   "bytes": 336911,
+   "sha": "11254461e71afabf918e5599b25d82bc649142df86e614ddf98af6c9f6f522a2",
+   "portada": "img/portadas/barros-grez-la-mentira.jpg"
+  },
+  {
+   "id": "barros-grez-labriego-mujer",
+   "idioma": "es",
+   "titulo": "El Labriego i su Mujer",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-labriego-mujer.epub",
+   "bytes": 356343,
+   "sha": "29892a73b69f45821272757c4f4a7ec54dd36549c820d3d1d21f2a5ff4e38389",
+   "portada": "img/portadas/barros-grez-labriego-mujer.jpg"
+  },
+  {
+   "id": "barros-grez-las-matas-de-zapallo",
+   "idioma": "es",
+   "titulo": "Las Matas de Zapallo",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-las-matas-de-zapallo.epub",
+   "bytes": 333375,
+   "sha": "7221214e762c77304b937255ff1db372e345c0177d3ebdb6729619ff29ccb1b6",
+   "portada": "img/portadas/barros-grez-las-matas-de-zapallo.jpg"
+  },
+  {
+   "id": "barros-grez-lengua-periodismo",
+   "idioma": "es",
+   "titulo": "La Lengua i el Periodismo",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-lengua-periodismo.epub",
+   "bytes": 385176,
+   "sha": "37fa7b169f571be04edbb2cfeec6e58dd62cda784c81b4701de7f5335e15efb0",
+   "portada": "img/portadas/barros-grez-lengua-periodismo.jpg"
+  },
+  {
+   "id": "barros-grez-leon-ambicioso",
+   "idioma": "es",
+   "titulo": "El León ambicioso",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-leon-ambicioso.epub",
+   "bytes": 383031,
+   "sha": "ba593692e239b6377e49fc4d7874ee1b0f8af583569bdcf74e7a06f23c3a1946",
+   "portada": "img/portadas/barros-grez-leon-ambicioso.jpg"
+  },
+  {
+   "id": "barros-grez-liebre-ciervo-perros",
+   "idioma": "es",
+   "titulo": "La Liebre el Ciervo i los Perros",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-liebre-ciervo-perros.epub",
+   "bytes": 462354,
+   "sha": "26e4c72d5b6bb23cb4ce0395f48ef544ab15721318f64de12413c17d98a599e8",
+   "portada": "img/portadas/barros-grez-liebre-ciervo-perros.jpg"
+  },
+  {
+   "id": "barros-grez-lobo-de-privado",
+   "idioma": "es",
+   "titulo": "El Lobo de privado",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-lobo-de-privado.epub",
+   "bytes": 308821,
+   "sha": "6d78c0bd9687d69ff76018ccd9e83b841ccb9c21ae04b9870f9e0ccfa04d95b5",
+   "portada": "img/portadas/barros-grez-lobo-de-privado.jpg"
+  },
+  {
+   "id": "barros-grez-loco-atrapar-estrella",
+   "idioma": "es",
+   "titulo": "El Loco que quiso atrapar la estrella",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-loco-atrapar-estrella.epub",
+   "bytes": 517310,
+   "sha": "6958b583e7f41100a516e0b0397fd01342f3eed6cf1c08cee4319c6221e877c7",
+   "portada": "img/portadas/barros-grez-loco-atrapar-estrella.jpg"
+  },
+  {
+   "id": "barros-grez-loco-necio-habil",
+   "idioma": "es",
+   "titulo": "El loco necio i el loco hábil",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-loco-necio-habil.epub",
+   "bytes": 366031,
+   "sha": "08a870ac1eca1be705d2e5e460fe9cda1f0e4a3338960938a2978db245bc4723",
+   "portada": "img/portadas/barros-grez-loco-necio-habil.jpg"
+  },
+  {
+   "id": "barros-grez-los-libros",
+   "idioma": "es",
+   "titulo": "Los Libros",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-los-libros.epub",
+   "bytes": 351894,
+   "sha": "bf453fc9fa258aa32f9c0b91cb2707289651301bce9ebed2453141af0189747c",
+   "portada": "img/portadas/barros-grez-los-libros.jpg"
+  },
+  {
+   "id": "barros-grez-maestro-baile",
+   "idioma": "es",
+   "titulo": "El Maestro de baile",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-maestro-baile.epub",
+   "bytes": 359557,
+   "sha": "920eace927efb6b30e1b13b8530a72541c05c7d2ce24b63ad70ee45d963b47d1",
+   "portada": "img/portadas/barros-grez-maestro-baile.jpg"
+  },
+  {
+   "id": "barros-grez-marrana-arbol",
+   "idioma": "es",
+   "titulo": "La Marrana i el Árbol",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-marrana-arbol.epub",
+   "bytes": 482921,
+   "sha": "93d027b7f33ee81b46d93cf909a4e17fc516a8bfe7e780a03efa26f0c3cb56b5",
+   "portada": "img/portadas/barros-grez-marrana-arbol.jpg"
+  },
+  {
+   "id": "barros-grez-momo-venus",
+   "idioma": "es",
+   "titulo": "Momo i Venus",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-momo-venus.epub",
+   "bytes": 425226,
+   "sha": "6e7baf2ab0b81d67c88d4a5115c67a9239194ebb4edf63d4a2bea49b745abcb9",
+   "portada": "img/portadas/barros-grez-momo-venus.jpg"
+  },
+  {
+   "id": "barros-grez-monarquismo",
+   "idioma": "es",
+   "titulo": "El Monarquismo disfrazado",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-monarquismo.epub",
+   "bytes": 381072,
+   "sha": "cb86d26dba6c892d2df490b77dc5d07b3cdb686015096db2b53b97dfe7828991",
+   "portada": "img/portadas/barros-grez-monarquismo.jpg"
+  },
+  {
+   "id": "barros-grez-monologo-dos",
+   "idioma": "es",
+   "titulo": "El monólogo entre los dos",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-monologo-dos.epub",
+   "bytes": 368432,
+   "sha": "7f45a426e069e031ce11267340ac6f390df62779968cf0958c81893ecf347143",
+   "portada": "img/portadas/barros-grez-monologo-dos.jpg"
+  },
+  {
+   "id": "barros-grez-mujer-de-lot",
+   "idioma": "es",
+   "titulo": "La mujer de Lot",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-mujer-de-lot.epub",
+   "bytes": 349323,
+   "sha": "11145b7647c693ce91d71bfa406d858d57d7c3eeec8fc13f9d7c8c395b663534",
+   "portada": "img/portadas/barros-grez-mujer-de-lot.jpg"
+  },
+  {
+   "id": "barros-grez-naturaleza-arte",
+   "idioma": "es",
+   "titulo": "La Naturaleza i el Arte",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-naturaleza-arte.epub",
+   "bytes": 378768,
+   "sha": "9ac575e7fa7415e84957d0f93049cf072bd8b6a6f839c82347a4217586a9b400",
+   "portada": "img/portadas/barros-grez-naturaleza-arte.jpg"
+  },
+  {
+   "id": "barros-grez-nina-vieja",
+   "idioma": "es",
+   "titulo": "La Niña i la Vieja",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-nina-vieja.epub",
+   "bytes": 387574,
+   "sha": "4398ba32e045b9356e3354de464c499be0da8f3912102748cad1465d75cbd74d",
+   "portada": "img/portadas/barros-grez-nina-vieja.jpg"
+  },
+  {
+   "id": "barros-grez-ninos-escuela",
+   "idioma": "es",
+   "titulo": "Los niños de la escuela",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-ninos-escuela.epub",
+   "bytes": 370905,
+   "sha": "2e56f6bc63cfa11c8ef6afc5f7e988ada5b9d62a0246d718d0a843f5d5912c28",
+   "portada": "img/portadas/barros-grez-ninos-escuela.jpg"
+  },
+  {
+   "id": "barros-grez-padre-madre-hijas",
+   "idioma": "es",
+   "titulo": "El Padre, la Madre i las Hijas",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-padre-madre-hijas.epub",
+   "bytes": 357225,
+   "sha": "a703d85559eab82c738448e56b726f6380409002082a47d099a3b5440748211f",
+   "portada": "img/portadas/barros-grez-padre-madre-hijas.jpg"
+  },
+  {
+   "id": "barros-grez-patan-bolsillo",
+   "idioma": "es",
+   "titulo": "El Patán i el Bolsillo",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-patan-bolsillo.epub",
+   "bytes": 461809,
+   "sha": "c0cf050caf101ef981ca301801b3e3c91cbb0ef266e55b4c69a12c2909f81dbf",
+   "portada": "img/portadas/barros-grez-patan-bolsillo.jpg"
+  },
+  {
+   "id": "barros-grez-periodico-insula",
+   "idioma": "es",
+   "titulo": "El Periódico de la Ínsula",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-periodico-insula.epub",
+   "bytes": 444142,
+   "sha": "356b7cd1e1c49ccf4847207a01b3fe9fff9b7bef4c5ac7d2a296833f2e410de3",
+   "portada": "img/portadas/barros-grez-periodico-insula.jpg"
+  },
+  {
+   "id": "barros-grez-piden-loica",
+   "idioma": "es",
+   "titulo": "El Piden i la Loica",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-piden-loica.epub",
+   "bytes": 281229,
+   "sha": "8a6e2bc5c39e236082a5cfd9c8ef497800c5da920843532f20d4759848b85b12",
+   "portada": "img/portadas/barros-grez-piden-loica.jpg"
+  },
+  {
+   "id": "barros-grez-pluma-arado",
+   "idioma": "es",
+   "titulo": "La Pluma i el Arado",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-pluma-arado.epub",
+   "bytes": 342658,
+   "sha": "792f0cc2da35a5994b2a68f7deb8ce9e7b0856af8b73f2e73a0a4b2bf7946a90",
+   "portada": "img/portadas/barros-grez-pluma-arado.jpg"
+  },
+  {
+   "id": "barros-grez-poesia-necio",
+   "idioma": "es",
+   "titulo": "La poesía según el Necio",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-poesia-necio.epub",
+   "bytes": 468696,
+   "sha": "4f0e250288c679647dcf25cc4f79f5954c9f1ad269efdf2e7274f446b641d8e8",
+   "portada": "img/portadas/barros-grez-poesia-necio.jpg"
+  },
+  {
+   "id": "barros-grez-promesa-no-cumplida",
+   "idioma": "es",
+   "titulo": "La promesa no cumplida",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-promesa-no-cumplida.epub",
+   "bytes": 320004,
+   "sha": "a5d72b0d8367e777ad28ec78a5385d9f95569b568638066a74de5905c30b898d",
+   "portada": "img/portadas/barros-grez-promesa-no-cumplida.jpg"
+  },
+  {
+   "id": "barros-grez-raposo-trampa",
+   "idioma": "es",
+   "titulo": "El Raposo i la Trampa",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-raposo-trampa.epub",
+   "bytes": 444930,
+   "sha": "b73925e3fc7ac1ed8102bb2edff6adfc9528b9408ad408bde4016ebea8be2b67",
+   "portada": "img/portadas/barros-grez-raposo-trampa.jpg"
+  },
+  {
+   "id": "barros-grez-raton-ama",
+   "idioma": "es",
+   "titulo": "El Ratón i el Ama",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-raton-ama.epub",
+   "bytes": 345658,
+   "sha": "488d22ce1f5b2aec606ee2805d50ff6bde4e2f80d917abee44bf256f2d9a17ff",
+   "portada": "img/portadas/barros-grez-raton-ama.jpg"
+  },
+  {
+   "id": "barros-grez-reforma-animales",
+   "idioma": "es",
+   "titulo": "La Reforma de los Animales",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-reforma-animales.epub",
+   "bytes": 390484,
+   "sha": "485b572b397425645838ffe92a855e136b173ac1f04576a0f491a0c27ac83471",
+   "portada": "img/portadas/barros-grez-reforma-animales.jpg"
+  },
+  {
+   "id": "barros-grez-rei-obispo-bufon",
+   "idioma": "es",
+   "titulo": "El Rei, el Obispo i el Bufón",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-rei-obispo-bufon.epub",
+   "bytes": 365035,
+   "sha": "a573c22f6a4927a86c2ae17abb796a99467f9a231d0066e13eb0e49c0fb31159",
+   "portada": "img/portadas/barros-grez-rei-obispo-bufon.jpg"
+  },
+  {
+   "id": "barros-grez-reloj-arana",
+   "idioma": "es",
+   "titulo": "El Reloj i la Araña",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-reloj-arana.epub",
+   "bytes": 392916,
+   "sha": "48d528f6f696cb87c8b649a02cfe3fa05405a0446ce725ed4a04f14fc97f26fa",
+   "portada": "img/portadas/barros-grez-reloj-arana.jpg"
+  },
+  {
+   "id": "barros-grez-relojero-relojes",
+   "idioma": "es",
+   "titulo": "El Relojero i los Relojes",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-relojero-relojes.epub",
+   "bytes": 299778,
+   "sha": "67410d250fc04358069371020f6060a0fd1f4de2b617fdca077a68aeeb576c86",
+   "portada": "img/portadas/barros-grez-relojero-relojes.jpg"
+  },
+  {
+   "id": "barros-grez-riqueza-pobreza",
+   "idioma": "es",
+   "titulo": "La Riqueza i la Pobreza",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-riqueza-pobreza.epub",
+   "bytes": 342494,
+   "sha": "fcc499046a228991fafdd4c4b14c698d295a336f8699ad0a32363cc2457fad11",
+   "portada": "img/portadas/barros-grez-riqueza-pobreza.jpg"
+  },
+  {
+   "id": "barros-grez-san-martin-padre-zapata",
+   "idioma": "es",
+   "titulo": "El jeneral San Martín i el padre Zapata",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-san-martin-padre-zapata.epub",
+   "bytes": 383922,
+   "sha": "d4cb265ab9946b2a8358a2e73da759a5672c0c84287d81a6d72954fb1cddc081",
+   "portada": "img/portadas/barros-grez-san-martin-padre-zapata.jpg"
+  },
+  {
+   "id": "barros-grez-san-pedro-dos-almas",
+   "idioma": "es",
+   "titulo": "San Pedro i las dos Almas",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-san-pedro-dos-almas.epub",
+   "bytes": 378675,
+   "sha": "d2d004a83c97fe950ec6eac865009acc024357d396026fc3dd77f957864089d5",
+   "portada": "img/portadas/barros-grez-san-pedro-dos-almas.jpg"
+  },
+  {
+   "id": "barros-grez-secreto-rei-midas",
+   "idioma": "es",
+   "titulo": "El secreto del rei Midas",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-secreto-rei-midas.epub",
+   "bytes": 383945,
+   "sha": "c0ba02648802e01753d388f365ac1041c1a0bbec9d3e739380b9c0f9c8dde4e0",
+   "portada": "img/portadas/barros-grez-secreto-rei-midas.jpg"
+  },
+  {
+   "id": "barros-grez-segundas-nupcias-moda",
+   "idioma": "es",
+   "titulo": "Las segundas nupcias de doña Moda",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-segundas-nupcias-moda.epub",
+   "bytes": 392440,
+   "sha": "8033658c2ad8a5822fdbe1d4cc58e2b3cc02fb99a86eab106f68b3ded7b187a1",
+   "portada": "img/portadas/barros-grez-segundas-nupcias-moda.jpg"
+  },
+  {
+   "id": "barros-grez-solitario-cazador",
+   "idioma": "es",
+   "titulo": "El Solitario i el Cazador",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-solitario-cazador.epub",
+   "bytes": 426590,
+   "sha": "ae8560338ec149b554c5897e95a20349d186c38c479364634d2558623e80d48c",
+   "portada": "img/portadas/barros-grez-solitario-cazador.jpg"
+  },
+  {
+   "id": "barros-grez-tiempos-culpables",
+   "idioma": "es",
+   "titulo": "Los Tiempos culpables",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-tiempos-culpables.epub",
+   "bytes": 336476,
+   "sha": "55be2a06d80494c38cea44fa2651e9a86c38a4b903673010aff45c1d9c66f258",
+   "portada": "img/portadas/barros-grez-tiempos-culpables.jpg"
+  },
+  {
+   "id": "barros-grez-tigre-leopardo-zorra",
+   "idioma": "es",
+   "titulo": "El Tigre, el Leopardo i la Zorra",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-tigre-leopardo-zorra.epub",
+   "bytes": 412271,
+   "sha": "d23a3884c3a01c625b13066b576c268b2e17b4a5eb49bc0a434fbffed59230cc",
+   "portada": "img/portadas/barros-grez-tigre-leopardo-zorra.jpg"
+  },
+  {
+   "id": "barros-grez-tres-caminantes",
+   "idioma": "es",
+   "titulo": "Los tres caminantes",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-tres-caminantes.epub",
+   "bytes": 453810,
+   "sha": "16340b4af56508af187e287be3f57b0fe89f4f13e9a2f01b60504de4cba929cd",
+   "portada": "img/portadas/barros-grez-tres-caminantes.jpg"
+  },
+  {
+   "id": "barros-grez-tristan-dos-gaviotas",
+   "idioma": "es",
+   "titulo": "Tristan i las dos Gaviotas",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-tristan-dos-gaviotas.epub",
+   "bytes": 413124,
+   "sha": "38ebe313e4c87b88e1bdc992cc9bcc12e93841ea5664fcd39511a7b2d38f9fb9",
+   "portada": "img/portadas/barros-grez-tristan-dos-gaviotas.jpg"
+  },
+  {
+   "id": "barros-grez-vaso-de-palo",
+   "idioma": "es",
+   "titulo": "El Vaso de Palo i su Amo",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-vaso-de-palo.epub",
+   "bytes": 371716,
+   "sha": "80465973339b95a39f36b99d29326f1dc117146548caa7823a0920c94759bb87",
+   "portada": "img/portadas/barros-grez-vaso-de-palo.jpg"
+  },
+  {
+   "id": "barros-grez-viajero-dos-perros",
+   "idioma": "es",
+   "titulo": "El Viajero i los dos Perros",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-viajero-dos-perros.epub",
+   "bytes": 351200,
+   "sha": "761f32d2b6c5abcc8b0b4021411ca1558b16dcdf5e3f44532ce3fc9b558b19ec",
+   "portada": "img/portadas/barros-grez-viajero-dos-perros.jpg"
+  },
+  {
+   "id": "barros-grez-yo-i-el-aire",
+   "idioma": "es",
+   "titulo": "Yo i el Aire",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-yo-i-el-aire.epub",
+   "bytes": 476711,
+   "sha": "d6edd8ccf108724428cf206b4907eee30a7dcb8e525414015f640fed5e454c39",
+   "portada": "img/portadas/barros-grez-yo-i-el-aire.jpg"
+  },
+  {
+   "id": "barros-grez-zangano-hormiga",
+   "idioma": "es",
+   "titulo": "El Zángano i la Hormiga",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-zangano-hormiga.epub",
+   "bytes": 385206,
+   "sha": "2fa47c5a472f02948b2cb78dc07ce6563c2274f1e2a7849f46781b96e07b49f5",
+   "portada": "img/portadas/barros-grez-zangano-hormiga.jpg"
+  },
+  {
+   "id": "barros-grez-zorra-busto",
+   "idioma": "es",
+   "titulo": "La Zorra i el Busto",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-zorra-busto.epub",
+   "bytes": 304520,
+   "sha": "40b2ba90dacea0b402e2729ee5a1949786d5a22509fd1cd25a1f67b9833eda74",
+   "portada": "img/portadas/barros-grez-zorra-busto.jpg"
+  },
+  {
+   "id": "barros-lei-espada",
+   "idioma": "es",
+   "titulo": "La Lei, la Espada, i el Patriotismo",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-lei-espada.epub",
+   "bytes": 358850,
+   "sha": "bb0a7658e989ab8c6e7219c75fec9ab07a4ea3f29fa14038def67307be95def9",
+   "portada": "img/portadas/barros-lei-espada.jpg"
+  },
+  {
+   "id": "barros-rio-montana",
+   "idioma": "es",
+   "titulo": "El Río i la Montaña",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-rio-montana.epub",
+   "bytes": 382160,
+   "sha": "28c7105327aee1210f88e493a3c940d7a437da645c4f0a929829bf201a24b2cd",
+   "portada": "img/portadas/barros-rio-montana.jpg"
+  },
+  {
+   "id": "ohiggins-espanoles-liberales",
+   "idioma": "es",
+   "titulo": "El Supremo Director de Chile a los españoles liberales",
+   "autor": "Bernardo O’Higgins y Miguel Zañartu",
+   "epub": "libros/ohiggins-espanoles-liberales.epub",
+   "bytes": 464764,
+   "sha": "dd27f8a082c59d5f3b0b0ee25be8a7824cc830b6ddba09685a2134ad9c7aa0a5",
+   "portada": "img/portadas/ohiggins-espanoles-liberales.jpg"
+  },
+  {
+   "id": "galdos-mariucha",
+   "idioma": "es",
+   "titulo": "Mariucha",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-mariucha.epub",
+   "bytes": 544895,
+   "sha": "5fd191bebdaf08ce8ff73e1ca515a179382b88649cab831071f867eb1146c306",
+   "portada": "img/portadas/galdos-mariucha.jpg"
+  },
+  {
+   "id": "barros-grez-modo-moda-santa-rita",
+   "idioma": "es",
+   "titulo": "El Modo, la Moda i Santa Rita",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-modo-moda-santa-rita.epub",
+   "bytes": 372551,
+   "sha": "f0483102acf52e99ba386da79459cd0d50810680701454afc48d33f20a86a47f",
+   "portada": "img/portadas/barros-grez-modo-moda-santa-rita.jpg"
+  },
+  {
+   "id": "galdos-cuatro-mujeres",
+   "idioma": "es",
+   "titulo": "Cuatro mujeres",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-cuatro-mujeres.epub",
+   "bytes": 403218,
+   "sha": "3042351e07882b00fcff7c36df0ea07c3c944853e4b33a60ed5fb9ca5f244ee7",
+   "portada": "img/portadas/galdos-cuatro-mujeres.jpg"
+  },
+  {
+   "id": "galdos-rompecabezas",
+   "idioma": "es",
+   "titulo": "Rompecabezas",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-rompecabezas.epub",
+   "bytes": 454176,
+   "sha": "10b7bd43af5fa1cdc6d130faa90850efc49fa30bd65e0ec624ce5f9997de20ce",
+   "portada": "img/portadas/galdos-rompecabezas.jpg"
+  },
+  {
+   "id": "barros-grez-igualdad-lei",
+   "idioma": "es",
+   "titulo": "La igualdad ante la lei",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-igualdad-lei.epub",
+   "bytes": 451762,
+   "sha": "3615114468cfc6ef91899241beb3d9968e5ecc4bf1eecc2b034342c2f8197392",
+   "portada": "img/portadas/barros-grez-igualdad-lei.jpg"
+  },
+  {
+   "id": "galdos-el-portico-de-la-gloria",
+   "idioma": "es",
+   "titulo": "El pórtico de la gloria",
+   "autor": "Benito Pérez Galdós",
+   "epub": "libros/galdos-el-portico-de-la-gloria.epub",
+   "bytes": 461258,
+   "sha": "714fd9b58d5930d9d669691c6c6a5953d0186998cad11e6e1ac968544b66f653",
+   "portada": "img/portadas/galdos-el-portico-de-la-gloria.jpg"
+  },
+  {
+   "id": "vicuna-primera-piedra-molina",
+   "idioma": "es",
+   "titulo": "Primera piedra del monumento al abate Molina",
+   "autor": "Benjamín Vicuña Mackenna",
+   "epub": "libros/vicuna-primera-piedra-molina.epub",
+   "bytes": 459283,
+   "sha": "fdd563a37e4d04768f7c39ca512d9fbf7a6f74bea242817cce2afe4df3a74432",
+   "portada": "img/portadas/vicuna-primera-piedra-molina.jpg"
+  },
+  {
+   "id": "barros-grez-fraile-lego",
+   "idioma": "es",
+   "titulo": "El Fraile i el Lego",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-fraile-lego.epub",
+   "bytes": 346250,
+   "sha": "7274bf0af503f1b24c963caec094d16ce12c3f138c8cc3c672479b1680f31d3c",
+   "portada": "img/portadas/barros-grez-fraile-lego.jpg"
+  },
+  {
+   "id": "barros-grez-autor-cajista",
+   "idioma": "es",
+   "titulo": "El Autor i el Cajista",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-autor-cajista.epub",
+   "bytes": 400384,
+   "sha": "72e9e88a057138868050f7e4a87227c34a25282096a0004500cd9c7ede48fa04",
+   "portada": "img/portadas/barros-grez-autor-cajista.jpg"
+  },
+  {
+   "id": "lassabe-la-torre-eiffel",
+   "idioma": "es",
+   "titulo": "La torre Eiffel",
+   "autor": "Celeste Lassabe",
+   "epub": "libros/lassabe-la-torre-eiffel.epub",
+   "bytes": 561675,
+   "sha": "c2f3ca04ad42209473b57b5ac2102caa87d2c26adb4436a9438b78575b3206b6",
+   "portada": "img/portadas/lassabe-la-torre-eiffel.jpg"
+  },
+  {
+   "id": "diaz-monja-alferez",
+   "idioma": "es",
+   "titulo": "Doña Catalina de Erauzo, la monja Alférez",
+   "autor": "Aurelio Díaz Meza",
+   "epub": "libros/diaz-monja-alferez.epub",
+   "bytes": 610663,
+   "sha": "f693c5d9833c10606528070f77bb4b433160b0c11c144c6dab7c5abe18e597f5",
+   "portada": "img/portadas/diaz-monja-alferez.jpg"
+  },
+  {
+   "id": "vicuna-los-soles-de-la-noche",
+   "idioma": "es",
+   "titulo": "Los soles de la noche o la luz eléctrica en Viña del Mar",
+   "autor": "Benjamín Vicuña Mackenna",
+   "epub": "libros/vicuna-los-soles-de-la-noche.epub",
+   "bytes": 356630,
+   "sha": "5f09f4e6f13dfde009aba2844f1db34ca04c106eddf481d126fde4170cd85eac",
+   "portada": "img/portadas/vicuna-los-soles-de-la-noche.jpg"
+  },
+  {
+   "id": "vicuna-valparaiso-y-los-ingleses",
+   "idioma": "es",
+   "titulo": "Valparaíso y los ingleses en tres siglos",
+   "autor": "Benjamín Vicuña Mackenna",
+   "epub": "libros/vicuna-valparaiso-y-los-ingleses.epub",
+   "bytes": 583314,
+   "sha": "d70ae90167966e42d04ddb3820a3d014de36e933ff0d9b1efac14b0bbe79c3d5",
+   "portada": "img/portadas/vicuna-valparaiso-y-los-ingleses.jpg"
+  },
+  {
+   "id": "barros-grez-enganador-enganado",
+   "idioma": "es",
+   "titulo": "El Engañador engañado",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-enganador-enganado.epub",
+   "bytes": 358859,
+   "sha": "c006066f7402e73d8759787c6078a5e5bb8d14ac3fdb805d0547a77468d5127f",
+   "portada": "img/portadas/barros-grez-enganador-enganado.jpg"
+  },
+  {
+   "id": "barros-grez-mariposa",
+   "idioma": "es",
+   "titulo": "La Mariposa",
+   "autor": "Daniel Barros Grez",
+   "epub": "libros/barros-grez-mariposa.epub",
+   "bytes": 289169,
+   "sha": "747b6b77f5bd13279367effe58db7992b84b6ba4642842a5d127ece441d7474c",
+   "portada": "img/portadas/barros-grez-mariposa.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",

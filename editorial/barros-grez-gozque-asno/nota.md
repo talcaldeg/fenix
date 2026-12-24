@@ -1,0 +1,1 @@
+Un gozque es un perro pequeño. En la fábula, al asno le parece un desperdicio esforzarse en algo si no se va a sobresalir. El perro le contesta sin aspirar a la gloria. Se conserva la conjunción «i» y la moraleja final en cursiva.

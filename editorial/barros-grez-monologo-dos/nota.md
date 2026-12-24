@@ -1,0 +1,1 @@
+El título es literal: las dos voces pertenecen a un solo autor. La Nota I identifica este texto como prólogo de las composiciones presentadas al certamen y explica el sistema de letras del volumen. Se incluye la nota completa enlazada al primer verso.

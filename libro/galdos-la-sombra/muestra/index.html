@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La sombra - primeras páginas | Proyecto Fénix</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%236b1d24%22/%3E%3Cg%20fill%3D%22%23e8b04a%22%3E%3Cpath%20d%3D%22M31%2056C24%2052%2015%2051%207%2053L6.5%2046.5%204.5%2045.5%206%2038.5%203.5%2037%205%2029%202.5%2027.5%202.5%207.5C8%2017%2019%2026%2031%2036.5Z%22/%3E%3Cpath%20d%3D%22M33%2056C40%2052%2049%2051%2057%2053L57.5%2046.5%2059.5%2045.5%2058%2038.5%2060.5%2037%2059%2029%2061.5%2027.5%2061.5%207.5C56%2017%2045%2026%2033%2036.5Z%22/%3E%3Cpath%20d%3D%22M32%2038C29.3%2033%2028.9%2027.6%2029.8%2022.8C30.7%2018.4%2033.4%2015.6%2037.2%2016.1L42.6%2018%2037.6%2020.1C36%2023%2035.7%2028%2034.8%2032.8Z%22/%3E%3Cpath%20d%3D%22M31.4%2019.4C28%2017%2026.6%2013.2%2027.7%209.2C28.8%2012.4%2030.6%2014%2033%2015.2Z%22/%3E%3Cpath%20d%3D%22M33.6%2016.4C32.4%2012.8%2033.2%209.4%2035.4%206.8C35.2%2010.2%2036.1%2012.4%2037.5%2014.4Z%22/%3E%3C/g%3E%3Cpath%20d%3D%22M5%2045.2C13%2042.6%2022%2043.4%2030.4%2048.2M4.6%2036.8C11.6%2033.6%2019.6%2034.2%2027.4%2039.2M59%2045.2C51%2042.6%2042%2043.4%2033.6%2048.2M59.4%2036.8C52.4%2033.6%2044.4%2034.2%2036.6%2039.2%22%20fill%3D%22none%22%20stroke%3D%22%236b1d24%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E">
+<!-- PWA:inicio - Instalable como app en el celular (manifest, íconos de herramientas/logo.py y sw.js). Las rutas son relativas a la
+     carpeta del sitio: herramientas/gen_estaticos.js copia el bloque en cada ficha y les antepone su base. -->
+<link rel="manifest" href="../../../manifest.webmanifest">
+<!-- La barra del sistema (hora, batería) toma el color de fondo de la cabecera, en claro y en oscuro, y lo sigue si se
+     fuerza el tema con ◐; revisar_diseno.py lo exige. -->
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#2f1d12">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1e130b">
+<script>(function(){var r=document.documentElement,m=document.querySelectorAll('meta[name="theme-color"]'),orig=[].map.call(m,function(x){return x.content;});
+new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getPropertyValue("--cabecera").trim();m.forEach(function(x,i){x.content=bg||orig[i];});}).observe(r,{attributes:true,attributeFilter:["data-theme"]});})();</script>
+<link rel="apple-touch-icon" href="../../../img/icono-apple-180.png">
+<meta name="apple-mobile-web-app-title" content="Fénix">
+<meta name="mobile-web-app-capable" content="yes">
+<script>if ("serviceWorker" in navigator) addEventListener("load", function(){ navigator.serviceWorker.register(new URL("sw.js", document.querySelector('link[rel="manifest"]').href)).catch(function(){}); });</script>
+<!-- PWA:fin -->
+<meta name="description" content="Lee gratis en línea las primeras páginas de «La sombra» de Benito Pérez Galdós, sin descargar nada.">
+<meta name="color-scheme" content="light dark">
+<!-- FUENTES:inicio --><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&display=swap"><!-- FUENTES:fin -->
+<link rel="canonical" href="https://talcaldeg.github.io/fenix/libro/galdos-la-sombra/muestra/">
+<!-- Fuera del índice de Google (14-nov-2026): es el comienzo del libro, que en las ediciones ajenas ya está
+     en Gutenberg o Wikisource; la página que debe salir en Google es la ficha. follow: sus enlaces sí cuentan. -->
+<meta name="robots" content="noindex, follow">
+<meta property="og:type" content="book">
+<meta property="og:site_name" content="Proyecto Fénix">
+<meta property="og:title" content="La sombra - primeras páginas">
+<meta property="og:description" content="Lee gratis en línea las primeras páginas de «La sombra» de Benito Pérez Galdós, sin descargar nada.">
+<meta property="og:url" content="https://talcaldeg.github.io/fenix/libro/galdos-la-sombra/muestra/">
+<meta property="og:image" content="https://talcaldeg.github.io/fenix/img/portadas/og/galdos-la-sombra.jpg">
+<!-- Generada por herramientas/gen_estaticos.js desde muestras/ (herramientas/muestras.py). No editar a mano. -->
+<style>
+  :root{color-scheme:light dark; --bg:#faf6ef; --card:#fffdf8; --line:#e4d8c4; --ink:#2a1f1a; --muted:#6e5d50; --vino:#6b1d24; --oro:#8a5d14; --acento:#6b1d24; --acento-ink:#fff8ec; --chip:#efe4d2}
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#16110f; --card:#231b17; --line:#3a2e27; --ink:#f2e9dc; --muted:#bfae9c; --vino:#d26a72; --oro:#e8b04a; --acento:#e8b04a; --acento-ink:#1d1206; --chip:#2e241e}}
+  :root[data-theme="dark"]{--bg:#16110f; --card:#231b17; --line:#3a2e27; --ink:#f2e9dc; --muted:#bfae9c; --vino:#d26a72; --oro:#e8b04a; --acento:#e8b04a; --acento-ink:#1d1206; --chip:#2e241e}
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--ink); font:17px/1.65 var(--letra)}
+  a{color:var(--vino)}
+  a,button{-webkit-tap-highlight-color:transparent}
+  a:active,button:active{opacity:.7}
+  .wrap{max-width:1040px; margin:0 auto; padding:0 16px}
+  header{border-bottom:1px solid var(--line)}
+  .barra{display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:60px}
+  .marca{display:flex; align-items:center; gap:10px; color:var(--ink); text-decoration:none; font-weight:700; font-size:19px}
+  .pildora{border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:999px; min-height:40px; padding:6px 14px; font:600 15px/1.33 var(--letra); font-size-adjust:.46; cursor:pointer}
+  /* Lupa: abre un buscador que lleva a la biblioteca filtrada (index.html lee ?q=). */
+  .ajustes{display:flex; align-items:center; gap:6px}
+  /* El buscador cuelga de la barra y no de la lupa: en el celular no se sale por la izquierda. */
+  .barra{position:relative} details.buscar{position:static}
+  details.buscar summary{list-style:none; display:inline-flex; align-items:center; justify-content:center; padding:6px 11px}
+  details.buscar summary::-webkit-details-marker{display:none}
+  details.buscar summary svg{width:18px; height:18px}
+  details.buscar form{position:absolute; right:16px; top:calc(100% - 4px); z-index:20; display:flex; gap:8px; width:min(380px,calc(100vw - 32px)); padding:10px; background:var(--card); border:1px solid var(--line); border-radius:12px; box-shadow:0 8px 28px rgba(0,0,0,.18)}
+  details.buscar input{flex:1 1 auto; min-width:0; padding:10px 12px; border:1px solid var(--line); border-radius:10px; background:var(--bg); color:var(--ink); font:16px/1.3 var(--letra); font-size-adjust:.46}
+  details.buscar .btn{min-height:0; padding:10px 14px; font-size:15px; cursor:pointer}
+  main.wrap{padding-top:28px; padding-bottom:48px}
+  /* Escritorio: portada grande y descargas fijas a la izquierda, texto a la derecha. Celular: título, portada, descargas y texto. */
+  .ficha{display:grid; grid-template-columns:320px minmax(0,1fr); grid-template-areas:"lado cabeza" "lado cuerpo"; column-gap:44px; align-items:start}
+  .ficha .lado{grid-area:lado; position:sticky; top:20px} .ficha .cabeza{grid-area:cabeza} .ficha .cuerpo{grid-area:cuerpo; max-width:640px}
+  .ficha .lado .botones{flex-direction:column} .ficha .lado .btn{justify-content:center; text-align:center}
+  @media (max-width:760px){.ficha{grid-template-columns:1fr; grid-template-areas:"cabeza" "lado" "cuerpo"} .ficha .lado{position:static} .ficha img{max-width:150px} .ficha .lado .botones{flex-direction:row}}
+  .ficha img{width:100%; height:auto; aspect-ratio:2/3; object-fit:cover; border-radius:10px; background:var(--chip)}
+  h1{font-size:clamp(28px,5vw,38px); line-height:1.15; margin:0 0 8px}
+  h1 .sub{display:block; margin-top:6px; font:600 16px/1.4 var(--letra); font-size-adjust:.46; color:var(--muted)}
+  h2{font-size:20px; margin:28px 0 8px}
+  .meta{font:15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted); margin:0 0 14px}
+  .botones{display:flex; flex-wrap:wrap; gap:10px; margin:18px 0 8px}
+  .btn{display:inline-flex; align-items:center; min-height:46px; padding:10px 18px; border-radius:10px; font:600 16px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none; border:1px solid var(--line); background:var(--card); color:var(--ink)}
+  .btn.prim{background:var(--acento); color:var(--acento-ink); border-color:transparent}
+  .sello{display:inline-block; margin:0 0 10px; padding:1px 10px; border:1.5px solid var(--oro); border-radius:999px; color:var(--oro); font:700 13px/1.33 var(--letra); font-size-adjust:.46}
+  .sello.exclusivo{background:var(--oro); color:var(--bg); border-color:var(--oro)}
+  .aviso{font:15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted); margin:6px 0 0}
+  .aviso:empty{display:none}
+  .ayuda{font:15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted); background:var(--chip); border-radius:10px; padding:10px 14px; margin:8px 0 0}
+  blockquote{margin:0 0 20px; padding:2px 0 2px 16px; border-left:3px solid var(--oro); font-style:italic; line-height:1.6}
+  details.citas summary{cursor:pointer; font:600 15px/1.33 var(--letra); font-size-adjust:.46; color:var(--vino); margin-bottom:14px}
+  .circ{display:inline-flex; gap:4px; vertical-align:middle; margin-right:8px}
+  .circ i{width:12px; height:12px; border-radius:50%; border:1px solid var(--muted); opacity:.45}
+  .circ i.on{background:var(--oro); border-color:var(--oro); opacity:1}
+  /* Enlaces (28-nov-2026, él: «están muy feos los subrayados»): en la prosa, subrayado fino, separado de la letra y
+     tenue, que toma el color entero al pasar el mouse; en listas de títulos, sin subrayado en reposo. */
+  a{text-decoration-thickness:1px; text-underline-offset:.22em; text-decoration-color:color-mix(in srgb, currentColor 35%, transparent); transition:text-decoration-color .15s}
+  a:hover{text-decoration-color:currentColor}
+  ul.parecidos{list-style:none; padding:0; margin:0 0 8px; border-top:1px solid var(--line)}
+  ul.parecidos li{margin:0; padding:9px 0; border-bottom:1px solid var(--line); color:var(--muted); font-size:16px; line-height:1.4}
+  ul.parecidos a{font-weight:600; font-size:17px; text-decoration:none}
+  ul.parecidos a:hover{text-decoration:underline}
+  p.ver-seccion{margin:10px 0 0}
+  p.ver-seccion a{font:600 16px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none}
+  p.ver-seccion a:hover{text-decoration:underline}
+  .creditos{margin-top:28px; padding-top:14px; border-top:1px solid var(--line)}
+  .creditos .meta{margin:0 0 6px; font-size:14px}
+  .creditos a{color:inherit}
+
+  footer{border-top:1px solid var(--line); padding:40px 0 26px; color:var(--muted); font:14px/1.55 var(--letra); font-size-adjust:.46}
+  footer a.auspicio{display:inline-flex; align-items:center; gap:6px; vertical-align:bottom} footer a.auspicio img{border-radius:4px; flex:none}
+  footer button.enlace{background:none; border:0; padding:0; font:inherit; color:inherit; text-decoration:underline; cursor:pointer}
+  footer .pie-cols{display:grid; grid-template-columns:minmax(0,1.7fr) minmax(0,1fr) minmax(0,1fr); gap:28px 48px; padding-bottom:28px}
+  footer .pie-logo{display:inline-flex; align-items:center; gap:10px; font:600 21px/1.2 var(--letra); text-decoration:none}
+  footer .pie-logo img{flex:none}
+  footer .pie-marca p{margin:12px 0 16px; max-width:38ch}
+  footer .pie-red{display:inline-flex; align-items:center; gap:8px; padding:7px 15px 7px 11px; border:1px solid rgba(233,194,106,.5); border-radius:999px; text-decoration:none; font-weight:500; transition:background .15s}
+  footer .pie-red:hover{background:rgba(233,194,106,.14)}
+  footer .pie-red svg{flex:none}
+  footer .pie-tit{margin:4px 0 12px; font:600 15px/14px var(--letra); font-size-adjust:.46; letter-spacing:.14em; font-variant-caps:all-small-caps; opacity:.7}
+  footer .pie-col ul{list-style:none; margin:0; padding:0; display:grid; gap:7px}
+  /* Ningún enlace del pie va subrayado en reposo (el botón «Instalar como app» y Verum Data lo estaban); solo al pasar. */
+  footer a, footer button.enlace{text-decoration:none} footer a:hover, footer button.enlace:hover{text-decoration:underline}
+  footer .pie-base{display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px 28px; border-top:1px solid rgba(233,194,106,.22); padding-top:18px; font-size:13px}
+  footer .pie-base p{margin:0; opacity:.85} footer .pie-base p:first-child{max-width:68ch}
+  @media (max-width:720px){ footer .pie-cols{grid-template-columns:1fr 1fr; gap:26px 24px} footer .pie-marca{grid-column:1 / -1} }
+  
+  /* Menú de la biblioteca (mismas reglas que index.html): en una fila sobre 960 px y bajo «Menú» en el celular. */
+  nav.menu{display:flex; align-items:center; gap:2px; white-space:nowrap; margin-left:auto}
+  nav.menu a, nav.menu summary{font:15px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none; color:var(--muted); padding:6px 10px; border-radius:8px}
+  nav.menu a:hover, nav.menu summary:hover{color:var(--ink); background:var(--chip)}
+  .mas{position:relative} .mas summary{list-style:none; cursor:pointer} .mas summary::-webkit-details-marker{display:none} .mas summary::after{content:" ▾"; font-size:12px}
+  .mas .sub{position:absolute; right:0; top:calc(100% + 6px); z-index:30; min-width:190px; display:flex; flex-direction:column; gap:2px; padding:6px; background:var(--card); border:1px solid var(--line); border-radius:10px; box-shadow:0 8px 28px rgba(0,0,0,.18)}
+  .ajustes-nav{display:flex; gap:6px; margin-left:10px}
+  a.pildora{display:inline-flex; align-items:center; text-decoration:none}
+  #btnMenu{display:none}
+  @media (max-width:960px){
+    #btnMenu{display:inline-block}
+    nav.menu{display:none; position:absolute; left:0; right:0; top:100%; z-index:25; background:var(--bg); border-bottom:1px solid var(--line); padding:8px 16px 12px; flex-direction:column; align-items:stretch}
+    nav.menu.abierto{display:flex}
+    .mas .sub{position:static; box-shadow:none; border:0; padding:0 0 0 12px; background:transparent}
+    .ajustes-nav{margin:8px 0 0; padding-top:12px; border-top:1px solid var(--line)}
+  }
+  /* Ambiente de biblioteca, igual que index.html (9-nov-2026): papel y tinta, cabecera y pie de nogal, EB Garamond.
+     La paleta y las texturas se toman de index.html (PALETA), para no tener dos copias. */
+  
+  :root{
+    color-scheme: light dark;
+    --bg:#f6f0e1; --bg2:#ede4cf; --card:#fbf7ec; --line:#dccfb3; --ink:#1e2230; --muted:#5a4c3e;
+    --vino:#7a1f2b; --oro:#7a5a14; --acento:#7a1f2b; --acento-ink:#fbf3e2; --chip:#ebe0c8;
+    /* Etiquetas de tarjeta: EPUB lleno, «Recomendado» con filete de --oro y «Edición Fénix» en --ed, cada una de su
+       color, de día y de noche (de noche el EPUB va en pergamino: todo en dorado no dejaba ver cuál era cuál). */
+    --epub:var(--acento); --epub-ink:var(--acento-ink); --ed:#8a3a12;
+    --ok:#2f6b3a; --sombra:0 1px 2px rgba(60,40,20,.12), 0 10px 24px -12px rgba(60,40,20,.35);
+    --c-lectura:#6b1d24; --c-oracion:#2c4a6e; --c-novela:#3f5a2e;
+    --c-teatro:#5a3a6b; --c-poesia:#7a4a1f; --c-ensayo:#3d4a52;
+    --cabecera:#2f1d12; --cabecera-2:#22140b; --en-madera:#d8c6a0; --en-madera-2:#f3e6c4; --laton:#d9a441; --filete:#8a6a2a;
+    --repisa:#6b4226; --repisa-luz:#8f5e39; --repisa-2:#4a2c18; --zocalo:#2f1d12; --zocalo-2:#1f1209;
+    --letra:"EB Garamond",Georgia,"Iowan Old Style","Palatino Linotype",serif;
+    /* Texturas en SVG incrustado (ruido de feTurbulence): grano de papel al ~5 % y veta de madera; no se descarga nada. */
+    --papel:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35  0 0 0 0 .25  0 0 0 0 .12  0 0 0 .11 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+    /* Fondo de página (20-nov-2026): papel verjurado en claro (manchas de tono, fibras a lo largo y puntizones
+       horizontales, como el papel de los libros antiguos) y cuero en oscuro. Tesela de 480 px. Sin corondeles: filetes
+       verticales rectos y parejos cada 160 px se leían como rayas de papel mural, no como papel. */
+    --fondo-papel:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.005' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45  0 0 0 0 .32  0 0 0 0 .15  0 0 0 .16 0'/%3E%3C/filter%3E%3Cfilter id='h'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.025 .5' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .4  0 0 0 0 .3  0 0 0 0 .15  0 0 0 .08 0'/%3E%3C/filter%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35  0 0 0 0 .25  0 0 0 0 .12  0 0 0 .1 0'/%3E%3C/filter%3E%3Cpattern id='v' width='480' height='5' patternUnits='userSpaceOnUse'%3E%3Crect y='4' width='480' height='1' fill='%23705030' fill-opacity='.022'/%3E%3C/pattern%3E%3Crect width='100%25' height='100%25' filter='url(%23h)'/%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3Crect width='100%25' height='100%25' fill='url(%23v)'/%3E%3C/svg%3E");
+    --fondo-cuero:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.006' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .6  0 0 0 0 .42  0 0 0 0 .25  0 0 0 .09 0'/%3E%3C/filter%3E%3Cfilter id='o'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.5' numOctaves='1' seed='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.3 -.62'/%3E%3C/filter%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 .9  0 0 0 0 .75  0 0 0 .08 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23o)' opacity='.55'/%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+    --fondo:var(--fondo-papel); --resplandor:rgba(214,140,40,.24);
+    --papel-osc:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .9  0 0 0 0 .75  0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+    /* Nogal: tabla dibujada por herramientas/madera.py (anillos, poros y tono; empalma por los cuatro lados). Se tiñe
+       con --tinte-* según dónde va y el modo. gen_estaticos.js antepone la base de cada página a url("../../../img/. */
+    --veta:url("../../../img/madera/nogal.webp"); --veta-tam:1200px 200px;
+    --tinte-cab:rgba(30,15,6,.50); --tinte-pie:rgba(22,11,4,.60); --tinte-repisa:rgba(40,20,8,.10);
+    /* Cabecera: arriba se funde con --cabecera (el theme-color de la barra del celular, sin corte) y abajo, una moldura. */
+    --madera-cab:linear-gradient(180deg,var(--cabecera) 0,rgba(0,0,0,0) 14px), linear-gradient(0deg,rgba(255,226,180,.10) 0,rgba(255,226,180,0) 3px),
+                 linear-gradient(var(--tinte-cab),var(--tinte-cab)), var(--veta) 0 0/var(--veta-tam), var(--cabecera);
+    --madera-pie:linear-gradient(180deg,rgba(255,226,180,.08) 0,rgba(0,0,0,0) 4px), linear-gradient(var(--tinte-pie),var(--tinte-pie)),
+                 var(--veta) -300px -60px/var(--veta-tam), var(--zocalo);
+    --grano:var(--papel); --luz:linear-gradient(transparent,transparent);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
+      --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
+    --epub:#d8c6a0; --epub-ink:#1b1206; --ed:var(--vino);
+      --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
+      --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
+      --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
+      --cabecera:#1e130b; --cabecera-2:#140c06; --repisa:#4a2c18; --repisa-luz:#6b4226; --repisa-2:#2e1a0d; --zocalo:#1e130b; --zocalo-2:#120a05;
+      --tinte-cab:rgba(12,6,2,.68); --tinte-pie:rgba(10,5,2,.74); --tinte-repisa:rgba(14,7,3,.18);
+      --grano:var(--papel-osc); --luz:radial-gradient(ellipse 900px 520px at 50% -80px,rgba(217,164,65,.09),transparent 70%);
+      --fondo:var(--fondo-cuero); --resplandor:rgba(232,140,50,.3);
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
+    --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
+    --epub:#d8c6a0; --epub-ink:#1b1206; --ed:var(--vino);
+    --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
+    --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
+    --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
+    --cabecera:#1e130b; --cabecera-2:#140c06; --repisa:#4a2c18; --repisa-luz:#6b4226; --repisa-2:#2e1a0d; --zocalo:#1e130b; --zocalo-2:#120a05;
+      --tinte-cab:rgba(12,6,2,.68); --tinte-pie:rgba(10,5,2,.74); --tinte-repisa:rgba(14,7,3,.18);
+    --grano:var(--papel-osc); --luz:radial-gradient(ellipse 900px 520px at 50% -80px,rgba(217,164,65,.09),transparent 70%);
+    --fondo:var(--fondo-cuero); --resplandor:rgba(232,140,50,.3);
+  }
+  
+  body{font-family:var(--letra); font-size-adjust:.46; font-variant-numeric:oldstyle-nums proportional-nums; font-kerning:normal;
+       background:var(--luz) no-repeat, var(--grano) 0 0/180px 180px repeat, var(--bg)}
+  h1,h2{font-weight:600} h2{font-weight:500}
+  header{background:var(--madera-cab);
+         border-bottom:2px solid var(--filete); box-shadow:0 6px 14px -8px rgba(40,20,5,.55)}
+  header .marca{color:var(--en-madera-2); font-weight:600; font-size:21px}
+  nav.menu a, nav.menu summary{font:500 17px/1.25 var(--letra); font-size-adjust:.46; color:var(--en-madera)}
+  nav.menu a:hover, nav.menu summary:hover{color:#fbf1d8; background:rgba(243,230,196,.10); box-shadow:inset 0 -2px 0 var(--laton)}
+  .mas .sub a{color:var(--muted)} .mas .sub a:hover{color:var(--ink); background:var(--chip); box-shadow:none}
+  header .pildora{font:600 16px/1 var(--letra); font-size-adjust:.46; background:rgba(243,230,196,.06); border-color:rgba(243,230,196,.28); color:var(--en-madera-2)}
+  /* «English» es un enlace dentro de nav.menu: sin esto heredaba el radio de 8 px y la letra de los enlaces del menú
+     y no se veía como la píldora de index.html (9-nov-2026). */
+  header nav.menu a.pildora{border-radius:999px; padding:6px 14px; font:600 16px/1 var(--letra); font-size-adjust:.46; color:var(--en-madera-2)}
+  header nav.menu a.pildora:hover{background:rgba(243,230,196,.06); box-shadow:none; border-color:var(--laton)}
+  header details.buscar summary{color:var(--en-madera-2)}
+  @media (max-width:960px){
+    nav.menu{background:linear-gradient(rgba(0,0,0,.18),rgba(0,0,0,.18)), var(--madera-cab); border-bottom:2px solid var(--filete)}
+    .mas .sub a{color:var(--en-madera)} .mas .sub a:hover{color:#fbf1d8; background:rgba(243,230,196,.10)}
+    .ajustes-nav{border-top-color:rgba(243,230,196,.2)}
+  }
+  .btn{font:600 17px/1.2 var(--letra); font-size-adjust:.46; border-radius:6px}
+  .ficha img{border-radius:2px 5px 5px 2px; box-shadow:0 1px 1px rgba(30,15,5,.25), 0 12px 18px -10px rgba(30,15,5,.55)}
+  footer{background:var(--madera-pie); color:var(--en-madera); border-top:3px solid var(--filete)}
+  footer a, footer nav a{color:#e9c26a}
+  .lectura{max-width:680px; margin:0 auto}
+  .lectura .volver{display:inline-block; margin:0 0 18px; font:600 15px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none}
+  .lectura .meta{margin-bottom:28px}
+  .texto{font-size:19px; line-height:1.75; hyphens:auto; -webkit-hyphens:auto; overflow-wrap:break-word}
+  .texto p{margin:0 0 1em}
+  .texto h2,.texto h3,.texto h4,.texto h5,.texto h6{text-align:center; hyphens:manual; -webkit-hyphens:manual; line-height:1.35; margin:2em 0 1em; font-size:22px}
+  .texto h3,.texto h4,.texto h5,.texto h6{font-size:19px}
+  .texto blockquote{font-style:normal; border-left-color:var(--line)}
+  .texto pre{white-space:pre-wrap; font:inherit}
+  .texto hr{border:0; text-align:center; margin:2em 0} .texto hr::after{content:"⁂"; color:var(--muted)}
+  .texto figure{margin:1.5em 0; text-align:center} .texto figure img{max-width:100%; height:auto; border-radius:6px}
+  .texto figcaption{margin-top:6px; font:italic 15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted)}
+  /* Los dibujos con fondo transparente (El principito) son negros: en modo oscuro van sobre papel claro. */
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .texto figure img{background:#faf6ef; padding:8px}}
+  :root[data-theme="dark"] .texto figure img{background:#faf6ef; padding:8px}
+  .fin{margin-top:40px; padding:20px; border:1px solid var(--line); border-radius:12px; background:var(--card)}
+  .fin p{margin:0; font:16px/1.5 var(--letra); font-size-adjust:.46}
+</style>
+</head>
+<body>
+<header><div class="wrap barra"><a class="marca" href="../../../"><img src="../../../img/favicon.svg" alt="" width="28" height="28">Proyecto Fénix</a><button class="pildora" id="btnTema" type="button" aria-label="Cambiar a modo claro u oscuro" title="Cambiar a modo claro u oscuro">◐</button></div></header>
+<main class="wrap"><article class="lectura">
+  <a class="volver" id="volver" href="../">← Volver a la ficha del libro</a>
+  <h1>La sombra<span class="sub">Primeras páginas</span></h1>
+  <p class="meta">Benito Pérez Galdós · 1870</p>
+  <div class="texto">
+<h2>Capítulo I · El doctor Anselmo</h2>
+<h3>I</h3>
+<p>Conviene principiar por el principio, es decir, por informar al lector de quién es este D. Anselmo; por contarle su vida, sus costumbres, y hablar de su carácter y figura, sin omitir la opinión de loco rematado de que gozaba entre todos los que le conocían. Esta era general, unánime, profundamente arraigada, sin que bastaran a desmentirla los frecuentes rasgos de genio de aquel hombre incomparable, sus momentos de buen sentido y elocuencia, la afable cortesía con que se prestaba a relatar los más curiosos hechos de su vida, haciendo en sus narraciones uso discreto de su prodigiosa facultad imaginativa. Contaban de él que hacía grandes simplezas, que era su vida una serie de extravagancias sin cuento, y que se atareaba en raras e incomprensibles ocupaciones no intentadas de otro alguno, en fin, que era un ente a quien jamás se vio hacer cosa alguna a derechas, ni conforme a lo que todos hacemos en nuestra ordinaria vida.</p>
+<p>Pocos lo trataban; apenas había un escaso número de personas que se llamaran sus amigos; desdeñábanle los más, y todos los que no conocían algún antecedente de su vida, ni sabían ver lo que de singular y extraordinario había en aquel espíritu, le miraban con desdén y hasta con repugnancia. Si había en esto justicia, no es cosa fácil de decir, así como no es empresa llana hacer una exacta calificación de aquel hombre, poniéndole entre los más grandes, o señalándole un lugar junto a los mayores mentecatos nacidos de madre. Él mismo nos revelará en el curso de esta narración una porción de cosas, que serán otros tantos datos útiles para juzgarle como merezca.</p>
+<p>Vivía en el cuarto piso de un endiablado caserón de donde nunca salía, a no ser que asuntos urgentes le llamaran fuera de casa. Esta era de tal condición, que en otro siglo menos preocupado, la fantasía popular hubiera puesto en ella todas las brujas de un aquelarre.</p>
+<p>En la época presente no habla allí más bruja que una tal doña Mónica, ama de llaves, criada e intendente.</p>
+<p>La habitación del doctor parecía laboratorio de esos que hemos visto en más de una novela, y que han servido para fondo de multitud de cuadros holandeses. Alumbrábala la misma lámpara melancólica con que en teatros y pinturas vemos iluminada la faz cadavérica del doctor Fausto, del maestro Klaes, de los sopladores de la Edad Media, del buen marqués de Villena y de los fabricantes de venenos y drogas en las repúblicas italianas. Esto hacia parecer a nuestro héroe punto menos que nigromante o judío, pero no lo era ciertamente, aunque en su casa, originalísima como después veremos, se veían, colgados del techo, aquellos animales estrambóticos que parecen realizar un sueño de Teniers, revoloteando en confusa falange por todo el ámbito de la bóveda.</p>
+<p>Aquí no había bóveda gótica, ni ventana con primorosas labores, ni el fondo obscuro, los misteriosos efectos de luz con que el artificio de la pintura nos presenta los escondrijos de esos químicos aburridos, que, envueltos en ilustres telarañas, se inclinan perpetuamente sobre un mamotreto lleno de garabatos. El gabinete del doctor Anselmo era una habitación vulgar, de estas en que todos vivimos, compuesta de cuatro mal niveladas paredes y un despedazado techo, en cuya superficie el yeso, cayéndose por la incuria del tiempo y el descuido de los habitantes, había dejado muchos y grandes agujeros. No había papel, ni más tapicería que la de las arañas, tendiendo de rincón a rincón sus complicadas urdimbres.</p>
+<p>En el principal testero veíase un esqueleto que no había perdido el buen humor del sepulcro, de tal modo se rasgaban en espantosa risa sus desdentadas mandíbulas, y aumentaba la singularidad de su aspecto el caldero que el doctor le había puesto en el cráneo, sin duda por no tener sitio mejor donde colocarlo. Al lado había un estante de madera con innumerables baratijas, entre las cuales no hacían el peor papel algunos votos vasos de inestimable mérito, y piezas del más tosco barro doméstico. Algún ave disecada y medio podrida daba realce con el brillante color de sus últimas plumas a este armatoste, junto al cual una culebra llena de paja se extendía dibujando sobre la pared las curvas de su cuerpo, en cuyas escamas quedaba un débil tornasol. No lejos de esto pendía una armadura tan roñosa como si desde el tiempo de Roldán (su dueño tal vez) no se hubiera limpiado. Algunas otras armas blancas y de fuego colgaban por allí en unión con gran sartén, cuyo mango tocaba los pies de un Santo Cristo, de esos que, con el cuerpo lívido, los miembros retorcidos, el rostro angustioso, negras las manos, llenos de sangre el sudario y la cruz, ha creado el arte español para terror de devotas y pasmo de sacristanes. El Cristo era amarillo, obscuro, lustroso, rígido como un animal disecado: no tenía formas la cara, desfigurada por el bermellón, y los pies se perdían entre los pliegues de un gran lazo, que sin duda fue lugar de romería para todas las moscas del barrio, porque allí habían dejado indelebles muestras de su paso. Por otro lado asomaban unos caracoles, una estampa de no sabemos qué mártir, conchas de madreperla, dos pistolas y un rosario de cuentas marinas enredado en una rama de coral, ennegrecida por el polvo. Dos grandes espuelas de caballero y una silla de montar colgaban de otra escarpia junto a mugrientas ropas, por entre cuyos pliegues se veía el mango de una guitarra con finísimas incrustaciones de nácar y marfil.</p>
+<p>Estaba abollada, y una sola cuerda, testigo mudo hoy de su anterior grandeza, podía dar a la actual generación un eco de las pasadas armonías. Unas botas de militar rodaban por el suelo junto a la guitarra, y en la parte de enfrente pondían casaca y chupa del último siglo, entrambas piezas llenas de agujeros y manchas. Un sombrero tricornio aparecía puesto sobre un botijo que hacía las veces de cabeza, y un deforme candil, en forma de tenebrario, manchaba con los restos de su aceite secular un reclinatorio de primorosas labores, pero tan estropeado que apenas tenía figura. En la pared cercana había un reloj parado desde hace cincuenta años, su máquina era el cuartel general de las arañas, y sus enormes pesas de plomo, caídas con estrépito hace veinticinco mil noches, habían roto un taburete, un cántaro, un Niño Jesús, y yacían en el suelo inmóviles con la majestad de dos aerolitos.</p>
+<p>No se libraba de cierta impresión de estupor el que entraba en aquella habitación, donde la escasa luz de la lámpara producía extrañísimos efectos; porque además de los cachivaches que hemos descrito, ocupaban la estancia sinnúmero de aparatos de complicadas y rarísimas formas. Alambiques que parecían culebras de vidrio proyectaban su espiral sobre enormes retortas, cuyo vientre calentaba un hornillo en perenne combustión. Reverberaba el disco de una máquina eléctrica, y todo el aparato nos amenazaba constantemente con sus ingratas manifestaciones. El sordo rumor de la llama del hogar, el chirrido del ascua, semejante a la vibración lejana de misterioso instrumento, el olor de los ácidos, la emanación de los gases, el asmático soplar del fuelle, que funcionaba con ansia y fatiga como un pulmón enfermo, todo esto producía en el espectador ansia y mareo imposibles de describir.</p>
+<p>Cuando el que esto escribe tuvo el honor de penetrar en el estudio, gabinete o laboratorio del doctor Anselmo, su asombro fue grande, y no podrá menos de confesar que, mezclado al asombro, sintió cierto terror, solo calmado por la idea de que aquel hombre era el más afable e inofensivo de los seres. Además, ¿quién ignoraba que D. Anselmo no era nigromante ni profesaba ninguna de las endiabladas artes de la antigüedad? Apenas hubo quien tomara en serio sus trabajos, y más bien le tenían en la vecindad por loco o mentecato, que por hombre medianamente sabio, con asomos siquiera de sentido común. Él, sin embargo, se enfrascaba en aquella tarea incesante de que nunca se vio resultado alguno, y a juzgar por la gravedad con que soplaba sus hornillos y la atención ansiosa con que hacía circular los líquidos verdes y rojos al través del vidrio de los alambiques, grandes y trascendentales problemas traía entre manos.</p>
+<p>La afición a la química era en él cosa nueva, no habiendo hasta hace poco parado las mientes en simples y combinaciones. Casi siempre había empleado en la lectura de toda clase de libros la mayor parte de su tiempo, siempre que algún indiscreto no iba a entretenerse con él oyéndole sus narraciones pintorescas, en que se admiraban la brillantez y vuelo de su grande inventiva. Su conversación versaba siempre sobre hechos de su propia vida, que él sacaba a colación en todo y por todo. Nunca se hacía rogar, y lo que contaba era por lo común tan peregrino, que muchos lo juzgaban todo pura invención de su fantasía. Al recordar su pasado miraba todas aquellas baratijas que allí tenía colgadas, y se reía con efusión de dulce tristeza, diciendo:</p>
+<p>«Yo también he sido joven, he sido cortesano, artista, pintor, músico; he viajado mucho; he sido galanteador, me han perseguido, he tenido desafíos, conozco el mundo, he amado la vida y la he despreciado, he amado y aborrecido con mucha violencia».</p>
+<p>En cierta ocasión, después de hablar de esta manera, aplicó su dedo amarillo, flaco y rígido a la única cuerda de la guitarra, que vibró con un sordo quejido, despidiendo en su oscilación todo el polvo que veinte años de quietud habían acumulado en ella. Y calló, permaneciendo largo rato pensativo y mirando con fijeza la circulación del líquido rojo a lo largo del intestino de vidrio, que trasegaba de un depósito a otro una esencia sutil.</p>
+<p>En aquellos momentos de silencio, interrumpido solo por la tenue vibración de la cuerda, el rumor de la llama y ese sonido incomprensible y solemne de todo lugar misterioso, era cuando más terror producían en mí los singulares objetos de la vivienda del sabio. Parecíame que todo aquello tenia vida y movimiento; que la casaca se movía como si sus faldones cubrieran un cuerpo, cual si las mangas tuvieran dentro brazos. También creía ver el sombrero tricornio meneándose a un lado y a otro, como si el botijo que lo sustentaba tuviera sesos llenos de inteligencia y buen humor; creía ver las botas espoleando al reclinatorio, y las conchas golpeándose unas a otras como si a manera de castañuelas estuvieran amarradas a los dedos de una mano andaluza. El esqueleto me parecía que bostezaba, y el caldero le caía hasta los ojos, inclinándose a un lado para darle expresión chusca; me parecía verle adelantar el pie izquierdo como quien rompe a bailar, y cuadrarse ambas manos a la cintura, que le cabía en dos dedos.</p>
+<p>Se me figuraba asimismo que andaba el reloj con la precipitación y diligencia de una máquina que quiere recorrer en minutos los años que se ha estado mano sobre mano, es decir, rueda sobre rueda; sentía el tic tac de las piezas, y creía ver oscilar el péndulo dando bofetones a un lado y a otro a todos los pájaros disecados, los cuales se empeñaban en volar moviendo con trabajo las escasas plumas de sus alas podridas; y por último, en medio de esta barahunda, me pareció que el Cristo estiraba los brazos y el cuello, desperezándose con expresión de supremo fastidio.</p>
+<h3>II</h3>
+<p>Demos a conocer a la persona.</p>
+<p>Parecerá que D. Anselmo es tipo poco común, de estos que más se ven en el artificioso mundo de la novela y el teatro, que en la escena de la vida, donde estamos todos formando este gran grupo social, que hoy nos parece una vulgaridad insigne, y quizá lo es. D. Anselmo, al ser presentado en la singular escena que hemos descrito, en medio de tantos rarísimos trastos, con este aparato de Edad Media y sus ribetes de brujo o buscador de la piedra filosofal, parecerá un personaje enteramente ajeno a la actual sociedad, una creación ideológica, sin ningún sentido ni aplicación, más bien que retrato fiel de cualquier prójimo. Estas creencias se desvanecerán cuando se sepa que el doctor Anselmo era hombre de aspecto tan poco romántico, tan del día y de por acá, que nadie fijará en él la atención a no ser renombrado por sus nunca vistas manías y ridiculeces, y por su disparatada conversación.</p>
+<p>Era un viejo mal conservado, flaco y como enfermizo, más bien pequeño que alto, con uno de esos rostros insignificantes que no se diferencian del del vecino, si una observación formal no se fija en él con particular interés. Solo cuando hablaba se veían en su rostro los rasgos de una vivacidad nada común. Sus ojuelos pequeños y hundidos tenían entonces mucho brillo, y la boca dotada de la movilidad más grande que hemos conocido, empleaba un sistema de signos más variados y expresivos que la misma palabra. Cojeaba de un pie, no sabemos por qué causa, y la mano izquierda no era del todo expedita; tenía muy bronca y aternerada la voz, y al andar marchaba tan derecho en su camino, tan fijo y abstraído, que iba dando tropezones, con todo el mudo. Parecía tener una tenaz idea clavada en la mente, idea que no le daba respiro, impidiéndole dirigir la atención a cualquier otro punto; y en su marcha se le veía agitarse, mudar de color, gesticular, alterando todos los músculos de su cara como el que sostiene una conversación acalorada con interlocutores invisibles. El hablar consigo mismo era en él más que hábito, una función en perenne ejercicio; su vida un monólogo sin fin.</p>
+<p>El vestido no llamaba la atención aquí donde hay un museo de ridiculeces en perpetua exhibición por esas calles. Si fue su levita objeto de curiosidad, a causa de la exorbitante altura de la solapa, charolada por la grasa y el roce de quince años, no hallamos en ninguno de los cronistas que han tratado de este hombre extraordinario, datos que induzcan a creer que el público se fijara en la holgura de su chaleco, donde cabían cuatro doctores, ni en la nunca vista forma de su corbata, que a veces, por una particularidad frecuente en muchos sabios y en todos los que hablan solos, se le rodaba, poniéndose el lazo en el cogote.</p>
+<p>Era en sus costumbres de una sencillez y una pureza ejemplares: comía poco, bebía menos, y dormía, en las pocas horas que le dejaba libres la fantasía, con bastante desasosiego, y sonando siempre tanto como cuando estaba despierto. La mayor parte del tiempo la dedicaba al estudio, del cual, al decir de muchos, no sacó jamás ningún provecho, sino que por el contrario, se lo enredara más la madeja de desatinos que en la cabeza tenía.</p>
+<p>Vivía de cierta módica pensión que le daban no sabemos dónde, y de los cuartejos que había realizado vendiendo los últimos restos de su fortuna. Parecía, en resumen, uno de esos eremitas de la ciencia, que se aniquilan víctimas de su celo, y se espiritualizan, perdiendo poco a poco hasta la vulgar corteza de hombres corrientes, y haciéndose unos majaderos que sirven para pocas cosas útiles, y entre ellas para hacer reír a los desocupados. Su hábito, su temperamento, su personalidad era la narración. Cuando contaba algo, era él, era el doctor Anselmo en su genuina forma y exacta expresión. Sus narraciones eran por lo general parecidas a las sobrenaturales y fabulosas empresas de la caballería andante, si bien teniendo por principal fundamento sucesos de la vida actual, que él elevaba a lo maravilloso con el vuelo de su fantasía. Al contar estas cosas, siempre referentes a algún pasaje de su vida, ponía en juego los más caprichosos recursos de la retórica y un copioso caudal de retazos eruditos que desembuchaba aquí y allí con gran desenfado. Su estilo no carecía de arte, siendo por lo general difuso, vivo y pintoresco.</p>
+<p>Esto hará creer al lector que tenemos que habérnoslas con algún literato desahuciado de la crítica, desheredado de los favores populares, uno de esos que entregan a la miseria y al hastío una vida incapaz de emplearse en el ejercicio del arte y en el pleno goce de la gloria. No: el doctor Anselmo no era literato, ni sabemos que de su pluma saliera nunca otra cosa que unas cuentas mal pergeñadas de las pérdidas de su casa, y algún memorial para hacer valer sus derechos a la pensión: era un hombre que tenía metida en la cabeza una idea insana. Tal vez conociendo algunos detalles de su vida, y prestando atención al incidente que él mismo nos va a referir, sepamos cómo llegó aquel entendimiento a tal grado de desbarajuste, y cómo se aposentaron en su cerebro tantas y tan locas imágenes, mezcladas de discretos juicios, tanta necedad unida a grandes concepciones, que parecen fruto del más sano y cultivado entendimiento.</p>
+<p>Tuvo el tal una juventud muy borrascosa, y desde su primera edad se notó en él gran violencia de sentimientos, desbarajuste en la imaginación, mucha veleidad en su conducta, y alternativas de marasmo y actividad que le dieron fama de hombre destartalado y de poco seso. Cuentan que se pasaba semanas enteras retirado de las gentes, triste, aburrido como un santo, perdido en vanos éxtasis, de que no salía ni aun solicitado por sus amigos: otras veces era tal su animación y alegría, que rayaba en delirio, siendo difícil sustraerse a sus travesuras. Pero esto duraba poco, y a lo mejor le veían otra vez solitario y abstraído, hecho un santo de palo, de esos que miran al cielo y estiran un dedo como en expectación de alguna voz de arriba. De esta manera le encontró la muerte de su padre, el cual le dejó considerable fortuna y entre otras cosas una casa magnífica, donde el viejo, gran coleccionador de obras de arte, había reunido infinidad de primores del Renacimiento. Su familia era de las más nobles de Andalucía: llevaba el apellido de Afán de Ribera, siendo por la línea materna de la casta de los Silíceos, por lo cual se enorgullecía de ser pariente del arzobispo de este nombre.</p>
+<p>Al describir el palacio que le dejó su padre, el doctor empleaba los más brillantes colores; daba a su relato tales visos de cosa fantástica, que no era posible creerlo, ni dejar de pensar que la imaginación del narrador era el principal arquitecto de tan hermosa vivienda.</p>
+<p>Casose mi hombre con una joven, de cuya hermosura hablaba siempre pomposamente. Lo que pasó en este matrimonio, nadie lo sabe; y si es verdad lo quo de boca del mismo doctor vamos a oír, fuerza es confesar que el caso es raro y merece ser puesto entre las más curiosas aventuras que han ocurrido en el mundo. Cuentan personas autorizadas, que en los meses que estuvo casado, la enajenación, la extravagancia de nuestro personaje llegaron a su último extremo: se le veía entonces apartado de todo trato humano, buscando sitios solitarios, a veces dominado por cólera inextinguible, a veces sumergido en profunda melancolía, especie de somnolencia que le daba todo el aspecto de un hombre sin sentido. Pocas veces le vieron con su mujer, para quien no tenía ni aun las más ligeras amabilidades que el más adusto marido tiene con la suya. Renegaba de sus suegros, hacia mil tonterías, hasta el punto de que la maledicencia, afanosa por saber lo que allí pasaba, entró en su casa y no dejó a nadie con honra.</p>
+<p>La verdad no se sabe: murió Elena, que así se llamaba su esposa, a los pocos meses de casada, y entonces empezó Anselmo a ser el absurdo personaje que ahora conocemos. No volvió a tener reposado y claro el juicio, siendo desde entonces el hombre de las cosas estrafalarias o inconexas, cada vez más incomprensible, enfrascado en sus diálogos internos, y agitado siempre por la idea insana, que llegó poco a poco a formar parte de su naturaleza moral.</p>
+<p>Perdió su fortuna, no solo por abandono, sino porque suscitado un pleito insignificante por un pariente suyo, supo la curia aprovecharse tan bien, que en poco tiempo quedaron todos los litigantes en la miseria. Hubo quien dijo: «Es un gran filósofo; ved con qué resignación resiste los golpes de la suerte». Otros decían: «Es un loco; mirad con qué indiferencia olvida sus asuntos». Su estoicismo era objeto de burlas. Alguien quiso favorecerle, compadecido de su desgracia; pero parece que le encontraron orgulloso y poco dispuesto a admitir limosnas. También hubo jóvenes de candidez tan extremada, que le creyeron iniciador de un nuevo sistema filosófico que había de pasmar al orbe. Esto provenía de que después de su pobreza se había remontado a las alturas del bohardillón, donde encendió una lámpara y se puso a devorar libros noche tras noche sin darse reposo. Pero viendo todos la ninguna substancia de aquel trabajo incesante, encontrábanle cada vez más loco. Huyeron de él los que antes le tenían afecto o lástima, y solo había un reducido número de personas que iban a oírle contar peregrinas aventuras, soñadas por él sin duda, pues no existía un ser cuyo papel en la sociedad hubiera sido más pasivo.</p>
+<p>El calificativo de doctor no provenía de ningún grado académico, como en la mayor parte de los sabios; fue más bien un apodo con que los amigos gustaban de satirizar sus hábitos de erudito. Los que iban a oírle contar sus historias no carecían de gusto, porque estas eran un tejido asombroso de hechos inverosímiles, pero de gran interés; hechos amenizados por pintorescas digresiones, y que tratados y escritos por pluma un poco diestra, tal vez serían leídos con placer. Referíanse por lo general a apariciones de alguna sombra que venía a pasearse por este mundo con el mayor desparpajo, y él la presentaba como representación simbólica de alguna idea; tenía afición por toda clase de símbolos, y en sus cuentos había siempre multitud de seres sobrenaturales que formaban como una mitología moderna.</p>
+<p>En todo esto entraba por mucho la erudición adquirida en sus asiduas lecturas, que era en él como los archivos en que todo está revuelto, sin concierto ni orden. ¡Quién sabe, gran Dios! Tal vez si en aquella cabeza hubiera habido un catálogo, el doctor Anselmo sería uno de los más extraordinarios talentos conocidos.</p>
+  </div>
+  <div class="fin">
+    <p>Hasta aquí las primeras páginas. Para seguir leyendo, descarga el libro completo, gratis:</p>
+    <div class="botones"><a class="btn prim" href="../../../libros/galdos-la-sombra.epub" data-archivo download="galdos-la-sombra-1403f8.epub">Descargar EPUB</a><a class="btn prim" href="https://talcaldeg.github.io/fenix-pdf/libros/galdos-la-sombra.pdf" data-archivo target="_blank" rel="noopener">Descargar PDF</a></div>
+    <p class="ayuda">¿Cuál elegir? El PDF se abre directo en el navegador, en cualquier celular o computador. El EPUB queda en Descargas y se lee con una aplicación de lectura (Google Play Libros en Android, Libros en iPhone, Kindle o Kobo), que deja agrandar la letra.</p>
+  </div>
+</article></main>
+<footer>
+  <div class="wrap pie-cols">
+    <div class="pie-marca"><a class="pie-logo" href="../../../"><img src="../../../img/favicon.svg" alt="" width="34" height="34">Proyecto Fénix</a><p>Biblioteca gratuita de grandes libros de todas las épocas, sin publicidad ni registro.</p><a class="pie-red" href="https://www.instagram.com/proyectofenixcl/" target="_blank" rel="noopener" aria-label="Proyecto Fénix en Instagram"><svg width="18" height="18"viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg>@proyectofenixcl</a></div>
+    <nav class="pie-col" aria-label="Biblioteca"><p class="pie-tit">Biblioteca</p><ul><li><a href="../../../categoria/lectura/">Lectura espiritual</a></li><li><a href="../../../categoria/novela/">Novelas</a></li><li><a href="../../../categoria/teatro/">Teatro</a></li><li><a href="../../../categoria/poesia/">Poesía</a></li><li><a href="../../../categoria/ensayo/">Ensayo e historia</a></li></ul></nav>
+    <nav class="pie-col" aria-label="Proyecto"><p class="pie-tit">Proyecto</p><ul><li><a href="../../../#contacto">Contacto</a></li><li><a href="../../../#error">Avisar un error</a></li><li><a href="../../../dona/">Donar</a></li></ul></nav>
+  </div>
+  <div class="wrap pie-base"><p>Solo publicamos obras de dominio público o con permiso de difusión; las demás se enlazan a donde se pueden leer en línea o comprar.</p><p>Con el auspicio de <a class="auspicio" href="https://verumdata.cl/" target="_blank" rel="noopener"><img src="../../../img/verum-data.svg" alt="" width="18" height="18">Verum Data</a></p></div>
+</footer>
+<script>
+(function(){var r=document.documentElement,k="fenix:tema";try{var g=JSON.parse(localStorage.getItem(k));if(g)r.dataset.theme=g}catch(e){}
+var b=document.querySelector("details.buscar"),n=document.getElementById("menu"),m=document.getElementById("btnMenu"),s=document.getElementById("menuMas");
+function cm(){if(n){n.classList.remove("abierto");m.setAttribute("aria-expanded","false")}}
+if(m)m.addEventListener("click",function(){if(b)b.open=false;m.setAttribute("aria-expanded",n.classList.toggle("abierto"))});
+if(b){b.addEventListener("toggle",function(){if(b.open){cm();setTimeout(function(){b.querySelector("input[name=q]").focus()},0)}})}
+document.addEventListener("click",function(e){if(b&&b.open&&!b.contains(e.target))b.open=false;if(s&&s.open&&!s.contains(e.target))s.open=false;if(n&&n.classList.contains("abierto")&&!n.contains(e.target)&&!m.contains(e.target))cm()});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){if(b)b.open=false;cm()}});
+document.getElementById("btnTema").onclick=function(){var o=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;r.dataset.theme=o?"light":"dark";try{localStorage.setItem(k,JSON.stringify(r.dataset.theme))}catch(e){}};})();
+</script>
+<script>
+// Si se llegó desde la ficha del sitio, Volver regresa ahí (con la biblioteca detrás) en vez de abrir la página suelta.
+document.getElementById("volver").onclick=function(e){try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){e.preventDefault();history.back()}}catch(err){}};
+</script>
+<!-- AVISO_EPUB:inicio - En el celular el EPUB queda en Descargas sin abrirse: este aviso dice con qué aplicación leerlo. El mismo bloque lo pone herramientas/gen_estaticos.js en cada ficha. -->
+<style>
+/* Arriba: abajo lo tapa el mensaje «Descarga completa · Abrir» de Chrome, que es justo el que hay que tocar. */
+.aviso-epub{position:fixed; left:16px; right:16px; top:16px; z-index:1000; max-width:520px; margin:0 auto; display:flex; gap:10px; align-items:flex-start; padding:14px 8px 14px 16px; border:1px solid var(--line); border-left:4px solid var(--acento); border-radius:12px; background:var(--card); color:var(--ink); box-shadow:0 8px 28px rgba(0,0,0,.3); font:15px/1.5 var(--letra); font-size-adjust:.46}
+.aviso-epub p{margin:0; flex:1}
+.aviso-epub a{color:var(--vino); font-weight:600}
+.aviso-epub button{flex:none; width:40px; height:40px; border:0; background:none; color:var(--muted); font-size:24px; line-height:1; cursor:pointer}
+</style>
+<script>
+document.addEventListener("click", function(e){
+  var a = e.target.closest && e.target.closest('a[download][href$=".epub"]');
+  if (!a) return;
+  var ua = navigator.userAgent, android = /Android/.test(ua), ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  if (!android && !ios) return;
+  var en = /^en/.test(document.documentElement.lang), play = "https://play.google.com/store/apps/details?id=com.google.android.apps.books";
+  var html = android
+    ? (en ? 'It does not open by itself: when it finishes, tap <b>Open</b> in the message at the bottom and choose <b>Play Books</b> or your reading app. Missed it? It is in <b>Files › Downloads</b>. No app? <a href="' + play + '" target="_blank" rel="noopener">Install Play Books for free</a>.'
+          : 'No se abre solo: cuando termine de bajar, toca <b>Abrir</b> en el mensaje de abajo y elige <b>Play Libros</b> o tu app de lectura. ¿Se te pasó? Está en <b>Archivos › Descargas</b>. ¿Sin app? <a href="' + play + '" target="_blank" rel="noopener">Instala Play Libros gratis</a>.')
+    : (en ? 'Tap <b>Download</b>. Then open it from Safari\'s downloads (the ↓ arrow), tap Share and choose <b>Books</b>. The PDF, instead, opens straight away.'
+          : 'Toca <b>Descargar</b>. Después ábrelo desde las descargas de Safari (la flecha ↓), toca Compartir y elige <b>Libros</b>. El PDF, en cambio, se abre directo.');
+  var v = document.querySelector(".aviso-epub");
+  if (v) v.remove();
+  v = document.createElement("div");
+  v.className = "aviso-epub"; v.setAttribute("role", "status");
+  v.innerHTML = "<p>" + html + '</p><button type="button" aria-label="' + (en ? "Close" : "Cerrar") + '">×</button>';
+  v.querySelector("button").onclick = function(){ v.remove(); };
+  // Dentro del diálogo abierto (la ficha es modal y tapa todo lo demás).
+  (a.closest("dialog") || document.body).appendChild(v);
+});
+</script>
+<!-- AVISO_EPUB:fin -->
+<!-- MEDICION:inicio - GoatCounter: cuenta visitas y clics de descarga sin cookies ni datos personales. El mismo bloque lo pone herramientas/gen_estaticos.js en cada ficha. -->
+<script>
+window.goatcounter = {path: function(p){ return p + location.hash; }};
+document.addEventListener("click", function(e){
+  var a = e.target.closest && e.target.closest("a.btn[href]");
+  if (!a || !window.goatcounter.count) return;
+  var externo = a.host && a.host !== location.host;
+  if (!a.hasAttribute("download") && !a.hasAttribute("data-archivo") && !externo) return;
+  var libro = (location.hash.match(/libro\/([^/?&]+)/) || location.pathname.match(/libro\/([^/]+)/) || [0, "sin-libro"])[1];
+  goatcounter.count({path: "clic/" + libro + "/" + a.textContent.trim().replace(/\s+/g, " "), title: a.href, event: true});
+});
+</script>
+<script data-goatcounter="https://proyectofenix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<!-- MEDICION:fin -->
+</body>
+</html>

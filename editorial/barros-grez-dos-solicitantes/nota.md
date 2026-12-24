@@ -1,0 +1,1 @@
+Esta fábula de 1888 presenta a dos pretendientes muy seguros de haber hecho lo correcto. La dama les contesta por separado, pero concluye con el mismo refrán para ambos. Se conserva la grafía del título y el desenlace en cursiva.

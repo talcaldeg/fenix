@@ -1,0 +1,1 @@
+Fábula 3.ª (A). Los chiquillos discuten sobre lo que ven, cada uno detrás de unos anteojos de distinto color. No hay que tomar «colorados» como sinónimo de «rojos»: aquí los objetos se ven teñidos por el color del vidrio. Se conserva el final en cursiva.

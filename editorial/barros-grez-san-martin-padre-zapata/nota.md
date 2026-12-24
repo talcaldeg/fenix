@@ -1,0 +1,1 @@
+Zapata cree que San Martín no merece el «San» de su apellido. En esta fábula, el general se toma la libertad de aplicarle al cura el mismo procedimiento. No se presenta el diálogo como hecho histórico. Se conserva la conjunción «i» y la moraleja en cursiva.

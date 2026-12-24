@@ -1,0 +1,1 @@
+La Pluma desprecia el trabajo del Arado, hasta que este le explica qué tienen en común sus renglones y sus surcos. Se transcribe íntegra la fábula 193 de la edición de 1888, con la moraleja en cursiva. Se conserva la conjunción «i» del impreso.

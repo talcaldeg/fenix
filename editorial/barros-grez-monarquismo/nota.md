@@ -1,0 +1,1 @@
+Barros Grez presenta al Monarquismo como un personaje que, para no desaparecer, se viste a la cristiana y promete hacer constituciones. Esta sátira republicana pertenece al libro de fábulas de 1888. Se conserva la conjunción «i» y la larga estrofa final en cursiva.

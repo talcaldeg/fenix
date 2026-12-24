@@ -184,7 +184,17 @@ def _texto(ls, x, y_centro, tam, color, anchor="middle", estilo="bd", espaciado=
 
 # La ventana corta ~12 % arriba y abajo del cuadro 2:3. Si lo esencial está pegado al borde
 # superior del original (la paloma de un Pentecostés), --cy no alcanza: estos se alinean arriba.
-ALINEAR_ARRIBA = {"chautard-el-alma-de-todo-apostolado"}
+ALINEAR_ARRIBA = {
+    "chautard-el-alma-de-todo-apostolado",
+    # Retratos de cuerpo entero: centrados quedaban sin cabeza (lotes de tapas, 24-dic-2026).
+    "ohiggins-espanoles-liberales", "galdos-mariucha", "barros-grez-modo-moda-santa-rita",
+    "galdos-cuatro-mujeres", "galdos-rompecabezas", "barros-grez-igualdad-lei",
+    "galdos-el-portico-de-la-gloria", "taller-francisco-silva", "diaz-garces-historia-cuadro",
+    "pardo-bazan-el-vestido-de-boda", "gaspar-enrique-los-ninos-grandes", "diaz-garces-campoamor",
+    "diaz-garces-almacen-nobleza", "chesterton-doce-hombres", "gaspar-enrique-las-circunstancias",
+    "valera-juan-elogio-de-gaspar-nunez-de-arce", "breton-manuel-don-frutos-en-belchite", "ohenry-octubre-y-junio",
+    "breton-manuel-cuentas-atrasadas",
+}
 
 
 def _imagen(cuadro: Path, x, y, w, h, clip):

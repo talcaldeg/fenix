@@ -378,13 +378,24 @@ def bajar_cuadro(cuadro: Path, archivo: str) -> None:
         nuevo.convert("RGB").save(cuadro, "JPEG", quality=90)
 
 
+def cuadro_de_fenix(cuadro: Path) -> bool:
+    """El cuadro es copia exacta de uno de img/cuadros: ya se bajó y revisó con otra ficha, y no se
+    pide de nuevo a Commons (702 paquetes con pinturas del catálogo, 24-dic-2026)."""
+    if not cuadro.exists():
+        return False
+    n = cuadro.stat().st_size
+    return any(p.stat().st_size == n and p.read_bytes() == cuadro.read_bytes()
+               for p in (RAIZ / "img" / "cuadros").glob("*.jpg"))
+
+
 def asegurar_cuadro(c: Path, f: dict) -> dict:
     """El cuadro es lo único que el encuadernador puede dejar pendiente: se baja de imagen.url o,
     sin cuadro elegido, se detiene antes de tocar datos.js para completarlo en la carpeta."""
     im = f.get("imagen") or {}
     cuadro = c / "cuadro.jpg"
     m = re.search(r"commons\.wikimedia\.org/wiki/(?:File|Archivo):([^#?]+)", im.get("url") or "")
-    if m:
+    # «cuadro.recortado» en el paquete: el recorte se hizo a propósito en Fénix (márgenes, letras).
+    if m and not cuadro_de_fenix(cuadro) and not (c / "cuadro.recortado").exists():
         bajar_cuadro(cuadro, m.group(1))
     falta = [k for k in ("credito", "url") if not im.get(k)]
     if not cuadro.exists() or falta:

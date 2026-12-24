@@ -1,0 +1,13 @@
+## V
+
+Así pasan los años, y él se seca. El ejercicio de pensar consume la savia de su cuerpo, como una llama el líquido que le da la vida. Aquella máquina se va a pasar, fatigada de tanta faena, y el buen espíritu de nuestro doctor agita las alas, preparándose a partir para la región de donde quizá no debía nunca haber salido. En una palabra, el filósofo se muere del modo más apacible y sencillo del mundo; inclina la frente sobre el libro, contrae ligeramente los músculos de su rostro y expira. Su mujer se le encuentra así, cubierto de una aureola de gloria, y mal alumbrado por la débil llama de la lámpara, que se extingue también poco a poco por no vivir más que su dueño.
+
+¿Y qué siente Doña Cruz en aquel supremo instante? La mojigatería produce cierta insensibilidad; pero no es tanta la de la mujer del sabio, que permanezca indiferente ante la *ascensión* (así puede llamarse) de este. Después de todo, y a pesar de su pena, a Doña Cruz le parece que no se ha muerto nada en la casa. Un cuarto vacío, un libro huérfano y *la ciencia de luto,* según la fórmula oficial publicada al día siguiente en los periódicos.
+
+Doña Cruz lee, con gozo mezclado de melancolía, los elogios póstumos, las gacetillas apologéticas, la ofrenda final de insípidos ditirambos que acompaña la inhumación del filósofo. Aquel matrimonio ilógico se deshace; aquel lazo absurdo se rompe; aquella pareja formada tan solo por lo convencional, y en ningún modo por la naturaleza, se desbarata. La mujer del filósofo queda libre; pasan meses, y ¡cosa singular!, ya la compañía de los santos no le es tan agradable; la casa se anima; caras alegres y voces sonoras sustituyen a la voz y a la cara del profesor de sánscrito y del astrónomo del Observatorio. Doña Cruz sale y entra, va aquí y allí, se sonríe, y un día… ¡cielos! se casa. Inútil es decir que su segundo esposo no es ningún filósofo ni otro ser alguno que remotamente se le parezca. Es un señor de la curia, retirado a la vida privada después de hacerse rico; hombre ignorante y vulgar si los hay en la tierra. ¿Necesitaremos decir que Doña Cruz tiene un chiquillo todos los años? No; esto se supone.
+
+* * *
+
+Lector impresionable, no vayas a deducir de esta fabulilla, retrato, cuadro de costumbres o historia, si quieres, que los filósofos no deben casarse. ¡Qué herejía! Cásense enhorabuena; pero ya habrás observado más de una vez en cuántos apuros domésticos se ven metidos los hombres demasiado sabios, demasiado estudiosos y demasiado abstraídos. La inteligencia, lector amigo, también tiene su higiene, y si a esto añades que ninguna mujer casada con filósofo seguirá fácilmente a su marido a las regiones de la idea pura, puedes deducir la moraleja de este trabajo.
+
+1871.

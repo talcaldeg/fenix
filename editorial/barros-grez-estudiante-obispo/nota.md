@@ -1,0 +1,1 @@
+El narrador anuncia que cuenta una leyenda. Esta fábula se vale de un Santiago colonial caricaturizado para burlarse del privilegio de nacimiento, no para documentar los procedimientos eclesiásticos del virreinato. Se conserva la moraleja final en cursiva y grafías como «voi», «cuotidiano» y «soi».
