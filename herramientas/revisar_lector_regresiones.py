@@ -30,6 +30,7 @@ def epub():
         z.writestr("OPS/cap.xhtml", """<html xmlns="http://www.w3.org/1999/xhtml"><body><h1 id="seccion%fin">Capítulo de prueba</h1>
           <nav class="indice"><ol><li><a id="indice-epub" href="#seccion%25fin">Índice propio del libro</a></li></ol></nav>
           <p>Una   frase <em>singular</em> con acento: corazón.</p><p>Otra línea.</p>""" +
+          "<p>Corazo\u0301n y ΟΣ.</p>" +
           "<p>Un párrafo largo para probar que una nota y el progreso sigan disponibles.</p>" * 14 +
           "</body></html>")
     return {"name": "prueba-lector.epub", "mimeType": "application/epub+zip", "buffer": mem.getvalue()}
@@ -89,6 +90,11 @@ def verificar(nav, base, w, h):
         assert not pg.locator("#barraLectura").evaluate("(e) => e.inert")
         pg.locator("#btnBuscar").click()
         field = pg.locator("#buscarTexto")
+        field.fill("corazon")
+        pg.wait_for_function("document.querySelectorAll('#buscarLista button').length === 2")
+        assert pg.locator("#buscarLista b").all_text_contents() == ["corazón", "Corazo\u0301n"]
+        field.fill("οσ")
+        pg.wait_for_function("document.querySelector('#buscarLista b')?.textContent === 'ΟΣ'")
         field.fill("frase singular con")
         pg.locator("#buscarLista button").first.wait_for()
         pg.locator("#buscarLista button").first.click()
@@ -213,6 +219,87 @@ def verificar_epub_grande(nav, base, raiz):
         pg.wait_for_function("window.lectorEstado()?.pag === 1")
 
 
+def verificar_android(nav, base, raiz):
+    """Con el puente de Android simulado, los toques y el volumen no esperan una animación."""
+    with nav.new_context(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True,
+                         service_workers="block", reduced_motion="no-preference") as ctx:
+        ctx.route("**/*", lambda r: r.continue_() if r.request.url.startswith(base) else r.abort())
+        pg = ctx.new_page()
+        errores = []
+        pg.on("pageerror", lambda e: errores.append(str(e)))
+        pg.add_init_script("""window.Capacitor = {
+            isNativePlatform: () => true,
+            nativePromise: async (_, m) => m === 'info' ? {versionCode: 1} : null
+        };
+        Object.defineProperty(navigator, 'onLine', {get: () => false});
+        localStorage.setItem('lector.ayudaPaginas', '1');""")
+        pg.goto(base + "lector/")
+        pg.locator("#archivoEpub").set_input_files(raiz / "libros" / "tolstoi-guerra-y-paz.epub")
+        pg.locator(".abrir-tarjeta").wait_for()
+        pg.reload()
+        pg.locator(".abrir-tarjeta").tap()
+        pg.wait_for_function("lectorEstado()?.ancla && document.querySelector('#carga').hidden")
+        pg.evaluate("""() => {
+          document.querySelector('#btnIndice').click();
+          document.querySelector('#indice a[data-ruta="OEBPS/c01.xhtml"]').click();
+        }""")
+        pg.wait_for_function("lectorEstado()?.ancla?.href === 'OEBPS/c01.xhtml'")
+        pg.evaluate("""() => {
+          window.pasos = [];
+          const registrar = () => pasos.push([lectorEstado().pag, document.documentElement.hasAttribute('data-vuelta')]);
+          document.addEventListener('pointerup', registrar);
+          window.addEventListener('lectorVolumen', registrar);
+        }""")
+        for x in [383, 7]:
+            pg.touchscreen.tap(x, 366)
+        pg.evaluate("""() => {
+          for (const paso of [1,1,-1]) dispatchEvent(Object.assign(new Event('lectorVolumen'), {paso}));
+        }""")
+        assert pg.evaluate("pasos") == [[p, False] for p in [1, 0, 1, 2, 1]]
+        assert not pg.evaluate(ANCLA_VISIBLE)
+        # Simular un cierre antes de que confirme la escritura de progreso en IndexedDB.
+        antes = pg.evaluate("lectorEstado()")
+        pg.evaluate("""() => {
+          const tx = IDBDatabase.prototype.transaction;
+          IDBDatabase.prototype.transaction = function(stores, modo, ...args) {
+            if (modo === 'readwrite' && stores.includes('estado')) throw Error('Cierre de prueba');
+            return tx.call(this, stores, modo, ...args);
+          };
+        }""")
+        pg.reload()
+        pg.wait_for_function("lectorEstado()?.ancla && document.querySelector('#carga').hidden")
+        despues = pg.evaluate("lectorEstado()")
+        assert (despues["i"], despues["pag"]) == (antes["i"], antes["pag"])
+        assert despues["ancla"]["cita"] == antes["ancla"]["cita"] and not pg.evaluate(ANCLA_VISIBLE)
+        pg.wait_for_function("!localStorage.getItem('lector.posicionPendiente')")
+        # El primer lote se puede usar mientras sigue la búsqueda. Una entrada nueva
+        # debe cancelar el recorrido anterior, incluso si ya había botones visibles.
+        pg.touchscreen.tap(195, 355)
+        pg.locator("#btnBuscar").tap()
+        pg.evaluate("""() => {
+          const lista = document.querySelector('#buscarLista');
+          const campo = document.querySelector('#buscarTexto');
+          const obs = new MutationObserver(() => {
+            if (!lista.firstChild || document.querySelector('#buscarEstado').textContent !== 'Buscando…') return;
+            obs.disconnect();
+            window.parcial = lista.children.length;
+            campo.value = 'zzsinresultadozz';
+            campo.dispatchEvent(new Event('input'));
+          });
+          obs.observe(lista, {childList:true});
+        }""")
+        pg.locator("#buscarTexto").fill("napoleon")
+        pg.wait_for_function("document.querySelector('#buscarEstado').textContent === 'No aparece en este libro.'")
+        assert 0 < pg.evaluate("parcial") < 300
+        assert pg.locator("#buscarLista button").count() == 0
+        pg.locator("#buscarTexto").fill("napoleon")
+        pg.wait_for_function("document.querySelectorAll('#buscarLista button').length === 300")
+        pg.locator("#buscarLista button").first.tap()
+        pg.wait_for_function("document.querySelector('#texto mark.lx-busca')")
+        assert not pg.evaluate(ANCLA_VISIBLE)
+        assert not errores, errores
+
+
 def verificar_reanudacion(nav, base):
     """Una cita al principio de un capítulo largo no debe esperar los pies de las últimas páginas."""
     with nav.new_context(viewport={"width": 390, "height": 844}, reduced_motion="reduce",
@@ -237,7 +324,7 @@ def verificar_reanudacion(nav, base):
         antes = pg.evaluate("lectorEstado()")
         assert antes["pag"] == 2 and antes["ancla"]["cita"]
         pg.evaluate("document.querySelector('#btnVolver').click()")
-        pg.wait_for_function("document.querySelector('#estante .avance i').style.width !== '0%'")
+        pg.wait_for_function("() => parseFloat(document.querySelector('#estante .avance i')?.style.width) > 0")
         # Salir antes de que se pueda medir el texto tampoco debe reemplazar la cita guardada.
         pg.evaluate("""() => {
           Object.defineProperty(document.fonts, 'ready', {configurable:true, value:new Promise(() => {})});
@@ -288,6 +375,8 @@ def main():
             print("Lector: descarga, reintento y catálogo local OK", flush=True)
             verificar_epub_grande(nav, base, raiz)
             print("Lector: EPUB de 33 MB abre y pasa página sin conexión", flush=True)
+            verificar_android(nav, base, raiz)
+            print("Lector: toque y volumen inmediatos en Android simulado, búsqueda y cancelación OK", flush=True)
             verificar_reanudacion(nav, base)
             print("Lector: apertura interrumpida, posición, marcadores y notas progresivas OK", flush=True)
             nav.close()
