@@ -322,6 +322,16 @@
    "portada": "img/portadas/lope-el-remedio-en-su-desdicha.jpg"
   },
   {
+   "id": "shakespeare-enrique-iv",
+   "idioma": "es",
+   "titulo": "Enrique IV",
+   "autor": "William Shakespeare",
+   "epub": "libros/shakespeare-enrique-iv.epub",
+   "bytes": 562342,
+   "sha": "1d141c7ad5f665eed0778b1c99903f182faf159a72e8045c7ac25e8c8044b536",
+   "portada": "img/portadas/shakespeare-enrique-iv.jpg"
+  },
+  {
    "id": "shakespeare-el-mercader-de-venecia",
    "idioma": "es",
    "titulo": "El mercader de Venecia",
