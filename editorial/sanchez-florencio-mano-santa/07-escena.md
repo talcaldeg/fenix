@@ -1,0 +1,19 @@
+## Escena VII
+
+*Dichos, DOÑA ANUNZIATA con un chico en brazos, a poco DOÑA EDUARDA.*
+
+**ANUNZIATA:** *(Con su chico en brazos.)* Con el permiso... Venía a buscar las «Caras y Caretas», que se me quedaron olvidadas y toda la gente viene a ver mi retrato y lo que dice de Mano Santa...
+
+**MARÍA LUISA:** *(Acariciando al chico.)* ¿Has visto, Carlos, qué ricura de chico?... *(Besándolo.)* ¡Angelito!...
+
+**CARLOS:** ¡Aquí tiene su revista!...
+
+**ANUNZIATA:** Gracia. Disculpe, ¿eh? Hasta luego... *(Yéndose.)* Si la precisa, ya sabe... *(Mutis.)*
+
+**CARLOS:** Yo no... Pero si tú quieres estudiar de nuevo las curas maravillosas del Mano Santa...
+
+**MARÍA LUISA:** *(Tomándole la mano.)* ¡No!... Tengo aquí mi «Mano Santa». ¡Ésta me curó de veras!...
+
+**EDUARDA:** ¿Venís o no venís?... ¡Ave María, qué desvergüenza!...
+
+**Telón.**

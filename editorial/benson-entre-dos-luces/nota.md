@@ -1,0 +1,5 @@
+En una Navidad de nieve, los huéspedes de Everard Chandler apagan la luz para contarse historias de fantasmas. El anfitrión no teme a los esqueletos inventados. Lo que lo inquieta es una visión que tuvo en su propio jardín, en mitad de una partida de croquet.
+
+«Between the Lights» ocupa las pp. 241–259 de la segunda edición de *The Room in the Tower and Other Stories* (Mills & Boon, Londres, 1912). Se traduce el cuento íntegro, desde la reunión de Navidad hasta la última réplica de Chandler. Se cotejaron [la transcripción con paginación de 1912](https://www.gutenberg.org/cache/epub/72421/pg72421-images.html#BETWEEN_THE_LIGHTS) y [una segunda transcripción disponible](https://en.wikisource.org/wiki/The_Room_in_the_Tower_and_Other_Stories/Between_the_Lights). Se conservan las unidades de distancia y el tono dubitativo del narrador.
+
+Traducción preparada con ayuda de inteligencia artificial y revisada contra ambos testimonios. Texto original de E. F. Benson en dominio público; traducción de Proyecto Fénix con licencia CC BY-NC-SA 4.0.

@@ -1,0 +1,14 @@
+## Personajes
+
+> ZULMA.
+> DOÑA MÓNICA.
+> ISIDORA.
+> GIOVANNA.
+> TERESA.
+> MANUELA.
+> TITA.
+> FELIPE.
+> CUATERNO.
+> RAÚL.
+> EL CASERO.
+> LECHERO.

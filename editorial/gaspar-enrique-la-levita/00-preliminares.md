@@ -1,0 +1,20 @@
+## Preliminares
+
+**Personajes y actores**
+
+> EMILIA / DOÑA MATILDE DIEZ.
+> ISABEL / DOÑA ELISA BOLDUN.
+> ROSA / DOÑA EMILIA PLO.
+> CESÁREO / DON JUAN CATALINA.
+> EL SEÑOR VALERIANO / DON MANUEL CATALINA.
+> DON MANUEL / DON FRANCISCO OLTRA.
+> UN NIÑO DE DIEZ AÑOS / VARELA.
+> UN MOZO DE CAFÉ / DON RAMÓN MENOR.
+
+**Dedicatoria**
+
+AL PINTOR DON GONZALO SALVÁ,
+
+su mejor amigo,
+
+El Autor.

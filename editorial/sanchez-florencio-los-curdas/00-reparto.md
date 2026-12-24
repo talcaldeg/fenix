@@ -1,0 +1,23 @@
+## Personajes
+
+> MISIA EMILIA.
+> ERMINDA.
+> ADELA.
+> LOLA.
+> LUISA.
+> UN VIGILANTE.
+> LA SIRVIENTA.
+> UN CICLISTA.
+> CARLOS.
+> EL COMPADRE.
+> ADOLFO.
+> CURDELONA 1.º.
+> CURDELONA 2.º.
+> EL ÑATO.
+> EL TUERTO PÉREZ.
+> EL OFICIAL.
+> PANCHO LÓPEZ.
+> EL GALLEGO.
+> MOZO.
+
+*La acción en Buenos Aires.*

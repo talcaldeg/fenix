@@ -1,0 +1,18 @@
+## Preliminares
+
+**Personajes y actores**
+
+> LOLA / DOÑA ELISA MENDOZA TENORIO.
+> CARMEN / CLOTILDE LOMBÍA.
+> GUILLERMO / DON EMILIO MARIO.
+> JUAN / ENRIQUE SÁNCHEZ DE LEÓN.
+
+**Dedicatoria**
+
+AL DISTINGUIDO ARTISTA
+
+DON JOSÉ TEXIDOR
+
+Recuerdo de su amigo
+
+ENRIQUE GASPAR.

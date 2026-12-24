@@ -1,0 +1,5 @@
+The Broadway Journal, Nueva York, vol. I, n.º 1, 4 de enero de 1845, pp.4–8; y n.º 2, 11 de enero de 1845, pp.17–20. Se cotejan las dos entregas con sus facsímiles, con ayuda de las transcripciones de la Edgar Allan Poe Society of Baltimore.
+
+Poe comenta los poemas de Elizabeth Barrett Barrett, conocida después como Elizabeth Barrett Browning. Esta edición comprende las dos entregas de 1845, la nota original sobre erratas y todas las citas en verso. Se mantienen los recuentos de sílabas, las rimas y los ejemplos gramaticales en sus términos ingleses cuando el argumento depende de ellos; los fragmentos poéticos se traducen sin pretender reproducir sus rimas. La reseña dice The Last Bower donde el poema se titula The Lost Bower, y nombra a Sófocles en un comentario sobre Eurípides. Ambos detalles son del impreso. Los juicios sobre el sexo de la autora corresponden a Poe y su época. Traducción asistida por inteligencia artificial y cotejada.
+
+Texto inglés y poemas citados en dominio público. Traducción al castellano de Proyecto Fénix, CC BY-NC-SA 4.0.

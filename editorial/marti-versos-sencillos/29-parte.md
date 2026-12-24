@@ -1,0 +1,11 @@
+## XXIX
+
+> La imagen del rey, por ley,
+> Lleva el papel del Estado
+> El niño fue fusilado
+> Por los fusiles del rey.
+
+> Festejar el santo es ley
+> Del rey: y en la fiesta santa
+> ¡La hermana del niño canta
+> Ante la imagen del rey!

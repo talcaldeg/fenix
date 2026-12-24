@@ -1,0 +1,3 @@
+En enero de 1843, el diario santiaguino *El Progreso* miró el año que acababa de pasar como quien abre un libro de cuentas. Celebró el teatro local, la Escuela Normal y los periódicos de 1842; dejó para el siguiente año los proyectos que todavía no habían salido del papel.
+
+El artículo no lleva firma. Se lo atribuye a Domingo Faustino Sarmiento siguiendo la [Biblioteca Nacional de Chile](https://www.memoriachilena.gob.cl/602/w3-article-622637.html). Se conserva la ortografía característica del impreso, como «mui», «hai», «lei» y «orijinalidad», con tildes y signos ajustados para esta lectura. El folletín de moda que comparte las páginas no forma parte del editorial.

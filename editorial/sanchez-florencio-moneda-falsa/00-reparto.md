@@ -1,0 +1,28 @@
+## Personajes
+
+> CARMEN.
+> CIRIACA.
+> MONEDA FALSA.
+> GAMBERONI.
+> BATIFONDO.
+> LUNGO.
+> PEDRÍN.
+> VASQUITO.
+> OBRERO 1.º.
+> OBRERO 2.º.
+> REYES.
+> JUGADOR 1.º.
+> JUGADOR 2.º.
+> MUJER.
+> COMISARIO.
+> REPÓRTER.
+> CABO.
+> COMPADRE 1.º.
+> COMPADRE 2.º.
+> LUNFARDO 1.º .
+> LUNFARDO 2.º.
+> OFICIAL.
+> LUNFARDO 3.º.
+> AGENCIERO.
+> CHICO 1.º, 5 ó 6 años.
+> CHICO 2.º, 3 años.

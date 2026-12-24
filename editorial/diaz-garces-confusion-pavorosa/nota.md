@@ -1,0 +1,1 @@
+Un columnista de Talca toma un incendio en Temuco y lo convierte en un país en llamas. Ángel Pino le responde con una parodia de cómo se hincha una noticia. El supuesto editorial sobre los inmigrantes es un ejemplo inventado por el cronista, no una noticia que esta edición dé por cierta.

@@ -1,0 +1,11 @@
+## XXXV
+
+> ¿Qué importa que tu puñal
+> Se me clave en el riñón?
+> ¡Tengo mis versos, que son
+> Más fuertes que tu puñal!
+
+> ¿Qué importa que este dolor
+> Seque el mar, y nuble el cielo?
+> El verso, dulce consuelo,
+> Nace alado del dolor.

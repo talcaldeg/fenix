@@ -1,0 +1,17 @@
+## Personajes
+
+> ÑA FELISA.
+> BRAULIA.
+> BEDULIA.
+> ADELA.
+> CANORA.
+> LA COMADRE.
+> UN CHICO.
+> DON JUAN.
+> HILARIO.
+> FORTUNATO.
+> DAVID.
+> MATEO.
+> MÚSICOS.
+> PAISANOS.
+> PAISANAS.

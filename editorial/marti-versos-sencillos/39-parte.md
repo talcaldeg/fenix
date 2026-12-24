@@ -1,0 +1,11 @@
+## XXXIX
+
+> Cultivo una rosa blanca,
+> En julio como en enero,
+> Para el amigo sincero
+> Que me da su mano franca.
+
+> Y para el cruel que me arranca
+> El corazón con que vivo,
+> Cardo ni oruga cultivo:
+> Cultivo la rosa blanca.

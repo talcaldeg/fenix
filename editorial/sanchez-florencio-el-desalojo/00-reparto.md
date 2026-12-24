@@ -1,0 +1,15 @@
+## Personajes
+
+> ENCARGADA.
+> VECINA 1.ª .
+> VECINA 2.ª .
+> INVÁLIDO.
+> GENARO.
+> JUAN.
+> INDALECIA.
+> CHICOS.
+> UNA NENA.
+> PERIODISTA.
+> FOTÓGRAFO.
+> VECINO.
+> COMISARIO.

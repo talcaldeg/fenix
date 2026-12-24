@@ -1,0 +1,19 @@
+## Preliminares
+
+**Personajes y actores**
+
+> ISABEL / DOÑA JOSEFA HIJOSA
+> GLORIA / DOÑA JOSEFA OSSORIO
+> DOÑA CASTA / DOÑA BALBINA VALVERDE
+> LUIS / D. MANUEL OSSORIO
+> FERNANDO / D. JUAN LÓPEZ BENETTI
+> RICARDO / D. RAMÓN MARISCAL
+> DOMINGO (viste y habla aragonés) / D. JOSÉ MIGUEL
+
+**Dedicatoria**
+
+AL SEÑOR DON EDUARDO GASPAR
+
+EL CARIÑO DE SU HERMANO
+
+Enrique

@@ -1,0 +1,13 @@
+## Preliminares
+
+**Personajes y actores**
+
+> MATILDE. / SRTA. MARTÍNEZ.
+> TERESA. / SRTA. RUIZ.
+> SOCORRO. / SRTA. CANCIO.
+> JUSTO. / SR. MARIO.
+> PASCUAL. / SR. THUILLER.
+> EDUARDO. / SR. BALAGUER.
+> LUIS. / SR. MENDIGUCHÍA.
+> DOMINGO. / SR. TAMAYO.
+> LACAYO. / SR. ROMEA.

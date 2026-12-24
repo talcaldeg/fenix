@@ -1,0 +1,7 @@
+Francisco Vidal Gormaz, Hundimiento o solevantamiento de los archipiélagos australes de Chile, Santiago, Imprenta Mejía, 1901, pp. [1] a 23. Separata de Revista Nueva; copia de la Biblioteca Nacional de Chile, MC0064393.
+
+La memoria lleva fecha de agosto de 1877; Revista Nueva la imprimió en 1901 y la separata de ese año mantiene el encabezado «Hundimientos i solevantamientos verificados en las costas chilenas». Se reproduce aquí la separata completa, incluida la tirada, las notas y el dictamen del jurado. Se conserva la grafía histórica, con ajustes menores de puntuación y tildes; se corrige la errata «aschipiélagos» de la p. 5. Los plazos históricos citados (como «Quince años» tras 1857, y los intervalos de 101 años de la última nota) se reproducen como en el impreso: la cronología de 1633, 1737 y 1837 da intervalos de 104 y 100 años. La memoria admite tanto ascensos como hundimientos locales, distingue los sedimentos del cambio del nivel del suelo y cierra con una pregunta, no con un resultado definitivo. Los juicios sobre aves, pueblos y terremotos son del autor y de su época.
+
+Preparada con ayuda de inteligencia artificial y revisada contra el impreso histórico.
+
+Texto de Francisco Vidal Gormáz (1837–1907) y paratextos del impreso de 1901, de dominio público. La Biblioteca Nacional de Chile registra este ejemplar como Patrimonio Cultural Común. Aportes digitales de Proyecto Fénix bajo CC BY-NC-SA 4.0.

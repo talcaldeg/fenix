@@ -1,0 +1,25 @@
+## La exposición de Boston
+
+Boston abre el 3 de setiembre su Exposición notable. Los muelles están llenos de buques que de todas partes de la tierra traen al noble certamen,-a la batalla moderna-productos de todos los continentes.
+
+Catálogo de productos universales parecería la enumeración de los que ya se sabe que figurarán en los hermosos salones del palacio de la Exposición de Boston.
+
+Allí ha mandado Italia sus estatuas esbeltas y transparentes, que más parecen de nube cuajada que de mármol blanco; sus cuadros, en que brilla la ardiente luz amarilla de sus costas volcánicas, y aquel azul violáceo de su cielo; sus tapices de antaño, tanto como los de Aubusson famosos; sus mosaicos, tan notables hoy como aquellos de Pompeya, de los que cabían 250 piezas en el espacio de una pulgada cuadrada. Italia envía sus encajes, en que logra de nuevo la fama universal que un tiempo tuvo; sus tejidos de paja, de que se hace en sombreros consumo tan grande; sus vinos, que recuerdan aquellos pastosos, dulcísimos y perfumados de la antigua Grecia; su pintoresca y notable cerámica.- Manda Italia cintas muy bien hechas, filigranas de Génova, menos bellas y finas que las de México, y trabajos de concha, que siempre en Italia fueron buenos.
+
+Llenas van a estar las salas alemanas de cuadros de que, por engalanar la Exposición de Boston y honrar la tierra de Arminio, se han desprendido temporalmente las galerías famosas, que viajero alguno debe dejar de visitar, de Düsseldorf y Stuttgart, y la de Munich, corte perpetua de caballeros, músicos y poetas, donde acaba de hacerse ahora Exposición de pinturas notables. Pero no se contenta Alemania, que en tanto trabaja, y con ojos tan abiertos mira los productos y provechos ajenos, con enviar cuadros; sino que manda numerosísimas muestras de todas las labores en que empeña su tenacidad y su ciencia. Alemania, que a veces carece del empuje de la creación, a todos los pueblos, con excepción del pueblo chino acaso, aventaja en la paciencia de la copia.-Aunque a los mismos chinos sacan codos los chilenos, porque al decir de industriales europeos que han tenido ocasión de competir con émulos de Chile, el chino se apodera de lo que ve, y lo imita, rápida, precisa y servilmente; y el chileno, cuanto ve lo hace suyo y lo mejora.-De Berlín y de Bremen vienen muchas muestras de artefactos de Alemania.
+
+Por primera vez entra, con derecho y nombre propio, y no como sierva de Inglaterra, la laboriosa y simpática Irlanda en los certámenes de la industria. Envía Irlanda a Boston encajes, que son buenos y originales, telas de hilo y de seda ligeras, estatuas y cuadros.
+
+Inglaterra hace, como ella sabe y usa, alarde formidable de su supremacía industrial. Entre otras cosas, lo que más alto ha puesto el arte industrial, o la industria artística, en Inglaterra, es el sistema de grandes Institutos de Bellas Artes, aplicadas a los propósitos de la manufactura, que desde hace algunos años priva allí con admirable éxito.-En porcelana, en trabajos de loza, en relojes, en útiles de trabajo, en instrumentos científicos, en objetos de plata, en todo presenta obras maestras. En instrumentos de agricultura no, que en esto le ganan los Estados Unidos. Ni en carruajes, que son los ingleses más pesados y menos esbeltos que los de Francia.
+
+Francia también alcanzará especiales honores en esta Exhibición,- puesto que envía telas de sus pintores, los más perfectos y elegantes, ya que no los más inspirados y mejores coloristas de la tierra; y envía la gala y flor de sus magníficos y variadísimos talleres; y muestras escogidas de sus vinos, que aun «cortados», «azucarados», «procedidos» y «plastrados» triunfan en las mesas de todas las naciones sobre sus desdeñados y menos bien preparados rivales.-No está todo en producir, sino en saber presentar. Dama gallarda, parece mejor sin afeites, pero con aseado aliño. En envolver bien está a las veces el único secreto de vender mucho. El hombre es por naturaleza, y aun a despecho suyo, artista; cuanto halaga a su naturaleza, aun cuando no se dé él cuenta de ello, tiene venta segura.
+
+De Persia vienen a Boston lujos, esmaltes, pedrería, perfumes. Ni España, que ya va mejorando sus talleres; ni Portugal, que no pone todavía bastante atención en ellos; ni el Japón, nuevo hermano, y no el menos meritorio ni brillante, de los pueblos modernos; ni Corea, con sus labores solicitadas y pintorescas de marfil, madera, paja, sedas y drogas; ni la honrada Bélgica, en cuyos campos todo es fruta y jugo; ni Holanda altiva, de afamados telares; ni Suecia, Noruega y Dinamarca pintorescas faltan en el certamen bostoniano.
+
+De Madera, vinos; de las islas Sandwich, azúcar; de Austria, que es como una Francia de Alemania, muchos productos acabados de artes e industrias. De todas partes, todo. Cuba, México y Brasil han ofrecido poner allí ante los ojos de los visitantes los frutos de sus campos, y sus adelantados productos fabriles.
+
+Ya las Exposiciones no son lugares de paseo. Son avisos: son lecciones enormes y silenciosas: son escuelas.
+
+Pueblo que nada ve en ellas que aprender, no lleva camino de pueblo.
+
+La América. Nueva York, agosto de 1883.

@@ -1,0 +1,3 @@
+Las dos partes de esta carta llevan la misma fecha, 7 de enero de 1882, pero se publicaron con un día de diferencia en *La Opinión Nacional* de Caracas. La primera sigue la costumbre de hacer visitas de Año Nuevo. En la segunda, el recién llegado Oscar Wilde cede paso a quienes cruzaban el Atlántico con menos garantías, y la carta termina con el recuerdo del científico John William Draper.
+
+Los knickerbockers eran descendientes de los primeros colonos neerlandeses de Nueva York. *Punch* era una revista satírica londinense. Las opiniones y caracterizaciones pertenecen a la crónica de su tiempo. Es una carta distinta de la de Navidad, fechada el 24 de diciembre de 1881, y de la que Martí escribió el 21 de enero de 1882.

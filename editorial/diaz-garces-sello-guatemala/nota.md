@@ -1,0 +1,1 @@
+Cuento íntegro de Pájinas chilenas (1907). Se conservan grafías como «colejio», «primojénito», «pájina» y «ánjeles», así como «albun» y la puntuación corrida de los recados de Luisito. Se regularizan tildes y signos del narrador; «de un perilla del catre» se conserva tal como está en el impreso. Transcripción asistida por inteligencia artificial. Texto de dominio público.

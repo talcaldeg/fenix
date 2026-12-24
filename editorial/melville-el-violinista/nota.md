@@ -1,0 +1,3 @@
+Una crítica adversa hace que Helmstone salga de casa convencido de que la gloria literaria le está vedada. En Broadway, mientras todos se divierten en el circo, él no puede dejar de preguntarse por qué las gracias de un payaso merecen más aplausos que su poema. Entonces conoce a Hautboy.
+
+Publicado sin firma en la entrega de septiembre de 1854 de *Harper’s New Monthly Magazine*, el cuento figura bajo el nombre de Herman Melville en *The Apple-Tree Table and Other Sketches* (1922). El joven Betty al que alude Standard fue William Henry West Betty, actor prodigio en la Inglaterra de principios del siglo XIX. Casio remite a *Julio César* de Shakespeare. El cuento no revela el nombre que Standard susurra a Helmstone.
