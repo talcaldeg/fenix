@@ -2756,55 +2756,110 @@
   async function ultimoApk(){
     const r = await fetch("https://api.github.com/repos/talcaldeg/fenix/releases/latest", { cache: "no-cache", signal: plazo(10000) });
     if (!r.ok) throw new Error("GitHub respondió " + r.status);
-    const j = await r.json();
-    const n = parseInt(String(j.tag_name || "").replace(/\D+/g, ""), 10);
-    const a = (j.assets || []).find(x => /^lector-fenix-1\.\d+\.apk$/.test(x.name)) || (j.assets || []).find(x => x.name === "lector-fenix.apk");
-    return { n, nombre: a ? a.name : "lector-fenix.apk", url: a ? a.browser_download_url : APK };
+    const j = await r.json(), tag = /^lector-v([1-9]\d{0,9})$/.exec(j.tag_name);
+    const n = tag && Number(tag[1]);
+    if (!n || n > 2147483647 || j.draft || j.prerelease) throw new Error("Versión inválida");
+    const existe = nombre => j.assets.some(a => a.name === nombre && (!a.state || a.state === "uploaded"));
+    const nombre = "lector-fenix-1." + n + ".apk";
+    if (!existe(nombre)) throw new Error("Falta el APK de esta versión");
+    // No seguir enlaces de la respuesta. Android también construye su propia dirección.
+    const url = "https://github.com/talcaldeg/fenix/releases/download/lector-v" + n + "/" + nombre;
+    const web = !!instalada?.interfaz && existe("lector-web-" + instalada.interfaz + ".fenix");
+    return { n, nombre, url, web };
   }
-  let consultaApk;
-  let ultimo = null, instalada = null;
+  let consultaApk, instalada, ultimo, lista = 0, revisando = false, abriendo = false;
+  let estadoApp = "", descargaAbierta = 0, horaRevision = 0;
+  const versionLector = () => instalada.lector || instalada.versionCode;
+  const requiereApk = () => ultimo && ultimo.n > Math.max(versionLector(), lista) && !ultimo.web;
+
   function pintarVersion(){
     if (!instalada) return;
-    const nueva = ultimo && ultimo.n > instalada.versionCode;
-    $("#versionTxt").textContent = `Lector Fénix ${instalada.versionName || "1." + instalada.versionCode}` +
-      (nueva ? ` · hay una más nueva: 1.${ultimo.n}` : ultimo ? " · es la última versión" : "");
-    $("#btnBuscarApp").textContent = nueva ? "Actualizar" : "Buscar actualización";
-    $("#btnBuscarApp").classList.toggle("prim", !!nueva);
-    $("#avisoAppVer").textContent = nueva ? ` (1.${ultimo.n}; tienes la ${instalada.versionName || "1." + instalada.versionCode})` : "";
-    $("#avisoApp").hidden = !nueva;
+    const apk = requiereApk(), boton = $("#btnBuscarApp");
+    const revisar = revisando || abriendo;
+    const estado = estadoApp || (lista ? "La versión 1." + lista + " se aplicará al iniciar la app." :
+      apk ? "Hay una actualización para Android." : ultimo ? "Al día" : "");
+    $("#versionTxt").textContent = "Lector Fénix 1." + versionLector() + (estado ? " · " + estado : "");
+    boton.disabled = revisar;
+    boton.textContent = revisar ? (abriendo ? "Abriendo…" : "Revisando…") :
+      apk ? "Descargar actualización" : lista ? "Aplicar ahora" : "Buscar actualización";
+    boton.classList.toggle("prim", !!(apk || lista));
+    if (apk) {
+      const abierta = descargaAbierta === ultimo.n;
+      $("#avisoAppVer").textContent = "Lector Fénix 1." + ultimo.n + " para Android";
+      $("#avisoAppPasos").textContent = abierta ?
+        "Abre " + ultimo.nombre + " desde Descargas y toca «Actualizar». No desinstales la app." :
+        "Abre el archivo descargado y toca «Actualizar». Conservas tus libros, tu página y tus notas.";
+      const descargar = $("#avisoApp [data-actualizar]");
+      descargar.disabled = revisar;
+      descargar.textContent = abierta ? "Volver a descargar" : "Descargar actualización";
+    }
+    $("#avisoApp").hidden = !apk;
     $("#pieVersion").hidden = false;
   }
+
+  // Solo se cambia de lector al arrancar, o a petición del usuario desde la biblioteca.
+  // Aquí ya terminó pintarBiblioteca: confirma el primer arranque incluso sin conexión.
   async function buscarVersionApp(avisar = false){
-    if (!APP) return;
+    if (!APP || revisando || abriendo) return;
+    revisando = true;
+    horaRevision = Date.now();
+    estadoApp = "";
     try {
-      if (!instalada) instalada = await nativo("info");
+      if (!instalada) instalada = await nativo("info", { bibliotecaLista: true });
       pintarVersion();
-      if (!enLinea()) { if (avisar) aviso("Sin conexión: no se puede revisar si hay una versión nueva."); return; }
+      if (lista) return;
+      if (!enLinea()) {
+        estadoApp = "Sin conexión";
+        if (avisar) aviso("Buscaremos actualizaciones cuando vuelva la conexión.");
+        return;
+      }
       ultimo = await ultimoApk();
-      pintarVersion();
-      if (avisar && !(ultimo.n > instalada.versionCode)) aviso(`Ya tienes la última versión (${instalada.versionName || "1." + instalada.versionCode}).`);
+      if (ultimo.n <= versionLector()) {
+        if (avisar) aviso("Ya tienes la última versión del lector.");
+      } else if (ultimo.n === instalada.fallida) {
+        estadoApp = "Se mantuvo la versión anterior porque la nueva no se abrió bien.";
+      } else if (ultimo.web) {
+        estadoApp = "Preparando la versión 1." + ultimo.n + "…";
+        pintarVersion();
+        await nativo("prepararLector", { version: ultimo.n });
+        lista = ultimo.n;
+        estadoApp = "";
+      }
     } catch (e) {
-      console.warn("Versión de la app:", e);
-      if (avisar) aviso("No se pudo revisar si hay una versión nueva. Prueba de nuevo en un rato.");
+      console.warn("Actualización de la app:", e);
+      estadoApp = "No se pudo actualizar. Se volverá a intentar.";
+      if (avisar) aviso("No se pudo actualizar el lector. Tu versión sigue disponible.");
+    } finally {
+      revisando = false;
+      pintarVersion();
     }
   }
   async function actualizarApp(){
-    if (!ultimo || !(ultimo.n > (instalada || {}).versionCode)) return buscarVersionApp(true);
-    // La app ya no baja ni instala el APK ella misma (Play Protect la marcaba como dañina por eso,
-    // 24-nov-2026): lo abre en el navegador, que lo descarga, y se instala desde la descarga.
+    if (!instalada || revisando || abriendo || lectura || aperturaEnCurso) return;
+    const apk = requiereApk();
+    if (!apk && !lista) return buscarVersionApp(true);
+    abriendo = true;
+    pintarVersion();
     try {
-      await nativo("actualizar", { url: ultimo.url, nombre: ultimo.nombre });
-      aviso("Descarga abierta en el navegador", 14000, {
-        detalle: `Cuando termine, abre ${ultimo.nombre} y toca «Actualizar». Tus libros y notas se mantienen.`,
-      });
+      if (apk) {
+        if (!enLinea()) { aviso("Necesitas conexión para descargar la actualización."); return; }
+        await nativo("actualizar", { version: ultimo.n });
+        descargaAbierta = ultimo.n;
+        await espera(1500); // No iniciar dos descargas por un doble toque.
+      } else {
+        await nativo("aplicarLector");
+      }
     } catch (e) {
       aviso("No se pudo abrir la actualización", 8000, {
-        tipo: "error", detalle: "Revisa la conexión y vuelve a intentarlo.",
+        tipo: "error", detalle: "Vuelve a intentarlo. Puedes seguir leyendo.",
         accion: { texto: "Reintentar", hacer: actualizarApp },
       });
+    } finally {
+      abriendo = false;
+      pintarVersion();
     }
   }
-  $("#btnBuscarApp").onclick = () => (ultimo && instalada && ultimo.n > instalada.versionCode) ? actualizarApp() : buscarVersionApp(true);
+  $("#btnBuscarApp").onclick = actualizarApp;
   $$("[data-actualizar]").forEach(b => { b.onclick = actualizarApp; });
   // Bordes de la hora y de los botones de Android (la app se dibuja debajo de ellos).
   let pedidoBordes = 0;
@@ -2851,7 +2906,15 @@
         try { iniciarWorkerEpub(); } catch {} // leerEpub también funciona sin Worker
       }
     }
-    if (APP) { recibirDeAndroid(); buscarVersionApp(); setInterval(buscarVersionApp, CADA_ACTUALIZAR); }
+    if (APP) {
+      recibirDeAndroid();
+      buscarVersionApp();
+      setInterval(buscarVersionApp, CADA_ACTUALIZAR);
+      addEventListener("online", () => buscarVersionApp());
+      document.addEventListener("visibilitychange", () => {
+        if (!document.hidden && Date.now() - horaRevision >= CADA_ACTUALIZAR) buscarVersionApp();
+      });
+    }
     // Enlace desde la ficha de Fénix: lector/#fenix=<id>&l=<idioma> agrega el libro (si falta) y lo abre.
     const h = new URLSearchParams(location.hash.slice(1));
     if (h.get("fenix")) {

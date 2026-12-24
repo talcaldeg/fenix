@@ -65,6 +65,11 @@ header.barra{position:sticky; top:0; z-index:20; height:calc(var(--barra) + var(
 /* ---------- biblioteca ---------- */
 main.biblio{max-width:1100px; margin:0 auto; padding:18px 16px 60px}
 .pie-version{margin:40px 0 0; padding-top:14px; border-top:1px solid var(--line); color:var(--muted); font-size:15px; display:flex; flex-wrap:wrap; align-items:center; gap:10px}
+.pie-version .btn,#avisoApp .btn,#dlgApp .dlg-pie .btn{min-height:44px}
+#dlgApp .dlg-cuerpo{font-size:16px;line-height:1.4}
+.pie-version span,#avisoApp div{flex:1 1 230px}
+#avisoApp{display:flex; align-items:center; flex-wrap:wrap; gap:10px 18px}
+#avisoApp b{display:block; font-size:18px}
 .aviso{border:1px solid var(--line); background:var(--card); border-radius:12px; padding:10px 14px; margin:0 0 14px; font-size:16px; color:var(--muted)}
 .aviso b{color:var(--ink)}
 .presentacion{display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:end; gap:16px;
@@ -351,7 +356,10 @@ h2{break-after:avoid; page-break-after:avoid}
   <main class="biblio">
     <p class="aviso" id="avisoRed" hidden></p>
     <p class="aviso" id="avisoGuardar" hidden><b>Instala el lector para que el teléfono no borre tus libros.</b> Toca «Instalar» o, en el menú del navegador, «Agregar a la pantalla de inicio». <button class="btn" type="button" id="btnInstalar" hidden>Instalar</button> <button class="btn" type="button" id="btnEntendido">Entendido</button></p>
-    <p class="aviso" id="avisoApp" hidden><b>Hay versión nueva del Lector Fénix<span id="avisoAppVer"></span>.</b> Al instalarla se mantienen tus libros, páginas y notas. <button class="btn prim" type="button" data-actualizar>Actualizar</button></p>
+    <div class="aviso" id="avisoApp" hidden>
+      <div><b id="avisoAppVer"></b><span id="avisoAppPasos">Esta versión requiere instalar la app desde el navegador. Conservas tus libros, tu página y tus notas.</span></div>
+      <button class="btn prim" type="button" data-actualizar>Descargar actualización</button>
+    </div>
     <section class="presentacion" aria-labelledby="tituloBiblioteca">
       <div><span class="etq">Tu biblioteca personal</span><h1 id="tituloBiblioteca">Lector Fénix</h1>
         <p>Lee tus EPUB y los libros de Fénix. Guárdalos aquí para seguir leyendo sin conexión.</p></div>
@@ -380,7 +388,7 @@ h2{break-after:avoid; page-break-after:avoid}
       <div class="catalogo" id="catalogo"></div>
       <p class="vacio" id="catalogoVacio" hidden></p>
     </section>
-    <p class="pie-version" id="pieVersion" hidden><span id="versionTxt"></span> <button class="btn" type="button" id="btnBuscarApp">Buscar actualización</button></p>
+    <p class="pie-version" id="pieVersion" hidden><span id="versionTxt" role="status" aria-atomic="true"></span> <button class="btn" type="button" id="btnBuscarApp">Buscar actualización</button></p>
   </main>
 </div>
 
@@ -459,14 +467,13 @@ h2{break-after:avoid; page-break-after:avoid}
 <dialog id="dlgApp" aria-labelledby="dlgAppTitulo">
   <div class="dlg-cab"><h2 id="dlgAppTitulo">App para Android</h2><button class="icono" type="button" data-cerrar aria-label="Cerrar">✕</button></div>
   <div class="dlg-cuerpo">
-    <p style="margin-top:0">Es este mismo lector, instalado como app: abre los EPUB que te mandan por WhatsApp, pasa de página con los botones de volumen y guarda los libros donde el teléfono no los borra. Es gratis y no está en Play Store, por eso se instala así:</p>
+    <p style="margin-top:0">Abre EPUB desde WhatsApp y pasa de página con los botones de volumen. La app es gratuita y se instala fuera de Google Play.</p>
     <ol class="pasos">
-      <li>Toca «Descargar» y espera que baje el archivo <b class="apk-nombre">lector-fenix.apk</b> (el número es la versión).</li>
-      <li>Ábrelo desde el aviso de descarga o desde la carpeta Descargas.</li>
-      <li>Si el teléfono pide permiso para instalar apps de esa fuente, toca «Ajustes» (o «Configuración»), activa «Permitir de esta fuente» y vuelve atrás.</li>
-      <li>Toca «Instalar». Si aparece un aviso de Play Protect, elige «Instalar de todas formas».</li>
+      <li>Toca «Descargar» y abre <b class="apk-nombre">lector-fenix.apk</b> desde Descargas.</li>
+      <li>Si Android pide permiso, entra en «Ajustes», activa «Permitir de esta fuente» y vuelve.</li>
+      <li>Toca «Instalar» y permite el análisis de Play Protect si lo pide. Si bloquea el archivo o lo marca como dañino, cancela la instalación.</li>
     </ol>
-    <p class="nota-app">Los libros de esta biblioteca no pasan solos a la app: agrégalos de nuevo desde el catálogo. Cuando haya una versión nueva, la app te avisa y se actualiza con el botón «Actualizar», sin volver a esta página.</p>
+    <p class="nota-app">La app tiene su propia biblioteca. Agrega tus libros de nuevo la primera vez. Las mejoras compatibles se aplican solas al iniciar la app.</p>
   </div>
   <div class="dlg-pie"><button class="btn" type="button" data-cerrar>Cerrar</button><a class="btn prim apk" href="#" download>Descargar</a></div>
 </dialog>

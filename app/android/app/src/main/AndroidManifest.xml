@@ -54,6 +54,5 @@
     <!-- Permissions -->
 
     <uses-permission android:name="android.permission.INTERNET" />
-    <!-- Sin REQUEST_INSTALL_PACKAGES: una app instalada fuera de Play que baja e instala APK es el patron
-         que Play Protect bloquea como "app danina" (24-nov-2026). Actualizar abre el APK en el navegador. -->
+    <!-- Sin permisos de instalación. Los cambios nativos se instalan desde el navegador. -->
 </manifest>

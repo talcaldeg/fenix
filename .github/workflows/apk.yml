@@ -2,7 +2,7 @@
 # Cada cambio a lector/ (salvo catalogo.json) o app/ en main: compila y firma, lo prueba en un emulador (app/probar_emulador.sh)
 # y, si pasa, lo publica como Release «lector-v<n>». El sitio enlaza siempre al último:
 # https://github.com/talcaldeg/fenix/releases/latest/download/lector-fenix.apk
-# La app compara su versionCode (= n) con el último Release para avisar «Hay versión nueva».
+# Cada Release incluye los mismos recursos web firmados para dispositivos compatibles.
 name: APK del Lector Fénix
 
 on:
@@ -52,22 +52,44 @@ jobs:
           LLAVE_APK_CLAVE: ${{ secrets.LLAVE_APK_CLAVE }}
           LLAVE_APK_P12: ${{ secrets.LLAVE_APK_P12 }}
         run: |
+          trap 'rm -f "$RUNNER_TEMP/lector.p12"' EXIT
           echo "$LLAVE_APK_P12" | base64 -d > "$RUNNER_TEMP/lector.p12"
           export LLAVE_APK_ARCHIVO="$RUNNER_TEMP/lector.p12"
+          java app/FirmarLector.java
           cd app/android
           chmod +x gradlew
           ./gradlew assembleRelease --no-daemon
           cp app/build/outputs/apk/release/app-release.apk "$GITHUB_WORKSPACE/lector-fenix.apk"
-          rm -f "$RUNNER_TEMP/lector.p12"
       - name: Revisar la firma
         run: |
           APKSIGNER=$(ls "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -1)
           "$APKSIGNER" verify --print-certs lector-fenix.apk | tee firma.txt
           grep -qi "SHA-256 digest: $HUELLA" firma.txt || { echo "El APK no está firmado con la llave del Lector Fénix."; exit 1; }
+          echo "$HUELLA  lector-web.der" | sha256sum --check
+      - name: Verificar recursos firmados y preparar la prueba de actualización
+        env:
+          VERSION_WEB: ${{ github.run_number }}
+        run: |
+          # La aplicación de prueba usa la versión 1 para poder actualizarse a la de este Release.
+          mkdir -p app/android/app/src/androidTest/assets
+          cp lector-web-*.fenix app/android/app/src/androidTest/assets/lector.fenix
+          cp lector-web.der app/android/app/src/androidTest/assets/
+          cd app/android
+          ./gradlew :app:testDebugUnitTest :app:assembleDebug :app:assembleDebugAndroidTest --no-daemon
+          cp app/build/outputs/apk/debug/app-debug.apk "$GITHUB_WORKSPACE/prueba.apk"
+          cp app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk "$GITHUB_WORKSPACE/control.apk"
       - uses: actions/upload-artifact@v4
         with:
           name: apk
-          path: lector-fenix.apk
+          path: |
+            lector-fenix.apk
+            lector-web-*.fenix
+      - uses: actions/upload-artifact@v4
+        with:
+          name: prueba-actualizacion
+          path: |
+            prueba.apk
+            control.apk
 
   probar:
     needs: compilar
@@ -80,6 +102,9 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: apk
+      - uses: actions/download-artifact@v4
+        with:
+          name: prueba-actualizacion
       - name: Libro de prueba
         run: curl -fsSL -o libro.epub https://talcaldeg.github.io/fenix/libros/de-jaegher-la-vida-de-identificacion.epub
       - name: KVM para el emulador
@@ -95,7 +120,7 @@ jobs:
           arch: x86_64
           profile: pixel_6
           disable-animations: true
-          script: bash app/probar_emulador.sh
+          script: bash app/probar_emulador.sh ${{ github.run_number }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -116,6 +141,6 @@ jobs:
           # Dos copias del mismo APK: con la versión en el nombre (la que baja el lector, para saber cuál se
           # descargó) y con nombre fijo (para el enlace releases/latest/download y las apps antiguas).
           cp lector-fenix.apk "lector-fenix-1.${{ github.run_number }}.apk"
-          gh release create "lector-v${{ github.run_number }}" "lector-fenix-1.${{ github.run_number }}.apk" lector-fenix.apk -R "${{ github.repository }}" \
+          gh release create "lector-v${{ github.run_number }}" "lector-fenix-1.${{ github.run_number }}.apk" lector-fenix.apk lector-web-*.fenix -R "${{ github.repository }}" --target "$GITHUB_SHA" \
             --title "Lector Fénix 1.${{ github.run_number }}" --latest \
-            --notes "APK del Lector Fénix, compilado desde ${GITHUB_SHA::7}. Se instala encima del anterior sin perder libros, páginas ni notas. Pasos de instalación: botón «Descargar app para Android» en https://talcaldeg.github.io/fenix/lector/"
+            --notes "Instala el APK sobre la versión anterior para conservar tus libros, páginas y notas. Las mejoras compatibles del lector se aplican automáticamente al iniciar la app. El archivo .fenix es para uso interno del lector. Compilado desde ${GITHUB_SHA::7}. Instrucciones en https://talcaldeg.github.io/fenix/lector/"

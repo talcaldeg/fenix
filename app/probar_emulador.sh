@@ -29,6 +29,9 @@ sleep 12
 captura 1-sin-red
 hitos 1
 grep -q "LECTOR biblioteca 0" "$OUT/hitos-1.txt" || falla "sin red, la biblioteca no aparece en la primera apertura"
+if [ -n "${1:-}" ]; then
+  grep -q "LECTOR lector listo $1 apk $1" "$OUT/hitos-1.txt" || falla "no se inicializó el actualizador"
+fi
 # La barra del lector no queda debajo de la hora: la app conoce el alto de la barra de estado.
 grep -Eq "LECTOR bordes [1-9]" "$OUT/hitos-1.txt" || falla "la app no conoce el alto de la barra de estado (la hora queda encima del logo)"
 
@@ -64,6 +67,16 @@ captura 6-con-red
 hitos 4
 grep -q "LECTOR catálogo de la red: " "$OUT/hitos-4.txt" || falla "con red, el catálogo de Fénix no llegó del sitio"
 grep -q "LECTOR biblioteca 1" "$OUT/hitos-4.txt" || falla "al volver a abrir la app, el libro ya no estaba"
+
+# 5. Copia de prueba separada: abre los recursos del Release sin conexión y
+# vuelve a la última versión confirmada tras un arranque fallido.
+if [ -n "${1:-}" ]; then
+  adb shell svc wifi disable; adb shell svc data disable
+  adb install -r prueba.apk && adb install -r control.apk || falla "no se instalaron las pruebas"
+  adb shell am instrument -w -e class "$PKG.ActualizacionTest" -e version "$1" \
+    "$PKG.prueba.test/androidx.test.runner.AndroidJUnitRunner" | tee "$OUT/actualizacion.txt"
+  grep -q "OK (1 test)" "$OUT/actualizacion.txt" || falla "actualización web y recuperación sin red"
+fi
 
 adb logcat -d -b crash > "$OUT/cierres.txt"
 [ -s "$OUT/cierres.txt" ] && { falla "la app se cerró sola"; head -40 "$OUT/cierres.txt"; }

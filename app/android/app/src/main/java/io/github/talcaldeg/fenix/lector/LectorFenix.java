@@ -4,8 +4,10 @@ import android.app.Activity;
 import android.content.Context;
 import android.content.Intent;
 import android.content.pm.PackageInfo;
+import android.content.pm.PackageManager;
 import android.database.Cursor;
 import android.net.Uri;
+import android.os.Build;
 import android.provider.OpenableColumns;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
@@ -19,12 +21,21 @@ import com.getcapacitor.Plugin;
 import com.getcapacitor.PluginCall;
 import com.getcapacitor.PluginMethod;
 import com.getcapacitor.annotation.CapacitorPlugin;
+import java.io.ByteArrayInputStream;
+import java.io.ByteArrayOutputStream;
 import java.io.File;
 import java.io.FileOutputStream;
+import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
+import java.net.URL;
+import java.security.PublicKey;
+import java.security.cert.CertificateFactory;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+import javax.net.ssl.HttpsURLConnection;
 
 /**
  * Lo que el lector (lector/lector.js) le pide a Android y no tiene la web:
@@ -32,7 +43,7 @@ import java.util.List;
  *   quedan en espera hasta que el lector los pida con pendientes(); el evento «lectorArchivo» le avisa.
  * - Botones de volumen para pasar página, solo mientras hay un libro abierto (volumen({activo})).
  * - Pantalla completa de Android (pantallaCompleta({activa})).
- * - Versión instalada (info()), para el aviso «Hay versión nueva», y actualizar() para abrirla en el navegador.
+ * - Recursos web firmados (prepararLector). Solo los cambios nativos abren el APK en el navegador.
  * - Altura de las barras del sistema (insets()), para no dibujar debajo de la hora.
  * Desde JS se llama con Capacitor.nativePromise("LectorFenix", "<método>", {...}).
  */
@@ -42,6 +53,12 @@ public class LectorFenix extends Plugin {
     static volatile boolean volumen = false;
     static volatile boolean completa = false;
     private static final List<JSObject> pendientes = new ArrayList<>();
+    private static final ExecutorService descargas = Executors.newSingleThreadExecutor();
+    private static final String RELEASE = "https://github.com/talcaldeg/fenix/releases/download/lector-v";
+
+    private VersionesWeb versiones() {
+        return ((MainActivity) getActivity()).versiones;
+    }
 
     @PluginMethod
     public void info(PluginCall call) {
@@ -50,8 +67,19 @@ public class LectorFenix extends Plugin {
             PackageInfo p = getContext().getPackageManager().getPackageInfo(getContext().getPackageName(), 0);
             r.put("versionCode", p.versionCode);
             r.put("versionName", p.versionName);
+            VersionesWeb v = versiones();
+            if (v != null) {
+                if (Boolean.TRUE.equals(call.getBoolean("bibliotecaLista", false))) {
+                    v.confirmar();
+                    android.util.Log.i("LECTOR", "lector listo " + v.activa + " apk " + v.apk);
+                }
+                r.put("interfaz", v.interfaz);
+                r.put("lector", v.activa);
+                r.put("fallida", v.fallida);
+            }
         } catch (Exception e) {
-            r.put("versionCode", 0);
+            call.reject("No se pudo comprobar la versión del lector", e);
+            return;
         }
         call.resolve(r);
     }
@@ -79,16 +107,90 @@ public class LectorFenix extends Plugin {
         });
     }
 
-    // Actualizar: abre el APK nuevo (url) en el navegador, que lo descarga; al tocar la descarga, Android lo
-    // instala encima sin borrar libros ni notas. Antes la app lo bajaba e instalaba ella misma
-    // (REQUEST_INSTALL_PACKAGES), y Play Protect la bloqueaba como dañina por ese patrón (24-nov-2026).
+    // Solo se aceptan recursos firmados con la misma llave que el APK instalado.
+    private static PublicKey claveInstalada(Context ctx) throws Exception {
+        PackageManager pm = ctx.getPackageManager();
+        byte[] certificado;
+        if (Build.VERSION.SDK_INT >= 28) {
+            PackageInfo p = pm.getPackageInfo(ctx.getPackageName(), PackageManager.GET_SIGNING_CERTIFICATES);
+            certificado = p.signingInfo.getApkContentsSigners()[0].toByteArray();
+        } else {
+            certificado = pm.getPackageInfo(ctx.getPackageName(), PackageManager.GET_SIGNATURES).signatures[0].toByteArray();
+        }
+        return CertificateFactory.getInstance("X.509")
+                .generateCertificate(new ByteArrayInputStream(certificado)).getPublicKey();
+    }
+
+    private static byte[] descargarWeb(int version, String interfaz) throws IOException {
+        URL url = new URL(RELEASE + version + "/lector-web-" + interfaz + ".fenix");
+        for (int salto = 0; salto < 4; salto++) {
+            HttpsURLConnection c = (HttpsURLConnection) url.openConnection();
+            try {
+                c.setConnectTimeout(10000);
+                c.setReadTimeout(15000);
+                c.setInstanceFollowRedirects(false);
+                int estado = c.getResponseCode();
+                if (estado == 301 || estado == 302 || estado == 303 || estado == 307 || estado == 308) {
+                    url = new URL(url, c.getHeaderField("Location"));
+                    if (!"https".equals(url.getProtocol()) || !"release-assets.githubusercontent.com".equals(url.getHost()))
+                        throw new IOException("Redirección inválida");
+                    continue;
+                }
+                if (estado != 200 || c.getContentLengthLong() > PaqueteLector.MAX_PAQUETE)
+                    throw new IOException("Descarga no disponible");
+                try (InputStream entrada = c.getInputStream()) {
+                    ByteArrayOutputStream datos = new ByteArrayOutputStream();
+                    byte[] buf = new byte[16384];
+                    int n;
+                    while ((n = entrada.read(buf)) != -1) {
+                        if (datos.size() + n > PaqueteLector.MAX_PAQUETE) throw new IOException("Archivo demasiado grande");
+                        datos.write(buf, 0, n);
+                    }
+                    return datos.toByteArray();
+                }
+            } finally {
+                c.disconnect();
+            }
+        }
+        throw new IOException("Demasiadas redirecciones");
+    }
+
     @PluginMethod
-    public void actualizar(PluginCall call) {
-        String url = call.getString("url", "");
-        if (!url.startsWith("https://github.com/talcaldeg/fenix/releases/")) {
-            call.reject("Dirección no permitida");
+    public void prepararLector(PluginCall call) {
+        int version = call.getInt("version", 0);
+        VersionesWeb v = versiones();
+        if (v == null || version <= Math.max(v.activa, v.fallida)) {
+            call.reject("Versión inválida");
             return;
         }
+        Context ctx = getContext().getApplicationContext();
+        // Capacitor serializa las llamadas al plugin. La red no debe atrasar volumen ni «Abrir con».
+        descargas.execute(() -> {
+            try {
+                v.preparar(descargarWeb(version, v.interfaz), claveInstalada(ctx), version);
+                call.resolve();
+            } catch (Exception e) {
+                call.reject("No se pudo obtener un lector verificado", e);
+            }
+        });
+    }
+
+    @PluginMethod
+    public void aplicarLector(PluginCall call) {
+        Activity a = getActivity();
+        call.resolve();
+        a.runOnUiThread(a::recreate);
+    }
+
+    // La instalación de una versión nativa sigue a cargo del navegador y de Android.
+    @PluginMethod
+    public void actualizar(PluginCall call) {
+        int version = call.getInt("version", 0);
+        if (version < 1 || (versiones() != null && version <= versiones().activa)) {
+            call.reject("Versión inválida");
+            return;
+        }
+        String url = RELEASE + version + "/lector-fenix-1." + version + ".apk";
         try {
             Intent i = new Intent(Intent.ACTION_VIEW, Uri.parse(url));
             i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);

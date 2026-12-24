@@ -290,13 +290,18 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`).
   EPUB pasa por la caché de la app y entra a la biblioteca como uno agregado a mano), los botones de
   volumen para pasar página (solo con un libro abierto) y la pantalla completa de Android. Los libros se
   siguen actualizando con `lector/catalogo.json`.
-  Lo compila GitHub Actions (`.github/workflows/apk.yml`) con cada cambio a `lector/` o `app/` en
-  `main`: compila y firma, revisa que la firma sea la de siempre (`HUELLA`), lo prueba en un emulador
-  Android 14 (`app/probar_emulador.sh`: abre sin red, «Abrir con», volumen y catálogo con red; capturas
-  en el artefacto «capturas») y lo publica como Release `lector-v<n>`, con `n` = `versionCode`. El sitio
-  enlaza a `releases/latest/download/lector-fenix.apk` (botón «Descargar app para Android» de la
-  biblioteca, con los pasos de instalación; no se muestra en iPhone ni dentro de la app), y la app avisa
-  «Hay versión nueva» cuando el último Release es mayor que su `versionCode`.
+  GitHub Actions (`.github/workflows/apk.yml`) compila los cambios de `app/` y `lector/` en `main`,
+  salvo los del catálogo por sí solo. Publica cada versión como `lector-v<n>` tras comprobar la firma
+  y probar la lectura, la actualización y la recuperación sin red en un emulador Android 14.
+  El botón «Descargar app para Android» sigue ofreciendo el APK para la primera instalación.
+  Para las siguientes, `app/preparar.js` identifica la base Android por sus fuentes, recursos y
+  dependencias. Si coincide, la app descarga en segundo plano los archivos web de ese mismo Release,
+  firmados por `app/FirmarLector.java`. Comprueba el certificado del APK, la versión y la compatibilidad
+  antes de extraerlos. Si se agrega un archivo a `lector/`, incluirlo también en `PaqueteLector.ARCHIVOS`.
+  Los cambios se aplican al iniciar la app o con «Aplicar ahora» en la biblioteca. Si el lector nuevo
+  no llega a mostrar la biblioteca, se recupera la última copia que funcionó. Se mantiene el origen
+  local de la WebView para conservar los datos. Si cambia la base Android, la app ofrece descargar
+  el APK desde el navegador para instalarlo encima del anterior.
   **Llave de firma (regla dura)**: si se pierde, el APK instalado ya no se puede actualizar. Vive como
   secreto de GitHub (`LLAVE_APK_P12`, `LLAVE_APK_CLAVE`) y, de respaldo, cifrada con DPAPI fuera de git
   en `Desktop\Personal\Claude\fenix_llaves\lector-apk.dpapi`; `python herramientas/llave_apk.py

@@ -32,6 +32,10 @@ android {
         }
     }
     buildTypes {
+        debug {
+            // La prueba de actualización convive con el APK oficial en el emulador.
+            applicationIdSuffix ".prueba"
+        }
         release {
             if (System.getenv("LLAVE_APK_ARCHIVO")) signingConfig signingConfigs.release
             minifyEnabled false
