@@ -69,7 +69,7 @@ from sin_gutenberg import CORREO  # noqa: E402  (ningún libro lleva correos; é
 MAYUSCULA_VIEJA = re.compile(
     # Tras «)» no se marca: en teatro es el fin de una acotación («(busca en la capa) Me la dio»).
     r"(?<=[a-záéíóúüñ,;] )(?<!«, )(?<!Alike to )"
-    r"(?!Tu es Petrus\b|Te Deum\b)"
+    r"(?!Tu es Petrus\b|Te[ \x03]+Deum\b)"
     # Títulos franceses citados en una nota, que va sin cursiva: «Les» es artículo (De Jaegher,
     # 23-dic-2026: Tanquerey y Schryvers). «dogmes» y «principes» no existen en castellano.
     r"(?!Les[ \x03]+(?:dogmes|principes)\b)"
