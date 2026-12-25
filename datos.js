@@ -43042,6 +43042,29 @@ window.FENIX = {
       parecidos: ["machado-de-assis-casa-velha", "machado-una-anecdota-pecuniaria", "machado-la-deseada-de-todos"]
     },
     {
+      id: "clough-amores-de-viaje",
+      titulo: "Amores de viaje",
+      autor: "Arthur Hugh Clough",
+      anio: "1858",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "Roma, 1849. Claude, un joven inglés culto y burlón, escribe a su amigo Eustace que la ciudad lo decepciona, mientras el ejército francés se acerca para acabar con la República de Mazzini. Entre los turistas conoce a los Trevellyn, y poco a poco se le vuelve necesaria la compañía de Mary. Duda tanto de lo que siente que la familia parte sin él, y cuando se decide a buscarla por Italia y los lagos, ya no sabe dónde está. La historia se cuenta en cartas, las de él y las de ellas.", "en": "Rome, 1849. Claude, a cultivated and mocking young Englishman, writes to his friend Eustace that the city disappoints him, while the French army draws near to put an end to Mazzini’s Republic. Among the tourists he meets the Trevellyns, and little by little he comes to need Mary’s company. He doubts his feelings for so long that the family leaves without him, and when he makes up his mind to look for her through Italy and the lakes, he no longer knows where she is. The story is told in letters, his and theirs."},
+      porque: {"es": "Es una novela de amor en verso que se lee como una correspondencia: rápida, divertida y, al final, triste. Claude razona tan bien que siempre encuentra un motivo para no actuar, y cualquiera que haya dejado pasar algo por pensarlo demasiado se va a reconocer. De paso, cuenta un asedio visto por un turista con la guía bajo el brazo. Ten en cuenta que Claude habla con dureza de los jesuitas y del Papa, y que sus dudas de fe quedan sin resolver.", "en": "It is a love story in verse that reads like a bundle of letters: quick, funny and, in the end, sad. Claude reasons so well that he always finds a motive for not acting, and anyone who has let something slip by thinking too long will recognise himself. Along the way it tells of a siege as seen by a tourist with a guidebook under his arm. Bear in mind that Claude speaks harshly of the Jesuits and the Pope, and that his doubts about faith are left unresolved."},
+      imagen: {"src": "img/portadas/clough-amores-de-viaje.jpg", "credito": {"es": "Ippolito Caffi, «Vista de Roma desde el Pincio», siglo XIX, Ca’ Rezzonico, Venecia", "en": "Ippolito Caffi, “View of Rome from the Pincian Hill”, 19th century, Ca’ Rezzonico, Venice"}, "url": "https://commons.wikimedia.org/wiki/File:Ca%27_Rezzonico_-_Veduta_di_Roma_dal_Pincio_%28Inv.221%29_-_Ippolito_Caffi.jpg"},
+      citas: [
+        "La acción dará la creencia; pero ¿será esa creencia la verdadera?",
+        "¡Ah, déjame mirar, déjame observar, déjame esperar, sin prisa ni apuro!",
+        "¿Saldremos algún día de todo esto, como se sale de un túnel?",
+        "Con todo, se puede vivir en Roma, como también en Londres."
+      ],
+      archivos: {"epub": "libros/clough-amores-de-viaje.epub", "pdf": "libros/clough-amores-de-viaje.pdf"},
+      fuente: {"texto": "Texto inglés de Amours de Voyage, según Project Gutenberg, libro n.º 1393 (dominio público)", "url": "https://www.gutenberg.org/ebooks/1393"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/amours-du-voyage"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original inglés, íntegra, en verso libre y línea por línea, con notas que explican los sucesos de 1849, las alusiones y las palabras en otras lenguas. Preparada con ayuda de inteligencia artificial y cotejada con el texto inglés.", "en": "Proyecto Fénix’s own Spanish translation from the English original, unabridged, in free verse and line by line, with notes on the events of 1849, the allusions and the words in other languages. Prepared with the help of artificial intelligence and checked against the English text."},
+      parecidos: ["arnold-tirsis", "james-daisy-miller", "wordsworth-the-prelude"]
+    },
+    {
       id: "arnold-tirsis",
       titulo: "Tirsis",
       autor: "Matthew Arnold",

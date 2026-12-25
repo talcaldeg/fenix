@@ -1,0 +1,5 @@
+Esta traducción de Proyecto Fénix parte del texto inglés de *Amours de Voyage*, de Arthur Hugh Clough, según Project Gutenberg, n.º 1393, que sigue la edición de Macmillan de 1903, cotejado con el de *The Poems and Prose Remains of Arthur Hugh Clough* (1869). Clough escribió el poema en Roma, en 1849, durante el sitio que cuenta, y lo publicó por primera vez en 1858, en la revista *The Atlantic Monthly*. Se traduce íntegro.
+
+El original está en hexámetros, el verso de Homero y Virgilio llevado aquí a la conversación y a la carta. La traducción va en verso libre, línea por línea. Los pasajes sin firma que abren y cierran los cantos están escritos en otro metro, el dístico elegíaco, y son la voz del poeta. Las notas que empiezan con «N. del autor» son de Clough; las que empiezan con «N. del E.» son de esta edición y explican los sucesos de 1849, las alusiones y las palabras en otras lenguas.
+
+La traducción se preparó con asistencia de inteligencia artificial y se cotejó con el original inglés. El texto de Clough es de dominio público. La traducción de Proyecto Fénix se publica con licencia CC BY-NC-SA 4.0.

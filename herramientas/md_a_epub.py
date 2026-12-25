@@ -56,6 +56,11 @@ p.subtitulo { text-align: center; text-indent: 0; font-style: italic; margin: 0 
 p.separador { text-align: center; text-indent: 0; margin: 1em 0; letter-spacing: 0.5em; }
 /* Verso: nunca partido con guion (La Eneida, 25-dic-2026: quedaban sílabas sueltas, «lla-/ma»). */
 p.verso { text-indent: 0; text-align: left; margin: 0.8em 0 0.8em 1em; hyphens: none; -webkit-hyphens: none; }
+/* Verso largo (--verso-largo, Amores de viaje, 25-dic-2026): lo que dobla de línea va sangrado,
+   para que no se confunda con el verso siguiente. */
+p.verso-largo { text-indent: -1.4em; text-align: left; margin: 0 0 0 1.4em; hyphens: none; -webkit-hyphens: none; }
+p.verso-fin { margin-bottom: 0.8em; }
+h1 + p.verso-largo, h2 + p.verso-largo, h3 + p.verso-largo, p.separador + p.verso-largo { text-indent: -1.4em; }
 /* Cita en bloque (`> ` en el Markdown): sangrada a ambos lados, sin comillas; la fuente va al pie. */
 blockquote.cita { margin: 1em 1.6em; font-size: 0.95em; }
 blockquote.cita p { text-indent: 0; margin: 0 0 0.4em; }
@@ -125,6 +130,7 @@ def bloques(texto):
     return [b.strip("\n") for b in re.split(r"\n\s*\n", texto) if b.strip()]
 
 
+VERSO_LARGO = False  # --verso-largo: cada verso, su párrafo con sangría francesa
 VERSO_MAX = 150  # una línea más larga que esto no es un verso
 
 
@@ -273,6 +279,11 @@ def leer(carpeta: Path, imagenes: dict = None):
                 # El sumario también puede traer llamadas (la traducción de un latín).
                 sumario = re.sub(r"\s*\[\^([\w-]+)\]", llamada, enlinea(b.strip()[1:-1]))
                 c.html.append(f'<p class="subtitulo">{sumario}</p>')
+            elif VERSO_LARGO:
+                vs = cuerpo.split("<br/>")
+                for k, v in enumerate(vs):
+                    fin = " verso-fin" if k == len(vs) - 1 else ""
+                    c.html.append(f'<p class="verso-largo{fin}">{v}</p>')
             elif len(lineas) > 1 and es_prosa(lineas):
                 # Dos párrafos de prosa sin línea en blanco entre ellos no son verso: salían
                 # sangrados y en columna angosta (él, Trabajar para la eternidad, 3-dic-2026).
@@ -454,11 +465,13 @@ if __name__ == "__main__":
     a.add_argument("--idioma", choices=list(ETIQUETAS), default="es")
     a.add_argument("--editor", default="Tomás Alcalde")
     a.add_argument("--sin-traduccion", action="store_true", help="edición de una traducción ajena de dominio público")
+    a.add_argument("--verso-largo", action="store_true", help="poema de versos largos: sangría francesa en el que dobla de línea")
     a.add_argument("--derechos", default=None, help="por defecto, los del EPUB que se reemplaza")
     a.add_argument("--serie", default=None, help="colección (p. ej. «Meditaciones de medita.cc»); "
                    "por defecto, la del EPUB que se reemplaza; «» la quita")
     a.add_argument("--tomo", default=None, help="número dentro de la serie; por defecto, el del EPUB que se reemplaza")
     o = a.parse_args()
+    VERSO_LARGO = o.verso_largo
     viejo = opf_viejo(o.salida)
     o.original = o.original if o.original is not None else viejo.get("original", "")
     o.derechos = o.derechos if o.derechos is not None else viejo.get(
