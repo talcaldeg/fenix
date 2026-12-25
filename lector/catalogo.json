@@ -242,6 +242,16 @@
    "portada": "img/portadas/etica-a-nicomaco.jpg"
   },
   {
+   "id": "esquilo-orestiada",
+   "idioma": "es",
+   "titulo": "La Orestíada",
+   "autor": "Esquilo",
+   "epub": "libros/esquilo-orestiada.epub",
+   "bytes": 487134,
+   "sha": "3777c6fd8d4de1068b44ecb8097e490be7858bb0881ba003b244a775762bc3f6",
+   "portada": "img/portadas/esquilo-orestiada.jpg"
+  },
+  {
    "id": "euripides-hipolito",
    "idioma": "es",
    "titulo": "Hipólito",
