@@ -1092,6 +1092,16 @@
    "portada": "img/portadas/hugo-los-miserables.jpg"
   },
   {
+   "id": "verne-la-isla-misteriosa",
+   "idioma": "es",
+   "titulo": "La isla misteriosa",
+   "autor": "Julio Verne",
+   "epub": "libros/verne-la-isla-misteriosa.epub",
+   "bytes": 987686,
+   "sha": "7c4c6ee815f33b288319ed549eb3318908c68b619ec1f7c5473a1fc1151da783",
+   "portada": "img/portadas/verne-la-isla-misteriosa.jpg"
+  },
+  {
    "id": "perez-galdos-juan-martin-el-empecinado",
    "idioma": "es",
    "titulo": "Juan Martín el Empecinado",
