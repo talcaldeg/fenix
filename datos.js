@@ -2012,24 +2012,25 @@ window.FENIX = {
     {
       id: "euripides-hipolito",
       titulo: "Hipólito",
-      autor: "Eurípides (trad. Eduardo de Mier y Barbery)",
+      autor: "Eurípides",
       anio: "428 a. C.",
       idioma: "es",
       categoria: "teatro",
       recomendado: false,
-      resumen: {"es": "Tragedia de Eurípides que lleva a escena a Hipólito, un joven cazador que consagra su devoción a Artemisa y rehúye el amor. La diosa Afrodita, ofendida por ese desdén, hace nacer en su madrastra Fedra una pasión que ella trata de ocultar. Un secreto confiado a la nodriza pone en marcha una cadena de acusaciones y de ruegos a los dioses que recae sobre toda la casa de Teseo. La obra reflexiona sobre el pudor, los celos de los dioses y los límites de la voluntad humana frente al destino. Se ofrece en la versión directa del griego de Eduardo de Mier."},
+      resumen: {"es": "Tragedia de Eurípides que lleva a escena a Hipólito, un joven cazador que consagra su devoción a Ártemis y rehúye el amor. La diosa Afrodita, ofendida por ese desdén, hace nacer en su madrastra Fedra una pasión que ella trata de ocultar. Un secreto confiado a la nodriza pone en marcha una cadena de acusaciones y de ruegos a los dioses que recae sobre toda la casa de Teseo. La obra reflexiona sobre el pudor, los celos de los dioses y los límites de la voluntad humana frente al destino."},
       porque: {"es":"Sirve a quien quiere entender cómo una pasión que se calla termina destruyendo a los inocentes. Se lee en una sentada y deja ver, con una claridad que pocas obras igualan, el daño de la soberbia, del secreto y de la palabra dicha a destiempo.","en":"A good read for anyone who wants to see how a passion kept hidden ends up wrecking the innocent. It fits in a single sitting and shows, with rare clarity, what pride, secrecy and a word spoken at the wrong moment can do to people who deserved better."},
       imagen: {"src": "img/portadas/euripides-hipolito.jpg", "credito": {"es": "Pierre-Narcisse Guérin, «Fedra e Hipólito», 1802", "en": "Pierre-Narcisse Guérin, «Phaedra and Hippolytus», 1802"}, "url": "https://commons.wikimedia.org/wiki/File:Ph%C3%A8dre_et_Hippolyte,_par_Pierre-Narcisse_Gu%C3%A9rin.jpg"},
       citas: [
-        "La lengua juró; el alma no ha jurado.",
-        "Preciso es, por tanto, confesar que, aun conociendo lo bueno, no lo seguimos, unos por pereza y otros porque posponemos la virtud al deleite.",
-        "Cuando el Amor domina a los hombres, ni es buena su fama, ni tampoco merecen alabanza; al contrario, cuando Afrodita se acerca a nosotros con modestia, no hay diosa tan grata.",
-        "Solo entre los mortales disfruto de este privilegio; a tu lado estoy siempre, contigo hablo, y escuchas mi voz, aunque no vea tu rostro. Como he empezado, así acabaré mi vida."
+        "Juró mi lengua; mi corazón no ha jurado.",
+        "Solo una cosa, dicen, rivaliza en valor con la vida: / tener, quien lo tiene, un corazón justo y bueno.",
+        "Porque solo yo entre los mortales tengo este privilegio: / estoy contigo y converso contigo; / oigo tu voz, aunque no veo tu rostro.",
+        "Porque esclaviza a un hombre, por audaz que sea, / saber las culpas de su madre o de su padre.",
+        "No hay que decir lo que es grato a los oídos, / sino lo que hará que uno tenga buen nombre."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg, tomo I (incluye Hipólito)", "url": "https://www.gutenberg.org/ebooks/73500.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg, tomo I (incluye Hipólito)", "url": "https://www.gutenberg.org/ebooks/73500"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 73500: Obras dramáticas de Eurípides, tomo I, versión directa del griego de Eduardo de Mier y Barbery (Madrid, 1909) (dominio público)", "url": "https://www.gutenberg.org/ebooks/73500"},
+      archivos: {"epub": "libros/euripides-hipolito.epub", "pdf": "libros/euripides-hipolito.pdf"},
+      fuente: {"texto": "Texto griego de Hipólito, edición de Gilbert Murray (Oxford, 1902), según la Biblioteca Digital Perseus", "url": "https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0006/tlg005"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/hipolito"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original griego, íntegra. Va en verso libre, línea por línea, con notas que explican los mitos, los lugares y los juegos de palabras. Preparada con ayuda de inteligencia artificial y cotejada con el texto griego."},
       parecidos: ["euripides-andromaca", "euripides-ion", "cervantes-el-trato-de-argel"]
     },
     {
