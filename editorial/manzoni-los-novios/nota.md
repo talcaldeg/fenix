@@ -1,0 +1,5 @@
+Esta traducción de Proyecto Fénix parte del texto italiano definitivo de *I promessi sposi*, de Alessandro Manzoni, el que el autor publicó por entregas entre 1840 y 1842 después de reescribir la primera versión de 1827. Se usó la edición de Ulrico Hoepli transcrita por Project Gutenberg, n.º 45334. La novela se traduce íntegra: la introducción y los treinta y ocho capítulos, con los que cuentan la carestía, la guerra y la peste de Milán.
+
+Las notas que empiezan con «N. del E.» son de esta edición: traducen el latín y explican alusiones, cargos y costumbres de la Lombardía del siglo XVII. Las demás son del autor. La *Historia de la columna infame*, que Manzoni publicó como apéndice de la novela, es una obra aparte y no se incluye. El castellano que hablan en el original algunos personajes va en cursiva.
+
+La traducción se preparó con asistencia de inteligencia artificial y se cotejó párrafo por párrafo con el original italiano. El texto de Manzoni es de dominio público. La traducción de Proyecto Fénix se publica con licencia CC BY-NC-SA 4.0.

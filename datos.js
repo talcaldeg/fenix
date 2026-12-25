@@ -3620,25 +3620,26 @@ window.FENIX = {
     {
       id: "manzoni-los-novios",
       titulo: "Los novios",
-      autor: "Alessandro Manzoni (trad. Juan Nicasio Gallego)",
+      autor: "Alessandro Manzoni",
       anio: "1842",
       idioma: "es",
       categoria: "novela",
       recomendado: false,
-      resumen: {"es": "En la Lombardía del siglo XVII, dos jóvenes humildes, Renzo y Lucía, están a punto de casarse cuando un señor local, Don Rodrigo, lo impide por capricho y por poder. Separados, deben huir y recorrer un país devastado por la guerra, el hambre y la peste. La novela histórica sigue sus peripecias y las de quienes los ayudan o los persiguen, y es la obra fundacional de la narrativa italiana moderna."},
+      resumen: {"es": "En la Lombardía del siglo XVII, dominada por España, dos jóvenes de pueblo, Renzo y Lucía, están a punto de casarse cuando un señor del lugar, don Rodrigo, amenaza al párroco para impedirlo. Obligados a huir y separados, atraviesan un país sacudido por el hambre, los tumultos de Milán, la guerra y la peste de 1630, entre quienes los persiguen y quienes los ayudan, como fray Cristoforo y el cardenal Federico Borromeo. Es la gran novela histórica italiana y la obra que fijó la lengua literaria moderna de Italia."},
       porque: {"es":"Para el lector paciente que busca una gran novela de fondo. Acompaña a dos personas corrientes frente a injusticias enormes, la guerra y la peste, y por eso consuela a quien se siente pequeño ante quienes mandan. Se disfruta mejor sin apuro, a lo largo de varias semanas.","en":"For the patient reader looking for a great novel with real depth. It keeps company with two ordinary people facing enormous injustice, war and plague, and so it consoles anyone who feels small before those in power. It is best enjoyed unhurried, over several weeks."},
       imagen: {"src": "img/portadas/manzoni-los-novios.jpg", "credito": {"es": "Francesco Hayez, «El beso», 1859", "en": "Francesco Hayez, “The Kiss”, 1859"}, "url": "https://commons.wikimedia.org/wiki/File:Francesco_Hayez_008.jpg"},
       citas: [
-        "Aquel ramal del lago de Como que, torciendo hácia el Sur entre dos cordilleras de montes, forma varios golfos y ensenadas, segun ellos se apartan o se acercan, toma casi de repente curso y figura de rio, estrechándose entre un promontorio al lado derecho y una espaciosa ribera al izquierdo.",
-        "Todos tuvieron ánimo, porque el ánimo era necesario, y porque tuvieron confianza.",
-        "Si en tantos años de oficio pastoral habéis amado a vuestra grey, no debía faltaros el ánimo, porque el amor es intrépido.",
-        "Se ve en suma que había buen sentido; pero que se mantenía oculto por temor del sentido común."
+        "El que les daba tanta alegría está en todas partes; y nunca turba el gozo de sus hijos sino para prepararles uno más cierto y más grande.",
+        "¡Dios perdona tantas cosas, por una obra de misericordia!",
+        "El valor, uno no se lo puede dar.",
+        "Se ve que era un desahogo secreto de la verdad, una confidencia doméstica: el buen sentido existía; pero se mantenía escondido, por miedo al sentido común.",
+        "Después de mucho discutir y buscar juntos, concluyeron que las desgracias vienen muchas veces, es verdad, porque uno ha dado motivo para ello; pero que la conducta más cauta y más inocente no basta para mantenerlas lejos; y que cuando vienen, con culpa o sin ella, la confianza en Dios las endulza y las hace útiles para una vida mejor."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/Los_novios"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=Los%20novios"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=Los%20novios"}],
-      fuente: {"texto": "«Los novios. Historia milanesa del siglo XVI», edición de 1880, transcrita en es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/Los_novios"},
+      archivos: {"epub": "libros/manzoni-los-novios.epub", "pdf": "libros/manzoni-los-novios.pdf"},
+      fuente: {"texto": "Texto italiano definitivo de I promessi sposi, edición de Ulrico Hoepli según Project Gutenberg, libro n.º 45334 (dominio público)", "url": "https://www.gutenberg.org/ebooks/45334"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/los-novios-0"},
-      parecidos: ["dickens-el-cantico-de-navidad", "poe-el-escarabajo-de-oro", "poe-el-gato-negro"]
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original italiano, íntegra: la introducción y los treinta y ocho capítulos, con las notas del autor. Lleva además notas que traducen el latín y explican alusiones, cargos y costumbres de la época. Preparada con ayuda de inteligencia artificial y cotejada párrafo por párrafo con el texto italiano."},
+      parecidos: ["hugo-los-miserables", "wallace-ben-hur", "dickens-el-cantico-de-navidad"]
     },
     {
       id: "dickens-el-cantico-de-navidad",
