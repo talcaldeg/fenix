@@ -21782,6 +21782,16 @@
    "portada": "img/portadas/storm-immensee.jpg"
   },
   {
+   "id": "raabe-vogelsang",
+   "idioma": "es",
+   "titulo": "Las actas del Vogelsang",
+   "autor": "Wilhelm Raabe",
+   "epub": "libros/raabe-vogelsang.epub",
+   "bytes": 762624,
+   "sha": "38c87940e25ce30e206d7790635c1e2163e0cf4875f437d20eb302e39bc0068e",
+   "portada": "img/portadas/raabe-vogelsang.jpg"
+  },
+  {
    "id": "stifter-prologo-a-piedras-de-colores",
    "idioma": "es",
    "titulo": "Prólogo a Piedras de colores",
