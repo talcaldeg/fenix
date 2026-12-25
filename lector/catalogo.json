@@ -462,6 +462,16 @@
    "portada": "img/portadas/shakespeare-macbeth.jpg"
   },
   {
+   "id": "shakespeare-la-tempestad",
+   "idioma": "es",
+   "titulo": "La tempestad",
+   "autor": "William Shakespeare",
+   "epub": "libros/shakespeare-la-tempestad.epub",
+   "bytes": 462301,
+   "sha": "7d5a99ea53018174e3675f4e2d82d587673d6b1c63659552597cb2808c776d62",
+   "portada": "img/portadas/shakespeare-la-tempestad.jpg"
+  },
+  {
    "id": "shakespeare-otelo",
    "idioma": "es",
    "titulo": "Otelo",
