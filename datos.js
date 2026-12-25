@@ -2586,6 +2586,29 @@ window.FENIX = {
       parecidos: ["shakespeare-como-gusteis", "shakespeare-el-mercader-de-venecia", "shakespeare-enrique-iv"]
     },
     {
+      id: "shakespeare-la-tempestad",
+      titulo: "La tempestad",
+      autor: "William Shakespeare",
+      anio: "1611",
+      idioma: "es",
+      categoria: "teatro",
+      recomendado: false,
+      resumen: {"es": "Próspero, duque de Milán, fue derrocado por su hermano y abandonado en el mar con su hija pequeña, Miranda. Doce años después vive en una isla, donde ha aprendido a mandar sobre los espíritus, y una tormenta le pone en las manos a los que lo traicionaron. Con la ayuda de Ariel los hace vagar por la isla, mientras Miranda conoce a Fernando, el hijo del rey de Nápoles, y Calibán trama una rebelión con dos borrachos. A Próspero le queda decidir qué hará con sus enemigos.", "en": "Prospero, Duke of Milan, was overthrown by his brother and set adrift with his little daughter, Miranda. Twelve years later he lives on an island, where he has learned to command spirits, and a storm delivers his betrayers into his hands. With Ariel’s help he leads them astray, while Miranda meets Ferdinand, the King of Naples’ son, and Caliban plots a rebellion with two drunkards. Prospero must decide what to do with his enemies."},
+      porque: {"es": "Es la historia de un hombre que por fin puede vengarse y descubre que perdonar le exige más. Tiene naufragio, canciones, un primer amor y escenas de borrachos muy cómicas, y cabe en una tarde. Sirve para empezar con Shakespeare y para volver a él con más años.", "en": "It is the story of a man who can take his revenge at last and finds that forgiving asks more of him. It has a shipwreck, songs, first love and very funny drunken scenes, and it fits in an afternoon. It works as a first Shakespeare and as one to come back to when older."},
+      imagen: {"src": "img/portadas/shakespeare-la-tempestad.jpg", "credito": {"es": "John William Waterhouse, «Miranda: La tempestad», 1916", "en": "John William Waterhouse, “Miranda: The Tempest”, 1916"}, "url": "https://commons.wikimedia.org/wiki/File:Miranda_-_The_Tempest%2C_by_John_William_Waterhouse.jpg"},
+      citas: [
+        "Estamos hechos de la misma materia que los sueños, y nuestra breve vida se cierra con un dormir.",
+        "Aunque sus graves agravios me hieren en lo vivo, me pongo del lado de mi razón, más noble, contra mi furia: hay más grandeza en la virtud que en la venganza.",
+        "La isla está llena de ruidos, de sones y aires dulces, que deleitan y no hacen daño.",
+        "¡Oh, espléndido mundo nuevo que tiene gente así!"
+      ],
+      archivos: {"epub": "libros/shakespeare-la-tempestad.epub", "pdf": "libros/shakespeare-la-tempestad.pdf"},
+      fuente: {"texto": "Texto inglés de The Tempest, según Project Gutenberg, libro n.º 1540 (dominio público)", "url": "https://www.gutenberg.org/ebooks/1540"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-tempestad-0"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original inglés, íntegra, con el epílogo. El verso va en verso libre, línea por línea, y la prosa en prosa, con notas que explican alusiones y juegos de palabras. Preparada con ayuda de inteligencia artificial y cotejada con el texto inglés.", "en": "Proyecto Fénix’s own Spanish translation from the English original, unabridged, with the epilogue. Verse is rendered line by line in free verse and prose in prose, with notes on allusions and wordplay. Prepared with the help of artificial intelligence and checked against the English text."},
+      parecidos: ["shakespeare-como-gusteis", "shakespeare-hamlet", "rodo-ariel"]
+    },
+    {
       id: "shakespeare-otelo",
       titulo: "Otelo",
       autor: "William Shakespeare (trad. Guillermo Macpherson)",
