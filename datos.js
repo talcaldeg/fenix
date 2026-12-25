@@ -2103,26 +2103,26 @@ window.FENIX = {
     },
     {
       id: "dante-la-divina-comedia",
-      titulo: "La Divina Comedia",
-      autor: "Dante Alighieri (trad. Manuel Aranda y Sanjuán)",
+      titulo: "La divina comedia",
+      autor: "Dante Alighieri",
       anio: "c. 1320",
       idioma: "es",
       categoria: "poesia",
       recomendado: false,
-      resumen: {"es": "Poema de Dante en tres partes (Infierno, Purgatorio y Paraíso) que relata un viaje por el más allá. El poeta se encuentra perdido en una selva oscura y recorre, con Virgilio y luego con Beatriz como guías, los reinos del castigo, de la purificación y de la gloria. En el camino conversa con personajes de la historia antigua y de la Florencia de su tiempo. Reúne teología, política, amor y poesía en una de las grandes obras de la literatura europea. Esta edición ofrece la traducción en prosa de Manuel Aranda y Sanjuán, con una introducción de Francesco De Sanctis."},
-      porque: {"es":"Para quien siente que va a mitad de camino y no sabe bien hacia dónde. Dante convierte esa perplejidad en un viaje con guías, y la prosa de esta traducción permite seguir la historia sin la dificultad del verso. Conviene leerlo de a pocos cantos, con calma, y volver a él en distintas etapas de la vida.","en":"For anyone who feels halfway through life and unsure where the road leads. Dante turns that bewilderment into a journey with guides, and the prose of this translation lets you follow the story without the difficulty of verse. It is best read a few cantos at a time, unhurriedly, and taken up again at different stages of life."},
+      resumen: {"es": "Poema de Dante en tres partes (Infierno, Purgatorio y Paraíso) que relata un viaje por el más allá. El poeta se encuentra perdido en una selva oscura y recorre, con Virgilio y luego con Beatriz como guías, los reinos del castigo, de la purificación y de la gloria. En el camino conversa con personajes de la historia antigua y de la Florencia de su tiempo. Reúne teología, política, amor y poesía en una de las grandes obras de la literatura europea. Esta edición la traduce completa, verso por verso, con notas que dicen dónde estamos y quién es cada personaje."},
+      porque: {"es":"Para quien siente que va a mitad de camino y no sabe bien hacia dónde. Dante convierte esa perplejidad en un viaje con guías, y las notas de esta edición ayudan a no perderse entre tantos nombres. Conviene leerlo de a pocos cantos, con calma, y volver a él en distintas etapas de la vida.","en":"For anyone who feels halfway through life and unsure where the road leads. Dante turns that bewilderment into a journey with guides, and the notes in this edition (in Spanish) keep you from getting lost among so many names. It is best read a few cantos at a time, unhurriedly, and taken up again at different stages of life."},
       imagen: {"src": "img/portadas/dante-la-divina-comedia.jpg", "credito": {"es": "Domenico di Michelino, «Dante y la Divina Comedia», 1465", "en": "Domenico di Michelino, «Dante and the Divine Comedy», 1465"}, "url": "https://commons.wikimedia.org/wiki/File:Domenico_di_Michelino_Dante_Duomo_Florence_duomofirenze.it.jpg"},
       citas: [
-        "A la mitad del viaje de nuestra vida me encontré en una selva obscura, por haberme apartado del camino recto.",
-        "¡Oh vosotros los que entráis, abandonad toda esperanza!",
-        "No hay mayor dolor que acordarse del tiempo feliz en la miseria",
-        "Pensad en vuestro origen; vosotros no habéis nacido para vivir como brutos, sino para alcanzar la virtud y la ciencia.",
-        "Pero ya eran movidos mi deseo y mi voluntad, como rueda cuyas partes giran todas igualmente, por el Amor que mueve el Sol y las demás estrellas."
+        "A mitad del camino de nuestra vida / me encontré en una selva oscura, / porque había perdido el camino recto.",
+        "No hay mayor dolor / que acordarse del tiempo feliz / en la desgracia.",
+        "Consideren de qué estirpe vienen: / no fueron hechos para vivir como bestias, / sino para seguir la virtud y el conocimiento.",
+        "Y en su voluntad está nuestra paz: / ella es aquel mar al que todo se mueve.",
+        "Probarás cómo sabe a sal / el pan ajeno, y qué duro camino / es bajar y subir por escaleras de otros."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/57303.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/57303"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 57303: edición de la Universidad Nacional de México, 1921 (dominio público)", "url": "https://www.gutenberg.org/ebooks/57303"},
+      archivos: {"epub": "libros/dante-la-divina-comedia.epub", "pdf": "libros/dante-la-divina-comedia.pdf"},
+      fuente: {"texto": "Texto italiano de La Divina Commedia, según Project Gutenberg, libro n.º 1012 (dominio público)", "url": "https://www.gutenberg.org/ebooks/1012"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-divina-comedia"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original italiano, íntegra: los cien cantos, verso por verso y en tercetos, en verso libre. Las notas explican lugares, personajes y alusiones. Preparada con ayuda de inteligencia artificial y cotejada con el texto italiano."},
       parecidos: ["juan-de-mena-laberinto-de-fortuna", "ariosto-orlando-furioso", "ercilla-la-araucana"]
     },
     {

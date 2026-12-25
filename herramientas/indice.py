@@ -56,6 +56,8 @@ nav.indice li.parte > a > .rotulo { letter-spacing: 0.14em; }
 nav.indice li.parte.agrupa > a > .titulo { font-size: 1.12em; }
 nav.indice li.parte > ol { margin-left: 0; }
 nav.indice li.parte > ol > li { margin-top: 0.9em; }
+/* Cantos sin título (La divina comedia): cien líneas cortas, más juntas. */
+nav.indice li.parte.cantos > ol > li { margin-top: 0.35em; }
 /* Secciones de un capítulo: un punto más chicas y con interlínea corta, para que el capítulo mande. */
 nav.indice li.seccion { font-size: 0.9em; line-height: 1.25; margin-top: 0.25em; }
 """
@@ -122,7 +124,7 @@ def nav_xhtml(entradas: list, idioma: str = "es", hojas=("estilo.css",), epub_ty
         for i, (href, texto, hijas) in enumerate(lista):
             clases, contenido = entrada_html(texto)
             if nivel == 0 and agrupa(texto, hijas):
-                clases += ["parte", "rotulado"]
+                clases += ["parte", "rotulado", "cantos"]
                 contenido = f'<span class="titulo">{contenido}</span>'
             if nivel > 0 and not padre_parte:
                 clases.append("seccion")

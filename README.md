@@ -121,7 +121,7 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`).
 - `herramientas/indice.py`: el índice (`nav.xhtml`) con diseño de libro y no de página web:
   tinta heredada sin azul ni subrayado (sirve en modo oscuro), sin la numeración de la lista,
   «Capítulo I» en versalitas con el título debajo, «I. Título» con sangría francesa, y
-  preliminares y finales separados del cuerpo. `md_a_epub.py` ya lo arma así; `indice.py
+  preliminares y finales separados del cuerpo. `md_a_epub.py` ya lo arma así; `## Infierno {parte}` da una página de parte con sus cantos dentro del índice y de los marcadores del PDF (*La divina comedia*); `indice.py
   libros/<archivo>.epub` rehace el de un EPUB armado (conserva enlaces y anidado), antes de
   `epub_a_pdf.py`.
 - `herramientas/revisar_libros.py`: guardia de los EPUB y PDF de `libros/`. `sesion.py publicar`
