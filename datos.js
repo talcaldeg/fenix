@@ -2517,6 +2517,29 @@ window.FENIX = {
       parecidos: ["shakespeare-como-gusteis", "shakespeare-el-mercader-de-venecia", "shakespeare-enrique-iv"]
     },
     {
+      id: "shakespeare-sueno-de-una-noche-de-verano",
+      titulo: "Sueño de una noche de verano",
+      autor: "William Shakespeare",
+      anio: "ca. 1595",
+      idioma: "es",
+      categoria: "teatro",
+      recomendado: false,
+      resumen: {"es": "Hermia ama a Lisandro, pero su padre quiere casarla con Demetrio, y los dos enamorados huyen de noche al bosque. Los siguen Demetrio y Helena, que lo quiere sin ser correspondida. En ese mismo bosque riñen Oberón y Titania, los reyes de las hadas, y unos artesanos de Atenas ensayan una tragedia para las bodas del duque Teseo. El duende Puck, con el jugo de una flor y más de un error, lo enreda todo.", "en": "Hermia loves Lysander, but her father wants her to marry Demetrius, so the two lovers flee by night into the wood. Demetrius follows, and so does Helena, who loves him in vain. In that same wood Oberon and Titania, king and queen of the fairies, are quarrelling, and some Athenian craftsmen are rehearsing a tragedy for Duke Theseus’s wedding. The sprite Puck, with the juice of a flower and more than one mistake, tangles everything."},
+      porque: {"es": "Pocas comedias se ríen con tanto cariño de lo ciegos que somos al enamorarnos. Y la función de los artesanos, que actúan pésimo y con toda el alma, sigue siendo de lo más divertido que se ha escrito para el teatro.", "en": "Few comedies laugh so fondly at how blind we are when we fall in love. And the craftsmen’s play, acted terribly and with all their heart, is still among the funniest things ever written for the stage."},
+      imagen: {"src": "img/portadas/shakespeare-sueno-de-una-noche-de-verano.jpg", "credito": {"es": "William Blake, «Oberón, Titania y Puck con hadas bailando», h. 1786 (detalle)", "en": "William Blake, «Oberon, Titania and Puck with Fairies Dancing», c. 1786 (detail)"}, "url": "https://commons.wikimedia.org/wiki/File:Oberon,_Titania_and_Puck_with_Fairies_Dancing._William_Blake._c.1786.jpg"},
+      citas: [
+        "El amor no mira con los ojos, sino con la mente, / y por eso pintan ciego al alado Cupido.",
+        "¡Señor, qué necios son estos mortales!",
+        "Los mejores en este oficio no son más que sombras; y los peores no son peores, si la imaginación los enmienda.",
+        "El hombre no es más que un burro si se pone a explicar este sueño."
+      ],
+      archivos: {"epub": "libros/shakespeare-sueno-de-una-noche-de-verano.epub", "pdf": "libros/shakespeare-sueno-de-una-noche-de-verano.pdf"},
+      fuente: {"texto": "Texto inglés de A Midsummer Night’s Dream, según Project Gutenberg, libro n.º 1514 (dominio público)", "url": "https://www.gutenberg.org/ebooks/1514"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/sueno-de-una-noche-de-verano"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original inglés, íntegra. El verso va en verso, línea por línea, y la prosa en prosa, con notas que explican alusiones y juegos de palabras. Preparada con ayuda de inteligencia artificial y cotejada con el texto inglés."},
+      parecidos: ["shakespeare-como-gusteis", "shakespeare-la-comedia-de-las-equivocaciones", "shakespeare-la-noche-de-reyes"]
+    },
+    {
       id: "shakespeare-macbeth",
       titulo: "Macbeth",
       autor: "William Shakespeare",
