@@ -2663,20 +2663,19 @@ window.FENIX = {
       idioma: "es",
       categoria: "novela",
       recomendado: false,
-      resumen: {"es": "Colección de novelas cortas de Cervantes, entre ellas La gitanilla, Rinconete y Cortadillo, El licenciado Vidriera y El coloquio de los perros. Reúne historias de amor, de picaresca, de engaño y de ingenio, ambientadas en la España y la Italia de su tiempo. En el prólogo el autor explica que las llamó «ejemplares» porque de cada una puede sacarse algún provecho. Esta edición incluye además la dedicatoria y el prólogo."},
+      resumen: {"es": "Las doce novelas cortas que Cervantes publicó en 1613, con su prólogo y su dedicatoria. Entre ellas están La gitanilla, Rinconete y Cortadillo, El licenciado Vidriera, La ilustre fregona y El coloquio de los perros. Son historias de amor, de picaresca, de engaño y de ingenio, ambientadas en la España, la Italia, la Inglaterra y el Mediterráneo de su tiempo. En el prólogo el autor explica que las llamó «ejemplares» porque de todas puede sacarse algún ejemplo provechoso."},
       porque: {"es":"Para quien quiere entrar a Cervantes sin comprometerse con mil páginas. Son relatos breves que se leen de a uno, con picardía, enredos y lengua muy viva, y se pueden elegir según el ánimo del día. Cada uno deja algo en qué pensar, tal como promete su prólogo.","en":"For readers who want to approach Cervantes without committing to a thousand pages. These are short stories to be read one at a time, full of mischief, tangled plots and lively language, and you can pick one to suit the mood of the day. Each leaves something to think about, just as the prologue promises."},
       imagen: {"src": "img/portadas/cervantes-novelas-ejemplares.jpg", "credito": {"es": "Bartolomé Esteban Murillo, «Niños jugando a los dados», c. 1670-1675", "en": "Bartolomé Esteban Murillo, “Boys Playing Dice”, c. 1670-1675"}, "url": "https://commons.wikimedia.org/wiki/File:Niños_jugando_a_los_dados_(Bartolomé_Esteban_Murillo).jpg"},
       citas: [
-        "Héles dado el nombre de Ejemplares, y si bien lo miras, no hay ninguna de quien no se pueda sacar un ejemplo provechoso.",
         "Mi intento ha sido poner en la plaza de nuestra república una mesa de trucos, donde cada uno pueda llegar a entretenerse sin daño de barras: digo, sin daño del alma ni del cuerpo, porque los ejercicios honestos y agradables antes aprovechan que dañan.",
-        "Yo soy el primero que he novelado en lengua castellana.",
-        "Duerme; que todo el tiempo que durmieres, serás igual al que envidias.",
-        "Muchas veces suele llover sus misericordias en el tiempo que están más secas las esperanzas."
+        "Duerme; que todo el tiempo que durmieres serás igual al que envidias.",
+        "La verdadera deshonra está en el pecado y la verdadera honra en la virtud.",
+        "La venganza pensada arguye crueldad y mal ánimo."
       ],
-      archivos: {},
-      externos: [{"formato": "epub", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/61202.epub3.images"}, {"formato": "web", "texto": "Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/61202"}],
-      fuente: {"texto": "Project Gutenberg, libro n.º 61202 (Colección de Autores Españoles, tomo XXV; dominio público)", "url": "https://www.gutenberg.org/ebooks/61202"},
+      archivos: {"epub": "libros/cervantes-novelas-ejemplares.epub", "pdf": "libros/cervantes-novelas-ejemplares.pdf"},
+      fuente: {"texto": "Novelas ejemplares, Leipzig, Brockhaus, 1883 (Project Gutenberg, n.º 61202), cotejada con la edición de Calpe (1919-1920) y con la de Schevill y Bonilla (1922-1925), que transcribe la impresión de 1613 (dominio público)", "url": "https://www.gutenberg.org/ebooks/61202"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/novelas-ejemplares"},
+      editorial: {"es": "Edición digital de Proyecto Fénix del libro completo de 1613: prólogo, dedicatoria y las doce novelas en su orden original; texto cotejado por programa con tres ediciones para restituir las palabras de la primera impresión; ortografía y puntuación de hoy; notas del editor que traducen los pasajes en latín, italiano y portugués."},
       parecidos: ["cervantes-don-quijote", "cervantes-el-trato-de-argel", "cervantes-viaje-al-parnaso"]
     },
     {

@@ -1,0 +1,11 @@
+Miguel de Cervantes Saavedra (1547-1616) publicó las *Novelas ejemplares* en Madrid en 1613, entre las dos partes del *Quijote*. Esta edición trae el libro completo en el orden de esa impresión: el prólogo al lector, la dedicatoria al conde de Lemos y las doce novelas. Quedan fuera los papeles legales, las aprobaciones y los sonetos de otros autores que abrían el volumen. Tampoco está «La tía fingida», que algunas ediciones del siglo XIX añaden: no figura en el libro de 1613 y su atribución a Cervantes es dudosa.
+
+El texto se estableció con tres fuentes. La base es la edición de Brockhaus (Leipzig, 1883), en la transcripción de Project Gutenberg (n.º 61202), de la que vienen también los párrafos. Como esa edición cambió palabras de Cervantes, se cotejó por programa, palabra por palabra, con la de Calpe (Colección Universal, cuatro tomos, 1919-1920) y con la de Rodolfo Schevill y Adolfo Bonilla (Madrid, 1922-1925), que transcribe la impresión de 1613. Donde las dos coinciden contra la de 1883 se siguió su lectura: son alrededor de 1.200 pasajes. Las digitalizaciones de esas dos ediciones traen errores de lectura automática, y los lugares dudosos se resolvieron uno por uno.
+
+La ortografía, las tildes, la puntuación y la raya de los diálogos siguen la norma de hoy. Se conservan las formas de la época que son palabras distintas de las de hoy, como «agora», «deste», «ansí», «priesa», «escuro», «efeto» o «vuesa merced». Las palabras textuales de un personaje dentro de un párrafo se pusieron entre comillas donde se ve con claridad dónde empiezan y dónde terminan. En «El coloquio de los perros», el nombre del perro que habla va en negrita, y se quitaron las comillas que abrían los párrafos seguidos de Berganza.
+
+Las notas del editor van marcadas «N. del E.». Casi todas traducen un pasaje en latín, en italiano o en portugués que el texto no traduce al lado; las demás aclaran pasajes que se leen mal sin contexto.
+
+La edición se preparó con ayuda de inteligencia artificial y se revisó contra las fuentes. No ha sido cotejada directamente con un ejemplar de 1613. Si encuentras un error, puedes avisarlo desde el sitio de Proyecto Fénix.
+
+El texto de Miguel de Cervantes es de dominio público. Esta edición digital de Proyecto Fénix, 2026, se puede copiar y difundir libremente.
