@@ -20,6 +20,8 @@
   // piden al sitio, y lo que la web no tiene (abrir con, volumen, pantalla completa) lo hace LectorFenix.java.
   const APP = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
   const SITIO = APP ? "https://talcaldeg.github.io/fenix/" : "../";
+  // Los EPUB se entregan desde Cloudflare Pages, no desde el sitio (herramientas/nube.py).
+  const LIBROS = "https://fenix-libros.pages.dev/";
   const CATALOGO = APP ? SITIO + "lector/catalogo.json" : "catalogo.json";
   const APK = "https://github.com/talcaldeg/fenix/releases/latest/download/lector-fenix.apk";
   const nativo = (metodo, datos = {}) => APP ? window.Capacitor.nativePromise("LectorFenix", metodo, datos) : Promise.resolve(null);
@@ -423,7 +425,7 @@
     const key = idFenix(c);
     if (bajadas.has(key)) return bajadas.get(key);
     const trabajo = (async () => {
-      const u = new URL(SITIO + c.epub, location.href);
+      const u = new URL(LIBROS + c.epub);
       u.searchParams.set("v", c.sha || "");
       const r = await fetch(u, { cache: "no-cache", signal: plazo(60000) });
       if (!r.ok) throw new Error(`Fénix respondió ${r.status}; prueba de nuevo más tarde.`);

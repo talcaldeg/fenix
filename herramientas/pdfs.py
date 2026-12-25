@@ -6,9 +6,8 @@ obligada y el PDF dejaba de abrirse en el visor del navegador. Un segundo sitio 
 (talcaldeg.github.io/fenix-pdf/) suma otro GB y el PDF se abre igual que antes.
 
 Cómo queda:
-- En `datos.js` la ruta sigue siendo `libros/<archivo>.pdf`; el sitio la convierte en
-  `https://talcaldeg.github.io/fenix-pdf/libros/<archivo>.pdf` (`urlArchivo` en index.html y
-  gen_estaticos.js).
+- Desde el 25-dic-2026 el sitio enlaza los libros en Cloudflare (nube.py); este repo es el original y el
+  respaldo de los PDF, y su sitio de Pages mantiene vivos los enlaces anteriores.
 - En `fenix`, `libros/*.pdf` está en .gitignore: las herramientas siguen escribiendo el PDF en
   `libros/` de la copia, y `sesion.py publicar` copia los nuevos o cambiados a la carpeta local
   de `fenix-pdf` (hermana de `fenix`), los sube y recién después sube el sitio.

@@ -45,10 +45,12 @@ const nombresDescarga = {};
 const nombreDescarga = u => nombresDescarga[u] || (nombresDescarga[u] = path.basename(u).replace(/(\.[^.]+)$/,
   "-" + require("crypto").createHash("sha1").update(fs.readFileSync(path.join(RAIZ, u))).digest("hex").slice(0, 6) + "$1"));
 const attrArchivo = (f, u) => f === "pdf" ? `target="_blank" rel="noopener"` : `download="${esc(nombreDescarga(u))}"`;
-// Los PDF viven en otro sitio de Pages, fenix-pdf (1 GB por sitio; herramientas/pdfs.py). En datos.js
-// la ruta sigue siendo libros/<archivo>.pdf; aquí y en urlArchivo de index.html se vuelve su URL.
-const SITIO_PDF = "https://talcaldeg.github.io/fenix-pdf/";
-const urlArchivo = (u, base) => /\.pdf$/i.test(u) ? SITIO_PDF + u : base + u;
+// Los EPUB y PDF se entregan desde Cloudflare Pages (herramientas/nube.py). En datos.js la ruta sigue siendo
+// libros/<archivo>; aquí y en urlArchivo de index.html se vuelve su URL. El botón del EPUB va por /d/, con el
+// nombre con huella en la ruta (entre dos sitios se ignora «download»); los datos para buscadores, la dirección fija.
+const NUBE = "https://fenix-libros.pages.dev/";
+const urlFija = u => NUBE + u;
+const urlArchivo = u => /\.epub$/i.test(u) ? `${NUBE}d/${path.basename(u, ".epub")}/${nombreDescarga(u)}` : NUBE + u;
 const CARPETA_PDF = (() => {
   for (let d = RAIZ; d !== path.dirname(d); d = path.dirname(d))
     if (fs.existsSync(path.join(d, "fenix-pdf", ".git"))) return path.join(d, "fenix-pdf");
@@ -553,7 +555,7 @@ function paginaLibro(l){
   const otraUrl = otra ? B + (otra._ruta || "libro/" + otra.id + "/") : null;
   const adicional = edicionAdicional(l, lang);
   const botones = [
-    ...Object.entries(l.idioma === lang ? (l.archivos || {}) : {}).map(([f, u]) => `<a class="btn prim" href="${esc(urlArchivo(u, B))}" data-archivo ${attrArchivo(f, u)}>${esc(x.descargar)} ${f.toUpperCase()}</a>`),
+    ...Object.entries(l.idioma === lang ? (l.archivos || {}) : {}).map(([f, u]) => `<a class="btn prim" href="${esc(urlArchivo(u))}" data-archivo ${attrArchivo(f, u)}>${esc(x.descargar)} ${f.toUpperCase()}</a>`),
     // Leer en el lector del sitio (lector/): guarda el libro en el teléfono y se lee sin conexión.
     ...(l.idioma === lang && (l.archivos || {}).epub ? [`<a class="btn" href="${B}lector/#fenix=${encodeURIComponent(l.id)}&amp;l=${l.idioma}">${lang === "en" ? "Read here" : "Leer aquí"}</a>`] : []),
     ...(lectura ? [`<a class="btn" href="#texto-completo">${lang === "en" ? "Read full text" : "Leer el texto completo"}</a>`] : []),
@@ -590,9 +592,9 @@ function paginaLibro(l){
             translator: { "@type": adicional.traductor === "Proyecto Fénix" ? "Organization" : "Person", name: adicional.traductor }, inLanguage: lang,
             url: urlLibro(l) + "#otra-edicion", bookFormat: "https://schema.org/EBook",
             isAccessibleForFree: true,
-            encoding: Object.entries(adicional.archivos).map(([f,u]) => ({ "@type": "MediaObject", encodingFormat: TIPO_MIME[f], contentUrl: urlArchivo(u, SITIO) }))
+            encoding: Object.entries(adicional.archivos).map(([f,u]) => ({ "@type": "MediaObject", encodingFormat: TIPO_MIME[f], contentUrl: urlFija(u) }))
           }] : []),
-          ...of.propios.map(f => ({ "@type": "Book", bookFormat: "https://schema.org/EBook", inLanguage: lang, encodingFormat: TIPO_MIME[f], url: urlArchivo(l.archivos[f], SITIO), isAccessibleForFree: true })),
+          ...of.propios.map(f => ({ "@type": "Book", bookFormat: "https://schema.org/EBook", inLanguage: lang, encodingFormat: TIPO_MIME[f], url: urlFija(l.archivos[f]), isAccessibleForFree: true })),
           ...(of.tipo === "ext" ? of.descargas : []).map(e => ({ "@type": "Book", bookFormat: "https://schema.org/EBook", inLanguage: lang, ...(TIPO_MIME[e.formato] ? { encodingFormat: TIPO_MIME[e.formato] } : {}), url: e.url, isAccessibleForFree: true, provider: { "@type": "Organization", name: sitioCorto(e.texto) } }))
         ] } : {}),
         isPartOf: { "@id": SITIO + "#sitio" }
@@ -667,7 +669,7 @@ ${cabecera(lang, B, otraUrl)}
       ${l.editorial ? `<h2>${esc(x.edFenix)}</h2>\n      <p>${esc(l.editorial[lang] || l.editorial.es)}</p>` : ""}${l.encuadernador && !l.editorial ? `\n      <h2>${esc(x.preparado)}</h2>\n      <p>${esc(l.encuadernador)}</p>` : ""}${adicional ? `
       <details class="citas otra-edicion" id="otra-edicion"><summary>${lang === "en" ? "Another edition" : "Otra edición"}: ${esc(adicional.titulo)}, ${lang === "en" ? "translated by" : "traducción de"} ${esc(adicional.traductor)}</summary>
         <p>${esc(adicional.descripcion)}</p>
-        <div class="botones">${Object.entries(adicional.archivos).map(([f, u]) => `<a class="btn" href="${esc(urlArchivo(u, B))}" data-archivo ${attrArchivo(f,u)}>${esc(x.descargar)} ${f.toUpperCase()}</a>`).join("")}</div>${adicional.fuente ? `
+        <div class="botones">${Object.entries(adicional.archivos).map(([f, u]) => `<a class="btn" href="${esc(urlArchivo(u))}" data-archivo ${attrArchivo(f,u)}>${esc(x.descargar)} ${f.toUpperCase()}</a>`).join("")}</div>${adicional.fuente ? `
         <p class="meta">${esc(x.fuente)}: <a href="${esc(adicional.fuente.url)}" rel="noopener">${esc(adicional.fuente.texto)}</a></p>` : ""}
       </details>` : ""}
       ${(l.citas || []).length ? `<h2>${esc(x.citas)}</h2>\n      ${l.citas.slice(0, 2).map(c => `<blockquote>${esc(c)}</blockquote>`).join("\n      ")}${l.citas.length > 2 ? `\n      <details class="citas"><summary>${esc(x.masCitas.replace("{n}", l.citas.length - 2))}</summary>${l.citas.slice(2).map(c => `<blockquote>${esc(c)}</blockquote>`).join("")}</details>` : ""}` : ""}
@@ -708,7 +710,7 @@ function paginaMuestra(l, m){
   const descripcion = x.dMuestra(l.titulo, autorCorto(l.autor));
   const og = l.imagen && l.imagen.src.replace(/^img\/portadas\//, "img/portadas/og/");
   const imagen = !l.imagen ? SITIO + "img/compartir.jpg" : og !== l.imagen.src && fs.existsSync(path.join(RAIZ, og)) ? SITIO + og : abs(l.imagen.src);
-  const descargas = Object.entries(l.archivos || {}).map(([f, u]) => `<a class="btn prim" href="${esc(urlArchivo(u, B))}" data-archivo ${attrArchivo(f, u)}>${esc(x.descargar)} ${f.toUpperCase()}</a>`);
+  const descargas = Object.entries(l.archivos || {}).map(([f, u]) => `<a class="btn prim" href="${esc(urlArchivo(u))}" data-archivo ${attrArchivo(f, u)}>${esc(x.descargar)} ${f.toUpperCase()}</a>`);
   return `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -791,7 +793,7 @@ function paginaCapitulo(l, caps, i){
   const imagen = l.imagen ? abs(l.imagen.src) : SITIO + "img/compartir.jpg";
   const ant = caps[i - 1], sig = caps[i + 1];
   const licencia = l.licenciaLectura;
-  const descargas = Object.entries(l.archivos || {}).map(([f, u]) => `<a class="btn prim" href="${esc(urlArchivo(u, B))}" data-archivo ${attrArchivo(f, u)}>${esc(x.descargar)} ${f.toUpperCase()}</a>`);
+  const descargas = Object.entries(l.archivos || {}).map(([f, u]) => `<a class="btn prim" href="${esc(urlArchivo(u))}" data-archivo ${attrArchivo(f, u)}>${esc(x.descargar)} ${f.toUpperCase()}</a>`);
   const ilustrado = Boolean(c.ilustraciones?.length);
   const galeria = ilustrado && c.slug === l.galeriaLectura;
   const autorDelCuento = l.autoresLectura?.[c.slug];

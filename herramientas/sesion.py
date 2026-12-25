@@ -12,7 +12,8 @@ Uso (desde cualquier carpeta):
                                                    revisa los libros que cambiaron (revisar_libros.py),
                                                    regenera las páginas, corre la guardia de diseño
                                                    (revisar_diseno.py), sube los PDF nuevos o cambiados
-                                                   a fenix-pdf (pdfs.py) y sube a main (GitHub Pages).
+                                                   a fenix-pdf (pdfs.py), entrega EPUB y PDF a Cloudflare
+                                                   (nube.py) y sube a main (GitHub Pages).
                                                    Una sesión a la vez: si otra publica, espera su turno
   python herramientas/sesion.py cerrar <tema>      borra la copia y su rama (solo si ya se publicó)
   python herramientas/sesion.py lista              copias abiertas y si tienen algo sin publicar
@@ -28,6 +29,7 @@ import sys
 import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import nube  # noqa: E402
 import pdfs  # noqa: E402
 
 _AQUI = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -216,6 +218,10 @@ def subir(ruta):
         subidos = pdfs.subir(ruta)
         if subidos:
             print(f"PDF subidos a fenix-pdf: {len(subidos)}")
+        # El sitio y el lector piden los libros a Cloudflare: tienen que estar allá antes de enlazarlos (nube.py).
+        en_nube = nube.subir(ruta)
+        if en_nube:
+            print(f"Libros subidos a Cloudflare: {len(en_nube)}")
         if git("rev-list", "--count", "origin/main..HEAD", cwd=ruta).stdout.strip() == "0":
             print("Nada nuevo que publicar." if not subidos else "Sitio sin cambios; solo PDF.")
             break

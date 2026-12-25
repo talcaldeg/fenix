@@ -29,6 +29,7 @@ import ctypes
 import datetime
 import functools
 import http.server
+import io
 import json
 import os
 import re
@@ -106,6 +107,9 @@ def no_publicado():
     return re.compile("|".join(re.escape(x).replace(r"\*", "[^/]*") + ("" if x.endswith("/") else "$") for x in fuera))
 
 
+# Los libros se entregan desde Cloudflare (nube.py). La revisión corre antes de subirlos: el lector que se prueba
+# los pide a la copia, así un libro nuevo o rearmado se abre con su contenido nuevo.
+NUBE = "https://fenix-libros.pages.dev/"
 NO_PUBLICADAS = set()  # rutas que pidió alguna página y que el sitio publicado no trae
 
 
@@ -122,6 +126,17 @@ def servir(raiz):
                 NO_PUBLICADAS.add(ruta)
                 self.send_error(404)
                 return None
+            if ruta == "lector/lector.js":
+                with open(os.path.join(raiz, ruta), encoding="utf-8") as f:
+                    codigo = f.read()
+                if codigo.count(f'"{NUBE}"') != 1:
+                    sys.exit("lector.js no pide los libros a Cloudflare (constante LIBROS; herramientas/nube.py).")
+                cuerpo = codigo.replace(NUBE, f"http://127.0.0.1:{self.server.server_port}/").encode("utf-8")
+                self.send_response(200)
+                self.send_header("Content-Type", "text/javascript; charset=utf-8")
+                self.send_header("Content-Length", str(len(cuerpo)))
+                self.end_headers()
+                return io.BytesIO(cuerpo)
             return super().send_head()
     srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(H, directory=raiz))
     threading.Thread(target=srv.serve_forever, daemon=True).start()
@@ -808,11 +823,18 @@ def revisar(raiz, capturas=None, parte=None):
         pg.evaluate("""() => { const a = document.createElement('a'); a.className = 'fila'; a.dataset.id = 'imitacion-de-cristo';
             document.body.append(a); a.click(); }""")
         pg.wait_for_timeout(500)
+        # Las descargas salen de Cloudflare y el EPUB lleva su nombre con huella en la ruta (nube.py, 25-dic-2026).
+        nube_sel = """nube => [...document.querySelectorAll('a[data-archivo]')].map(a => a.href)
+            .filter(h => !h.startsWith(nube) || !/\\/d\\/([^/]+)\\/\\1-[0-9a-f]{6}\\.epub$|\\/libros\\/[^/]+\\.pdf$/.test(h))"""
+        if mal := pg.evaluate(nube_sel, NUBE):
+            fallas.append(f"descargas (ficha): no salen de Cloudflare con su nombre: {mal[:3]}")
         for donde, (n, granada, hay, abierta) in (("ficha", pg.evaluate(otra_sel)),):
             if n != 2 or granada or not hay or abierta:
                 fallas.append(f"otra edición ({donde}): Imitación de Cristo debe mostrar solo EPUB y PDF de Fénix arriba y la otra edición plegada (descargas fuera: {n}, Granada fuera: {granada}, plegada: {hay and not abierta})")
         pg.goto(f"{base}libro/imitacion-de-cristo/")
         esperar_red(pg)
+        if mal := pg.evaluate(nube_sel, NUBE):
+            fallas.append(f"descargas (página del libro): no salen de Cloudflare con su nombre: {mal[:3]}")
         n, granada, hay, abierta = pg.evaluate(otra_sel)
         if n != 2 or granada or not hay or abierta:
             fallas.append(f"otra edición (página del libro): solo EPUB y PDF de Fénix arriba y la otra edición plegada (descargas fuera: {n}, Granada fuera: {granada}, plegada: {hay and not abierta})")

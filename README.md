@@ -106,15 +106,19 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`, por `.gi
   las guías para encuadernadores se enlazan por raw.githubusercontent.com. Para dejar fuera otra cosa, una
   línea «!» en ese archivo: `revisar_diseno.py` responde 404 a esas rutas y falla si una página las pide.
   Lo publicado sigue sobre el límite de 1 GB de Pages (3,9 GB ese día).
-- **Los PDF no van en este repo** (desde el 4-dic-2026): viven en el repo `talcaldeg/fenix-pdf`,
-  otro sitio de GitHub Pages (`talcaldeg.github.io/fenix-pdf/libros/<archivo>.pdf`), porque Pages
-  publica hasta 1 GB por sitio y este llegó a 912 MB. Las Releases se descartaron: fuerzan la
-  descarga y el PDF dejaba de abrirse en el navegador. En `datos.js` la ruta sigue siendo
-  `libros/<archivo>.pdf` (`urlArchivo` en `index.html` y `gen_estaticos.js` la vuelve URL) y las
+- **Los libros se entregan desde Cloudflare Pages** (desde el 25-dic-2026): `fenix-libros.pages.dev`, gratis,
+  hasta 20.000 archivos de 25 MiB cada uno. En `datos.js` la ruta sigue siendo `libros/<archivo>`; la vuelven
+  URL `urlArchivo` (`index.html` y `gen_estaticos.js`) y `LIBROS` (`lector/lector.js`). El botón del EPUB pasa
+  por `/d/<libro>/<nombre con huella>.epub`, porque entre dos sitios se ignora el atributo `download`. Los que
+  pasan de 25 MiB se quedan en GitHub y Cloudflare desvía su dirección. `sesion.py publicar` los sube solo
+  (`herramientas/nube.py`, con los porqués) antes que el sitio; si vence el permiso, `nube.py conectar`.
+- **Los PDF no van en este repo** (desde el 4-dic-2026): viven en el repo `talcaldeg/fenix-pdf`, que es su
+  original y respaldo; su sitio de Pages mantiene vivos los enlaces anteriores. Las Releases se descartaron:
+  fuerzan la descarga y el PDF dejaba de abrirse en el navegador. Las
   herramientas siguen escribiendo el PDF en `libros/` de la copia, ignorado por git: `sesion.py
   publicar` sube los nuevos o cambiados a la carpeta hermana `fenix-pdf` (`herramientas/pdfs.py`)
   antes que el sitio. Si cambia un EPUB, su PDF tiene que estar rehecho en la copia o
-  `revisar_libros.py` no deja publicar. Cuando `fenix-pdf` se acerque a 1 GB, se abre `fenix-pdf-2`.
+  `revisar_libros.py` no deja publicar.
 - `herramientas/epub_a_pdf.py`: saca el PDF de un EPUB de `libros/`, con el índice y sus enlaces
   al capítulo (PyMuPDF los deja todos en la portada si no se reponen) y el índice lateral del
   lector de PDF. Antes corre `herramientas/anclas.py`, que corrige en el EPUB los enlaces a un
