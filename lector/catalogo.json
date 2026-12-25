@@ -482,6 +482,16 @@
    "portada": "img/portadas/lope-de-vega-la-discordia-en-los-casados.jpg"
   },
   {
+   "id": "cervantes-novelas-ejemplares",
+   "idioma": "es",
+   "titulo": "Novelas ejemplares",
+   "autor": "Miguel de Cervantes",
+   "epub": "libros/cervantes-novelas-ejemplares.epub",
+   "bytes": 820979,
+   "sha": "4e66b7a7544c7e217f985a29da2b3a7401aecb3f35206c44f9bdf5353122f677",
+   "portada": "img/portadas/cervantes-novelas-ejemplares.jpg"
+  },
+  {
    "id": "lope-de-vega-la-dama-boba",
    "idioma": "es",
    "titulo": "La dama boba",
