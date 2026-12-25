@@ -762,6 +762,16 @@
    "portada": "img/portadas/velez-de-guevara-el-diablo-cojuelo.jpg"
   },
   {
+   "id": "swift-los-viajes-de-gulliver",
+   "idioma": "es",
+   "titulo": "Los viajes de Gulliver",
+   "autor": "Jonathan Swift",
+   "epub": "libros/swift-los-viajes-de-gulliver.epub",
+   "bytes": 765200,
+   "sha": "85b4524f36c42d2982bff5060cc42eb74082c842f4918fe388324968b14e0599",
+   "portada": "img/portadas/swift-los-viajes-de-gulliver.jpg"
+  },
+  {
    "id": "swift-una-modesta-proposicion",
    "idioma": "es",
    "titulo": "Una modesta proposición",
