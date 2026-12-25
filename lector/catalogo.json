@@ -882,6 +882,16 @@
    "portada": "img/portadas/duque-de-rivas-don-alvaro.jpg"
   },
   {
+   "id": "manzoni-los-novios",
+   "idioma": "es",
+   "titulo": "Los novios",
+   "autor": "Alessandro Manzoni",
+   "epub": "libros/manzoni-los-novios.epub",
+   "bytes": 986998,
+   "sha": "f70842c8e5a248a9431e40e50637116e1b2cfe04e954fcc5f4ce02773e150f25",
+   "portada": "img/portadas/manzoni-los-novios.jpg"
+  },
+  {
    "id": "dickens-el-cantico-de-navidad",
    "idioma": "es",
    "titulo": "El cántico de Navidad",
