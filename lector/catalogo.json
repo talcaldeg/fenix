@@ -242,6 +242,16 @@
    "portada": "img/portadas/etica-a-nicomaco.jpg"
   },
   {
+   "id": "euripides-hipolito",
+   "idioma": "es",
+   "titulo": "Hipólito",
+   "autor": "Eurípides",
+   "epub": "libros/euripides-hipolito.epub",
+   "bytes": 418679,
+   "sha": "6ea36180c532f3c8f7b2598ca9da96984b3bc991614db7bf57e48ed1afdc02c6",
+   "portada": "img/portadas/euripides-hipolito.jpg"
+  },
+  {
    "id": "euripides-andromaca",
    "idioma": "es",
    "titulo": "Andrómaca",

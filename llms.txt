@@ -1814,7 +1814,7 @@ Solo se alojan obras de dominio público o con permiso de difusión; las protegi
 
 ## Teatro
 
-- [Hipólito - Eurípides (trad. Eduardo de Mier y Barbery) (428 a. C.)](https://talcaldeg.github.io/fenix/libro/euripides-hipolito/) - Tragedia de Eurípides que lleva a escena a Hipólito, un joven cazador que consagra su devoción a Artemisa y rehúye el amor. Se lee gratis en el sitio del titular.
+- [Hipólito - Eurípides (428 a. C.)](https://talcaldeg.github.io/fenix/libro/euripides-hipolito/) - Tragedia de Eurípides que lleva a escena a Hipólito, un joven cazador que consagra su devoción a Ártemis y rehúye el amor. Descarga gratuita en EPUB y PDF.
 - [Andrómaca - Eurípides (trad. Eduardo de Mier y Barbery) (c. 425 a. C.)](https://talcaldeg.github.io/fenix/libro/euripides-andromaca/) - Tragedia de Eurípides ambientada en Ftía, años después de la caída de Troya. Descarga gratuita en EPUB y PDF.
 - [Ion - Eurípides (trad. Eduardo de Mier y Barbery) (c. 414 a. C.)](https://talcaldeg.github.io/fenix/libro/euripides-ion/) - Tragedia de Eurípides sobre un joven criado en el templo de Apolo, en Delfos, sin saber quién es su padre. Descarga gratuita en EPUB y PDF.
 - [El trato de Argel - Miguel de Cervantes (1580)](https://talcaldeg.github.io/fenix/libro/cervantes-el-trato-de-argel/) - Comedia de Cervantes en cuatro jornadas, inspirada en los años en que estuvo cautivo en Argel. Descarga gratuita en EPUB y PDF.
