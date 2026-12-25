@@ -14,16 +14,20 @@ desde ahí, así no se pisa con las demás.
 
 ```bash
 python herramientas/sesion.py nueva <tema>                 # crea .sesiones/<tema> e imprime la ruta
-python herramientas/sesion.py publicar <tema> -m "mensaje" # commit, rebase sobre main, regenera y sube
+python herramientas/sesion.py publicar <tema> -m "mensaje" # commit, revisa sus libros, entra a la cola y espera
+python herramientas/sesion.py estado                       # cómo va la cola; si quedó a medias, la retoma
 python herramientas/sesion.py cerrar <tema>                # al terminar
 ```
 
 - Todo se edita y se prueba dentro de `.sesiones/<tema>` (rutas absolutas a esa copia).
-- `publicar` se pone al día con lo que ya subieron las otras sesiones; si chocan las páginas
-  generadas, toma las de `main` y las regenera. Si choca un archivo fuente (`datos.js`,
-  `index.html`), se detiene: se resuelve el choque en la copia y se vuelve a publicar.
-- Se publica por turnos: si otra sesión está publicando, `publicar` lo dice y espera; no se corta ni
-  se relanza. Correrlo en segundo plano (tarda varios minutos). Prueba: `herramientas/test_sesion.py`.
+- Un solo publicador junta todo lo que haya en la cola y lo sube de una vez (páginas, guardia,
+  Cloudflare y `main`). Corre aparte de la sesión y termina solo; trabaja en `.sesiones/_publicador`,
+  que no se toca ni se edita. Registro: `.git/fenix_cola/publicador.log`.
+- `publicar` va en segundo plano. Si se corta (falta de memoria), el libro sigue en la cola y sale igual:
+  no se relanza, se mira `estado`.
+- Lo que choca o falla queda fuera con su motivo y lo demás sale. Las páginas generadas nunca chocan;
+  si choca una fuente (`datos.js`, `index.html`), se resuelve en la copia (`git rebase origin/main`) y
+  se vuelve a publicar. Prueba: `herramientas/test_sesion.py`.
 - No se borra `.git/index.lock` ni se hace `git add -A` en la carpeta principal.
 - Vista previa de una copia: `python -m http.server <puerto> -d .sesiones/<tema>`.
 

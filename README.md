@@ -134,6 +134,9 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`, por `.gi
   preliminares y finales separados del cuerpo. `md_a_epub.py` ya lo arma así; `## Infierno {parte}` da una página de parte con sus cantos dentro del índice y de los marcadores del PDF (*La divina comedia*); `indice.py
   libros/<archivo>.epub` rehace el de un EPUB armado (conserva enlaces y anidado), antes de
   `epub_a_pdf.py`.
+- `herramientas/huellas.py` y `huellas.js`: recuerdan la huella de cada EPUB e imagen por tamaño y fecha
+  (en la carpeta de git de cada copia), para que `gen_estaticos.js` no relea varios GB en cada
+  publicación. Una herramienta nueva que necesite la huella de un archivo la pide ahí.
 - `herramientas/revisar_libros.py`: guardia de los EPUB y PDF de `libros/`. `sesion.py publicar`
   la corre sobre los libros que cambiaron respecto de `main` (los dos formatos de cada uno) y no
   sube si hay un ERROR; `--todos` da el informe del catálogo y `<archivos> --arreglar` quita la

@@ -12,7 +12,6 @@ se lee en el navegador sin descargar el libro.
 
 Es idempotente: cada JSON guarda el hash de su EPUB y no se reescribe si no cambió.
 """
-import hashlib
 import html
 import json
 import posixpath
@@ -26,6 +25,8 @@ import io
 
 import lxml.html
 from PIL import Image
+
+from huellas import Huellas
 
 RAIZ = Path(__file__).resolve().parent.parent
 LIBROS = RAIZ / "libros"
@@ -234,9 +235,10 @@ def main():
     todas = "--todas" in sys.argv
     SALIDA.mkdir(exist_ok=True)
     epubs = sorted(LIBROS.glob("*.epub"))
+    huellas = Huellas()
     for epub in epubs:
         destino = SALIDA / (epub.stem + ".json")
-        firma = f"{VERSION}:" + hashlib.sha1(epub.read_bytes()).hexdigest()
+        firma = f"{VERSION}:" + huellas.sha1(epub)
         if not todas and destino.exists():
             try:
                 if json.loads(destino.read_text(encoding="utf-8")).get("firma") == firma:
@@ -248,6 +250,7 @@ def main():
             print(f"AVISO {epub.name}: la muestra tiene solo {m['palabras']} palabras; revisar el EPUB")
         destino.write_text(json.dumps({"firma": firma, **m}, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
         print(f"muestras/{destino.name}: {m['palabras']} palabras")
+    huellas.guardar()
     vigentes = {e.stem for e in epubs}
     for j in SALIDA.glob("*.json"):
         if j.stem not in vigentes:

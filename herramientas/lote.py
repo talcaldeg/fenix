@@ -38,9 +38,12 @@ PY = sys.executable
 
 
 def nuevos(ruta):
-    """Fichas y páginas que este lote agrega: los EPUB y las index.html de libro/ sin seguimiento."""
+    """Fichas y páginas que este lote agrega: los EPUB y las index.html de libro/ que main no tiene, estén o no
+    en un commit (si `publicar` se cortó y se repite, ya lo están)."""
     st = git("status", "--porcelain", "-uall", "--", "libros", "libro", cwd=ruta).stdout.splitlines()
-    sin = [l[3:].strip() for l in st if l.startswith("??")]
+    git("fetch", "-q", "origin", cwd=ruta)
+    sin = sorted({l[3:].strip() for l in st if l.startswith("??")} | set(git(
+        "diff", "--name-only", "--diff-filter=A", "origin/main...HEAD", "--", "libros", "libro", cwd=ruta).stdout.splitlines()))
     ids = [os.path.basename(p)[:-5] for p in sin if p.startswith("libros/") and p.endswith(".epub")]
     # Las muestras llevan noindex: Google rechaza su indexación (16-nov-2026).
     paginas = ["fenix/" + p[: -len("index.html")] for p in sin

@@ -14,7 +14,6 @@ Es idempotente: cada JSON guarda el hash de su EPUB y no se reescribe si no camb
 EPUB que ya no se pasan se borran.
 """
 import argparse
-import hashlib
 import html
 import json
 import posixpath
@@ -23,6 +22,8 @@ import unicodedata
 import zipfile
 import xml.etree.ElementTree as ET
 from pathlib import Path
+
+from huellas import Huellas
 
 RAIZ = Path(__file__).resolve().parent.parent
 SALIDA = RAIZ / "leer"
@@ -145,11 +146,12 @@ def main():
             cli.error("opción --ilustrado inválida")
         rutas[archivo] = RAIZ / ruta / "leer"
     epubs = [RAIZ / a for a in args.epubs]
+    huellas = Huellas()
     for arg, epub in zip(args.epubs, epubs):
         ruta = rutas.get(arg)
         imagenes = {}
         destino = SALIDA / (epub.stem + ".json")
-        firma = f"{VERSION}{'i' if ruta else ''}:" + hashlib.sha1(epub.read_bytes()).hexdigest()
+        firma = f"{VERSION}{'i' if ruta else ''}:" + huellas.sha1(epub)
         if not ruta and destino.exists():
             try:
                 if json.loads(destino.read_text(encoding="utf-8")).get("firma") == firma:
@@ -179,6 +181,7 @@ def main():
         if not destino.exists() or destino.read_text(encoding="utf-8") != contenido:
             destino.write_text(contenido, encoding="utf-8")
         print(f"leer/{destino.name}: {len(caps)} capítulos")
+    huellas.guardar()
     vigentes = {e.stem for e in epubs}
     for j in SALIDA.glob("*.json"):
         if j.stem not in vigentes:

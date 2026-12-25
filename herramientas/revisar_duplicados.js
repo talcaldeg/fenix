@@ -38,7 +38,10 @@ function distancia(a, b){
 // o un nombre de pila que es apellido de otro (James J. Walsh / M. R. James) daban falsos duplicados
 // (11-dic-2026). Quien firma con una sola palabra (Platón) se busca en todo el nombre del otro; las
 // iniciales cuentan como palabra (M. R. James no es «James»). «Fernández y González» es un solo apellido.
-function personas(s){
+// Se recuerda por texto: la revisión compara todos los pares de fichas (6 millones) y tomaba 46 s.
+const personasDe = new Map();
+const personas = s => personasDe.get(s) || personasDe.set(s, sacarPersonas(s)).get(s);
+function sacarPersonas(s){
   const trozos = String(s || "").replace(/\([^)]*\)/g, " ").split(/,|;|&|\s+(?:y|and|e|et)\s+/i)
     .map(p => p.trim()).filter(Boolean);
   const unidas = [];

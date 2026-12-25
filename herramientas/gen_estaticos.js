@@ -19,6 +19,7 @@
 "use strict";
 const fs = require("fs");
 const path = require("path");
+const huellas = require("./huellas.js");
 
 const RAIZ = path.join(__dirname, "..");
 const SITIO = "https://talcaldeg.github.io/fenix/";
@@ -43,7 +44,7 @@ const D = window.FENIX;
 // archivo, el aviso sigue saliendo (ya lo tiene). La URL no cambia, así no se rompen los enlaces.
 const nombresDescarga = {};
 const nombreDescarga = u => nombresDescarga[u] || (nombresDescarga[u] = path.basename(u).replace(/(\.[^.]+)$/,
-  "-" + require("crypto").createHash("sha1").update(fs.readFileSync(path.join(RAIZ, u))).digest("hex").slice(0, 6) + "$1"));
+  "-" + huellas.sha1(u).slice(0, 6) + "$1"));
 const attrArchivo = (f, u) => f === "pdf" ? `target="_blank" rel="noopener"` : `download="${esc(nombreDescarga(u))}"`;
 // Los EPUB y PDF se entregan desde Cloudflare Pages (herramientas/nube.py). En datos.js la ruta sigue siendo
 // libros/<archivo>; aquí y en urlArchivo de index.html se vuelve su URL. El botón del EPUB va por /d/, con el
@@ -1394,7 +1395,6 @@ if (fs.existsSync(path.join(RAIZ, "comentarios"))) fs.rmSync(path.join(RAIZ, "co
 // del archivo. Cuando un libro se rearma cambia la huella y el lector baja la versión nueva solo,
 // conservando la página, los marcadores y las notas del lector.
 {
-  const sha256 = f => require("crypto").createHash("sha256").update(fs.readFileSync(path.join(RAIZ, f))).digest("hex");
   const portadaMedio = src => {
     if (!src || src.startsWith("http")) return "";
     const medio = src.replace(/^img\/portadas\//, "img/portadas/medio/");
@@ -1402,7 +1402,7 @@ if (fs.existsSync(path.join(RAIZ, "comentarios"))) fs.rmSync(path.join(RAIZ, "co
   };
   const libros = editorialPrimero(PAGINAS.filter(l => (l.archivos || {}).epub && fs.existsSync(path.join(RAIZ, l.archivos.epub))))
     .map(l => ({ id: l.id, idioma: l.idioma, titulo: l.titulo, autor: l.autor, epub: l.archivos.epub,
-      bytes: fs.statSync(path.join(RAIZ, l.archivos.epub)).size, sha: sha256(l.archivos.epub), portada: portadaMedio(l.imagen && l.imagen.src) }));
+      bytes: fs.statSync(path.join(RAIZ, l.archivos.epub)).size, sha: huellas.sha256(l.archivos.epub), portada: portadaMedio(l.imagen && l.imagen.src) }));
   escribirSiCambia("lector/catalogo.json", JSON.stringify({ formato: 1, libros }, null, 1) + "\n");
 }
 
@@ -1500,7 +1500,8 @@ ${JSON.stringify(extras)}.forEach(([es, en, huella], i) => {
   const imagenes = dir => fs.readdirSync(dir, { withFileTypes: true }).sort((a, b) => a.name < b.name ? -1 : 1)
     .flatMap(d => d.isDirectory() ? imagenes(path.join(dir, d.name)) : [path.join(dir, d.name)]);
   // lector/ entra porque el service worker lo guarda al instalarse (el lector abre sin señal).
-  for (const f of [...imagenes(path.join(RAIZ, "img")), ...imagenes(path.join(RAIZ, "lector"))]) sha.update(path.relative(RAIZ, f).replace(/\\/g, "/")).update(fs.readFileSync(f));
+  for (const f of [...imagenes(path.join(RAIZ, "img")), ...imagenes(path.join(RAIZ, "lector"))]) { const r = path.relative(RAIZ, f).replace(/\\/g, "/"); sha.update(r).update(huellas.sha1(r)); }
+  huellas.guardar();
   const huella = sha.digest("hex").slice(0, 10);
   // Un choque de rebase en la VERSION (dos sesiones a la vez) quedó con sus marcas en main y cada
   // publicación lo arrastraba: como la línea se reescribe igual, se queda la primera y se botan las marcas.

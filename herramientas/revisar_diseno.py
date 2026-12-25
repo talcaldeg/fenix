@@ -63,6 +63,7 @@ ALTO_BARRA = 80  # px: más que esto es que el menú se partió en dos líneas
 # su navegador (24-dic-2026: en serie tomó 684 s). Son las mismas revisiones; si una parte no
 # entrega resultado, la guardia falla.
 PARTES = ["lector", "paginas"] + [f"ventana{i}" for i in range(len(VENTANAS))]
+SOLA = "velocidad"  # la prueba de velocidad de Citas, sin nada más de la guardia al lado (en_partes)
 A_LA_VEZ = 4
 
 
@@ -256,6 +257,9 @@ def revisar_textos_aparte(nav, base, raiz):
     return fallas
 
 
+LENTA = "citas: abrir #citas con CPU x4 deja una tarea larga"
+
+
 def revisar_citas_rapidas(nav, base):
     """Abrir #citas no congela un celular lento (12-dic-2026): con CPU x4, la sección Citas no deja una tarea larga de
     más de ~1 s (desordenarCitas era cuadrático y la dejaba pegada 5,6 s) y termina pintando todas las citas que anuncia."""
@@ -289,7 +293,7 @@ def revisar_citas_rapidas(nav, base):
             pass
         peor = pg.evaluate(f"Math.round(Math.max(0, ...__largas.filter(([t]) => t >= {t0}).map(([, d]) => d)))")
         if peor > 1000:
-            fallas.append(f"citas: abrir #citas con CPU x4 deja una tarea larga de {peor} ms (máximo ~1.000)")
+            fallas.append(f"{LENTA} de {peor} ms (máximo ~1.000)")
         n, cuenta = pg.evaluate("[document.querySelectorAll('#listaCitas .cita').length, document.querySelector('#cCuenta').textContent]")
         if not re.match(rf"{n}\D", cuenta.replace(".", "")):
             fallas.append(f"citas: se pintaron {n} citas y la cuenta dice «{cuenta}»")
@@ -361,7 +365,16 @@ def en_partes(raiz):
     with ThreadPoolExecutor(n) as ex:
         res = list(ex.map(con_reintento, PARTES))
     print(f"Tiempos de la guardia ({n} a la vez): " + ", ".join(f"{p} {t:.0f} s" for p, (_, t) in zip(PARTES, res)))
-    return [f for fs, _ in res for f in fs]
+    fallas = [f for fs, _ in res for f in fs]
+    # La velocidad se mide con el equipo cargado por la propia guardia: el 25-dic-2026 rechazó «El bosque alto»
+    # y repetida tres veces pasó las tres. Se repite sola, con el mismo límite; si vuelve a pasarse, falla.
+    for _ in range(2):
+        lentas = [f for f in fallas if f.startswith(LENTA)]
+        if not lentas:
+            break
+        print(f"{lentas[0]}: se repite sola.")
+        fallas = [f for f in fallas if f not in lentas] + con_reintento(SOLA)[0]
+    return fallas
 
 
 def revisar(raiz, capturas=None, parte=None):
@@ -377,6 +390,8 @@ def revisar(raiz, capturas=None, parte=None):
         nav = p.chromium.launch()
         if capturas:
             capturar(nav, base, capturas)
+        if parte == SOLA:
+            fallas += revisar_citas_rapidas(nav, base)
         if parte in (None, "paginas"):
             fallas += revisar_app(nav, base)
         for w, h in ventanas:
@@ -1583,7 +1598,7 @@ def main():
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     a.add_argument("raiz", nargs="?", default=os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     a.add_argument("--capturas")
-    a.add_argument("--parte", choices=PARTES, help="solo una parte (la usa la propia guardia)")
+    a.add_argument("--parte", choices=[*PARTES, SOLA], help="solo una parte (la usa la propia guardia)")
     a.add_argument("--salida", help="con --parte: archivo JSON donde dejar sus fallas")
     args = a.parse_args()
     if args.parte:
