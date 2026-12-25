@@ -292,6 +292,16 @@
    "portada": "img/portadas/juan-de-mena-laberinto-de-fortuna.jpg"
   },
   {
+   "id": "teresa-de-jesus-libro-de-la-vida",
+   "idioma": "es",
+   "titulo": "Libro de la Vida",
+   "autor": "Santa Teresa de Jesús",
+   "epub": "libros/teresa-de-jesus-libro-de-la-vida.epub",
+   "bytes": 589444,
+   "sha": "abe6cf5d5318a1d1e242038e1e614d89016c6efa59be4132fc1c5a3df959a600",
+   "portada": "img/portadas/teresa-de-jesus-libro-de-la-vida.jpg"
+  },
+  {
    "id": "cervantes-el-trato-de-argel",
    "idioma": "es",
    "titulo": "El trato de Argel",
