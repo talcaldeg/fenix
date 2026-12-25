@@ -822,6 +822,16 @@
    "portada": "img/portadas/moratin-origenes-teatro-espanol.jpg"
   },
   {
+   "id": "irving-cuentos-de-la-alhambra",
+   "idioma": "es",
+   "titulo": "Cuentos de la Alhambra",
+   "autor": "Washington Irving",
+   "epub": "libros/irving-cuentos-de-la-alhambra.epub",
+   "bytes": 787373,
+   "sha": "938b1befe07d3ad24a347f8193081d3fa618b2fbd497a259450d30b48e17e0f0",
+   "portada": "img/portadas/irving-cuentos-de-la-alhambra.jpg"
+  },
+  {
    "id": "poe-metzengerstein",
    "idioma": "es",
    "titulo": "Metzengerstein",
