@@ -14322,6 +14322,16 @@
    "portada": "img/portadas/machado-dona-paula.jpg"
   },
   {
+   "id": "clough-amores-de-viaje",
+   "idioma": "es",
+   "titulo": "Amores de viaje",
+   "autor": "Arthur Hugh Clough",
+   "epub": "libros/clough-amores-de-viaje.epub",
+   "bytes": 430076,
+   "sha": "7b50ee1b6ff8894ab3b61a8c0607223c34ed652d0eb5aab98b17acdec4615a1b",
+   "portada": "img/portadas/clough-amores-de-viaje.jpg"
+  },
+  {
    "id": "arnold-tirsis",
    "idioma": "es",
    "titulo": "Tirsis",
