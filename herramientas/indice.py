@@ -111,13 +111,19 @@ def es_cuerpo(texto: str) -> bool:
 def nav_xhtml(entradas: list, idioma: str = "es", hojas=("estilo.css",), epub_type: str = "frontmatter") -> str:
     """entradas: [(href, texto, [hijas como (href, texto, [...])])]. Las de primer nivel se reparten
     en preliminares, cuerpo y finales según si llevan número."""
-    numeradas = [i for i, e in enumerate(entradas) if es_cuerpo(e[1])]
+    # Parte sin número (La divina comedia: «Infierno» con sus cantos): cuerpo, aunque su título sea simple.
+    agrupa = lambda texto, hijas: clasificar(texto)[0] == "simple" and bool(hijas) and all(
+        re.match(r"Canto [IVXLC]+$", h[1].strip()) for h in hijas)
+    numeradas = [i for i, e in enumerate(entradas) if es_cuerpo(e[1]) or agrupa(e[1], e[2])]
     ini, fin = (numeradas[0], numeradas[-1]) if numeradas else (0, len(entradas) - 1)
 
     def lis(lista, nivel, padre_parte=False):
         partes = []
         for i, (href, texto, hijas) in enumerate(lista):
             clases, contenido = entrada_html(texto)
+            if nivel == 0 and agrupa(texto, hijas):
+                clases += ["parte", "rotulado"]
+                contenido = f'<span class="titulo">{contenido}</span>'
             if nivel > 0 and not padre_parte:
                 clases.append("seccion")
             if nivel == 0:

@@ -6,6 +6,8 @@
 - Lee, en orden de nombre, los .md de la carpeta (menos nota.md). Cada `## ` abre un capítulo; el
   texto de un archivo sin encabezado sigue el capítulo anterior (tramos de un mismo capítulo).
   `### ` es un subtítulo dentro del capítulo y `#### `, uno de tercer nivel.
+- `## Infierno {parte}`: página de parte, con el título solo; los capítulos que siguen, hasta la próxima
+  parte, quedan dentro de ella en el índice (La divina comedia).
 - nota.md (si existe) va como «Nota de esta edición», después del índice. El índice lo arma
   indice.py, con diseño de libro.
 - Notas `[^n]` (o `[^ed1]`, del editor) con su `[^n]: texto` al final del tramo: se renumeran por
@@ -69,6 +71,8 @@ aside.notas p { text-indent: 0; margin: 0 0 0.4em; }
 .portadilla .t3 { font-style: italic; margin-bottom: 0.3em; }
 .portadilla .t4 { margin-bottom: 2.5em; }
 .nota p { text-indent: 0; margin: 0 0 0.9em; }
+section.parte { padding-top: 30%; }
+section.parte h2 { font-size: 1.8em; }
 figure.dibujo { margin: 1.2em 0; text-align: center; break-inside: avoid; page-break-inside: avoid; }
 figure.dibujo img { max-width: 80%; max-height: 60vh; }
 /* Con {width=N%} el dibujo ocupa lo mismo que en la página del original, medido contra su caja de
@@ -135,7 +139,8 @@ def es_prosa(lineas) -> bool:
 
 class Capitulo:
     def __init__(self, titulo):
-        self.titulo = titulo
+        self.parte = titulo.endswith("{parte}")
+        self.titulo = titulo.removesuffix("{parte}").strip()
         self.html = []
         self.notas = {}   # número original -> texto
         self.orden = []   # números originales en orden de llamada
@@ -354,9 +359,10 @@ def armar(carpeta: Path, salida: Path, titulo: str, autor: str, subtitulo: str, 
         spine.append("nota")
         toc.append(("nota.xhtml", et["nota"]))
 
+    antes, partes_toc = len(toc), []
     for i, c in enumerate(caps, 1):
         nombre = f"c{i:02d}"
-        cuerpo = f"<section><h2>{enlinea(c.titulo)}</h2>\n" + "\n".join(c.html)
+        cuerpo = f"<section{' class=\"parte\"' if c.parte else ''}><h2>{enlinea(c.titulo)}</h2>\n" + "\n".join(c.html)
         if c.orden:
             # Nota sin cursivas: el lector de Android que muestra la nota al pie de cada página (por la
             # captura, ReadEra) borra el texto que
@@ -372,13 +378,24 @@ def armar(carpeta: Path, salida: Path, titulo: str, autor: str, subtitulo: str, 
         archivos[f"OEBPS/{nombre}.xhtml"] = pagina(re.sub(r"\*", "", c.titulo), cuerpo).encode("utf-8")
         spine.append(nombre)
         toc.append((f"{nombre}.xhtml", re.sub(r"\*", "", c.titulo)))
+        partes_toc.append(c.parte)
 
     # Índice con diseño de libro (rótulo en versalitas, preliminares y finales aparte): indice.py
-    archivos["OEBPS/nav.xhtml"] = indice.nav_xhtml([(h, t, []) for h, t in toc], idioma).encode("utf-8")
+    entradas, dentro = [(h, t, []) for h, t in toc[:antes]], None
+    for (h, t), parte in zip(toc[antes:], partes_toc):
+        e = (h, t, [])
+        (entradas if parte or dentro is None else dentro).append(e)
+        dentro = e[2] if parte else dentro
+    archivos["OEBPS/nav.xhtml"] = indice.nav_xhtml(entradas, idioma).encode("utf-8")
     archivos["OEBPS/indice.css"] = indice.CSS.encode("utf-8")
     uid = f"urn:uuid:{uuid.uuid5(uuid.NAMESPACE_URL, 'fenix/' + salida.stem)}"
-    puntos = "".join(f'<navPoint id="p{i}" playOrder="{i}"><navLabel><text>{html.escape(t)}</text></navLabel>'
-                     f'<content src="{h}"/></navPoint>' for i, (h, t) in enumerate(toc, 1))
+    num = iter(range(1, len(toc) + 1))
+
+    def punto(e):
+        k = next(num)
+        return (f'<navPoint id="p{k}" playOrder="{k}"><navLabel><text>{html.escape(e[1])}</text></navLabel>'
+                f'<content src="{e[0]}"/>{"".join(map(punto, e[2]))}</navPoint>')
+    puntos = "".join(map(punto, entradas))
     archivos["OEBPS/toc.ncx"] = ('<?xml version="1.0" encoding="utf-8"?>\n<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" '
                                  f'version="2005-1"><head><meta name="dtb:uid" content="{uid}"/></head>'
                                  f'<docTitle><text>{html.escape(titulo)}</text></docTitle><navMap>{puntos}</navMap></ncx>\n').encode("utf-8")
