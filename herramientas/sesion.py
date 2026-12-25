@@ -12,7 +12,8 @@ Uso (desde cualquier carpeta):
                                                    revisa los libros que cambiaron (revisar_libros.py),
                                                    regenera las páginas, corre la guardia de diseño
                                                    (revisar_diseno.py), sube los PDF nuevos o cambiados
-                                                   a fenix-pdf (pdfs.py) y sube a main (GitHub Pages)
+                                                   a fenix-pdf (pdfs.py) y sube a main (GitHub Pages).
+                                                   Una sesión a la vez: si otra publica, espera su turno
   python herramientas/sesion.py cerrar <tema>      borra la copia y su rama (solo si ya se publicó)
   python herramientas/sesion.py lista              copias abiertas y si tienen algo sin publicar
 
@@ -20,9 +21,11 @@ Las copias viven en .sesiones/ dentro del repo (ignorada por git y fuera del alc
 respaldo automático, que solo mira las carpetas de primer nivel de Desktop\\Personal\\Claude).
 """
 import argparse
+import contextlib
 import os
 import subprocess
 import sys
+import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pdfs  # noqa: E402
@@ -34,6 +37,8 @@ RAIZ = os.path.dirname(os.path.abspath(os.path.join(_AQUI, subprocess.run(
 SESIONES = os.path.join(RAIZ, ".sesiones")
 # Salidas de herramientas/gen_estaticos.js: si chocan al integrar, se toma la de main y se regeneran.
 GENERADOS = ("libro/", "sitemap.xml", "llms.txt", "sw.js", "datos-lista.js", "fichas/")
+REGENERA = "Regenera las páginas estáticas"
+TURNO = os.path.join(RAIZ, ".git", "fenix_publicar.turno")
 
 
 def git(*args, cwd, check=True):
@@ -41,6 +46,49 @@ def git(*args, cwd, check=True):
     if check and r.returncode != 0:
         sys.exit(f"git {' '.join(args)} falló:\n{r.stdout}{r.stderr}")
     return r
+
+
+@contextlib.contextmanager
+def turno(tema, archivo=None, pausa=3):
+    """Publica una sesión a la vez; las demás esperan aquí. El candado es del sistema operativo: si la
+    sesión se cae, se suelta solo. El 24-dic-2026 Gulliver e Hipólito publicaron a la vez, chocaron en
+    index.html (generado) y hubo que repetir varios minutos de revisión."""
+    import msvcrt
+    f = os.open(archivo or TURNO, os.O_RDWR | os.O_CREAT | os.O_BINARY)
+    try:
+        inicio, avisado = time.time(), False
+        while True:
+            os.lseek(f, 1000, os.SEEK_SET)  # se bloquea un byte lejano: el nombre del dueño se puede leer
+            try:
+                msvcrt.locking(f, msvcrt.LK_NBLCK, 1)
+                break
+            except OSError:
+                if not avisado:
+                    os.lseek(f, 0, os.SEEK_SET)
+                    dueno = os.read(f, 200).decode("utf-8", "replace").strip()
+                    print(f"Está publicando otra sesión ({dueno or 'sin nombre'}); espero mi turno.", flush=True)
+                    avisado = True
+                time.sleep(pausa)
+        if avisado:
+            print(f"Mi turno, tras {time.time() - inicio:.0f} s de espera.", flush=True)
+        os.lseek(f, 0, os.SEEK_SET)
+        os.write(f, tema.encode("utf-8")[:200].ljust(200))
+        try:
+            yield
+        finally:
+            os.lseek(f, 1000, os.SEEK_SET)
+            msvcrt.locking(f, msvcrt.LK_UNLCK, 1)
+    finally:
+        os.close(f)
+
+
+def soltar_regenerado(ruta):
+    """Quita de la copia los commits propios de páginas regeneradas que no llegaron a subir: chocaban
+    con los de otra sesión (index.html, categoria/) y se vuelven a generar enseguida."""
+    while (git("rev-list", "--count", "origin/main..HEAD", cwd=ruta).stdout.strip() != "0"
+           and git("log", "-1", "--format=%s", cwd=ruta).stdout.strip() == REGENERA
+           and not git("status", "--porcelain", cwd=ruta).stdout.strip()):
+        git("reset", "-q", "--hard", "HEAD~1", cwd=ruta)
 
 
 def ruta_de(tema):
@@ -87,6 +135,7 @@ def revisar_libros(ruta):
 def integrar(ruta):
     """Rebase sobre origin/main. Choques en archivos generados: se toma main y se regenera después."""
     git("fetch", "-q", "origin", cwd=ruta)
+    soltar_regenerado(ruta)
     r = git("rebase", "origin/main", cwd=ruta, check=False)
     while r.returncode != 0:
         choques = git("diff", "--name-only", "--diff-filter=U", cwd=ruta).stdout.split()
@@ -131,16 +180,28 @@ def publicar(tema, mensaje):
         git("add", "-A", cwd=ruta)
         if git("diff", "--cached", "--quiet", cwd=ruta, check=False).returncode != 0:
             git("commit", "-q", "-m", mensaje + "\n\nCo-Authored-By: Claude <noreply@anthropic.com>", cwd=ruta)
+    # Los libros se revisan antes de pedir el turno: lo aprobado queda en caché y no alarga la espera ajena.
+    git("fetch", "-q", "origin", cwd=ruta)
+    revisar_libros(ruta)
+    with turno(tema):
+        subir(ruta)
+        poner_al_dia_principal()
+
+
+def subir(ruta):
     for intento in range(3):
+        inicio = time.time()
         integrar(ruta)
         sacar_pdfs_de_git(ruta)
         revisar_libros(ruta)
         generar(ruta)
+        t_generar = time.time()
         revisar_diseno(ruta)
+        print(f"Tiempos: páginas {t_generar - inicio:.0f} s, diseño {time.time() - t_generar:.0f} s.")
         # El generador escribe LF y la copia tiene CRLF: puede "cambiar" sin cambiar el contenido en git.
         git("add", "-A", cwd=ruta)
         if git("diff", "--cached", "--quiet", cwd=ruta, check=False).returncode != 0:
-            git("commit", "-q", "-m", "Regenera las páginas estáticas", cwd=ruta)
+            git("commit", "-q", "-m", REGENERA, cwd=ruta)
         # Un sw.js con marcas de choque subió el 3-nov-2026 y dejó la app sin renovarse: no se publica.
         marcas = git("grep", "-n", "-I", "-E", "^(<{7} |>{7} )", "HEAD", "--", ".", cwd=ruta, check=False).stdout.strip()
         if marcas:
@@ -159,7 +220,6 @@ def publicar(tema, mensaje):
         print(f"main cambió mientras tanto; se reintenta ({intento + 1}/3)")
     else:
         sys.exit("No se pudo publicar tras 3 intentos.")
-    poner_al_dia_principal()
 
 
 def poner_al_dia_principal():
