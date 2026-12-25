@@ -45226,6 +45226,29 @@ window.FENIX = {
       parecidos: ["george-eliot-silas-marner", "hardy-under-the-greenwood-tree", "burnett-el-jardin-secreto"]
     },
     {
+      id: "stifter-la-carpeta-de-mi-bisabuelo",
+      titulo: "La carpeta de mi bisabuelo",
+      autor: "Adalbert Stifter",
+      anio: "1847",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "En un arcón de la casa de su infancia, un hombre encuentra el libro de pergamino donde su bisabuelo, médico en los bosques de Bohemia, escribió su vida. De joven, rechazado por Margarita, el doctor estuvo a punto de matarse. Lo detuvo el padre de ella, un viejo coronel, que al día siguiente le contó su propia historia y cómo había aprendido la mansedumbre. Desde entonces el doctor cura a sus enfermos, planta, construye su casa y escribe.", "en": "In a chest in his childhood home, a man finds the parchment book in which his great-grandfather, a doctor in the forests of Bohemia, wrote down his life. As a young man, rejected by Margarita, the doctor came close to killing himself. Her father, an old colonel, stopped him, and the next day told him his own story and how he had learned gentleness. From then on the doctor tends his patients, plants, builds his house and writes."},
+      porque: {"es": "Stifter cuenta cómo se rehace una persona, y no con un golpe de suerte, sino con trabajo, paciencia y la bondad de un amigo que no le reprocha nada. Tiene además una de las grandes páginas de la literatura sobre el invierno: el bosque entero cubierto de hielo, que cruje y se quiebra en silencio. Hasta donde sabemos, no se había traducido al español.", "en": "Stifter shows how a person is made whole again, and not by a stroke of luck, but through work, patience and the kindness of a friend who reproaches him with nothing. It also holds one of literature’s great winter scenes: a whole forest sheathed in ice, creaking and breaking in the silence. As far as we know, it had never been translated into Spanish."},
+      imagen: {"src": "img/portadas/stifter-la-carpeta-de-mi-bisabuelo.jpg", "credito": {"es": "Vilhelm Kyhn, «Atardecer de invierno en un bosque», 1853 (detalle). Statens Museum for Kunst, Copenhague, KMS719", "en": "Vilhelm Kyhn, “Winter Evening in a Forest”, 1853 (detail). Statens Museum for Kunst, Copenhagen, KMS719"}, "url": "https://commons.wikimedia.org/wiki/File:Vilhelm_Kyhn,_Vinteraften_i_en_skov,_1853,_KMS719,_Statens_Museum_for_Kunst.jpg"},
+      citas: [
+        "En toda casa hay cosas que no se tiran, porque de ellas pende una parte de nuestro corazón, pero que de ordinario se guardan en cajones sobre los que después nunca más cae una mirada.",
+        "Sin embargo, la grande y dorada corriente del amor, que a través de los milenios ha venido manando hasta nosotros, por los innumerables corazones de las madres, por las novias, los padres, los hermanos, los amigos, es la regla, y se olvidó anotarla; lo otro, el odio, es la excepción, y ha sido escrito en miles de libros.",
+        "Vinieron días únicos, inolvidables, días entre personas de un mismo corazón y de un mismo amor sin mezcla.",
+        "Porque obró bien, nunca llegó a ser la burla de los niños."
+      ],
+      archivos: {"epub": "libros/stifter-la-carpeta-de-mi-bisabuelo.epub", "pdf": "libros/stifter-la-carpeta-de-mi-bisabuelo.pdf"},
+      fuente: {"texto": "Texto alemán de Die Mappe meines Urgroßvaters, en la versión de Studien (1847), según Zeno.org, cotejado con Projekt Gutenberg-DE (dominio público)", "url": "http://www.zeno.org/Literatur/M/Stifter,+Adalbert/Erz%C3%A4hlungen/Studien/Die+Mappe+meines+Urgro%C3%9Fvaters"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/die-mappe-meines-urgrossvaters"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original alemán, íntegra, con unas pocas notas sobre costumbres y lugares. Sigue la versión de 1847, la última que Stifter terminó. Preparada con ayuda de inteligencia artificial y cotejada con el texto alemán.", "en": "A Proyecto Fénix translation made directly from the German original, complete, with a few notes on customs and places. It follows the 1847 version, the last one Stifter finished. Prepared with the help of artificial intelligence and checked against the German text."},
+      parecidos: ["stifter-brigitta", "stifter-el-solteron", "stifter-cristal-de-roca"]
+    },
+    {
       id: "hoffmann-el-consejero-krespel",
       titulo: "El consejero Krespel",
       autor: "E. T. A. Hoffmann",
