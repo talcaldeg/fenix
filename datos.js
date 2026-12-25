@@ -9082,6 +9082,29 @@ window.FENIX = {
       parecidos: ["austen-mansfield-park", "austen-persuasion", "hugo-los-miserables"]
     },
     {
+      id: "bronte-cumbres-borrascosas",
+      titulo: "Cumbres borrascosas",
+      autor: "Emily Brontë",
+      anio: "1847",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "El señor Earnshaw vuelve de Liverpool con un niño sin nombre conocido, Heathcliff, y lo cría con sus hijos en una casa azotada por el viento, en los páramos de Yorkshire. Catherine y él se vuelven inseparables; Hindley lo odia y lo humilla. Cuando Catherine acepta casarse con el rico Edgar Linton, Heathcliff desaparece. Vuelve años después, con dinero y decidido a vengarse, y su rencor alcanza también a los hijos de todos. Lo cuenta Nelly Dean, la criada que los vio crecer.", "en": "Mr Earnshaw comes home from Liverpool with a nameless boy, Heathcliff, and raises him with his own children in a windswept house on the Yorkshire moors. Catherine and he become inseparable; Hindley hates and humiliates him. When Catherine agrees to marry the wealthy Edgar Linton, Heathcliff disappears. He returns years later with money and a will to be avenged, and his bitterness reaches everyone’s children too. The story is told by Nelly Dean, the servant who watched them grow up."},
+      porque: {"es": "Una de las novelas más intensas que se han escrito sobre el amor y el rencor, y no confunde uno con otro. Muestra sin adornos lo que hace la venganza con quien la busca y con los que vienen después, y deja ver que alguien puede cortar esa cadena. Ten en cuenta que hay violencia, crueldad y personajes que maldicen y blasfeman.", "en": "One of the most intense novels ever written about love and resentment, and it never confuses the two. It shows plainly what revenge does to the one who seeks it and to those who come after, and lets us see that someone can break the chain. Be aware that it contains violence, cruelty and characters who curse and blaspheme."},
+      imagen: {"src": "img/portadas/bronte-cumbres-borrascosas.jpg", "credito": {"es": "George Lambert, «Paisaje de páramo con tormenta», 1751 (detalle)", "en": "George Lambert, “Moorland Landscape with Rainstorm”, 1751 (detail)"}, "url": "https://commons.wikimedia.org/wiki/File:George_Lambert_-_Moorland_Landscape_with_Rainstorm_(1751).jpg"},
+      citas: [
+        "De lo que sea que estén hechas nuestras almas, la suya y la mía son iguales",
+        "He tenido en mi vida sueños que se han quedado conmigo para siempre y me han cambiado las ideas: me han atravesado de parte a parte, como el vino el agua, y me han alterado el color del espíritu.",
+        "Mi amor por Linton es como el follaje de los bosques: el tiempo lo cambiará, bien lo sé, como el invierno cambia los árboles. Mi amor por Heathcliff se parece a las rocas eternas de debajo: fuente de poco goce visible, pero necesaria.",
+        "Los orgullosos se crían ellos mismos sus penas amargas."
+      ],
+      archivos: {"epub": "libros/bronte-cumbres-borrascosas.epub", "pdf": "libros/bronte-cumbres-borrascosas.pdf"},
+      fuente: {"texto": "Texto inglés de Wuthering Heights, según Project Gutenberg, libro n.º 768 (dominio público)", "url": "https://www.gutenberg.org/ebooks/768"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/cumbres-borrascosas"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original inglés, íntegra, con notas que explican alusiones y costumbres. Preparada con ayuda de inteligencia artificial y cotejada con el texto inglés.", "en": "A Proyecto Fénix translation made directly from the English original, complete, with notes on allusions and customs. Prepared with the help of artificial intelligence and checked against the English text."},
+      parecidos: ["hawthorne-la-letra-escarlata", "bronte-the-tenant-of-wildfell-hall", "bronte-shirley"]
+    },
+    {
       id: "dostoevsky-white-nights",
       titulo: "White Nights",
       autor: "Fiódor Dostoievski (trad. Constance Garnett)",

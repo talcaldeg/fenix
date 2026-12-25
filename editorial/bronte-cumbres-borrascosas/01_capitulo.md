@@ -1,0 +1,61 @@
+## Capítulo I
+
+1801—Acabo de regresar de una visita a mi casero, el único vecino que habrá de importunarme. ¡Esta es, sin duda, una hermosa comarca! No creo que en toda Inglaterra hubiera podido dar con un paraje tan completamente apartado del bullicio mundano. El paraíso perfecto del misántropo; y el señor Heathcliff y yo formamos la pareja ideal para repartirnos esta desolación. ¡Un tipo magnífico! Poco imaginaba él la simpatía que me inspiró cuando, al acercarme a caballo, vi que sus ojos negros se retiraban recelosos bajo las cejas, y cuando, al anunciar yo mi nombre, sus dedos se refugiaron, con celosa resolución, todavía más adentro del chaleco.
+
+«¿El señor Heathcliff?», dije.
+
+Un movimiento de cabeza fue la respuesta.
+
+«Lockwood, señor, su nuevo inquilino. Me concedo el honor de visitarlo tan pronto como me ha sido posible después de mi llegada, para expresarle la esperanza de no haberlo molestado con mi insistencia en solicitar el alquiler de la Granja de los Tordos: ayer oí decir que usted había pensado...»
+
+«La Granja de los Tordos es mía, señor», me interrumpió con una mueca. «No permitiría que nadie me molestara si pudiera impedirlo. ¡Pase!»
+
+Aquel «pase» fue pronunciado con los dientes apretados, y expresaba el sentimiento de «¡váyase al diablo!»; ni siquiera la verja en la que se apoyaba hizo movimiento alguno que acompañara sus palabras; y creo que esta circunstancia me decidió a aceptar la invitación: me despertaba interés un hombre que parecía aún más exageradamente reservado que yo.
+
+Cuando vio que el pecho de mi caballo empujaba ya la barrera, sí alargó la mano para quitar la cadena, y luego me precedió con hosquedad por la calzada, gritando mientras entrábamos en el patio: «Joseph, llévate el caballo del señor Lockwood y sube vino».
+
+«He aquí toda la servidumbre de la casa, supongo», fue la reflexión que me sugirió aquella orden compuesta. «No es raro que la hierba crezca entre las losas y que el ganado sea el único que poda los setos».
+
+Joseph era un hombre mayor; qué digo, un viejo, muy viejo quizá, aunque sano y nervudo. «¡El Señor nos ampare!», monologó en voz baja, con displicencia y fastidio, mientras me libraba del caballo, mirándome entretanto a la cara con tanta acritud que supuse caritativamente que necesitaba del auxilio divino para digerir la comida, y que su piadosa jaculatoria no guardaba relación con mi inesperado advenimiento.
+
+Cumbres Borrascosas es el nombre de la morada del señor Heathcliff. «Borrascosas» es aquí un expresivo adjetivo de la región, que describe el tumulto atmosférico al que está expuesto el lugar cuando hay temporal[^ed101]. Por cierto que allá arriba deben de gozar en todo tiempo de una ventilación pura y tonificante: la fuerza con que el viento del norte sopla sobre la cresta se adivina por la excesiva inclinación de unos pocos abetos raquíticos al extremo de la casa, y por una hilera de espinos descarnados que estiran todos sus ramas hacia un mismo lado, como si mendigaran al sol una limosna. Por fortuna, el arquitecto tuvo la previsión de construirla sólida: las angostas ventanas están hundidas en el muro, y las esquinas, defendidas por grandes piedras salientes.
+
+Antes de cruzar el umbral me detuve a admirar la profusión de tallas grotescas prodigadas en la fachada, y sobre todo en torno a la puerta principal, sobre la cual, entre una maraña de grifos medio desmoronados y niñitos impúdicos, descubrí la fecha «1500» y el nombre «Hareton Earnshaw». Habría hecho algunos comentarios y pedido al huraño propietario una breve historia del lugar, pero su actitud en la puerta parecía exigir que entrara pronto o me marchara del todo, y yo no tenía el menor deseo de agravar su impaciencia antes de inspeccionar el sanctasanctórum.
+
+Un solo paso nos puso en la estancia familiar, sin vestíbulo ni corredor que la precediera: aquí la llaman, por antonomasia, «la sala». Por lo general reúne la cocina y el salón; pero creo que en Cumbres Borrascosas la cocina se ha visto obligada a batirse en retirada hacia otra parte: al menos distinguí un parloteo de lenguas y un estrépito de utensilios culinarios muy al fondo, y no observé señales de que se asara, hirviera u horneara nada en el enorme hogar, ni brillo alguno de cacerolas de cobre y coladores de hojalata en las paredes. En un extremo, eso sí, la luz y el calor se reflejaban espléndidamente en filas de inmensas fuentes de peltre, intercaladas con jarros y picheles de plata, que se alzaban hilera sobre hilera, en un vasto aparador de roble, hasta el mismo techo. Este nunca había tenido cielo raso: toda su anatomía quedaba desnuda ante el ojo curioso, salvo donde la ocultaba un bastidor de madera cargado de tortas de avena y de racimos de piernas de vaca, de cordero y de jamones. Sobre la chimenea había varias escopetas viejas y de mala catadura, y un par de pistolas de arzón; y, a modo de adorno, tres latas de té pintadas de colores chillones dispuestas a lo largo de la repisa. El suelo era de piedra blanca y lisa; las sillas, de respaldo alto y hechura primitiva, pintadas de verde; una o dos, negras y pesadas, acechaban en la sombra. En un arco bajo el aparador reposaba una enorme perra perdiguera de color hígado, rodeada de un enjambre de cachorros chillones; y otros perros rondaban otros rincones.
+
+La estancia y los muebles no habrían tenido nada de extraordinario de haber pertenecido a un sencillo granjero del norte, de semblante terco y miembros robustos, realzados por el calzón corto y las polainas. A un individuo así, sentado en su sillón, con la jarra de cerveza espumeando en la mesa redonda que tiene delante, se lo puede ver en cualquier recorrido de cinco o seis millas por estas colinas, si uno va a la hora debida, después de comer. Pero el señor Heathcliff ofrece un singular contraste con su morada y su manera de vivir. Por su aspecto es un gitano de piel oscura; por su traje y sus modales, un caballero: es decir, tan caballero como muchos hacendados rurales; algo desaliñado, tal vez, aunque su descuido no le sienta mal, porque es de figura erguida y bien plantada; y bastante adusto. Es posible que algunos lo sospechen de cierto orgullo de mala crianza; una fibra afín que hay en mí me dice que no se trata de nada semejante: sé por instinto que su reserva nace de una aversión a las exhibiciones aparatosas del sentimiento, a las demostraciones de afecto mutuo. Amará y odiará por igual a cubierto, y tendrá por una especie de impertinencia que lo amen o lo odien a su vez. No, voy demasiado aprisa: le atribuyo con excesiva generosidad mis propias cualidades. Puede que el señor Heathcliff tenga, para esconder la mano cuando se encuentra con alguien que pretende conocerlo, razones enteramente distintas de las que a mí me mueven. Quiero creer que mi carácter es casi único: mi querida madre solía decir que yo nunca tendría un hogar confortable; y el verano pasado, sin ir más lejos, demostré ser del todo indigno de tenerlo.
+
+Mientras disfrutaba de un mes de buen tiempo a orillas del mar, la casualidad me puso en compañía de una criatura fascinante: una verdadera diosa a mis ojos, mientras no reparó en mí. «Nunca declaré mi amor»[^ed102] de viva voz; pero, si las miradas hablan, el más rematado idiota habría adivinado que estaba enamorado hasta los tuétanos: ella me comprendió al fin, y me correspondió con una mirada, la más dulce de cuantas puedan imaginarse. ¿Y qué hice yo? Lo confieso con vergüenza: me replegué glacialmente dentro de mí mismo, como un caracol; a cada mirada me retraía más frío y más lejos, hasta que al fin la pobre inocente acabó por dudar de sus propios sentidos y, abrumada de confusión ante su supuesto error, persuadió a su mamá de levantar el campo.
+
+Gracias a esta curiosa disposición de ánimo me he ganado fama de ser deliberadamente desalmado; cuán inmerecida, solo yo puedo apreciarlo.
+
+Tomé asiento en el extremo de la piedra del hogar opuesto a aquel hacia el que avanzaba mi casero, y llené un intervalo de silencio intentando acariciar a la madre canina, que había abandonado su camada y se deslizaba como una loba hacia mis pantorrillas, con el labio fruncido y los blancos dientes ansiosos de dar una dentellada. Mi caricia provocó un largo gruñido gutural.
+
+«Más le vale dejar en paz a la perra», gruñó al unísono el señor Heathcliff, atajando con un puntapié demostraciones más feroces. «No está acostumbrada a mimos; no es un perro faldero». Luego, yendo a grandes pasos hasta una puerta lateral, volvió a gritar: «¡Joseph!».
+
+Joseph farfulló algo ininteligible en las profundidades de la bodega, pero no dio indicios de subir; de modo que su amo se zambulló en su busca, dejándome *vis-à-vis* con la rufianesca perra y un par de mastines pastores, hirsutos y torvos, que compartían con ella la celosa vigilancia de todos mis movimientos. Poco deseoso de entrar en contacto con sus colmillos, me quedé quieto; pero, imaginando que difícilmente entenderían los insultos tácitos, me permití por desgracia hacerle guiños y muecas al trío, y algún gesto de mi fisonomía irritó de tal modo a la señora, que estalló de pronto en furia y me saltó a las rodillas. La arrojé hacia atrás y me apresuré a interponer la mesa entre nosotros. Este proceder alborotó toda la colmena: media docena de demonios cuadrúpedos, de diversos tamaños y edades, salieron de sus escondrijos hacia el centro común. Sentí que mis talones y los faldones de mi levita eran objeto preferente del asalto; y, mientras paraba a los combatientes más grandes lo mejor que podía con el atizador, me vi forzado a reclamar a voces la ayuda de alguien de la casa para restablecer la paz.
+
+El señor Heathcliff y su criado subieron los peldaños de la bodega con una flema exasperante: no creo que se movieran un segundo más rápido que de costumbre, aunque el hogar era una verdadera tempestad de acosos y aullidos. Por fortuna, una habitante de la cocina se dio más prisa: una moza fornida, con la falda arremangada, los brazos desnudos y las mejillas encendidas por el fuego, se precipitó en medio de nosotros blandiendo una sartén, y empleó esa arma, y la lengua, con tal eficacia, que la tormenta amainó como por arte de magia, y solo ella quedaba, agitada como el mar después de un ventarrón, cuando su amo entró en escena.
+
+«¿Qué diablos pasa?», preguntó, mirándome de un modo que mal podía yo soportar después de tan inhospitalario tratamiento.
+
+«¡Eso digo yo, qué diablos!», mascullé. «La piara de cerdos endemoniados no podía llevar dentro espíritus peores que esos animales suyos, señor[^ed103]. ¡Es como dejar a un forastero con una camada de tigres!»
+
+«No se meten con quien no toca nada», observó, poniendo la botella delante de mí y devolviendo la mesa a su sitio. «Los perros hacen bien en estar alerta. ¿Un vaso de vino?»
+
+«No, gracias».
+
+«No lo habrán mordido, ¿verdad?»
+
+«Si me hubieran mordido, le habría estampado mi sello al mordedor». El semblante de Heathcliff se distendió en una sonrisa.
+
+«Vamos, vamos», dijo, «está usted alterado, señor Lockwood. Tenga, tome un poco de vino. Los invitados son tan sumamente raros en esta casa que mis perros y yo, no tengo reparo en reconocerlo, apenas sabemos recibirlos. ¿A su salud, señor?»
+
+Me incliné y correspondí al brindis, comenzando a comprender que sería necio quedarme enfurruñado por la mala conducta de una jauría de perros de mala ralea; además, me repugnaba ofrecerle a aquel sujeto más diversión a mi costa, ya que su humor tomaba ese giro. Él, movido probablemente por la prudente consideración de que era una locura ofender a un buen inquilino, suavizó un poco su estilo lacónico de cercenar pronombres y verbos auxiliares, e introdujo un tema que supuso de interés para mí: una disertación sobre las ventajas y desventajas de mi actual lugar de retiro. Lo encontré muy inteligente en las materias que tocamos; y antes de volver a casa me sentía tan animado, que ofrecí hacerle otra visita mañana. Era evidente que él no deseaba que se repitiera mi intrusión. Iré de todos modos. Es asombroso lo sociable que me siento comparado con él.
+
+[^ed101]: N. del E.: el original dice «wuthering», voz dialectal del norte de Inglaterra que evoca el bramido y los embates del viento.
+
+[^ed102]: N. del E.: cf. Shakespeare, Noche de Epifanía, acto II, escena 4.
+
+[^ed103]: N. del E.: cf. Lc 8, 32-33.
