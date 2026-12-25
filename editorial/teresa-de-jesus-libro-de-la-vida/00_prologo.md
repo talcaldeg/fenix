@@ -1,0 +1,7 @@
+## Prólogo
+
+Quisiera yo que, como me han mandado y dado larga licencia para que escriba el modo de oración y las mercedes que el Señor me ha hecho, me la dieran para que muy por menudo y con claridad dijera mis grandes pecados y ruin vida. Diérame gran consuelo, mas no han querido, antes atádome mucho en este caso; y por esto pido, por amor del Señor, tenga delante de los ojos quien este discurso de mi vida leyere, que ha sido tan ruin, que no he hallado santo, de los que se tornaron a Dios, con quien me consolar. Porque considero, que, después que el Señor los llamaba, no le tornaban a ofender: yo no solo tornaba a ser peor, sino que parece traía estudio a resistir las mercedes que su Majestad me hacía, como quien se vía[^n001] obligar a servir más, y entendía de sí no podía pagar lo menos de lo que debía. Sea bendito por siempre, que tanto me esperó, a quien con todo mi corazón suplico, me dé gracia, para que con toda claridad y verdad yo haga esta relación, que mis confesores me mandan (y aun el Señor, sé yo, lo quiere muchos días ha,[^n002] sino que yo no me he atrevido) y que sea para gloria y alabanza suya, y para que de aquí adelante, conociéndome ellos mejor, ayuden a mi flaqueza, para que pueda servir algo de lo que debo al Señor, a quien siempre alaben todas las cosas. Amén.
+
+[^n001]: N. del E.: «Vía»: veía; «vían», veían. Se repite en toda la obra.
+
+[^n002]: N. del E.: «ha»: hace: «muchos días ha», desde hace mucho tiempo.

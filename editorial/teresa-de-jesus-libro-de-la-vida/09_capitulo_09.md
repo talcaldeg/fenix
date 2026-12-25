@@ -1,0 +1,43 @@
+## Capítulo noveno
+
+*Trata por qué término comenzó el Señor a despertar su alma y darle luz en tan grandes tinieblas, y a fortalecer sus virtudes para no ofenderle.*
+
+Pues ya andaba mi alma cansada, y, aunque quería, no la dejaban descansar las ruines costumbres que tenía. Acaeciome, que entrando un día en el oratorio, vi una imagen que habían traído allí a guardar, que se había buscado para cierta fiesta que se hacía en casa. Era de Cristo muy llagado, y tan devota, que en mirándola, toda me turbó de verle tal, porque representaba bien lo que pasó por nosotros. Fue tanto lo que sentí de lo mal que había agradecido aquellas llagas, que el corazón me parece se me partía; y arrojeme cabe Él[^n039] con grandísimo derramamiento de lágrimas, suplicándole me fortaleciese ya de una vez, para no ofenderle.
+
+Era yo muy devota de la gloriosa Madalena, y muy muchas veces pensaba en su conversión, en especial cuando comulgaba; que, como sabía estaba allí cierto el Señor dentro de mí, poníame a sus pies, pareciéndome no eran de desechar mis lágrimas;[^n040] y no sabía lo que decía, que harto hacía quien por sí me las consentía derramar, pues tan presto se me olvidaba aquel sentimiento; y encomendábame a aquella gloriosa santa para que me alcanzase perdón.
+
+Mas esta postrera vez, desta imagen que digo, me parece me aprovechó más; porque estaba ya muy desconfiada de mí, y ponía toda mi confianza en Dios. Paréceme le dije entonces, que no me había de levantar de allí hasta que hiciese lo que le suplicaba. Creo cierto me aprovechó, porque fui mijorando mucho desde entonces. Tenía este modo de oración, que como no podía discurrir con el entendimiento, procuraba representar a Cristo dentro de mí, y hallábame mijor, a mi parecer, de las partes adonde le vía más solo. Parecíame a mí, que estando solo y afligido, como persona necesitada, me había de admitir a mí. Destas simplicidades tenía muchas; en especial me hallaba muy bien en la oración del huerto, allí era mi acompañarle. Pensaba en aquel sudor y afleción[^n041] que allí había tenido: si podía, deseaba limpiarle aquel tan penoso sudor; mas acuérdome que jamás osaba determinarme a hacerlo, como se me representaban mis pecados tan graves. Estábame allí lo más que me dejaban mis pensamientos con Él, porque eran muchos los que me atormentaban. Muchos años las más noches, antes que me durmiese, cuando para dormir me encomendaba a Dios, siempre pensaba un poco en este paso de la oración del huerto, aun desde que no era monja, porque me dijeron se ganaban muchos perdones:[^n042] y tengo para mí, que por aquí ganó muy mucho mi alma, porque comencé a tener oración, sin saber qué era; y ya la costumbre tan ordinaria me hacía no dejar esto, como el no dejar de santiguarme para dormir.
+
+Pues tornando a lo que decía del tormento, que me daban los pensamientos, esto tiene este modo de proceder sin discurso de entendimiento, que el alma ha de estar muy ganada, o perdida, digo perdida la consideración; en aprovechando, aprovecha mucho, porque es en amar. Mas para llegar aquí es muy a su costa, salvo a personas que quiere el Señor muy en breve llegarlas a oración de quietud, que yo conozco algunas: para las que van por aquí, es bueno un libro para presto recogerse. Aprovechábame a mí también ver campo u, agua, flores: en estas cosas hallaba yo memoria del Criador, digo, que me despertaban y recogían, y servían de libro, y en mi ingratitud y pecados.
+
+En cosas del Cielo, ni en cosas subidas, era mi entendimiento tan grosero, que jamás por jamás las pude imaginar, hasta que por otro modo el Señor me las representó.
+
+Tenía tan poca habilidad para con el entendimiento representar cosas, que si no era lo que veía, no me aprovechaba nada de mi imaginación; como hacen otras personas, que pueden hacer representaciones adonde se recogen. Yo solo podía pensar en Cristo como hombre; mas es ansí, que jamás le pude representar en mí, por más que leía su hermosura, y vía imágenes, sino como quien está ciego o ascuras, que aunque habla con alguna persona, y ve que está con ella, porque sabe cierto que está allí, digo que entiende y cree que está allí, mas no la ve. De esta manera me acaecía a mí, cuando pensaba en nuestro Señor. A esta causa era tan amiga de imágines. ¡Desventurados de los que por su culpa pierden este bien! Bien parece que no aman al Señor, porque si le amaran holgáranse de ver su retrato, como acá aun da contento ver el de quien se quiere bien.
+
+En este tiempo me dieron las Confesiones de san Agustín, que parece el Señor lo ordenó, porque yo no las procuré, ni nunca las había visto. Yo soy muy aficionada a san Agustín, porque el monesterio adonde estuve seglar era de su orden; y también por haber sido pecador, que de los santos, que después de serlo el Señor tornó a sí, hallaba yo mucho consuelo, pareciéndome en ellos había de hallar ayuda, y que, como los había el Señor perdonado, podía hacer a mí; salvo que una cosa me desconsolaba, como he dicho, que a ellos solo una vez los había el Señor llamado, y no tornaban a caer, y a mí eran ya tantas, que esto me fatigaba; mas considerando en el amor que me tenía tornaba a animarme, que de su misericordia jamás desconfié, de mí muchas veces.
+
+¡Oh, válame Dios, cómo me espanta la reciedumbre que tuvo mi alma, con tener tantas ayudas de Dios! Háceme estar temerosa lo poco que podía conmigo, y cuán atada me veía, para no me determinar a darme del todo a Dios. Como comencé a leer las Confesiones, paréceme me vía yo allí: comencé a encomendarme mucho a este glorioso santo.
+
+Cuando llegué a su conversión, y leí cómo oyó aquella voz en el huerto,[^n043] no me parece sino que el Señor me la dio a mí, según sintió mi corazón: estuve por gran rato que toda me deshacía en lágrimas, y entre mí mesma con gran afleción y fatiga. ¡Oh, qué sufre un alma, válame Dios, por perder la libertad, que había de tener de ser señora, y qué de tormentos padece! Yo me admiro ahora, cómo podía vivir en tanto tormento; sea Dios alabado, que me dio vida para salir de muerte tan mortal: paréceme, que ganó grandes fuerzas mi alma de la divina Majestad, y que debía oír mis clamores y haber lástima de tantas lágrimas.
+
+Comenzome a crecer la afección de estar más tiempo con Él, y a quitarme de los ojos las ocasiones, porque quitadas, luego me volvía a amar a su Majestad; que bien entendía yo, a mi parecer, amaba, mas no entendía en qué está el amar de veras a Dios, como lo había de entender. No me parece acababa yo de disponerme a quererle servir, cuando su Majestad me comenzaba a tornar a regalar.
+
+No parece, sino que lo que otros procuran con gran trabajo adquirir, granjeaba el Señor conmigo, que yo lo quisiese recibir, que era ya, en estos postreros años, darme gustos y regalos. Suplicar yo me los diese, ni ternura de devoción, jamás a ello me atreví: solo le pedía me diese gracia para que no le ofendiese, y me perdonase mis grandes pecados.
+
+Como los vía tan grandes, aun desear regalos ni gusto, nunca de advertencia osaba: harto me parece hacía su piadad, y con verdad hacía mucha misericordia conmigo, en consentirme delante de sí y traerme a su presencia, que vía yo, si tanto Él no lo procurara, no viniera. Solo una vez en mi vida me acuerdo pedirle gustos, estando con mucha sequedad; y como advertí lo que hacía, quedé tan confusa, que la mesma fatiga de verme tan poco humilde, me dio lo que me había atrevido a pedir.
+
+Bien sabía yo era lícito pedirlo, mas parecíame a mí, que lo es a los que están dispuestos, con haber procurado lo que es verdadera devoción con todas sus fuerzas, que es no ofender a Dios, y estar dispuestos y determinados para todo bien. Parecíame, que aquellas mis lágrimas eran mujeriles, y sin fuerza, pues no alcanzaba con ellas lo que deseaba.
+
+Pues, con todo, creo me valieron; porque como digo, en especial después de estas dos veces de tan gran compunción de ellas y fatiga de mi corazón, comencé más a darme a oración, y a tratar menos en cosas que me dañasen; aunque aún no las dejaba del todo, sino como digo, fueme ayudando Dios a desviarme: como no estaba su Majestad esperando sino algún aparejo en mí,[^n044] fueron creciendo las mercedes espirituales de la manera que diré: cosa no usada darlas el Señor, sino a los que están en más limpieza de conciencia.
+
+[^n039]: N. del E.: «cabe»: junto a.
+
+[^n040]: Cf. Lc 7,37-38.
+
+[^n041]: Cf. Lc 22,44.
+
+[^n042]: N. del E.: «perdones»: aquí, indulgencias.
+
+[^n043]: San Agustín, Confesiones, VIII, 12. N. del E.: Se trata del huerto de Milán donde san Agustín se convirtió, no del Huerto de los Olivos.
+
+[^n044]: N. del E.: «aparejo»: disposición, preparación.

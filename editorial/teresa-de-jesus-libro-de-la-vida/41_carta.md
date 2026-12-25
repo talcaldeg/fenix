@@ -1,0 +1,11 @@
+## Carta de la autora a su confesor
+
+*Jhs.*
+
+El Espíritu Santo sea siempre con vuesa merced, amén. No sería malo encarecer a vuesa merced este servicio, por obligarle a tener mucho cuidado de encomendarme a nuestro Señor, que sigún lo que he pasado en verme escrita, y traer a la memoria tantas miserias mías, bien podría; aunque con verdad puedo decir, que he sentido más en escribir las mercedes, que el Señor me ha hecho, que las ofensas que yo a su Majestad. Yo he hecho lo que vuesa merced me mandó en alargarme, a condición que vuesa merced haga lo que me prometió, en romper lo que mal le pareciere. No había acabado de leerlo después de escrito, cuando vuesa merced envía por él. Puede ser vayan algunas cosas mal declaradas, y otras puestas dos veces, porque ha sido tan poco el tiempo que he tenido, que no podía tornar a ver lo que escribía: suplico a vuesa merced lo enmiende, y mande trasladar, si se ha de llevar a el P. maestro Ávila,[^n249] porque podría ser conocer alguien la letra. Yo deseo harto se dé orden en cómo lo vea, pues con ese intento lo comencé a escribir; porque como a él le parezca voy por buen camino, quedaré muy consolada, que ya no me queda más para hacer lo que es en mí. En todo haga vuesa merced como le pareciere; y ve está obligado a quien ansí le fía su alma. La de vuesa merced encomendaré yo toda mi vida a nuestro Señor: por eso dese priesa a servir a su Majestad, para hacerme a mí merced, pues verá vuesa merced por lo que aquí va cuán bien se emplea en darse todo, como vuesa merced lo ha comenzado, a quien tan sin tasa se nos da. Sea bendito por siempre, que yo espero en su misericordia nos veremos adonde más claramente vuesa merced y yo veamos las grandes, que ha hecho con nosotros, y para siempre jamás le alabemos. Amén. Acabose este libro en junio, año de MDLXII.
+
+> Esta fecha se entiende de la primera vez que le escribió la madre Teresa de Jesús, sin distinción de capítulos. Después hizo este treslado, y añadió muchas cosas, que acontecieron después desta fecha. Como es la fundación del monasterio de san Joseph de Ávila. Como en la hoja 169 parece. Fray D.° Bañes.[^n250]
+
+[^n249]: N. del E.: San Juan de Ávila, maestro de espíritu, a cuyo examen la santa quería someter el libro.
+
+[^n250]: N. del E.: Fray Domingo Báñez, dominico, teólogo y confesor de la santa; esta nota es de su mano y no de ella.
