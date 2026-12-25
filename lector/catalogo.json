@@ -432,6 +432,16 @@
    "portada": "img/portadas/shakespeare-hamlet.jpg"
   },
   {
+   "id": "shakespeare-sueno-de-una-noche-de-verano",
+   "idioma": "es",
+   "titulo": "Sueño de una noche de verano",
+   "autor": "William Shakespeare",
+   "epub": "libros/shakespeare-sueno-de-una-noche-de-verano.epub",
+   "bytes": 504011,
+   "sha": "284cbef09977b37a2d874c2d201db4edeb6718f416b1f656d4b2e5a24a6a4143",
+   "portada": "img/portadas/shakespeare-sueno-de-una-noche-de-verano.jpg"
+  },
+  {
    "id": "shakespeare-macbeth",
    "idioma": "es",
    "titulo": "Macbeth",
