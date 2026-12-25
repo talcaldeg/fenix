@@ -37836,6 +37836,29 @@ window.FENIX = {
       parecidos: ["wilde-el-millonario-modelo", "maupassant-el-collar", "chejov-la-muerte-de-un-funcionario"]
     },
     {
+      id: "virgilio-eneida",
+      titulo: "La Eneida",
+      autor: "Virgilio",
+      anio: "19 a. C.",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "Troya arde, y Eneas huye con su padre a la espalda y su hijo de la mano. Los dioses le han prometido una patria nueva en Italia, pero antes de alcanzarla lo esperan siete años de mar, el amor de Dido en Cartago, el descenso al mundo de los muertos y una guerra contra Turno por la mano de Lavinia. En doce libros, Virgilio cuenta el origen legendario de Roma y lo que costó fundarla.", "en": "Troy is burning, and Aeneas flees with his father on his back and his son by the hand. The gods have promised him a new homeland in Italy, but before he reaches it there are seven years at sea, Dido’s love in Carthage, the descent to the world of the dead and a war against Turnus for the hand of Lavinia. In twelve books, Virgil tells the legendary origin of Rome and what it cost to found it."},
+      porque: {"es": "Eneas llora, duda y se equivoca, y aun así vuelve a hacerse cargo de los suyos. Pocos poemas muestran con tanta honestidad lo que se pierde al cumplir un deber: Virgilio canta la gloria de Roma y no aparta la vista de los vencidos. Después de leerlo se entiende mejor a Dante, que lo tomó por guía, y buena parte de la literatura que vino después.", "en": "Aeneas weeps, hesitates and makes mistakes, and still he takes up the care of his people again. Few poems show so honestly what is lost in doing one’s duty: Virgil sings the glory of Rome without looking away from the defeated. After reading it you understand Dante better, who took him as his guide, and much of the literature that followed."},
+      imagen: {"src": "img/portadas/virgilio-eneida.jpg", "credito": {"es": "Federico Barocci, «La huida de Eneas de Troya», 1598. Galería Borghese, Roma", "en": "Federico Barocci, “Aeneas’ Flight from Troy,” 1598. Galleria Borghese, Rome"}, "url": "https://commons.wikimedia.org/wiki/File:Barocci_-_La_fuga_di_Enea_da_Troia,_1598,_068.jpg"},
+      citas: [
+        "La única salvación de los vencidos es no esperar salvación.",
+        "Resistan, y guárdense para los días felices.",
+        "Sea lo que sea, temo a los dánaos, aun cuando traen regalos.",
+        "Aprende de mí, hijo, el valor y el esfuerzo verdadero; / de otros, la fortuna."
+      ],
+      archivos: {"epub": "libros/virgilio-eneida.epub", "pdf": "libros/virgilio-eneida.pdf"},
+      fuente: {"texto": "Texto latino de la Eneida, edición de J. B. Greenough (Boston, 1881), según la Biblioteca Digital Perseus", "url": "https://github.com/PerseusDL/canonical-latinLit/tree/master/data/phi0690/phi003"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-eneida"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original latino, íntegra: los doce libros en verso libre, línea por línea, con lista de personajes y notas que explican las alusiones a Roma, los ritos y los mitos. Preparada con ayuda de inteligencia artificial y cotejada con el texto latino."},
+      parecidos: ["homero-la-odisea", "homero-la-iliada", "dante-la-divina-comedia"]
+    },
+    {
       id: "virgilio-bucolicas",
       titulo: "Bucólicas, o Églogas",
       autor: "Virgilio",

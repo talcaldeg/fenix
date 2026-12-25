@@ -52,7 +52,8 @@ p { margin: 0; text-indent: 1.4em; text-align: justify; hyphens: auto; -webkit-h
 h1 + p, h2 + p, h3 + p, h4 + p, p.subtitulo + p, p.separador + p, p.verso + p { text-indent: 0; }
 p.subtitulo { text-align: center; text-indent: 0; font-style: italic; margin: 0 1em 2em; }
 p.separador { text-align: center; text-indent: 0; margin: 1em 0; letter-spacing: 0.5em; }
-p.verso { text-indent: 0; text-align: left; margin: 0.8em 2em; }
+/* Verso: nunca partido con guion (La Eneida, 25-dic-2026: quedaban sílabas sueltas, «lla-/ma»). */
+p.verso { text-indent: 0; text-align: left; margin: 0.8em 0 0.8em 1em; hyphens: none; -webkit-hyphens: none; }
 /* Cita en bloque (`> ` en el Markdown): sangrada a ambos lados, sin comillas; la fuente va al pie. */
 blockquote.cita { margin: 1em 1.6em; font-size: 0.95em; }
 blockquote.cita p { text-indent: 0; margin: 0 0 0.4em; }
