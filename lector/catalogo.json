@@ -11942,6 +11942,16 @@
    "portada": "img/portadas/twain-el-billete-de-un-millon-de-libras.jpg"
   },
   {
+   "id": "virgilio-eneida",
+   "idioma": "es",
+   "titulo": "La Eneida",
+   "autor": "Virgilio",
+   "epub": "libros/virgilio-eneida.epub",
+   "bytes": 698496,
+   "sha": "a49cd60b09448226eb2bcd6db42320ffe9c60dd7d3540fbc8dad480375b3908e",
+   "portada": "img/portadas/virgilio-eneida.jpg"
+  },
+  {
    "id": "virgilio-bucolicas",
    "idioma": "es",
    "titulo": "Bucólicas, o Églogas",
