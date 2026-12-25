@@ -2010,6 +2010,30 @@ window.FENIX = {
       parecidos: ["orencio-y-eloisa", "quo-vadis"]
     },
     {
+      id: "esquilo-orestiada",
+      titulo: "La Orestíada",
+      autor: "Esquilo",
+      anio: "458 a. C.",
+      idioma: "es",
+      categoria: "teatro",
+      recomendado: false,
+      resumen: {"es": "La única trilogía de la tragedia griega que se conserva completa. En Agamenón, el rey vuelve vencedor de Troya a una casa donde lo espera su mujer, Clitemnestra, que no ha olvidado la muerte de su hija Ifigenia. En Las coéforas, su hijo Orestes regresa del destierro con una orden terrible de Apolo. En Las euménides, perseguido por las diosas de la venganza, busca en Atenas quien juzgue su causa. De una pieza a otra, la sangre que llama a la sangre cede el paso al primer tribunal.", "en": "The only Greek tragic trilogy to survive complete. In Agamemnon, the king comes home victorious from Troy to a house where his wife, Clytemnestra, has not forgotten the death of their daughter Iphigenia. In The Libation Bearers, his son Orestes returns from exile under a terrible command from Apollo. In The Eumenides, hunted by the goddesses of vengeance, he looks to Athens for someone to judge his case. From play to play, blood calling for blood gives way to the first court of law."},
+      porque: {"es": "Pocas obras muestran con tanta fuerza por qué la venganza no termina nunca por sí sola y qué se gana cuando una ciudad pone un juicio en su lugar. Es exigente, sobre todo en los coros, pero Clitemnestra, Casandra y las Erinias no se olvidan. Conviene leer las tres piezas seguidas, porque la última responde a la primera.", "en": "Few works show so forcefully why revenge never ends on its own, and what is gained when a city puts a trial in its place. It is demanding, above all in the choruses, but Clytemnestra, Cassandra and the Furies stay with you. Read the three plays in a row, since the last one answers the first."},
+      imagen: {"src": "img/portadas/esquilo-orestiada.jpg", "credito": {"es": "John Collier, «Clitemnestra», 1882. Guildhall Art Gallery, Londres", "en": "John Collier, “Clytemnestra”, 1882. Guildhall Art Gallery, London"}, "url": "https://commons.wikimedia.org/wiki/File:Clytemnestra_by_John_Collier,_1882.jpg"},
+      citas: [
+        "¡Ay, las cosas de los hombres! Si van bien, / una sombra las puede trastornar; si van mal, / una esponja mojada, de un golpe, borra el dibujo.",
+        "Zeus, quienquiera que sea, / si así le place que lo llamen, / con este nombre lo invoco.",
+        "Pero Justicia brilla / en los hogares llenos de humo / y honra la vida recta.",
+        "Ningún mortal cruzará la vida / entera sin daño y libre de pena.",
+        "Pero cuando el polvo ha sorbido la sangre de un hombre, / una vez muerto, no hay quien lo levante."
+      ],
+      archivos: {"epub": "libros/esquilo-orestiada.epub", "pdf": "libros/esquilo-orestiada.pdf"},
+      fuente: {"texto": "Texto griego de Agamenón, Las coéforas y Las euménides, edición de Herbert Weir Smyth (Loeb Classical Library, 1926), según la Biblioteca Digital Perseus", "url": "https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0085"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-orestiada"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original griego, con las tres tragedias íntegras. Va en verso libre, línea por línea, con notas que explican los mitos, los lugares y los ritos. Preparada con ayuda de inteligencia artificial y cotejada con el texto griego."},
+      parecidos: ["sofocles-electra", "sofocles-antigona", "euripides-hipolito"]
+    },
+    {
       id: "euripides-hipolito",
       titulo: "Hipólito",
       autor: "Eurípides",
