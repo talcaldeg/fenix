@@ -59488,6 +59488,29 @@ window.FENIX = {
       parecidos: ["george-eliot-silas-marner", "hardy-under-the-greenwood-tree", "gaskell-cousin-phillis"]
     },
     {
+      id: "raabe-vogelsang",
+      titulo: "Las actas del Vogelsang",
+      autor: "Wilhelm Raabe",
+      anio: "1896",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Una noche de noviembre, el consejero Karl Krumhardt recibe una carta: ha muerto en Berlín Velten Andres, su amigo de infancia. Karl abre entonces un expediente y cuenta la historia de los tres niños que crecieron entre los huertos del Vogelsang, un barrio que la ciudad se va comiendo: él mismo, hombre de orden; Velten, brillante y burlón; y Helene, que se fue a América a ser rica y a quien Velten siguió hasta allá. Mientras escribe, empieza a preguntarse quién de ellos vivió mejor.", "en": "One November night, the high official Karl Krumhardt receives a letter: Velten Andres, his childhood friend, has died in Berlin. Karl opens a file and tells the story of three children who grew up among the gardens of the Vogelsang, a neighbourhood the city is slowly devouring: himself, a man of order; Velten, brilliant and mocking; and Helene, who left for America to be rich, and whom Velten followed there. As he writes, he begins to wonder which of them lived best."},
+      porque: {"es": "Es una de las grandes novelas alemanas del siglo XIX y casi nadie la conoce en español: no hemos hallado otra traducción. Habla de la amistad, de la casa donde uno creció y de lo que en verdad poseemos, con humor y con una tristeza que no se queja. Ten paciencia con las primeras páginas: Karl divaga y va y viene en el tiempo, y ahí está buena parte de su encanto.", "en": "It is one of the great German novels of the nineteenth century, and hardly anyone knows it in Spanish: we have found no other translation. It speaks of friendship, of the house where one grew up and of what we truly own, with humour and an uncomplaining sadness. Be patient with the first pages: Karl digresses and moves back and forth in time, and much of the book’s charm lies there."},
+      imagen: {"src": "img/portadas/raabe-vogelsang.jpg", "credito": {"es": "Adolph von Menzel, «El ferrocarril de Berlín a Potsdam», 1847 (detalle)", "en": "Adolph von Menzel, “The Berlin-Potsdam Railway”, 1847 (detail)"}, "url": "https://commons.wikimedia.org/wiki/File:Adolph_Menzel_-_Die_Berlin-Potsdamer_Bahn_-_Google_Art_Project.jpg"},
+      citas: [
+        "La existencia de la humanidad sobre la tierra se edifica siempre de nuevo, pero no desde la circunferencia más exterior, sino en todo momento desde el centro.",
+        "No hay mayor prodigio que el de un hombre que se asombra de sí mismo.",
+        "¿Qué enturbia más la vista que la mirada puesta en un resplandor desvanecido de sol y juventud?",
+        "Por mucho que nos resistiéramos, teníamos que buscarnos, hasta la muerte, hasta esta cama dura, a través de todas las tormentas y los soles de la existencia, hasta llegar a esta tarde de noviembre."
+      ],
+      archivos: {"epub": "libros/raabe-vogelsang.epub", "pdf": "libros/raabe-vogelsang.pdf"},
+      fuente: {"texto": "Texto alemán de Die Akten des Vogelsangs, según Projekt Gutenberg-DE (dominio público)", "url": "https://www.projekt-gutenberg.org/raabe/akten/index.html"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/die-akten-des-vogelsangs"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original alemán, íntegra, con notas que señalan las citas y alusiones. Preparada con ayuda de inteligencia artificial y cotejada con el texto alemán.", "en": "A Proyecto Fénix translation made directly from the German original, complete, with notes identifying quotations and allusions. Prepared with the help of artificial intelligence and checked against the German text."},
+      parecidos: ["storm-immensee", "chamisso-la-maravillosa-historia-de-peter-schlemihl", "stifter-el-solteron"]
+    },
+    {
       id: "stifter-prologo-a-piedras-de-colores",
       titulo: "Prólogo a Piedras de colores",
       autor: "Adalbert Stifter",
