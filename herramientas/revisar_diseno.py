@@ -31,8 +31,12 @@ import http.server
 import json
 import os
 import re
+import subprocess
 import sys
+import tempfile
 import threading
+import time
+from concurrent.futures import ThreadPoolExecutor
 
 # Ventanas reales: notebook con barra de favoritos (1366x600, 1536x650), escritorio y celular.
 VENTANAS = [(1366, 600), (1536, 650), (1280, 720), (1920, 950), (1024, 600), (390, 844), (360, 740)]
@@ -50,6 +54,13 @@ HADA = "libro/winter-un-hada-de-navidad-y-otros-cuentos/"
 GALERIA_HADA = "leer/ilustraciones-del-impreso/"
 ESTATICAS = (LIBRO, DONA, APP, APP_EN, CATEGORIA, *LECTURAS, HADA, HADA + GALERIA_HADA)
 ALTO_BARRA = 80  # px: más que esto es que el menú se partió en dos líneas
+
+
+# La guardia entera, en partes que no dependen entre sí: cada una corre en su proceso, con su servidor y
+# su navegador (24-dic-2026: en serie tomó 684 s). Son las mismas revisiones; si una parte no
+# entrega resultado, la guardia falla.
+PARTES = ["lector", "paginas"] + [f"ventana{i}" for i in range(len(VENTANAS))]
+A_LA_VEZ = 4
 
 
 def esperar_red(pg):
@@ -274,20 +285,47 @@ def revisar_app(nav, base):
     return fallas
 
 
-def revisar(raiz, capturas=None):
+def en_partes(raiz):
+    """Corre PARTES en procesos aparte, A_LA_VEZ como máximo, y junta sus fallas en orden."""
+    def una(parte):
+        with tempfile.TemporaryDirectory() as d:
+            sale, t = os.path.join(d, "fallas.json"), time.time()
+            pr = subprocess.run([sys.executable, "-X", "utf8", os.path.abspath(__file__), raiz, "--parte", parte, "--salida", sale],
+                                capture_output=True, text=True, encoding="utf-8", errors="replace")
+            if pr.returncode or not os.path.exists(sale):
+                return [f"{parte}: la revisión no terminó: {(pr.stdout + pr.stderr).strip()[-600:]}"], time.time() - t
+            with open(sale, encoding="utf-8") as f:
+                return json.load(f), time.time() - t
+    def con_reintento(parte):
+        # Solo se repite la parte que se cortó sin dar resultado (la red que no se aquieta con el equipo
+        # cargado); una falla de diseño vale a la primera.
+        fs, t = una(parte)
+        if fs and fs[0].startswith(f"{parte}: la revisión no terminó"):
+            fs, t2 = una(parte)
+            t += t2
+        return fs, t
+    with ThreadPoolExecutor(A_LA_VEZ) as ex:
+        res = list(ex.map(con_reintento, PARTES))
+    print("Tiempos de la guardia: " + ", ".join(f"{p} {t:.0f} s" for p, (_, t) in zip(PARTES, res)))
+    return [f for fs, _ in res for f in fs]
+
+
+def revisar(raiz, capturas=None, parte=None):
     try:
         from playwright.sync_api import sync_playwright
     except ImportError:
         sys.exit("Falta playwright (pip install playwright && playwright install chromium).")
     srv = servir(raiz)
     base = f"http://127.0.0.1:{srv.server_port}/"
-    fallas = letras_fuente(raiz)
+    fallas = letras_fuente(raiz) if parte in (None, "paginas") else []
+    ventanas = VENTANAS if parte is None else [VENTANAS[int(parte[7:])]] if parte.startswith("ventana") else []
     with sync_playwright() as p:
         nav = p.chromium.launch()
         if capturas:
             capturar(nav, base, capturas)
-        fallas += revisar_app(nav, base)
-        for w, h in VENTANAS:
+        if parte in (None, "paginas"):
+            fallas += revisar_app(nav, base)
+        for w, h in ventanas:
             pg = nav.new_page(viewport={"width": w, "height": h})
             errores = []
             pg.on("pageerror", lambda e: errores.append(str(e)))
@@ -312,7 +350,17 @@ def revisar(raiz, capturas=None):
                         ps.goto(f"{base}#{sec}")
                         esperar_red(ps)
                         ps.wait_for_timeout(300)
-                        top = ps.evaluate(f"document.getElementById('{sec}').getBoundingClientRect().top")
+                        # Con el equipo cargado la página aún se acomodaba al medir (Gulliver, 24-dic-2026: -1308px,
+                        # sin haber tocado esa sección): se mide hasta 10 s, y vale si queda en su sitio dos veces
+                        # seguidas. Un salto roto falla igual, solo que más tarde.
+                        medir = f"document.getElementById('{sec}').getBoundingClientRect().top"
+                        previa = None
+                        for _ in range(20):
+                            top = ps.evaluate(medir)
+                            if previa is not None and abs(top - previa) < 1 and -5 <= top <= h * 0.4:
+                                break
+                            previa = top
+                            ps.wait_for_timeout(500)
                         ps.close()
                         if not (-5 <= top <= h * 0.4):
                             fallas.append(f"{w}x{h} #{sec}: el salto deja la sección a {round(top)}px del borde de arriba")
@@ -485,6 +533,12 @@ def revisar(raiz, capturas=None):
                 if capturas:
                     pg.screenshot(path=os.path.join(capturas, f"inicio_{w}x{h}.png"))
             pg.close()
+        if parte == "lector":
+            fallas += revisar_lector(nav, base, raiz)
+        if parte not in (None, "paginas"):
+            nav.close()
+            srv.shutdown()
+            return fallas
         # La barra del sistema del celular (y de la app instalada) se pinta con el theme-color: si no es el
         # fondo de la cabecera, arriba se ve un corte de color. Se mira en claro, en oscuro y tras el botón ◐.
         for esquema in ("light", "dark"):
@@ -943,7 +997,8 @@ def revisar(raiz, capturas=None):
                 if f"/img/{img}\"" not in f.read():
                     fallas.append(f"encuadernar: {puerta} no declara og:image img/{img}")
         pg.close()
-        fallas += revisar_lector(nav, base, raiz)
+        if parte is None:
+            fallas += revisar_lector(nav, base, raiz)
         nav.close()
     srv.shutdown()
     return fallas
@@ -1467,8 +1522,18 @@ def main():
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     a.add_argument("raiz", nargs="?", default=os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     a.add_argument("--capturas")
+    a.add_argument("--parte", choices=PARTES, help="solo una parte (la usa la propia guardia)")
+    a.add_argument("--salida", help="con --parte: archivo JSON donde dejar sus fallas")
     args = a.parse_args()
-    fallas = revisar(args.raiz, args.capturas)
+    if args.parte:
+        fallas = revisar(args.raiz, None, args.parte)
+        if args.salida:
+            with open(args.salida, "w", encoding="utf-8") as f:
+                json.dump(fallas, f, ensure_ascii=False)
+        else:
+            print("\n".join(fallas) or f"{args.parte}: OK")
+        return
+    fallas = revisar(args.raiz, args.capturas) if args.capturas else en_partes(args.raiz)
     # Citas cortadas a media frase (él, 7-dic-2026: «...pasar una noche a la», Poe): se ven
     # solas en la portada, en Citas y en la ficha.
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

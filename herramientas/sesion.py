@@ -195,13 +195,19 @@ def subir(ruta):
         sacar_pdfs_de_git(ruta)
         revisar_libros(ruta)
         generar(ruta)
-        t_generar = time.time()
-        revisar_diseno(ruta)
-        print(f"Tiempos: páginas {t_generar - inicio:.0f} s, diseño {time.time() - t_generar:.0f} s.")
         # El generador escribe LF y la copia tiene CRLF: puede "cambiar" sin cambiar el contenido en git.
         git("add", "-A", cwd=ruta)
         if git("diff", "--cached", "--quiet", cwd=ruta, check=False).returncode != 0:
             git("commit", "-q", "-m", REGENERA, cwd=ruta)
+        t_generar = time.time()
+        try:
+            revisar_diseno(ruta)
+        except SystemExit:
+            # Lo regenerado no queda suelto en la copia: el siguiente «publicar» lo metía en el commit del libro
+            # y chocaba con lo de otra sesión (Gulliver, 24-dic-2026).
+            soltar_regenerado(ruta)
+            raise
+        print(f"Tiempos: páginas {t_generar - inicio:.0f} s, diseño {time.time() - t_generar:.0f} s.")
         # Un sw.js con marcas de choque subió el 3-nov-2026 y dejó la app sin renovarse: no se publica.
         marcas = git("grep", "-n", "-I", "-E", "^(<{7} |>{7} )", "HEAD", "--", ".", cwd=ruta, check=False).stdout.strip()
         if marcas:

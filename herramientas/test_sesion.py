@@ -79,6 +79,29 @@ class Regenerado(unittest.TestCase):
             self.assertTrue(all(os.path.exists(os.path.join(b, n)) for n in ("a.md", "b.md")))
             self.assertEqual(g("log", "-1", "--format=%s", c=b).stdout.strip(), "libro b")
 
+    def test_diseno_roto_no_deja_paginas_sueltas(self):
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as d:
+            r, a = os.path.join(d, "r.git"), os.path.join(d, "a")
+            sesion.git("init", "-q", "--bare", "-b", "main", r, cwd=d)
+            sesion.git("clone", "-q", r, a, cwd=d)
+            for k, v in (("user.name", "x"), ("user.email", "x@x")):
+                sesion.git("config", k, v, cwd=a)
+            sesion.git("checkout", "-q", "-B", "main", cwd=a)
+            sesion.git("commit", "-q", "--allow-empty", "-m", "base", cwd=a)
+            sesion.git("push", "-q", "origin", "main", cwd=a)
+            sesion.git("commit", "-q", "--allow-empty", "-m", "libro", cwd=a)
+
+            def generar(ruta):
+                with open(os.path.join(ruta, "index.html"), "w", encoding="utf-8") as f:
+                    f.write("generado")
+            with mock.patch.multiple(sesion, generar=generar, revisar_libros=lambda r: None,
+                                     revisar_diseno=mock.Mock(side_effect=SystemExit("roto"))):
+                with self.assertRaises(SystemExit):
+                    sesion.subir(a)
+            self.assertEqual(sesion.git("log", "-1", "--format=%s", cwd=a).stdout.strip(), "libro")
+            self.assertEqual(sesion.git("status", "--porcelain", cwd=a).stdout.strip(), "")
+
 
 if __name__ == "__main__":
     unittest.main()
