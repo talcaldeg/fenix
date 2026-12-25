@@ -896,7 +896,7 @@ const DONA_TX = {
     titulo: "Donar", og: "Dona a Proyecto Fénix", lede: "Fénix es gratuito y sin publicidad. Tu aporte ayuda a digitalizar, corregir y traducir libros que de otro modo se perderían.",
     usoTitulo: "En qué usaremos tu aporte",
     usos: ["En un dominio propio, para que Fénix tenga una dirección fácil de recordar y de compartir.",
-      "En conseguir libros originales. Algunas obras que queremos traducir no están digitalizadas en ninguna parte, y para trabajar sobre el texto del autor hay que comprar un ejemplar impreso. Nos pasó con «La vida de identificación con Cristo Jesús»: como el original francés no está en internet, tuvimos que traducirla desde la versión inglesa."],
+      "En conseguir libros originales. Algunas obras que queremos traducir no están digitalizadas en ninguna parte, y para trabajar sobre el texto del autor a veces hay que comprar un ejemplar impreso. Con «La vida de identificación con Cristo Jesús», al comienzo solo pudimos traducir desde la versión inglesa, porque el original francés no está en internet. Después, Loyola Paris nos envió fotografías de su ejemplar y pudimos hacer una traducción nueva desde el francés."],
     campana: { titulo: "Colección Fénix en papel", texto: "Hasta el 14 de diciembre, la mejor forma de apoyar a Fénix es reservar la Colección Fénix impresa en Catapultame: Confesiones, Historia de un alma, El principito y la Apología de Sócrates, con despacho incluido a todo Chile.", boton: "Reservar en Catapultame" },
     boton: "Donar", pendiente: "Los medios de donación están en preparación. Mientras tanto, la mejor ayuda es compartirlo.",
     alt: "Un fénix que renace del fuego, junto a la invitación a donar a Proyecto Fénix"
@@ -905,7 +905,7 @@ const DONA_TX = {
     titulo: "Donate", og: "Donate to Proyecto Fénix", lede: "Fénix is free and ad-free. Your gift helps us digitise, proofread and translate books that would otherwise be lost.",
     usoTitulo: "How we will use your gift",
     usos: ["To buy our own domain, so that Fénix has an address that is easy to remember and share.",
-      "To obtain original books. Some works we want to translate are not digitised anywhere, and working from the author's own text means buying a printed copy. That happened with De Jaegher's book: since the French original is not online, we had to translate it from the English version."],
+      "To obtain original books. Some works we want to translate are not digitised anywhere, and working from the author's own text sometimes means buying a printed copy. With De Jaegher's book, at first we could only translate from the English version, because the French original is not online. Later, Loyola Paris sent us photographs of its copy, and we were able to make a new translation from the French."],
     campana: { titulo: "The Fénix Collection in print", texto: "Until 14 December, the best way to support Fénix is to pre-order the printed Fénix Collection on Catapultame: Confessions, Story of a Soul, The Little Prince and Plato's Apology, with free shipping anywhere in Chile.", boton: "Pre-order on Catapultame" },
     boton: "Donate", pendiente: "Donation options are being set up. Meanwhile, the best help is to pray for this project and share it.",
     alt: "A phoenix rising from the fire, next to the invitation to donate to Proyecto Fénix"
