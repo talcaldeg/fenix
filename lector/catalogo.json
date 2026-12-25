@@ -1602,6 +1602,16 @@
    "portada": "img/portadas/ligorio-visitas-al-santisimo-sacramento-y-a-maria-santisima-en.jpg"
   },
   {
+   "id": "rojas-la-celestina",
+   "idioma": "es",
+   "titulo": "La Celestina",
+   "autor": "Fernando de Rojas",
+   "epub": "libros/rojas-la-celestina.epub",
+   "bytes": 723692,
+   "sha": "436e803ef0d78f9f76bbd939208a31013db6412701ea7d866fd47814e3125ee5",
+   "portada": "img/portadas/rojas-la-celestina.jpg"
+  },
+  {
    "id": "hartzenbusch-los-amantes-de-teruel",
    "idioma": "es",
    "titulo": "Los amantes de Teruel",
