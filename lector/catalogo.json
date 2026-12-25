@@ -21802,6 +21802,16 @@
    "portada": "img/portadas/storm-immensee.jpg"
   },
   {
+   "id": "moerike-maler-nolten",
+   "idioma": "es",
+   "titulo": "El pintor Nolten",
+   "autor": "Eduard Mörike",
+   "epub": "libros/moerike-maler-nolten.epub",
+   "bytes": 822192,
+   "sha": "b3eb6a335cb82e741e193b54cadfac7f019850c1c1b15f29097561159aeb3cca",
+   "portada": "img/portadas/moerike-maler-nolten.jpg"
+  },
+  {
    "id": "raabe-vogelsang",
    "idioma": "es",
    "titulo": "Las actas del Vogelsang",
