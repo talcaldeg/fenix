@@ -902,6 +902,16 @@
    "portada": "img/portadas/duque-de-rivas-don-alvaro.jpg"
   },
   {
+   "id": "dickens-los-ladrones-de-londres",
+   "idioma": "es",
+   "titulo": "Oliver Twist",
+   "autor": "Charles Dickens",
+   "epub": "libros/dickens-oliver-twist.epub",
+   "bytes": 886337,
+   "sha": "b36a0ac35e3c6d4213d71f7c8fa538a7c48b9c27cd2262b30e63e61b339649f4",
+   "portada": "img/portadas/dickens-los-ladrones-de-londres.jpg"
+  },
+  {
    "id": "manzoni-los-novios",
    "idioma": "es",
    "titulo": "Los novios",
