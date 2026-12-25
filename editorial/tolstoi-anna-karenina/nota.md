@@ -1,0 +1,5 @@
+Esta traducción de Proyecto Fénix parte del original ruso de *Anna Karénina*, que Lev Tolstói publicó por entregas entre 1875 y 1877 y como libro en 1878. Se siguió el texto de la Academia de Ciencias (Moscú, Nauka, 1970), que Wikisource reproduce, cotejado con los tomos 18 y 19 de las *Obras completas* en noventa tomos; de ellos se repuso una frase del capítulo X de la octava parte que faltaba en la transcripción. La novela se traduce íntegra: ocho partes y doscientos treinta y nueve capítulos.
+
+Los personajes se tratan de tú o de usted como en el original, porque el paso de uno a otro cuenta algo de ellos. Las frases que Tolstói escribió en francés, inglés, alemán o italiano quedan en su lengua, con la traducción al pie. Todas las notas son de esta edición, y explican además cargos, costumbres y alusiones de la Rusia de la época.
+
+La traducción se preparó con asistencia de inteligencia artificial y se cotejó párrafo por párrafo con el original ruso. El texto de Tolstói es de dominio público. La traducción de Proyecto Fénix se publica con licencia CC BY-NC-SA 4.0.

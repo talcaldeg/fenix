@@ -8362,6 +8362,29 @@ window.FENIX = {
       parecidos: []
     },
     {
+      id: "tolstoi-anna-karenina",
+      titulo: "Anna Karénina",
+      autor: "Lev Tolstói",
+      anio: "1877",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Anna Karénina, casada con un alto funcionario de Petersburgo, llega a Moscú para reconciliar a su hermano con su mujer y conoce en la estación al conde Vronski. Lo que empieza en un baile le costará la casa, el hijo y su lugar en la sociedad. Mientras tanto, en el campo, Konstantín Levin siega con sus campesinos, pide la mano de Kitty y busca para qué vive. Tolstói cuenta las dos historias a la vez, desde la primera pelea de los Oblonski hasta la noche de tormenta en que Levin encuentra una respuesta.", "en": "Anna Karenina, married to a high official in Petersburg, comes to Moscow to reconcile her brother with his wife and meets Count Vronsky at the station. What begins at a ball will cost her her home, her son and her place in society. Meanwhile, in the country, Konstantin Levin mows with his peasants, courts Kitty and looks for what he is living for."},
+      porque: {"es": "Tolstói no disculpa a Anna ni deja de quererla, y consigue que el lector haga lo mismo. Junto a la pasión que la va dejando sola pone un amor que crece entre siegas, celos tontos, un parto y una pregunta sobre Dios, y no necesita decir cuál de los dos caminos conduce a la vida.", "en": "Tolstoy neither excuses Anna nor stops loving her, and he leads the reader to do the same. Beside the passion that leaves her ever more alone he sets a love that grows through haymaking, foolish jealousy, a birth and a question about God."},
+      imagen: {"src": "img/portadas/tolstoi-anna-karenina.jpg", "credito": {"es": "Iván Kramskói, La desconocida (Неизвестная), 1883. Galería Estatal Tretiakov, Moscú.", "en": "Ivan Kramskoi, Portrait of an Unknown Woman (Неизвестная), 1883. State Tretyakov Gallery, Moscow."}, "url": "https://commons.wikimedia.org/wiki/File:Kramskoy_Portrait_of_a_Woman.jpg"},
+      citas: [
+        "Todas las familias felices se parecen; cada familia infeliz lo es a su manera.",
+        "El respeto lo inventaron para tapar el lugar vacío donde debería estar el amor.",
+        "¿Acaso llegué por la razón a saber que hay que amar al prójimo y no estrangularlo? Me lo dijeron en la infancia, y yo lo creí con alegría, porque me dijeron lo que tenía en el alma.",
+        "Me seguiré enojando igual con Iván el cochero, seguiré discutiendo igual, expresaré mis ideas fuera de propósito, habrá igual un muro entre el sanctasanctórum de mi alma y los demás, incluso mi mujer, la seguiré culpando igual de mi propio miedo y arrepintiéndome de ello, seguiré igual sin comprender con la razón por qué rezo, y rezaré; pero ahora mi vida, toda mi vida, independientemente de todo lo que pueda pasarme, cada minuto de ella, no solo no carece de sentido, como antes, sino que tiene el sentido indudable del bien, ¡que yo tengo el poder de poner en ella!"
+      ],
+      archivos: {"epub": "libros/tolstoi-anna-karenina.epub", "pdf": "libros/tolstoi-anna-karenina.pdf"},
+      fuente: {"texto": "Анна Каренина, Moscú, Nauka, 1970 (Academia de Ciencias), según Wikisource, cotejado con las Obras completas en 90 tomos, tomos 18 y 19 (dominio público)", "url": "https://ru.wikisource.org/wiki/Анна_Каренина_(Толстой)"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/anna-karenina"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original ruso, íntegra: las ocho partes y sus 239 capítulos. Las frases en francés, inglés y alemán quedan en su lengua, traducidas al pie, con notas breves sobre cargos, costumbres y alusiones. Preparada con ayuda de inteligencia artificial y cotejada párrafo por párrafo con el texto ruso.", "en": "Proyecto Fénix's own complete Spanish translation from the Russian original."},
+      parecidos: ["tolstoi-guerra-y-paz", "tolstoi-la-muerte-de-ivan-ilich", "manzoni-los-novios"]
+    },
+    {
       id: "poe-el-escarabajo-de-oro-y-otros-cuentos",
       titulo: "El escarabajo de oro y otros cuentos",
       autor: "Edgar Allan Poe",
