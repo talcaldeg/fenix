@@ -2612,6 +2612,16 @@
    "portada": "img/portadas/tolstoi-la-muerte-de-ivan-ilich.jpg"
   },
   {
+   "id": "tolstoi-anna-karenina",
+   "idioma": "es",
+   "titulo": "Anna Karénina",
+   "autor": "Lev Tolstói",
+   "epub": "libros/tolstoi-anna-karenina.epub",
+   "bytes": 1378329,
+   "sha": "c7a9447e1b1dc5e85efb775115a597c5b39b13cfe4695adc23efa22aadb390b4",
+   "portada": "img/portadas/tolstoi-anna-karenina.jpg"
+  },
+  {
    "id": "poe-el-escarabajo-de-oro-y-otros-cuentos",
    "idioma": "es",
    "titulo": "El escarabajo de oro y otros cuentos",
