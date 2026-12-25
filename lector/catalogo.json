@@ -282,6 +282,16 @@
    "portada": "img/portadas/jenofonte-apologia-de-socrates.jpg"
   },
   {
+   "id": "dante-la-divina-comedia",
+   "idioma": "es",
+   "titulo": "La divina comedia",
+   "autor": "Dante Alighieri",
+   "epub": "libros/dante-la-divina-comedia.epub",
+   "bytes": 870788,
+   "sha": "14366a6db4804da4a449cb0d269007f21667b3e6c91943562cc9e68cb02f5840",
+   "portada": "img/portadas/dante-la-divina-comedia.jpg"
+  },
+  {
    "id": "juan-de-mena-laberinto-de-fortuna",
    "idioma": "es",
    "titulo": "Laberinto de Fortuna",
