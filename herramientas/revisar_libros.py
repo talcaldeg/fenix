@@ -75,6 +75,9 @@ MAYUSCULA_VIEJA = re.compile(
     r"(?!Les[ \x03]+(?:dogmes|principes)\b)"
     # Apellido francés partido entre dos páginas («Morgan, Le / Dantec»; lote 24-dic-2026).
     r"(?!Le[ \x03]*$)"
+    # Lo mismo el tratamiento partido entre dos páginas («si Su Ma- / jestad»; Gulliver, 24-dic-2026): el
+    # EPUB, que no tiene páginas, sigue revisando la frase entera.
+    r"(?!Sus?[ \x01\x03]*(?:M(?:a(?:j(?:e(?:s(?:ta)?)?)?)?)?-)?\s*$)"
     # «Os» ante mayúscula es artículo gallego o portugués («en Os Portos»), no un pronombre.
     # En el PDF, «\x03» marca un comienzo de línea: los «[ \x03]+» de abajo calzan igual ahí.
     r"(?!Os[ \x03]+[A-ZÁÉÍÓÚÑ])"

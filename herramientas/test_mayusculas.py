@@ -24,6 +24,12 @@ class Mayusculas(unittest.TestCase):
         self.assertEqual(self.casos("que Me ama y Nos guía, con Tus dones y Su amor"),
                          ["Me", "Nos", "Tus", "Su"])
 
+    def test_tratamiento_partido_entre_paginas(self):
+        for t in ["y que, si Su Ma-", "solemnemente de Su Majes-", "los grandes sabios de Su"]:
+            self.assertFalse(mayusculas_viejas("x", t), t)
+        for t in ["por Su amor", "hizo Su Madre", "con Su ma-"]:
+            self.assertEqual(len(mayusculas_viejas("x", t)), 1, t)
+
     def test_vistas_por_libro(self):
         t = "¿Qué desea Vuestra Gracia? Que Se apresura"
         self.assertEqual([m.group(0) for m in mayusculas_viejas("shakespeare-macbeth", t)], ["Se"])

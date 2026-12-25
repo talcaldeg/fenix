@@ -3300,24 +3300,24 @@ window.FENIX = {
     {
       id: "swift-los-viajes-de-gulliver",
       titulo: "Los viajes de Gulliver",
-      autor: "Jonathan Swift (trad. Ramón Máximo Spartal)",
+      autor: "Jonathan Swift",
       anio: "1726",
       idioma: "es",
       categoria: "novela",
       recomendado: false,
-      resumen: {"es": "Lemuel Gulliver, cirujano de barco, relata cuatro viajes por tierras imaginarias: Liliput, donde todos son diminutos; Brobdingnag, un país de gigantes; la isla voladora de Laputa y sus vecinos; y la tierra de los houyhnhnms, caballos dotados de razón. Bajo la forma de un diario de viajero, Swift retrata con ironía las costumbres, la política y los vicios de la Europa de su tiempo. La edición de Wikisource reproduce la traducción de Spartal en la impresión de La Nación de 1914."},
+      resumen: {"es": "Lemuel Gulliver, cirujano de barco, relata cuatro viajes por tierras imaginarias: Liliput, donde todos son diminutos; Brobdingnag, un país de gigantes; la isla voladora de Laputa y sus vecinos; y la tierra de los houyhnhnms, caballos dotados de razón. Bajo la forma de un diario de viajero, Swift retrata con ironía las costumbres, la política y los vicios de la Europa de su tiempo."},
       porque: {"es":"Se lee como aventura a cualquier edad, pero con los años se vuelve más afilado: Swift hace ver, desde la mirada de un viajero, lo pequeñas que pueden ser nuestras disputas y lo ridículo del orgullo. Sirve a quien quiere reírse de los poderosos y también un poco de sí mismo.","en":"It reads as an adventure at any age, but with the years it grows sharper: through a traveller's eyes, Swift shows how small our quarrels can be and how ridiculous pride looks. It suits anyone who wants to laugh at the powerful and, a little, at themselves."},
       imagen: {"src": "img/portadas/swift-los-viajes-de-gulliver.jpg", "credito": {"es": "James Gillray, «El rey de Brobdingnag y Gulliver», 1803", "en": "James Gillray, «The King of Brobdingnag and Gulliver», 1803"}, "url": "https://commons.wikimedia.org/wiki/File:The_King_of_Brobdingnag_and_Gulliver.%E2%80%93Vide._Swift%27s_Gulliver_Voyage_to_Brobdingnag.jpg"},
       citas: [
-        "Finalmente me propuso esta extraña paradoja, esto es, que si alguno pudiese conseguir la producción de dos espigas de trigo o dos tallos de hierba en el mismo recinto de tierra donde antes se hubiese criado una sola, merecería más bien la estimación del género humano y haría un servicio más esencial a su país que no toda la casta de nuestros sublimes políticos.",
-        "La ingratitud es allí un delito enorme, así como nos enseña la historia que en otros tiempos lo era entre algunas naciones virtuosas. Aquel, dicen ellos, que paga con malas obras a su mismo bienhechor, es preciso que sea un enemigo capital de todos los demás hombres.",
-        "El uso de la palabra nos ha sido concedido para comunicarnos unos a otros nuestros pensamientos, y para instruirnos de lo que ignoramos.",
-        "El mayor número de vuestros compatriotas forman una raza de insectos, la más perniciosa que jamás permitió la Naturaleza que se arrastrasen sobre la superficie de la tierra."
+        "Sin duda tienen razón los filósofos cuando nos dicen que nada es grande ni pequeño sino por comparación.",
+        "Y dio como opinión suya que quienquiera que lograra hacer crecer dos espigas de trigo, o dos briznas de hierba, en un pedazo de tierra donde antes solo crecía una, merecería más de la humanidad, y prestaría un servicio más esencial a su país, que toda la casta de los políticos junta.",
+        "La ingratitud es entre ellos delito capital, como leemos que lo ha sido en algunos otros países; pues razonan así: que quien paga mal a su benefactor ha de ser por fuerza enemigo común del resto de los hombres, de quienes no ha recibido favor alguno, y por tanto un hombre así no merece vivir.",
+        "Pero, por lo que he colegido de tu propia relación, y de las respuestas que con mucho trabajo te he sonsacado y arrancado, no puedo sino concluir que el grueso de tus compatriotas es la más perniciosa raza de pequeñas y odiosas sabandijas que la naturaleza haya permitido jamás arrastrarse sobre la faz de la tierra."
       ],
-      archivos: {},
-      externos: [{"formato": "web", "texto": "Wikisource", "url": "https://es.wikisource.org/wiki/Viajes_de_Gulliver"}, {"formato": "epub", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=epub&lang=es&page=Viajes%20de%20Gulliver"}, {"formato": "pdf", "texto": "Wikisource", "url": "https://ws-export.wmcloud.org/?format=pdf-a4&lang=es&page=Viajes%20de%20Gulliver"}],
-      fuente: {"texto": "Viajes de Gulliver, traducción de Ramón Máximo Spartal, Imprenta de La Nación, Buenos Aires, 1914, transcrita en es.wikisource.org (dominio público)", "url": "https://es.wikisource.org/wiki/Viajes_de_Gulliver"},
+      archivos: {"epub": "libros/swift-los-viajes-de-gulliver.epub", "pdf": "libros/swift-los-viajes-de-gulliver.pdf"},
+      fuente: {"texto": "Texto inglés de Gulliver's Travels (1726), según Project Gutenberg, libro n.º 829 (dominio público)", "url": "https://www.gutenberg.org/ebooks/829"},
       delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/los-viajes-de-gulliver"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original inglés, íntegra: las cuatro partes, la carta de Gulliver a su primo Sympson y la rebelión de Lindalino, que falta en muchas ediciones. Trae notas breves que explican las alusiones a la política y a las disputas de la época. Preparada con ayuda de inteligencia artificial y cotejada con el texto inglés."},
       parecidos: ["swift-una-modesta-proposicion", "velez-de-guevara-el-diablo-cojuelo", "irving-rip-van-winkle"]
     },
     {
