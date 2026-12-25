@@ -7331,6 +7331,29 @@ window.FENIX = {
       parecidos: ["dante-la-divina-comedia", "juan-de-mena-laberinto-de-fortuna", "ariosto-orlando-furioso"]
     },
     {
+      id: "platon-republica",
+      titulo: "La República",
+      autor: "Platón",
+      anio: "siglo IV a. C.",
+      idioma: "es",
+      categoria: "ensayo",
+      recomendado: false,
+      resumen: {"es": "En casa de un amigo, en el puerto de Atenas, Sócrates conversa largas horas sobre una pregunta: si vale la pena ser justo aunque nadie lo vea. Para responderla imagina una ciudad desde sus cimientos, con su educación, sus guardianes y sus gobernantes, y busca en ella lo mismo que en el alma de cada uno. En el camino aparecen el anillo que vuelve invisible, la caverna de las sombras, los retratos de la democracia y del tirano, y el viaje de Er al más allá.", "en": "At a friend’s house in the port of Athens, Socrates talks for hours about one question: whether it is worth being just when nobody sees it. To answer it he imagines a city from its foundations, with its education, its guardians and its rulers, and looks there for what is also found in each person’s soul. Along the way come the ring that makes its wearer invisible, the cave of shadows, the portraits of democracy and of the tyrant, and Er’s journey to the afterlife."},
+      porque: {"es": "Buena parte de lo que se ha discutido después sobre la justicia, la educación y el poder empieza en esta conversación. Se lee mejor como lo que es, un diálogo en que los demás objetan y Sócrates tiene que convencerlos. No hace falta estar de acuerdo con su ciudad, donde los guardianes no tienen familia propia y a los hijos tenidos por inferiores o nacidos con defectos no se los cría: ya Aristóteles la criticó, y discutir con ella es parte de la lectura.", "en": "Much of what has since been argued about justice, education and power begins in this conversation. It is best read as what it is, a dialogue in which the others object and Socrates has to persuade them. You need not agree with his city, where the guardians have no families of their own and children judged inferior or born with defects are not reared: Aristotle already criticised it, and arguing with it is part of the reading."},
+      imagen: {"src": "img/portadas/platon-republica.jpg", "credito": {"es": "Atribuido a Michiel Coxcie, «La caverna de Platón», mediados del siglo XVI, Musée de la Chartreuse, Douai", "en": "Attributed to Michiel Coxcie, “Plato’s Cave”, mid-16th century, Musée de la Chartreuse, Douai"}, "url": "https://commons.wikimedia.org/wiki/File:La_Grotte_de_Platon,_Michiel_Coxcie,_XVIe.jpg"},
+      citas: [
+        "El mayor castigo es ser gobernado por alguien peor, si uno no está dispuesto a gobernar.",
+        "Los trabajos corporales practicados por la fuerza no dejan peor al cuerpo; pero ningún saber forzado permanece en el alma.",
+        "El que descubre en su vida muchas injusticias se despierta a cada rato sobresaltado, como los niños, y vive con malos presentimientos.",
+        "Incluso para el que llega último, si elige con inteligencia y vive con empeño, hay reservada una vida deseable, no mala."
+      ],
+      archivos: {"epub": "libros/platon-republica.epub", "pdf": "libros/platon-republica.pdf"},
+      fuente: {"texto": "Texto griego de la República en la edición de John Burnet (Oxford), según el Perseus Digital Library (dominio público)", "url": "https://scaife.perseus.org/library/urn:cts:greekLit:tlg0059.tlg030/"},
+      delibris: {"valor": 6, "genero": "Pensamiento", "url": "https://www.delibris.org/es/la-republica-o-el-estado"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original griego, íntegra, en sus diez libros, con notas que dan el lugar de los versos citados y explican personas, costumbres y juegos de palabras y, en unos pocos pasajes, recuerdan la enseñanza cristiana. Preparada con ayuda de inteligencia artificial y cotejada pasaje por pasaje con el texto griego.", "en": "Proyecto Fénix’s own Spanish translation from the Greek original, unabridged, in its ten books, with notes that locate the verses quoted and explain people, customs and wordplay and, in a few passages, recall Christian teaching. Prepared with the help of artificial intelligence and checked passage by passage against the Greek text."},
+      parecidos: ["apologia-de-socrates", "platon-fedon", "etica-a-nicomaco"]
+    },
+    {
       id: "platon-eutifron",
       titulo: "Eutifrón",
       autor: "Platón (trad. Patricio de Azcárate)",
