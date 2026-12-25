@@ -22,6 +22,8 @@ python herramientas/sesion.py cerrar <tema>                # al terminar
 - `publicar` se pone al día con lo que ya subieron las otras sesiones; si chocan las páginas
   generadas, toma las de `main` y las regenera. Si choca un archivo fuente (`datos.js`,
   `index.html`), se detiene: se resuelve el choque en la copia y se vuelve a publicar.
+- Se publica por turnos: si otra sesión está publicando, `publicar` lo dice y espera; no se corta ni
+  se relanza. Correrlo en segundo plano (tarda varios minutos). Prueba: `herramientas/test_sesion.py`.
 - No se borra `.git/index.lock` ni se hace `git add -A` en la carpeta principal.
 - Vista previa de una copia: `python -m http.server <puerto> -d .sesiones/<tema>`.
 
