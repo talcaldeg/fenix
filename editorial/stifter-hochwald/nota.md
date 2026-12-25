@@ -1,0 +1,5 @@
+Esta traducción de Proyecto Fénix parte del texto alemán de *Der Hochwald*, de Adalbert Stifter, según Projekt Gutenberg-DE, cotejado con el de la biblioteca digital Zeno. El relato apareció en 1842, y Stifter lo revisó para el segundo tomo de sus *Studien* (*Estudios*), de 1844; aquí se sigue esa versión revisada. No hemos hallado ninguna traducción anterior al español.
+
+El texto se traduce íntegro, con sus siete capítulos. Stifter usa la raya sin descanso, muchas veces solo para marcar una pausa: se conservan las que cumplen una función en castellano, y las demás se resuelven con la puntuación corriente. El bosque, el lago negro y la ruina de Wittinghausen existen: están en el sur de Bohemia, cerca de Oberplan (hoy Horní Planá), donde nació el autor. Las notas que empiezan con «N. del E.» son de esta edición.
+
+La traducción se preparó con asistencia de inteligencia artificial y se cotejó con el original alemán. El texto de Adalbert Stifter es de dominio público. La traducción de Proyecto Fénix se publica con licencia CC BY-NC-SA 4.0.

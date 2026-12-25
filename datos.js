@@ -45249,6 +45249,29 @@ window.FENIX = {
       parecidos: ["george-eliot-silas-marner", "hardy-under-the-greenwood-tree", "burnett-el-jardin-secreto"]
     },
     {
+      id: "stifter-hochwald",
+      titulo: "El bosque alto",
+      autor: "Adalbert Stifter",
+      anio: "1842",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Durante la guerra de los Treinta Años, el barón de Wittinghausen teme que los suecos lleguen a su castillo y manda a sus dos hijas a una casa de madera que ha hecho levantar junto a un lago perdido en los bosques de Bohemia. Las cuida Gregor, un viejo cazador que conoce cada árbol. Clarissa y Johanna suben cada día a una peña a mirar con un anteojo la casa del padre, hasta que alguien del pasado de Clarissa las encuentra.", "en": "During the Thirty Years’ War, the Baron of Wittinghausen fears that the Swedes will reach his castle and sends his two daughters to a wooden house he has had built beside a lake lost in the forests of Bohemia. Gregor, an old huntsman who knows every tree, looks after them. Clarissa and Johanna climb a crag to look at their father’s house through a telescope, until someone from Clarissa’s past finds them."},
+      porque: {"es": "Pocos escritores han mirado un bosque como Stifter: la luz, el silencio y las estaciones pesan aquí tanto como los personajes. Bajo esa calma va creciendo la inquietud de dos hermanas que esperan noticias. Es una historia breve y triste sobre la guerra y sobre el amor entre hermanas, y hasta donde sabemos no se había traducido al español.", "en": "Few writers have looked at a forest as Stifter does: light, silence and the seasons matter here as much as the characters. Beneath that calm grows the unease of two sisters waiting for news. It is a short, sad story about war and about the love between sisters and, as far as we know, it had not been translated into Spanish before."},
+      imagen: {"src": "img/portadas/stifter-hochwald.jpg", "credito": {"es": "Adalbert Stifter, «En el valle de Gosau», 1834 (detalle), cuadro del propio autor", "en": "Adalbert Stifter, “In the Gosau Valley”, 1834 (detail), painted by the author himself"}, "url": "https://commons.wikimedia.org/wiki/File:Adalbert_Stifter_-_Im_Gosautal.jpg"},
+      citas: [
+        "El amor, en cualquiera de sus formas, es tímido, como la virtud, y la reverencia más vacilante que el mismo temor.",
+        "Cada hombre tiene su corazón, como cada hierba su flor; él puede guardarlo en secreto, la flor no lo hace.",
+        "Así debe de estar dispuesto en el mundo: que uno viva del otro.",
+        "Alguna vez ha querido prenderse el sol en el sombrero y abrazar el arrebol de la tarde; muchas gotas llueven antes de que uno alcance juicio, y pasan años antes de que uno se vuelva sabio."
+      ],
+      archivos: {"epub": "libros/stifter-hochwald.epub", "pdf": "libros/stifter-hochwald.pdf"},
+      fuente: {"texto": "Texto alemán de Der Hochwald (Studien, tomo II, Gustav Heckenast), según Projekt Gutenberg-DE, cotejado con Zeno.org (dominio público)", "url": "https://www.projekt-gutenberg.org/stifter/hochwald/hochwald.html"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/der-hochwald"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original alemán, íntegra, con unas pocas notas sobre lugares e historia. Preparada con ayuda de inteligencia artificial y cotejada con el texto alemán.", "en": "A Proyecto Fénix translation made directly from the German original, complete, with a few notes on places and history. Prepared with the help of artificial intelligence and checked against the German text."},
+      parecidos: ["stifter-cristal-de-roca", "stifter-brigitta", "stifter-el-solteron"]
+    },
+    {
       id: "stifter-la-carpeta-de-mi-bisabuelo",
       titulo: "La carpeta de mi bisabuelo",
       autor: "Adalbert Stifter",

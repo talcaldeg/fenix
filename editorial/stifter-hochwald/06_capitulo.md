@@ -1,0 +1,119 @@
+## VI. La peña del bosque
+
+Y la antigua calma volvió a reinar sobre el bosque. A veces, cuando la nave plateada, la nube, pasa solitaria por el azul, va abajo una sombra sobre el bosque, y luego vuelve a estar la misma luz firme en toda su anchura; o cuando el gris acerado del otoño tardío yace vertido compacto sobre toda la bóveda del cielo, sale un rayo de sol y besa en la lejana ladera de hayas una manchita de oro, que avanza hacia el borde y desde él pasa, invisible, al aire, y después se extiende el mismo gris por todas las lejanías. Y así sucedía con las hermanas.
+
+Habían vuelto a venir soles y habían vuelto a irse, pero eran cada vez más cortos y frescos. Gregor tomaba toda clase de providencias. El portón de la empalizada acabó por estar otra vez abierto, ni cerrado con llave ni con aldaba, y las muchachas pudieron andar de nuevo por su prado a lo largo y a lo ancho, y lo hacían. Junto a la casa se iba juntando poco a poco una pila de leña tras otra, recogida por los criados de los dones del bosque, pues Gregor no permitía que se cortara un árbol vivo; empezaron a tejer sobre las paredes una envoltura de musgo, el vestido de invierno de la casa. El hijo delicado y pesado del fin del año ya había hecho su aparición, la niebla, y a menudo, cuando las hermanas, sentadas junto a la pared de sus peñascos, que aún conservaba el calor del sol, disfrutaban de los destellos aislados del día, ella ondeaba y tejía allá afuera, ya tendiendo telarañas sobre el lago y por los valles, ya revolviendo entre sí islas plateadas y retazos de bosque, un prodigioso hervidero de colores, el blanco, el gris y el rojo ardor otoñal de los bosques; a ello se mezclaba el sol y entretejía relámpagos ardientes, fundidos al blanco, y sombras azules, frías y húmedas, de modo que brotaba un esmalte más hermoso y entrañable que todos los colores de la primavera y del verano. Y cuando las muchachas miraban así, calladas, oían a su lado un leve rumor, y una o dos hojas rojas como la sangre del cerezo silvestre caían a sus pies. Allí estaban sentadas, ellas mismas con una tristeza otoñal, mirando el espectáculo, adivinando cuán majestuoso debía de ser aquí el invierno, ya que su soledad agreste se preparaba a recibirlo con tanta solemnidad y silencio. En la casa se amontonaban azadas, palas, raquetas de nieve, trineos y otros utensilios, para no quedar sepultados por la nevada ni cortados del mundo por las masas de nieve.
+
+Extraño es el ser humano, y más extraño su corazón. ¡Qué uniformes habían pasado, uno tras otro, los días en el bosque antes de la llegada de Ronald! Cada día los mismos colores, las mismas voces, la misma solemnidad, y en el lago la misma quietud sin viento, tanto que a menudo parecía que se aburrían; ahora una plenitud, más aún, un aguacero de delicia había pasado por el corazón de Clarissa, manando de aquel sentimiento incomprensible con que el Creador une a los dos sexos para que sirvan dichosos a su designio; y, sin embargo, no sentía que fuera dichosa; antes le parecía que aquellos días uniformes de antes habían sido más felices que los de ahora, y que entonces se había estimado y querido más a sí misma. Casi con melancolía los miraba atrás, cuando andaba así por los parajes del bosque con Gregor, con Johanna, charlando inocentemente, tan inocente ella misma como la hermana y el anciano, que habían creído en ella de modo tan hermoso; y luego, al atardecer, entre caricias y lecciones, quedándose dormida con Johanna, para cuyo corazón sencillo ella había sido el tesoro y la riqueza de esta tierra. Y ahora: llevaba en el corazón un sentimiento dulce y pesado, que se alejaba de las dos figuras que tenía al lado, antes tan amadas, y buscaba a un extraño, y buscaba acrecentar la propia dicha. ¡Oh, tú, oro sagrado de la conciencia, qué pronto y qué bellamente castigas al corazón que empieza a volverse egoísta!
+
+Johanna, por abrumadoras que fueran las pruebas de amor de su hermana, y quizá precisamente por eso, sentía muy bien que había perdido algo: no el amor de la hermana, que era aún más grande y tierno; no lo que antes hacían y vivían juntas, que era como antaño... ¿Qué, entonces? No lo sabía; pero estaba ahí aquello extraño y fuera de lugar, que se arrastraba en su corazón como algo muerto. Amaba a Clarissa aún con más ardor que antes, porque le daba lástima, pero a menudo le sobrevenía al corazón, como a un niño, una nostalgia del pasado, y esta asomaba a veces con las cosas más insignificantes, que con un par de hilos se tendían hacia atrás, hasta el tiempo aquel, el único hermoso y sencillo. Así, un día pasaron por sobre la barrera de troncos derribados, más arriba del lago, y salieron a un rincón de abedules que en el verano habían rehuido por el calor, pues se metía en una ensenada de roca de la que rebotaban abrasadores los rayos del sol. Ahora el tibio veranillo fluía como dulce leche en torno a los troncos blancos y sus hojas sueltas de un amarillo dorado; fluía aquí más cálido y acariciante que en cualquier otro sitio, y al avanzar advirtieron, cosa de veras rara en otoño tan entrado, toda una asamblea de esas hermosas y grandes mariposas diurnas que por sus cuatro alas oscuras, casi negras, con las franjas amarillas en el borde, han recibido el nombre de mantos de luto, unas posadas en el tronco blanco, buscando el sol escaso y jugando en él al modo de estos animalitos, cerrando y abriendo suavemente las alas, otras revoloteando con su aleteo inaudible en torno al mismo tronco en que estaban las demás. Las muchachas se detuvieron sorprendidas y contemplaron el extraño espectáculo. Los delicados mantos eran de un terciopelo tan suave e intacto, las franjas de un amarillo oscuro tan fresco, que Johanna exclamó al instante: «¡Oh, pobres criaturas engañadas, todavía son niñas, y están todas aún reunidas en el cuarto de la infancia! El cálido sol de otoño de este lugar las ha hecho salir con mentiras, y ahora están aquí, inquietantes extrañas bajo este sol, moviendo perezosamente las alas en esta falsa primavera, y seguramente muy hambrientas; porque ¿dónde están las flores y las brisas y la compañía zumbadora que el corazón les prometía en su vida de oruga, y con las que soñaba su sueño de crisálida? Todas vendrán, pero para entonces ustedes se habrán helado hace mucho».
+
+«En eso se equivoca usted, señorita», intervino el viejo cazador, «todo depende de si se aparean o no. Estos animalitos mueren poco después de sus bodas, y cuántas veces no he encontrado a una madre muerta colgando de la misma rama alrededor de la cual había puesto sus huevos. Pero, si no se aparean, se quedan yertas, y mire, agazapada en una grieta de la roca, a menudo helada en el hielo y la nieve, esta frágil criatura sobrevive al duro invierno del bosque y alcanza a ver la primavera que le estaba prometida. ¿Nunca ha visto, con el primer asomo de sol, cuando apenas han brotado la hierba y el pasto, volar una mariposa con las alas descoloridas y hechas jirones, como una hoja marchita del año anterior? Esa es una de las que han invernado».
+
+Pero Johanna no respondió; las palabras del anciano le cayeron como una piedra sobre el corazón; sintió casi tanto dolor que no dijo nada, y siguió con la vista a la pobre hermana, que iba delante y hacía ya mucho que había apartado el pensamiento de las mariposas.
+
+«Las que viven en nuestro jardín son además mucho más alegres y bonitas», dijo por fin a Gregor; «si no, Clarissa ya les habría prestado más atención, a ellas y a lo que decíamos».
+
+Pero una lágrima le vino a los ojos.
+
+Gregor calló y movió la cabeza.
+
+Ya antes, una vez, sin que ella misma lo supiera, él había notado su corazón apesadumbrado. La ocasión habían sido dos gorriones. Cuando Johanna salió una vez a la galería, después del almuerzo, para echar las migas a las gallinas, advirtió entre ellas a dos de estos pájaros amigos del hombre, que picoteaban con hambre apresurada los granos que había allí para las gallinas. Se sobresaltó casi de alegría, pues pensó que no podían sino haber venido de la casa paterna, y tal melancolía la invadió que casi le dieron ganas de llorar.
+
+«Gregor, no los espante», gritó hacia abajo, «para que puedan comer su almuerzo antes de emprender de nuevo su largo viaje».
+
+«No están de viaje», contestó él, «porque ya llevan tres días aquí. Este pájaro busca al hombre y lo encuentra aun en la soledad agreste, para vivir en su casa. Si pasamos aquí el invierno, seguro que también estos se quedan».
+
+Johanna miró con ternura hacia abajo y dejó caer migas y lágrimas, sin saber por qué tenía el corazón oprimido. ¡Oh, tú, inocencia llena de presentimientos! El serafín de blanco resplandeciente de tu amor de hermana se siente apesadumbrado por aquel que mueve sus oscuras alas en el corazón de la hermana.
+
+Y aun así entró y sacó a Clarissa para mostrarle los gorriones.
+
+Gregor llevaba como antes y como siempre a «sus niñas» por los bosques, y les mostraba los lentos preparativos para el invierno: el musgo de luengas barbas en las ramas de los abedules y los abetos, las semillas voladoras del bosque, que se deslizaban bajo la cubierta seca de las hierbas y las hojas, la caída de las últimas frambuesas y el mustiarse de las que aún no habían madurado; les mostraba ya ahora en las ramas de hoja los esbozos de las yemas de la primavera venidera dentro de sus corazas pardas. Los linajes de las píceas permanecían inmutables, envueltos en mantos de un verde sombrío, aguardando el hielo y la nieve, y el roble sujetaba con sus mil dedos tenaces su follaje crujiente. Sí, Gregor les pintaba ya de antemano la futura belleza del invierno: en los días serenos el brillar y el centellear, el fulgor, los reflejos aquí y allá, arriba y abajo, el bosque entero un palacio de hielo calado, delicado como el encaje de sus vestidos, y aun mil veces más delicado, colgando de rama en rama; luego el estallido cuando se quiebra una carga de nieve o de hielo y sacude el aire firme y frío; o cuando de noche, a la luz de la lámpara, están sentadas en la habitación abrigada, sin una brisa en torno a la casa, pero arriba sopla el viento del deshielo, de modo que los bosques gimen, y ellas oyen hasta desde la cama el soplo y el rugido lejanos, o el crujir y el chirriar de los troncos que se rozan, y desde la peña el romperse y caer del alud; o en primavera, cuando los arroyos recién nacidos rumorean de noche desde todas las alturas y golpean el oído llenos de presagios. No hay estación del año en que él no haya visto el esplendor del bosque.
+
+En las caminatas fabulaba y contaba como antes, y se exaltaba en fantasías y sentimientos propios de la soledad, como antes, pero a las palabras poéticas les faltaba ahora el oído poético, pues él, en su sencillez, no sabía que Clarissa pensaba en Ronald mucho más a menudo que él mismo, y Johanna en Clarissa. En cambio, cuando ahora se abría para él un oído, sus palabras caían en corazones más receptivos y cargados, y hacían brotar de ellos flores más grandes, más oscuras, más fragantes que nunca.
+
+Del padre hacía mucho que no llegaba mensaje alguno, el nieto de Gregor no aparecía, y para mayor inquietud el velo del cielo duraba ya más de catorce días, de modo que no se podía mirar hacia Wittinghausen.
+
+Ya no se oía al carbonero, el zorzal real se había ido, y casi a diario atravesaba el cielo gris el hilo gris de los gansos migratorios, que volaban hacia el sur.
+
+A menudo, cuando la niebla nocturna bajaba sobre el lago, sombras de brazos gigantes se entrelazaban, abajo, junto al agua, se alzaban negras cosas sin forma, y el suave disco de la luna derramaba sobre todo aquel velo de perlas un amarillo turbio, como un aliento, la hermosa pareja estaba sentada en la habitación, ya caldeada, a través de cuyas ventanas la luz de la lámpara hilaba hebras de oro hacia la noche plateada de niebla, y Clarissa vertía todo su amor y su esperanza en los sones del arpa, y Johanna la miraba con cariño y compasión, pensando en su corazón: oh, no está bien así; presiento que no está bien así...
+
+«Qué hermoso es, y con qué gracia habla nuestra lengua», dijo de pronto Clarissa.
+
+«Pero», repuso Johanna, «un día se irá y se hará un héroe, como dicen, es decir, derramará sangre humana como los demás, sin preguntar por el motivo, con tal que haya en ello aventura y peligro, y solo entonces se creerá grande y digno. Aunque, como dices, todavía no tenga en las manos ni una gotita de sangre alemana, no sabemos si no la tendrá en el mismo momento en que hablamos aquí, o mañana o pasado mañana. Son una raza dura y violenta. ¡Oh, cómo los odio, a esos hombres!».
+
+Clarissa sonrió dichosa y movió suavemente la cabeza.
+
+Por fin llegó un atardecer que, a diferencia de sus grises predecesores, se alzó sobre el bosque tan puro y frío como una cúpula de oro fundido, y así se quedó, y más aún, de noche se llenó de tal exceso de estrellas que se habría dicho que no tenían sitio y que una tocaba a la otra.
+
+Siguió una noche muy fría, y cuando salió el sol, el bosque entero se alzaba cubierto de escarcha blanca, ardiendo y centelleando en puras chispas blancas, tan densas como si por la noche todo el cielo estrellado hubiera descendido sobre él.
+
+Gregor no consintió que se pusieran en camino entre la escarcha y la humedad de la mañana, y solo hacia el mediodía, cuando a la noche desusadamente fría había seguido un sol desusadamente caluroso, emprendieron la subida a la anhelada peña del Blockenstein.
+
+Hacía ya mucho que no habían estado allí. ¡Qué cambiado estaba el bosque! Hasta el azul más remoto se extendían el rojo desvaído y el amarillo del otoño, como tenues franjas de sangre que cruzaran la penumbra de los bosques de coníferas, y todo estaba quieto, como aguardando resignado a que lo cubriera la nieve. Solo el cielo, tan dulce y puro como antaño, sin una sola nubecilla, se extendía sobre el silencioso duelo del bosque. Johanna no lograba de ningún modo encontrar el pequeño dado azul en la linde del bosque, por más que esforzara la vista, y por clara y casi inmaterial que fuera el aire de otoño. Clarissa, como de costumbre, apuntó el anteojo, pero tampoco ella encontró el castillo, sino que lo corrió y lo corrió a lo largo de la orla del bosque, y de vuelta; vio curvas y líneas bien conocidas, en cuya cercanía debía estar el castillo, hasta que por fin se aclaró el enigma: aunque no en todo el cielo, sí había en la lejana orla del bosque una pequeña nubecilla, justo allí donde debían ver la casa paterna. Gregor opinó que debían esperar un poco: tal vez se disipara pronto, si no era, como tantas veces en otoño, que la niebla empieza a cuajar en un solo punto pequeño, como una nubecilla insignificante que cuelga allí, hasta que crece con rapidez y acaba por envolver trechos enteros de bosque. Si ocurre esto último, mañana habrá sin duda mal tiempo, y entonces esperan en vano.
+
+Esperaron.
+
+Pero la nubecilla ni creció gran cosa ni tampoco se disipó, hasta que incluso el anciano insistió en que por hoy se abandonara del todo el asunto, pues la tarde era ahora muy corta y bien podían necesitar cerca de dos horas para llegar a su casa. Mañana, según todos los indicios, sería de seguro un día aún más hermoso, y él las haría subir tan temprano como fuera posible. Tres, cuatro veces más miraron por el anteojo, pero sin resultado, y al fin se separaron del sitio de mala gana e inquietas. Llegaron a casa. La misma maravillosa cúpula de oro de ayer se alzó también esta tarde sobre las oscuras alturas boscosas, frescas de anochecer, y le siguió el mismo hervidero de astros de la víspera, pero casi más denso aún, como si el cielo entero descendiera en una suave y luminosa nevada menuda, por lo que el anciano pronosticó un día todavía más claro.
+
+Todos buscaron el descanso. Gregor pasó una noche pesada y llena de pesadumbre.
+
+Por fin llegó la mañana. El mismo sol limpio como un espejo subió como la víspera e iluminó la escarcha, que iba llevando rápidamente hojas y hierbas a la vejez y la ruina. Las muchachas apremiaban al anciano, pero él les mandó esperar el aire puro del mediodía.
+
+Por fin se pusieron en camino, escoltadas otra vez por un sol casi caluroso. Al subir pudieron observar bien los estragos de la helada, cómo las hojas que aún quedaban colgaban de los arbustos pardas como herrumbre, rojas como sangre o amarillentas, y cómo los helechos, las hojas de las matas de bayas y los tallos espigados pendían lacios, como cocidos.
+
+Johanna fue la primera en llegar a la cumbre de la peña, y lanzó grandes gritos de júbilo, pues en el aire transparente como el cristal, tan puro como si no existiera, estaba el querido dadito en la linde del bosque, sin ninguna nubecilla que lo tapara, tan nítido que parecía que se pudieran distinguir sus partes a simple vista, y el cielo tenía un brillo tan suave como si estuviera tallado en una sola piedra preciosa.
+
+Clarissa, entretanto, había afirmado y apuntado el anteojo. Pero de pronto la vieron retroceder y clavar en Gregor los ojos con una expresión singular. Al punto se puso Johanna ante el vidrio: el dado estaba dentro, pero he aquí que no tenía techo, y en los muros había extrañas manchas negras. También ella se echó atrás; pero, como si fuera un ridículo espejismo que al instante tuviera que haberse desvanecido, volvió enseguida a acercar el ojo al vidrio; sin embargo, en el mismo aire apacible estaba la misma imagen, iluminada por el suave sol, quieta, rígida, espantosamente clara, y sobre ella se extendía el día brillante y alegremente centelleante; solo que la imagen temblaba un poco en el aire mientras ella miraba forzando los ojos; pero era porque le palpitaba el corazón y la vista empezaba a vacilarle.
+
+Cuando se echó atrás desfallecida, oyó justamente que Clarissa decía, con el rostro blanco como la nieve: «Ha sucedido».
+
+«Ha sucedido», respondió Gregor; «ya ayer lo presentía por aquella nubecilla suave e inmóvil; pero déjenme verlo a mí también».
+
+Con estas palabras miró por el anteojo, pero, aunque sus ojos, por el ejercicio, eran muchas veces más agudos que los de las muchachas, tampoco vio otra cosa que ellas: en hermosa claridad, una torre poderosa que se alzaba sobre la linde del bosque, sin techo y con las negras manchas del incendio; solo le pareció que aún flotaba sobre la ruina una capa muy tenue de vapor azul. Era un pensamiento siniestro que en aquel instante hubiera allí quizá un violento tumulto de guerra y ocurrieran hechos capaces de desgarrar un corazón humano; pero en la grandeza del mundo y del bosque la torre misma no era más que un punto. Del tumulto de la guerra no se percibía absolutamente nada, y solo la sonriente y hermosa calma estaba en el cielo y sobre toda la soledad.
+
+Aquello hirió con dureza el corazón del anciano, tanto que hizo rechinar los dientes; pero no dejó escapar el menor gemido de dolor, sino que, apartándose del anteojo, dijo: «¡Gran cosa habrán ganado con quemar el techo viejo, cuando de todos modos pronto habría habido que poner uno nuevo! ¡Qué guerrero experimentado es el padre de ustedes! Lo predijo exactamente así. Consuélense, hijas mías. ¡Clarissa, no mire con tanto espanto hacia un solo punto!».
+
+«Sí», respondió ella lentamente, «han quemado el techo, eso lo vemos, pero qué más ha sucedido, eso no lo vemos con este anteojo. Dígame, ¿por qué no viene su nieto Raimund, por qué no hay mensaje desde hace semanas?».
+
+«Porque nada estaba decidido», atajó Gregor; «el incendio puede haber ocurrido apenas ayer o anteayer, y por eso mañana o pasado mañana llegarán, y tienen que llegar, noticias; y quién sabe si no nos estarán esperando ya en la casa. Vengan; ha sucedido lo que sabíamos de antemano. Que unas tropas de paso hayan quemado una casa no tiene nada de particular, y habrá sucedido a menudo en esta guerra».
+
+«Pero había dos personas en esa casa...».
+
+«Y una de ellas», la interrumpió él, «fue en otro tiempo un gran guerrero, que de seguro habrá negociado retirada y salvoconducto, o un cautiverio honroso».
+
+«Y había además otro», prosiguió Clarissa, «que dijo que a la venerada cabeza no le tocarían ni un solo cabello».
+
+«Y no le han tocado ni uno, si Ronald estaba presente...».
+
+«¿O si no?».
+
+«Entonces tampoco en la cabeza de él queda ya un solo cabello vivo».
+
+Dos rostros llenos de angustia lo miraron en una consternación sin límites.
+
+«No me vuelvan loco a mí también», exclamó él, enojado, «y no me metan miedos de niño. Les digo que no ha pasado nada, porque sería demasiado insensato. Así que pongan su preocupación y su corazón en manos de Dios y aguarden el desenlace, según la voluntad de su padre. Vengan, quiten el anteojo y busquemos el camino de regreso».
+
+Pero ellas no quitaron el anteojo. Clarissa se echó de nuevo ante el vidrio y miró largo rato por él; pero dentro estaba siempre el mismo y único mensaje, doblemente angustioso por la misma muda uniformidad y claridad. También Johanna miró, solo para poder acostumbrarse a la amenazadora e inquietante visión; pues, en cuanto apartaba el ojo y veía la hermosa bruma azul de los bosques, como siempre, y el dadito de un azul encantador, como siempre, y el risueño cielo azul tan esplendoroso, le parecía que aquello no podía ser en absoluto posible; y cuando volvía a mirar por el vidrio, era como si el mismo firmamento sereno fuera sombrío y espantable, y la oscuridad del bosque un gigantesco paño mortuorio negro tendido hasta lo lejos.
+
+Por fin Clarissa fue la primera en dominarse y, desechando la idea que le había inspirado la primera fiebre, a saber, ponerse en marcha al instante y, costara lo que costara, ir en busca de la casa paterna, propuso ir sin demora a la casa, enviar enseguida a uno de los criados a explorar y, hasta que él regresara o llegara otro mensajero, permanecer en ella vigilando los accesos con la mayor cautela. Enseguida quitó también el anteojo y lo plegó, negándose severamente a sí misma y negando a Johanna toda nueva mirada, para no seguir alimentando el dolor inactivo y la angustia quizá innecesaria.
+
+Johanna, con una mirada de dolor, la dejó hacer; pero también ardía en ella la admiración por Clarissa, que volvía a ser su hermosa y fuerte hermana, a la que en otro tiempo se había sometido con tanto gusto y tanto amor.
+
+Gregor lo aprobó todo, menos que se enviara a un criado. «El padre de ustedes», dijo, «sabe que tienen este anteojo y que deben de estar enteradas de cómo van las cosas; por eso no tardará ni un minuto en hacerles saber los pormenores. El criado podría caer en manos del enemigo y, con el miedo, revelar el paradero de ustedes».
+
+Las muchachas lo comprendieron y cedieron.
+
+Todavía lanzaron una triste mirada sobre lo ancho y lo largo de su soledad otoñal, y luego abandonaron la cumbre de su muy amada peña con sentimientos muy distintos de aquellos con que siempre habían bajado, con presentimientos que cada una revolvía en secreto y con angustia, y que ocultaba a la otra y combatía en ella.
+
+Junto al lago estaban las dos figuras quietas y oscuras de los criados, que las esperaban; subieron a la balsa y cruzaron. Gregor mandó amarrar la embarcación, y cuando hubieron entrado por el portón de la empalizada, lo cerraron con la aldaba y con los cerrojos. De noche los criados se turnaban para velar.
+
+El día siguiente llegó y pasó, pero no había venido ningún mensajero.
+
+Lo mismo al siguiente.
+
+Y así pasó día tras día, hasta que fueron once sin que llegara mensaje alguno. Gregor cedió y las condujo una vez más a la peña. Con la misma rígida sencillez se alzaba la ruina en la linde del bosque, como el primer día, pero desde ella no había llegado ni un soplo de otra noticia. La angustia, con anchas alas negras, descendió sobre el valle y el bosque.
+
+Por fin cayeron en el lago oscuro los primeros copos de nieve, blancos y delicados, y entonces, pese a todo, habían enviado a un criado a explorar.
+
+Pero tampoco él ha vuelto.
