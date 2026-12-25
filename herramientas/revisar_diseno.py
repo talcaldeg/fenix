@@ -37,6 +37,7 @@ import sys
 import tempfile
 import threading
 import time
+import urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 
 # Ventanas reales: notebook con barra de favoritos (1366x600, 1536x650), escritorio y celular.
@@ -95,10 +96,33 @@ def esperar_red(pg):
         sys.exit(f"La red no se aquietó en {pg.url} ni recargando (30 s + 60 s): revisar la conexión o lo que la página deja abierto.")
 
 
+def no_publicado():
+    """Lo que .github/workflows/publicar.yml deja fuera del sitio (sus líneas «!»), como expresión regular."""
+    yml = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".github", "workflows", "publicar.yml")
+    with open(yml, encoding="utf-8") as f:
+        fuera = re.findall(r"^\s+!/(\S+)$", f.read(), re.M)
+    if not fuera:
+        sys.exit("publicar.yml no trae la lista de lo que no se publica (líneas «!/...»).")
+    return re.compile("|".join(re.escape(x).replace(r"\*", "[^/]*") + ("" if x.endswith("/") else "$") for x in fuera))
+
+
+NO_PUBLICADAS = set()  # rutas que pidió alguna página y que el sitio publicado no trae
+
+
 def servir(raiz):
+    fuera = no_publicado()
+
     class H(http.server.SimpleHTTPRequestHandler):
         def log_message(self, *a):
             pass
+
+        def send_head(self):
+            ruta = urllib.parse.unquote(self.path.split("?")[0].split("#")[0]).lstrip("/")
+            if fuera.match(ruta):
+                NO_PUBLICADAS.add(ruta)
+                self.send_error(404)
+                return None
+            return super().send_head()
     srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(H, directory=raiz))
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     return srv
@@ -1542,6 +1566,8 @@ def main():
     args = a.parse_args()
     if args.parte:
         fallas = revisar(args.raiz, None, args.parte)
+        fallas += [f"{args.parte}: una página pide {r}, que no se publica (.github/workflows/publicar.yml)"
+                   for r in sorted(NO_PUBLICADAS)]
         if args.salida:
             with open(args.salida, "w", encoding="utf-8") as f:
                 json.dump(fallas, f, ensure_ascii=False)

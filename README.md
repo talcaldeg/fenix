@@ -4,7 +4,7 @@ Biblioteca gratuita: lectura espiritual, oración y novelas en EPUB y PDF, en es
 inglés, con por qué leerlo, reseña, citas y libros parecidos. Objetivo: dar a conocer la teología de ser para
 Cristo «como otra humanidad» (santa Isabel de la Trinidad; Paul de Jaegher, *One with Jesus*).
 
-Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`).
+Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`, por `.github/workflows/publicar.yml`).
 
 - `index.html`: el sitio entero (vistas por `#hash`, modo claro y oscuro, ES/EN). Cada idioma
   muestra solo lo suyo: en español no aparece ningún libro, enlace ni oración en inglés, y al
@@ -100,6 +100,12 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`).
   de Tomás del 22-oct-2026, con el riesgo de un aviso DMCA asumido; si llega, se baja y queda
   como enlace); en inglés, libre en Chile y en EE.UU. Lo demás va como `externos` (descarga
   legal en otro sitio) o `comprar`.
+- **No todo el repo se publica** (desde el 25-dic-2026): `.github/workflows/publicar.yml` sube el sitio
+  sin el material de trabajo (`editorial/`, los cuadros originales `img/cuadros/*.jpg` y los datos de
+  «Hojear» `muestras/*.json`), que ninguna página pide y pesaba 1,4 GB. Sigue en el repo y se usa igual;
+  las guías para encuadernadores se enlazan por raw.githubusercontent.com. Para dejar fuera otra cosa, una
+  línea «!» en ese archivo: `revisar_diseno.py` responde 404 a esas rutas y falla si una página las pide.
+  Lo publicado sigue sobre el límite de 1 GB de Pages (3,9 GB ese día).
 - **Los PDF no van en este repo** (desde el 4-dic-2026): viven en el repo `talcaldeg/fenix-pdf`,
   otro sitio de GitHub Pages (`talcaldeg.github.io/fenix-pdf/libros/<archivo>.pdf`), porque Pages
   publica hasta 1 GB por sitio y este llegó a 912 MB. Las Releases se descartaron: fuerzan la
