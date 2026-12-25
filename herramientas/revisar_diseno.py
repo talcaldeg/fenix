@@ -25,6 +25,7 @@ Uso: python herramientas/revisar_diseno.py [carpeta]   (por defecto, la carpeta 
                            en claro y oscuro, en computador y celular; mirarlas con lib/hoja_contacto.py
 """
 import argparse
+import ctypes
 import datetime
 import functools
 import http.server
@@ -61,6 +62,19 @@ ALTO_BARRA = 80  # px: más que esto es que el menú se partió en dos líneas
 # entrega resultado, la guardia falla.
 PARTES = ["lector", "paginas"] + [f"ventana{i}" for i in range(len(VENTANAS))]
 A_LA_VEZ = 4
+
+
+def cuantas_a_la_vez():
+    """Un navegador por cada 1,5 GB libres, entre 1 y A_LA_VEZ: con varias sesiones abiertas el PC se quedó
+    sin memoria (24-dic-2026). Con menos navegadores se revisa lo mismo, solo que más lento."""
+    class Memoria(ctypes.Structure):
+        _fields_ = [("largo", ctypes.c_ulong), ("uso", ctypes.c_ulong)] + [
+            (n, ctypes.c_ulonglong) for n in ("total", "libre", "pag_total", "pag_libre", "virt_total", "virt_libre", "ext")]
+    m = Memoria()
+    m.largo = ctypes.sizeof(m)
+    if not ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(m)):
+        return 2
+    return max(1, min(A_LA_VEZ, int(min(m.libre, m.pag_libre) / 1.5e9)))
 
 
 def esperar_red(pg):
@@ -286,7 +300,7 @@ def revisar_app(nav, base):
 
 
 def en_partes(raiz):
-    """Corre PARTES en procesos aparte, A_LA_VEZ como máximo, y junta sus fallas en orden."""
+    """Corre PARTES en procesos aparte, A_LA_VEZ como máximo según la memoria libre, y junta sus fallas en orden."""
     def una(parte):
         with tempfile.TemporaryDirectory() as d:
             sale, t = os.path.join(d, "fallas.json"), time.time()
@@ -304,9 +318,10 @@ def en_partes(raiz):
             fs, t2 = una(parte)
             t += t2
         return fs, t
-    with ThreadPoolExecutor(A_LA_VEZ) as ex:
+    n = cuantas_a_la_vez()
+    with ThreadPoolExecutor(n) as ex:
         res = list(ex.map(con_reintento, PARTES))
-    print("Tiempos de la guardia: " + ", ".join(f"{p} {t:.0f} s" for p, (_, t) in zip(PARTES, res)))
+    print(f"Tiempos de la guardia ({n} a la vez): " + ", ".join(f"{p} {t:.0f} s" for p, (_, t) in zip(PARTES, res)))
     return [f for fs, _ in res for f in fs]
 
 
