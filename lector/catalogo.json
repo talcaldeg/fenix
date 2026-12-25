@@ -2152,6 +2152,16 @@
    "portada": "img/portadas/dante-vida-nueva.jpg"
   },
   {
+   "id": "platon-republica",
+   "idioma": "es",
+   "titulo": "La República",
+   "autor": "Platón",
+   "epub": "libros/platon-republica.epub",
+   "bytes": 654657,
+   "sha": "c908360592f5ab526c9b3a32bee10725cf8645f86c2e97c4b00b2046e5845505",
+   "portada": "img/portadas/platon-republica.jpg"
+  },
+  {
    "id": "platon-eutifron",
    "idioma": "es",
    "titulo": "Eutifrón",
