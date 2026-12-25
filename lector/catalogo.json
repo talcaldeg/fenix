@@ -15312,6 +15312,16 @@
    "portada": "img/portadas/stifter-brigitta.jpg"
   },
   {
+   "id": "stifter-la-carpeta-de-mi-bisabuelo",
+   "idioma": "es",
+   "titulo": "La carpeta de mi bisabuelo",
+   "autor": "Adalbert Stifter",
+   "epub": "libros/stifter-la-carpeta-de-mi-bisabuelo.epub",
+   "bytes": 699031,
+   "sha": "22725fc39085d382b4a0f178712121739a55d0df20aa32872ae5232c9c075298",
+   "portada": "img/portadas/stifter-la-carpeta-de-mi-bisabuelo.jpg"
+  },
+  {
    "id": "hoffmann-el-consejero-krespel",
    "idioma": "es",
    "titulo": "El consejero Krespel",
