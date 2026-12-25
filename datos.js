@@ -59534,6 +59534,28 @@ window.FENIX = {
       parecidos: ["george-eliot-silas-marner", "hardy-under-the-greenwood-tree", "gaskell-cousin-phillis"]
     },
     {
+      id: "moerike-maler-nolten",
+      titulo: "El pintor Nolten",
+      autor: "Eduard Mörike",
+      anio: "1832",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "El joven pintor Theobald Nolten cree que Agnes, su prometida, le ha sido infiel, deja de escribirle y se enamora de una condesa. Su amigo Larkens, actor brillante y melancólico, no se resigna: imita su letra y sigue mandándole a Agnes cartas de amor en su nombre. El engaño piadoso y una gitana que aparece desde la adolescencia de Nolten irán cerrando el cerco sobre todos ellos. En medio de la novela van una obra de teatro entera, El último rey de Orplid, y algunos de los poemas más hermosos de la lengua alemana.", "en": "The young painter Theobald Nolten believes that Agnes, his betrothed, has been unfaithful, stops writing to her and falls in love with a countess. His friend Larkens, a brilliant and melancholy actor, imitates his handwriting and goes on sending Agnes love letters in his name. The kindly deception, and a gypsy woman who has haunted Nolten since his teens, slowly close in on them all."},
+      porque: {"es": "Es la única novela de uno de los grandes poetas alemanes, y no hemos hallado otra traducción al español. Mörike muestra con una finura que se adelanta a su siglo cómo una sospecha y una mentira dicha por cariño pueden desordenar la vida de quienes más se quieren. Ten en cuenta que es una historia triste, con locura y un suicidio mirado con más compasión que juicio, y en la que el destino parece pesar más que la libertad.", "en": "The only novel by one of the great German poets, and we have found no other Spanish translation. Mörike shows, with a subtlety ahead of his century, how a suspicion and a lie told out of affection can unsettle the lives of those who love each other most. Be aware that it is a sad story, with madness and a suicide viewed with more compassion than judgement, in which fate seems to weigh more than freedom."},
+      imagen: {"src": "img/portadas/moerike-maler-nolten.jpg", "credito": {"es": "Georg Friedrich Kersting, Caspar David Friedrich en su taller (Caspar David Friedrich in seinem Atelier), hacia 1812. Alte Nationalgalerie, Berlín.", "en": "Georg Friedrich Kersting, Caspar David Friedrich in his Studio (Caspar David Friedrich in seinem Atelier), c. 1812. Alte Nationalgalerie, Berlin."}, "url": "https://commons.wikimedia.org/wiki/File:Georg_Friedrich_Kersting_-_Caspar_David_Friedrich_in_seinem_Atelier_(ca._1812).jpg"},
+      citas: [
+        "El hombre hace rodar su carro adonde le place, pero bajo las ruedas gira imperceptiblemente la esfera que recorre.",
+        "Son sobre todo las grandes pérdidas las que acercan irresistiblemente al hombre la tarea superior de su existencia; por ellas aprende a conocer y apreciar aquello que sirve esencialmente a su paz.",
+        "Y nuestro amor ha de ser como el águila: si cuanto el mundo dio nos abandona, puede el amor volar hasta lo eterno."
+      ],
+      archivos: {"epub": "libros/moerike-maler-nolten.epub", "pdf": "libros/moerike-maler-nolten.pdf"},
+      fuente: {"texto": "Maler Nolten. Novelle in zwei Teilen, Stuttgart, Schweizerbart, 1832, según Sämtliche Werke in zwei Bänden, Múnich, Winkler, 1967, en Zeno.org, cotejado con Projekt Gutenberg-DE (dominio público)", "url": "http://www.zeno.org/nid/20005400422"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/maler-nolten"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original alemán de 1832, íntegra, con la obra de teatro y los poemas en verso libre y notas breves. Preparada con ayuda de inteligencia artificial y cotejada párrafo por párrafo con el texto alemán.", "en": "Proyecto Fénix's own complete Spanish translation from the German original of 1832."},
+      parecidos: ["storm-immensee", "balzac-la-obra-maestra-desconocida", "hoffmann-el-consejero-krespel"]
+    },
+    {
       id: "raabe-vogelsang",
       titulo: "Las actas del Vogelsang",
       autor: "Wilhelm Raabe",
