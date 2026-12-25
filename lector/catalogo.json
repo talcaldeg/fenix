@@ -2842,6 +2842,16 @@
    "portada": "img/portadas/bronte-shirley.jpg"
   },
   {
+   "id": "bronte-cumbres-borrascosas",
+   "idioma": "es",
+   "titulo": "Cumbres borrascosas",
+   "autor": "Emily Brontë",
+   "epub": "libros/bronte-cumbres-borrascosas.epub",
+   "bytes": 729007,
+   "sha": "099c7305cf0e540b0805d9abf2f9f3f90be3c713176fd744833d96163fd4723e",
+   "portada": "img/portadas/bronte-cumbres-borrascosas.jpg"
+  },
+  {
    "id": "dostoevsky-white-nights",
    "idioma": "en",
    "titulo": "White Nights",
