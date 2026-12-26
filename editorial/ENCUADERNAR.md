@@ -197,8 +197,10 @@ va en los dos idiomas, aunque el libro sea de uno solo.
 }
 ```
 
-- `categoria`: `lectura` (lectura espiritual), `oracion`, `novela`, `teatro`, `poesia` o
-  `ensayo` (ensayo e historia).
+- `categoria`: `novela` (toda narrativa de ficción: novelas, cuentos, leyendas, fábulas e
+  infantiles), `teatro`, `poesia`, `ensayo` (ensayo, historia, crónica, artículos, cartas y
+  documentos) o `lectura`, que es **solo lectura espiritual** (oración, santos, vida cristiana),
+  no «lectura» en general: un cuento de Bierce o de Poe va en `novela`.
 - `resumen`: de qué trata, 3 a 5 frases. `porque`: 2 o 3 frases propias sobre a quién le sirve
   y qué gana el lector, sin repetir el resumen; puedes tomar ideas de la reseña de Delibris, con
   tus palabras. Descriptivo: no afirmes doctrina por tu cuenta.

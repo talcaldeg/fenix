@@ -19373,7 +19373,7 @@ window.FENIX = {
       autor: "Ambrose Bierce",
       anio: "1909",
       idioma: "es",
-      categoria: "lectura",
+      categoria: "novela",
       recomendado: false,
       resumen: {"es": "Un médico se burla de la inquietud que un reloj antiguo despierta en su amigo. Cuando decide ponerla a prueba, descubre lo poco que sabe sobre el miedo ajeno.", "en": "A doctor makes light of his friend’s fear of an old pocket watch. When he decides to test it, he finds how little he knows about another person’s dread."},
       porque: {"es": "Porque la voz del médico, segura de su tacto y de su ciencia, acaba siendo lo más inquietante de la historia.", "en": "Because the doctor’s voice, so confident in his tact and his science, becomes the most unsettling thing in the story."},
