@@ -195,6 +195,7 @@ ALINEAR_ARRIBA = {"sada-en-casa-de-jose",
     "valera-juan-elogio-de-gaspar-nunez-de-arce", "breton-manuel-don-frutos-en-belchite", "ohenry-octubre-y-junio",
     "breton-manuel-cuentas-atrasadas", "esquilo-orestiada",
     # Tapas y páginas impresas cambiadas por cuadros (26-dic-2026).
+    "cather-una-matine-de-wagner", "escuela-normal-preceptoras-reglamento-padres",
     "undurraga-revista-semanal-junio-02-1877", "undurraga-revista-semanal-julio-07-1877", "aviles-la-educacion-de-la-mujer",
     "jover-correccion-pruebas-imprenta-1888", "sada-discurso-sociedad-promotora-agricultura-1851", "estatutos-colejio-abogados-santiago-1862",
     "wordsworth-miguel-poema-pastoril", "barros-arana-apuntes-imprenta", "grez-traje-de-las-santiaguinas",
