@@ -1,0 +1,5 @@
+Esta traducción de Proyecto Fénix parte del texto alemán de *Er laßt die Hand küssen*, de Marie von Ebner-Eschenbach, según el segundo tomo de sus *Gesammelte Schriften* (*Obras reunidas*; Berlín, Paetel, 1893), transcrito por Project Gutenberg y cotejado con el de Projekt Gutenberg-DE. El relato apareció en 1886, en las *Neue Dorf- und Schloßgeschichten* (*Nuevas historias de la aldea y del castillo*). No hemos hallado ninguna traducción anterior al español.
+
+El texto se traduce íntegro. El título alemán es una fórmula de cortesía austriaca, la que un inferior mandaba por medio de otro a su señor; aquí se dice siempre «le besa la mano». Los dos textos cotejados difieren en un solo punto de importancia, casi al final: se sigue el de 1893, y una nota da la otra lectura. Las notas, que empiezan con «N. del E.», son de esta edición.
+
+La traducción se preparó con asistencia de inteligencia artificial y se cotejó con el original alemán. El texto de Marie von Ebner-Eschenbach es de dominio público. La traducción de Proyecto Fénix se publica con licencia CC BY-NC-SA 4.0.

@@ -45272,6 +45272,29 @@ window.FENIX = {
       parecidos: ["stifter-cristal-de-roca", "stifter-brigitta", "stifter-el-solteron"]
     },
     {
+      id: "ebner-eschenbach-le-besa-la-mano",
+      titulo: "Le besa la mano",
+      autor: "Marie von Ebner-Eschenbach",
+      anio: "1886",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Un viejo conde visita a su vecina, una condesa que no le cree ni una palabra, y le cuenta algo que le pasó a su abuela, dueña de tierras y de siervos en tiempos en que un señor podía condenar a muerte. Ella se fijó un día en Mischka, un joven campesino callado, y decidió hacerle un bien. A cada orden suya, el ayuda de cámara vuelve con la misma respuesta: «le besa la mano».", "en": "An old count visits his neighbour, a countess who does not believe a word he says, and tells her something that happened to his grandmother, who owned land and serfs in the days when a lord could sentence a man to death. One day she noticed Mischka, a quiet young peasant, and decided to do him a kindness. After each of her orders the valet returns with the same reply: “he kisses your hand.”"},
+      porque: {"es": "Se lee en menos de una hora y no se olvida. Ebner-Eschenbach pone la historia en boca de un narrador amable, entre bromas y tazas de té, y deja que el lector descubra solo cuánto daño puede hacer quien manda sin escuchar, aunque se crea bondadoso. Hasta donde sabemos, no se había traducido al español. Ten en cuenta que hay escenas de violencia.", "en": "It takes less than an hour to read and stays with you. Ebner-Eschenbach gives the story to a genial narrator, amid jokes and cups of tea, and lets readers discover for themselves how much harm can be done by someone who commands without listening, even while believing herself kind. As far as we know, it had not been translated into Spanish before. Bear in mind that there are scenes of violence."},
+      imagen: {"src": "img/portadas/ebner-eschenbach-le-besa-la-mano.jpg", "credito": {"es": "Jules Breton, «La espigadora cansada», 1880", "en": "Jules Breton, “The Tired Gleaner”, 1880"}, "aviso": {"es": "dominio público, Museo de Arte de Cleveland", "en": "public domain, Cleveland Museum of Art"}, "url": "https://clevelandart.org/art/1915.721"},
+      citas: [
+        "Yo no invento nada: recuerdo. La memoria es mi musa.",
+        "Hay que confesarlo: nuestros mayores sabían ocupar espacio y hacer ruido en el mundo.",
+        "¿Quién va a secarle las lágrimas cuando yo me haya ido?",
+        "Algunas damas que conocían a Racine declararon que, al lado de mi abuela, ya podía él ir a esconderse, y algunos caballeros que no lo conocían lo corroboraron."
+      ],
+      archivos: {"epub": "libros/ebner-eschenbach-le-besa-la-mano.epub", "pdf": "libros/ebner-eschenbach-le-besa-la-mano.pdf"},
+      fuente: {"texto": "Texto alemán de Er laßt die Hand küssen (Gesammelte Schriften, tomo II, Berlín, Paetel, 1893), según Project Gutenberg, cotejado con Projekt Gutenberg-DE (dominio público)", "url": "https://www.gutenberg.org/ebooks/79749"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/er-lasst-die-hand-kussen"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original alemán, íntegra, con unas pocas notas. Preparada con ayuda de inteligencia artificial y cotejada con el texto alemán.", "en": "A Proyecto Fénix translation made directly from the German original, complete, with a few notes. Prepared with the help of artificial intelligence and checked against the German text."},
+      parecidos: ["leskov-el-collar-de-perlas", "tolstoi-la-vela", "stifter-brigitta"]
+    },
+    {
       id: "stifter-la-carpeta-de-mi-bisabuelo",
       titulo: "La carpeta de mi bisabuelo",
       autor: "Adalbert Stifter",
