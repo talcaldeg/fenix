@@ -1,0 +1,3 @@
+Ángel Pino empieza por contar un sentido que no figura entre los cinco de rigor: el del comercio. Lo busca en el camino, bajo una higuera; luego en Santiago, donde las familias se regalan gatos; y, por último, en el entretecho de un hotel de Valparaíso. De esas escenas sale una pregunta que la crónica no zanja: por qué alguien pone precio a lo que otro da por nada.
+
+El quique es un pequeño mamífero carnívoro. «Estar como un quique» es la expresión de mal genio a la que recurre el autor. Sus afirmaciones sobre los hábitos del animal, el reparto del comercio y los habitantes del campo pertenecen al retrato humorístico de su época.

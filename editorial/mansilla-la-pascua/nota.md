@@ -1,0 +1,3 @@
+Aquí «Pascua» quiere decir Navidad. Mansilla trata de distintas costumbres en Estados Unidos, Inglaterra y Francia: el árbol con juguetes, las castañas al fuego y la misa de medianoche. Cuando pasa al recuerdo de Isabel II en París, la celebración cambia de tono: la autora se acuerda de Mercedes de Orleans, a quien había visto allí con el futuro Alfonso XII.
+
+La crónica lleva al pie la fecha del 25 de diciembre de 1879. Esta edición sigue el texto recogido en Cuentos; conserva la dedicatoria a Eda y Manuel, el epígrafe y la fecha. En el prólogo del volumen, Mansilla se refiere a la pieza como «La Pascua». Las palabras en inglés, incluso la grafía «Christmass» del impreso, se han conservado.

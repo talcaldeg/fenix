@@ -1,0 +1,3 @@
+El príncipe Ludwig espera conocer algo de Estados Unidos y en todas partes le tienen preparada una función. En el Capitolio de un estado, los colocadores de alfombras anuncian una huelga el mismo día de la visita. Lo que el príncipe acaba viendo no se parece a lo que habían puesto en el programa.
+
+En el cuento, «América» designa Estados Unidos. El «llamamiento macedonio» alude a la petición de auxilio que san Pablo oye en una visión (Hch 16, 9); la referencia a Boswell evoca al biógrafo que supo recoger las conversaciones de Samuel Johnson. Se conservan las horas tal como las cuentan los personajes: Bruner calcula primero una llegada antes de las dos y luego asegura que el tren no podrá llegar antes de las tres.

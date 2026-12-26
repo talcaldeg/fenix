@@ -1,0 +1,5 @@
+Esta edición reproduce *Elevación (Nuevos poemas)*, de Amado Nervo, a partir del texto de la Biblioteca Virtual Miguel de Cervantes, que registra la edición de Madrid, Tipografía Artística, 1917. Los textos se escribieron entre 1914 y 1916. Se cotejaron el índice y pasajes con el facsímil de la segunda edición de Editorial Tor, Buenos Aires, cuya portada no indica año.
+
+Se incluyeron las 66 entradas del índice, los cortes de verso y las separaciones de estrofas, los epígrafes, las fechas impresas y la nota que remite al *Fausto*. Los sangrados especiales del testigo se simplificaron para pantallas estrechas. La edición se preparó con ayuda de inteligencia artificial y se revisó contra las fuentes.
+
+La cubierta reproduce el grabado *Viento del sur, cielo despejado*, o *Fuji rojo*, de Katsushika Hokusai, hacia 1830–1832, Metropolitan Museum of Art, JP2960. Es una imagen de contexto, no una ilustración del libro de Nervo. El texto y el grabado son de dominio público. Edición digital de Proyecto Fénix, 2026, bajo CC BY-NC-SA 4.0.

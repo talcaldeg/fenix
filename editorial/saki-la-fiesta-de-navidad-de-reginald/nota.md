@@ -1,0 +1,3 @@
+Reginald sobrevive a una Navidad en casa de los Babwold haciendo lo que mejor sabe hacer: cambiar el juego en mitad de la partida. La alegría de una fiesta británica se mide aquí en farolillos, chocolate y el grado de irritación del anfitrión.
+
+Un *durbar* era una recepción ceremonial vinculada a las cortes de la India; aquí importa la solemnidad del símil. *Al final del pasillo* remite a un relato de Kipling y sirve además de respuesta literal en el juego. Las lombrices de la Toscana pertenecen a la confusión de la señora Babwold. El *Boxing Day* del final es el día siguiente a Navidad. El último sobresalto es una broma cruel de Reginald, narrada como sátira de su conducta, no como recomendación.

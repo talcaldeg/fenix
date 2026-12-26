@@ -1,0 +1,3 @@
+En vez de llenarlo de proyectos, esta carta propone celebrar el Centenario chileno con un certamen de pintura y escultura. A partir de ahí, Ángel Pino imagina cómo sería una exposición que tuviera mucho que decir sobre lo que fuimos y lo que querríamos ser, pero nada sobre el momento en que se escribe.
+
+La exposición del «75» es la Internacional de 1875 en la Quinta Normal. Las colpas son trozos de mineral; Arqueros, Chañarcillo y Caracoles evocan la minería de plata del siglo XIX. La crónica está recogida en Páginas de Ángel Pino (1917), pero habla desde antes de la celebración del Centenario.

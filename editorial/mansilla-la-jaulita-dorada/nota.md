@@ -1,0 +1,3 @@
+En un almacén de la calle de la Victoria, una jaulita de alambres dorados oye el ir y venir de los compradores. Camilo, que solo puede pasarle el plumero, es el único que se queda mirándola. La jaulita, en cambio, tiene ya una idea bastante precisa del compañero que quiere.
+
+El relato abre Cuentos, de Eduarda Mansilla de García. La portada del volumen da 1880, el prólogo se fecha en 1881 y la autora firma el cuento en Buenos Aires el 22 de octubre de 1879. Los «retretes» del relato son los pequeños compartimentos de la jaula que guardan sus tacitas. «Delph» es la forma con que el impreso nombra la procedencia de la porcelana.

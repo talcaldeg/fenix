@@ -1,0 +1,3 @@
+El abedul junto a la casa de los Lynn conserva una inclinación que ya no le hace falta: creció entre otros abedules y todavía guarda la forma que le dejaron. Al otro lado del campo, Joseph ha decidido trasladar la casa donde nació. Desde el camino, cree, Sarah tendrá algo que mirar.
+
+Este es el segundo relato de Six Trees (1903). El libro da a cada árbol algo de la historia de las personas que viven cerca. El abedul se trata como femenino en inglés; el castellano mantiene el género del nombre común, sin quitarle ni las hermanas ni la memoria de haber vivido con ellas. Los giros orales distinguen el habla de los personajes sin trasladarlos a una región hispanohablante.

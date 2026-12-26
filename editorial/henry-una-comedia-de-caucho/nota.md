@@ -1,0 +1,3 @@
+En este cuento, estirar el cuello para mirar un accidente es casi una profesión. *To rubber* nombra aquí ese vicio del mirón; *rubber* es también el caucho. O. Henry explota los dos sentidos cada vez que puede, desde el nombre que le da a Nueva York hasta la planta en que germina el amor de William y Violet.
+
+La traducción reserva «cuellos elásticos» para la tribu y conserva el caucho como material y como chiste. El remate inglés modifica un refrán sobre lo que siempre termina por salir a la luz; en castellano, lo que acaba por asomar es el cuello. Las desgracias que reúnen a los mirones son el blanco de la sátira, no un motivo para admirarlos.

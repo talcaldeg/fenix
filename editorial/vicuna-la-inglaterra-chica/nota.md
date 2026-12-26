@@ -1,0 +1,5 @@
+El ensayo está fechado en Santiago en noviembre de 1876. Esta edición reproduce el texto de [Relaciones históricas, segunda serie](https://www.memoriachilena.gob.cl/602/w3-article-86628.html), editada por Rafael Jover en 1878, pp. [613] a 647. Incluye la portadilla, la dedicatoria a Ruperto S. Rubio, la correspondencia reproducida por el autor, la sentencia del consejo de guerra y las cinco notas.
+
+Se han mantenido la ortografía histórica y las variantes del ejemplar, con tildes de lectura y cortes de caja regularizados. En el relato y los oficios el sarjento se llama José María Muñoz; en p. 645 el autor escribe González. La nota de la sentencia en p. 642 lleva la fecha impresa 22 de octubre de 1876, aunque el proceso se sitúa en 1827. El segundo oficio de Lastra, fechado el 11 de setiembre de 1827, dice «ayer» donde el relato y el primer oficio indican el domingo 9. Se preservan esas diferencias. El brindis de Nugent no se presenta como el acto formal de reconocimiento: ese vínculo es la interpretación de Vicuña Mackenna.
+
+El original está en dominio público. La preparación digital se hizo con ayuda de inteligencia artificial y se revisó contra el facsímil.

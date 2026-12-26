@@ -1,0 +1,3 @@
+Marcial González pronunció este discurso cuando se instaló en Santiago la Sociedad de Instrucción Primaria, el 17 de julio de 1856. Su intervención es distinta de la que pronunció Miguel Luis Amunátegui en el mismo acto. González defiende abrir la instrucción a quienes no han tenido acceso a ella y explica por qué una asociación ciudadana puede colaborar con el Estado.
+
+Esta edición sigue la reproducción de José A. Alfonso de 1937, conservada en la Biblioteca Nacional de Chile. Se reproduce el discurso completo, no el aviso posterior de la Junta Directiva. Se usó inteligencia artificial como apoyo y se cotejó el texto contra las tres hojas correspondientes. Se corrigieron dos erratas claras del testigo: «a as» y «espoas». El retrato de portada corresponde al orador.

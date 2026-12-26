@@ -1,0 +1,3 @@
+En mayo de 1864, el arzobispo Rafael Valentín Valdivieso volvió por escrito sobre el incendio que había destruido la iglesia de la Compañía en diciembre. Su pastoral empieza con el duelo, discute quién podía fijar las reglas del culto y termina con cuatro disposiciones para levantar otra iglesia, dedicada al Salvador del mundo.
+
+Se reproduce el impreso santiaguino de 1864, desde la salutación hasta las firmas y con las once notas originales. Se conservan sus grafías chilenas y sus citas en latín, con tildes modernas y correcciones de erratas claras. Las afirmaciones doctrinales y la descripción de los hechos son del autor. Las disposiciones indican lo que ordenó entonces, no lo que efectivamente se construyó ni la normativa de hoy.

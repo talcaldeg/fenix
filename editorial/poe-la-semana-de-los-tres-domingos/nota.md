@@ -1,0 +1,5 @@
+Esta edición sigue el [impreso madrileño de 1857](https://commons.wikimedia.org/wiki/File:El_Museo_universal._15-2-1857.pdf), pp. 22–23, con grafía y puntuación actualizadas. No es una nueva traducción de [*Three Sundays in a Week*](https://www.eapoe.org/works/tales/sundyb.htm). El relato aparece sin firma al pie; [GICES XIX](https://gicesxix.uab.cat/showCuento.php?idCuento=1029) atribuye la adaptación a Nemesio Fernández Cuesta. Juan Gabriel López Guix documentó la mediación de la versión francesa de Léon de Wailly y una traducción castellana anterior de otro cuento de Poe, publicada en París en 1853. Se conservan los nombres hispanizados, la canción y el diálogo con nombres de personajes.
+
+Las cuentas de los capitanes suponen que cada tripulación mantiene su propio calendario durante la circunnavegación. No son una descripción de las convenciones modernas de cambio de fecha.
+
+Texto histórico de dominio público. Edición digital de Proyecto Fénix (normalización, traducción de Twain, notas y cubiertas) CC BY-NC-SA 4.0.

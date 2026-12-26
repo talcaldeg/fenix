@@ -1,0 +1,3 @@
+La obra apareció por entregas en [*El Correo Literario*](https://www.memoriachilena.gob.cl/602/w3-article-3379.html) en 1858. Los tres actos se reproducen según el [ejemplar de Zig-Zag de 1956](https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0048942.pdf), sin el prólogo ni los otros textos de la recopilación. Se contrastaron la apertura, varios pasajes y el cierre con el folletín. La firma y la indicación «Fin» proceden de su última entrega. Se actualizan grafía y puntuación, sin borrar los giros de época ni la jerga minera.
+
+Original de dominio público. Edición digital de Proyecto Fénix, CC BY-NC-SA 4.0.

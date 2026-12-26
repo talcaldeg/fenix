@@ -1,0 +1,3 @@
+En mayo de 1877 el semanario La Mujer reivindicaba la «rejeneración i emancipación de la mujer». Su redactora abre este editorial con la caricatura de lo que, según sus detractores, sucedería si alguien la escuchara. Luego explica la primera parte de la divisa: la educación como forma de conquistar igualdad de facultades.
+
+Se reproduce el editorial completo del 26 de mayo de 1877, no la revista semanal de Safo ni el artículo que sigue en la misma plana. El último párrafo anuncia otra discusión, la de la emancipación, para el número siguiente. La frase «Sed perfecto como mi padre es perfecto» se mantiene tal como figura en el impreso; remite a Mateo 5,48.

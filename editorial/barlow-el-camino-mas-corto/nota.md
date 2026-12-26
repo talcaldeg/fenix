@@ -1,0 +1,3 @@
+Jane Barlow empieza por una contrariedad menor: un inspector sale a pescar y un vecino lo para en un puente. Para entender por qué Hugh Christie no aparta los ojos del río, el lector tiene que oír con el inspector la historia de la noche anterior. A Barlow le basta una luz que se ve desde lejos para que el mismo paisaje signifique dos cosas distintas.
+
+El texto se tradujo íntegro a partir de A Creel of Irish Stories (Methuen, 1897). «Hospicio de Shrole» traduce Shrole Union y, según el pasaje, «el hospicio» traduce the House: se habla de una institución de asistencia a pobres, no de un hospital moderno. La voz de Hugh conserva sus repeticiones y rodeos, sin vestirlo con el habla de una región hispana.

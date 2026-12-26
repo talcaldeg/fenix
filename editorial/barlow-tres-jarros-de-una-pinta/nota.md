@@ -1,0 +1,3 @@
+Bill Duffy mide en pintas lo que vende, aunque un caballo le ha estropeado el jarro que le sirve de medida. Jane Barlow deja que un solo objeto revele tanto las penurias de la costa de Dublín como las maneras en que Bill se las arregla con su conciencia.
+
+El cuento apareció en A Creel of Irish Stories (1897). La pinta y el cuarto de galón se mantienen porque importan en una escena de compraventa. La voz rural de los personajes se reproduce con giros orales, no con faltas ortográficas inventadas. La narradora del siglo XIX usa estereotipos al retratar a los hojalateros ambulantes y al hacer una comparación con los pies negros; se conservan como parte de su voz histórica, no como descripciones de esas comunidades.

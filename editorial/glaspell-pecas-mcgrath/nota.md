@@ -1,0 +1,3 @@
+Todos miran al gobernador cuando quieren saber qué sucede en el Capitolio. El chico del ascensor, más conocido como Pecas que por su nombre, oye conversaciones que no llegan al salón de sesiones. Y, un día, advierte que tendrá que tomar una decisión antes de que el ascensor llegue arriba.
+
+El capítulo IV de Lifted Masks se traduce aquí por entero. El Capitolio es estatal, no el de Washington: tiene su propio gobernador y su propia legislatura. El proyecto de Kelley trata de los impuestos de los ferrocarriles y sirve a Glaspell para poner a prueba las convicciones de todos, incluidas las de quienes se presentan como reformistas.

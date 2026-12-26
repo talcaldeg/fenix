@@ -1,0 +1,3 @@
+Ángel Pino, seudónimo de Joaquín Díaz Garcés, comienza con la solemnidad de quien quiere enseñar a cultivar un macetero. Termina preguntándose por qué unas tierras no valen nada hasta que el dueño consigue que pase un ferrocarril por ellas. La [Biblioteca Nacional de Chile](https://www.memoriachilena.gob.cl/602/w3-article-93927.html) destaca precisamente la relación entre el ferrocarril y el precio de los fundos en esta crónica.
+
+Un *rulo* es un terreno que no recibe riego artificial; una *vega*, un terreno húmedo. El año de la edición, 1917, no se presenta como fecha de primera publicación. Las recomendaciones disparatadas y los ejemplos de engaño son parte de la sátira, no consejos sobre cultivos ni alimentos.

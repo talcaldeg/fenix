@@ -1,0 +1,3 @@
+En esta sátira, la junta de una parroquia decide asuntos tan concretos como pavimentar una calle. Se reúne, sin embargo, con toda la solemnidad de la Cámara de los Comunes. Dickens escucha lo que se dice cuando surge un problema de salubridad y lo que sucede cuando alguien decide que el verdadero problema es su honor.
+
+Una vestry podía ser el órgano de gobierno local de una parroquia inglesa; aquí no se trata de un consejo pastoral. John Bull es una figura que representa al inglés de carácter pretendidamente típico. La alusión a la antigua Roma remite a Tito Livio (V, 41), y la del francés del señor Miller, a un viejo chiste sobre un hombre que, por hablar mal el inglés, parece pedir que no lo rescaten.

@@ -1,0 +1,3 @@
+Pablo baja con su padre sin comprender por qué ese paseo le durará todo el día. En la mina, los ruidos llegan de lejos y a veces es imposible adivinar de dónde vienen. Una compuerta, que parece no tener mayor importancia para quienes la cruzan, se vuelve el centro de la vida de quienes deben abrirla cada vez que pasa una corrida.
+
+El cuento se reproduce según la primera edición de Sub terra (1904), con tildes y presentación del diálogo actualizadas. Se conservan usos chilenos de la época, como la «i» copulativa y palabras como «jeneraciones» o «mui». Aquí, «corrida» es el tren de la mina; «pique», el pozo vertical de acceso, y «barretero», el minero que arranca el mineral.

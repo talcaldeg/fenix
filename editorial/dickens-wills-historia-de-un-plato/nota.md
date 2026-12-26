@@ -1,0 +1,3 @@
+La posada es tan monótona que el viajero acaba prestándole atención al plato de la cena. Y el plato, que tiene mucho mejor cuento que el camarero, le refresca la memoria sobre lo que vio el día anterior en los talleres de Copeland. Pasamos así de una mesa triste al ruido de los tamices, los hornos y los tornos, sin abandonar del todo el comedor.
+
+La guía Bradshaw era una guía ferroviaria, y la amenaza de enloquecer leyéndola viene prestada de El rey Lear. El «dibujo del sauce» es el conocido motivo azul de la loza inglesa. El título inglés alude a un artículo periodístico, pero también al plato que se hace cargo del relato. «Historia de un plato» conserva ese segundo sentido. «Dodo» es el nombre que Dickens da a su posada, no el nombre comercial del establecimiento.

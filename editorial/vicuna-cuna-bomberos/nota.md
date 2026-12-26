@@ -1,0 +1,3 @@
+En diciembre de 1863, después del incendio de la iglesia de la Compañía, un aviso de José Luis Claro convocó a los vecinos que quisieran formar una compañía de bomberos. Vicuña Mackenna, que más tarde ingresó a la Tercera, cuenta cómo se reunieron aquellos primeros voluntarios y qué lugar tuvieron Enrique Meiggs y Wenceslao Vidal. Su relato conserva el aviso, la nómina de la Compañía del Poniente y un boletín de prensa sobre el incendio de las Agustinas.
+
+Se reproduce el texto de El Bombero Ilustrado de 1913, no un ejemplar del folletín de 1883. Se regularizan tildes y signos y se anotan discrepancias de fechas y nombres sin ajustar retrospectivamente el relato. Entre ellas, el acta fundacional fecha la constitución el 20 de diciembre de 1863 y la reimpresión dice 21.

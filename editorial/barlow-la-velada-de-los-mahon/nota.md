@@ -1,0 +1,3 @@
+En Killymeen, a la *soirée* se la llama *surree*: no es una fiesta de salón, sino un baile en una cocina al que se entra por un chelín la pareja. Las *kaleys* son reuniones de vecinos junto al fuego. Barlow distingue ambas diversiones y bromea también con el vocabulario médico que Rose ha oído mal. «Plusería-neumonía» reproduce esa deformación; no nombra una enfermedad real.
+
+La traducción conserva el ritmo de las voces y sus repeticiones sin atribuirles artificialmente un dialecto español. Incluye la adivinanza de cuatro versos y la última observación del narrador, que vuelve sobre lo ocurrido después del baile.

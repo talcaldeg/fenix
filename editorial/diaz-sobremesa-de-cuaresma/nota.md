@@ -1,0 +1,3 @@
+El protagonista de esta sobremesa es un hombre que lleva ají, pimienta y aceite en el chaleco para no tener que depender del aliño ajeno. Su queja por la Cuaresma hace que Ángel Pino repase lo que servían en las casas chilenas y qué significaba, en la práctica, privarse de la carne.
+
+El cochayuyo y el luche son algas comestibles; la alcuza, un recipiente para el aceite. Las costumbres, ideas médicas y mordacidades sobre el aspecto físico son las del cronista y sus personajes, no consejos ni reglas vigentes. La crónica se recoge en Páginas de Ángel Pino (1917); ese es el año de la edición, no necesariamente el de su escritura.

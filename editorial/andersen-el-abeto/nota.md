@@ -1,0 +1,3 @@
+El relato se publicó el 21 de diciembre de 1844 en el segundo cuaderno de *Nye Eventyr*, fechado 1845. Se tradujo el [texto danés](https://tekstnet.dk/books/andersen-hc_grantraeet/) y se cotejó el [otro testigo digital](https://da.wikisource.org/wiki/Grantr%C3%A6et). Algunas unidades largas se separaron en párrafos para la lectura; no se omitieron escenas ni se cambió el desenlace. Se conservan los nombres Ivede-Avede y Klumpe-Dumpe, los personajes de los cuentos que el niño puede oír esa noche.
+
+Original e ilustración de dominio público. Traducción y edición digital de Proyecto Fénix CC BY-NC-SA 4.0.

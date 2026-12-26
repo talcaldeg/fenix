@@ -1,0 +1,3 @@
+A los cuatro capitanes no les basta con encontrar dónde cenar. Una vez servidos, quieren que la dueña de casa escuche cuanto les ha pasado en el mar. Dorcas admira su imaginación; la viuda Ducket les contesta del modo que solo ella encuentra apropiado.
+
+En tiempos de Stockton, Mary Wilkins era conocida por sus relatos de la vida de Nueva Inglaterra; hoy se la cita habitualmente como Mary E. Wilkins Freeman. Las dos láminas proceden del volumen ilustrado de 1897. Los disparates marineros, incluso los que la viuda cuenta con mayor aplomo, son parte del chiste y no consejos para afrontar una tormenta.

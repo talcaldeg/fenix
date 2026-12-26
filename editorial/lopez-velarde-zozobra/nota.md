@@ -1,0 +1,5 @@
+Esta edición reproduce los cuarenta poemas de Ramón López Velarde incluidos en *Zozobra*, según el texto de la Biblioteca Virtual Miguel de Cervantes basado en la edición de México Moderno, México, 1919. Conserva el orden, los versos, las estrofas y las dedicatorias de los poemas.
+
+Se distingue el corpus de López Velarde del [soneto preliminar «A Ramón López Velarde»](https://www.cervantesvirtual.com/portales/asociacion_internacional_de_hispanistas/obra-visor/zozobra-poemas/html/18050c03-c5dc-4c2a-a9b9-9a1ca0ab0dd4_2.html), firmado por Rafael López y fechado en 1917. No se reproduce ese texto ajeno. Esta edición digital no es un facsímil de todos los preliminares. El texto se preparó con ayuda de inteligencia artificial y se colacionó con el testigo institucional.
+
+La cubierta es *Dos hombres contemplando la luna*, de Caspar David Friedrich, Metropolitan Museum of Art, 2000.51. Es una imagen de contexto, no del impreso. Los poemas de Ramón López Velarde y la pintura histórica son de dominio público. Edición digital de Proyecto Fénix, 2026, bajo CC BY-NC-SA 4.0.

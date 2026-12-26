@@ -1,0 +1,3 @@
+Agnes Repplier vuelve del revés una pregunta frecuente en su época: en lugar de enumerar los libros que la formaron para bien, ensaya el agradecimiento que, según ella, merecen los que la torcieron. Empieza por su silabario y termina por poner a prueba el paso de una novela a una conclusión política.
+
+La Decimotercera Enmienda a la Constitución estadounidense abolió la esclavitud, salvo como castigo por delito tras condena. La narradora lleva al absurdo la idea de que una institución deba juzgarse por las cualidades que una novela atribuye a sus personajes. El pasaje se traduce íntegro. Su ironía no borra los estereotipos raciales de la época ni convierte las afirmaciones del relato en hechos.

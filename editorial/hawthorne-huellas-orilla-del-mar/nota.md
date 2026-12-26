@@ -1,0 +1,3 @@
+Su plan es vivir un día de la orilla, el mar y el cielo. Sin embargo, apenas llega a la playa, Hawthorne nos toma del brazo y nos pide que caminemos con él. La contradicción importa: ni el narrador está tan solo como piensa ni el paseo vale menos por acabar en una mesa compartida.
+
+El Viejo Marinero es el del poema de Samuel Taylor Coleridge. El orador ateniense alude a Demóstenes; Catay es el nombre histórico con que en Europa se conoció a China. Los «cinco dedos» son estrellas de mar. Se conserva el contraste entre el primer almuerzo, que el narrador llama un festín, y la cena que desde el peñasco le parece irresistible.

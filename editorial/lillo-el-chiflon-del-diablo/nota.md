@@ -1,0 +1,3 @@
+«Aquí no se obliga a nadie», dice el capataz después de dejar a dos barreteros sin trabajo. Pero en la mina hay dos vacantes y fuera de la mina hay hambre. Lillo empieza por esa conversación y luego sigue a María de los Ánjeles, que espera noticias de su hijo.
+
+Se reproduce la primera edición de Sub terra (1904). La de 1917 revisó este cuento; aquí no se mezclan las versiones. Un pique es el pozo vertical de la mina y la jaula es el ascensor que lo recorre. Los tantos que llevan los obreros identifican de quién procede la carga. «Shylok», en la grafía del libro, alude al prestamista Shylock de El mercader de Venecia.

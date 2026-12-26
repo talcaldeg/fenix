@@ -1,0 +1,3 @@
+El poema sigue un día de Navidad desde el amanecer al anochecer. Quienes hablan son británicos expatriados en la India colonial; la imagen de la «madrastra» y el uso de «casta» pertenecen a esa voz, no se presentan como descripción neutral de la India.
+
+Un *ghat* es un acceso escalonado al agua. Aquí el humo y la comitiva sitúan el episodio en un contexto funerario. Rama es la figura divina invocada por los que acompañan al muerto. El poema contrapone su canto y un villancico cristiano, sin que ninguno borre al otro. La traducción conserva los cinco grupos estróficos del impreso de 1899, sin imponer rima nueva.

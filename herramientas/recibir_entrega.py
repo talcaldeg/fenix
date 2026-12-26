@@ -250,7 +250,10 @@ def ya_publicado(f: dict) -> bool:
     if not f.get("versionDe"):
         return tramo_ficha(t, f["id"]) is not None
     tr = tramo_ficha(t, f["versionDe"])
-    return bool(tr) and re.search(rf'\n        "?{f["idioma"]}"?: ', t[tr[0]:tr[1]]) is not None
+    # Solo dentro de `versiones`: el resumen también trae «en:» con la misma sangría y daba por publicada
+    # una versión que no existía (Introduction to the Devout Life, 26-dic-2026).
+    vs = tr and re.search(r'\n      "?versiones"?: \{(.*)', t[tr[0]:tr[1]], re.S)
+    return bool(vs) and re.search(rf'(?:\n        |^ ?)"?{f["idioma"]}"?: ', vs.group(1)) is not None
 
 
 def agregar_version(t: str, f: dict, v: dict, deshacer: list | None = None) -> str:

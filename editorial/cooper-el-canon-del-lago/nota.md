@@ -1,0 +1,3 @@
+Cooper publicó este cuento en 1850. La traducción abarca el cuerpo entero de la narración según la transcripción de Project Gutenberg, sin agregar el prólogo ni las glosas de su editor. El sobrenombre del tronco procede de una leyenda cristiana históricamente usada contra los judíos. En la escena, el joven séneca rechaza expresamente ese nombre y da al tronco otro. La narración de Cooper pone una fábula política en boca de ese personaje; no documenta por sí sola el origen de la tradición ni resuelve la causa del estruendo.
+
+Texto original de dominio público. Traducción, edición y cubierta de Proyecto Fénix CC BY-NC-SA 4.0.

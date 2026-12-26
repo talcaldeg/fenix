@@ -1,0 +1,3 @@
+Una noche de lluvia, un joven cruza Nueva York en busca de una cama que pueda pagar. Su guía, un hombre que tiene facha de asesino y voz de cachorro suplicante, lo conduce a una pensión. Allí, y después ante un tazón de café, la ciudad se le va haciendo irreconocible al joven.
+
+Se traduce el relato íntegro de la edición londinense de 1898, que atribuye su procedencia al Press de Nueva York. El habla coloquial intenta conservar el contraste con el narrador, sin trasladar a los personajes a una región del mundo hispanohablante. Dos cumplidos del compañero asocian en inglés la blancura con la honradez; en castellano se traduce su sentido idiomático. Sus palabras posteriores sobre los trabajadores negros conservan el prejuicio que expresa el personaje.

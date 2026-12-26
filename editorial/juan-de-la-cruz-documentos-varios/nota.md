@@ -1,0 +1,7 @@
+Los doce textos de este volumen corresponden a la sección «Documentos varios» de las *Obras de San Juan de la Cruz*, editadas por Silverio de Santa Teresa en Burgos en 1931, tomo IV de las obras y XIII de la Biblioteca Mística Carmelitana, páginas 295 a 305. Se conserva su orden. Esta sección no pretende reunir todos los documentos carmelitanos conservados ni se presenta como un libro compuesto por san Juan.
+
+El dictamen espiritual se transmite por el historiador Jerónimo de San José. En las piezas de gobierno se conservan las firmas impresas. La relación de Málaga fue escrita por fray Diego de la Concepción y lleva también la firma de fray Juan; la confirmación de Valencia, transmitida sin su comienzo, fue escrita por el secretario fray Gregorio de San Angelo y firmada por ambos. En la licencia de diciembre de 1585 se identifica Sevilla por el cuerpo de la pieza y por el índice, aunque el encabezado impreso dice «las Descalzas de Caravaca».
+
+El texto se preparó con ayuda de inteligencia artificial y se cotejó con el facsímil. Se abreviaron las rúbricas editoriales para el índice y se regularizaron acentos, puntuación, mayúsculas y algunas grafías, sin hacer desaparecer los vacíos del testimonio. No se reproduce el aparato de Silverio. Las referencias bíblicas de la primera pieza se indican como notas de esta edición.
+
+Los documentos del siglo XVI son de dominio público. Esta edición digital de Proyecto Fénix, 2026, se puede copiar y difundir libremente. Edición al cuidado de Tomás Alcalde.

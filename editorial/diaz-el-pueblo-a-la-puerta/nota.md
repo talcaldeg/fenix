@@ -1,0 +1,3 @@
+Nueve cajistas, los tipógrafos que componían a mano las páginas de un periódico, reclaman el sueldo que no les han pagado. Ángel Pino intercala pasajes de su carta a El Mercurio y luego imagina una escena en la otra redacción: el director dicta una arenga en defensa del pueblo justo cuando sus propios trabajadores llaman a la puerta.
+
+La Biblioteca Nacional documenta la presencia de Luis Emilio Recabarren en el comienzo de La Reforma, periódico obrero de Santiago que circuló entre 1906 y 1908. La expresión «diario anarquista» y el retrato de Franco Zubicueta son de Díaz Garcés; el diálogo final es una sátira, no un acta del encuentro ni prueba independiente de los hechos.

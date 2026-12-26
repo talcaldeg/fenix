@@ -1,0 +1,5 @@
+El padre Jerónimo Gracián pidió a Santa Teresa que pusiera por escrito cómo visitar los conventos de las carmelitas descalzas. Ella reunió consejos sobre la elección de prioras, la recepción de novicias, los gastos, la clausura y la manera de escuchar a las religiosas.
+
+Esta edición digital reproduce íntegro el texto de la autora en *Escritos de Santa Teresa*, tomo I, editado por Vicente de la Fuente (Madrid, M. Rivadeneyra, 1861, pp. 293-299). Excluye el preámbulo de De la Fuente, el prólogo de fray Alonso de Jesús María y las notas ajenas a Teresa. Una nota identifica un añadido marginal de Teresa que el editor de 1861 transcribió. El rótulo «Súplica final» solo da acceso en el índice al último párrafo, separado por un filete en el impreso.
+
+Se han actualizado la acentuación y la puntuación tipográfica. Se conservan la sintaxis y voces de la fuente, como «perlado», «monesterio» y «ansí», y las cursivas que señalan el subrayado de la autora. La edición se preparó con ayuda de inteligencia artificial.

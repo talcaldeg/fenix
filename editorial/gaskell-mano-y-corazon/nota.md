@@ -1,0 +1,3 @@
+Tom Fletcher tiene ocho años cuando le dice a su madre que le gustaría tener mucho dinero. Ella le propone un experimento de un día: a ver qué puede hacer por los demás sin gastar nada. Mucho de lo que aprende en las calles de su barrio vuelve a servirle al año siguiente, cuando se muda a casa de sus tíos.
+
+El relato salió primero por entregas en 1849. Se traduce aquí según el volumen londinense de 1865. Las palabras que Tom lee junto a su madre remiten a Mateo 6,3; el lema de la jornada, a Hechos 3,6. El relato alude también a los salmos 68 y 84. La hiedra terrestre lleva en el original un nombre popular inglés, Robin-run-in-the-hedge. Los castigos domésticos y cuidados sencillos aparecen como se narraban en el siglo XIX, no como recomendaciones.

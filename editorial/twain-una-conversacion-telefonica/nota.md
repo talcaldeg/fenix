@@ -1,0 +1,3 @@
+Traducción íntegra del [impreso de *The Atlantic Monthly*](https://ocw.mit.edu/courses/cms-407-media-and-methods-sound-fall-2012/resources/mitcms_407f12_twain/), de junio de 1880. En aquella llamada era preciso pedir a una operadora que conectara las casas. Conservamos las pausas, las indicaciones de voz y el final con los adioses repetidos; no se ha inventado ninguna respuesta del otro extremo. El Deuteronomio no tiene un capítulo cuarenta y nueve: la cita disparatada forma parte de la conversación del relato.
+
+Texto histórico de dominio público. Edición digital de Proyecto Fénix (normalización, traducción de Twain, notas y cubiertas) CC BY-NC-SA 4.0.

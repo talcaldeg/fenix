@@ -1,0 +1,3 @@
+Hawthorne sitúa su cuento en el desfiladero que hoy se conoce como Crawford Notch, en las Montañas Blancas de Nuevo Hampshire. La tradición local sobre la familia Willey dio pie a la historia; el viajero y la conversación junto al fuego forman parte del cuento. El [folleto de New Hampshire State Parks](https://www.nhstateparks.org/getmedia/cb5e412f-8c0a-45b8-b0ff-362cea4e52e7/Crawford-Notch-History-and-the-Willey-Family-Story.pdf#page=2) permite separar la tradición histórica del relato literario.
+
+*Heart’s-ease* es un nombre inglés del pensamiento y significa literalmente alivio del corazón. Se ha traducido «hierba del consuelo» para conservar el sentido que toma al describir a la familia. Se traduce el cuento íntegro de 1851, no una adaptación ni el volumen entero.

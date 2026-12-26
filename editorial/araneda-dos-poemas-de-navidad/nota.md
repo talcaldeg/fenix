@@ -1,0 +1,3 @@
+En una misma hoja de la Lira Popular, Rosa Araneda puso una Nochebuena en la Alameda de las Delicias y otra en el pesebre de Belén. En la primera se come fruta de verano, se brinda y se baila; en la segunda, el gallo anuncia el nacimiento.
+
+La Biblioteca Nacional fecha el pliego hacia 1894. Esta edición reúne solo las dos composiciones navideñas, de las seis que trae el impreso. Cada una abre con una cuarteta, seguida de cuatro décimas que retoman sus versos y una quinta de despedida. Se respetan la escritura de época y las particularidades de la hoja, incluido «su amores» en la cuarta décima del primer poema. Solo se actualizaron algunas tildes; la transcripción de base conserva las grafías del impreso.

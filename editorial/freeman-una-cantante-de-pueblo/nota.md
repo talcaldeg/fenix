@@ -1,0 +1,3 @@
+El coro ha encontrado una voz más joven y el pueblo da por terminado el asunto. Candace Whitcomb no. Las ventanas de la iglesia están abiertas, y también la ventana que da al órgano de su salón. A partir de ahí, una decisión de los encargados del coro se convierte en una conversación que no todos quieren tener.
+
+La traducción conserva los titubeos del pastor y la franqueza de Candace sin atribuirles un dialecto de otro país. El título del himno que Alma canta al final se vierte literalmente; la última observación de Candace se refiere a la altura de una nota, no a que Alma cante demasiado despacio o en voz baja.

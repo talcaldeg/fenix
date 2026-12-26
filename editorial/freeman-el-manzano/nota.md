@@ -1,0 +1,3 @@
+En las afueras de una casa descuidada, un manzano florece como si no tuviera nada que ver con la opinión que el pueblo se ha hecho de sus dueños. Al otro lado del camino, Sarah Blake no soporta que una alfombra se quede sin sacudir ni que un peral conserve una rama inútil. Un pequeño accidente obliga a los vecinos a cruzar esa distancia varias veces en una tarde.
+
+El cuento cierra Six Trees (Harper & Brothers, 1903), una colección en que cada relato gira alrededor de un árbol distinto. Se conserva aquí el contraste entre la voz de la narradora y el inglés rural de los personajes mediante una oralidad discreta. Cuando los personajes hablan de Acción de Gracias, alternan la fiesta del calendario con el hecho de dar gracias, juego que importa para el cierre.

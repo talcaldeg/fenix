@@ -1,0 +1,3 @@
+Los cinco cuadros de este libro aparecieron juntos en Santiago en 1903, bajo la firma de Inocencio Conchalí, seudónimo de Daniel Riquelme. Van del hotel de veraneo a la puerta de una cárcel, de los recuerdos de campaña a la devoción de un soltero, y vuelven a la calle con una lista de molestias que la ciudad podría ahorrarse.
+
+La edición sigue el impreso de la Biblioteca Económica, publicado por la Imprenta Brasil. Conserva el título de época y grafías como «hoi», «mui», «hai» o «jiraba», con tildes y puntuación regularizadas para la lectura. Los anuncios y tarifas de las dos páginas sin numerar quedan en el facsímil de la Biblioteca Nacional, no en el cuerpo de las crónicas.
