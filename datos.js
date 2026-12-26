@@ -59603,6 +59603,28 @@ window.FENIX = {
       parecidos: ["george-eliot-silas-marner", "hardy-under-the-greenwood-tree", "gaskell-cousin-phillis"]
     },
     {
+      id: "storm-hans-und-heinz-kirch",
+      titulo: "Hans y Heinz Kirch",
+      autor: "Theodor Storm",
+      anio: "1882",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "En un pequeño puerto del Báltico, Hans Kirch ha llegado a capitán y a comerciante a fuerza de trabajo y de ahorrar cada moneda, y quiere que su hijo Heinz llegue todavía más alto. Pero el muchacho tiene el mismo orgullo que su padre. Una noche vuelve tarde a casa, se embarca al día siguiente y pasan los años sin que ninguno de los dos dé el primer paso. Cuando por fin regresa un hombre curtido por el mar, en el pueblo empiezan a preguntarse si de verdad es él.", "en": "In a small Baltic port, Hans Kirch has risen to captain and merchant through hard work and by saving every coin, and he wants his son Heinz to climb higher still. But the boy is as proud as his father. One night he comes home late, he sails the next day, and years go by without either of them taking the first step. When a weather-beaten man finally returns from the sea, the town begins to wonder whether it is really him."},
+      porque: {"es": "Es una parábola del hijo pródigo en la que el padre no sale al camino. Storm la cuenta con sobriedad, sin culpar a nadie del todo, y deja ver cuánto cuesta una puerta cerrada por orgullo. Se lee en una tarde y es de las historias que invitan a hacer una llamada pendiente.", "en": "It is a parable of the prodigal son in which the father does not go out to meet him. Storm tells it with restraint, without wholly blaming anyone, and shows how much a door closed out of pride can cost. It can be read in an afternoon, and it is the kind of story that makes you want to make a call you have been putting off."},
+      imagen: {"src": "img/portadas/storm-hans-und-heinz-kirch.jpg", "credito": {"es": "Caspar David Friedrich, «Las edades de la vida», h. 1834 (detalle)", "en": "Caspar David Friedrich, “The Stages of Life”, c. 1834 (detail)"}, "url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Die_Lebensstufen_(ca._1834).jpg"},
+      citas: [
+        "No, niña, su padre por lo visto no estaba en casa; el que estaba era el viejo Hans Kirch; pero para ese la carta era demasiado cara.",
+        "Ahora solo podemos rezar para que la carta no vuelva a quien la escribió; pero Dios no querrá cargarte con una culpa tan pesada.",
+        "Hans Kirch tenía mala suerte con la gente de pelo aún más blanco que el suyo: cuando debían hablar de Heinz, hablaban de sí mismos, y cuando podían hablar de cualquier otra cosa, hablaban de Heinz."
+      ],
+      archivos: {"epub": "libros/storm-hans-und-heinz-kirch.epub", "pdf": "libros/storm-hans-und-heinz-kirch.pdf"},
+      fuente: {"texto": "Texto alemán de Hans und Heinz Kirch, según Projekt Gutenberg-DE, cotejado y corregido con Sämtliche Werke, 1921 (dominio público)", "url": "https://projekt-gutenberg.org/authors/theodor-storm/books/hans-und-heinz-kirch/"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/hans-und-heinz-kirch"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original alemán, íntegra, con unas pocas notas sobre costumbres y expresiones. Preparada con ayuda de inteligencia artificial y cotejada con el texto alemán.", "en": "A Proyecto Fénix translation made directly from the German original, complete, with a few notes on customs and expressions. Prepared with the help of artificial intelligence and checked against the German text."},
+      parecidos: ["storm-el-jinete-del-caballo-blanco", "storm-immensee", "storm-pablo-el-titiritero"]
+    },
+    {
       id: "moerike-maler-nolten",
       titulo: "El pintor Nolten",
       autor: "Eduard Mörike",

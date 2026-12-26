@@ -1,0 +1,5 @@
+Esta traducción de Proyecto Fénix parte del texto alemán de *Hans und Heinz Kirch*, de Theodor Storm, según Projekt Gutenberg-DE, cotejado palabra por palabra con el de las obras completas del autor (*Sämtliche Werke*, edición de 1921). El cotejo permitió corregir unas sesenta erratas y omisiones de la versión digital. El relato apareció en 1882. Conocemos una traducción anterior al español, la de Miguel Vedda (Buenos Aires, 2007), que no se ha consultado.
+
+El texto se traduce íntegro. El original separa sus ocho partes solo con un espacio en blanco: los números son de esta edición. Storm no nombra el pueblo, pero suele reconocerse en él a Heiligenhafen, en la costa alemana del Báltico, frente a la isla de Fehmarn. Las notas que empiezan con «N. del E.» son de esta edición.
+
+La traducción se preparó con asistencia de inteligencia artificial y se cotejó con el original alemán. El texto de Theodor Storm es de dominio público. La traducción de Proyecto Fénix se publica con licencia CC BY-NC-SA 4.0.
