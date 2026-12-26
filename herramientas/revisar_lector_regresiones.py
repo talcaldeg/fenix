@@ -406,7 +406,10 @@ def verificar_hoja(nav, base):
         cuerpo += (f'<blockquote><p>Cantando en medio de las llamas<a href="#n{n}" class="noteref">{n}</a> del holocausto,<br/>'
                    f"¡ay, las muchachas, blancos lirios, ardieron!<br/>{frase}</p></blockquote>")
         notas += f'<p id="n{n}">{n}. Cf. Lv 1, 9-10 (el holocausto de corderos sin defecto, «de suave aroma»).</p>'
-    cap = ('<html xmlns="http://www.w3.org/1999/xhtml"><head><style>p{text-align:justify;margin:0 0 1em} '
+    # Tres notas que juntas pasan de una página: la caja salía del ancho de dos y tapaba el texto (Marmion, 26-dic-2026).
+    cuerpo += "<p>" + "".join(f'{frase}<a href="#n{n}" class="noteref">{n}</a> ' for n in (25, 26, 27)) + frase * 6 + "</p>"
+    notas += "".join(f'<p id="n{n}">{n}. {frase * 9}</p>' for n in (25, 26, 27))
+    cap =('<html xmlns="http://www.w3.org/1999/xhtml"><head><style>p{text-align:justify;margin:0 0 1em} '
            'blockquote{margin:1em 2em;font-size:.95em;font-style:italic}</style></head><body><h1>Prueba</h1>'
            + cuerpo + "<div id='corrido'>" + "".join(f"<p style='margin:0'>{frase * (1 + n % 3)}{'Fin. ' * (n % 7)}</p>" for n in range(60)) + "</div>" + f"<section>{notas}</section></body></html>")
     ctx = nav.new_context(viewport={"width": 393, "height": 851}, has_touch=True, reduced_motion="reduce")

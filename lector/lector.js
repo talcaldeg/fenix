@@ -1939,6 +1939,10 @@
       p.append(num, " ", ...cuerpoNota(x.d).childNodes);
       return p;
     };
+    // Al medirla, una caja con notas largas puede quedar repartida entre dos páginas, y ahí getBoundingClientRect
+    // abarca las dos: salía con el doble de ancho y tapaba el texto de la página siguiente (él, Marmion,
+    // 26-dic-2026). Se mide el primer trozo, y el alto es la suma de los trozos.
+    const trozo = e => e.getClientRects()[0] || e.getBoundingClientRect();
     const armar = (grupo, lim = Infinity) => {
       const caja = document.createElement("div"); caja.className = "lx-pie";
       if (!grupo.length) return { caja, h: 0 };
@@ -1947,10 +1951,10 @@
       fin.before(caja);
       // La caja va siempre a todo el ancho de la columna y con la letra del capítulo, aunque el corte caiga dentro
       // de una cita o un poema: heredaba su sangría y su letra (él, 24-dic-2026).
-      const r0 = caja.getBoundingClientRect(), cs = getComputedStyle(fin.parentElement);
+      const r0 = trozo(caja), cs = getComputedStyle(fin.parentElement);
       caja.lxX = r0.left - tl().left - col(r0) * pasoCol;
       for (const [p, v] of [["width", r0.width + "px"], ["max-width", "none"], ["font-size", cs.fontSize], ["font-style", cs.fontStyle], ["font-weight", cs.fontWeight]]) caja.style.setProperty(p, v, "important");
-      const alto = () => caja.getBoundingClientRect().height;
+      const alto = () => [...caja.getClientRects()].reduce((s, x) => s + x.height, 0);
       let h = alto();
       if (h > lim) {
         // Un tope común de caracteres por nota, el mayor que cabe: las cortas quedan enteras y las largas se
@@ -2066,9 +2070,9 @@
             }
           }
         }
-        let r = caja.getBoundingClientRect();
+        let r = trozo(caja);
         const corrida = caja.lxX === undefined ? 0 : r.left - tl().left - col(r) * pasoCol - caja.lxX;
-        if (Math.abs(corrida) > 0.5) { caja.style.setProperty("margin-left", -corrida + "px", "important"); r = caja.getBoundingClientRect(); }
+        if (Math.abs(corrida) > 0.5) { caja.style.setProperty("margin-left", -corrida + "px", "important"); r = trozo(caja); }
         if (!grupo.length || intento >= 8 || (col(r) === c && r.top - tl().top + h <= alto + 0.5)) break;
         const ant = caja.previousElementSibling, ra = ant ? [...ant.getClientRects()].filter(x => col(x) === c).pop() : null;
         const falta = ra ? ra.bottom - tl().top + h - alto : 0;
@@ -2076,7 +2080,7 @@
         extra += Math.max(2, Math.ceil(falta) + 1);
       }
       // La caja llena hasta el final de la columna: las notas quedan abajo, como en el papel.
-      const arriba = caja.getBoundingClientRect().top - tl().top;
+      const arriba = trozo(caja).top - tl().top;
       caja.style.height = Math.max(h, alto - arriba - 1) + "px";      grupo.forEach(x => pend.splice(pend.indexOf(x), 1));
     }
     pend.forEach(x => x.d && mostrar(x.d)); pend.length = 0;
