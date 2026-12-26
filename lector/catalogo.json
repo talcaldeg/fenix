@@ -21382,6 +21382,16 @@
    "portada": "img/portadas/lagerlof-la-huida-a-egipto.jpg"
   },
   {
+   "id": "timmermans-nino-jesus-flandes",
+   "idioma": "es",
+   "titulo": "El Niño Jesús en Flandes",
+   "autor": "Felix Timmermans",
+   "epub": "libros/timmermans-nino-jesus-flandes.epub",
+   "bytes": 744594,
+   "sha": "ff8ef3c6ed82459fb388267104002cf6f70275f8ded47392a96bdfb9b4b2752e",
+   "portada": "img/portadas/timmermans-nino-jesus-flandes.jpg"
+  },
+  {
    "id": "lagerlof-en-el-templo",
    "idioma": "es",
    "titulo": "En el templo",
