@@ -1,0 +1,5 @@
+Esta traducción de Proyecto Fénix parte del texto alemán de *Die Freiherren von Gemperlein*, de Marie von Ebner-Eschenbach, según Projekt Gutenberg-DE, cotejado con el tomo IV de sus *Gesammelte Schriften* (*Obras reunidas*, 1893). La edición impresa permitió reponer una réplica del capítulo III que falta en el texto digital. El relato apareció en 1879 en el anuario vienés *Die Dioskuren* y pasó en 1881 al libro *Neue Erzählungen* (*Nuevos relatos*). No hemos hallado ninguna traducción anterior al español.
+
+El texto se traduce íntegro, con sus siete capítulos. La autora nació en Moravia, entonces parte del Imperio austriaco y hoy de la República Checa, y ahí transcurre la historia; Wlastowitz y Perkowitz son, hasta donde sabemos, lugares imaginarios. Los nombres de los personajes se dejan en alemán, porque de uno de ellos, Josephe, depende un episodio. Las notas que empiezan con «N. del E.» son de esta edición.
+
+La traducción se preparó con asistencia de inteligencia artificial y se cotejó con el original alemán. El texto de Marie von Ebner-Eschenbach es de dominio público. La traducción de Proyecto Fénix se publica con licencia CC BY-NC-SA 4.0.

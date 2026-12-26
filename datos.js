@@ -45249,6 +45249,29 @@ window.FENIX = {
       parecidos: ["george-eliot-silas-marner", "hardy-under-the-greenwood-tree", "burnett-el-jardin-secreto"]
     },
     {
+      id: "ebner-gemperlein",
+      titulo: "Los barones de Gemperlein",
+      autor: "Marie von Ebner-Eschenbach",
+      anio: "1879",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Friedrich y Ludwig, los dos últimos barones de Gemperlein, viven juntos en una finca de Moravia y no están de acuerdo en nada: uno es un viejo soldado conservador; el otro, un republicano convencido. Discuten a la hora del desayuno, en el campo y antes de dormir. Los dos quieren casarse, pero uno se ha enamorado de una condesa que solo conoce por el almanaque, y el otro, de una muchacha con la que habló una vez. Hasta que una visita los enamora a ambos de la misma mujer.", "en": "Friedrich and Ludwig, the last two barons of Gemperlein, share an estate in Moravia and agree on nothing: one is an old conservative soldier, the other a convinced republican. They argue at breakfast, in the fields and before going to bed. Both want to marry, but one has fallen in love with a countess he knows only from the almanac, and the other with a girl he once spoke to. Then a visitor makes them both fall in love with the same woman."},
+      porque: {"es": "Es una comedia de humor fino sobre dos hermanos que no pueden estar de acuerdo ni vivir separados. Las peleas hacen reír, y de a poco se descubre cuánto está dispuesto a perder cada uno por el otro, sin decírselo nunca. Marie von Ebner-Eschenbach es una de las grandes narradoras austriacas del siglo XIX, y hasta donde sabemos este relato no se había traducido al español.", "en": "This is a finely humorous comedy about two brothers who can neither agree nor live apart. Their quarrels make you laugh, and little by little you discover how much each is willing to lose for the other without ever saying so. Marie von Ebner-Eschenbach is one of the great Austrian storytellers of the nineteenth century and, as far as we know, this story had not been translated into Spanish before."},
+      imagen: {"src": "img/portadas/ebner-gemperlein.jpg", "credito": {"es": "Carl Spitzweg, «Lector de periódico en el jardín», 1847 (detalle)", "en": "Carl Spitzweg, “Newspaper Reader in the Garden”, 1847 (detail)"}, "url": "https://commons.wikimedia.org/wiki/File:Carl_Spitzweg_-_Zeitungsleser_im_Garten.jpg"},
+      citas: [
+        "Exigían mucho, pero jamás nada injusto; a menudo eran de una dureza implacable, pero honraban en el más humilde, y aun en el incorregible, al hombre.",
+        "Puede que haya allá fuera, en el mundo, cosas más hermosas, pero nada más querido que lo que aquí prospera, vive, florece y se marchita.",
+        "Pero con demasiada frecuencia cree el hombre poder decidir todavía sobre su destino cuando este ha decidido hace mucho sobre él.",
+        "¡No hay nada más ridículo que un hombre que sueña a plena luz del día y delira sin tener fiebre!"
+      ],
+      archivos: {"epub": "libros/ebner-gemperlein.epub", "pdf": "libros/ebner-gemperlein.pdf"},
+      fuente: {"texto": "Texto alemán de Die Freiherren von Gemperlein, según Projekt Gutenberg-DE, cotejado con Gesammelte Schriften, tomo IV (1893) (dominio público)", "url": "https://www.projekt-gutenberg.org/ebnresch/gemperln/gemperln.html"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/die-freiherren-von-gemperlein"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original alemán, íntegra, con unas pocas notas sobre personajes, lugares y costumbres. Preparada con ayuda de inteligencia artificial y cotejada con el texto alemán.", "en": "A Proyecto Fénix translation made directly from the German original, complete, with a few notes on people, places and customs. Prepared with the help of artificial intelligence and checked against the German text."},
+      parecidos: ["keller-el-traje-hace-al-hombre", "stifter-brigitta", "storm-pablo-el-titiritero"]
+    },
+    {
       id: "stifter-hochwald",
       titulo: "El bosque alto",
       autor: "Adalbert Stifter",
