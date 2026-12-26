@@ -3532,6 +3532,16 @@
    "portada": "img/portadas/altamirano-la-navidad-en-las-montanas.jpg"
   },
   {
+   "id": "ruskin-the-king-of-the-golden-river",
+   "idioma": "es",
+   "titulo": "El rey del río de oro",
+   "autor": "John Ruskin",
+   "epub": "libros/ruskin-el-rey-del-rio-de-oro.epub",
+   "bytes": 1218606,
+   "sha": "307538e58e2f859be459df77321c6fa4af969d18ce8b15c57df8772ae6482feb",
+   "portada": "img/portadas/ruskin-el-rey-del-rio-de-oro.jpg"
+  },
+  {
    "id": "underhill-ruysbroeck",
    "idioma": "en",
    "titulo": "Ruysbroeck",
@@ -4170,6 +4180,16 @@
    "bytes": 431737,
    "sha": "5f26f489d30c59458f00838d679ae47d71c0e118b1bbe8a2bcbd44af75f86bb6",
    "portada": "img/portadas/chesterton-magia.jpg"
+  },
+  {
+   "id": "twain-the-stolen-white-elephant",
+   "idioma": "es",
+   "titulo": "El robo del elefante blanco",
+   "autor": "Mark Twain",
+   "epub": "libros/twain-el-robo-del-elefante-blanco.epub",
+   "bytes": 472365,
+   "sha": "7021828cbee3ab22db45c2564fc0039c06694fb0bc7bbd4a012c099170baf2eb",
+   "portada": "img/portadas/twain-el-robo-del-elefante-blanco.jpg"
   },
   {
    "id": "stevenson-a-childs-garden-of-verses",
@@ -31387,8 +31407,8 @@
    "titulo": "El abeto",
    "autor": "Hans Christian Andersen",
    "epub": "libros/andersen-el-abeto.epub",
-   "bytes": 405956,
-   "sha": "6aa8bff980ba8ab99f85cfc9b64976ff65c7d86900629bd8af8435f81564e8ba",
+   "bytes": 469090,
+   "sha": "0005b41b192e9ae5ac013b752d7ce8e58846cba0750aded2824511496dc2edde",
    "portada": "img/portadas/andersen-el-abeto.jpg"
   },
   {
@@ -31417,8 +31437,8 @@
    "titulo": "El camino más corto",
    "autor": "Jane Barlow",
    "epub": "libros/barlow-el-camino-mas-corto.epub",
-   "bytes": 337152,
-   "sha": "64bf46a691203de9e03ef70d2c4a4563a2819435efb68a31a0eea2e7562c6045",
+   "bytes": 402708,
+   "sha": "7b161ec660c1e36d541430a313066ff236e24ada7b52b409ec8565e8a2f5cb73",
    "portada": "img/portadas/barlow-el-camino-mas-corto.jpg"
   },
   {
@@ -31427,8 +31447,8 @@
    "titulo": "La velada en casa de los Mahon",
    "autor": "Jane Barlow",
    "epub": "libros/barlow-la-velada-de-los-mahon.epub",
-   "bytes": 346233,
-   "sha": "4f80f5dd6d1918410939dc3d8b21f93628db59772b9f625b8dbba1b5a670f671",
+   "bytes": 410887,
+   "sha": "14a94321c02995082cb46679ebf1129bd3becae09f80eb001d512a09d03e0dfc",
    "portada": "img/portadas/barlow-la-velada-de-los-mahon.jpg"
   },
   {
@@ -31437,8 +31457,8 @@
    "titulo": "Tres jarros de una pinta",
    "autor": "Jane Barlow",
    "epub": "libros/barlow-tres-jarros-de-una-pinta.epub",
-   "bytes": 381005,
-   "sha": "bd051491684fce3670b317d66afa3e53ae6087af01e60e629f2c5e9822bd186a",
+   "bytes": 448900,
+   "sha": "53af415f3893eed0ad6b9b3c93a4d7d795789e90cee73be7f28b875eb06d5f4a",
    "portada": "img/portadas/barlow-tres-jarros-de-una-pinta.jpg"
   },
   {
@@ -31447,8 +31467,8 @@
    "titulo": "Cada oveja con su pareja",
    "autor": "Daniel Barros Grez",
    "epub": "libros/barros-grez-cada-oveja.epub",
-   "bytes": 400949,
-   "sha": "33f12bd262ea7e2c145de87f04bb2f991edfc2fbad074e44e2d2d28a148a3ea5",
+   "bytes": 467245,
+   "sha": "e2f83aba5741c8b7247b694737568d104e0462cf429d8cdcc0b004f847a18f05",
    "portada": "img/portadas/barros-grez-cada-oveja.jpg"
   },
   {
@@ -31507,8 +31527,8 @@
    "titulo": "El peñón encantado",
    "autor": "Willa Cather",
    "epub": "libros/cather-el-penon-encantado.epub",
-   "bytes": 347235,
-   "sha": "76b7b751864e80927c9999524def07456caf226564bb7d4ce845603b423244e7",
+   "bytes": 411127,
+   "sha": "608e37c1055f883b559e2aba619fd5348b17360c51c26d64a991238e9a359c1d",
    "portada": "img/portadas/cather-el-penon-encantado.jpg"
   },
   {
@@ -31527,8 +31547,8 @@
    "titulo": "Por Navidad",
    "autor": "Antón Chéjov",
    "epub": "libros/chejov-por-navidad.epub",
-   "bytes": 378877,
-   "sha": "cd40beb692f24b2c1c14e5fb2a6971c58836ff5bbf7a3bde8129d2ede2e6e272",
+   "bytes": 442991,
+   "sha": "fbcac99320909b99deb070b53035b80223cdfa7c993e8c6fc5d330a87ebaccbf",
    "portada": "img/portadas/chejov-por-navidad.jpg"
   },
   {
@@ -31537,8 +31557,8 @@
    "titulo": "El beso",
    "autor": "Kate Chopin",
    "epub": "libros/chopin-el-beso.epub",
-   "bytes": 338122,
-   "sha": "383c9cbd286d1f86fd197e3f341d93eb58570f9128dfda6f00b00a486f9ae6cf",
+   "bytes": 395057,
+   "sha": "29a9204a2f2c0810c0fed4b693a88c273d61adf329068e1fdafb90bbe2504e59",
    "portada": "img/portadas/chopin-el-beso.jpg"
   },
   {
@@ -31547,8 +31567,8 @@
    "titulo": "El divorcio de madame Célestin",
    "autor": "Kate Chopin",
    "epub": "libros/chopin-el-divorcio-de-madame-celestin.epub",
-   "bytes": 378328,
-   "sha": "5dfbf37347839c80ad3f4bc954c93c855595e90d96d5086834c98348b4d65570",
+   "bytes": 442418,
+   "sha": "43f4ba212d7dbb2b83dfcea726ff03876baf92d504b3cf33575d9899bf37a534",
    "portada": "img/portadas/chopin-el-divorcio-de-madame-celestin.jpg"
   },
   {
@@ -31557,8 +31577,8 @@
    "titulo": "El sueño de una hora",
    "autor": "Kate Chopin",
    "epub": "libros/chopin-el-sueno-de-una-hora.epub",
-   "bytes": 381971,
-   "sha": "ee80d837f93d56a5254b0d574e98a69187e60e0fa07f57607ad84326f0c3b78e",
+   "bytes": 448891,
+   "sha": "87136fcd9f4190dde624b70b79e93049f3b40b69944251cef533382b4a5dce9d",
    "portada": "img/portadas/chopin-el-sueno-de-una-hora.jpg"
   },
   {
@@ -31567,8 +31587,8 @@
    "titulo": "En el viejo Natchitoches y fuera de él",
    "autor": "Kate Chopin",
    "epub": "libros/chopin-natchitoches.epub",
-   "bytes": 356517,
-   "sha": "e6b98afa2a598c7ffe3a2fe230d3e6fc3845d08a26a626f44d0f4f32b2ec84fc",
+   "bytes": 417394,
+   "sha": "5d16e82e5262f5c6638c48a3945a8f85ba02986c8dd4053602d091a5affc992b",
    "portada": "img/portadas/chopin-natchitoches.jpg"
   },
   {
@@ -31577,8 +31597,8 @@
    "titulo": "Un par de medias de seda",
    "autor": "Kate Chopin",
    "epub": "libros/chopin-un-par-de-medias-de-seda.epub",
-   "bytes": 381556,
-   "sha": "b1375fa6a58a92e214af5a297eb8c87897509d7193cd71b2aff3f499f7609a46",
+   "bytes": 442913,
+   "sha": "c51ce372ef2b28c2ab3755b53f44b8f67be86d9119a2d32903c196766582c91e",
    "portada": "img/portadas/chopin-un-par-de-medias-de-seda.jpg"
   },
   {
@@ -31587,8 +31607,8 @@
    "titulo": "Un violín magnífico",
    "autor": "Kate Chopin",
    "epub": "libros/chopin-un-violin-magnifico.epub",
-   "bytes": 349826,
-   "sha": "8b88fad27e41bde0922cfe20b34248f65290910d120d0235f88bbe90926cf7e2",
+   "bytes": 414382,
+   "sha": "9c94601d20ce18408c7baea3d014b93f754207c662c504d437dde6cfc63e41f8",
    "portada": "img/portadas/chopin-un-violin-magnifico.jpg"
   },
   {
@@ -31597,8 +31617,8 @@
    "titulo": "Una dama de Bayou St. John",
    "autor": "Kate Chopin",
    "epub": "libros/chopin-una-dama-de-bayou-st-john.epub",
-   "bytes": 357863,
-   "sha": "01c591e20c2787f9281179727f7e6562bbcd6790713128c5716037e98005f1df",
+   "bytes": 420676,
+   "sha": "0dcde3b0f4c8824eb108d03eb08aa9dfe583c60cd6de1ff5785edbc3649b952a",
    "portada": "img/portadas/chopin-una-dama-de-bayou-st-john.jpg"
   },
   {
@@ -31607,8 +31627,8 @@
    "titulo": "Una visita a Avoyelles",
    "autor": "Kate Chopin",
    "epub": "libros/chopin-una-visita-a-avoyelles.epub",
-   "bytes": 328080,
-   "sha": "081e437503c11ef83a4014219c80b2417e1b236cffdf1f52c1b0d886aad4d3d5",
+   "bytes": 391102,
+   "sha": "34b5c3eecaaaf1eec1d8359e8c3246d83331803b0726300cd875a402cb630f95",
    "portada": "img/portadas/chopin-una-visita-a-avoyelles.jpg"
   },
   {
@@ -31617,8 +31637,8 @@
    "titulo": "El cañón del lago",
    "autor": "James Fenimore Cooper",
    "epub": "libros/cooper-el-canon-del-lago.epub",
-   "bytes": 474644,
-   "sha": "d9fb8e8fc8881361ab51a9af4b80aa9ccd9caca5462cba6c8d1ead036df440e4",
+   "bytes": 542463,
+   "sha": "595bba7e7181d527708d6f70033233e3482c555e71a3e2d04b4923d7f47a6e66",
    "portada": "img/portadas/cooper-el-canon-del-lago.jpg"
   },
   {
@@ -31637,8 +31657,8 @@
    "titulo": "Un experimento sobre la miseria",
    "autor": "Stephen Crane",
    "epub": "libros/crane-experimento-miseria.epub",
-   "bytes": 372231,
-   "sha": "e3d0dce4d44b663783e337637ece18c28f59ee6bb3572e31be071a568e51de5f",
+   "bytes": 436550,
+   "sha": "af0c3d7c48b427a3d60680427a916ae334ed29155b13ccac610c2d1fa8451b8f",
    "portada": "img/portadas/crane-experimento-miseria.jpg"
   },
   {
@@ -31657,8 +31677,8 @@
    "titulo": "La última clase",
    "autor": "Alphonse Daudet",
    "epub": "libros/daudet-la-ultima-clase.epub",
-   "bytes": 349716,
-   "sha": "cb424b07d9c327f449ff4eb216b6e4981bb292a8186805a3ec45cab86bc63652",
+   "bytes": 412729,
+   "sha": "a6fc729d41eaa36e2ae0388aa78481be1a5ce19e109e997d7caf8722ea685811",
    "portada": "img/portadas/daudet-la-ultima-clase.jpg"
   },
   {
@@ -31667,8 +31687,8 @@
    "titulo": "Las estrellas",
    "autor": "Alphonse Daudet",
    "epub": "libros/daudet-las-estrellas.epub",
-   "bytes": 329853,
-   "sha": "1c1effe361724abb70e450438c5701f1a4190c54b4eec30e8699c5d3d38e66e2",
+   "bytes": 389193,
+   "sha": "90ac793e7998014084fabd1c612e9abdb5bc636d7774356d6b10601a3f04bf93",
    "portada": "img/portadas/daudet-las-estrellas.jpg"
   },
   {
@@ -31687,8 +31707,8 @@
    "titulo": "Comidas cordiales",
    "autor": "Joaquín Díaz Garcés",
    "epub": "libros/diaz-garces-comidas-cordiales.epub",
-   "bytes": 366982,
-   "sha": "0b4b2cda6d9aed79785f81979c790512853deae9718ca88c63a6d827870fa8bb",
+   "bytes": 427969,
+   "sha": "30f8238149f9f431c39f58be3ed38cc69663eb312c5549d61b61954b4cc9cb55",
    "portada": "img/portadas/diaz-garces-comidas-cordiales.jpg"
   },
   {
@@ -31787,8 +31807,8 @@
    "titulo": "El cuento del pariente pobre",
    "autor": "Charles Dickens",
    "epub": "libros/dickens-el-cuento-del-pariente-pobre.epub",
-   "bytes": 491828,
-   "sha": "6f7538540f7e1fbeea9f94b7c0c5c331e1900a15472edde89945b2d839d99d27",
+   "bytes": 561302,
+   "sha": "164ab4bbe786fb8499a0154dc598af6fddff3ac07e52ea163df3f3f043ea632a",
    "portada": "img/portadas/dickens-el-cuento-del-pariente-pobre.jpg"
   },
   {
@@ -31797,8 +31817,8 @@
    "titulo": "El sueño de un niño con una estrella",
    "autor": "Charles Dickens",
    "epub": "libros/dickens-el-sueno-de-un-nino-con-una-estrella.epub",
-   "bytes": 523193,
-   "sha": "ec08ad189f9b9096dd3b2a7fee28ab0487fe0f36b5f283baba61f231ea6e5fd9",
+   "bytes": 591274,
+   "sha": "7a77b9d5620465fe043bb00ad09e12784fdc0653814a234e0796b419ad3b1b33",
    "portada": "img/portadas/dickens-el-sueno-de-un-nino-con-una-estrella.jpg"
   },
   {
@@ -31807,8 +31827,8 @@
    "titulo": "La historia del niño",
    "autor": "Charles Dickens",
    "epub": "libros/dickens-la-historia-del-nino.epub",
-   "bytes": 411893,
-   "sha": "31ab1e5fc2e6b1a6e099d04d84b88d2f40bb145c2ec59859b39eb0dd76bc11e7",
+   "bytes": 476708,
+   "sha": "ca4443cd244e88b8f0a098039323f0233b1695920ab3ec332f18c47e67b87d92",
    "portada": "img/portadas/dickens-la-historia-del-nino.jpg"
   },
   {
@@ -31897,8 +31917,8 @@
    "titulo": "El abedul blanco",
    "autor": "Mary Eleanor Wilkins Freeman",
    "epub": "libros/freeman-el-abedul-blanco.epub",
-   "bytes": 388564,
-   "sha": "cb3ff5865d2eea73fed54b72b4052eab30a66621ee97364644f31114a2477807",
+   "bytes": 454148,
+   "sha": "8b10b3d5d362d774c5346a1e41a35ebac6bcdf8b846363903e2c823d0a8feb8e",
    "portada": "img/portadas/freeman-el-abedul-blanco.jpg"
   },
   {
@@ -31907,8 +31927,8 @@
    "titulo": "El manzano",
    "autor": "Mary Eleanor Wilkins Freeman",
    "epub": "libros/freeman-el-manzano.epub",
-   "bytes": 390658,
-   "sha": "279b572b125ce8cb342ded522e5551e796c9a30a3ee2c9d8629f8735e8a53bcb",
+   "bytes": 455078,
+   "sha": "80bde61042b4ac1970d679ecb54841162158797c21cb91507d75ce5b5e62a5f6",
    "portada": "img/portadas/freeman-el-manzano.jpg"
   },
   {
@@ -31917,8 +31937,8 @@
    "titulo": "Una cantante de pueblo",
    "autor": "Mary Eleanor Wilkins Freeman",
    "epub": "libros/freeman-una-cantante-de-pueblo.epub",
-   "bytes": 459840,
-   "sha": "f0496558b017c5ff8059d9abf407517a200cbbb575fde54d12a551831cdd835a",
+   "bytes": 527108,
+   "sha": "c4e27658c8b587c338e47c32eca7e4010a3608965d4b5d5563ae938299a0be1b",
    "portada": "img/portadas/freeman-una-cantante-de-pueblo.jpg"
   },
   {
@@ -31927,8 +31947,8 @@
    "titulo": "Una monja de Nueva Inglaterra",
    "autor": "Mary E. Wilkins Freeman",
    "epub": "libros/freeman-una-monja-de-nueva-inglaterra.epub",
-   "bytes": 385872,
-   "sha": "dbb174e7ab0dc5705e518a05a21ad83264d435fbe458c2147d7a14a92513ca7a",
+   "bytes": 451264,
+   "sha": "b957af97e3c63612efb71c8b0ea831c4e21c9a5d8748f12eaabea1451877d994",
    "portada": "img/portadas/freeman-una-monja-de-nueva-inglaterra.jpg"
   },
   {
@@ -31937,8 +31957,8 @@
    "titulo": "Los apuros de Bessy en casa",
    "autor": "Elizabeth Cleghorn Gaskell",
    "epub": "libros/gaskell-los-apuros-de-bessy.epub",
-   "bytes": 372497,
-   "sha": "dc6b3d04a4b502ae171917b649764769931f1fc840ee5944bca453e878ce2246",
+   "bytes": 436595,
+   "sha": "2b3afbf87636d0eff617cdd90ae85401d5c926fdb84970c5e88ea8a7b3a2eea3",
    "portada": "img/portadas/gaskell-los-apuros-de-bessy.jpg"
   },
   {
@@ -31947,8 +31967,8 @@
    "titulo": "Mano y corazón",
    "autor": "Elizabeth Cleghorn Gaskell",
    "epub": "libros/gaskell-mano-y-corazon.epub",
-   "bytes": 383555,
-   "sha": "199ec9a53459570cb40fd1373b9b867afe516f08f901086ae0d26665d0a8f644",
+   "bytes": 446845,
+   "sha": "ecfa9236bf750f6cafd332553752509dc18cdd39139f98bca759b7b3586c5a62",
    "portada": "img/portadas/gaskell-mano-y-corazon.jpg"
   },
   {
@@ -31957,8 +31977,8 @@
    "titulo": "Pecas McGrath",
    "autor": "Susan Glaspell",
    "epub": "libros/glaspell-pecas-mcgrath.epub",
-   "bytes": 394336,
-   "sha": "f1064f55fb63c8cd5d118bf03dc8bdbf6a0c35a986c9a20e2cd6e186b805e9bf",
+   "bytes": 457590,
+   "sha": "695a44a0e507e5f1cf4074705350ef134b956c0835fa1e4a833b383c6ada8caa",
    "portada": "img/portadas/glaspell-pecas-mcgrath.jpg"
   },
   {
@@ -31967,8 +31987,8 @@
    "titulo": "Por amor a las colinas",
    "autor": "Susan Glaspell",
    "epub": "libros/glaspell-por-amor-a-las-colinas.epub",
-   "bytes": 347458,
-   "sha": "a6f4e234b26bc34bdf3744d26668eb48001d1a41f773834711240ee96b742de8",
+   "bytes": 409555,
+   "sha": "2adf248d3f5ebc0dee08b44aefb5cf8a9e2a5f2fb938af6b88f8bb2510fdd8a5",
    "portada": "img/portadas/glaspell-por-amor-a-las-colinas.jpg"
   },
   {
@@ -31977,8 +31997,8 @@
    "titulo": "Copos de nieve",
    "autor": "Nathaniel Hawthorne",
    "epub": "libros/hawthorne-copos-de-nieve.epub",
-   "bytes": 361829,
-   "sha": "595416855b7f98e52620e5d45e859209180396c9365196d70971c73702234de8",
+   "bytes": 425075,
+   "sha": "4199feb0476190a5a659e875ada2bbccf1fcc15d850a6a75e6ebb570b3b7a240",
    "portada": "img/portadas/hawthorne-copos-de-nieve.jpg"
   },
   {
@@ -31987,8 +32007,8 @@
    "titulo": "El huésped ambicioso",
    "autor": "Nathaniel Hawthorne",
    "epub": "libros/hawthorne-el-huesped-ambicioso.epub",
-   "bytes": 374911,
-   "sha": "443729d57b9838f9e7aaa6fb64ba86a3ebba5e2644d2c1a670cd2191fbe84463",
+   "bytes": 441899,
+   "sha": "ee7d515741b3be4c704d5fced13cebcad989bff7d8bc5227a792aea6fa6e3ebb",
    "portada": "img/portadas/hawthorne-el-huesped-ambicioso.jpg"
   },
   {
@@ -31997,8 +32017,8 @@
    "titulo": "Huellas en la orilla del mar",
    "autor": "Nathaniel Hawthorne",
    "epub": "libros/hawthorne-huellas-orilla-del-mar.epub",
-   "bytes": 378852,
-   "sha": "d0dc31ddc893b458da664f80bdd50533c6259ac23de6db6bea6d96a98a113796",
+   "bytes": 445680,
+   "sha": "c57c4b316983282c36a07bcc2440248c85b7d5b245562177c6475e732989c617",
    "portada": "img/portadas/hawthorne-huellas-orilla-del-mar.jpg"
   },
   {
@@ -32007,8 +32027,8 @@
    "titulo": "El girasol (Hi-Mawari)",
    "autor": "Lafcadio Hearn",
    "epub": "libros/hearn-el-girasol.epub",
-   "bytes": 395223,
-   "sha": "59700c0fb146651edd4041437deebdb94fd81be17b659ff7496dc2db91f82483",
+   "bytes": 463480,
+   "sha": "bd9bf038e9c12a274d138ef318efd52d1416489b7888b19fda0d50a4d5e78eeb",
    "portada": "img/portadas/hearn-el-girasol.jpg"
   },
   {
@@ -32017,8 +32037,8 @@
    "titulo": "El sueño de Akinosuké",
    "autor": "Lafcadio Hearn",
    "epub": "libros/hearn-el-sueno-de-akinosuke.epub",
-   "bytes": 464797,
-   "sha": "34ab34400c0e7a86ed2d85fcf2292b17dfa86265045291e48f4d3253666fa428",
+   "bytes": 537651,
+   "sha": "c832e25a85d46e39d9376cf38ee4e81639c3b3b3dbf9219151fe5f14551d8dd1",
    "portada": "img/portadas/hearn-el-sueno-de-akinosuke.jpg"
   },
   {
@@ -32027,8 +32047,8 @@
    "titulo": "Hōrai",
    "autor": "Lafcadio Hearn",
    "epub": "libros/hearn-horai.epub",
-   "bytes": 359287,
-   "sha": "1c50e3905828a5d5c0f0d8cb26118696b605e60f0e50ace3363aee189d03c635",
+   "bytes": 420523,
+   "sha": "dd04fd148c9b1f5a60e9fbc695794864470e581a46237766da7b504cd9d6510f",
    "portada": "img/portadas/hearn-horai.jpg"
   },
   {
@@ -32037,8 +32057,8 @@
    "titulo": "Fragmento (La montaña de las calaveras)",
    "autor": "Lafcadio Hearn",
    "epub": "libros/hearn-la-montana-de-las-calaveras.epub",
-   "bytes": 386374,
-   "sha": "ca0ac74205ca531d934cc3adbe81888ebaa366efdc47cb4d5b8af4eb3bc4e683",
+   "bytes": 448578,
+   "sha": "8fe3b434f8ba37900c306d1c1737ddb7c75ed36621d0db5eb8201583714ee689",
    "portada": "img/portadas/hearn-la-montana-de-las-calaveras.jpg"
   },
   {
@@ -32047,8 +32067,8 @@
    "titulo": "Mujina",
    "autor": "Lafcadio Hearn",
    "epub": "libros/hearn-mujina.epub",
-   "bytes": 351661,
-   "sha": "9bb308b07a610e21956e031bb0675904a573ee8c6ce72ce69403974724849e1b",
+   "bytes": 416128,
+   "sha": "dcfb5bbc068c9bf0bf1aebfcd17c16f6c4c42b186a72f075d00b4da22d90e991",
    "portada": "img/portadas/hearn-mujina.jpg"
   },
   {
@@ -32057,8 +32077,8 @@
    "titulo": "Un secreto de ultratumba",
    "autor": "Lafcadio Hearn",
    "epub": "libros/hearn-un-secreto-de-ultratumba.epub",
-   "bytes": 446464,
-   "sha": "021914c3114b5dcc8a4e5685b8bc4efe240af02ab9a8cf9b8670978f44f45bb3",
+   "bytes": 511860,
+   "sha": "976ff1b0ae02574f5ab2f99004514c74a6570c04c89e07e4d84b43713c55cbc2",
    "portada": "img/portadas/hearn-un-secreto-de-ultratumba.jpg"
   },
   {
@@ -32067,8 +32087,8 @@
    "titulo": "La cervecería y la rosa",
    "autor": "O. Henry",
    "epub": "libros/henry-la-cerveceria-y-la-rosa.epub",
-   "bytes": 365740,
-   "sha": "58174cfc95ab85adc48368ae75420b7f1c25ea9b20e7730219c798004c92c4bf",
+   "bytes": 429002,
+   "sha": "2d7d1514e7ccd26fc5b06a579f02bf6249757ac09455e99cac1d83078e6ba3b1",
    "portada": "img/portadas/henry-la-cerveceria-y-la-rosa.jpg"
   },
   {
@@ -32077,8 +32097,8 @@
    "titulo": "Una comedia de cuellos elásticos",
    "autor": "O. Henry",
    "epub": "libros/henry-una-comedia-de-caucho.epub",
-   "bytes": 453595,
-   "sha": "d6c5c50872a29f2ff6ed46ef216845c24ec6ab47e8e524946942e328d2dc0481",
+   "bytes": 522903,
+   "sha": "0518c1ba0fd64d4da29533348ad8097733c0f8e1aa475123fc6441124c668181",
    "portada": "img/portadas/henry-una-comedia-de-caucho.jpg"
   },
   {
@@ -32087,8 +32107,8 @@
    "titulo": "La locomotora Pony y el expreso del Pacífico",
    "autor": "William Dean Howells",
    "epub": "libros/howells-locomotora-y-expreso.epub",
-   "bytes": 368085,
-   "sha": "b42d2fc799ece0f540fba1ca756c0e5199321531ba76411b643e1f5d430b742b",
+   "bytes": 434156,
+   "sha": "79759e38415482993a625b2cb2566121a9ebd8d99634ad563fe24cc54be1bc0f",
    "portada": "img/portadas/howells-locomotora-y-expreso.jpg"
   },
   {
@@ -32097,8 +32117,8 @@
    "titulo": "Los pavos cambian las tornas",
    "autor": "William Dean Howells",
    "epub": "libros/howells-los-pavos-cambian-las-tornas.epub",
-   "bytes": 375558,
-   "sha": "2ef9979b8a121a10f8b717bb878efbda91272c0e568d1311e9deb01680f7123b",
+   "bytes": 438072,
+   "sha": "eb6465dab26eaddd83dbfb3e294105f5337c08c95ce9063c531af8b46d9efdbb",
    "portada": "img/portadas/howells-los-pavos-cambian-las-tornas.jpg"
   },
   {
@@ -32137,8 +32157,8 @@
    "titulo": "El alma de la máquina",
    "autor": "Baldomero Lillo",
    "epub": "libros/lillo-el-alma-de-la-maquina.epub",
-   "bytes": 389757,
-   "sha": "9ea4b2580c48c1cdcf4e4810040514b6b07a13e9d9e101fddbf0321c70d521b8",
+   "bytes": 454292,
+   "sha": "21f065a9543d226131a556cab38825a33547cf2dcd3c79463196dbc501f5be92",
    "portada": "img/portadas/lillo-el-alma-de-la-maquina.jpg"
   },
   {
@@ -32147,8 +32167,8 @@
    "titulo": "El Chiflón del Diablo",
    "autor": "Baldomero Lillo",
    "epub": "libros/lillo-el-chiflon-del-diablo.epub",
-   "bytes": 390587,
-   "sha": "2da1fae35b937ef4560bf3eba74cb6bcc660c340b2ee1f7f4bac0f98663a2a3f",
+   "bytes": 453994,
+   "sha": "bfc86e06bac040eecb61a9efefa471052b3991f297d07138b1b4fc33728b742b",
    "portada": "img/portadas/lillo-el-chiflon-del-diablo.jpg"
   },
   {
@@ -32157,8 +32177,8 @@
    "titulo": "El oro",
    "autor": "Baldomero Lillo",
    "epub": "libros/lillo-el-oro.epub",
-   "bytes": 368282,
-   "sha": "089a04eb85de68248a27a8472fe182ebe0303997717e8da2e2042c53d8fea5ba",
+   "bytes": 431567,
+   "sha": "c23ac76e997534c57a4109aacef36b169c9034adb8d707b0cb3aab1de5a772f2",
    "portada": "img/portadas/lillo-el-oro.jpg"
   },
   {
@@ -32167,8 +32187,8 @@
    "titulo": "El pago",
    "autor": "Baldomero Lillo",
    "epub": "libros/lillo-el-pago.epub",
-   "bytes": 386271,
-   "sha": "da1b6d72f36956346f1d76d5d3d60907d020008a0a20d4d1aa611223c2ec1690",
+   "bytes": 448693,
+   "sha": "e0649a01a6c9e61bef8c1da994cc89423046ea0f50b7d6944ac688c29bcf95b2",
    "portada": "img/portadas/lillo-el-pago.jpg"
   },
   {
@@ -32177,8 +32197,8 @@
    "titulo": "El rapto del sol",
    "autor": "Baldomero Lillo",
    "epub": "libros/lillo-el-rapto-del-sol.epub",
-   "bytes": 398106,
-   "sha": "eca5bbca901b0a305f364a9ca84aa0e183915db12ac3c1d84c8fa4da018dff14",
+   "bytes": 463276,
+   "sha": "174909c25e9c438dd368f94a93bada990185992b4751997b989a39d3b60bd5e1",
    "portada": "img/portadas/lillo-el-rapto-del-sol.jpg"
   },
   {
@@ -32187,8 +32207,8 @@
    "titulo": "El remolque",
    "autor": "Baldomero Lillo",
    "epub": "libros/lillo-el-remolque.epub",
-   "bytes": 314353,
-   "sha": "e958f0a4289e8d736630de49fd1d7382a44b8cad292cd5375f38930ae05f120c",
+   "bytes": 372224,
+   "sha": "c6a102fff5561df4eacacec9bd66bc95d2c26679bd43373e542a7453a5ab6076",
    "portada": "img/portadas/lillo-el-remolque.jpg"
   },
   {
@@ -32197,8 +32217,8 @@
    "titulo": "Irredención",
    "autor": "Baldomero Lillo",
    "epub": "libros/lillo-irredencion.epub",
-   "bytes": 388994,
-   "sha": "9e9610e0ef0b0a2ce2f2e68b762870e1c7fba87d6a1c5691d0d96759e232a453",
+   "bytes": 447746,
+   "sha": "c4737c4a8dd18049fc153800f29681876d44abd14bd10adc7ecf71cb81300215",
    "portada": "img/portadas/lillo-irredencion.jpg"
   },
   {
@@ -32207,8 +32227,8 @@
    "titulo": "La compuerta número 12",
    "autor": "Baldomero Lillo",
    "epub": "libros/lillo-la-compuerta-numero-12.epub",
-   "bytes": 397067,
-   "sha": "85d1423d849bd39a6e8ea31c70ac41e9eac912debc98d26866a3a18b637e8e46",
+   "bytes": 463936,
+   "sha": "a1667a7186c21ba468d12754a2ed95f3cdec6fd800cee0eb69171c47fb94c1e9",
    "portada": "img/portadas/lillo-la-compuerta-numero-12.jpg"
   },
   {
@@ -32217,8 +32237,8 @@
    "titulo": "Las nieves eternas",
    "autor": "Baldomero Lillo",
    "epub": "libros/lillo-las-nieves-eternas.epub",
-   "bytes": 431362,
-   "sha": "ad75241f2a726a17cbad2bb8ff57413cb49fb96267f8d33e409179cab4c2d500",
+   "bytes": 499385,
+   "sha": "d0338a82934847329d34e30ac898377c1e68fd2fc432ca5eb6d5af3752dcf778",
    "portada": "img/portadas/lillo-las-nieves-eternas.jpg"
   },
   {
@@ -32237,8 +32257,8 @@
    "titulo": "La jaulita dorada",
    "autor": "Eduarda Mansilla de García",
    "epub": "libros/mansilla-la-jaulita-dorada.epub",
-   "bytes": 379045,
-   "sha": "21154c89f15bc471d7fc04893d96152d7a7e482100883e0a08ec11f087cecebb",
+   "bytes": 441522,
+   "sha": "62789e67b874365096702e207e041377efae66022179f696641c2fc41f270588",
    "portada": "img/portadas/mansilla-la-jaulita-dorada.jpg"
   },
   {
@@ -32257,8 +32277,8 @@
    "titulo": "Tío Antonio",
    "autor": "Eduarda Mansilla de García",
    "epub": "libros/mansilla-tio-antonio.epub",
-   "bytes": 318174,
-   "sha": "540793b0506a68223f847ea7999bc739099a043bb3c2531c1bac2853b76b6580",
+   "bytes": 376129,
+   "sha": "0d13c72967cf5317da53462d2ed1416608699f2ae41ab862e5a9ce82e7e6556c",
    "portada": "img/portadas/mansilla-tio-antonio.jpg"
   },
   {
@@ -32277,8 +32297,8 @@
    "titulo": "La felicidad",
    "autor": "Guy de Maupassant",
    "epub": "libros/maupassant-la-felicidad.epub",
-   "bytes": 350084,
-   "sha": "65acc1acc67a9e1990605a3c62724f5b9b741a48058b4c85a08c648fb29a28dc",
+   "bytes": 408177,
+   "sha": "240f19b35aaaf632ea113820062e68d90c9eb8a51213e09973e54e399ecd2b2f",
    "portada": "img/portadas/maupassant-la-felicidad.jpg"
   },
   {
@@ -32317,8 +32337,8 @@
    "titulo": "La última hoja",
    "autor": "O. Henry",
    "epub": "libros/ohenry-la-ultima-hoja.epub",
-   "bytes": 345564,
-   "sha": "326a89f66474dc086792e2c38350908dc4a6c18254147c716bccd81e920a5709",
+   "bytes": 404318,
+   "sha": "59444d91920d82461f60d24a00e6b7566e51cc6b521442f7b368883360144624",
    "portada": "img/portadas/ohenry-la-ultima-hoja.jpg"
   },
   {
@@ -32327,8 +32347,8 @@
    "titulo": "Mientras espera el automóvil",
    "autor": "O. Henry",
    "epub": "libros/ohenry-mientras-espera-el-automovil.epub",
-   "bytes": 417014,
-   "sha": "813476fe589711b40c2de063c444dc8d2435c0c5e83fbad70c5494267d64d5c3",
+   "bytes": 481814,
+   "sha": "f9ca069be65a4c1ae6e12cc10982ea127aecc89645f2e66ba3bfbfc27984da5a",
    "portada": "img/portadas/ohenry-mientras-espera-el-automovil.jpg"
   },
   {
@@ -32357,8 +32377,8 @@
    "titulo": "Conversación con una momia",
    "autor": "Edgar Allan Poe",
    "epub": "libros/poe-conversacion-con-una-momia.epub",
-   "bytes": 371581,
-   "sha": "b7e70ea90e34ec386fe54c93903f63946a1294697d2df1d14cb50fe60ed435dc",
+   "bytes": 435987,
+   "sha": "2350dcc41df3dd0da26c71ad5dcfae1f9e5ed8a395618df376edf4ae737f4f56",
    "portada": "img/portadas/poe-conversacion-con-una-momia.jpg"
   },
   {
@@ -32367,8 +32387,8 @@
    "titulo": "El poder de las palabras",
    "autor": "Edgar Allan Poe",
    "epub": "libros/poe-el-poder-de-las-palabras.epub",
-   "bytes": 535810,
-   "sha": "57a388326cd41428262115d7b4bb611ad54c9d2fc4bbf58e7830df6584b70494",
+   "bytes": 602668,
+   "sha": "3fcfc70a2912bcd0b732a3ed46942d4b40b32f54a2c29f35c35f87403b16dbfe",
    "portada": "img/portadas/poe-el-poder-de-las-palabras.jpg"
   },
   {
@@ -32377,8 +32397,8 @@
    "titulo": "La semana de los tres domingos",
    "autor": "Edgar Allan Poe",
    "epub": "libros/poe-la-semana-de-los-tres-domingos.epub",
-   "bytes": 373126,
-   "sha": "ad7be5fd2e8e980208b22f5d391b51af87797d3c7fd1af0d1aa2a6616fe11d68",
+   "bytes": 436851,
+   "sha": "757c64a708c81102b12fd73e6f76b08aacce61a2f00f770e4789a1ac8bc26be5",
    "portada": "img/portadas/poe-la-semana-de-los-tres-domingos.jpg"
   },
   {
@@ -32387,8 +32407,8 @@
    "titulo": "Silencio. Una fábula",
    "autor": "Edgar Allan Poe",
    "epub": "libros/poe-silencio-una-fabula.epub",
-   "bytes": 346899,
-   "sha": "00c9b8054bd36ed961a9ada5b334902a6467fb47796e7a5d3299c9b8598039dd",
+   "bytes": 409087,
+   "sha": "5e3510062333116d8deac05dfb247f6f7177c153ec7497b596e4709021df3c90",
    "portada": "img/portadas/poe-silencio-una-fabula.jpg"
   },
   {
@@ -32397,8 +32417,8 @@
    "titulo": "Sombra. Una parábola",
    "autor": "Edgar Allan Poe",
    "epub": "libros/poe-sombra-una-parabola.epub",
-   "bytes": 347380,
-   "sha": "43f4729ceef3fc22d36a888ca06f423cd55ad47f8676f3e06d6a0f25f11ebea4",
+   "bytes": 412008,
+   "sha": "bb0cbc3e174e52a1739666702d453e9ec7594761e8ea70f6efd94bb3672919eb",
    "portada": "img/portadas/poe-sombra-una-parabola.jpg"
   },
   {
@@ -32427,8 +32447,8 @@
    "titulo": "Artículos escojidos",
    "autor": "Daniel Riquelme",
    "epub": "libros/riquelme-articulos-escojidos.epub",
-   "bytes": 384669,
-   "sha": "167b0d293fd2741859fc779e4eb49ce646b37697ae10835e20ba7883c8045ebd",
+   "bytes": 447334,
+   "sha": "346fa8cae12bba80e717eb710770a66f0432b44be217aecf72cd9fac3ba888ca",
    "portada": "img/portadas/riquelme-articulos-escojidos.jpg"
   },
   {
@@ -32467,8 +32487,8 @@
    "titulo": "El drama de Reginald",
    "autor": "Saki",
    "epub": "libros/saki-el-drama-de-reginald.epub",
-   "bytes": 418672,
-   "sha": "c2f13b32a5897d187bd4e8ab692c107a9013bb25ec3aaa4a14152bf604f34ce5",
+   "bytes": 481137,
+   "sha": "c7ac7be7227c0a6a80f5540605f6842966bb77b71dab0d1a4e2aefce62174ee2",
    "portada": "img/portadas/saki-el-drama-de-reginald.jpg"
   },
   {
@@ -32477,8 +32497,8 @@
    "titulo": "La excursión del coro de Reginald",
    "autor": "Saki (H. H. Munro)",
    "epub": "libros/saki-la-excursion-del-coro-de-reginald.epub",
-   "bytes": 399965,
-   "sha": "4eb51511565235ab4274b9ec42f31f91b49931a976ee97395f9418f2388f79c4",
+   "bytes": 466762,
+   "sha": "b902d87f25b994127245dd9ca4d515c386c1c0966c3dd7338995f88e4a52eba6",
    "portada": "img/portadas/saki-la-excursion-del-coro-de-reginald.jpg"
   },
   {
@@ -32487,8 +32507,8 @@
    "titulo": "La fiesta de Navidad de Reginald",
    "autor": "Saki",
    "epub": "libros/saki-la-fiesta-de-navidad-de-reginald.epub",
-   "bytes": 350976,
-   "sha": "978e43f9bfc2ffdae5c69855a6ac9f9cc772763003da4389550a4fa6a16b6c66",
+   "bytes": 413415,
+   "sha": "28bd7bcb60a36f711964a56dbfa627c6cbc778d3a57ad0f8a66a38f84d7017fc",
    "portada": "img/portadas/saki-la-fiesta-de-navidad-de-reginald.jpg"
   },
   {
@@ -32497,8 +32517,8 @@
    "titulo": "La mujer que decía la verdad",
    "autor": "Saki (H. H. Munro)",
    "epub": "libros/saki-la-mujer-que-decia-la-verdad.epub",
-   "bytes": 361037,
-   "sha": "ba782a7839c3a38b3963cc4b370560bb5499f0587c7262833448f538d8cecb35",
+   "bytes": 424360,
+   "sha": "35babbe5e7fb6d7bf8941ed737a61856faa0c0da0997f0a4e04312710f41a884",
    "portada": "img/portadas/saki-la-mujer-que-decia-la-verdad.jpg"
   },
   {
@@ -32507,8 +32527,8 @@
    "titulo": "Reginald, de visita en el campo",
    "autor": "Saki (H. H. Munro)",
    "epub": "libros/saki-reginald-de-visita-en-el-campo.epub",
-   "bytes": 347789,
-   "sha": "da58c1e890bf8e904cfc7c3f49add1b6aae5fca135abbb7fcae7e17aac51dbb9",
+   "bytes": 410048,
+   "sha": "281e2150d8b3a366ebd8d0c450365a5d30814c96a801c2facf63c00cba9d9685",
    "portada": "img/portadas/saki-reginald-de-visita-en-el-campo.jpg"
   },
   {
@@ -32517,8 +32537,8 @@
    "titulo": "Reginald y las preocupaciones",
    "autor": "Saki (H. H. Munro)",
    "epub": "libros/saki-reginald-y-las-preocupaciones.epub",
-   "bytes": 432048,
-   "sha": "f8cefc54b7cd18ddc2fb71ffcb07fe0caddc591d80f3c42b0d8354ddf6e2f743",
+   "bytes": 495822,
+   "sha": "991c6d8b3e7e44252f6b0fca277b681eafade4d99c7bd8f157b54484abf5a567",
    "portada": "img/portadas/saki-reginald-y-las-preocupaciones.jpg"
   },
   {
@@ -32557,8 +32577,8 @@
    "titulo": "El crucero de la viuda",
    "autor": "Frank R. Stockton",
    "epub": "libros/stockton-el-crucero-de-la-viuda.epub",
-   "bytes": 982578,
-   "sha": "b0a507d90a4d7234fb9b7cbb2be1328d951bbaeb861c58fb3fc42be02021ff41",
+   "bytes": 1048345,
+   "sha": "aefa075430e3268fb18b670561f865e7d49b5360d2f75e5c16337a8540c0879d",
    "portada": "img/portadas/stockton-el-crucero-de-la-viuda.jpg"
   },
   {
@@ -32587,8 +32607,8 @@
    "titulo": "El peligro de quedarse en la cama",
    "autor": "Mark Twain",
    "epub": "libros/twain-el-peligro-de-quedarse-en-la-cama.epub",
-   "bytes": 389748,
-   "sha": "e6502322ad8d1cd98e85bdf19f6585b43103dda25ab4c725f0435624d743baad",
+   "bytes": 455678,
+   "sha": "48649b2f0eb3e2cc02d6abd7cd18e01096ed39b76446a87d35217f88f456b996",
    "portada": "img/portadas/twain-el-peligro-de-quedarse-en-la-cama.jpg"
   },
   {
@@ -32597,8 +32617,8 @@
    "titulo": "Una conversación telefónica",
    "autor": "Mark Twain",
    "epub": "libros/twain-una-conversacion-telefonica.epub",
-   "bytes": 379351,
-   "sha": "44b1bbba2dd9b07c7c68e23a343d8c661173ac288bebc98e6a4f076881978455",
+   "bytes": 442475,
+   "sha": "29ab41342ee533d2b7c2ee44fd3e75b1295bed1b83fe5743703532872bf5e5b5",
    "portada": "img/portadas/twain-una-conversacion-telefonica.jpg"
   },
   {
@@ -32627,8 +32647,8 @@
    "titulo": "Un puñado de arcilla",
    "autor": "Henry van Dyke",
    "epub": "libros/van-dyke-un-punado-de-arcilla.epub",
-   "bytes": 319316,
-   "sha": "5311ab3af4791c348a1a9729502faedbf824075a162fd8e9d154e7d7d7ea88b8",
+   "bytes": 379436,
+   "sha": "120d229a731fa92204d96bb3161e1ecce930f41f3b5c25d85fe4f31d001e85c8",
    "portada": "img/portadas/van-dyke-un-punado-de-arcilla.jpg"
   },
   {
@@ -32647,8 +32667,8 @@
    "titulo": "Desde mi escondite",
    "autor": "Román Vial",
    "epub": "libros/vial-desde-mi-escondite.epub",
-   "bytes": 357147,
-   "sha": "81adebf7952631ebfb083223c06a4309a934dc23d100002d0d70d9aab418d51f",
+   "bytes": 427120,
+   "sha": "dffffbf6363c9daf7f1478744d974ed69f5badaec9180b9a6b6e95adb3b45c43",
    "portada": "img/portadas/vial-desde-mi-escondite.jpg"
   },
   {
@@ -32667,8 +32687,8 @@
    "titulo": "La cuna del Cuerpo de Bomberos de Santiago",
    "autor": "Benjamín Vicuña Mackenna",
    "epub": "libros/vicuna-cuna-bomberos.epub",
-   "bytes": 462509,
-   "sha": "b96b2494c30766b398399e6a200ebbb658d6b54c14c1725cbcf8a102f3dc1abd",
+   "bytes": 526521,
+   "sha": "af1e30a83876b8787f69ce0ad194271fafb0ed7aecc6e14b803a93254948cbea",
    "portada": "img/portadas/vicuna-cuna-bomberos.jpg"
   },
   {
@@ -32717,8 +32737,8 @@
    "titulo": "El pago de Chile",
    "autor": "Benjamín Vicuña Mackenna",
    "epub": "libros/vicuna-mackenna-el-pago-de-chile.epub",
-   "bytes": 375052,
-   "sha": "9b547409c62cfab6b50caf868fbe5e9b73350c9afd0b5cc32476ca8314cca7cd",
+   "bytes": 434979,
+   "sha": "e9dfb278ebcb4448416cdaa5b573dfb1af37285420391c3b8aadfde4902ff141",
    "portada": "img/portadas/vicuna-mackenna-el-pago-de-chile.jpg"
   },
   {
@@ -32727,8 +32747,8 @@
    "titulo": "La herencia de los Chadwick de Chile",
    "autor": "Benjamín Vicuña Mackenna",
    "epub": "libros/vicuna-mackenna-la-herencia-de-los-chadwick.epub",
-   "bytes": 379587,
-   "sha": "2f274e7dc8d58d75b706e2b8410a7401ef6466313ac0f86337eb28d0994f2c21",
+   "bytes": 444051,
+   "sha": "6eb96c6c53d6c4b0b04bb1348d6ead68ca672729e32224b759d0b909c8023c7b",
    "portada": "img/portadas/vicuna-mackenna-la-herencia-de-los-chadwick.jpg"
   },
   {
@@ -32737,8 +32757,8 @@
    "titulo": "Un día en el Rin",
    "autor": "Benjamín Vicuña Mackenna",
    "epub": "libros/vicuna-mackenna-un-dia-en-el-rin.epub",
-   "bytes": 384169,
-   "sha": "cb9122f3cd7ea4081f4c25ff7a81038c9a55b221d08d7a1a7505c1662c157696",
+   "bytes": 449092,
+   "sha": "ffd31e0afe0e79d8eee15aa7d1d96187fa78b61a88e1cc07100b2296f47185cd",
    "portada": "img/portadas/vicuna-mackenna-un-dia-en-el-rin.jpg"
   },
   {
@@ -32747,8 +32767,8 @@
    "titulo": "Una visita a la casa de M. Lamartine",
    "autor": "Benjamín Vicuña Mackenna",
    "epub": "libros/vicuna-mackenna-una-visita-a-la-casa-de-lamartine.epub",
-   "bytes": 350297,
-   "sha": "26334078a6102e9146a0077c7af5e89817e7cc7529a5e98ca8d43a266ab5f6fd",
+   "bytes": 413719,
+   "sha": "3545509419bed54f87e7b6cdf3b53e91e4ca7db2ed5d5252fecf4f059acebd40",
    "portada": "img/portadas/vicuna-mackenna-una-visita-a-la-casa-de-lamartine.jpg"
   },
   {
@@ -32767,8 +32787,8 @@
    "titulo": "Una flor de la nieve",
    "autor": "Constance Fenimore Woolson",
    "epub": "libros/woolson-una-flor-de-la-nieve.epub",
-   "bytes": 375475,
-   "sha": "45afdf9b51819b039968396bcb7491f9d90ca7aa60e98ec538c7f3e0c1f0ef5a",
+   "bytes": 439227,
+   "sha": "c214c468b4792c5048014fe27e9f095ff6a7bad79b94a613a130f6780d9701c7",
    "portada": "img/portadas/woolson-una-flor-de-la-nieve.jpg"
   },
   {
@@ -32807,8 +32827,8 @@
    "titulo": "El donador de almas",
    "autor": "Amado Nervo",
    "epub": "libros/nervo-el-donador-de-almas.epub",
-   "bytes": 402187,
-   "sha": "5763d68f0253cd28024eec01294012a8a72d6373a39bc1a2ab12d8d1b8dc62ae",
+   "bytes": 465173,
+   "sha": "a1cca365e98337a35ba656ca3dd5be46f1ea0ed39b33e2c6d82a8373d562128f",
    "portada": "img/portadas/nervo-el-donador-de-almas.jpg"
   },
   {
@@ -32817,8 +32837,8 @@
    "titulo": "Reginald en la Academia",
    "autor": "Saki (H. H. Munro)",
    "epub": "libros/saki-reginald-en-la-academia.epub",
-   "bytes": 361219,
-   "sha": "6600f9072cb56f15798cd78a99bfa053ee8db5f9429cbdc0008d0e5fb462496f",
+   "bytes": 423174,
+   "sha": "8363566febf999674e6c6447e56646073d430c4ce197718e5137ed1fa172dca5",
    "portada": "img/portadas/saki-reginald-en-la-academia.jpg"
   },
   {
@@ -32827,8 +32847,8 @@
    "titulo": "Plan de una novela según sugerencias de varias personas",
    "autor": "Jane Austen",
    "epub": "libros/austen-plan-de-una-novela.epub",
-   "bytes": 320875,
-   "sha": "9645aa85d05d56340297fafbf1f3a03a4dba238060b608b2e1686edc90fa3ea4",
+   "bytes": 385240,
+   "sha": "7514537f86cc10cdc74391df75d7acf36b73e7e076a3e73087f56fcff8bf2c66",
    "portada": "img/portadas/austen-plan-de-una-novela.jpg"
   },
   {
@@ -32847,8 +32867,8 @@
    "titulo": "Cómo vio América el príncipe",
    "autor": "Susan Glaspell",
    "epub": "libros/glaspell-como-vio-america-el-principe.epub",
-   "bytes": 388932,
-   "sha": "bd48559fff190345d33fd712421c9de56fbe918fe0e1d68f133e76bc640189ae",
+   "bytes": 456931,
+   "sha": "db207cd26c0496986bd3f1502d54d0f202fe7a458957dc952bc55360f75b15ef",
    "portada": "img/portadas/glaspell-como-vio-america-el-principe.jpg"
   },
   {
@@ -39007,8 +39027,8 @@
    "titulo": "An Essay in Aid of a Grammar of Assent",
    "autor": "John Henry Newman",
    "epub": "libros/newman-an-essay-in-aid-of-a-grammar-of-assent.epub",
-   "bytes": 999724,
-   "sha": "97aebd99c09823de1bb4b74bcb24350020d9494e639bbf8cac52c4210d0b402b",
+   "bytes": 932850,
+   "sha": "6addf5c9651c1d4ddfcc76394360efaeaa52a988bef8571e04c847100de105ee",
    "portada": "img/portadas/newman-an-essay-in-aid-of-a-grammar-of-assent.jpg"
   },
   {
@@ -39017,8 +39037,8 @@
    "titulo": "An Essay on the Development of Christian Doctrine",
    "autor": "John Henry Newman",
    "epub": "libros/newman-an-essay-on-the-development-of-christian-doctrine.epub",
-   "bytes": 936814,
-   "sha": "beb4bad7137eda61417e8c73b99b13c140379870fe19694b59f4ef4990e88bb0",
+   "bytes": 869394,
+   "sha": "1087fd447dcc1046d9e00312ef4f02098f8583a91461232fe179bc27abc7acd1",
    "portada": "img/portadas/newman-an-essay-on-the-development-of-christian-doctrine.jpg"
   },
   {
