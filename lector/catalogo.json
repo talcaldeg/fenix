@@ -21872,6 +21872,16 @@
    "portada": "img/portadas/raabe-vogelsang.jpg"
   },
   {
+   "id": "gotthelf-uli-der-knecht",
+   "idioma": "es",
+   "titulo": "Cómo Uli el criado llega a ser feliz",
+   "autor": "Jeremias Gotthelf",
+   "epub": "libros/gotthelf-uli-der-knecht.epub",
+   "bytes": 855143,
+   "sha": "a9752f3ec830f6a43f61405abedfc3038e4125a7a53a04721a829422efa280bc",
+   "portada": "img/portadas/gotthelf-uli-der-knecht.jpg"
+  },
+  {
    "id": "stifter-prologo-a-piedras-de-colores",
    "idioma": "es",
    "titulo": "Prólogo a Piedras de colores",
