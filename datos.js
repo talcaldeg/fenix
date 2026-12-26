@@ -59756,6 +59756,29 @@ window.FENIX = {
       parecidos: ["storm-immensee", "chamisso-la-maravillosa-historia-de-peter-schlemihl", "stifter-el-solteron"]
     },
     {
+      id: "raabe-schudderump",
+      titulo: "El Schüdderump",
+      autor: "Wilhelm Raabe",
+      anio: "1870",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "En tiempos de peste, el Schüdderump era la carreta que volcaba a los muertos en la fosa. El narrador vio una en un pueblo y desde entonces la oye rodar debajo de toda alegría. Una carreta parecida trae de vuelta a la aldea de Krodebeck, al pie del Harz, a la bella Marie, enferma y con una niña, Tonie. A la niña la crían una anciana del asilo de pobres, una buhonera deslenguada, un viejo caballero sin dinero y una condesa francesa venida a menos. Hasta que su abuelo, que se fue pobre y se hizo rico, vuelve a buscarla.", "en": "In times of plague, the Schüdderump was the cart that tipped the dead into the pit. The narrator once saw one in a small town, and ever since he has heard it rolling beneath every joy. A similar cart brings back to the village of Krodebeck, at the foot of the Harz, the beautiful Marie, ill and with a little girl, Tonie. The child is raised by an old woman from the poorhouse, a sharp-tongued pedlar, a penniless old knight and a French countess fallen on hard times. Until her grandfather, who left poor and grew rich, comes back for her."},
+      porque: {"es": "Es una de las grandes novelas de Raabe y no hemos hallado otra traducción al español. Habla de lo que pasa con la gente noble de corazón en un mundo donde suelen ganar los otros, y lo hace con tanto humor que la pena te llega sin aviso. Cuesta olvidar al caballero von Glaubigern. Ten en cuenta que el narrador es pesimista y que el final es muy triste.", "en": "It is one of Raabe’s great novels, and we have found no other Spanish translation. It speaks of what happens to the noble of heart in a world where the others usually win, and it does so with so much humour that the sorrow reaches you unannounced. The knight von Glaubigern is hard to forget. Bear in mind that the narrator is a pessimist and that the ending is very sad."},
+      imagen: {"src": "img/portadas/raabe-schudderump.jpg", "credito": {"es": "Carl Friedrich Lessing, «Paisaje con cuervos», hacia 1830 (detalle)", "en": "Carl Friedrich Lessing, “Landscape with Crows”, c. 1830 (detail)"}, "url": "https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Lessing_-_Landschaft_mit_Kr%C3%A4hen_(ca.1830).jpg"},
+      citas: [
+        "El ser humano es una pobre criatura, y cuanto menos se hable de sus méritos, mejor.",
+        "Los ricos tienen una vida y los pobres tienen una vida, y sin embargo es una y la misma.",
+        "Para una persona decente no hay nada más desagradable que el que le pidan perdón.",
+        "Este es el espanto que hay en el mundo, peor que la muerte: que la canalla es dueña y señora, y sigue siéndolo."
+      ],
+      archivos: {"epub": "libros/raabe-schudderump.epub", "pdf": "libros/raabe-schudderump.pdf"},
+      fuente: {"texto": "Texto alemán de Der Schüdderump, según Projekt Gutenberg-DE (dominio público)", "url": "https://projekt-gutenberg.org/authors/wilhelm-raabe/books/wilhelm-raabe-der-schuedderump/"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/der-schudderump"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original alemán, íntegra, con notas que señalan las citas y alusiones. Preparada con ayuda de inteligencia artificial y cotejada con el texto alemán.", "en": "A Proyecto Fénix translation made directly from the German original, complete, with notes identifying quotations and allusions. Prepared with the help of artificial intelligence and checked against the German text."},
+      parecidos: ["raabe-vogelsang", "storm-hans-und-heinz-kirch", "gotthelf-uli-der-knecht"]
+    },
+    {
       id: "gotthelf-uli-der-knecht",
       titulo: "Cómo Uli el criado llega a ser feliz",
       autor: "Jeremias Gotthelf",
