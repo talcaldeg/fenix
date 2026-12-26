@@ -15342,6 +15342,16 @@
    "portada": "img/portadas/stifter-hochwald.jpg"
   },
   {
+   "id": "gotthelf-dinero-y-espiritu",
+   "idioma": "es",
+   "titulo": "Dinero y espíritu, o la reconciliación",
+   "autor": "Jeremias Gotthelf",
+   "epub": "libros/gotthelf-dinero-y-espiritu.epub",
+   "bytes": 763680,
+   "sha": "fe8ec634160ca6c40959ddd12a21855f1aaf2da5c85524bc34d7d2677a4df682",
+   "portada": "img/portadas/gotthelf-dinero-y-espiritu.jpg"
+  },
+  {
    "id": "ebner-eschenbach-le-besa-la-mano",
    "idioma": "es",
    "titulo": "Le besa la mano",
