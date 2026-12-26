@@ -59779,6 +59779,29 @@ window.FENIX = {
       parecidos: ["spyri-heidi", "manzoni-los-novios", "keller-el-traje-hace-al-hombre"]
     },
     {
+      id: "gotthelf-elsi-la-extrana-criada",
+      titulo: "Elsi, la extraña criada",
+      autor: "Jeremias Gotthelf",
+      anio: "1843",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Una noche de 1796, una muchacha alta y altiva golpea a la puerta de una granja del cantón de Berna y pide trabajo de criada. Elsi hace todo mejor que nadie, no entra nunca en una posada y no dice de dónde viene. Christen, un campesino joven que desconfía de todas las mujeres, se enamora de ella, y ella también lo quiere, pero lo rechaza sin explicarle por qué. Entonces los franceses invaden el país y a él lo llaman a la guerra.", "en": "One night in 1796, a tall, proud girl knocks at the door of a farm in the canton of Bern and asks for work as a maid. Elsi does everything better than anyone, never sets foot in an inn and will not say where she comes from. Christen, a young farmer who distrusts all women, falls in love with her, and she loves him too, yet she turns him down without telling him why. Then the French invade and he is called to war."},
+      porque: {"es": "Se lee en una hora y todo depende de una frase que ella no se atreve a decir. Gotthelf entiende muy bien la vergüenza: cómo alguien inocente carga con la culpa de su padre y termina apartando a quien más lo quiere. Hasta donde sabemos, no se había traducido al español.", "en": "It takes about an hour to read, and everything hangs on one sentence she does not dare to say. Gotthelf understands shame very well: how an innocent person carries a father’s guilt and ends up pushing away the one who loves them most. As far as we know, it had not been translated into Spanish before."},
+      imagen: {"src": "img/portadas/gotthelf-elsi-la-extrana-criada.jpg", "credito": {"es": "Franz Niklaus König, «Bernesa con una rama de cerezas», 1805", "en": "Franz Niklaus König, “Bernese Woman with a Cherry Branch”, 1805"}, "url": "https://commons.wikimedia.org/wiki/File:CH-NB_-_Bern,_Mittelland_-_Collection_Gugelmann_-_GS-GUGE-K%C3%96NIG-E-52.tif"},
+      citas: [
+        "No tener a nadie en el mundo en quien refugiarse, con quien poder contar en cualquier apuro, es un dolor del que muchos corazones se desangran.",
+        "Una cosa siempre paga la otra, se dice, pero es difícil decidir si es el hombre el que primero deja la generosidad o la mujer la amabilidad.",
+        "Cuanto menos tienes, más rico necesitas al marido.",
+        "Si uno corre para acá y otro para allá, no se consigue nada; con gotas sueltas no se mueve una rueda de molino."
+      ],
+      archivos: {"epub": "libros/gotthelf-elsi-la-extrana-criada.epub", "pdf": "libros/gotthelf-elsi-la-extrana-criada.pdf"},
+      fuente: {"texto": "Texto alemán de Elsi, die seltsame Magd, según Zeno.org, cotejado con Projekt Gutenberg-DE (dominio público)", "url": "http://www.zeno.org/Literatur/M/Gotthelf,+Jeremias/Erz%C3%A4hlungen/Elsi,+die+seltsame+Magd"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/elsi-die-seltsame-magd"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original alemán, íntegra, con unas pocas notas sobre costumbres e historia. Preparada con ayuda de inteligencia artificial y cotejada con el texto alemán.", "en": "A Proyecto Fénix translation made directly from the German original, complete, with a few notes on customs and history. Prepared with the help of artificial intelligence and checked against the German text."},
+      parecidos: ["gotthelf-dinero-y-espiritu", "storm-immensee", "stifter-brigitta"]
+    },
+    {
       id: "stifter-prologo-a-piedras-de-colores",
       titulo: "Prólogo a Piedras de colores",
       autor: "Adalbert Stifter",
