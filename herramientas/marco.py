@@ -194,6 +194,13 @@ ALINEAR_ARRIBA = {"sada-en-casa-de-jose",
     "diaz-garces-almacen-nobleza", "chesterton-doce-hombres", "gaspar-enrique-las-circunstancias",
     "valera-juan-elogio-de-gaspar-nunez-de-arce", "breton-manuel-don-frutos-en-belchite", "ohenry-octubre-y-junio",
     "breton-manuel-cuentas-atrasadas", "esquilo-orestiada",
+    # Tapas y páginas impresas cambiadas por cuadros (26-dic-2026).
+    "undurraga-revista-semanal-junio-02-1877", "undurraga-revista-semanal-julio-07-1877", "aviles-la-educacion-de-la-mujer",
+    "jover-correccion-pruebas-imprenta-1888", "sada-discurso-sociedad-promotora-agricultura-1851", "estatutos-colejio-abogados-santiago-1862",
+    "wordsworth-miguel-poema-pastoril", "barros-arana-apuntes-imprenta", "grez-traje-de-las-santiaguinas",
+    "riquelme-jose-camilo-gallardo-y-la-gazeta-del-rey", "blest-gana-un-drama-en-el-campo", "orrego-el-lujo-y-la-moda",
+    "undurraga-el-lujo", "solar-de-claro-maria-cenicienta", "evaristo-del-campo-dotes-abogado-1863",
+    "union-tipografos-santiago-informe-1874", "orrego-luco-grupo-periodistas-1900", "arenal-la-beneficencia-la-filantropia-y-la-caridad-1861",
     "breton-manuel-el-cuarto-de-hora", "hawthorne-vision-fuente", "cruz-casamiento-magico", "briseno-el-senor-de-mayo",
 }
 

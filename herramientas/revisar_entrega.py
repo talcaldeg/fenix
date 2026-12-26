@@ -171,6 +171,17 @@ def medidas_jpeg(ruta):
     return None
 
 
+# Tapa, página de título o recorte impreso en vez de un cuadro. La misma regla está en
+# revisar_duplicados.js (TAPA): se cambian juntas.
+TAPA = re.compile(
+    r"^\W*(?:detalle de la |detalle del |recortes? (?:de|del|de la) |facsímil de la |reproducción de "
+    r"la |falsa )?(?:portada|portadilla|anteportadilla|cubierta|sobrecubierta|contratapa|tapas?|encua"
+    r"dernación|forro|carátula|cabecera|encabezado|encabezamiento|apertura|comienzo|inicio|primer fol"
+    r"io|primera (?:página|hoja|plana|cara)|página|facsímil|manuscrito|impreso|rótulo|fragmento de la"
+    r" página|tipografía|diseño tipográfico|recortes?|título|texto|incipit|montaje)(?![a-záéíóúñ])|cubierta (?:tipogr"
+    r"áfica|original)|portada (?:original|tipográfica|impresa)|página de título", re.I)
+
+
 def dominio_publico(im: dict) -> list:
     """Lo que se le exige al cuadro según su crédito (es): que sea una pintura, grabado, ilustración o
     foto con fecha, de un autor muerto hace más de 70 años (Chile y EE.UU.). Con solo el crédito no se
@@ -183,8 +194,9 @@ def dominio_publico(im: dict) -> list:
     if not cr:
         return []
     # Una «cubierta tipográfica» es una tapa con el título ya escrito, no un cuadro: portadas.py le
-    # pone el título encima otra vez (lote 21-dic-2026, veinte paquetes de Clodoveo).
-    if re.search(r"cubierta tipogr[aá]fica", cr, re.I):
+    # pone el título encima otra vez (lote 21-dic-2026, veinte paquetes de Clodoveo). Tampoco sirve la tapa
+    # original, la página de título ni un recorte impreso (él, 26-dic-2026, «Diario de Eva»).
+    if TAPA.search(cr):
         return ["ficha: el cuadro es una cubierta con el título escrito; la portada necesita una pintura, "
                 "grabado o ilustración sin texto (escena de la obra o paisaje de su lugar)"]
     # Foto reciente que su autor liberó (CC0 o «cedida al dominio público»): se puede usar (Claudel y

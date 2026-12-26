@@ -89,6 +89,12 @@ function formas(l){
   return vs;
 }
 
+// El cuadro de la portada es una imagen (pintura, grabado, lámina, foto), nunca la tapa, la página de título
+// ni un recorte impreso de la obra: portadas.py ya escribe título y autor, y el texto sale dos veces y cortado
+// (él, 26-dic-2026, «Diario de Eva»; había 476 así). Se reconoce por el crédito. La misma regla está en
+// revisar_entrega.py (TAPA): se cambian juntas.
+const TAPA = /^\W*(?:detalle de la |detalle del |recortes? (?:de|del|de la) |facsímil de la |reproducción de la |falsa )?(?:portada|portadilla|anteportadilla|cubierta|sobrecubierta|contratapa|tapas?|encuadernación|forro|carátula|cabecera|encabezado|encabezamiento|apertura|comienzo|inicio|primer folio|primera (?:página|hoja|plana|cara)|página|facsímil|manuscrito|impreso|rótulo|fragmento de la página|tipografía|diseño tipográfico|recortes?|título|texto|incipit|montaje)(?![a-záéíóúñ])|cubierta (?:tipográfica|original)|portada (?:original|tipográfica|impresa)|página de título/i;
+
 function revisarDuplicados(D){
   const problemas = [];
   const libros = D.libros;
@@ -121,6 +127,8 @@ function revisarDuplicados(D){
   const cuadros = new Map();
   for (const l of libros) for (const f of formas(l)){
     if (!f.imagen) continue;
+    const cred = f.imagen.credito && (f.imagen.credito.es || f.imagen.credito);
+    if (!/^https?:/.test(f.imagen.src) && typeof cred === "string" && TAPA.test(cred)) problemas.push(`${l.id}: el cuadro de la portada es una tapa o página impresa («${cred.slice(0, 80)}»); va una pintura, grabado, lámina o foto sin texto`);
     const claves = [["la portada", f.imagen.src]];
     for (const [que, k] of claves){
       if (!k || /^https?:/.test(k) && que !== "la portada") continue;

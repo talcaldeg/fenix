@@ -84,7 +84,7 @@ MAYUSCULA_VIEJA = re.compile(
     # Tratamientos de cortesía (Vuestra Merced, Sus Majestades, Tu Majestad): no aluden a Dios. Lote
     # 21-dic-2026: Gracián, Gogol, Sor Juana y Abbott se devolvían por ellos.
     # «Su Señoria» sin tilde (Orrego) y «Su Divina Majestad» (Fernán Caballero): lote 24-dic-2026.
-    r"(?!(?:Su|Sus|Tu|Vuestr[oa]s?)[ \x01\x03]+(?i:(?:divina[ \x01\x03]+)?majestad|santidad|excelencia|alteza|eminencia|señor[ií]a|ilustrísima|"
+    r"(?!(?:Su|Sus|Tu|Vuestr[oa]s?)[ \x01\x03]+(?i:(?:divina[ \x01\x03]+)?majestad|santidad|excelencia|alteza|eminencia|señor[ií]a|ilustrísima|reverendísima|"
     r"reverencia|merced|magnificencia|paternidad|beatitud|serenidad|celsitud|grandeza|mercedes)(?:e?s)?\b)"
     # «Mí» no se marca: es la forma correcta cuando Dios habla («por Mí»), y otro «Mí» a media
     # oración casi no existe.
