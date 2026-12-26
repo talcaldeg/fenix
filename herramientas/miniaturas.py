@@ -6,7 +6,7 @@ demasiado como miniatura, y en el celular la biblioteca bajaba 14 MB.
     python herramientas/miniaturas.py --todas      # rehace todas
 
 - img/cuadros/mini/<nombre>.webp   96x144: filas de la biblioteca, citas, parecidos (se ven a 44x66).
-- img/cuadros/medio/<nombre>.webp  360x540: accesos de la portada y la vista Editorial.
+- img/cuadros/medio/<nombre>.webp  360x540: accesos de la portada.
 - img/portadas/medio/<nombre>.webp 360x540: tarjetas y ficha (se ven a 180-220 px de ancho).
 - img/inicio-fenix.webp y -movil.webp (860 px, celulares de hasta 480 px): el fondo del inicio.
 - img/portadas/og/<nombre>.jpg     1200x630: vista previa al compartir un libro (og:image). WhatsApp y

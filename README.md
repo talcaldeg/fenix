@@ -69,8 +69,8 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`, por `.gi
   `llms.txt`, el JSON-LD de la portada y, dentro de `<noscript>`, un enlace a cada libro desde la
   portada. También arma lo que carga `index.html`: `datos-lista.js` (el catálogo sin los textos
   largos, ~1/4 del peso) y `fichas/<id>.json` (resumen, porque, citas, fuente, «qué hicimos» y
-  crédito de la portada, que la ficha pide al abrirse), más `fichas/_citas.json` y
-  `fichas/_editorial.json` para Citas y Editorial. La portada selecciona la cita del día con
+  crédito de la portada, que la ficha pide al abrirse), más `fichas/_citas.json`
+  para Citas. La portada selecciona la cita del día con
   los recuentos del catálogo y pide solo la ficha correspondiente y la de la exclusiva.
   Las fechas de alta y los nombres de descarga se generan junto al catálogo. `datos.js` sigue siendo lo
   único que se edita a mano; los demás scripts lo leen a él. Después de publicar, `node herramientas/indexnow.js` avisa a Bing (y por él a ChatGPT
@@ -92,7 +92,7 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`, por `.gi
   `FUENTES`; `gen_estaticos.js` los copia a las páginas de cada libro (no se duplican a mano). La
   barra del celular (`theme-color`) es `--cabecera`, no `--bg`, y `revisar_diseno.py` lo exige.
 - Editorial: un libro cuya edición hizo Fénix (traducción, revisión, edición digital) lleva
-  `editorial: { es, en }` con qué se hizo; aparece en la sección Editorial y con la etiqueta
+  `editorial: { es, en }` con qué se hizo; sale primero en las listas y su ficha lo dice bajo
   «Edición Fénix». Las categorías Teatro, Poesía y Ensayo e historia son para lo que no es
   lectura espiritual ni oración (la Apología de Sócrates va en Ensayo e historia).
 - `libros/`: solo obras que se pueden difundir libremente (dominio público o con permiso). Un
@@ -167,7 +167,7 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`, por `.gi
   --tramo 00_prefacio.md:40-155 --tramo 01_capitulo_1.md:190-563 --tramo 02_capitulo_2.md:564-818
   --tramo 03_capitulo_3.md:819-1345 --tramo 04_capitulo_4.md:1346-1976 --tramo 05_practica.md:1977-2316
   --tramo 06_conclusion.md:2317-2665 --tramo 07_oracion.md:2666-2702`.
-- Encuadernadores (`#encuadernadores`, bloque de la vista Editorial): personas que ponen su agente
+- Encuadernadores (`#encuadernadores`, bloque de la vista Colaborar): personas que ponen su agente
   de IA (Claude Code, Codex...) a preparar un libro con sus tokens. El sitio les da un prompt para
   copiar, general o con el libro ya puesto, que manda al agente a seguir `editorial/ENCUADERNAR.md`
   (derechos, criterio moral, la vía más barata y el formato del paquete). La lista sale de

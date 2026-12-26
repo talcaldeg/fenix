@@ -147,9 +147,7 @@ const urlApp = (lang, B) => `${B}descargar/${lang === "en" ? "en/" : ""}`;
 const APARTE = { dona: urlDona, app: urlApp };
 const navFicha = (lang, B) => NAV_INDEX
   .replace(/href="#([^"]*)"/g, (_, v) => `href="${APARTE[v] ? APARTE[v](lang, B) : `${B}${lang === "en" ? "?l=en" : ""}#${v}`}"`)
-  .replace(/(data-i18n="(nav\.\w+)"[^>]*>)[^<]*</g, (_, a, k) => `${a}${esc(textoNav(k, lang))}<`)
-  // Como en index.html, Editorial sale solo si ese idioma tiene alguna edición Fénix.
-  .replace(/\s*<a [^>]*id="navEditorial"[^>]*>[^<]*<\/a>/, m => D.libros.map(l => vista(l, lang)).some(p => visibleEn(p, lang) && p.editorial) ? m.replace(' id="navEditorial"', "") : "");
+  .replace(/(data-i18n="(nav\.\w+)"[^>]*>)[^<]*</g, (_, a, k) => `${a}${esc(textoNav(k, lang))}<`);
 
 const TX = {
   es: {
@@ -1410,7 +1408,7 @@ if (fs.existsSync(path.join(RAIZ, "comentarios"))) fs.rmSync(path.join(RAIZ, "co
 // datos.js (3,3 MB) sigue siendo lo único que se edita a mano. index.html carga datos-lista.js, con lo que piden la
 // lista, la búsqueda y la portada (~1/4 del peso); los textos largos van aparte y se piden al usarlos:
 // fichas/<id>.json al abrir la ficha (con la primera oración del resumen de sus parecidos, en `de`), y
-// fichas/_citas.json y fichas/_editorial.json para las secciones Citas y Editorial.
+// fichas/_citas.json para la sección Citas.
 {
   const fresco = (() => { const w = {}; new Function("window", leer("datos.js"))(w); return w.FENIX; })();
   const LARGOS = ["resumen", "porque", "fuente", "citas", "editorial"];
@@ -1434,7 +1432,7 @@ if (fs.existsSync(path.join(RAIZ, "comentarios"))) fs.rmSync(path.join(RAIZ, "co
   const primeraOracion = r => (r.match(/^.+?\.(?=\s|$)/) || [r])[0];
   const porIdFresco = new Map(fresco.libros.map(l => [l.id, l]));
   const resolver = id => porIdFresco.get(((fresco.alias || {})[id] || {}).id || id);
-  const fichas = {}, citasEd = {}, textoEd = {};
+  const fichas = {}, citasEd = {};
   const libros = fresco.libros.map(l => {
     const { liviano, largo } = partir(l);
     const versiones = {};
@@ -1452,13 +1450,12 @@ if (fs.existsSync(path.join(RAIZ, "comentarios"))) fs.rmSync(path.join(RAIZ, "co
     }
     if (Object.keys(de).length) largo.de = de;
     fichas[l.id] = largo;
-    // Citas y «qué hicimos» de la editorial: de la ficha y de cada versión.
+    // Citas de la editorial: de la ficha y de cada versión.
     const conEd = [l, ...Object.values(l.versiones || {})].some(f => f.editorial);
     if (conEd) {
       const tomar = k => { const o = {}; if (l[k]) o[k] = l[k]; for (const [lg, v] of Object.entries(l.versiones || {})) if (v[k]) ((o.versiones = o.versiones || {})[lg] = {})[k] = v[k]; return o; };
-      const c = tomar("citas"), e = tomar("editorial");
+      const c = tomar("citas");
       if (Object.keys(c).length) citasEd[l.id] = c;
-      if (Object.keys(e).length) textoEd[l.id] = e;
     }
     return liviano;
   });
@@ -1485,7 +1482,6 @@ ${JSON.stringify(extras)}.forEach(([es, en, huella], i) => {
 `);
   for (const [id, f] of Object.entries(fichas)) escribirSiCambia(`fichas/${id}.json`, JSON.stringify(f) + "\n");
   escribirSiCambia("fichas/_citas.json", JSON.stringify(citasEd) + "\n");
-  escribirSiCambia("fichas/_editorial.json", JSON.stringify(textoEd) + "\n");
   for (const f of fs.readdirSync(path.join(RAIZ, "fichas")))
     if (!f.startsWith("_") && !fichas[f.replace(/\.json$/, "")]) { fs.rmSync(path.join(RAIZ, "fichas", f)); console.log("borrada fichas/" + f); }
 }

@@ -63,9 +63,9 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
     color-scheme: light dark;
     --bg:#f6f0e1; --bg2:#ede4cf; --card:#fbf7ec; --line:#dccfb3; --ink:#1e2230; --muted:#5a4c3e;
     --vino:#7a1f2b; --oro:#7a5a14; --acento:#7a1f2b; --acento-ink:#fbf3e2; --chip:#ebe0c8;
-    /* Etiquetas de tarjeta: EPUB lleno, «Recomendado» con filete de --oro y «Edición Fénix» en --ed, cada una de su
+    /* Etiquetas de tarjeta: EPUB lleno y «Recomendado» con filete de --oro, cada una de su
        color, de día y de noche (de noche el EPUB va en pergamino: todo en dorado no dejaba ver cuál era cuál). */
-    --epub:var(--acento); --epub-ink:var(--acento-ink); --ed:#8a3a12;
+    --epub:var(--acento); --epub-ink:var(--acento-ink);
     --ok:#2f6b3a; --sombra:0 1px 2px rgba(60,40,20,.12), 0 10px 24px -12px rgba(60,40,20,.35);
     --c-lectura:#6b1d24; --c-oracion:#2c4a6e; --c-novela:#3f5a2e;
     --c-teatro:#5a3a6b; --c-poesia:#7a4a1f; --c-ensayo:#3d4a52;
@@ -96,7 +96,7 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
     :root:not([data-theme="light"]){
       --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
       --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
-    --epub:#d8c6a0; --epub-ink:#1b1206; --ed:var(--vino);
+    --epub:#d8c6a0; --epub-ink:#1b1206;
       --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
       --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
       --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
@@ -109,7 +109,7 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
   :root[data-theme="dark"]{
     --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
     --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
-    --epub:#d8c6a0; --epub-ink:#1b1206; --ed:var(--vino);
+    --epub:#d8c6a0; --epub-ink:#1b1206;
     --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
     --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
     --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
@@ -130,6 +130,7 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
   .wrap{max-width:1080px; margin:0 auto; padding:0 16px}
   
   #oraciones, #editores, #encuadernadores, #otra-humanidad{scroll-margin-top:84px}  /* que la barra fija no tape el título al bajar */
+  .formas{display:flex; flex-wrap:wrap; gap:10px; margin-top:20px}
   .editores{margin-top:44px; padding-top:30px; border-top:1px solid var(--line)}
   /* El formulario va centrado bajo el contenido a todo el ancho (cajas y lista), como el bloque de Standard Ebooks o Gutenberg */
   .editores form.formulario{margin-inline:auto}
@@ -252,7 +253,7 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
   .hero .ir::after{content:" →"}
   .hero .ir:hover{text-decoration:underline}
 
-  .accesos{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px}
+  .accesos{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px}
   @media (max-width:760px){.accesos{grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px}}
   .acceso{position:relative; overflow:hidden; border-radius:14px; min-height:160px; padding:16px; display:flex; flex-direction:column; justify-content:flex-end; gap:2px; color:#fff8ec; text-decoration:none; background:var(--c-lectura) center 25%/cover no-repeat; box-shadow:var(--sombra); transition:transform .15s}
   .acceso.oracion{background-color:var(--c-oracion)} .acceso.novela{background-color:var(--c-novela)}
@@ -263,7 +264,6 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
   .acceso span{font:13px/1.35 var(--letra); font-size-adjust:.46; opacity:.88}
   .acceso:hover, .acceso:focus-visible{transform:translateY(-2px)}
   /* Seis categorías y un acceso ancho (Editorial, o Citas si el sitio no tiene ediciones propias): ocupa dos columnas y la grilla queda sin hueco (4 + 4 y, en el celular, 2 + 2 + 2 + 2). */
-  .acceso.ancho{grid-column:span 2}
   .titulo-fila{display:flex; align-items:baseline; justify-content:space-between; gap:12px; flex-wrap:wrap}
   .titulo-fila a{font:600 14px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none}
   .banda{display:flex; align-items:center; justify-content:space-between; gap:18px; flex-wrap:wrap; margin-top:44px}
@@ -313,24 +313,22 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
   /* Rendimiento (28-nov-2026): las listas largas (biblioteca, editorial, encuadernadores, citas) dejan de dibujar lo que
      está fuera de la pantalla. Cada vista tiene miles de elementos y el celular los diseñaba todos al abrirla (1-2 s).
      El tamaño de reserva es la mediana medida a cada ancho; «auto» recuerda el real una vez visto, así no salta. */
-  #catalogo .fila:not(.cab), #listaEditorial > .caja.ed, #listaBuscados > .buscado, #listaCitas > .cita{content-visibility:auto}
-  html.saltando :is(#listaEditorial > .caja.ed, #listaBuscados > .buscado, #bloqueEdFenix){content-visibility:visible}
+  #catalogo .fila:not(.cab), #listaBuscados > .buscado, #listaCitas > .cita{content-visibility:auto}
+  html.saltando :is(#listaBuscados > .buscado, #bloqueEmpezar){content-visibility:visible}
   #catalogo{--alto-fila:87px}
   #catalogo .fila:not(.cab){contain-intrinsic-height:auto var(--alto-fila)}
   /* El navegador puede saltarse un tramo completo sin calcular la posición de cada libro. */
   #catalogo .filas{content-visibility:auto; contain-intrinsic-height:auto calc(var(--cantidad) * var(--alto-fila))}
   #catalogo .filas .fila:first-child{border-top:1px solid var(--line)}
-  #listaEditorial > .caja.ed{contain-intrinsic-height:auto 224px}
   #listaBuscados > .buscado{contain-intrinsic-height:auto 69px}
   #listaCitas > .cita{contain-intrinsic-height:auto 140px}
   /* La parte final del inicio se calcula al acercarse. Al saltar por enlace se mide entera.
      El margen negativo con su relleno deja lugar a las repisas. */
-  #bloqueSello, #bloqueEdFenix{margin-inline:-10px; padding-inline:10px}
-  html:not(.saltando) :is(#bloqueSello, #bloqueEdFenix){content-visibility:auto; contain-intrinsic-height:auto 1200px}
+  #bloqueSello, #bloqueEmpezar{margin-inline:-10px; padding-inline:10px}
+  html:not(.saltando) :is(#bloqueSello, #bloqueEmpezar){content-visibility:auto; contain-intrinsic-height:auto 1200px}
   html:not(.saltando) #otra-humanidad{content-visibility:auto; contain-intrinsic-height:auto 2600px}
   @media (max-width:700px){
     #catalogo{--alto-fila:113px}
-    #listaEditorial > .caja.ed{contain-intrinsic-height:auto 410px}
     #listaBuscados > .buscado{contain-intrinsic-height:auto 130px}
     #listaCitas > .cita{contain-intrinsic-height:auto 150px}
   }
@@ -450,11 +448,7 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
   .seccion-ficha{border-top:1px solid var(--line); margin-top:14px; padding-top:12px}
   .preventa{margin:12px 0; padding:12px 14px; border:1px solid var(--line); border-left:4px solid var(--oro); border-radius:12px; background:var(--card); font:14px/1.5 var(--letra); font-size-adjust:.46}
   .preventa strong{display:block} .preventa p{margin:4px 0 10px; color:var(--muted)}
-  .ed{display:grid; grid-template-columns:72px minmax(0,1fr); gap:16px; align-items:start; margin-bottom:14px; cursor:pointer}
-  .ed .mini{width:72px; height:108px; border-radius:6px; background:var(--c-lectura) center/cover no-repeat; box-shadow:0 1px 3px rgba(0,0,0,.25)}
-  .ed p{margin:6px 0 10px; font:15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted)}
   [hidden]{display:none !important} /* .btn y .formulario fijan display y anulaban el atributo */
-  .etq.ed-fenix{color:var(--ed); font-weight:600}
   /* «Solo en Fénix»: no usar la clase .exclusivo (es el bloque grande del inicio y la etiqueta heredaba su borde, margen y relleno) */
   .etq.solo-fenix{background:transparent; border:1.5px solid var(--vino); color:var(--vino); font-weight:700; padding:1px 8px; font-size:12.5px; white-space:nowrap}
   /* Novedades (como «Recién agregado» de Netflix): una pestaña vino que sale del borde izquierdo de la portada, con su
@@ -687,12 +681,12 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
          Lo nuevo entra en una vista que ya existe o en el submenú; gen_estaticos.js lo exige. -->
     <nav class="menu" id="menu">
       <a href="#biblioteca" data-i18n="nav.biblioteca">Biblioteca</a>
-      <a href="#editorial" data-i18n="nav.editorial" id="navEditorial">Editorial</a>
       <a href="#citas" data-i18n="nav.citas" id="navCitas">Citas</a>
       <a href="#app" data-i18n="nav.app">App</a>
       <details class="mas" id="menuMas">
         <summary data-i18n="nav.colaborar">Colaborar</summary>
         <div class="sub">
+          <a href="#colaborar" data-i18n="nav.ayudar">Cómo ayudar</a>
           <a href="#editores" data-i18n="nav.editores">Ser editor</a>
           <a href="#encuadernadores" data-i18n="nav.encuadernadores">Encuadernar con IA</a>
           <a href="#salvar" data-i18n="nav.salvar">Salvar un libro</a>
@@ -802,9 +796,9 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
         <div class="grilla cuatro" id="selloFenix"></div>
       </div>
 
-      <div style="margin-top:40px" id="bloqueEdFenix">
-        <p class="eyebrow" data-i18n="rec.eyebrow">Nuestras ediciones</p>
-        <div class="titulo-fila"><h2 data-i18n="rec.titulo">Editorial Fénix</h2><a href="#editorial" data-i18n="rec.todos">Ver la editorial →</a></div>
+      <div style="margin-top:40px" id="bloqueEmpezar">
+        <p class="eyebrow" data-i18n="rec.eyebrow">Primeras lecturas</p>
+        <div class="titulo-fila"><h2 data-i18n="rec.titulo">Para empezar</h2><a href="#biblioteca" data-i18n="rec.todos">Ver la biblioteca →</a></div>
         <div class="grilla cuatro" id="recomendados"></div>
       </div>
 
@@ -939,16 +933,20 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
     </div>
   </section>
 
-  <!-- EDITORIAL: libros con `editorial` en datos.js -->
-  <section class="vista" id="v-editorial">
+  <!-- COLABORAR: todas las formas de ayudar (la vista Editorial se retiró el 26-dic-2026: 9 de cada 10 libros son edición propia) -->
+  <section class="vista" id="v-colaborar">
     <div class="wrap">
-      <p class="eyebrow" data-i18n="ed.eyebrow">Ediciones propias</p>
-      <h2 data-i18n="ed.titulo">Editorial</h2>
-      <p class="lede" data-i18n="ed.lede">A veces no basta con encontrar un libro: hay que traducirlo desde su lengua original, revisar una transcripción o armar una edición que se lea bien en el celular. Estos son los libros que preparamos en Proyecto Fénix.</p>
-      <div id="listaEditorial" style="margin-top:22px"></div>
-      <p class="meta" style="margin-top:18px" data-i18n="ed.proximo">Estamos trabajando en nuevas traducciones. Si quieres ayudar, más abajo te contamos cómo sumarte como editor o cómo encuadernar un libro con tu IA.</p>
+      <h2 data-i18n="col.titulo">Colabora con Fénix</h2>
+      <p class="lede" data-i18n="col.lede">Hay ayudas de todos los tamaños, desde avisar una errata hasta hacerte cargo de un libro entero. Elige la que te acomode.</p>
+      <div class="formas">
+        <a class="btn" href="#error" data-i18n="nav.error">Avisar un error</a>
+        <a class="btn" href="#salvar" data-i18n="nav.salvar">Salvar un libro</a>
+        <a class="btn" href="#editores" data-i18n="nav.editores">Ser editor</a>
+        <a class="btn" href="#encuadernadores" data-i18n="nav.encuadernadores">Encuadernar con IA</a>
+        <a class="btn" href="#dona" data-i18n="nav.dona">Donar</a>
+      </div>
 
-      <!-- EDITORES: bloque de Editorial; #editores abre esta vista y baja hasta aquí -->
+      <!-- EDITORES: bloque de Colaborar; #editores abre esta vista y baja hasta aquí -->
       <div id="editores" class="editores">
         <p class="eyebrow" data-i18n="edi.eyebrow">Súmate</p>
         <h2 data-i18n="edi.titulo">Sé editor de un libro</h2>
@@ -1010,7 +1008,7 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
         </form>
       </div>
 
-      <!-- ENCUADERNADORES: bloque de Editorial; #encuadernadores abre esta vista y baja hasta aquí.
+      <!-- ENCUADERNADORES: bloque de Colaborar; #encuadernadores abre esta vista y baja hasta aquí.
            El agente sigue editorial/ENCUADERNAR.md; la lista sale de `buscados` en datos.js. -->
       <div id="encuadernadores" class="editores">
         <p class="eyebrow" data-i18n="enc.eyebrow">Súmate con tu IA</p>
@@ -1251,12 +1249,12 @@ function iniciar(){
   // ---------- textos de la interfaz ----------
   const T = {
     en: {
-      "nav.inicio":"Home","nav.app":"App","pie.app":"Reading app","hero.app":"Get the app","nav.biblioteca":"Library","nav.oraciones":"Prayers","nav.salvar":"Save a book","nav.error":"Report an error","nav.dona":"Donate","nav.contacto":"Contact","nav.colaborar":"Get involved","nav.menu":"Menu","nav.editorial":"Our editions","nav.citas":"Quotes",
+      "nav.inicio":"Home","nav.app":"App","pie.app":"Reading app","hero.app":"Get the app","nav.biblioteca":"Library","nav.oraciones":"Prayers","nav.salvar":"Save a book","nav.error":"Report an error","nav.dona":"Donate","nav.contacto":"Contact","nav.colaborar":"Get involved","nav.menu":"Menu","nav.ayudar":"Ways to help","nav.citas":"Quotes",
       "cit.eyebrow":"From the Fénix editions","cit.titulo":"Quotes","cit.lede":"Passages chosen from the books we translate and edit, copied exactly from the text. Tap one to see its book.","cit.buscar":"Search a word, a title or an author","cit.vacio":"No quotes match that search.",
       "cit.cuenta":"{n} quotes","cit.cuenta1":"1 quote","bib.cuenta":"{n} books","bib.cuenta1":"1 book","cit.dia":"Quote of the day","cit.verLibro":"See the book →",
       "x.compartir":"Share","x.volverA":"Back to {t}","x.cerrarFicha":"Close","x.copiado":"Link copied. Paste it wherever you like.","x.copiaEnlace":"Copy this link:","x.corregir":"Request a correction",
       "nav.editores":"Become an editor","edi.eyebrow":"Join us","edi.titulo":"Become the editor of a book","edi.lede":"There are good books that hardly anyone reads because they are not in Spanish, or because their only version is a scan that is hard to read. We invite you to take charge of one: choose the book, set a date and deliver an edition that anyone can read for free on their phone.","edi.cita":"«Reading has made many saints.»","edi.citaRef":"St Josemaría, The Way, 116 (our translation)","edi.porque":"Every Christian is called to proclaim Christ by their life and their word (Catechism, 905). Editing a good book is a concrete way to do it: the text you get ready will be read by people you will never meet, for many years.","edi.comoTitulo":"How it works","edi.paso1":"Choose the book: the one we suggest or one you have in mind, as long as its rights allow it.","edi.paso2":"Set your delivery date. You choose it, according to the time you have.","edi.paso3":"Edit from scratch or on top of a base translation made with artificial intelligence, which you check sentence by sentence against the original.","edi.paso4":"Send your edition. We publish it as EPUB and PDF, with its own page to share and, when the original is in another language, also in a bilingual version.","edi.recibesTitulo":"What Fénix offers","edi.recibe1":"The book is published for free, without ads and under an open licence.","edi.recibe2":"If you wish, your name appears in the book as the editor.","edi.recibe3":"It is volunteer, unpaid work: what you gain is that the book exists.","edi.opcTitulo":"If you would like to contribute more","edi.opc1":"Your favourite quotes from the book.","edi.opc2":"A copyright-free cover or one made by you.","edi.opc3":"A foreword.","edi.formTitulo":"I want to be an editor","edi.fLibro":"Which book?","edi.fLibro1":"The one you suggest","edi.fLibro2":"I have one in mind","edi.fCual":"If you have one in mind, which? (title and author)","edi.fModo":"How would you rather edit?","edi.fModo1":"On the AI base translation","edi.fModo2":"From scratch","edi.fModo3":"Not sure yet","edi.fFecha":"Date you commit to deliver it","edi.fNombre":"Your name in the book?","edi.fNombre1":"Yes, as the editor","edi.fNombre2":"No, I would rather not","edi.fComentario":"Comments (languages you read, experience, questions)","edi.fEnviar":"I commit","edi.fNota":"We will reply by email with the book and the files to get started. The finished edition, quotes, cover or foreword are sent by replying to that email.",
-      "ed.eyebrow":"Our own editions","ed.titulo":"Our editions","ed.lede":"Sometimes finding a book is not enough: it has to be translated from its original language, a transcription has to be checked, or an edition has to be made that reads well on a phone. These are the books prepared by Proyecto Fénix.",
+      "col.titulo":"Help Fénix","col.lede":"There is help of every size, from reporting a typo to taking charge of a whole book. Choose what suits you.",
       "nav.encuadernadores":"Bind a book with AI","enc.eyebrow":"Join us with your AI","enc.titulo":"Bind a book with your AI","enc.lede":"Do you use Claude Code, Codex or another AI agent? Put some of your tokens at the service of a good book. You copy a prompt, your agent finds the best copyright-free edition (or translates the book, if there is none) and leaves you a ready-made package. Your agent sends it to us and Fénix publishes it for free.",
       "enc.comoTitulo":"How it works","enc.paso1":"Choose a book from the list and copy its prompt. If you have another one in mind, copy the general prompt: your agent will ask you for the title and author.","enc.paso2":"Paste it into your agent (Claude Code, Codex, Gemini CLI or whichever you use). It first checks that the book is not already in Fénix, its copyright and its moral rating. If you use Claude Code on the web, set the environment's network access to “Full” before you start: with the default setting it cannot download the cover painting or send us the book.","enc.paso4":"At the end it leaves you a .zip and, with your permission, your agent sends it to us directly: you do not have to upload it anywhere. If you prefer, attach it in the form below or email it to talcaldeg@gmail.com.",
       "enc.tokensTitulo":"How it saves your tokens","enc.tokens1":"It does not translate what already exists: if there is a free edition in that language, it takes it or cleans it up.","enc.tokens2":"It works with scripts and does not load the whole book into its memory, except to translate it.","enc.tokens3":"It stops at the first obstacle: if the book is already here, is still under copyright or does not meet the moral criterion.","enc.tokens4":"It checks its package with the same tool Fénix uses on receiving it, so there is no back and forth.",
@@ -1268,7 +1266,7 @@ function iniciar(){
       "enc.compartir":"Share","enc.enlaceCopiado":"Link copied. Paste it wherever you like.",
       "enc.copiado":"Copied","enc.copiarLibro":"Copy prompt","enc.estimada":"Not reviewed by Delibris; rating estimated by Fénix",
       "enc.copiarError":"Could not copy: select the text and copy it by hand.",
-      "ed.proximo":"We are working on new translations. If you would like to help, further down we explain how to join as an editor, or how to bind a book with your AI.","x.edFenix":"Fénix edition","x.preparado":"Prepared by","x.queHicimos":"What we did","x.verLibro":"See the book",
+      "x.edFenix":"Fénix edition","x.preparado":"Prepared by",
       "x.ayuda":"Which one? The PDF opens straight away in the browser, on any phone or computer. The EPUB is saved in Downloads and is read with a reading app (Google Play Books on Android, Books on iPhone, Kindle or Kobo), which lets you enlarge the text.","x.paginaLibro":"Page of this book (to share)","x.preventa":"This book is on pre-order in print","x.preventaTexto":"Its Spanish edition is part of the printed Fénix Collection. Pre-order it on Catapultame until {d}; shipping is included and available only within Chile.","x.preventaBoton":"Pre-order on Catapultame",
       "doc.titulo":"Proyecto Fénix · Free online library of classics",
       "hero.eyebrow":"A free digital library","hero.titulo":"Books brought back to life",
@@ -1278,11 +1276,11 @@ function iniciar(){
       "hero.ver":"Browse the library","hero.buscarPh":"Search for a title or an author","hero.buscarAria":"Search for a book","hero.sinFenix":"Not in Fénix yet.",
       "hero.cLibros":"books in the catalogue","hero.cCitas":"hand-picked quotes","hero.cPublicidad":"No ads, no sign-up",
       "hero.imagen":"A phoenix rising from its ashes",
-      "acc.eyebrow":"Explore","acc.editorial":"Books we translate and edit","acc.citas":"Sentences from our editions","x.libros":"books","x.libro":"book",
+      "acc.eyebrow":"Explore","acc.citas":"Sentences from our editions","x.libros":"books","x.libro":"book",
       "cam.eyebrow":"Pre-order until 14 December","cam.titulo":"The Fénix Collection: four classics, now in print","cam.texto":"Confessions, Story of a Soul, The Little Prince and Plato's Apology in Proyecto Fénix editions, with free shipping anywhere in Chile. Reserving yours helps keep the library free.","cam.boton":"Pre-order on Catapultame",
       "ban.titulo":"Do you know a good book that is being lost?","ban.texto":"Tell us which one: we will look for it, check its rights and, if possible, publish it.",
       "mios.seguir":"Continue reading","nov.eyebrow":"New","nov.titulo":"Just added to Fénix","nov.todos":"See all →","bib.novedades":"New","x.nuevo":"New","x.nuevoTitulo":"Added in the last 30 days","mios.favs":"Your favourites","mios.todos":"See all →","sello.eyebrow":"Fénix seal","sello.titulo":"Recommended by Fénix","sello.texto":"The books we most want you to read. They carry this seal throughout the catalogue.","x.sello":"Recommended by Fénix","x.selloCorto":"Recommended","x.masCitas":"See {n} more quotes","x.sinEpub":"Show {n} books without EPUB (online, PDF or to buy)","bib.vLista":"List","bib.vCuadros":"Covers",
-      "rec.eyebrow":"Our editions","rec.titulo":"Fénix editions","rec.todos":"See our editions →",
+      "rec.eyebrow":"First reads","rec.titulo":"Where to start","rec.todos":"See the library →",
       "oh.eyebrow":"Line of research","oh.titulo":"«It is no longer I who live, but Christ who lives in me»","oh.tituloRef":"Galatians 2:20 (RSV)",
       "oh.p1":"The Son of God became man once, in the womb of the Virgin Mary, yet He wants to go on loving the Father and mankind through those who belong to Him by grace: to be for Christ «like another humanity». We follow this idea from book to book, in the authors who formulated it and in those who quote them, and we publish what we find.",
       "oh.precision":"It is not a new incarnation, nor does one cease to be oneself: it is the life of grace, which unites us to Christ as members of His Body (Catechism, nos. 521 and 1997).",
@@ -1320,9 +1318,9 @@ function iniciar(){
       "cit.cuenta":"{n} citas","cit.cuenta1":"1 cita","bib.cuenta":"{n} libros","bib.cuenta1":"1 libro","cit.dia":"Cita del día","cit.verLibro":"Ver el libro →",
       "x.compartir":"Compartir","x.volverA":"Volver a {t}","x.cerrarFicha":"Cerrar","x.copiado":"Enlace copiado. Pégalo donde quieras.","x.copiaEnlace":"Copia este enlace:","x.corregir":"Solicitar una corrección",
       "x.sello":"Recomendado por Fénix","x.selloCorto":"Recomendado","x.masCitas":"Ver {n} citas más","x.sinEpub":"Ver {n} libros sin EPUB (en línea, PDF o para comprar)",
-      "x.edFenix":"Edición Fénix","x.preparado":"Preparado por","x.queHicimos":"Qué hicimos","x.verLibro":"Ver el libro","x.paginaLibro":"Página de este libro (para compartir)","x.preventa":"Este libro está en preventa impresa","x.preventaTexto":"Forma parte de la Colección Fénix en papel. Resérvalo en Catapultame hasta el {d}; el despacho está incluido y es solo dentro de Chile.","x.preventaBoton":"Reservar en Catapultame",
+      "x.edFenix":"Edición Fénix","x.preparado":"Preparado por","x.paginaLibro":"Página de este libro (para compartir)","x.preventa":"Este libro está en preventa impresa","x.preventaTexto":"Forma parte de la Colección Fénix en papel. Resérvalo en Catapultame hasta el {d}; el despacho está incluido y es solo dentro de Chile.","x.preventaBoton":"Reservar en Catapultame",
       "x.ayuda":"¿Cuál elegir? El PDF se abre directo en el navegador, en cualquier celular o computador. El EPUB queda en Descargas y se lee con una aplicación de lectura (Google Play Libros en Android, Libros en iPhone, Kindle o Kobo), que deja agrandar la letra.",
-      "acc.editorial":"Libros que traducimos y editamos","acc.citas":"Frases de nuestras ediciones","x.libros":"libros","x.libro":"libro",
+      "acc.citas":"Frases de nuestras ediciones","x.libros":"libros","x.libro":"libro",
       "l.libro":"Libro","l.datos":"Categoría · formato","l.moral":"Valoración moral (Delibris)","x.moral":"Valoración moral","x.sinDelibris":"Sin valoración en Delibris","x.de":"de","x.portada":"Portada","x.dominioPublico":"dominio público, Wikimedia Commons",
       "x.comentarios":"Comentarios","x.sinComentarios":"Todavía no hay comentarios. Sé el primero en contar qué te dejó este libro.","x.tuNombre":"Tu nombre (opcional)","x.tuNombrePh":"Si lo dejas en blanco, dice Anónimo","x.tuComentario":"Tu comentario","x.publicarCom":"Enviar comentario","x.comentarioOk":"¡Gracias! Tu comentario ya está publicado.","x.cargandoCom":"Cargando comentarios…","x.anonimo":"Anónimo","x.comentarioNota":"No necesitas iniciar sesión. Tu comentario se publica de inmediato; quitamos los que ofendan.",
       "x.fuente":"Fuente","x.enviando":"Enviando…","x.enviado":"¡Gracias! Recibimos tu mensaje.","x.fallo":"No se pudo enviar. Inténtalo de nuevo en un momento.","enc.pesado":"El .zip pesa más de 6 MB: mándalo por correo a talcaldeg@gmail.com o pega un enlace de Drive.","enc.faltaZip":"Adjunta el .zip o pega el enlace.","x.verIn":"Ver en",
@@ -1405,7 +1403,7 @@ function iniciar(){
   const porId = id => { const a = (D.alias || {})[id]; const l = libroPorId(a ? a.id : id); return l && enIdioma(l); };
   // Textos largos (12-dic-2026): datos-lista.js trae solo lo que piden la lista, la búsqueda y la portada; resumen,
   // porque, citas, fuente, «qué hicimos» y crédito de la portada llegan de fichas/<id>.json al abrir la ficha, y
-  // las citas y textos de la editorial, de fichas/_citas.json y fichas/_editorial.json (gen_estaticos.js). Se suman
+  // las citas de la editorial, de fichas/_citas.json (gen_estaticos.js). Se suman
   // a la ficha de D.libros y a sus versiones, así el resto del código lee l.resumen como antes.
   const pedidos = {}, textosListos = new Set();
   const pedirTextos = ruta => pedidos[ruta] || (pedidos[ruta] = fetch(RAIZ_SITIO + ruta)
@@ -1545,8 +1543,7 @@ function iniciar(){
   function fila(l){
     return `<div class="fila${claseLibro(l)}" role="listitem" data-id="${esc(l.id)}" tabindex="0">${miniatura(l)}
       <div class="libro-c"><div class="tt"><a href="${esc(rutaLibro(l))}">${esc(l.titulo)}</a></div><div class="au">${esc(l.autor)} · ${anioJunto(l.anio)}</div></div>
-      <div class="etqs">${etqNuevo(l)}${etqExclusivo(l)}${sello(l)}${etqsFormato(l)}<span class="etq">${esc(categoria(l.categoria))}</span>
-        ${l.editorial ?`<span class="etq ed-fenix">${esc(t("x.edFenix"))}</span>` : ""}</div>
+      <div class="etqs">${etqNuevo(l)}${etqExclusivo(l)}${sello(l)}${etqsFormato(l)}<span class="etq">${esc(categoria(l.categoria))}</span></div>
       ${moral(l)}
       <div class="marcas-f">${marcas(l.id)}<span class="ir" aria-hidden="true">›</span></div></div>`;
   }
@@ -1646,7 +1643,7 @@ function iniciar(){
   function pintarRecomendados(){
     // En el inicio solo va lo que tiene EPUB; lo demás sigue en la biblioteca.
     // Cada bloque muestra un múltiplo de 4 para que no quede una fila coja; si tiene menos de 4,
-    // los muestra todos centrados. «Editorial Fénix» trae las ediciones propias que no
+    // los muestra todos centrados. «Para empezar» trae las ediciones propias que no
     // salieron en el sello, primero las que tienen sello y después en el orden del catálogo; si
     // falta para completar la fila, repite ediciones del sello (Imitación de Cristo primero).
     const filasEnteras = xs => xs.length < 4 ? xs : xs.slice(0, xs.length - xs.length % 4);
@@ -1654,12 +1651,12 @@ function iniciar(){
     const selloF = filasEnteras(todosSello);
     const propias = ordenar(libros().filter(l => l.editorial && tieneEpub(l) && !selloF.includes(l)));
     const relleno = [...new Set([porId("imitacion-de-cristo"), ...selloF])].filter(l => l && l.editorial && selloF.includes(l));
-    // Dos filas como máximo (él, 3-dic-2026: con las 108 ediciones el inicio medía 11.000 px); el resto, en «Ver la editorial →».
+    // Dos filas como máximo (él, 3-dic-2026: con las 108 ediciones el inicio medía 11.000 px); el resto, en la biblioteca.
     const ediciones = filasEnteras(propias.length ? [...propias, ...relleno.slice(0, (4 - propias.length % 4) % 4)] : []).slice(0, 8);
     $("#selloFenix").innerHTML = selloF.map(tarjeta).join("");
     $("#bloqueSello").hidden = !selloF.length;
     $("#recomendados").innerHTML = ediciones.map(tarjeta).join("");
-    $("#bloqueEdFenix").hidden = !ediciones.length;
+    $("#bloqueEmpezar").hidden = !ediciones.length;
     pintarExclusivo();
     pintarNovedades();
   }
@@ -1725,11 +1722,8 @@ function iniciar(){
       return `<a class="acceso ${c}" href="#biblioteca" data-cat="${c}"${fondo(conImagen(xs))}><b>${esc(categoria(c))}</b><span>${xs.length} ${esc(t(xs.length === 1 ? "x.libro" : "x.libros"))}</span></a>`;
     });
     const propias = ls.filter(l => l.editorial);
-    // Con 5 categorías, Citas ocupa la celda que deja el acceso ancho de la Editorial (grilla de 4 y de 2 sin hueco).
+    // Con las 5 categorías, Citas completa la grilla (de 3 y de 2 columnas sin hueco).
     if (propias.some(l => l.nCitas)) cats.push(`<a class="acceso poesia" href="#citas"${fondo(conImagen(propias.filter(l => l.nCitas)))}><b>${esc(t("nav.citas"))}</b><span>${esc(t("acc.citas"))}</span></a>`);
-    cats.push(propias.length
-      ? `<a class="acceso oracion ancho" href="#editorial"${fondo(conImagen(propias))}><b>${esc(t("nav.editorial"))}</b><span>${esc(t("acc.editorial"))}</span></a>`
-      : "");
     if (fondos) fondos.disconnect();
     $("#accesos").innerHTML = cats.join("");
     $$("#accesos [data-fondo]").forEach(a => fondos ? fondos.observe(a) : mostrarFondo(a));
@@ -1768,7 +1762,7 @@ function iniciar(){
   // muestra esa misma página. Ctrl o clic central la abren aparte, como un enlace normal.
   document.addEventListener("click", e => {
     if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-    const c = e.target.closest(".libro, .fila[data-id], .ed[data-id], .destacado-abrir[data-id]");
+    const c = e.target.closest(".libro, .fila[data-id], .destacado-abrir[data-id]");
     if (c){ e.preventDefault(); irALibro(c.dataset.id); return; }
     const a = e.target.closest("a[href]");
     if (!a || a.target || a.hasAttribute("download") || a.hasAttribute("data-pagina")) return;
@@ -1779,7 +1773,7 @@ function iniciar(){
     // Desde la URL de una ficha, un enlace a una vista (#biblioteca) no recarga la página.
     if (esRaiz(u.pathname) && !esRaiz(location.pathname)){ e.preventDefault(); ir(u.href); }
   });
-  document.addEventListener("keydown", e => { const a = e.target.closest && e.target.closest(".libro, .fila[data-id], .ed[data-id], .destacado-abrir[data-id]"); if (a && e.key === "Enter") irALibro(a.dataset.id); });
+  document.addEventListener("keydown", e => { const a = e.target.closest && e.target.closest(".libro, .fila[data-id], .destacado-abrir[data-id]"); if (a && e.key === "Enter") irALibro(a.dataset.id); });
 
   // El PDF se abre en el visor del navegador (con `download`, en el celular solo quedaba en Descargas);
   // el EPUB se descarga y el bloque AVISO_EPUB explica con qué aplicación abrirlo. Se guarda con el
@@ -2146,38 +2140,6 @@ function iniciar(){
   ["#cBuscar","#cCategoria"].forEach(s => $(s).addEventListener("input", pintarCitas));
   $("#cLimpiar").addEventListener("click", () => { $("#cBuscar").value = $("#cCategoria").value = ""; pintarCitas(); });
 
-  // ---------- editorial ----------
-  let turnoEditorial = 0;
-  function pintarEditorial(){
-    const turno = ++turnoEditorial, cont = $("#listaEditorial");
-    const ls = libros().filter(l => l.editorial);
-    $("#navEditorial").hidden = !ls.length;
-    const tarjetaEd = l => `<article class="caja ed" data-id="${esc(l.id)}" tabindex="0">
-      ${miniatura(l, "medio", 72, 108)}
-      <div><h3><a href="${esc(rutaLibro(l))}" style="color:inherit; text-decoration:none">${esc(l.titulo)}</a></h3>
-        <div class="meta" style="margin:0">${esc(l.autor)} · ${anioJunto(l.anio)} · ${esc(categoria(l.categoria))}</div>
-        ${l.editorial && typeof l.editorial === "object" ? `<p><strong>${esc(t("x.queHicimos"))}:</strong> ${esc(l.editorial[lang] || l.editorial.es)}</p>` : ""}
-        <span class="btn">${esc(t("x.verLibro"))}</span></div></article>`;
-    // Evitar construir más de mil tarjetas dos veces mientras llegan las reseñas.
-    // Si se entra por una sección bajo la lista, mantener el ancla al completarla.
-    cont.innerHTML = ls.slice(0, 12).map(tarjetaEd).join("");
-    const completar = (ediciones = ls) => {
-      if (turno !== turnoEditorial) return;
-      if (ediciones !== ls) cont.innerHTML = ediciones.slice(0, 12).map(tarjetaEd).join("");
-      const tramo = i => {
-        if (turno !== turnoEditorial) return;
-        const ancla = ["#editores", "#encuadernadores"].includes(location.hash);
-        const fin = ancla ? ediciones.length : i + 80;
-        cont.insertAdjacentHTML("beforeend", ediciones.slice(i, fin).map(tarjetaEd).join(""));
-        if (ancla) llegar(location.hash.slice(1), false);
-        else if (fin < ediciones.length) setTimeout(() => tramo(fin), 0);
-      };
-      setTimeout(() => tramo(12), 0);
-    };
-    if (textosListos.has("_editorial")) completar();
-    else textosDe("editorial").then(() => completar(libros().filter(l => l.editorial)), () => completar());
-  }
-
   // ---------- encuadernadores ----------
   // Prompt para el agente de IA del visitante: el general le hace preguntar el libro; el de cada
   // libro buscado ya lo trae. Las instrucciones completas viven en editorial/ENCUADERNAR.md.
@@ -2332,9 +2294,9 @@ function iniciar(){
   // Las vistas van por #hash; la ficha de un libro, por la ruta de su página estática (libro/<id>/ o
   // libro/<id>/<idioma>/, ver rutaLibro) puesta con history.pushState: lo que se copia de la barra y se
   // pega en WhatsApp trae la vista previa del libro, y Atrás cierra la ficha.
-  const VISTAS = ["inicio","biblioteca","editorial","oraciones","citas","salvar","error","contacto"];
+  const VISTAS = ["inicio","biblioteca","colaborar","oraciones","citas","salvar","error","contacto"];
   let ultimaVista = null;
-  // Último hash de vista (sin fichas): si cambia, aunque sea dentro de la misma vista (#editores a #editorial), se sube al principio.
+  // Último hash de vista (sin fichas): si cambia, aunque sea dentro de la misma vista (#editores a #colaborar), se sube al principio.
   let hashVista = null;
   const RAIZ = new URL(document.baseURI).pathname;
   const esRaiz = p => p === RAIZ || p === RAIZ + "index.html";
@@ -2387,11 +2349,13 @@ function iniciar(){
     if (h === "app"){ location.replace(RAIZ + (lang === "en" ? "descargar/en/" : "descargar/")); return; }
     if (h === "otra-humanidad"){ hashVista = h; mostrar("inicio"); setTimeout(() => llegar(h), 0); return; }
     if (h === "editores" || h === "encuadernadores"){
-      hashVista = h; mostrar("editorial"); setTimeout(() => llegar(h), 0);
+      hashVista = h; mostrar("colaborar"); setTimeout(() => llegar(h), 0);
       $$("nav.menu a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + h));
       $("#menuMas").classList.toggle("on", true);
       return;
     }
+    // Enlace viejo #editorial (la vista se retiró el 26-dic-2026): lleva a la biblioteca.
+    if (h === "editorial"){ history.replaceState(null, "", "#biblioteca"); urlVista = location.href; h = "biblioteca"; }
     // Enlace viejo #plan (la vista Plan de vida se retiró el 24-oct-2026): lleva a la portada.
     if (h === "plan"){ history.replaceState(null, "", "#inicio"); urlVista = location.href; h = "inicio"; }
     // Cerrar una ficha devuelve a la misma vista: solo se sube al principio si la vista cambia.
@@ -2441,15 +2405,13 @@ function iniciar(){
   // miles de elementos y bajaba las imágenes de vistas que nadie abrió.
   const PINTORES = {
     inicio: [pintarInicio, pintarMios, pintarRecomendados, pintarCitaDia], biblioteca: [pintarCatalogo],
-    editorial: [pintarEditorial, pintarBuscados], oraciones: [pintarOraciones], citas: [() => conTextos("citas", pintarCitas)], error: [llenarSelectLibros]
+    colaborar: [pintarBuscados], oraciones: [pintarOraciones], citas: [() => conTextos("citas", pintarCitas)], error: [llenarSelectLibros]
   };
   let pintadas = new Set();
   function pintarVista(v){ if (pintadas.has(v)) return; pintadas.add(v); (PINTORES[v] || []).forEach(f => f()); }
   // Al cambiar de idioma se rehace la vista abierta y las demás al volver a ellas.
   function pintarTodo(){
-    ++turnoEditorial;
     pintadas = new Set();
-    $("#navEditorial").hidden = !libros().some(l => l.editorial);
     $("#navCitas").hidden = !libros().some(l => l.idioma === lang && l.editorial && l.nCitas);
     if (ultimaVista) pintarVista(ultimaVista);
   }
@@ -2538,7 +2500,7 @@ document.addEventListener("click", function(e){
   }).observe(document.body, {childList: true, subtree: true});
   addEventListener("resize", pedir); addEventListener("hashchange", pedir); addEventListener("load", pedir);
   document.addEventListener("contentvisibilityautostatechange", function(e){
-    if (!e.skipped && e.target.matches(".grilla, #bloqueSello, #bloqueEdFenix")) pedir();
+    if (!e.skipped && e.target.matches(".grilla, #bloqueSello, #bloqueEmpezar")) pedir();
   }, true);
   pedir();
 })();

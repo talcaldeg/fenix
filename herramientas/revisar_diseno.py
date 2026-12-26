@@ -21,7 +21,7 @@ Revisa, en ventanas de escritorio y de celular:
 
 Uso: python herramientas/revisar_diseno.py [carpeta]   (por defecto, la carpeta del repo)
      --capturas <carpeta>  guarda una captura del inicio por ventana y el RECORRIDO (inicio, Biblioteca,
-                           Editorial, Citas, una ficha, una página de libro y su muestra, más el pie)
+                           Colaborar, Citas, una ficha, una página de libro y su muestra, más el pie)
                            en claro y oscuro, en computador y celular; mirarlas con lib/hoja_contacto.py
 """
 import argparse
@@ -43,7 +43,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 # Ventanas reales: notebook con barra de favoritos (1366x600, 1536x650), escritorio y celular.
 VENTANAS = [(1366, 600), (1536, 650), (1280, 720), (1920, 950), (1024, 600), (390, 844), (360, 740)]
-VISTAS = ["inicio", "biblioteca", "editorial", "oraciones", "citas", "salvar", "contacto"]
+VISTAS = ["inicio", "biblioteca", "colaborar", "oraciones", "citas", "salvar", "contacto"]
 LIBRO = "libro/one-with-jesus/"
 DONA = "dona/"  # página aparte (gen_estaticos.js), para que al compartirla salga su propia imagen
 APP = "descargar/"  # la app del lector (24-dic-2026): Android, iPhone y computador en una sola página
@@ -147,7 +147,7 @@ def servir(raiz):
 # Recorrido para mirar a ojo (--capturas): cada página que se pide revisar tras un cambio de diseño, en claro y
 # oscuro, en computador y celular (9-nov-2026). Se capturan las primeras pantallas (hasta ALTO_CAPTURA) para que
 # las repisas y el pie entren sin llevar a la hoja de contacto la página entera.
-RECORRIDO = [("inicio", "#inicio"), ("biblioteca", "#biblioteca"), ("editorial", "#editorial"),
+RECORRIDO = [("inicio", "#inicio"), ("biblioteca", "#biblioteca"), ("colaborar", "#colaborar"),
              ("citas", "#citas"), ("ficha", "#biblioteca"), ("libro", LIBRO), ("muestra", LIBRO + "muestra/"),
              ("capitulo", "libro/sada-trabajar-para-la-eternidad/leer/1-dios-primer-obrero/"),
              ("seccion", CATEGORIA)]
@@ -413,7 +413,7 @@ def revisar(raiz, capturas=None, parte=None):
                 # Rendimiento (28-nov-2026): las listas largas usan content-visibility y lo de fuera de pantalla mide
                 # una altura de reserva; los enlaces a una sección (#encuadernadores, que se comparte, y #otra-humanidad)
                 # deben llegar igual a ella, con su título arriba de la pantalla y no cientos de px corrido.
-                if vista == "editorial":
+                if vista == "colaborar":
                     for sec in ("encuadernadores", "otra-humanidad"):
                         ps = nav.new_page(viewport={"width": w, "height": h})  # como quien abre el enlace compartido
                         ps.goto(f"{base}#{sec}")
@@ -638,7 +638,7 @@ def revisar(raiz, capturas=None, parte=None):
                         fallas.append(f"cabecera {esquema} {vista} {paso}: el <header> pinta {r['pinta']} y no --cabecera ({r['bg']})")
             pg.close()
         # Un enlace del menú lleva al principio de su vista aunque ya se esté en ella, abajo (el hash no
-        # cambia y no hay hashchange), o en una sección de la misma vista (#editores -> Editorial).
+        # cambia y no hay hashchange), o en una sección de la misma vista (#editores -> Colaborar).
         # Con el equipo cargado, el desplazamiento suave (scroll-behavior: smooth) tarda segundos y se
         # medía a medio camino (26-oct-2026: «#encuadernadores -> #editorial deja la página en 10056px»,
         # y la página sí llegaba arriba): antes del clic se espera a que la página quede quieta (posición
@@ -656,7 +656,7 @@ def revisar(raiz, capturas=None, parte=None):
         pg = nav.new_page(viewport={"width": 1280, "height": 720})
         pg.goto(f"{base}#inicio")
         esperar_red(pg)
-        for desde, destino in [(v, v) for v in VISTAS] + [("editores", "editorial"), ("encuadernadores", "editorial")]:
+        for desde, destino in [(v, v) for v in VISTAS] + [("editores", "colaborar"), ("encuadernadores", "colaborar")]:
             pg.goto(f"{base}#{desde}")
             pg.wait_for_timeout(300)
             quieta()  # que termine la bajada a #editores o #encuadernadores
@@ -683,7 +683,7 @@ def revisar(raiz, capturas=None, parte=None):
         pg.goto(f"{base}#biblioteca")
         esperar_red(pg)
         for paso in ("ficha", "parecido"):
-            sel = "#dlgLibro a.parecido" if paso == "parecido" else ".libro, .fila[data-id], .ed[data-id]"
+            sel = "#dlgLibro a.parecido" if paso == "parecido" else ".libro, .fila[data-id]"
             if not pg.evaluate(f"() => {{ const a = document.querySelector('{sel}'); if (a) a.click(); return !!a; }}"):
                 fallas.append(f"compartir: no hay {paso} que abrir")
                 break
@@ -698,17 +698,40 @@ def revisar(raiz, capturas=None, parte=None):
                 if u.count("/libro/") > 1:
                     fallas.append(f"compartir ({paso}): enlace con la ruta repetida {u}")
         pg.close()
+        # La vista Editorial se retiró (él, 26-dic-2026: 9 de cada 10 libros son edición propia y repetía la biblioteca).
+        # No vuelve al menú, su enlace viejo lleva a la biblioteca, y Colaborar muestra sus formas de ayudar
+        # y los libros buscados sin una lista de libros encima.
+        for idioma in ("", "?l=en"):
+            pg = nav.new_page(viewport={"width": 390, "height": 844})
+            pg.goto(f"{base}{idioma}#editorial")
+            esperar_red(pg)
+            if not pg.evaluate("location.hash === '#biblioteca' && document.querySelector('#v-biblioteca').classList.contains('on')"):
+                fallas.append(f"editorial{idioma}: el enlace viejo #editorial no lleva a la biblioteca")
+            if pg.evaluate("!!document.querySelector('a[href$=\"#editorial\"]')"):
+                fallas.append(f"editorial{idioma}: queda un enlace a la vista Editorial")
+            pg.goto(f"{base}{idioma}#colaborar")
+            esperar_red(pg)
+            r = pg.evaluate("""() => ({ formas: [...document.querySelectorAll('#v-colaborar .formas a')].filter(a => a.offsetHeight > 0).length,
+                buscados: document.querySelectorAll('#listaBuscados > .buscado').length,
+                alto: document.querySelector('#editores').getBoundingClientRect().top + scrollY })""")
+            if r["formas"] < 5 or not r["buscados"] or r["alto"] > 844:
+                fallas.append(f"colaborar{idioma}: faltan formas de ayudar o libros buscados, o #editores no parte en la primera pantalla: {r}")
+            pg.close()
         # Editorial primero (él, 20-nov-2026): en la biblioteca, y en toda la web, los libros de la
         # editorial Fénix (`editorial` en datos.js) van antes que cualquier otro.
         for sufijo in ("", "?l=en"):
             pg = nav.new_page(viewport={"width": 1280, "height": 900})
             pg.goto(f"{base}{sufijo}#biblioteca")
             esperar_red(pg)
-            # La marca sale de la etiqueta «Editorial Fénix» de cada fila: `editorial` puede venir de la versión del idioma.
-            r = pg.evaluate("""() => { const marca = [...document.querySelectorAll('#catalogo .fila[data-id]')].map(e => !!e.querySelector('.ed-fenix'));
+            # La marca sale del catálogo (las filas no llevan etiqueta desde el 26-dic-2026): `editorial` puede venir de la versión del idioma.
+            r = pg.evaluate("""() => { const lang = document.documentElement.lang.slice(0, 2), porId = new Map(window.FENIX.libros.map(l => [l.id, l]));
+                const esEd = id => { const l = porId.get(id), v = (l.versiones || {})[lang]; return !!(v && l.idioma !== lang ? { ...l, ...v } : l).editorial; };
+                const marca = [...document.querySelectorAll('#catalogo .fila[data-id]')].map(e => esEd(e.dataset.id));
                 const n = marca.filter(Boolean).length;
                 return { n, ok: marca.slice(0, n).every(Boolean) }; }""")
-            if r["n"] and not r["ok"]:
+            if not r["n"]:
+                fallas.append(f"biblioteca{sufijo}: no aparece ningún libro de la editorial Fénix")
+            elif not r["ok"]:
                 fallas.append(f"biblioteca{sufijo}: los libros de la editorial Fénix no van todos al principio")
             # Citas solo de la editorial (él, 28-nov-2026): la cita del día de la portada y toda la
             # sección Citas salen de libros con `editorial` (propio o de la versión del idioma).
@@ -956,18 +979,18 @@ def revisar(raiz, capturas=None, parte=None):
             # Él, 20-nov-2026: fondo de papel verjurado (claro) o cuero (oscuro) y resplandor del fénix bajo el hero.
             if not pg2.evaluate("() => { const b = getComputedStyle(document.body).backgroundImage; const r = document.querySelector('#v-inicio > .resplandor'); return b.includes('svg') && b.includes('radial-gradient') && !!r && getComputedStyle(r, '::before').backgroundImage.includes('radial-gradient'); }"):
                 fallas.append(f"fondo ({esquema}): falta la textura de papel o cuero, o el resplandor del fénix bajo el hero")
-            # Él, 3-dic-2026: el inicio medía 11.000 px (17.600 en celular) porque «Editorial Fénix» pintaba las
-            # 108 ediciones; el inicio muestra dos filas y el resto queda en la vista Editorial.
-            n_ed, alto_ed = pg2.evaluate("() => { const b = document.querySelector('#bloqueEdFenix'); return [document.querySelectorAll('#recomendados > *').length, Math.round(b.getBoundingClientRect().height)]; }")
+            # Él, 3-dic-2026: el inicio medía 11.000 px (17.600 en celular) porque «Para empezar» (antes «Editorial Fénix») pintaba las
+            # 108 ediciones; el inicio muestra dos filas y el resto queda en la biblioteca.
+            n_ed, alto_ed = pg2.evaluate("() => { const b = document.querySelector('#bloqueEmpezar'); return [document.querySelectorAll('#recomendados > *').length, Math.round(b.getBoundingClientRect().height)]; }")
             if n_ed > 8 or alto_ed > 3000:
-                fallas.append(f"inicio ({esquema}): «Editorial Fénix» muestra {n_ed} libros en {alto_ed} px; máximo 8 (el resto va en la vista Editorial) y sin altura de reserva")
+                fallas.append(f"inicio ({esquema}): «Para empezar» muestra {n_ed} libros en {alto_ed} px; máximo 8 (el resto va en la biblioteca) y sin altura de reserva")
             # Él, 20-nov-2026: la etiqueta «Solo en Fénix» heredó el estilo del bloque .exclusivo y salió
             # como un botón enorme, separado del libro. Toda etiqueta de tarjeta es una píldora baja.
             grandes = pg2.evaluate("() => [...document.querySelectorAll('.libro .etq')].filter(e => e.offsetHeight > 30 || e.offsetWidth > 220).map(e => e.textContent.trim()).slice(0, 3)")
             if grandes:
                 fallas.append(f"etiquetas ({esquema}): etiqueta de tarjeta desproporcionada: {grandes}")
             # Auditoría de color, 20-nov-2026: el hero era un negro frío (#0f0d10) en una paleta cálida, y de noche
-            # EPUB, «Recomendado» y «Edición Fénix» iban los tres en dorado. Hero cálido (rojo > azul) y cada
+            # EPUB y «Recomendado» iban los dos en dorado. Hero cálido (rojo > azul) y cada
             # etiqueta de su color.
             if not pg2.evaluate("() => { const m = getComputedStyle(document.querySelector('.hero')).backgroundColor.match(/\\d+/g).map(Number); return m[0] > m[2]; }"):
                 fallas.append(f"hero ({esquema}): el fondo del hero es frío; va en negro cálido como el resto de la paleta")
@@ -982,16 +1005,16 @@ def revisar(raiz, capturas=None, parte=None):
                 return malas.length ? 'cinta «Nuevo» desproporcionada o fuera de su portada' : ''; }""")
             if nov:
                 fallas.append(f"novedades ({esquema}): {nov}")
-            pg2.goto(base + "#biblioteca")  # las filas de la biblioteca traen las tres etiquetas
+            pg2.goto(base + "#biblioteca")  # las filas de la biblioteca traen las dos etiquetas
             esperar_red(pg2)
             pg2.wait_for_timeout(300)
             colores = pg2.evaluate("""() => { const c = s => { const e = document.querySelector(s); return e ? getComputedStyle(e) : null; };
-                const ep = c('.etq.epub'), se = c('.etq.sello'), ed = c('.etq.ed-fenix');
-                return ep && se && ed ? [ep.backgroundColor, se.color, ed.color] : null; }""")
+                const ep = c('.etq.epub'), se = c('.etq.sello');
+                return ep && se ? [ep.backgroundColor, se.color] : null; }""")
             if not colores:
-                fallas.append(f"etiquetas ({esquema}): la biblioteca no muestra EPUB, «Recomendado» y «Edición Fénix»")
-            elif len(set(colores)) < 3:
-                fallas.append(f"etiquetas ({esquema}): EPUB, «Recomendado» y «Edición Fénix» comparten color: {colores}")
+                fallas.append(f"etiquetas ({esquema}): la biblioteca no muestra EPUB y «Recomendado»")
+            elif len(set(colores)) < 2:
+                fallas.append(f"etiquetas ({esquema}): EPUB y «Recomendado» comparten color: {colores}")
             pg2.goto(base + "?l=en")
             esperar_red(pg2)
             pg2.wait_for_timeout(300)
