@@ -15322,6 +15322,16 @@
    "portada": "img/portadas/stifter-brigitta.jpg"
   },
   {
+   "id": "ebner-gemperlein",
+   "idioma": "es",
+   "titulo": "Los barones de Gemperlein",
+   "autor": "Marie von Ebner-Eschenbach",
+   "epub": "libros/ebner-gemperlein.epub",
+   "bytes": 555947,
+   "sha": "8e471ab267c8fe76d0119435e676ce4b0cd006614155c70772564c21d14af128",
+   "portada": "img/portadas/ebner-gemperlein.jpg"
+  },
+  {
    "id": "stifter-hochwald",
    "idioma": "es",
    "titulo": "El bosque alto",
@@ -21820,6 +21830,16 @@
    "bytes": 405991,
    "sha": "bbea12777955be552d487d9887fc7023f765563c53d4956837e96f67e5c93dcc",
    "portada": "img/portadas/storm-immensee.jpg"
+  },
+  {
+   "id": "storm-hans-und-heinz-kirch",
+   "idioma": "es",
+   "titulo": "Hans y Heinz Kirch",
+   "autor": "Theodor Storm",
+   "epub": "libros/storm-hans-und-heinz-kirch.epub",
+   "bytes": 527612,
+   "sha": "da0c225af6af3df4b4ff938e275129e50212d8b0a48e246c51a33bb357cc3a8d",
+   "portada": "img/portadas/storm-hans-und-heinz-kirch.jpg"
   },
   {
    "id": "moerike-maler-nolten",
