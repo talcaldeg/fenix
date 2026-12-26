@@ -185,7 +185,7 @@ main.biblio{max-width:1100px; margin:0 auto; padding:18px 16px 60px}
 #texto .lx-pie-num{color:var(--vino) !important; font-variant-numeric:tabular-nums}
 /* Dos llamadas de nota seguidas: «15, 16» y no «1516» (lector.js, separarLlamadas). */
 #texto .lx-coma::before{content:", "}
-#texto .lx-corta{margin-bottom:0 !important}
+#texto :is(.lx-corta,.lx-sinmargen){margin-bottom:0 !important}
 #texto .lx-justo{text-align-last:justify}
 /* Si lo partido es un contenedor, lo de adentro no hereda el corte: correría las páginas ya armadas. */
 #texto :is(.lx-corta,.lx-sigue,.lx-justo) :is(p,li,blockquote,div,section,dd,dt){text-align-last:auto}

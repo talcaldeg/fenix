@@ -1889,6 +1889,7 @@
   // vecino que solo parezca serlo).
   function deshacerPie(caja){
     const corta = caja.lxCorta, sigue = caja.lxSigue;
+    caja.lxSinMargen?.forEach(e => e.classList.remove("lx-sinmargen"));
     if (corta && sigue) { corta.append(...sigue.childNodes); corta.classList.remove("lx-corta", "lx-justo"); sigue.remove(); }
     caja.remove();
   }
@@ -1998,28 +1999,9 @@
       const limite = g => { const ys = g.map(base); return Math.min(alto * 0.55, Math.max(alto * 0.2, alto - Math.max(0, ...ys) - 6)); };
       let { caja, h } = armar(grupo, limite(grupo));
       if (!h) { grupo.forEach(x => pend.splice(pend.indexOf(x), 1)); continue; }
-      // El corte se mide con el borde de las letras, pero la línea termina más abajo (el interlineado): con
-      // letra grande esos px faltaban, la caja no cabía y saltaba a la página siguiente, lejos de su llamada
-      // (24-nov-2026). Si no cupo, se deshace y el corte sube lo que faltó.
-      for (let extra = 0, intento = 0; ; intento++) {
-        let k = primero(plano, u => u.c > c || (u.c === c && u.y2 > alto - h - 2 - extra));
-        // Una llamada que cae bajo el corte pasa a la página siguiente con su nota: el corte sube hasta su línea.
-        let fuera = grupo.filter(x => off(x) >= k);
-        // Antes de mandarla afuera, se prueba dejarla con las notas más cortas, hasta la línea de la última
-        // llamada: subir el corte dejaba líneas en blanco sobre las notas (él, Historia de un alma, 9-dic-2026).
-        if (fuera.length) {
-          const lim = alto - Math.max(0, ...grupo.map(base)) - 6 - extra;
-          const { caja: cj, h: hj } = armar(grupo, lim);
-          const kj = primero(plano, u => u.c > c || (u.c === c && u.y2 > alto - hj - 2 - extra));
-          if (hj && hj <= lim + 0.5 && grupo.every(x => off(x) < kj)) { caja = cj; h = hj; k = kj; fuera = []; }
-        }
-        if (fuera.length) {
-          grupo = grupo.filter(x => off(x) < k);
-          const y = ubicar(plano, off(fuera[0])).y;
-          ({ caja, h } = armar(grupo, limite(grupo)));
-          k = Math.min(primero(plano, u => u.c > c || (u.c === c && u.y2 > alto - h - 2 - extra)), primero(plano, u => u.c > c || (u.c === c && u.y >= y - 2)));
-        }
-        // Se parte el bloque donde cae el carácter k, o se pone la caja antes de él si empieza ahí.
+      // Dónde se corta de verdad: sin partir una palabra ni dejar un título al pie. Se ajusta antes de decidir qué
+      // notas van en la página: después, la última palabra se iba a la siguiente y su nota no (él, 26-dic-2026).
+      const ajustarCorte = k => {
         // Corte dentro de una palabra: la palabra entera pasa a la página siguiente. Con un guion a mano el
         // corte caía donde no hay sílaba («contrar-», él, 2-dic-2026). La palabra va con sus comillas y signos
         // pegados: el «» de apertura quedaba solo al pie («insiste: «», Marmion, 10-dic-2026).
@@ -2041,6 +2023,32 @@
           if (u.c !== c || u.y < alto * 0.15) break;
           k = nk;
         }
+        return k;
+      };
+      // El corte se mide con el borde de las letras, pero la línea termina más abajo (el interlineado): con
+      // letra grande esos px faltaban, la caja no cabía y saltaba a la página siguiente, lejos de su llamada
+      // (24-nov-2026). Si no cupo, se deshace y el corte sube lo que faltó.
+      for (let extra = 0, intento = 0; ; intento++) {
+        let k = ajustarCorte(primero(plano, u => u.c > c || (u.c === c && u.y2 > alto - h - 2 - extra)));
+        // Una llamada que cae bajo el corte pasa a la página siguiente con su nota: el corte sube hasta su línea.
+        let fuera = grupo.filter(x => off(x) >= k);
+        // Antes de mandarla afuera, se prueba dejarla con las notas más cortas, hasta la línea de la última
+        // llamada: subir el corte dejaba líneas en blanco sobre las notas (él, Historia de un alma, 9-dic-2026).
+        if (fuera.length) {
+          const lim = alto - Math.max(0, ...grupo.map(base)) - 6 - extra;
+          const { caja: cj, h: hj } = armar(grupo, lim);
+          const kj = ajustarCorte(primero(plano, u => u.c > c || (u.c === c && u.y2 > alto - hj - 2 - extra)));
+          if (hj && hj <= lim + 0.5 && grupo.every(x => off(x) < kj)) { caja = cj; h = hj; k = kj; fuera = []; }
+        }
+        // Al subir el corte hasta esa línea puede quedar afuera otra llamada de la misma línea: se repite.
+        while (fuera.length) {
+          grupo = grupo.filter(x => off(x) < k);
+          const o = off(fuera[0]), u = ubicar(plano, o), v = o > 0 ? ubicar(plano, o - 1) : u, y = v.c === u.c && v.y2 > u.y ? Math.min(u.y, v.y) : u.y;
+          ({ caja, h } = armar(grupo, limite(grupo)));
+          k = ajustarCorte(Math.min(primero(plano, u => u.c > c || (u.c === c && u.y2 > alto - h - 2 - extra)), primero(plano, u => u.c > c || (u.c === c && u.y >= y - 2))));
+          fuera = grupo.filter(x => off(x) >= k);
+        }
+        // Se parte el bloque donde cae el carácter k, o se pone la caja antes de él si empieza ahí.
         if (k >= plano.texto.length) fin.before(caja);
         else {
           const [idx, o] = nodoEn(plano, k), nodo = plano.nodos[idx].n;
@@ -2070,6 +2078,8 @@
             }
           }
         }
+        // El margen del párrafo que queda sobre la caja la mandaba a la página siguiente (subtítulos de Marmion).
+        for (let e = caja.previousElementSibling; e; e = e.lastElementChild) if (!e.classList.contains("lx-sinmargen")) { e.classList.add("lx-sinmargen"); (caja.lxSinMargen ||= []).push(e); }
         let r = trozo(caja);
         const corrida = caja.lxX === undefined ? 0 : r.left - tl().left - col(r) * pasoCol - caja.lxX;
         if (Math.abs(corrida) > 0.5) { caja.style.setProperty("margin-left", -corrida + "px", "important"); r = trozo(caja); }

@@ -465,6 +465,36 @@ def verificar_hoja(nav, base):
         ctx.close()
 
 
+def verificar_llamada_y_nota(nav, base):
+    """Toda llamada lleva su nota en su página, caiga donde caiga el corte (Marmion, 26-dic-2026)."""
+    frase = "Las alumnas cantaban himnos entre las llamas y fueron cayendo una tras otra en el suelo del colegio"
+    cuerpo = notas = ""
+    for n in range(1, 91):
+        ref = f'<a href="#n{n}"><sup>{n}</sup></a>'
+        palabras = frase.split()[:3 + n * 7 % 15]
+        if n % 9 == 0:  # párrafo con margen grande y la llamada en su última línea
+            cuerpo += f'<p class="sub">{frase}, {" ".join(palabras)}{ref}</p>'
+        else:
+            cuerpo += f'<p>{" ".join(palabras)}{ref}, {frase}. {frase if n % 2 else "Fin."}</p>'
+        notas += f'<p id="n{n}">{n}. {" ".join(frase.split()[:4 + n * 5 % 14])}.</p>'
+    cap = ('<html xmlns="http://www.w3.org/1999/xhtml"><head><style>p{text-align:justify;margin:0} .sub{margin:1em 1em 3em} '
+           'sup{font-size:.7em;line-height:0}</style></head><body><h1>Prueba</h1>' + cuerpo + f"<section>{notas}</section></body></html>")
+    for w, h in [(360, 740), (360, 780), (393, 851), (412, 915)]:
+        ctx = nav.new_context(viewport={"width": w, "height": h}, reduced_motion="reduce")
+        pg = ctx.new_page()
+        ctx.route("**/*", lambda route: route.continue_() if route.request.url.startswith(base) else route.abort())
+        try:
+            pg.goto(base + "lector/")
+            pg.locator("#archivoEpub").set_input_files(epub(cap))
+            pg.locator(".abrir-tarjeta").press("Space")
+            pg.wait_for_function("lectorEstado()?.ancla && document.querySelector('#carga').hidden")
+            pg.wait_for_function("document.querySelectorAll('#texto .lx-pie-nota').length === 90")
+            fallas = pg.evaluate(LLAMADAS_SIN_NOTA_JS)
+            assert not fallas, f"{w}x{h}: {fallas}"
+        finally:
+            ctx.close()
+
+
 def verificar_llamadas_juntas(nav, base, captura=None):
     """Dos llamadas de nota seguidas se leen «1, 2» y no «12» (24-dic-2026); una sola no lleva coma."""
     ref = lambda n: f'<a class="ref" href="#n{n}"><sup>{n}</sup></a>'
@@ -508,6 +538,8 @@ def main():
                 print(f"Lector: regresiones OK en {w}x{h}", flush=True)
             verificar_hoja(nav, base)
             print("Lector: página llena, notas al pie a todo el ancho y barra fuera de la selección OK", flush=True)
+            verificar_llamada_y_nota(nav, base)
+            print("Lector: cada llamada con su nota en su página OK", flush=True)
             verificar_llamadas_juntas(nav, base)
             print("Lector: llamadas de nota seguidas separadas por coma OK", flush=True)
             verificar_descarga(nav, base)
