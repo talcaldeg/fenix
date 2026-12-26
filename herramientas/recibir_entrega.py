@@ -168,6 +168,9 @@ def armar_epub(c: Path, f: dict, nombre: str) -> Path:
         shutil.copyfile(epub_gutenberg(f["gutenberg"]), epub)
         if (quedan := sin_gutenberg.limpiar(epub)):
             sys.exit(f"Quedan menciones a Gutenberg en el EPUB: {quedan[:3]}")
+        import indice
+        if indice.indice_suelto(epub):  # la guardia pide el nav y no la lista suelta de Gutenberg
+            indice.rehacer(epub)
         base = plano(texto_epub(epub))
         # Sin su primera letra vale también: capital de adorno aparte (revisar_entrega.py).
         faltan = [x for x in f["citas"] if plano(x) not in base and plano(x)[1:] not in base]
@@ -688,6 +691,12 @@ def preparar(c: Path) -> str | dict:
         v["archivos"] = {"epub": f"libros/{epub.name}", "pdf": f"libros/{epub.stem}.pdf"}
         if con_credito(f):
             v["editorial"] = con_credito(f)
+        else:
+            # Una versión que no es edición de Fénix no hereda la marca de la ficha que sí lo es.
+            t0 = leer_datos()
+            tr = tramo_ficha(t0, f["versionDe"])
+            if tr and re.search(r'(?m)^      "?editorial"?: (?!null)', t0[tr[0]:tr[1]]):
+                v["editorial"] = None
     deshacer = []
     datos = agregar_a_datos(f, epub, v, deshacer)
     donde = f"versión {f['idioma']} de {f['versionDe']}" if v else "ficha nueva"

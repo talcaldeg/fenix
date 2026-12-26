@@ -1,0 +1,5 @@
+Se reproduce la reseña que Andrés Bello publicó en *El Araucano* de Santiago, n.º 909, el 7 de enero de 1848. El nombre de Lastarria, al pie del encabezado, designa al autor del *Bosquejo histórico* reseñado. Este escrito no es el *Bosquejo* mismo, ni es la reseña que Bello dedicó en 1844 a otra memoria de Lastarria.
+
+La edición sigue el periódico en la ortografía, la puntuación y los límites de la pieza. Las letras que no se distinguen por el pliegue de la p. 3 y daños menores se contrastaron con la reedición que Bello incluyó en sus *Opúsculos literarios i críticos* (1850), pp. 137–143. Se unieron los renglones y columnas y se ajustaron unas pocas tildes a la pauta editorial. No se reproduce la nota «Princeps», llamada desde la pieza anterior sobre administración, ni la sección «CHILE.», que sigue a la reseña.
+
+La transcripción se preparó con ayuda de inteligencia artificial y se cotejó con el facsímil y la reedición histórica. El original de 1848 pertenece al patrimonio cultural común. Esta edición digital de Proyecto Fénix se puede copiar y difundir libremente.

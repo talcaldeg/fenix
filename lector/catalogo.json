@@ -4162,6 +4162,16 @@
    "portada": "img/portadas/burnett-la-tierra-de-la-flor-azul.jpg"
   },
   {
+   "id": "chesterton-magic-a-fantastic-comedy",
+   "idioma": "es",
+   "titulo": "Magia",
+   "autor": "G. K. Chesterton",
+   "epub": "libros/chesterton-magia.epub",
+   "bytes": 484572,
+   "sha": "f49f06cc20d87fb607d77d9680b473f5b9eeca1d00d97caff9ba55e43a385c59",
+   "portada": "img/portadas/chesterton-magia.jpg"
+  },
+  {
    "id": "stevenson-a-childs-garden-of-verses",
    "idioma": "en",
    "titulo": "A Child’s Garden of Verses",
@@ -31152,6 +31162,206 @@
    "portada": "img/portadas/vial-el-cronista.jpg"
   },
   {
+   "id": "balmaceda-pinceladas-abrojos",
+   "idioma": "es",
+   "titulo": "Pinceladas: «Abrojos», por Rubén Darío",
+   "autor": "Pedro Balmaceda Toro",
+   "epub": "libros/balmaceda-pinceladas-abrojos.epub",
+   "bytes": 315632,
+   "sha": "39f2c894d8df8f26dd7b86f04c09bd0f7637adc2a2919d46b18e13eeadff10dd",
+   "portada": "img/portadas/balmaceda-pinceladas-abrojos.jpg"
+  },
+  {
+   "id": "bello-resena-bosquejo-historico-lastarria",
+   "idioma": "es",
+   "titulo": "Reseña del Bosquejo histórico de la Constitución de Chile de Lastarria",
+   "autor": "Andrés Bello",
+   "epub": "libros/bello-resena-bosquejo-historico-lastarria.epub",
+   "bytes": 352581,
+   "sha": "6055f2d87f1f0e1410cc9254144418dee2e2dc3118a0c9ef774604963b07fa96",
+   "portada": "img/portadas/bello-resena-bosquejo-historico-lastarria.jpg"
+  },
+  {
+   "id": "cane-juvenilia",
+   "idioma": "es",
+   "titulo": "Juvenilia",
+   "autor": "Miguel Cané",
+   "epub": "libros/cane-juvenilia.epub",
+   "bytes": 482163,
+   "sha": "db138e029e36a30214febf6ec4011a5dd219272bfaec2a1bfd9eb5b69adc7e22",
+   "portada": "img/portadas/cane-juvenilia.jpg"
+  },
+  {
+   "id": "doyle-sere-sacerdote",
+   "idioma": "es",
+   "titulo": "¿Seré sacerdote?",
+   "autor": "William Doyle",
+   "epub": "libros/doyle-sere-sacerdote.epub",
+   "bytes": 320589,
+   "sha": "2395bdb16ecfe9912b8f068147baaedd02444b5ca37dec68dfe560bc8d8f2136",
+   "portada": "img/portadas/doyle-sere-sacerdote.jpg"
+  },
+  {
+   "id": "esopo-fabulas-de-esopo",
+   "idioma": "es",
+   "titulo": "Fábulas de Esopo",
+   "autor": "Esopo (trad. traductor anónimo)",
+   "epub": "libros/esopo-fabulas-de-esopo.epub",
+   "bytes": 405428,
+   "sha": "b19a49c5cfacb905c7dc88945e0138a45f46ea2fc65d4bf40ccc7757eeb1748b",
+   "portada": "img/portadas/esopo-fabulas-de-esopo.jpg"
+  },
+  {
+   "id": "grez-una-visita-artistica-nicanor-plaza",
+   "idioma": "es",
+   "titulo": "Una visita artística. Nicanor Plaza",
+   "autor": "Vicente Grez",
+   "epub": "libros/grez-una-visita-artistica-nicanor-plaza.epub",
+   "bytes": 320085,
+   "sha": "1c31c0d07693495badbf0f2a0050d0876a5e09b1e18f77937b2c01ad8e6c721e",
+   "portada": "img/portadas/grez-una-visita-artistica-nicanor-plaza.jpg"
+  },
+  {
+   "id": "matthews-la-filosofia-del-cuento",
+   "idioma": "es",
+   "titulo": "La filosofía del cuento",
+   "autor": "Brander Matthews",
+   "epub": "libros/matthews-la-filosofia-del-cuento.epub",
+   "bytes": 341775,
+   "sha": "053aee50fed1aeb3242dfd1f3050a8984a88228f508c3f3db53cc5beca853478",
+   "portada": "img/portadas/matthews-la-filosofia-del-cuento.jpg"
+  },
+  {
+   "id": "pardo-bazan-cuentos-de-navidad-y-reyes",
+   "idioma": "es",
+   "titulo": "Cuentos de Navidad y Reyes",
+   "autor": "Emilia Pardo Bazán",
+   "epub": "libros/pardo-bazan-cuentos-de-navidad-y-reyes.epub",
+   "bytes": 529081,
+   "sha": "f47569a58f394c8eb33fdb748aeb973f076523ca9df0700a744eb594407eafcb",
+   "portada": "img/portadas/pardo-bazan-cuentos-de-navidad-y-reyes.jpg"
+  },
+  {
+   "id": "wright-el-pastor-de-las-colinas",
+   "idioma": "es",
+   "titulo": "El pastor de las colinas",
+   "autor": "Harold Bell Wright",
+   "epub": "libros/wright-el-pastor-de-las-colinas.epub",
+   "bytes": 625231,
+   "sha": "19ac74177e870a3dd03f8fe08d80a624c7817106f67740893bb251aabdfa447b",
+   "portada": "img/portadas/wright-el-pastor-de-las-colinas.jpg"
+  },
+  {
+   "id": "amunategui-establecimiento-del-teatro-en-chile",
+   "idioma": "es",
+   "titulo": "El establecimiento del teatro en Chile despues de la independencia",
+   "autor": "Miguel Luis Amunátegui",
+   "epub": "libros/amunategui-establecimiento-del-teatro-en-chile.epub",
+   "bytes": 357003,
+   "sha": "eac636a7012c1d848b880bd07f8cce4cbcc4de6ed1451ac6f8f4ba9ff9042210",
+   "portada": "img/portadas/amunategui-establecimiento-del-teatro-en-chile.jpg"
+  },
+  {
+   "id": "amunategui-introduccion-representaciones-teatrales-en-chile",
+   "idioma": "es",
+   "titulo": "La introduccion de las representaciones teatrales en Chile",
+   "autor": "Miguel Luis Amunátegui",
+   "epub": "libros/amunategui-introduccion-representaciones-teatrales-en-chile.epub",
+   "bytes": 334096,
+   "sha": "31032e390c756101696b91005a4fe7482914c4d21790b7e80abc8c30001f2f6c",
+   "portada": "img/portadas/amunategui-introduccion-representaciones-teatrales-en-chile.jpg"
+  },
+  {
+   "id": "amunategui-primeras-composiciones-dramaticas",
+   "idioma": "es",
+   "titulo": "Las primeras composiciones dramáticas i las primeras críticas de teatro escritas en Chile",
+   "autor": "Miguel Luis Amunátegui",
+   "epub": "libros/amunategui-primeras-composiciones-dramaticas.epub",
+   "bytes": 424541,
+   "sha": "49a61a2db05916a0a085fda653c59ba8b3666517a0b7a5b22fc87c7b90078aa5",
+   "portada": "img/portadas/amunategui-primeras-composiciones-dramaticas.jpg"
+  },
+  {
+   "id": "bello-garcia-ortografia-en-america",
+   "idioma": "es",
+   "titulo": "Indicaciones sobre la conveniencia de simplificar i uniformar la ortografía en América",
+   "autor": "Andrés Bello y Juan García del Río",
+   "epub": "libros/bello-garcia-ortografia-en-america.epub",
+   "bytes": 408207,
+   "sha": "74ef05817c41c62ff434e1c6cfea8457bba9916a5250dd5d52703230ca9e8ee9",
+   "portada": "img/portadas/bello-garcia-ortografia-en-america.jpg"
+  },
+  {
+   "id": "grez-antonio-smith-revista-de-santiago",
+   "idioma": "es",
+   "titulo": "Antonio Smith",
+   "autor": "Vicente Grez",
+   "epub": "libros/grez-antonio-smith-revista-de-santiago.epub",
+   "bytes": 294983,
+   "sha": "8b000be0b9ffd051c3b335e1219e2993e9917ad9fd08a177ac3bd83053634f5b",
+   "portada": "img/portadas/grez-antonio-smith-revista-de-santiago.jpg"
+  },
+  {
+   "id": "shakespeare-enrique-v",
+   "idioma": "es",
+   "titulo": "Enrique V",
+   "autor": "William Shakespeare",
+   "epub": "libros/shakespeare-enrique-v.epub",
+   "bytes": 502644,
+   "sha": "8dc57b00d680fe0122359ed94d9acbfb78872562ded4556d2ba87235ee5a7c4c",
+   "portada": "img/portadas/shakespeare-enrique-v.jpg"
+  },
+  {
+   "id": "alvarez-quintero-dona-clarines",
+   "idioma": "es",
+   "titulo": "Doña Clarines",
+   "autor": "Serafín y Joaquín Álvarez Quintero",
+   "epub": "libros/alvarez-quintero-dona-clarines.epub",
+   "bytes": 453069,
+   "sha": "274de6cdb4b72dbce124a4cd66332ee0bb0447406e99a1e7f72b55e93010248f",
+   "portada": "img/portadas/alvarez-quintero-dona-clarines.jpg"
+  },
+  {
+   "id": "palacio-valdes-jose",
+   "idioma": "es",
+   "titulo": "José",
+   "autor": "Armando Palacio Valdés",
+   "epub": "libros/palacio-valdes-jose.epub",
+   "bytes": 527424,
+   "sha": "0f4b504d209e48e0810296c7851502db06f9f927b373f3fa49361dca08545ebc",
+   "portada": "img/portadas/palacio-valdes-jose.jpg"
+  },
+  {
+   "id": "palacio-valdes-los-puritanos-y-otros-cuentos",
+   "idioma": "es",
+   "titulo": "Los puritanos y otros cuentos",
+   "autor": "Armando Palacio Valdés",
+   "epub": "libros/palacio-valdes-los-puritanos-y-otros-cuentos.epub",
+   "bytes": 488751,
+   "sha": "9bf0e0ec630ecac76291a9a46cdd5277463c981b0c9149fab63f1e67eb5ee164",
+   "portada": "img/portadas/palacio-valdes-los-puritanos-y-otros-cuentos.jpg"
+  },
+  {
+   "id": "dario-espana-contemporanea",
+   "idioma": "es",
+   "titulo": "España contemporánea",
+   "autor": "Rubén Darío",
+   "epub": "libros/dario-espana-contemporanea.epub",
+   "bytes": 738658,
+   "sha": "624c227a7f38abdda27cf63c998a67542c874efdd856cfa27b0cde81a363c654",
+   "portada": "img/portadas/dario-espana-contemporanea.jpg"
+  },
+  {
+   "id": "bello-resena-memoria-servicio-personal-salas",
+   "idioma": "es",
+   "titulo": "Reseña de la Memoria sobre el servicio personal de los indígenas y su abolición",
+   "autor": "Andrés Bello",
+   "epub": "libros/bello-resena-memoria-servicio-personal-salas.epub",
+   "bytes": 347454,
+   "sha": "68e2d443a46b88e9adaeac69328360c76584e47839d564b428a64debd236106b",
+   "portada": "img/portadas/bello-resena-memoria-servicio-personal-salas.jpg"
+  },
+  {
    "id": "imitacion-de-cristo",
    "idioma": "en",
    "titulo": "The Imitation of Christ",
@@ -36282,6 +36492,16 @@
    "portada": "img/portadas/doyle-a-study-in-scarlet.jpg"
   },
   {
+   "id": "doyle-el-signo-de-los-cuatro",
+   "idioma": "en",
+   "titulo": "The Sign of the Four",
+   "autor": "Arthur Conan Doyle",
+   "epub": "libros/doyle-the-sign-of-the-four.epub",
+   "bytes": 744532,
+   "sha": "04a3670e5ed80a4fed24bc1f472e000d3dd1ebef3b036852c11ff1123d9ba60f",
+   "portada": "img/portadas/doyle-the-sign-of-the-four.jpg"
+  },
+  {
    "id": "doyle-his-last-bow",
    "idioma": "en",
    "titulo": "His Last Bow",
@@ -36980,6 +37200,156 @@
    "bytes": 571084,
    "sha": "0d206af1be60129eba3fce02aee8027269dd368eb0bffa2ddec05f46f401c78f",
    "portada": "img/portadas/porter-pollyanna.jpg"
+  },
+  {
+   "id": "alcott-hospital-sketches",
+   "idioma": "en",
+   "titulo": "Hospital Sketches",
+   "autor": "Louisa May Alcott",
+   "epub": "libros/alcott-hospital-sketches.epub",
+   "bytes": 669973,
+   "sha": "0ce3b209fc3b16ccf5b8b69a7955ea59e7906fd4ea92afd62ce8327942a80014",
+   "portada": "img/portadas/alcott-hospital-sketches.jpg"
+  },
+  {
+   "id": "cooper-the-last-of-the-mohicans-a-narrative-of-1757",
+   "idioma": "en",
+   "titulo": "The Last of the Mohicans: A Narrative of 1757",
+   "autor": "James Fenimore Cooper",
+   "epub": "libros/cooper-the-last-of-the-mohicans-a-narrative-of-1757.epub",
+   "bytes": 4327256,
+   "sha": "cdc55a89d701b4981ea5cf08e80e52a575742863515a5d6e40600d7f66b9f0f7",
+   "portada": "img/portadas/cooper-the-last-of-the-mohicans-a-narrative-of-1757.jpg"
+  },
+  {
+   "id": "dickens-dombey-and-son",
+   "idioma": "en",
+   "titulo": "Dombey and Son",
+   "autor": "Charles Dickens",
+   "epub": "libros/dickens-dombey-and-son.epub",
+   "bytes": 8024135,
+   "sha": "8a5b8609fc0f1c597a94489f835daf7f3a400b752f9a2184dcd3c25ad9ead3fb",
+   "portada": "img/portadas/dickens-dombey-and-son.jpg"
+  },
+  {
+   "id": "dickens-great-expectations",
+   "idioma": "en",
+   "titulo": "Great Expectations",
+   "autor": "Charles Dickens",
+   "epub": "libros/dickens-great-expectations.epub",
+   "bytes": 14815464,
+   "sha": "d0f5ec2e33cf01403e2e7f750c18f390543e82aa7264df351c28920c13ffce1b",
+   "portada": "img/portadas/dickens-great-expectations.jpg"
+  },
+  {
+   "id": "dickens-hard-times",
+   "idioma": "en",
+   "titulo": "Hard Times",
+   "autor": "Charles Dickens",
+   "epub": "libros/dickens-hard-times.epub",
+   "bytes": 1786549,
+   "sha": "211d18715ce5532a624851f0ccb2f404effb6fdb8198f630241b965ae5f9f142",
+   "portada": "img/portadas/dickens-hard-times.jpg"
+  },
+  {
+   "id": "kipling-kim",
+   "idioma": "en",
+   "titulo": "Kim",
+   "autor": "Rudyard Kipling",
+   "epub": "libros/kipling-kim.epub",
+   "bytes": 941662,
+   "sha": "f8fa6488192c28b2fb919f76d8700b14965db82a28c6816175a03e0ab7eed176",
+   "portada": "img/portadas/kipling-kim.jpg"
+  },
+  {
+   "id": "macdonald-phantastes",
+   "idioma": "en",
+   "titulo": "Phantastes: A Faerie Romance for Men and Women",
+   "autor": "George MacDonald",
+   "epub": "libros/macdonald-phantastes.epub",
+   "bytes": 847169,
+   "sha": "388a9f8671b3032cd61a2df4797a726c113964373d66f72d011d13ec442a0ad7",
+   "portada": "img/portadas/macdonald-phantastes.jpg"
+  },
+  {
+   "id": "montgomery-anne-of-avonlea",
+   "idioma": "en",
+   "titulo": "Anne of Avonlea",
+   "autor": "L. M. Montgomery",
+   "epub": "libros/montgomery-anne-of-avonlea.epub",
+   "bytes": 887404,
+   "sha": "6f2ddb290bdf8387f30b90340cffcce5136bd202ea191e3132cf224c937d9b28",
+   "portada": "img/portadas/montgomery-anne-of-avonlea.jpg"
+  },
+  {
+   "id": "nesbit-the-story-of-the-amulet",
+   "idioma": "en",
+   "titulo": "The Story of the Amulet",
+   "autor": "E. Nesbit",
+   "epub": "libros/nesbit-the-story-of-the-amulet.epub",
+   "bytes": 1099121,
+   "sha": "efd669b43d48df36ef82cc13e8ef3d3b21582854908bd456fad1ae6a3ce40b01",
+   "portada": "img/portadas/nesbit-the-story-of-the-amulet.jpg"
+  },
+  {
+   "id": "scott-waverley-or-tis-sixty-years-since",
+   "idioma": "en",
+   "titulo": "Waverley; or, ’Tis Sixty Years Since",
+   "autor": "Walter Scott",
+   "epub": "libros/scott-waverley-or-tis-sixty-years-since.epub",
+   "bytes": 3262610,
+   "sha": "27b5e516addc3f7572534a53569ebc6188ff4bc35d19910a9ffa5fd95d710575",
+   "portada": "img/portadas/scott-waverley-or-tis-sixty-years-since.jpg"
+  },
+  {
+   "id": "stevenson-kidnapped",
+   "idioma": "en",
+   "titulo": "Kidnapped",
+   "autor": "Robert Louis Stevenson",
+   "epub": "libros/stevenson-kidnapped.epub",
+   "bytes": 20328182,
+   "sha": "17f64075fc897473af83bb7c9ff518026299379bc06bcccb40fb1e25dce615db",
+   "portada": "img/portadas/stevenson-kidnapped.jpg"
+  },
+  {
+   "id": "kipling-the-second-jungle-book",
+   "idioma": "en",
+   "titulo": "The Second Jungle Book",
+   "autor": "Rudyard Kipling",
+   "epub": "libros/kipling-the-second-jungle-book.epub",
+   "bytes": 714279,
+   "sha": "a604e700af9d9a563b7f854842b09c811dca96d846a3d6ac47f058f0639305d9",
+   "portada": "img/portadas/kipling-the-second-jungle-book.jpg"
+  },
+  {
+   "id": "stevenson-dr-jekyll-and-mr-hyde",
+   "idioma": "en",
+   "titulo": "The Strange Case of Dr. Jekyll and Mr. Hyde",
+   "autor": "Robert Louis Stevenson",
+   "epub": "libros/stevenson-dr-jekyll-and-mr-hyde.epub",
+   "bytes": 672479,
+   "sha": "bdb27517c5030ace5a3266c998eef81d13cbca95f2efe77435e7ba4ac97ab4f8",
+   "portada": "img/portadas/stevenson-dr-jekyll-and-mr-hyde.jpg"
+  },
+  {
+   "id": "belloc-the-historic-thames",
+   "idioma": "en",
+   "titulo": "The Historic Thames",
+   "autor": "Hilaire Belloc",
+   "epub": "libros/belloc-the-historic-thames.epub",
+   "bytes": 525155,
+   "sha": "3bd32a7aee7d016a375ba00507c3d8dbdf165b8269bf6307583f493221fc3d91",
+   "portada": "img/portadas/belloc-the-historic-thames.jpg"
+  },
+  {
+   "id": "montgomery-emily-of-new-moon",
+   "idioma": "en",
+   "titulo": "Emily of New Moon",
+   "autor": "L. M. Montgomery",
+   "epub": "libros/montgomery-emily-of-new-moon.epub",
+   "bytes": 798705,
+   "sha": "6bbb8048c75954979d462c2b335929e79839be168e2358b30938ae1eb52fd05d",
+   "portada": "img/portadas/montgomery-emily-of-new-moon.jpg"
   }
  ]
 }

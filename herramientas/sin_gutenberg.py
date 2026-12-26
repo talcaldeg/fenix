@@ -16,6 +16,8 @@ legal en inglés). Qué hace:
 - Quita los correos de los transcriptores («by David Price, email ccx074@pglaf.org», «R. W. Jones
   <rwj@...>», «(my e-mail address is ...)»): ningún libro lleva correos (él, 12-dic-2026, 21
   libros). Esto corre aunque el EPUB ya no tenga restos de Gutenberg.
+- Quita el fondo gris de la nota del transcriptor y los corchetes del texto alternativo «[Illustration]» de las láminas y la nota al pie que
+  solo remite a otro libro de Project Gutenberg.
 - Idempotente: un EPUB sin restos de Gutenberg (RESTO) no se reescribe, solo se revisa. Así una
   traducción o edición propia que cita Gutenberg como fuente (dc:source, nota.xhtml) conserva su
   fuente, su licencia y su identificador: correrlo sobre Fauntleroy le ponía «Dominio público» a
@@ -54,6 +56,48 @@ SIN_CORREO = [
     re.compile(r",?\s*e-?mail(?: address)?:?\s*" + _C, re.I),                         # David Price, email x
     re.compile(r"\s*(?:&lt;|<|\()\s*(?:mailto:)?" + _C + r"\s*(?:&gt;|>|\))"),         # Jones <x>, Bookworm (x)
 ]
+
+
+# El texto alternativo de las láminas de Gutenberg, «[Illustration]», salía como «resto de formato a la
+# vista» y los lectores de pantalla leían los corchetes (lote del correo, 26-dic-2026). Se conserva la
+# palabra y la imagen; solo se van los corchetes.
+# La nota del transcriptor con caja gris (class="tn background") daba dos páginas del PDF con otro
+# color de fondo (Emily of New Moon, 26-dic-2026): se le quita el fondo, el texto queda igual.
+CAJA_NOTA = re.compile(r'(\bclass="tn) background(")')
+ALT = re.compile(r'(\balt=")\[(Illustration|Ilustración)\](")')
+# Nota al pie que solo nombra a Project Gutenberg («Reprinted Pieces was released as a separate eText
+# by Project Gutenberg...», Hard Times): sale la nota, su llamada y, si era la única, el encabezado.
+NOTA_PG = re.compile(r'<p>\s*<a id="(footnote\w+)"/>(?:(?!</p>).)*?separate e-?Text by Project\s+Gutenberg(?:(?!</p>).)*?</p>\s*', re.S)
+ENCABEZADO_NOTAS = re.compile(r'<h2 id="([^"]+)">\s*FOOTNOTES\s*</h2>(?!\s*<p>\s*<a id="footnote)\s*')
+
+
+def quitar_nota_gutenberg(archivos: dict) -> bool:
+    cambio = False
+    for n in list(archivos):
+        if not n.endswith((".xhtml", ".html", ".htm")):
+            continue
+        t = archivos[n].decode("utf-8")
+        ids = NOTA_PG.findall(t)
+        if not ids:
+            continue
+        cambio = True
+        t = NOTA_PG.sub("", t)
+        anclas = ENCABEZADO_NOTAS.findall(t)
+        archivos[n] = ENCABEZADO_NOTAS.sub("", t).encode("utf-8")
+        hoja = n.rsplit("/", 1)[-1]
+        for otro in list(archivos):
+            if not otro.endswith((".xhtml", ".html", ".htm", ".ncx")):
+                continue
+            x = archivos[otro].decode("utf-8")
+            for i in ids:
+                x = re.sub(rf'\s*<a\b[^>]*href="[^"]*#{i}"[^>]*>\[[^<\]]*\]</a>', "", x)
+            for a in anclas:
+                h = re.escape(f"{hoja}#{a}")
+                x = re.sub(rf'\s*<li>\s*<a href="{h}"[^>]*>[^<]*</a>\s*</li>', "", x)
+                x = re.sub(rf'\s*<navPoint\b[^>]*>\s*<navLabel>\s*<text>[^<]*</text>\s*</navLabel>\s*'
+                           rf'<content src="{h}"/>\s*</navPoint>', "", x)
+            archivos[otro] = x.encode("utf-8")
+    return cambio
 
 
 def sin_correos(t: str) -> str:
@@ -172,8 +216,16 @@ def limpiar(epub: Path) -> list:
         if n.endswith((".xhtml", ".html", ".htm", ".opf", ".ncx")):
             t = archivos[n].decode("utf-8")
             if CORREO.search(t):
-                archivos[n] = sin_correos(t).encode("utf-8")
+                t = sin_correos(t)
+                archivos[n] = t.encode("utf-8")
                 correos = True
+            if ALT.search(t):
+                archivos[n] = ALT.sub(r"\1\2\3", t).encode("utf-8")
+                correos = True
+            if CAJA_NOTA.search(t := archivos[n].decode("utf-8")):
+                archivos[n] = CAJA_NOTA.sub(r"\1\2", t).encode("utf-8")
+                correos = True
+    correos = quitar_nota_gutenberg(archivos) or correos
     if not tiene_restos(archivos):
         if correos:
             escribir(epub, archivos)

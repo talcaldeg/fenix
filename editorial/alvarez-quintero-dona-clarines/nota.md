@@ -1,0 +1,3 @@
+Esta edición reproduce el texto en castellano de Serafín y Joaquín Álvarez Quintero, según el testimonio de Boston, D. C. Heath & Co., 1915, edición autorizada, texto íntegro; estreno, Teatro Lara, 5 de noviembre de 1909. Se excluye el arte de esa edición, se conservan las divisiones originales y se ajustan las tildes y los signos del diálogo.
+
+La preparación contó con ayuda de inteligencia artificial y se cotejó sobre la transcripción del impreso. El texto de Serafín y Joaquín Álvarez Quintero es de dominio público. Esta edición digital de Proyecto Fénix, 2026, se puede copiar y difundir libremente.

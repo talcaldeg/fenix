@@ -183,10 +183,57 @@ def es_pagina_de_indice(t: str) -> bool:
             or re.search(r"<title>\s*(?:Índice|Contents|Table of Contents)\s*</title>", t)):
         return False
     cuerpo = re.sub(r"(?s).*?<body\b[^>]*>|</body>.*", "", t)
+    # Un ancla autocerrada (<a id="..."/>) no abre un enlace: se tragaba hasta el siguiente </a> y un
+    # capítulo entero pasaba por índice (Alcott, Hospital Sketches, 26-dic-2026).
+    cuerpo = re.sub(r"<a\b[^>]*/>", "", cuerpo)
     total = len(re.sub(r"\s+", "", html.unescape(re.sub(r"<[^>]+>", "", cuerpo))))
     enlaces = len(re.sub(r"\s+", "", html.unescape(re.sub(r"<[^>]+>", "", "".join(
         re.findall(r"(?s)<a\b[^>]*>(.*?)</a>", cuerpo))))))
     return total > 0 and enlaces / total > 0.8
+
+
+BLOQUE_INDICE = re.compile(r"(?s)<(table|ul|ol|nav)\b[^>]*>(?:(?!<\1\b).)*?</\1>")
+TITULO_INDICE = re.compile(r"(?is)<(h[1-6])\b[^>]*>\s*(?:Índice|Contents|Table of Contents)\.?\s*</\1>")
+
+
+def sin_indice(t: str) -> tuple:
+    """(la página sin su lista de enlaces ni su título «Contents», los id que se fueron) si además
+    del índice trae algo que leer; (None, []) si es solo índice. El epígrafe de Anne of Avonlea iba
+    en la misma página que el índice y se perdía al sacarla (26-dic-2026)."""
+    fuera = []
+
+    def sacar(m):
+        if m.re is BLOQUE_INDICE and not re.search(r"<a\b[^>]*href=", m.group(0)):
+            return m.group(0)
+        fuera.append(m.group(0))
+        return ""
+
+    resto = TITULO_INDICE.sub(sacar, BLOQUE_INDICE.sub(sacar, t))
+    cuerpo = re.sub(r"(?s).*?<body\b[^>]*>|</body>.*", "", resto)
+    cuerpo = re.sub(r"<a\b[^>]*/>", "", cuerpo)
+    propio = re.sub(r"(?s)<a\b[^>]*href=[^>]*>.*?</a>", "", cuerpo)
+    if not re.search(r"[^\W\d_]", html.unescape(re.sub(r"<[^>]+>", "", propio))) and "<img" not in propio:
+        return None, []
+    return resto, [i for x in fuera for i in re.findall(r'\bid="([^"]+)"', x)]
+
+
+def indice_suelto(epub: Path) -> bool:
+    """¿El libro trae su índice como página aparte, con el nav fuera de lo que se lee?"""
+    with zipfile.ZipFile(epub) as z:
+        opf_ruta = re.search(r'full-path="([^"]+)"', z.read("META-INF/container.xml").decode("utf-8")).group(1)
+        base = opf_ruta.rpartition("/")[0] + "/" if "/" in opf_ruta else ""
+        opf = z.read(opf_ruta).decode("utf-8")
+        item_nav = re.search(r'<item\b[^>]*properties="[^"]*\bnav\b[^"]*"[^>]*>', opf)
+        if not item_nav:
+            return False
+        items = {}
+        for it in re.findall(r"<item\b[^>]*>", opf):
+            a = dict(re.findall(r'(\w[\w-]*)="([^"]*)"', it))
+            items[a.get("id")] = a.get("href", "")
+        spine = [base + items.get(i, "") for i in re.findall(r'<itemref\b[^>]*idref="([^"]+)"', opf)]
+        if base + re.search(r'href="([^"]+)"', item_nav.group(0)).group(1) in spine:
+            return False
+        return any(es_pagina_de_indice(z.read(p).decode("utf-8", "replace")) for p in spine if p in z.namelist())
 
 
 def absorber_indice_suelto(datos: dict, opf: str, base: str, item_nav: str, entradas: list) -> tuple:
@@ -212,15 +259,27 @@ def absorber_indice_suelto(datos: dict, opf: str, base: str, item_nav: str, entr
     if not suelto:
         return opf, entradas
     href_suelto = items[suelto][0]
+    nav_href = re.search(r'href="([^"]+)"', item_nav).group(1)
+    portada = re.compile(r"^\s*(?:Portada|Cover)\s*$", re.I)
+    resto, idos = sin_indice(datos[base + href_suelto].decode("utf-8", "replace"))
+    if resto is not None:  # la página trae algo más: se queda sin el índice, y el nav va detrás
+        datos[base + href_suelto] = resto.encode("utf-8")
+        opf = re.sub(rf'(<itemref\b[^>]*idref="{re.escape(suelto)}"[^>]*>)', rf'\1<itemref idref="{id_nav}"/>', opf, count=1)
+        for nombre in list(datos):
+            if nombre.endswith((".xhtml", ".html", ".ncx")):
+                for i in idos:
+                    datos[nombre] = datos[nombre].replace(f'"{href_suelto}#{i}"'.encode(), f'"{nav_href}"'.encode())
+        muertos = {f"{href_suelto}#{i}" for i in idos}
+        entradas = [e for e in entradas if e[0] not in muertos and e[0].split("#")[0] != nav_href
+                    and not portada.match(e[1])]
+        return opf, entradas
     opf = re.sub(rf'<itemref\b[^>]*idref="{re.escape(suelto)}"[^>]*>', f'<itemref idref="{id_nav}"/>', opf, 1)
     opf = opf.replace(items[suelto][1], "", 1)
     datos.pop(base + href_suelto, None)
-    nav_href = re.search(r'href="([^"]+)"', item_nav).group(1)
     for nombre in list(datos):  # enlaces «volver al índice» de otras páginas
         if nombre.endswith((".xhtml", ".html", ".ncx")) and href_suelto.encode() in datos[nombre]:
             datos[nombre] = datos[nombre].replace(f'"{href_suelto}'.encode(), f'"{nav_href}'.encode())
     sobran = {href_suelto, nav_href}
-    portada = re.compile(r"^\s*(?:Portada|Cover)\s*$", re.I)
     entradas = [e for e in entradas if e[0].split("#")[0] not in sobran and not portada.match(e[1])]
     return opf, entradas
 

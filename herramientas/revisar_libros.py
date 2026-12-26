@@ -115,6 +115,14 @@ def mal_formado(t: str) -> str:
 # el «Yo» como concepto, latín en redonda, un apellido. Van literales y por libro para que la regla
 # general no se afloje; lo que no está aquí se sigue rechazando.
 MAYUSCULA_VISTA = {
+    # Lote del correo, 26-dic-2026: «Su Gracia» es tratamiento (duque), como «Su Majestad», y «How He
+    # Undid Me» es un título en inglés.
+    "chesterton-magia": ("Su Gracia",),
+    # Carlos V habla de sí en plural mayestático, en una cita del XVI.
+    "bello-resena-memoria-servicio-personal-salas": ("que Nos",),
+    "shakespeare-enrique-v": ("Su Gracia",),
+    "matthews-la-filosofia-del-cuento": ("How He Undid Me",),
+    "dario-espana-contemporanea": ("Mío Cid",),  # el Cid: «Mío Cid» está bien escrito
     "mitchell-caso-george-dedlow": ("Yo unitario",),
     "stevenson-teatro-papel": ("Su Graciosa Majes",),
     "belloc-sobre-el-te": ("Su Pedestal",),
