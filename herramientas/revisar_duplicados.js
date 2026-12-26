@@ -196,7 +196,7 @@ function revisarFicha(D, f){
 }
 const sinWww = u => String(u || "").replace(/^https?:\/\/(www\.)?/, "");
 
-module.exports = { revisarDuplicados, revisarFicha };
+module.exports = { revisarDuplicados, revisarFicha, formas, mismoAutor, palabras };
 
 if (require.main === module && process.argv.includes("--ficha")){
   // node herramientas/revisar_duplicados.js --ficha <ficha.json>  →  JSON con la lista de problemas

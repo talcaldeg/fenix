@@ -156,6 +156,17 @@ def revisar_libros(ruta):
     print(r.stdout.strip())
 
 
+def revisar_buscados(ruta):
+    """«Libros que buscamos» al día: si un libro publicado se parece a uno buscado, se decide antes de subir."""
+    if not os.path.exists(os.path.join(ruta, "herramientas", "buscados.js")):
+        return
+    r = subprocess.run(["node", os.path.join("herramientas", "buscados.js")], cwd=ruta,
+                       capture_output=True, text=True, encoding="utf-8")
+    if r.returncode != 0:
+        sys.exit(f"{r.stdout}{r.stderr}\nNo se publicó: corregir `buscados` en {ruta} y volver a publicar.")
+    print(r.stdout.strip())
+
+
 def mezclar(ruta, archivo):
     """Mezcla de tres lados de un archivo fuente con tramos generados (MIXTOS). False si chocan sus fuentes."""
     lados = []
@@ -327,6 +338,7 @@ def publicar(tema, mensaje):
             git("commit", "-q", "-m", mensaje + "\n\nCo-Authored-By: Claude <noreply@anthropic.com>", cwd=ruta)
     git("fetch", "-q", "origin", cwd=ruta)
     sacar_pdfs_de_git(ruta)
+    revisar_buscados(ruta)
     revisar_libros(ruta)  # cada sesión revisa lo suyo antes de entrar a la cola; lo aprobado queda en caché
     item = encolar(tema, ruta)
     if not item:

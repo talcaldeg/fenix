@@ -1469,8 +1469,10 @@ if (fs.existsSync(path.join(RAIZ, "comentarios"))) fs.rmSync(path.join(RAIZ, "co
     if (normal) descargas.delete(ruta);
     return [altas.es?.[id], altas.en?.[id], normal ? huella : null];
   });
+  // «Libros que buscamos»: solo lo que falta; lo ya publicado sale acá, en cada publicación.
+  const { pendientes: buscados } = require("./buscados.js").revisarBuscados(fresco);
   escribirSiCambia("datos-lista.js", `// Generado por herramientas/gen_estaticos.js desde datos.js. No editar a mano.
-window.FENIX = ${JSON.stringify({ ...fresco, libros })};
+window.FENIX = ${JSON.stringify({ ...fresco, buscados, libros })};
 window.DESCARGAS = ${JSON.stringify(Object.fromEntries(descargas))};
 window.AGREGADOS = { es: {}, en: {} };
 ${JSON.stringify(extras)}.forEach(([es, en, huella], i) => {

@@ -171,7 +171,9 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`, por `.gi
   de IA (Claude Code, Codex...) a preparar un libro con sus tokens. El sitio les da un prompt para
   copiar, general o con el libro ya puesto, que manda al agente a seguir `editorial/ENCUADERNAR.md`
   (derechos, criterio moral, la vía más barata y el formato del paquete). La lista sale de
-  `buscados` en `datos.js` y se oculta sola cuando el libro ya está en ese idioma. El agente revisa
+  `buscados` en `datos.js` y se mantiene sola: `herramientas/buscados.js` saca en cada publicación lo que
+  ya está en ese idioma (misma ficha de Delibris, o mismo autor y título), y `sesion.py publicar` se
+  detiene si un libro publicado se parece a uno buscado, hasta sacarlo o anotarlo en `otras`. El agente revisa
   su paquete con `herramientas/revisar_entrega.py` y, con permiso de su usuario, lo envía con
   `herramientas/entregar.py` (el .zip adjunto por FormSubmit, hasta 6 MB; llega a
   talcaldeg@gmail.com con asunto «Fénix - encuadernador: entrega de <título>»). También puede
