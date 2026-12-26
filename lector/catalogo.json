@@ -15322,6 +15322,16 @@
    "portada": "img/portadas/stifter-brigitta.jpg"
   },
   {
+   "id": "stifter-hochwald",
+   "idioma": "es",
+   "titulo": "El bosque alto",
+   "autor": "Adalbert Stifter",
+   "epub": "libros/stifter-hochwald.epub",
+   "bytes": 621790,
+   "sha": "51c6ce481f683eb859fd06b3c73579a2da90a6d0394909e6ac5fd73ca5e04a71",
+   "portada": "img/portadas/stifter-hochwald.jpg"
+  },
+  {
    "id": "stifter-la-carpeta-de-mi-bisabuelo",
    "idioma": "es",
    "titulo": "La carpeta de mi bisabuelo",
