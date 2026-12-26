@@ -211,9 +211,9 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
     color-scheme: light dark;
     --bg:#f6f0e1; --bg2:#ede4cf; --card:#fbf7ec; --line:#dccfb3; --ink:#1e2230; --muted:#5a4c3e;
     --vino:#7a1f2b; --oro:#7a5a14; --acento:#7a1f2b; --acento-ink:#fbf3e2; --chip:#ebe0c8;
-    /* Etiquetas de tarjeta: EPUB lleno, «Recomendado» con filete de --oro y «Edición Fénix» en --ed, cada una de su
+    /* Etiquetas de tarjeta: EPUB lleno y «Recomendado» con filete de --oro, cada una de su
        color, de día y de noche (de noche el EPUB va en pergamino: todo en dorado no dejaba ver cuál era cuál). */
-    --epub:var(--acento); --epub-ink:var(--acento-ink); --ed:#8a3a12;
+    --epub:var(--acento); --epub-ink:var(--acento-ink);
     --ok:#2f6b3a; --sombra:0 1px 2px rgba(60,40,20,.12), 0 10px 24px -12px rgba(60,40,20,.35);
     --c-lectura:#6b1d24; --c-oracion:#2c4a6e; --c-novela:#3f5a2e;
     --c-teatro:#5a3a6b; --c-poesia:#7a4a1f; --c-ensayo:#3d4a52;
@@ -244,7 +244,7 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
     :root:not([data-theme="light"]){
       --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
       --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
-    --epub:#d8c6a0; --epub-ink:#1b1206; --ed:var(--vino);
+    --epub:#d8c6a0; --epub-ink:#1b1206;
       --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
       --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
       --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
@@ -257,7 +257,7 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
   :root[data-theme="dark"]{
     --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
     --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
-    --epub:#d8c6a0; --epub-ink:#1b1206; --ed:var(--vino);
+    --epub:#d8c6a0; --epub-ink:#1b1206;
     --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
     --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
     --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
@@ -308,12 +308,12 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
 </head>
 <body>
 <header><div class="wrap barra"><a class="marca" href="../../"><img src="../../img/favicon.svg" alt="" width="28" height="28">Proyecto Fénix</a><nav class="menu" id="menu" aria-label="Menú principal"><a href="../../#biblioteca" data-i18n="nav.biblioteca">Biblioteca</a>
-      <a href="../../#editorial" data-i18n="nav.editorial">Editorial</a>
       <a href="../../#citas" data-i18n="nav.citas" id="navCitas">Citas</a>
       <a href="../../descargar/" data-i18n="nav.app">App</a>
       <details class="mas" id="menuMas">
         <summary data-i18n="nav.colaborar">Colaborar</summary>
         <div class="sub">
+          <a href="../../#colaborar" data-i18n="nav.ayudar">Cómo ayudar</a>
           <a href="../../#editores" data-i18n="nav.editores">Ser editor</a>
           <a href="../../#encuadernadores" data-i18n="nav.encuadernadores">Encuadernar con IA</a>
           <a href="../../#salvar" data-i18n="nav.salvar">Salvar un libro</a>
@@ -366,7 +366,7 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
       <ul class="parecidos"><li><a href="../wilde-el-principe-feliz/">El príncipe feliz</a> · Oscar Wilde</li><li><a href="../dario-azul/">Azul...</a> · Rubén Darío</li></ul>
       <h2>Más en Lectura espiritual</h2>
       <ul class="parecidos mas-cat"><li><a href="../../libro/hearn-mujina/">Mujina</a> · Lafcadio Hearn</li><li><a href="../../libro/hearn-un-secreto-de-ultratumba/">Un secreto de ultratumba</a> · Lafcadio Hearn</li><li><a href="../../libro/henry-la-cerveceria-y-la-rosa/">La cervecería y la rosa</a> · O. Henry</li><li><a href="../../libro/henry-una-comedia-de-caucho/">Una comedia de cuellos elásticos</a> · O. Henry</li><li><a href="../../libro/howells-locomotora-y-expreso/">La locomotora Pony y el expreso del Pacífico</a> · William Dean Howells</li><li><a href="../../libro/howells-los-pavos-cambian-las-tornas/">Los pavos cambian las tornas</a> · William Dean Howells</li></ul>
-      <p class="ver-seccion"><a href="../../categoria/lectura/">Ver toda la sección (894 libros) →</a></p>
+      <p class="ver-seccion"><a href="../../categoria/lectura/">Ver toda la sección (181 libros) →</a></p>
       <div class="botones"><a class="btn" href="../../?abrir=hearn-la-montana-de-las-calaveras">Abrir en la biblioteca</a><a class="btn" href="../../#biblioteca">Ver toda la biblioteca</a></div>
       <div class="creditos"><p class="meta">Fuente: <a href="https://commons.wikimedia.org/wiki/File:In_ghostly_Japan_(IA_cu31924014202687).pdf" rel="noopener">Lafcadio Hearn, «Fragment», In Ghostly Japan (1899), pp. 3–7 del ejemplar Cornell de la reimpresión Little, Brown and Company de 1911, cotejado con Project Gutenberg 8128.</a></p>
       <p class="meta">Portada: <a href="https://commons.wikimedia.org/wiki/File:Red_Fuji_southern_wind_clear_morning.jpg" rel="noopener">Katsushika Hokusai, El Fuji rojo, c. 1831</a> (dominio público, Wikimedia Commons)</p></div>

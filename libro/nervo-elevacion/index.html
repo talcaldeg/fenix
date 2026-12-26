@@ -211,9 +211,9 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
     color-scheme: light dark;
     --bg:#f6f0e1; --bg2:#ede4cf; --card:#fbf7ec; --line:#dccfb3; --ink:#1e2230; --muted:#5a4c3e;
     --vino:#7a1f2b; --oro:#7a5a14; --acento:#7a1f2b; --acento-ink:#fbf3e2; --chip:#ebe0c8;
-    /* Etiquetas de tarjeta: EPUB lleno, «Recomendado» con filete de --oro y «Edición Fénix» en --ed, cada una de su
+    /* Etiquetas de tarjeta: EPUB lleno y «Recomendado» con filete de --oro, cada una de su
        color, de día y de noche (de noche el EPUB va en pergamino: todo en dorado no dejaba ver cuál era cuál). */
-    --epub:var(--acento); --epub-ink:var(--acento-ink); --ed:#8a3a12;
+    --epub:var(--acento); --epub-ink:var(--acento-ink);
     --ok:#2f6b3a; --sombra:0 1px 2px rgba(60,40,20,.12), 0 10px 24px -12px rgba(60,40,20,.35);
     --c-lectura:#6b1d24; --c-oracion:#2c4a6e; --c-novela:#3f5a2e;
     --c-teatro:#5a3a6b; --c-poesia:#7a4a1f; --c-ensayo:#3d4a52;
@@ -244,7 +244,7 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
     :root:not([data-theme="light"]){
       --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
       --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
-    --epub:#d8c6a0; --epub-ink:#1b1206; --ed:var(--vino);
+    --epub:#d8c6a0; --epub-ink:#1b1206;
       --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
       --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
       --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
@@ -257,7 +257,7 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
   :root[data-theme="dark"]{
     --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
     --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
-    --epub:#d8c6a0; --epub-ink:#1b1206; --ed:var(--vino);
+    --epub:#d8c6a0; --epub-ink:#1b1206;
     --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
     --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
     --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
@@ -308,12 +308,12 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
 </head>
 <body>
 <header><div class="wrap barra"><a class="marca" href="../../"><img src="../../img/favicon.svg" alt="" width="28" height="28">Proyecto Fénix</a><nav class="menu" id="menu" aria-label="Menú principal"><a href="../../#biblioteca" data-i18n="nav.biblioteca">Biblioteca</a>
-      <a href="../../#editorial" data-i18n="nav.editorial">Editorial</a>
       <a href="../../#citas" data-i18n="nav.citas" id="navCitas">Citas</a>
       <a href="../../descargar/" data-i18n="nav.app">App</a>
       <details class="mas" id="menuMas">
         <summary data-i18n="nav.colaborar">Colaborar</summary>
         <div class="sub">
+          <a href="../../#colaborar" data-i18n="nav.ayudar">Cómo ayudar</a>
           <a href="../../#editores" data-i18n="nav.editores">Ser editor</a>
           <a href="../../#encuadernadores" data-i18n="nav.encuadernadores">Encuadernar con IA</a>
           <a href="../../#salvar" data-i18n="nav.salvar">Salvar un libro</a>
@@ -366,7 +366,7 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
       <ul class="parecidos"><li><a href="../dario-cantos-de-vida-y-esperanza/">Cantos de vida y esperanza, Los cisnes y otros poemas</a> · Rubén Darío</li><li><a href="../juan-de-la-cruz-poesias/">Poesías</a> · San Juan de la Cruz</li><li><a href="../unamuno-poesias/">Poesías</a> · Miguel de Unamuno</li></ul>
       <h2>Más en Poesía</h2>
       <ul class="parecidos mas-cat"><li><a href="../../libro/sanfuentes-el-campanario/">El campanario</a> · Salvador Sanfuentes</li><li><a href="../../libro/dario-abrojos/">Abrojos</a> · Rubén Darío</li><li><a href="../../libro/ariosto-orlando-furioso/">Orlando furioso</a> · Ludovico Ariosto (trad. Manuel Aranda y Sanjuán)</li><li><a href="../../libro/homero-la-iliada/">La Ilíada</a> · Homero (trad. Luis Segalá y Estalella)</li><li><a href="../../libro/dario-azul/">Azul...</a> · Rubén Darío</li><li><a href="../../libro/homero-la-odisea/">La Odisea</a> · Homero (trad. Luis Segalá y Estalella)</li></ul>
-      <p class="ver-seccion"><a href="../../categoria/poesia/">Ver toda la sección (308 libros) →</a></p>
+      <p class="ver-seccion"><a href="../../categoria/poesia/">Ver toda la sección (419 libros) →</a></p>
       <div class="botones"><a class="btn" href="../../?abrir=nervo-elevacion">Abrir en la biblioteca</a><a class="btn" href="../../#biblioteca">Ver toda la biblioteca</a></div>
       <div class="creditos"><p class="meta">Fuente: <a href="https://www.cervantesvirtual.com/obra/elevacion-nuevos-poemas/" rel="noopener">Elevación (Nuevos poemas), Madrid, Tipografía Artística, 1917. BVMC bmcth927. Segunda edición de Editorial Tor, Buenos Aires, sin año impreso, como testigo auxiliar</a></p>
       <p class="meta">Portada: <a href="https://commons.wikimedia.org/wiki/File:%E5%86%A8%E5%B6%BD%E4%B8%89%E5%8D%81%E5%85%AD%E6%99%AF_%E5%87%B1%E9%A2%A8%E5%BF%AB%E6%99%B4-South_Wind%2C_Clear_Sky_%28Gaif%C5%AB_kaisei%29%2C_also_known_as_Red_Fuji%2C_from_the_series_Thirty-six_Views_of_Mount_Fuji_%28Fugaku_sanj%C5%ABrokkei%29_MET_DP141053.jpg" rel="noopener">Katsushika Hokusai, «Viento del sur, cielo despejado» («Fuji rojo»), ca. 1830–1832, Metropolitan Museum of Art, JP2960. Imagen de contexto.</a> (dominio público, Wikimedia Commons)</p></div>

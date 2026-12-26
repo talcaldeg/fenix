@@ -8,7 +8,7 @@
 // - Lo de otros sitios (GoatCounter, Delibris) pasa directo.
 // VERSION la reescribe herramientas/gen_estaticos.js cuando cambian index.html, datos.js, img/ o lector/: el
 // navegador ve un sw.js distinto, instala el nuevo y este borra las cachés viejas.
-const VERSION = "fenix-51e264d868";
+const VERSION = "fenix-cb5d53307b";
 // El lector (lector/) entra entero al instalarse: tiene que abrir sin señal aunque nunca se haya visitado.
 const BASICO = ["./", "datos-lista.js?v=2", "fichas/_citas.json", "manifest.webmanifest", "img/favicon.svg", "img/icono-192.png",
   "lector/", "lector/lector.js", "lector/epub-worker.js", "lector/manifest.webmanifest", "lector/vendor/fflate.js", "lector/catalogo.json",

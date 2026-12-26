@@ -211,9 +211,9 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
     color-scheme: light dark;
     --bg:#f6f0e1; --bg2:#ede4cf; --card:#fbf7ec; --line:#dccfb3; --ink:#1e2230; --muted:#5a4c3e;
     --vino:#7a1f2b; --oro:#7a5a14; --acento:#7a1f2b; --acento-ink:#fbf3e2; --chip:#ebe0c8;
-    /* Etiquetas de tarjeta: EPUB lleno, «Recomendado» con filete de --oro y «Edición Fénix» en --ed, cada una de su
+    /* Etiquetas de tarjeta: EPUB lleno y «Recomendado» con filete de --oro, cada una de su
        color, de día y de noche (de noche el EPUB va en pergamino: todo en dorado no dejaba ver cuál era cuál). */
-    --epub:var(--acento); --epub-ink:var(--acento-ink); --ed:#8a3a12;
+    --epub:var(--acento); --epub-ink:var(--acento-ink);
     --ok:#2f6b3a; --sombra:0 1px 2px rgba(60,40,20,.12), 0 10px 24px -12px rgba(60,40,20,.35);
     --c-lectura:#6b1d24; --c-oracion:#2c4a6e; --c-novela:#3f5a2e;
     --c-teatro:#5a3a6b; --c-poesia:#7a4a1f; --c-ensayo:#3d4a52;
@@ -244,7 +244,7 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
     :root:not([data-theme="light"]){
       --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
       --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
-    --epub:#d8c6a0; --epub-ink:#1b1206; --ed:var(--vino);
+    --epub:#d8c6a0; --epub-ink:#1b1206;
       --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
       --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
       --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
@@ -257,7 +257,7 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
   :root[data-theme="dark"]{
     --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
     --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
-    --epub:#d8c6a0; --epub-ink:#1b1206; --ed:var(--vino);
+    --epub:#d8c6a0; --epub-ink:#1b1206;
     --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
     --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
     --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
@@ -308,12 +308,12 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
 </head>
 <body>
 <header><div class="wrap barra"><a class="marca" href="../../"><img src="../../img/favicon.svg" alt="" width="28" height="28">Proyecto Fénix</a><nav class="menu" id="menu" aria-label="Menú principal"><a href="../../#biblioteca" data-i18n="nav.biblioteca">Biblioteca</a>
-      <a href="../../#editorial" data-i18n="nav.editorial">Editorial</a>
       <a href="../../#citas" data-i18n="nav.citas" id="navCitas">Citas</a>
       <a href="../../descargar/" data-i18n="nav.app">App</a>
       <details class="mas" id="menuMas">
         <summary data-i18n="nav.colaborar">Colaborar</summary>
         <div class="sub">
+          <a href="../../#colaborar" data-i18n="nav.ayudar">Cómo ayudar</a>
           <a href="../../#editores" data-i18n="nav.editores">Ser editor</a>
           <a href="../../#encuadernadores" data-i18n="nav.encuadernadores">Encuadernar con IA</a>
           <a href="../../#salvar" data-i18n="nav.salvar">Salvar un libro</a>
@@ -366,7 +366,7 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
       <ul class="parecidos"><li><a href="../wilde-el-principe-feliz/">El príncipe feliz</a> · Oscar Wilde</li><li><a href="../dario-azul/">Azul...</a> · Rubén Darío</li></ul>
       <h2>Más en Teatro</h2>
       <ul class="parecidos mas-cat"><li><a href="../../libro/breton-el-ebro/">El Ebro</a> · Manuel Bretón de los Herreros</li><li><a href="../../libro/cervantes-los-banos-de-argel/">Los baños de Argel</a> · Miguel de Cervantes</li><li><a href="../../libro/fernandez-de-moratin-la-petimetra/">La petimetra</a> · Nicolás Fernández de Moratín</li><li><a href="../../libro/moreto-el-desden-con-el-desden/">El desdén con el desdén</a> · Agustín Moreto</li><li><a href="../../libro/ruiz-de-alarcon-el-examen-de-maridos/">El examen de maridos</a> · Juan Ruiz de Alarcón y Mendoza</li><li><a href="../../libro/sanchez-florencio-nuestros-hijos/">Nuestros hijos</a> · Florencio Sánchez</li></ul>
-      <p class="ver-seccion"><a href="../../categoria/teatro/">Ver toda la sección (351 libros) →</a></p>
+      <p class="ver-seccion"><a href="../../categoria/teatro/">Ver toda la sección (359 libros) →</a></p>
       <div class="botones"><a class="btn" href="../../?abrir=blest-gana-el-jefe-de-la-familia">Abrir en la biblioteca</a><a class="btn" href="../../#biblioteca">Ver toda la biblioteca</a></div>
       <div class="creditos"><p class="meta">Fuente: <a href="https://www.memoriachilena.gob.cl/602/w3-article-3379.html" rel="noopener">Alberto Blest Gana, El jefe de la familia, El Correo Literario, Santiago, 1858 (11 de septiembre a 20 de noviembre; comienza en la p. 107, termina en la p. 228). Testigo base: reedición Zig-Zag, Santiago, 1956, pp. 13–94, BND MC0048942; solo el texto de Blest Gana.</a></p>
       <p class="meta">Portada: <a href="https://commons.wikimedia.org/wiki/File:Charton,_Ernest_-_La_Casa_de_Moneda_de_Santiago_-1860,_MHN_f1.2.jpg" rel="noopener">Ernest Charton, La Casa de Moneda de Santiago, c. 1860</a> (dominio público, Wikimedia Commons)</p></div>

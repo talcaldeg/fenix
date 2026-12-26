@@ -211,9 +211,9 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
     color-scheme: light dark;
     --bg:#f6f0e1; --bg2:#ede4cf; --card:#fbf7ec; --line:#dccfb3; --ink:#1e2230; --muted:#5a4c3e;
     --vino:#7a1f2b; --oro:#7a5a14; --acento:#7a1f2b; --acento-ink:#fbf3e2; --chip:#ebe0c8;
-    /* Etiquetas de tarjeta: EPUB lleno, «Recomendado» con filete de --oro y «Edición Fénix» en --ed, cada una de su
+    /* Etiquetas de tarjeta: EPUB lleno y «Recomendado» con filete de --oro, cada una de su
        color, de día y de noche (de noche el EPUB va en pergamino: todo en dorado no dejaba ver cuál era cuál). */
-    --epub:var(--acento); --epub-ink:var(--acento-ink); --ed:#8a3a12;
+    --epub:var(--acento); --epub-ink:var(--acento-ink);
     --ok:#2f6b3a; --sombra:0 1px 2px rgba(60,40,20,.12), 0 10px 24px -12px rgba(60,40,20,.35);
     --c-lectura:#6b1d24; --c-oracion:#2c4a6e; --c-novela:#3f5a2e;
     --c-teatro:#5a3a6b; --c-poesia:#7a4a1f; --c-ensayo:#3d4a52;
@@ -244,7 +244,7 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
     :root:not([data-theme="light"]){
       --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
       --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
-    --epub:#d8c6a0; --epub-ink:#1b1206; --ed:var(--vino);
+    --epub:#d8c6a0; --epub-ink:#1b1206;
       --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
       --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
       --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
@@ -257,7 +257,7 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
   :root[data-theme="dark"]{
     --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
     --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
-    --epub:#d8c6a0; --epub-ink:#1b1206; --ed:var(--vino);
+    --epub:#d8c6a0; --epub-ink:#1b1206;
     --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
     --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
     --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
@@ -308,12 +308,12 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
 </head>
 <body>
 <header><div class="wrap barra"><a class="marca" href="../../"><img src="../../img/favicon.svg" alt="" width="28" height="28">Proyecto Fénix</a><nav class="menu" id="menu" aria-label="Menú principal"><a href="../../#biblioteca" data-i18n="nav.biblioteca">Biblioteca</a>
-      <a href="../../#editorial" data-i18n="nav.editorial">Editorial</a>
       <a href="../../#citas" data-i18n="nav.citas" id="navCitas">Citas</a>
       <a href="../../descargar/" data-i18n="nav.app">App</a>
       <details class="mas" id="menuMas">
         <summary data-i18n="nav.colaborar">Colaborar</summary>
         <div class="sub">
+          <a href="../../#colaborar" data-i18n="nav.ayudar">Cómo ayudar</a>
           <a href="../../#editores" data-i18n="nav.editores">Ser editor</a>
           <a href="../../#encuadernadores" data-i18n="nav.encuadernadores">Encuadernar con IA</a>
           <a href="../../#salvar" data-i18n="nav.salvar">Salvar un libro</a>
@@ -366,7 +366,7 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
       <ul class="parecidos"><li><a href="../moro-utopia/">Utopía</a> · Santo Tomás Moro</li><li><a href="../swift-una-modesta-proposicion/">Una modesta proposición</a> · Jonathan Swift</li><li><a href="../swift-los-viajes-de-gulliver/">Los viajes de Gulliver</a> · Jonathan Swift</li></ul>
       <h2>Más en Lectura espiritual</h2>
       <ul class="parecidos mas-cat"><li><a href="../../libro/barros-grez-cada-oveja/">Cada oveja con su pareja</a> · Daniel Barros Grez</li><li><a href="../../libro/cather-el-penon-encantado/">El peñón encantado</a> · Willa Cather</li><li><a href="../../libro/chejov-por-navidad/">Por Navidad</a> · Antón Chéjov</li><li><a href="../../libro/chopin-el-beso/">El beso</a> · Kate Chopin</li><li><a href="../../libro/chopin-el-divorcio-de-madame-celestin/">El divorcio de madame Célestin</a> · Kate Chopin</li><li><a href="../../libro/chopin-el-sueno-de-una-hora/">El sueño de una hora</a> · Kate Chopin</li></ul>
-      <p class="ver-seccion"><a href="../../categoria/lectura/">Ver toda la sección (894 libros) →</a></p>
+      <p class="ver-seccion"><a href="../../categoria/lectura/">Ver toda la sección (181 libros) →</a></p>
       <div class="botones"><a class="btn" href="../../?abrir=barlow-tres-jarros-de-una-pinta">Abrir en la biblioteca</a><a class="btn" href="../../#biblioteca">Ver toda la biblioteca</a></div>
       <div class="creditos"><p class="meta">Fuente: <a href="https://www.gutenberg.org/ebooks/75587" rel="noopener">A Creel of Irish Stories, Methuen &amp; Co., Londres, 1897, pp. 213–231. Project Gutenberg 75587.</a></p>
       <p class="meta">Portada: <a href="https://commons.wikimedia.org/wiki/File:Jean_Delvin_-_Shrimpers_at_Nieuwpoort_-_1883-F_-_Museum_of_Fine_Arts_Ghent_(MSK).jpg" rel="noopener">Jean Delvin, Camaroneros en Nieuwpoort, 1883</a> (dominio público, Wikimedia Commons)</p></div>

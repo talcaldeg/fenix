@@ -211,9 +211,9 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
     color-scheme: light dark;
     --bg:#f6f0e1; --bg2:#ede4cf; --card:#fbf7ec; --line:#dccfb3; --ink:#1e2230; --muted:#5a4c3e;
     --vino:#7a1f2b; --oro:#7a5a14; --acento:#7a1f2b; --acento-ink:#fbf3e2; --chip:#ebe0c8;
-    /* Etiquetas de tarjeta: EPUB lleno, «Recomendado» con filete de --oro y «Edición Fénix» en --ed, cada una de su
+    /* Etiquetas de tarjeta: EPUB lleno y «Recomendado» con filete de --oro, cada una de su
        color, de día y de noche (de noche el EPUB va en pergamino: todo en dorado no dejaba ver cuál era cuál). */
-    --epub:var(--acento); --epub-ink:var(--acento-ink); --ed:#8a3a12;
+    --epub:var(--acento); --epub-ink:var(--acento-ink);
     --ok:#2f6b3a; --sombra:0 1px 2px rgba(60,40,20,.12), 0 10px 24px -12px rgba(60,40,20,.35);
     --c-lectura:#6b1d24; --c-oracion:#2c4a6e; --c-novela:#3f5a2e;
     --c-teatro:#5a3a6b; --c-poesia:#7a4a1f; --c-ensayo:#3d4a52;
@@ -244,7 +244,7 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
     :root:not([data-theme="light"]){
       --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
       --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
-    --epub:#d8c6a0; --epub-ink:#1b1206; --ed:var(--vino);
+    --epub:#d8c6a0; --epub-ink:#1b1206;
       --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
       --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
       --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
@@ -257,7 +257,7 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
   :root[data-theme="dark"]{
     --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
     --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
-    --epub:#d8c6a0; --epub-ink:#1b1206; --ed:var(--vino);
+    --epub:#d8c6a0; --epub-ink:#1b1206;
     --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
     --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
     --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
@@ -308,12 +308,12 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
 </head>
 <body>
 <header><div class="wrap barra"><a class="marca" href="../../"><img src="../../img/favicon.svg" alt="" width="28" height="28">Proyecto Fénix</a><nav class="menu" id="menu" aria-label="Menú principal"><a href="../../#biblioteca" data-i18n="nav.biblioteca">Biblioteca</a>
-      <a href="../../#editorial" data-i18n="nav.editorial">Editorial</a>
       <a href="../../#citas" data-i18n="nav.citas" id="navCitas">Citas</a>
       <a href="../../descargar/" data-i18n="nav.app">App</a>
       <details class="mas" id="menuMas">
         <summary data-i18n="nav.colaborar">Colaborar</summary>
         <div class="sub">
+          <a href="../../#colaborar" data-i18n="nav.ayudar">Cómo ayudar</a>
           <a href="../../#editores" data-i18n="nav.editores">Ser editor</a>
           <a href="../../#encuadernadores" data-i18n="nav.encuadernadores">Encuadernar con IA</a>
           <a href="../../#salvar" data-i18n="nav.salvar">Salvar un libro</a>
@@ -366,7 +366,7 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
       <ul class="parecidos"><li><a href="../moro-utopia/">Utopía</a> · Santo Tomás Moro</li><li><a href="../unamuno-recuerdos-de-ninez-y-de-mocedad/">Recuerdos de niñez y de mocedad</a> · Miguel de Unamuno</li><li><a href="../acosta-historia-natural-y-moral-de-las-indias/">Historia natural y moral de las Indias</a> · José de Acosta</li></ul>
       <h2>Más en Lectura espiritual</h2>
       <ul class="parecidos mas-cat"><li><a href="../../libro/lillo-el-oro/">El oro</a> · Baldomero Lillo</li><li><a href="../../libro/lillo-el-pago/">El pago</a> · Baldomero Lillo</li><li><a href="../../libro/lillo-el-rapto-del-sol/">El rapto del sol</a> · Baldomero Lillo</li><li><a href="../../libro/lillo-el-remolque/">El remolque</a> · Baldomero Lillo</li><li><a href="../../libro/lillo-irredencion/">Irredención</a> · Baldomero Lillo</li><li><a href="../../libro/lillo-la-compuerta-numero-12/">La compuerta número 12</a> · Baldomero Lillo</li></ul>
-      <p class="ver-seccion"><a href="../../categoria/lectura/">Ver toda la sección (894 libros) →</a></p>
+      <p class="ver-seccion"><a href="../../categoria/lectura/">Ver toda la sección (181 libros) →</a></p>
       <div class="botones"><a class="btn" href="../../?abrir=lillo-el-chiflon-del-diablo">Abrir en la biblioteca</a><a class="btn" href="../../#biblioteca">Ver toda la biblioteca</a></div>
       <div class="creditos"><p class="meta">Fuente: <a href="https://www.memoriachilena.gob.cl/602/w3-article-8007.html" rel="noopener">Sub terra: cuadros mineros, Imprenta Moderna, Santiago, 1904, pp. [109]–136. Biblioteca Nacional de Chile, MC0005166, PDF 111–138.</a></p>
       <p class="meta">Portada: <a href="https://commons.wikimedia.org/wiki/File:Funeral_in_a_Coal_Mine_-_Blessing_of_the_Coffins.jpg" rel="noopener">Constantin Meunier, Funeral en una mina de carbón (1879). Wikimedia Commons.</a> (dominio público, Wikimedia Commons)</p></div>
