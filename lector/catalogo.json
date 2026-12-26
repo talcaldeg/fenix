@@ -21982,6 +21982,16 @@
    "portada": "img/portadas/raabe-vogelsang.jpg"
   },
   {
+   "id": "raabe-schudderump",
+   "idioma": "es",
+   "titulo": "El Schüdderump",
+   "autor": "Wilhelm Raabe",
+   "epub": "libros/raabe-schudderump.epub",
+   "bytes": 774836,
+   "sha": "d2d90e7241e1c001c788f62c828bcda8ec026a52d15f230e66a5e0a077128f31",
+   "portada": "img/portadas/raabe-schudderump.jpg"
+  },
+  {
    "id": "gotthelf-uli-der-knecht",
    "idioma": "es",
    "titulo": "Cómo Uli el criado llega a ser feliz",
