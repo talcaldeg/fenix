@@ -49,11 +49,9 @@ nav.indice .num { display: inline; margin: 0; text-align: inherit; color: inheri
 nav.indice li:not(.rotulado) .titulo { display: inline; margin: 0; font-size: 1em; text-align: inherit; }
 nav.indice ol ol { margin: 0.3em 0 0 1.2em; }
 nav.indice ol ol li { margin-top: 0.3em; }
-/* Parte: rótulo espaciado y título algo mayor; sus capítulos sin sangría, con aire entre ellos. */
-nav.indice li.parte > a > .rotulo { letter-spacing: 0.14em; }
-/* Solo la parte que agrupa capítulos: si el rótulo de parte encabeza un capítulo más de la lista
-   (La Araucana: «Primera parte» sobre «Canto I»), ese título va del tamaño de los demás. */
-nav.indice li.parte.agrupa > a > .titulo { font-size: 1.12em; }
+/* Parte: rótulo en versalitas espaciadas y título, del mismo tamaño que los capítulos (él, Vida y reino
+   de Jesús, 26-dic-2026: «hay distintos tamaños de letra»); la distinguen el rótulo y el aire de arriba. */
+nav.indice li.parte > a > .rotulo { font-size: 1em; letter-spacing: 0.14em; }
 nav.indice li.parte > ol { margin-left: 0; }
 nav.indice li.parte > ol > li { margin-top: 0.9em; }
 /* Cantos sin título (La divina comedia): cien líneas cortas, más juntas. */

@@ -276,6 +276,8 @@ def revisar_nav(z: zipfile.ZipFile, opf_ruta: str, opf: str, hrefs: dict, spine:
         E.append("los enlaces del índice no van en el color del texto (quedan azules)")
     if not hay(r"nav\.indice\s+ol\b", r"list-style:\s*none"):
         E.append("el índice lleva la numeración de la lista (1, 2, 3...)")
+    if 'agrupa' in t and any(".agrupa" in s and re.search(r"font-size:\s*1\.[0-9]*[1-9]", c) for s, c in reglas):
+        E.append("el índice mezcla tamaños de letra (el título de la parte es mayor que los capítulos): correr indice.py")
     fijos = [s.strip() for s, c in reglas if "indice" in s and re.search(r"(?<!-)color:(?!\s*(?:inherit|currentColor))", c)]
     if fijos:
         E.append(f"el índice fija un color (no sigue el modo oscuro del lector): {', '.join(fijos)[:80]}")
