@@ -58611,6 +58611,29 @@ window.FENIX = {
       parecidos: ["altamirano-la-navidad-en-las-montanas", "bello-alocucion-poesia", "andersen-el-angel"]
     },
     {
+      id: "timmermans-nino-jesus-flandes",
+      titulo: "El Niño Jesús en Flandes",
+      autor: "Felix Timmermans",
+      anio: "1917",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "María hace encaje en una casita blanca junto al río Nete, José es carpintero y el cura de la parroquia pasea con su breviario y habla del tiempo. Felix Timmermans cuenta la infancia de Jesús, desde la Anunciación hasta la vuelta a Nazaret, como si hubiera ocurrido en su Flandes natal: con nieve, molinos, posadas llenas, pastores que juegan a las cartas junto al fuego y un Herodes gordo y enfermo, rodeado de ministros asustados.", "en": "Mary makes lace in a little white house by the river Nete, Joseph is a carpenter, and the parish priest strolls with his breviary and talks about the weather. Felix Timmermans tells the childhood of Jesus, from the Annunciation to the return to Nazareth, as if it had happened in his native Flanders: with snow, windmills, crowded inns, shepherds playing cards by the fire and a fat, ailing Herod surrounded by frightened ministers."},
+      porque: {"es": "Es como entrar en un cuadro de Bruegel: la historia que ya conoces vuelve a ser nueva, con olor a pan, a nieve y a establo. Es tierna y divertida, y también dura cuando llega la matanza de los inocentes. Muestra a María y a José como dos personas pobres y buenas que confían en Dios sin entenderlo todo. Muy buena lectura para el Adviento y la Navidad.", "en": "It is like walking into a Bruegel painting: the story you already know becomes new again, smelling of bread, snow and stable. It is tender and funny, and also harsh when the massacre of the innocents comes. It shows Mary and Joseph as two poor, good people who trust God without understanding everything. Very good reading for Advent and Christmas."},
+      imagen: {"src": "img/portadas/timmermans-nino-jesus-flandes.jpg", "credito": {"es": "Pieter Bruegel el Viejo, «El empadronamiento en Belén», 1566 (detalle)", "en": "Pieter Bruegel the Elder, “The Census at Bethlehem”, 1566 (detail)"}, "url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_der_%C3%84ltere_-_Volksz%C3%A4hlung_zu_Bethlehem.jpg"},
+      citas: [
+        "Columnas de luz caminaban sobre el mundo, las estrellas trazaban grandes círculos, llovían flores y cantos de pájaros, el aire olía a mayo y a paraísos.",
+        "Sobre aquella gente ruda, sin afeitar, pobre, resplandeció la claridad regia de su alma, y al ciego le corrían las lágrimas por las mejillas.",
+        "La paz pesa sobre la tierra, y los árboles se envuelven en un lento crepúsculo. Pronto dormirán.",
+        "Mientras una voz de hombre, zumbando como un abejorro, invoca sobre la comida la bendición del Cielo, las manitos regordetas de un niño golpean alborotadas la mesa con una cuchara de palo."
+      ],
+      archivos: {"epub": "libros/timmermans-nino-jesus-flandes.epub", "pdf": "libros/timmermans-nino-jesus-flandes.pdf"},
+      fuente: {"texto": "Texto neerlandés de Het kindeken Jezus in Vlaanderen, tercera edición, según Project Gutenberg (dominio público)", "url": "https://www.gutenberg.org/ebooks/58311"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/das-jesuskind-flandern"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original neerlandés, íntegra, con unas pocas notas sobre costumbres flamencas y pasajes de la Biblia. Preparada con ayuda de inteligencia artificial y cotejada con el texto neerlandés.", "en": "A Proyecto Fénix translation made directly from the Dutch original, complete, with a few notes on Flemish customs and Bible passages. Prepared with the help of artificial intelligence and checked against the Dutch text."},
+      parecidos: ["lagerlof-la-huida-a-egipto", "vandyke-el-primer-arbol-de-navidad", "jammes-la-navidad-de-mis-hijos"]
+    },
+    {
       id: "lagerlof-en-el-templo",
       titulo: "En el templo",
       autor: "Selma Lagerlöf",

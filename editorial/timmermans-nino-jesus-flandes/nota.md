@@ -1,0 +1,5 @@
+Esta traducción de Proyecto Fénix parte del texto neerlandés de *Het kindeken Jezus in Vlaanderen*, de Felix Timmermans, según Project Gutenberg, que sigue la tercera edición (Ámsterdam, P. N. van Kampen & Zoon), cotejado con otro ejemplar digitalizado de la misma obra. El libro se terminó en Lier, en la Flandes belga, y se publicó en 1917, en plena Primera Guerra Mundial.
+
+El texto se traduce íntegro, con su dedicatoria y sus once capítulos. Timmermans cuenta la infancia de Jesús como si hubiera ocurrido en su propia tierra, y por eso hay en estas páginas párrocos, molinos, pipas y papas: son parte del relato y se dejan tal como están. Las escenas y diálogos que no aparecen en los evangelios son invención del autor o vienen de antiguas tradiciones cristianas. Los pasajes de la Biblia se dan según la Biblia de Navarra, con su referencia al pie. Las notas que empiezan con «N. del E.» son de esta edición.
+
+La traducción se preparó con asistencia de inteligencia artificial y se cotejó con el original neerlandés. El texto de Felix Timmermans es de dominio público. La traducción de Proyecto Fénix se publica con licencia CC BY-NC-SA 4.0.
