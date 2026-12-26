@@ -15332,6 +15332,16 @@
    "portada": "img/portadas/stifter-hochwald.jpg"
   },
   {
+   "id": "ebner-eschenbach-le-besa-la-mano",
+   "idioma": "es",
+   "titulo": "Le besa la mano",
+   "autor": "Marie von Ebner-Eschenbach",
+   "epub": "libros/ebner-eschenbach-le-besa-la-mano.epub",
+   "bytes": 412577,
+   "sha": "9a894ae2d0fff578fb8bdf285b0e09d66c53767a4585de35d5a21451f0afbca0",
+   "portada": "img/portadas/ebner-eschenbach-le-besa-la-mano.jpg"
+  },
+  {
    "id": "stifter-la-carpeta-de-mi-bisabuelo",
    "idioma": "es",
    "titulo": "La carpeta de mi bisabuelo",
