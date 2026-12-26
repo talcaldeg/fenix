@@ -45295,6 +45295,30 @@ window.FENIX = {
       parecidos: ["stifter-cristal-de-roca", "stifter-brigitta", "stifter-el-solteron"]
     },
     {
+      id: "gotthelf-dinero-y-espiritu",
+      titulo: "Dinero y espíritu, o la reconciliación",
+      autor: "Jeremias Gotthelf",
+      anio: "1843",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "En una hermosa finca del Emmental, cerca de Berna, Christen y Änneli viven en paz con sus tres hijos, hasta que una pérdida de dinero abre entre ellos una grieta que crece con cada silencio. Más tarde su hijo Resli se enamora de Anne Mareili, hija de una casa igual de rica donde solo cuenta el dinero y donde el padre ya le tiene elegido un marido viejo y adinerado.", "en": "On a fine farm in the Emmental, near Bern, Christen and Änneli live in peace with their three children until a loss of money opens a rift between them that widens with every silence. Later their son Resli falls in love with Anne Mareili, the daughter of an equally wealthy house where only money counts and where her father has already chosen a rich old husband for her."},
+      porque: {"es": "Pocas novelas cuentan tan bien cómo empieza a enfriarse un matrimonio bueno y cuánto cuesta decir la primera palabra para volver. Gotthelf conoce a sus campesinos uno por uno, se ríe con ellos y no les perdona nada. Hasta donde sabemos, no se había traducido al español. Ten en cuenta que el autor fue pastor de la Iglesia reformada, y el culto y la santa Cena que aparecen son los de su Iglesia; el libro trae además algunas expresiones contra los judíos, prejuicio de su época, comentadas en nota.", "en": "Few novels tell so well how a good marriage begins to grow cold, and how hard it is to say the first word that leads back. Gotthelf knows his farmers one by one, laughs with them and lets them off nothing. As far as we know, it had not been translated into Spanish before. Bear in mind that the author was a pastor of the Reformed Church, and the worship and the Lord’s Supper shown here are those of his Church; the book also contains a few expressions against Jews, a prejudice of its time, discussed in notes."},
+      imagen: {"src": "img/portadas/gotthelf-dinero-y-espiritu.jpg", "credito": {"es": "Albert Anker, «Campesino viejo leyendo»", "en": "Albert Anker, “Old Farmer Reading”"}, "url": "https://commons.wikimedia.org/wiki/File:Albert_Anker_Lesender_alter_Bauer.jpg"},
+      citas: [
+        "En el Cielo hay paz eterna; quien quiere un lugarcito en el Cielo no puede dejar peleas en la tierra, no puede llevar peleas en el corazón.",
+        "En cuanto un rencor se queda en el corazón y se asienta, ese corazón se vuelve egoísta.",
+        "¿Y qué es la humanidad sino una gran columna de ejército que marcha hacia la tumba, se libra allí del cuerpo y busca por la negra puerta el cielo claro?",
+        "¡Oh, cuando uno puede dar no sabe cuán distinto es de cuando tiene que recibir!",
+        "Los malentendidos son cosa espantosa, brotan de en medio del amor, crecen entre los corazones y los separan a la fuerza."
+      ],
+      archivos: {"epub": "libros/gotthelf-dinero-y-espiritu.epub", "pdf": "libros/gotthelf-dinero-y-espiritu.pdf"},
+      fuente: {"texto": "Texto alemán de Geld und Geist oder die Versöhnung, según Projekt Gutenberg-DE, cotejado con la primera edición (Solothurn, Jent und Gassmann, 1843) transcrita por la Biblioteca de la Universidad de Basilea (dominio público)", "url": "https://textgridrep.org/browse/41h6m.0"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/geld-und-geist-die-versohnung"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original alemán y bernés, íntegra, con notas sobre costumbres y citas bíblicas. Preparada con ayuda de inteligencia artificial y cotejada con el texto alemán.", "en": "A Proyecto Fénix translation made directly from the original German and Bernese dialect, complete, with notes on customs and biblical quotations. Prepared with the help of artificial intelligence and checked against the German text."},
+      parecidos: ["ebner-eschenbach-le-besa-la-mano", "stifter-hochwald", "keller-el-traje-hace-al-hombre"]
+    },
+    {
       id: "ebner-eschenbach-le-besa-la-mano",
       titulo: "Le besa la mano",
       autor: "Marie von Ebner-Eschenbach",
