@@ -140,7 +140,7 @@
 
 **5.** Ningún hombre lo ha visto ni reconocido. Él se ha dado a conocer por sí mismo.
 
-**6.** Y se ha mostrado mediante la fe, única a la que se ha concedido ver a Dios.
+**6.** Y se ha mostrado mediante la fe, la única a la que se ha concedido ver a Dios.
 
 **7.** Pues Dios, soberano y creador de todas las cosas, que las hizo y separó con orden, no solo se mostró amante de los hombres, sino también paciente con ellos.
 

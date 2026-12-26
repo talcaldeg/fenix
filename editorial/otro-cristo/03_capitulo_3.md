@@ -1,6 +1,6 @@
 ## Capítulo 3. Cristo cabeza
 
-Jesús no quiso estar solo. «Todo lo sometió bajo sus pies y a Él lo constituyó cabeza de todas las cosas en favor de la Iglesia, que es su cuerpo, la plenitud de quien llena todo en todas las cosas»[^c3-1]. «Él es también la cabeza del cuerpo, que es la Iglesia; Él es el principio, el primogénito de entre los muertos, para que Él sea el primero en todo»[^c3-2]. Dios lo predestinó «como el primogénito de una multitud de hermanos, como la cabeza de un cuerpo inmenso del que somos los miembros»[^c3-3].
+Dios no quiso salvarnos aisladamente, sino unidos a Cristo como miembros de su cuerpo[^c3-lg]. «Todo lo sometió bajo sus pies y a Él lo constituyó cabeza de todas las cosas en favor de la Iglesia, que es su cuerpo, la plenitud de quien llena todo en todas las cosas»[^c3-1]. «Él es también la cabeza del cuerpo, que es la Iglesia; Él es el principio, el primogénito de entre los muertos, para que Él sea el primero en todo»[^c3-2]. Dios lo predestinó «como el primogénito de una multitud de hermanos, como la cabeza de un cuerpo inmenso del que somos los miembros»[^c3-3].
 
 ### Un solo cuerpo
 
@@ -18,6 +18,7 @@ Esa vida nos llega de la Cabeza. «Permanezcan en mí y yo en ustedes. Como el s
 
 Si somos otro Cristo, lo somos como miembros de la Cabeza. Los santos lo vieron con toda claridad: «Felicitémonos y demos gracias por lo que hemos llegado a ser, no solamente cristianos sino el propio Cristo. ¿Comprendéis, hermanos, la gracia que Dios nos ha hecho al darnos a Cristo como Cabeza? Admiraos y regocijaos, hemos sido hechos Cristo. En efecto, ya que Él es la Cabeza y nosotros somos los miembros, el hombre todo entero es Él y nosotros»[^c3-19]. No es que dejemos de ser nosotros, ni que Él deje de ser Él: Cristo y la Iglesia son uno como la cabeza y los miembros de un mismo cuerpo. Cada bautizado, el más pequeño también, es parte de ese cuerpo. «Si un miembro padece, todos los miembros padecen con él; y si un miembro es honrado, todos los miembros se gozan con él»[^c3-20]. Por eso «son solidarios unos de otros; todo es común entre ellos; el bien de un miembro aprovecha al cuerpo entero y la gloria del cuerpo redunda en cada uno de sus miembros»[^c3-21]. «Tocar a la Iglesia, a las almas que, por el Bautismo y su vida de la gracia, son los miembros de la Iglesia, es tocar al mismo Cristo»[^c3-22].
 
+[^c3-lg]: Cf. Concilio Vaticano II, constitución dogmática *Lumen gentium*, 9.
 [^c3-1]: Ef 1, 22-23.
 [^c3-2]: Col 1, 18.
 [^c3-3]: Bernadot, *De la Eucaristía a la Trinidad*, prólogo, «Jesús nos comunica la vida divina».

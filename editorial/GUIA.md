@@ -244,6 +244,19 @@ uno.
 39. **Las mayúsculas de Dios no se imponen a una novela o ensayo escrito en castellano**: rige la
     ortografía del autor («misa» en Galdós). La norma es para obras espirituales y ediciones propias.
 
+40. **Paráfrasis atribuida sin nota** (P. Sada, *Ir con Jesús*, «Benedicto XVI recordaba...», «un relato
+    rabínico»; reporte del 25 y 26-dic-2026). Quien es nombrado como fuente lleva nota con la obra,
+    aunque no haya comillas. Si no aparece en los documentos del Papa, se busca en sus libros de
+    cardenal (*El camino pascual*, *Jesús de Nazaret*) con una frase literal de la transcripción.
+41. **Prosa de enlace coloquial sobre lo divino** (*Otro Cristo*: «no flota sobre nosotros», «nada de
+    esto nos borra», «el estorbo»; reporte del 26-dic-2026). El hilo entre citas usa el registro de
+    las propias citas y los términos del Catecismo, sin imágenes caseras ni frases efectistas; la
+    primera frase de un capítulo se entiende sola («Jesús no quiso estar solo» no decía de qué trataba).
+42. **Nombre o norma que el lector no puede interpretar** (*Ir con Jesús*: el Desierto de los Leones,
+    «Abrán» y «Abrahán», el ayuno «ni siquiera completo»; reporte del 25 y 26-dic-2026). La explicación
+    de un nombre dice de dónde viene; un personaje lleva un solo nombre en el libro («Abrahán», salvo
+    dentro de una cita bíblica); una norma de la Iglesia lleva nota con el canon.
+
 ## Glosario
 
 Historia de un alma: le bon Dieu → el buen Dios; Jésus → Jesús; ma Mère → Madre mía; la petite
