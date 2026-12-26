@@ -1812,6 +1812,16 @@
    "portada": "img/portadas/bernardo-amar-a-dios.jpg"
   },
   {
+   "id": "eudes-vida-y-reino-de-jesus",
+   "idioma": "es",
+   "titulo": "Vida y reino de Jesús en las almas cristianas",
+   "autor": "San Juan Eudes",
+   "epub": "libros/eudes-vida-y-reino-de-jesus.epub",
+   "bytes": 717823,
+   "sha": "c3943a532ed6c800ac4b6bd5fd602471cae99c1b566fb5e013b7ed44569ae567",
+   "portada": "img/portadas/eudes-vida-y-reino-de-jesus.jpg"
+  },
+  {
    "id": "teresa-exclamaciones-del-alma-a-dios",
    "idioma": "es",
    "titulo": "Exclamaciones del alma a Dios",
