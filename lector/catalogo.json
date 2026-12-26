@@ -57,8 +57,8 @@
    "titulo": "Jesucristo, vida del alma",
    "autor": "Beato Columba Marmion, O.S.B.",
    "epub": "libros/marmion-jesucristo-vida-del-alma.epub",
-   "bytes": 803446,
-   "sha": "d504d54290b8c505e1dd582762e85c3711ebfe9d79eb10a03124b0b8ae9e426f",
+   "bytes": 803722,
+   "sha": "104d05505606b4b93e114331106d30e470ec8ca7402439d8fa19322f2ede2b93",
    "portada": "img/portadas/marmion-vida-del-alma.jpg"
   },
   {
@@ -97,8 +97,8 @@
    "titulo": "Otro Cristo",
    "autor": "Proyecto Fénix",
    "epub": "libros/otro-cristo.epub",
-   "bytes": 358973,
-   "sha": "4e7aae0abb3ac678ec1fc9576b5f5dcf7af910871a06ee25396b2b8d14594729",
+   "bytes": 359410,
+   "sha": "520fb5dd96e3c8eb7136643a8d0e826738aef611dc297bfca89f9e9070c06186",
    "portada": "img/portadas/otro-cristo.jpg"
   },
   {
@@ -217,8 +217,8 @@
    "titulo": "Ir con Jesús",
    "autor": "Ricardo Sada Fernández",
    "epub": "libros/sada-ir-con-jesus.epub",
-   "bytes": 492483,
-   "sha": "b3edeadc2a4285bd16edb793f5ceb4a47b1af65ca582695020ab67e1a6c4f096",
+   "bytes": 493246,
+   "sha": "d882789b6132e33edc774704e5aacb0efa76d1bc7b7c744d3c3531dd77c053ba",
    "portada": "img/portadas/sada-ir-con-jesus.jpg"
   },
   {
@@ -11807,8 +11807,8 @@
    "titulo": "Carta a Diogneto",
    "autor": "Anónimo cristiano antiguo",
    "epub": "libros/anonimo-carta-a-diogneto.epub",
-   "bytes": 343603,
-   "sha": "4651a06b4cc480c71c00282a3fd72bab105fe94044594bc9c9b2ce291f726f4e",
+   "bytes": 343608,
+   "sha": "60006da3dcad3079b7f36178c30e70990f80d1732e95c6c6b47a45a8b63b1b8e",
    "portada": "img/portadas/anonimo-carta-a-diogneto.jpg"
   },
   {
