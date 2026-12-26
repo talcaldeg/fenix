@@ -6426,6 +6426,27 @@ window.FENIX = {
       parecidos: ["imitacion-de-cristo", "confesiones", "introduccion-a-la-vida-devota"]
     },
     {
+      id: "eudes-vida-y-reino-de-jesus",
+      titulo: "Vida y reino de Jesús en las almas cristianas",
+      autor: "San Juan Eudes",
+      anio: "1637",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Obra mayor de san Juan Eudes, sacerdote francés del siglo XVII, que explica la vida cristiana como una continuación de la vida de Jesús en cada bautizado. La Segunda parte expone la doctrina: la fe, el desprendimiento, la oración, la humildad, la confianza, la caridad y la formación de Jesús en nosotros. Las demás proponen oraciones y ejercicios para la mañana y la noche, la confesión, la Comunión y la Misa, para cada día, semana, mes y año, y para recordar el Bautismo y prepararse a morir. El Catecismo (n. 521) cita uno de sus pasajes sobre los misterios de Jesús.", "en": "The major work of Saint John Eudes, a seventeenth-century French priest, which explains the Christian life as a continuation of the life of Jesus in each baptized person. The Second Part sets out the doctrine: faith, detachment, prayer, humility, trust, charity and the formation of Jesus in us. The others offer prayers and exercises for morning and night, confession, Communion and Mass, for each day, week, month and year, and for remembering Baptism and preparing for death. The Catechism (no. 521) quotes one of its passages on the mysteries of Jesus."},
+      porque: {"es": "Para quien quiere que su fe entre en lo que hace todos los días. Paul de Jaegher deseaba ver este libro «en todas las manos», y su idea central es la misma de «La vida de identificación con Cristo Jesús». No hace falta leerlo de corrido: empieza por la Segunda parte y usa las otras como un libro de oraciones.", "en": "For anyone who wants faith to enter into what they do every day. Paul de Jaegher wished to see this book in everyone's hands, and its central idea is the same as that of “One with Jesus”. There is no need to read it straight through: start with the Second Part and use the others as a prayer book."},
+      imagen: {"src": "img/portadas/eudes-vida-y-reino-de-jesus.jpg", "credito": {"es": "Philippe de Champaigne, «Cristo curando al ciego», siglo XVII (Timken Museum of Art)", "en": "Philippe de Champaigne, «Christ Healing the Blind», seventeenth century (Timken Museum of Art)"}, "url": "https://commons.wikimedia.org/wiki/File:Christ_Healing_the_Blind_by_Philippe_de_Champaigne,_Timken_Museum_of_Art.JPG"},
+      citas: [
+        "Debemos formar a Jesús no solo en nuestro espíritu, pensando en Él y mirándolo en todas las cosas, sino que también debemos formarlo en nuestros corazones con el ejercicio frecuente de su divino amor.",
+        "Porque ¿qué importa que tú estés contento o no, con tal que tu Jesús esté contento?",
+        "Y así tenemos medio, con la gracia de Nuestro Señor, de vivir siempre contentos y de poseer el paraíso en la tierra."
+      ],
+      archivos: {"epub": "libros/eudes-vida-y-reino-de-jesus.epub", "pdf": "libros/eudes-vida-y-reino-de-jesus.pdf"},
+      delibris: null,
+      editorial: {"es": "Traducción nueva de Proyecto Fénix, hecha directamente del francés de La vie et le royaume de Jésus dans les âmes chrétiennes (1637), completa en sus siete partes, según el tomo I de las Œuvres complètes (1905); cotejada con el original, con las citas bíblicas según la Biblia de Navarra y notas del editor; preparada con ayuda de inteligencia artificial, con nota de la edición. Edición al cuidado de Tomás Alcalde.", "en": "New Proyecto Fénix translation, made directly from the French of La vie et le royaume de Jésus dans les âmes chrétiennes (1637), complete in its seven parts, following volume I of the Œuvres complètes (1905); checked against the original, with biblical quotations following the Navarre Bible and editor's notes; prepared with the help of artificial intelligence, with an edition note. Edited by Tomás Alcalde."},
+      parecidos: ["one-with-jesus", "marmion-vida-del-alma", "bernardo-amar-a-dios"]
+    },
+    {
       id: "teresa-exclamaciones-del-alma-a-dios",
       titulo: "Exclamaciones del alma a Dios",
       autor: "Santa Teresa de Jesús",

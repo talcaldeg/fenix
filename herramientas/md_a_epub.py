@@ -70,7 +70,7 @@ a.ref { text-decoration: none; }
 aside.notas { margin-top: 2.5em; border-top: 1px solid #999; padding-top: 0.6em; font-size: 0.85em; }
 aside.notas p { text-indent: 0; margin: 0 0 0.4em; }
 .portadilla { text-align: center; margin-top: 18%; }
-.portadilla p { text-align: center; text-indent: 0; }
+.portadilla p { text-align: center; text-indent: 0; hyphens: none; -webkit-hyphens: none; }
 .portadilla .t1 { font-size: 1.7em; line-height: 1.3; margin-bottom: 0.4em; }
 .portadilla .t2 { font-size: 1.1em; margin-bottom: 2.5em; }
 .portadilla .t3 { font-style: italic; margin-bottom: 0.3em; }

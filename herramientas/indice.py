@@ -64,7 +64,7 @@ nav.indice li.seccion { font-size: 0.9em; line-height: 1.25; margin-top: 0.25em;
 TITULO = {"es": "Índice", "en": "Contents"}
 ROTULO = re.compile(
     r"^((?:Canto|Capítulo|Consideración|Libro|Parte|Punto|Tratado|Chapter|Book|Part)\s+(?:(?:[IVXLCDM]+|\d+)(?:-[A-Z])?|[a-záéíóúñ]+)"
-    r"|(?:Primera|Segunda|Tercera|Cuarta|Quinta|Sexta|First|Second|Third|Fourth|Fifth)\s+(?:[Pp]arte|[Pp]art))"
+    r"|(?:Primera|Segunda|Tercera|Cuarta|Quinta|Sexta|S[eé]ptima|Octava|First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth)\s+(?:[Pp]arte|[Pp]art))"
     r"(?:\s*[.:]\s+|\s+[-–·]\s+|$)(.*)$", re.S)
 NUMERAL = re.compile(r"^([IVXLCDM]+|\d+)(?:\.\s+(.+))?$", re.S)
 PARTE = re.compile(r"^(?:Libro|Parte|Book|Part)\b|\s(?:parte|part)$", re.I)

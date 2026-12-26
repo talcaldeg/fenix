@@ -997,3 +997,19 @@ largas y los «--» del original pasan a comas, paréntesis, puntos o puntos sus
 - Dios: mayúsculas con la regla de arriba («Dios la bendiga»; «su Dios», en boca de Ram Dass, igual
   con mayúscula). «Good God!» → «¡Dios mío!».
 - Notas al pie: no se agregan; el revisor las pone después, si hacen falta.
+
+## Vida y reino de Jesús (san Juan Eudes, *La vie et le royaume de Jésus dans les âmes chrétiennes*, 1637, desde el francés)
+
+Original: *Œuvres complètes*, tomo I (1905), transcripción de Internet Archive, cotejada con otro
+escaneo del mismo tomo; partido en 33 tramos en `fenix_fuentes/eudes-royaume/tramos/NN_pQ.txt`. La guía
+completa del libro (glosario, nombres, formato) es `fenix_fuentes/eudes-royaume/GUIA_EUDES.md`, y lo
+hecho, `BITACORA.md` en la misma carpeta. Lo que hay que saber para corregirlo:
+
+- Al lector se le habla de «tú», y a Dios también. Por eso «ti», «tú» y «él» se deciden caso por
+  caso: mayúscula si es Dios; minúscula si es el lector, la Virgen, el mundo o una cosa. Nueve
+  tramos salieron con «ti» en minúscula para Dios: `mayusculas.py` (misma carpeta) lista los casos.
+- La transcripción digital pierde frases enteras: `omisiones.py` la compara con el otro escaneo.
+- Partes con `{parte}`; `### I.` para las secciones numeradas del original. Los títulos que agrupan
+  secciones en la Cuarta parte y el primero de la Quinta son de esta edición (lo dice `nota.md`).
+- Citas bíblicas con Navarra y salmos con la numeración actual; si el autor razona sobre una palabra
+  de la Vulgata, queda su versión y la nota da la de Navarra.
