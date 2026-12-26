@@ -1762,16 +1762,6 @@
    "portada": "img/portadas/belloc-la-iglesia-catolica-y-la-historia.jpg"
   },
   {
-   "id": "belloc-la-iglesia-catolica-y-la-historia",
-   "idioma": "en",
-   "titulo": "The Catholic Church and History",
-   "autor": "Hilaire Belloc",
-   "epub": "libros/belloc-la-iglesia-catolica-y-la-historia-en.epub",
-   "bytes": 712021,
-   "sha": "b8949582a5b2ec469e56c8b70c913bf716d1b8e6a899e6f19f9801cac9ad988e",
-   "portada": "img/portadas/belloc-la-iglesia-catolica-y-la-historia-en.jpg"
-  },
-  {
    "id": "benson-misterio-de-la-natividad",
    "idioma": "es",
    "titulo": "Misterio de la Natividad de Nuestro Señor",
@@ -2960,16 +2950,6 @@
    "bytes": 729007,
    "sha": "099c7305cf0e540b0805d9abf2f9f3f90be3c713176fd744833d96163fd4723e",
    "portada": "img/portadas/bronte-cumbres-borrascosas.jpg"
-  },
-  {
-   "id": "bronte-cumbres-borrascosas",
-   "idioma": "en",
-   "titulo": "Wuthering Heights",
-   "autor": "Emily Brontë",
-   "epub": "libros/bronte-wuthering-heights.epub",
-   "bytes": 940707,
-   "sha": "736269cbbc518d068e6272f632a65f73c2bbae287adea9a5f35c7d8e5fa9f613",
-   "portada": "img/portadas/bronte-wuthering-heights.jpg"
   },
   {
    "id": "dostoevsky-white-nights",
@@ -30142,16 +30122,6 @@
    "portada": "img/portadas/stevenson-teatro-papel.jpg"
   },
   {
-   "id": "alvarez-quintero-dona-clarines",
-   "idioma": "es",
-   "titulo": "Doña Clarines",
-   "autor": "Serafín y Joaquín Álvarez Quintero",
-   "epub": "libros/alvarez-quintero-dona-clarines.epub",
-   "bytes": 452974,
-   "sha": "69975bf5f168e403d9aa23e52086d0d32ec880a2fc95be3eb2f1e20f95c5a133",
-   "portada": "img/portadas/alvarez-quintero-dona-clarines.jpg"
-  },
-  {
    "id": "anatole-france-marceline",
    "idioma": "es",
    "titulo": "Discurso en la inauguración del monumento a Marceline Desbordes-Valmore",
@@ -30697,8 +30667,8 @@
    "titulo": "Los duendecillos y otros cuentos",
    "autor": "Juliana Horatia Ewing",
    "epub": "libros/ewing-los-duendecillos-y-otros-cuentos.epub",
-   "bytes": 513508,
-   "sha": "76593113a7b91e8acd5b12ed7fd5db6c992e6ffd6d6beb27c2c0b927d8134a7b",
+   "bytes": 581133,
+   "sha": "2130c36d612c4d43f979eb0877a92be6e0674a5836731586bcbc52585a2a13aa",
    "portada": "img/portadas/ewing-los-duendecillos-y-otros-cuentos.jpg"
   },
   {
@@ -30932,26 +30902,6 @@
    "portada": "img/portadas/orrego-contestacion-a-la-academia-y-la-mujer.jpg"
   },
   {
-   "id": "palacio-valdes-jose",
-   "idioma": "es",
-   "titulo": "José",
-   "autor": "Armando Palacio Valdés",
-   "epub": "libros/palacio-valdes-jose.epub",
-   "bytes": 527339,
-   "sha": "f04aa591b2f5ace1054c1ebcc088689a4930ef9e8df6b2535938c390089bbb24",
-   "portada": "img/portadas/palacio-valdes-jose.jpg"
-  },
-  {
-   "id": "palacio-valdes-los-puritanos-y-otros-cuentos",
-   "idioma": "es",
-   "titulo": "Los puritanos y otros cuentos",
-   "autor": "Armando Palacio Valdés",
-   "epub": "libros/palacio-valdes-los-puritanos-y-otros-cuentos.epub",
-   "bytes": 488647,
-   "sha": "3fcf0a62dd16840712d8dc1a3064809331bd8abe97dd13af0c6ed1ee3af8c51d",
-   "portada": "img/portadas/palacio-valdes-los-puritanos-y-otros-cuentos.jpg"
-  },
-  {
    "id": "pereda-el-sabor-de-la-tierruca",
    "idioma": "es",
    "titulo": "El sabor de la tierruca",
@@ -30987,8 +30937,8 @@
    "titulo": "La casa de campo de Landor",
    "autor": "Edgar Allan Poe",
    "epub": "libros/poe-la-casa-de-campo-de-landor.epub",
-   "bytes": 332124,
-   "sha": "23c0949af1d749e4e1523a853003f3c176468d060d041fd92698bce695c00c24",
+   "bytes": 392306,
+   "sha": "f7fc71c30103955953e322f7f841cb1b59543b5c5e2f5875502852a7af21f101",
    "portada": "img/portadas/poe-la-casa-de-campo-de-landor.jpg"
   },
   {
@@ -31097,8 +31047,8 @@
    "titulo": "Las cocineras",
    "autor": "Román Vial",
    "epub": "libros/vial-las-cocineras.epub",
-   "bytes": 309165,
-   "sha": "62afa5b35c406ac6b2cdbca68664e4f9af400f4fe598b895bcb9a4e339ffd086",
+   "bytes": 366229,
+   "sha": "cc8bb02d2431c4d52463cd1f9925dd68602bb514c03384e8c852af09163fb7e1",
    "portada": "img/portadas/vial-las-cocineras.jpg"
   },
   {
@@ -31632,6 +31582,16 @@
    "portada": "img/portadas/defoe-robinson-crusoe.jpg"
   },
   {
+   "id": "belloc-la-iglesia-catolica-y-la-historia",
+   "idioma": "en",
+   "titulo": "The Catholic Church and History",
+   "autor": "Hilaire Belloc",
+   "epub": "libros/belloc-la-iglesia-catolica-y-la-historia-en.epub",
+   "bytes": 712021,
+   "sha": "b8949582a5b2ec469e56c8b70c913bf716d1b8e6a899e6f19f9801cac9ad988e",
+   "portada": "img/portadas/belloc-la-iglesia-catolica-y-la-historia-en.jpg"
+  },
+  {
    "id": "galdos-zaragoza",
    "idioma": "es",
    "titulo": "Zaragoza",
@@ -31800,6 +31760,16 @@
    "bytes": 20447385,
    "sha": "1f34f0b48169c06be6b47eb16639267070d9fc978e0f67dcbb4219d50b28d2d5",
    "portada": "img/portadas/dickens-our-mutual-friend.jpg"
+  },
+  {
+   "id": "bronte-cumbres-borrascosas",
+   "idioma": "en",
+   "titulo": "Wuthering Heights",
+   "autor": "Emily Brontë",
+   "epub": "libros/bronte-wuthering-heights.epub",
+   "bytes": 940707,
+   "sha": "736269cbbc518d068e6272f632a65f73c2bbae287adea9a5f35c7d8e5fa9f613",
+   "portada": "img/portadas/bronte-wuthering-heights.jpg"
   },
   {
    "id": "sabatini-captain-blood",
