@@ -21992,6 +21992,16 @@
    "portada": "img/portadas/gotthelf-uli-der-knecht.jpg"
   },
   {
+   "id": "gotthelf-elsi-la-extrana-criada",
+   "idioma": "es",
+   "titulo": "Elsi, la extraña criada",
+   "autor": "Jeremias Gotthelf",
+   "epub": "libros/gotthelf-elsi-la-extrana-criada.epub",
+   "bytes": 590077,
+   "sha": "1788e0a4b9fc0d99eadaf4c092ed8e42dfa1ae072531f18974d7f811691d3fd9",
+   "portada": "img/portadas/gotthelf-elsi-la-extrana-criada.jpg"
+  },
+  {
    "id": "stifter-prologo-a-piedras-de-colores",
    "idioma": "es",
    "titulo": "Prólogo a Piedras de colores",
