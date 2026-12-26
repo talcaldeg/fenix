@@ -1,0 +1,3 @@
+Este volumen ofrece la reseña que George Eliot dedicó a la biografía de John Sterling escrita por Thomas Carlyle, publicada en *The Westminster Review* en enero de 1852. No reproduce la biografía. El texto sigue la reimpresión recogida por Nathan Sheppard en *The Essays of “George Eliot”* (Nueva York, Funk & Wagnalls, 1883, pp. 25-30).
+
+La traducción se preparó con ayuda de inteligencia artificial y se cotejó con el impreso. Las notas editoriales identifican las referencias a Carlyle y a John Keble. El original inglés es de dominio público. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

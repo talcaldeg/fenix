@@ -1,0 +1,3 @@
+Andrés Bello publicó esta reseña en *El Araucano* n.º 759, el 7 de marzo de 1845. El encabezado cita el *Curso de Filosofía Moderna* que reseña. Se reproduce el artículo de Bello, no el manual.
+
+La transcripción, preparada con ayuda de inteligencia artificial, se cotejó con el periódico. Se mantiene su grafía experimental, incluso en las muestras de razonamientos, y se unieron los renglones, columnas y páginas. En el encabezado se lee «U. O. R. E. A.»; la reedición de 1850 imprime «N. O. R. E. A.». El impreso de 1850 sirvió para confirmar atribución y extensión, no para reemplazar la grafía de 1845. El original de 1845 pertenece al patrimonio cultural común. Esta edición digital de Proyecto Fénix se puede copiar y difundir libremente.

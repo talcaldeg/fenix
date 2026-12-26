@@ -1,0 +1,3 @@
+Este artículo de Andrés Bello apareció en Santiago en *El Araucano* n.º 441, el 8 de febrero de 1839. Describe el aumento de las importaciones de libros en Chile y examina el surtido de las librerías: devocionarios, política, jurisprudencia, letras y ciencias.
+
+La transcripción, preparada con ayuda de inteligencia artificial, se cotejó con el primer impreso. Se unieron renglones y columnas y se ajustaron algunas tildes antiguas. Se conservó la grafía histórica del periódico. El original de 1839 pertenece al patrimonio cultural común. Esta edición digital de Proyecto Fénix se puede copiar y difundir libremente.

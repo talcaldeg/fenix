@@ -1,0 +1,5 @@
+Entre 1846 y 1847, Andrés Bello discutió con *El Mercurio* una pregunta práctica: ¿conviene esperar a que el comercio abra caminos o le toca al gobierno intervenir desde el principio? Los tres artículos pasan de las inundaciones de terrenos cultivables en Santiago al costo de los fletes, el papel de la aduana y los efectos políticos de unir regiones. La cita final de Miguel Chevalier presenta la perspectiva de su época sobre el gobierno, los imperios y las comunicaciones.
+
+Se reproduce el texto íntegro de [*Obras completas*, tomo VIII](https://libros.uchile.cl/224) (Santiago, Pedro G. Ramírez, 1885, pp. 319–335). Se mantiene la ortografía histórica, incluida la conjunción «i», y se regularizan algunas tildes y los signos de continuación de cita. Las proposiciones sobre impuestos que se discuten son argumentos de los autores en esa polémica, no reglas generales de incidencia tributaria. La cubierta reproduce la primera página del impreso.
+
+Edición digital preparada con ayuda de inteligencia artificial y cotejada con el impreso. El original de Andrés Bello (1781–1865) es de dominio público. Aportes editoriales de Proyecto Fénix, 2026, bajo CC BY-NC-SA 4.0.

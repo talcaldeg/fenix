@@ -1,0 +1,3 @@
+Jacinto Chacón publicó este himno en Santiago en 1850. Desde el cerro Santa Lucía iluminado por devotos, el poema evoca una tradición de Eusebia y se dirige a los gobernantes de las nuevas repúblicas americanas.
+
+Esta transcripción, preparada con ayuda de inteligencia artificial, se cotejó con las once páginas impresas de la edición de Julio Belin. Conserva dedicatoria, epígrafe, grafía histórica, versos y estrofas. La línea punteada que indica una elisión en el epígrafe se representa con puntos suspensivos. El original de 1850 pertenece al patrimonio cultural común. Esta edición digital de Proyecto Fénix se puede copiar y difundir libremente.

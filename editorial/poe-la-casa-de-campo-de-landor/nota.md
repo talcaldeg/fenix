@@ -1,0 +1,5 @@
+El relato apareció en *Flag of Our Union* (Boston, 9 de junio de 1849), como pieza complementaria de *El dominio de Arnheim*. No es un extracto de aquel cuento. Poe se contenta aquí con llevar al lector desde un camino perdido hasta una sala: lo decisivo es cuánto se deja ver desde cada punto y en qué orden.
+
+La base de esta traducción, hecha con ayuda de inteligencia artificial, son los treinta y seis párrafos de la primera impresión, contrastados con la reimpresión de *Works* de 1850. Se conserva el subtítulo y la última frase, que deja para otro artículo la historia de Landor y que no aparece en 1850. Se han mantenido las medidas originales y normalizado erratas manifiestas. La frase francesa que el caminante recuerda de *Vathek*, de William Beckford, significa «era de una arquitectura desconocida en los anales de la tierra».
+
+El retrato histórico de cubierta muestra a Edgar Allan Poe. El original inglés está en el dominio público. Traducción de Proyecto Fénix, 2026, con licencia CC BY-NC-SA 4.0.

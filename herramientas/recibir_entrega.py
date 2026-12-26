@@ -7,7 +7,7 @@
     python herramientas/recibir_entrega.py --gmail --drive [--excluir "Clodoveo"]
 
 Recibe varios paquetes de una vez. Con --gmail baja a .entregas/ los .zip de los correos de
-talcaldeg@gmail.com que calcen con la búsqueda (sola: todo .zip de los últimos 14 días, con
+la casilla personal que calcen con la búsqueda (sola: todo .zip de los últimos 14 días, con
 cualquier asunto; los que no traen ficha.json se saltan). Salta
 los que ya están publicados, no se detiene si uno falla, calla la salida de los pasos que salen
 bien y cierra con una línea por libro, gen_estaticos.js, el resumen y porque de cada libro listo
@@ -334,7 +334,7 @@ def bajar_cuadro(cuadro: Path, archivo: str) -> None:
     from PIL import Image
     archivo = urllib.parse.quote(urllib.parse.unquote(archivo).replace(" ", "_"))
     baja = f"https://commons.wikimedia.org/wiki/Special:FilePath/{archivo}?width=1600"
-    req = urllib.request.Request(baja, headers={"User-Agent": "ProyectoFenix/1.0 (talcaldeg.github.io/fenix)"})
+    req = urllib.request.Request(baja, headers={"User-Agent": "book-fetcher/1.0"})
     # Con varios trabajadores a la vez, Commons responde 429 (demasiadas solicitudes): se reintenta
     # con espera creciente, respetando Retry-After (lote 21-dic-2026: dos Alcott fallaron por eso).
     import time
@@ -833,7 +833,7 @@ def bajar_de_gmail(query: str) -> list[tuple]:
     return rutas
 
 
-# Carpeta «Proyecto Fénix · Entregas por Drive» (compartida con talcaldeg@gmail.com). Los paquetes
+# Carpeta «Proyecto Fénix · Entregas por Drive» (compartida con la cuenta personal). Los paquetes
 # grandes o en tandas llegan ahí y no como adjunto: el 7-dic-2026 había ~40 .zip que `--gmail` no
 # veía (Jaime, Marcelo, Clodoveo).
 CARPETA_DRIVE = "1n6OQRYxMWaGiZPB1ILuQPz-Tkao5fT03"
@@ -996,7 +996,7 @@ def main():
     # Sin búsqueda, toma todas las entregas recientes: las ya publicadas se saltan solas, así que
     # no hace falta buscar antes quién mandó qué.
     ap.add_argument("--gmail", nargs="?", const="newer_than:14d",
-                    help="búsqueda de Gmail (talcaldeg@gmail.com) cuyos .zip se reciben; sola, las de los últimos 14 días")
+                    help="búsqueda de Gmail (casilla personal) cuyos .zip se reciben; sola, las de los últimos 14 días")
     ap.add_argument("--corregir", action="append", default=[], metavar='"viejo=>nuevo"',
                     help="reemplazo en el texto de los paquetes (md, EPUB armado y sumas) antes de instalarlos; "
                          "repetible. Con el contexto justo para no tocar otro pasaje: \"un mar, Lo menos=>un mar. Lo menos\"")

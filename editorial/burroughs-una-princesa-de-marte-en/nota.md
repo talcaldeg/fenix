@@ -1,0 +1,3 @@
+This edition contains the English text of Edgar Rice Burroughs’s A Princess of Mars, first published in The All-Story in 1912 and issued in book form by A. C. McClurg in 1917. The foreword and all twenty-eight chapters were reproduced from the Project Gutenberg transcription (eBook no. 62; see the source in the catalogue record).
+
+The text was converted from EPUB to Markdown with the help of artificial intelligence. The historical illustrations and their captions are not reproduced; the cover is a separate public-domain painting by Thomas Moran. The English text itself is in the public domain. Proyecto Fénix, 2026.

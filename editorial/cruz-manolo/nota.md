@@ -1,0 +1,3 @@
+Esta edición reproduce la suelta que Ramón de la Cruz hizo imprimir en Madrid en 1784, en el taller de Joaquín Ibarra. Contiene el epígrafe de Horacio, la advertencia y la nota del autor, el reparto y el acto único en doce escenas.
+
+Se adaptó con ayuda de inteligencia artificial la transcripción de [Wikisource](https://es.wikisource.org/wiki/Manolo_(1784)), contrastando la secuencia y los pasajes dudosos con el facsímil de la Universidad de Carolina del Norte. Se ajustaron tildes y grafías, se conservaron las expresiones populares del diálogo y se integraron las acotaciones marginales en el texto. El texto de Ramón de la Cruz pertenece al patrimonio cultural común. Esta edición digital de Proyecto Fénix se puede copiar y difundir libremente.

@@ -1,0 +1,7 @@
+Publicado en *Revista de Santiago*, segunda época, tomo IV, 1850, pp. 105–110. Este texto reproduce el artículo completo del [facsímil de la Biblioteca Nacional de Chile](https://www.memoriachilena.gob.cl/602/w3-article-84698.html). El artículo se imprimió sin firma en el ejemplar consultado. Luis Merino lo estudia como obra de Francisco de Paula Matta en [«Don Andrés Bello y la música»](https://web.uchile.cl/revistas/musicalchilena/PDF_CORREGIDOS/RMCH_153-155.pdf#page=35), pp. 33–34 y nota 180. Se mantiene como atribución, no como firma leída en el impreso. Merino señala que el ejemplar de la Biblioteca del Congreso conserva indicaciones autógrafas de autoría en algunas de las críticas de Matta, pero no se cotejó ese ejemplar.
+
+La defensa de las subvenciones y el examen de los cantantes corresponden a la mirada del cronista. Su comparación con los llamados «araucanos» refleja una jerarquía cultural del siglo XIX, no una caracterización que sostenga esta edición.
+
+Se conserva la ortografía histórica, incluida la conjunción «i». Se unen los cortes de línea y se ajustan algunos acentos y signos de lectura. Mayúsculas, formas de los títulos italianos y apellidos como «Bastoggi» y «Rossina» se mantienen según el testigo. Las siglas de tratamiento S.ª y S.ra se desarrollaron; se conserva la cita de dos versos italianos. La imagen reproduce el comienzo del artículo.
+
+Edición digital preparada con ayuda de inteligencia artificial y cotejada con el impreso. Original de dominio público; aportes editoriales de Proyecto Fénix, 2026, bajo CC BY-NC-SA 4.0.

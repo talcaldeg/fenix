@@ -1,0 +1,3 @@
+Este artículo de Andrés Bello apareció en Santiago en *El Araucano* n.º 460, el 21 de junio de 1839. Reseña el manual del mendocino Tomás Godoy Cruz y propone preparar un texto elemental de cosmografía. Se reproduce la reseña de Bello, no el manual.
+
+La transcripción, preparada con ayuda de inteligencia artificial, se cotejó con el primer impreso. Se unieron renglones y columnas y se ajustaron algunas tildes antiguas. Se conservó la grafía histórica del periódico. El original de 1839 pertenece al patrimonio cultural común. Esta edición digital de Proyecto Fénix se puede copiar y difundir libremente.

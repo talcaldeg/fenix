@@ -1,0 +1,5 @@
+Se reproducen las dos entregas de la reseña de Andrés Bello aparecidas en la sección «Variedades» de *El Araucano*, números 742 y 743, con fecha 8 y 15 de noviembre de 1844, pp. 1–2 de cada número. El nombre de Victorino Lastarria, visible bajo el encabezado repetido, identifica al autor de la memoria reseñada, no al de la reseña. Bello recogió el artículo en sus *Opúsculos literarios y críticos* de 1850, pp. 110–126.
+
+Se mantienen la ortografía y las variantes de ambas entregas (por ejemplo, «conquista» y «conqista»), las citas, el breve pasaje latino y la nota a la *Edinburgh Review*. Se suprimen solo los saltos de columna y de línea; se distinguen por claridad los dos fascículos. Se excluyen las secciones oficiales contiguas y las notas de ediciones modernas.
+
+La transcripción se preparó con ayuda de inteligencia artificial y se cotejó con los facsímiles. El original de 1844 pertenece al patrimonio cultural común. Esta edición digital de Proyecto Fénix se puede copiar y difundir libremente.

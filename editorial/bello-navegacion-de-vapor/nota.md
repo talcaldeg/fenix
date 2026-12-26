@@ -1,0 +1,3 @@
+Este artículo de Andrés Bello apareció en Santiago en *El Araucano* n.º 251, el 26 de junio de 1835. Defiende la introducción del vapor en las comunicaciones marítimas de Chile y se pregunta cómo financiar obras que exceden los recursos individuales.
+
+La transcripción, preparada con ayuda de inteligencia artificial, se cotejó con el primer impreso. Se unieron renglones y columnas y se ajustaron algunas tildes antiguas. Se conservó la grafía histórica del periódico. El original de 1835 pertenece al patrimonio cultural común. Esta edición digital de Proyecto Fénix se puede copiar y difundir libremente.

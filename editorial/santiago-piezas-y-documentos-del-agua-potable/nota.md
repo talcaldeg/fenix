@@ -1,0 +1,7 @@
+En 1872, Santiago discutía cómo llevar agua potable a los barrios que no tenían cañerías. Este volumen reúne el informe de la comisión especial, el proyecto de Rafael Sanfuentes y sus dos reglamentos, los documentos del paseo de Santa Lucía y la solicitud de los hermanos Ovalle para el Arenal. El museo que conserva el ejemplar atribuye la compilación a Benjamín Vicuña Mackenna, firmante también de uno de los documentos. Las cifras y los juicios sanitarios son los del impreso, no recomendaciones actuales.
+
+La edición reproduce el texto del ejemplar publicado en Santiago por la Imprenta de la Librería del Mercurio, de Orestes L. Tornero, en 1872. Se preparó con ayuda de inteligencia artificial y se cotejó contra el facsímil digital del Museo Nacional Benjamín Vicuña Mackenna. Se actualizó la ortografía y se conservaron los nombres de época y los importes impresos, aun cuando no coinciden con sus totales. El presupuesto detallado se reproduce en facsímil; su resumen también se ofrece en texto.
+
+El escaneo pasa del cuadro final de la página 60 a la portada del segundo documento, que corresponde a la página 65. Están presentes los cuatro documentos y los anexos enumerados en el prólogo. Sin otro ejemplar no se pudo determinar si las páginas intermedias estaban en blanco.
+
+El texto y las láminas del impreso son de dominio público. La edición digital de Proyecto Fénix, 2026, se puede copiar y difundir. El aparato editorial se ofrece con licencia CC BY-NC-SA 4.0.

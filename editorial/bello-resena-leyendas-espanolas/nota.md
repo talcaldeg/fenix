@@ -1,0 +1,3 @@
+Andrés Bello reseñó *Leyendas españolas*, de José Joaquín de Mora, en *El Araucano* n.º 535, el 27 de noviembre de 1840. Este artículo reproduce pasajes de «La Judia», «Pedro Niño» y «D. Opas»; no es el poemario completo.
+
+La transcripción, preparada con ayuda de inteligencia artificial, se cotejó con el periódico. Se respetan el orden de las citas, la separación de las estrofas y las señales de omisión impresas, representadas con puntos suspensivos. Se ajustaron algunas tildes y rayas a la pauta editorial. La reedición de 1850 se consultó para comprobar autoría y límites, no para sustituir la grafía del primer impreso. El original de 1840 pertenece al patrimonio cultural común. Esta edición digital de Proyecto Fénix se puede copiar y difundir libremente.

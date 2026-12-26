@@ -136,7 +136,7 @@ def epub_gutenberg(numero: int) -> Path:
     for url in urls:
         for intento in range(3):
             try:
-                req = urllib.request.Request(url, headers={"User-Agent": "Proyecto Fenix"})
+                req = urllib.request.Request(url, headers={"User-Agent": "book-fetcher/1.0"})
                 ruta.write_bytes(urllib.request.urlopen(req, timeout=300).read())
                 if zipfile.is_zipfile(ruta):
                     return ruta

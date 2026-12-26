@@ -1,0 +1,3 @@
+Entre octubre de 1835 y febrero de 1836, Andrés Bello publicó tres notas en *El Araucano* sobre el paso del cometa de Halley. Las notas describen lo que podía verse desde Santiago y recogen hipótesis sobre las apariciones anteriores. Sus cifras y conjeturas reflejan la astronomía de la época.
+
+La transcripción, preparada con ayuda de inteligencia artificial, se cotejó con los tres números del periódico. Se conserva la nota original de Bello sobre el Serpentario. Se ajustan espacios, algunas tildes antiguas y una raya tipográfica. La recopilación no incluye el extracto de la Revista de Edimburgo impreso en el número 267. Los originales de 1835 y 1836 pertenecen al patrimonio cultural común. Esta edición digital de Proyecto Fénix se puede copiar y difundir libremente.

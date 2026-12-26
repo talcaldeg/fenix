@@ -1,0 +1,5 @@
+The present edition uses the public-domain English translation of Frederick William Faber (1814–1863), first printed by Burns and Lambert, London, in 1863. Its digital source, Lumen Viae, identifies its underlying witness as the twelfth London edition of 1904. This edition contains the author’s introduction and the two parts of the treatise through the formula of consecration. Prefaces written by others are not included.
+
+Prepared digitally with the assistance of artificial intelligence, this text was checked for structure against the table of contents of the 1863 printing and sampled against that witness. It follows the digital transcription where its punctuation, section labels, or presentation differ from the 1863 printing. Website controls and reading aids have been removed; the wording of the digital witness has been retained.
+
+The work of Saint Louis-Marie Grignion de Montfort and its English translation by Frederick William Faber are in the public domain. This 2026 digital edition of Proyecto Fénix may be copied and shared freely.

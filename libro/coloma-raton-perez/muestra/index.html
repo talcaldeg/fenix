@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ratón Pérez - primeras páginas | Proyecto Fénix</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%236b1d24%22/%3E%3Cg%20fill%3D%22%23e8b04a%22%3E%3Cpath%20d%3D%22M31%2056C24%2052%2015%2051%207%2053L6.5%2046.5%204.5%2045.5%206%2038.5%203.5%2037%205%2029%202.5%2027.5%202.5%207.5C8%2017%2019%2026%2031%2036.5Z%22/%3E%3Cpath%20d%3D%22M33%2056C40%2052%2049%2051%2057%2053L57.5%2046.5%2059.5%2045.5%2058%2038.5%2060.5%2037%2059%2029%2061.5%2027.5%2061.5%207.5C56%2017%2045%2026%2033%2036.5Z%22/%3E%3Cpath%20d%3D%22M32%2038C29.3%2033%2028.9%2027.6%2029.8%2022.8C30.7%2018.4%2033.4%2015.6%2037.2%2016.1L42.6%2018%2037.6%2020.1C36%2023%2035.7%2028%2034.8%2032.8Z%22/%3E%3Cpath%20d%3D%22M31.4%2019.4C28%2017%2026.6%2013.2%2027.7%209.2C28.8%2012.4%2030.6%2014%2033%2015.2Z%22/%3E%3Cpath%20d%3D%22M33.6%2016.4C32.4%2012.8%2033.2%209.4%2035.4%206.8C35.2%2010.2%2036.1%2012.4%2037.5%2014.4Z%22/%3E%3C/g%3E%3Cpath%20d%3D%22M5%2045.2C13%2042.6%2022%2043.4%2030.4%2048.2M4.6%2036.8C11.6%2033.6%2019.6%2034.2%2027.4%2039.2M59%2045.2C51%2042.6%2042%2043.4%2033.6%2048.2M59.4%2036.8C52.4%2033.6%2044.4%2034.2%2036.6%2039.2%22%20fill%3D%22none%22%20stroke%3D%22%236b1d24%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E">
+<!-- PWA:inicio - Instalable como app en el celular (manifest, íconos de herramientas/logo.py y sw.js). Las rutas son relativas a la
+     carpeta del sitio: herramientas/gen_estaticos.js copia el bloque en cada ficha y les antepone su base. -->
+<link rel="manifest" href="../../../manifest.webmanifest">
+<!-- La barra del sistema (hora, batería) toma el color de fondo de la cabecera, en claro y en oscuro, y lo sigue si se
+     fuerza el tema con ◐; revisar_diseno.py lo exige. -->
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#2f1d12">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1e130b">
+<script>(function(){var r=document.documentElement,m=document.querySelectorAll('meta[name="theme-color"]'),orig=[].map.call(m,function(x){return x.content;});
+new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getPropertyValue("--cabecera").trim();m.forEach(function(x,i){x.content=bg||orig[i];});}).observe(r,{attributes:true,attributeFilter:["data-theme"]});})();</script>
+<link rel="apple-touch-icon" href="../../../img/icono-apple-180.png">
+<meta name="apple-mobile-web-app-title" content="Fénix">
+<meta name="mobile-web-app-capable" content="yes">
+<script>if ("serviceWorker" in navigator) addEventListener("load", function(){ navigator.serviceWorker.register(new URL("sw.js", document.querySelector('link[rel="manifest"]').href)).catch(function(){}); });</script>
+<!-- PWA:fin -->
+<meta name="description" content="Lee gratis en línea las primeras páginas de «Ratón Pérez» de Luis Coloma, sin descargar nada.">
+<meta name="color-scheme" content="light dark">
+<!-- FUENTES:inicio --><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&display=swap"><!-- FUENTES:fin -->
+<link rel="canonical" href="https://talcaldeg.github.io/fenix/libro/coloma-raton-perez/muestra/">
+<!-- Fuera del índice de Google (14-nov-2026): es el comienzo del libro, que en las ediciones ajenas ya está
+     en Gutenberg o Wikisource; la página que debe salir en Google es la ficha. follow: sus enlaces sí cuentan. -->
+<meta name="robots" content="noindex, follow">
+<meta property="og:type" content="book">
+<meta property="og:site_name" content="Proyecto Fénix">
+<meta property="og:title" content="Ratón Pérez - primeras páginas">
+<meta property="og:description" content="Lee gratis en línea las primeras páginas de «Ratón Pérez» de Luis Coloma, sin descargar nada.">
+<meta property="og:url" content="https://talcaldeg.github.io/fenix/libro/coloma-raton-perez/muestra/">
+<meta property="og:image" content="https://talcaldeg.github.io/fenix/img/portadas/og/coloma-raton-perez.jpg">
+<!-- Generada por herramientas/gen_estaticos.js desde muestras/ (herramientas/muestras.py). No editar a mano. -->
+<style>
+  :root{color-scheme:light dark; --bg:#faf6ef; --card:#fffdf8; --line:#e4d8c4; --ink:#2a1f1a; --muted:#6e5d50; --vino:#6b1d24; --oro:#8a5d14; --acento:#6b1d24; --acento-ink:#fff8ec; --chip:#efe4d2}
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#16110f; --card:#231b17; --line:#3a2e27; --ink:#f2e9dc; --muted:#bfae9c; --vino:#d26a72; --oro:#e8b04a; --acento:#e8b04a; --acento-ink:#1d1206; --chip:#2e241e}}
+  :root[data-theme="dark"]{--bg:#16110f; --card:#231b17; --line:#3a2e27; --ink:#f2e9dc; --muted:#bfae9c; --vino:#d26a72; --oro:#e8b04a; --acento:#e8b04a; --acento-ink:#1d1206; --chip:#2e241e}
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--ink); font:17px/1.65 var(--letra)}
+  a{color:var(--vino)}
+  a,button{-webkit-tap-highlight-color:transparent}
+  a:active,button:active{opacity:.7}
+  .wrap{max-width:1040px; margin:0 auto; padding:0 16px}
+  header{border-bottom:1px solid var(--line)}
+  .barra{display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:60px}
+  .marca{display:flex; align-items:center; gap:10px; color:var(--ink); text-decoration:none; font-weight:700; font-size:19px}
+  .pildora{border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:999px; min-height:40px; padding:6px 14px; font:600 15px/1.33 var(--letra); font-size-adjust:.46; cursor:pointer}
+  /* Lupa: abre un buscador que lleva a la biblioteca filtrada (index.html lee ?q=). */
+  .ajustes{display:flex; align-items:center; gap:6px}
+  /* El buscador cuelga de la barra y no de la lupa: en el celular no se sale por la izquierda. */
+  .barra{position:relative} details.buscar{position:static}
+  details.buscar summary{list-style:none; display:inline-flex; align-items:center; justify-content:center; padding:6px 11px}
+  details.buscar summary::-webkit-details-marker{display:none}
+  details.buscar summary svg{width:18px; height:18px}
+  details.buscar form{position:absolute; right:16px; top:calc(100% - 4px); z-index:20; display:flex; gap:8px; width:min(380px,calc(100vw - 32px)); padding:10px; background:var(--card); border:1px solid var(--line); border-radius:12px; box-shadow:0 8px 28px rgba(0,0,0,.18)}
+  details.buscar input{flex:1 1 auto; min-width:0; padding:10px 12px; border:1px solid var(--line); border-radius:10px; background:var(--bg); color:var(--ink); font:16px/1.3 var(--letra); font-size-adjust:.46}
+  details.buscar .btn{min-height:0; padding:10px 14px; font-size:15px; cursor:pointer}
+  main.wrap{padding-top:28px; padding-bottom:48px}
+  /* Escritorio: portada grande y descargas fijas a la izquierda, texto a la derecha. Celular: título, portada, descargas y texto. */
+  .ficha{display:grid; grid-template-columns:320px minmax(0,1fr); grid-template-areas:"lado cabeza" "lado cuerpo"; column-gap:44px; align-items:start}
+  .ficha .lado{grid-area:lado; position:sticky; top:20px} .ficha .cabeza{grid-area:cabeza} .ficha .cuerpo{grid-area:cuerpo; max-width:640px}
+  .ficha .lado .botones{flex-direction:column} .ficha .lado .btn{justify-content:center; text-align:center}
+  @media (max-width:760px){.ficha{grid-template-columns:1fr; grid-template-areas:"cabeza" "lado" "cuerpo"} .ficha .lado{position:static} .ficha img{max-width:150px} .ficha .lado .botones{flex-direction:row}}
+  .ficha img{width:100%; height:auto; aspect-ratio:2/3; object-fit:cover; border-radius:10px; background:var(--chip)}
+  h1{font-size:clamp(28px,5vw,38px); line-height:1.15; margin:0 0 8px}
+  h1 .sub{display:block; margin-top:6px; font:600 16px/1.4 var(--letra); font-size-adjust:.46; color:var(--muted)}
+  h2{font-size:20px; margin:28px 0 8px}
+  .meta{font:15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted); margin:0 0 14px}
+  .botones{display:flex; flex-wrap:wrap; gap:10px; margin:18px 0 8px}
+  .btn{display:inline-flex; align-items:center; min-height:46px; padding:10px 18px; border-radius:10px; font:600 16px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none; border:1px solid var(--line); background:var(--card); color:var(--ink)}
+  .btn.prim{background:var(--acento); color:var(--acento-ink); border-color:transparent}
+  .sello{display:inline-block; margin:0 0 10px; padding:1px 10px; border:1.5px solid var(--oro); border-radius:999px; color:var(--oro); font:700 13px/1.33 var(--letra); font-size-adjust:.46}
+  .sello.exclusivo{background:var(--oro); color:var(--bg); border-color:var(--oro)}
+  .aviso{font:15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted); margin:6px 0 0}
+  .aviso:empty{display:none}
+  .ayuda{font:15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted); background:var(--chip); border-radius:10px; padding:10px 14px; margin:8px 0 0}
+  blockquote{margin:0 0 20px; padding:2px 0 2px 16px; border-left:3px solid var(--oro); font-style:italic; line-height:1.6}
+  details.citas summary{cursor:pointer; font:600 15px/1.33 var(--letra); font-size-adjust:.46; color:var(--vino); margin-bottom:14px}
+  .circ{display:inline-flex; gap:4px; vertical-align:middle; margin-right:8px}
+  .circ i{width:12px; height:12px; border-radius:50%; border:1px solid var(--muted); opacity:.45}
+  .circ i.on{background:var(--oro); border-color:var(--oro); opacity:1}
+  /* Enlaces (28-nov-2026, él: «están muy feos los subrayados»): en la prosa, subrayado fino, separado de la letra y
+     tenue, que toma el color entero al pasar el mouse; en listas de títulos, sin subrayado en reposo. */
+  a{text-decoration-thickness:1px; text-underline-offset:.22em; text-decoration-color:color-mix(in srgb, currentColor 35%, transparent); transition:text-decoration-color .15s}
+  a:hover{text-decoration-color:currentColor}
+  ul.parecidos{list-style:none; padding:0; margin:0 0 8px; border-top:1px solid var(--line)}
+  ul.parecidos li{margin:0; padding:9px 0; border-bottom:1px solid var(--line); color:var(--muted); font-size:16px; line-height:1.4}
+  ul.parecidos a{font-weight:600; font-size:17px; text-decoration:none}
+  ul.parecidos a:hover{text-decoration:underline}
+  p.ver-seccion{margin:10px 0 0}
+  p.ver-seccion a{font:600 16px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none}
+  p.ver-seccion a:hover{text-decoration:underline}
+  .creditos{margin-top:28px; padding-top:14px; border-top:1px solid var(--line)}
+  .creditos .meta{margin:0 0 6px; font-size:14px}
+  .creditos a{color:inherit}
+
+  footer{border-top:1px solid var(--line); padding:40px 0 26px; color:var(--muted); font:14px/1.55 var(--letra); font-size-adjust:.46}
+  footer a.auspicio{display:inline-flex; align-items:center; gap:6px; vertical-align:bottom} footer a.auspicio img{border-radius:4px; flex:none}
+  footer button.enlace{background:none; border:0; padding:0; font:inherit; color:inherit; text-decoration:underline; cursor:pointer}
+  footer .pie-cols{display:grid; grid-template-columns:minmax(0,1.7fr) minmax(0,1fr) minmax(0,1fr); gap:28px 48px; padding-bottom:28px}
+  footer .pie-logo{display:inline-flex; align-items:center; gap:10px; font:600 21px/1.2 var(--letra); text-decoration:none}
+  footer .pie-logo img{flex:none}
+  footer .pie-marca p{margin:12px 0 16px; max-width:38ch}
+  footer .pie-red{display:inline-flex; align-items:center; gap:8px; padding:7px 15px 7px 11px; border:1px solid rgba(233,194,106,.5); border-radius:999px; text-decoration:none; font-weight:500; transition:background .15s}
+  footer .pie-red:hover{background:rgba(233,194,106,.14)}
+  footer .pie-red svg{flex:none}
+  footer .pie-tit{margin:4px 0 12px; font:600 15px/14px var(--letra); font-size-adjust:.46; letter-spacing:.14em; font-variant-caps:all-small-caps; opacity:.7}
+  footer .pie-col ul{list-style:none; margin:0; padding:0; display:grid; gap:7px}
+  /* Ningún enlace del pie va subrayado en reposo (el botón «Instalar como app» y Verum Data lo estaban); solo al pasar. */
+  footer a, footer button.enlace{text-decoration:none} footer a:hover, footer button.enlace:hover{text-decoration:underline}
+  footer .pie-base{display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px 28px; border-top:1px solid rgba(233,194,106,.22); padding-top:18px; font-size:13px}
+  footer .pie-base p{margin:0; opacity:.85} footer .pie-base p:first-child{max-width:68ch}
+  @media (max-width:720px){ footer .pie-cols{grid-template-columns:1fr 1fr; gap:26px 24px} footer .pie-marca{grid-column:1 / -1} }
+  
+  /* Menú de la biblioteca (mismas reglas que index.html): en una fila sobre 1010 px y bajo «Menú» en el celular. */
+  nav.menu{display:flex; align-items:center; gap:2px; white-space:nowrap; margin-left:auto}
+  nav.menu a, nav.menu summary{font:15px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none; color:var(--muted); padding:6px 10px; border-radius:8px}
+  nav.menu a:hover, nav.menu summary:hover{color:var(--ink); background:var(--chip)}
+  .mas{position:relative} .mas summary{list-style:none; cursor:pointer} .mas summary::-webkit-details-marker{display:none} .mas summary::after{content:" ▾"; font-size:12px}
+  .mas .sub{position:absolute; right:0; top:calc(100% + 6px); z-index:30; min-width:190px; display:flex; flex-direction:column; gap:2px; padding:6px; background:var(--card); border:1px solid var(--line); border-radius:10px; box-shadow:0 8px 28px rgba(0,0,0,.18)}
+  .ajustes-nav{display:flex; gap:6px; margin-left:10px}
+  a.pildora{display:inline-flex; align-items:center; text-decoration:none}
+  #btnMenu{display:none}
+  @media (max-width:1010px){
+    #btnMenu{display:inline-block; white-space:nowrap}
+    nav.menu{display:none; position:absolute; left:0; right:0; top:100%; z-index:25; background:var(--bg); border-bottom:1px solid var(--line); padding:8px 16px 12px; flex-direction:column; align-items:stretch}
+    nav.menu.abierto{display:flex}
+    .mas .sub{position:static; box-shadow:none; border:0; padding:0 0 0 12px; background:transparent}
+    .ajustes-nav{margin:8px 0 0; padding-top:12px; border-top:1px solid var(--line)}
+  }
+  /* Ambiente de biblioteca, igual que index.html (9-nov-2026): papel y tinta, cabecera y pie de nogal, EB Garamond.
+     La paleta y las texturas se toman de index.html (PALETA), para no tener dos copias. */
+  
+  :root{
+    color-scheme: light dark;
+    --bg:#f6f0e1; --bg2:#ede4cf; --card:#fbf7ec; --line:#dccfb3; --ink:#1e2230; --muted:#5a4c3e;
+    --vino:#7a1f2b; --oro:#7a5a14; --acento:#7a1f2b; --acento-ink:#fbf3e2; --chip:#ebe0c8;
+    /* Etiquetas de tarjeta: EPUB lleno, «Recomendado» con filete de --oro y «Edición Fénix» en --ed, cada una de su
+       color, de día y de noche (de noche el EPUB va en pergamino: todo en dorado no dejaba ver cuál era cuál). */
+    --epub:var(--acento); --epub-ink:var(--acento-ink); --ed:#8a3a12;
+    --ok:#2f6b3a; --sombra:0 1px 2px rgba(60,40,20,.12), 0 10px 24px -12px rgba(60,40,20,.35);
+    --c-lectura:#6b1d24; --c-oracion:#2c4a6e; --c-novela:#3f5a2e;
+    --c-teatro:#5a3a6b; --c-poesia:#7a4a1f; --c-ensayo:#3d4a52;
+    --cabecera:#2f1d12; --cabecera-2:#22140b; --en-madera:#d8c6a0; --en-madera-2:#f3e6c4; --laton:#d9a441; --filete:#8a6a2a;
+    --repisa:#6b4226; --repisa-luz:#8f5e39; --repisa-2:#4a2c18; --zocalo:#2f1d12; --zocalo-2:#1f1209;
+    --letra:"EB Garamond",Georgia,"Iowan Old Style","Palatino Linotype",serif;
+    /* Texturas en SVG incrustado (ruido de feTurbulence): grano de papel al ~5 % y veta de madera; no se descarga nada. */
+    --papel:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35  0 0 0 0 .25  0 0 0 0 .12  0 0 0 .11 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+    /* Fondo de página (20-nov-2026): papel verjurado en claro (manchas de tono, fibras a lo largo y puntizones
+       horizontales, como el papel de los libros antiguos) y cuero en oscuro. Tesela de 480 px. Sin corondeles: filetes
+       verticales rectos y parejos cada 160 px se leían como rayas de papel mural, no como papel. */
+    --fondo-papel:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.005' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45  0 0 0 0 .32  0 0 0 0 .15  0 0 0 .16 0'/%3E%3C/filter%3E%3Cfilter id='h'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.025 .5' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .4  0 0 0 0 .3  0 0 0 0 .15  0 0 0 .08 0'/%3E%3C/filter%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35  0 0 0 0 .25  0 0 0 0 .12  0 0 0 .1 0'/%3E%3C/filter%3E%3Cpattern id='v' width='480' height='5' patternUnits='userSpaceOnUse'%3E%3Crect y='4' width='480' height='1' fill='%23705030' fill-opacity='.022'/%3E%3C/pattern%3E%3Crect width='100%25' height='100%25' filter='url(%23h)'/%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3Crect width='100%25' height='100%25' fill='url(%23v)'/%3E%3C/svg%3E");
+    --fondo-cuero:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.006' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .6  0 0 0 0 .42  0 0 0 0 .25  0 0 0 .09 0'/%3E%3C/filter%3E%3Cfilter id='o'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.5' numOctaves='1' seed='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.3 -.62'/%3E%3C/filter%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 .9  0 0 0 0 .75  0 0 0 .08 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23o)' opacity='.55'/%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+    --fondo:var(--fondo-papel); --resplandor:rgba(214,140,40,.24);
+    --papel-osc:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .9  0 0 0 0 .75  0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+    /* Nogal: tabla dibujada por herramientas/madera.py (anillos, poros y tono; empalma por los cuatro lados). Se tiñe
+       con --tinte-* según dónde va y el modo. gen_estaticos.js antepone la base de cada página a url("../../../img/. */
+    --veta:url("../../../img/madera/nogal.webp"); --veta-tam:1200px 200px;
+    --tinte-cab:rgba(30,15,6,.50); --tinte-pie:rgba(22,11,4,.60); --tinte-repisa:rgba(40,20,8,.10);
+    /* Cabecera: arriba se funde con --cabecera (el theme-color de la barra del celular, sin corte) y abajo, una moldura. */
+    --madera-cab:linear-gradient(180deg,var(--cabecera) 0,rgba(0,0,0,0) 14px), linear-gradient(0deg,rgba(255,226,180,.10) 0,rgba(255,226,180,0) 3px),
+                 linear-gradient(var(--tinte-cab),var(--tinte-cab)), var(--veta) 0 0/var(--veta-tam), var(--cabecera);
+    --madera-pie:linear-gradient(180deg,rgba(255,226,180,.08) 0,rgba(0,0,0,0) 4px), linear-gradient(var(--tinte-pie),var(--tinte-pie)),
+                 var(--veta) -300px -60px/var(--veta-tam), var(--zocalo);
+    --grano:var(--papel); --luz:linear-gradient(transparent,transparent);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
+      --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
+    --epub:#d8c6a0; --epub-ink:#1b1206; --ed:var(--vino);
+      --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
+      --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
+      --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
+      --cabecera:#1e130b; --cabecera-2:#140c06; --repisa:#4a2c18; --repisa-luz:#6b4226; --repisa-2:#2e1a0d; --zocalo:#1e130b; --zocalo-2:#120a05;
+      --tinte-cab:rgba(12,6,2,.68); --tinte-pie:rgba(10,5,2,.74); --tinte-repisa:rgba(14,7,3,.18);
+      --grano:var(--papel-osc); --luz:radial-gradient(ellipse 900px 520px at 50% -80px,rgba(217,164,65,.09),transparent 70%);
+      --fondo:var(--fondo-cuero); --resplandor:rgba(232,140,50,.3);
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
+    --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
+    --epub:#d8c6a0; --epub-ink:#1b1206; --ed:var(--vino);
+    --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
+    --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
+    --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
+    --cabecera:#1e130b; --cabecera-2:#140c06; --repisa:#4a2c18; --repisa-luz:#6b4226; --repisa-2:#2e1a0d; --zocalo:#1e130b; --zocalo-2:#120a05;
+      --tinte-cab:rgba(12,6,2,.68); --tinte-pie:rgba(10,5,2,.74); --tinte-repisa:rgba(14,7,3,.18);
+    --grano:var(--papel-osc); --luz:radial-gradient(ellipse 900px 520px at 50% -80px,rgba(217,164,65,.09),transparent 70%);
+    --fondo:var(--fondo-cuero); --resplandor:rgba(232,140,50,.3);
+  }
+  
+  body{font-family:var(--letra); font-size-adjust:.46; font-variant-numeric:oldstyle-nums proportional-nums; font-kerning:normal;
+       background:var(--luz) no-repeat, var(--grano) 0 0/180px 180px repeat, var(--bg)}
+  h1,h2{font-weight:600} h2{font-weight:500}
+  header{background:var(--madera-cab);
+         border-bottom:2px solid var(--filete); box-shadow:0 6px 14px -8px rgba(40,20,5,.55)}
+  header .marca{color:var(--en-madera-2); font-weight:600; font-size:21px}
+  nav.menu a, nav.menu summary{font:500 17px/1.25 var(--letra); font-size-adjust:.46; color:var(--en-madera)}
+  nav.menu a:hover, nav.menu summary:hover{color:#fbf1d8; background:rgba(243,230,196,.10); box-shadow:inset 0 -2px 0 var(--laton)}
+  .mas .sub a{color:var(--muted)} .mas .sub a:hover{color:var(--ink); background:var(--chip); box-shadow:none}
+  header .pildora{font:600 16px/1 var(--letra); font-size-adjust:.46; background:rgba(243,230,196,.06); border-color:rgba(243,230,196,.28); color:var(--en-madera-2)}
+  /* «English» es un enlace dentro de nav.menu: sin esto heredaba el radio de 8 px y la letra de los enlaces del menú
+     y no se veía como la píldora de index.html (9-nov-2026). */
+  header nav.menu a.pildora{border-radius:999px; padding:6px 14px; font:600 16px/1 var(--letra); font-size-adjust:.46; color:var(--en-madera-2)}
+  header nav.menu a.pildora:hover{background:rgba(243,230,196,.06); box-shadow:none; border-color:var(--laton)}
+  header details.buscar summary{color:var(--en-madera-2)}
+  @media (max-width:1010px){
+    nav.menu{background:linear-gradient(rgba(0,0,0,.18),rgba(0,0,0,.18)), var(--madera-cab); border-bottom:2px solid var(--filete)}
+    .mas .sub a{color:var(--en-madera)} .mas .sub a:hover{color:#fbf1d8; background:rgba(243,230,196,.10)}
+    .ajustes-nav{border-top-color:rgba(243,230,196,.2)}
+  }
+  .btn{font:600 17px/1.2 var(--letra); font-size-adjust:.46; border-radius:6px}
+  .ficha img{border-radius:2px 5px 5px 2px; box-shadow:0 1px 1px rgba(30,15,5,.25), 0 12px 18px -10px rgba(30,15,5,.55)}
+  footer{background:var(--madera-pie); color:var(--en-madera); border-top:3px solid var(--filete)}
+  footer a, footer nav a{color:#e9c26a}
+  .lectura{max-width:680px; margin:0 auto}
+  .lectura .volver{display:inline-block; margin:0 0 18px; font:600 15px/1.33 var(--letra); font-size-adjust:.46; text-decoration:none}
+  .lectura .meta{margin-bottom:28px}
+  .texto{font-size:19px; line-height:1.75; hyphens:auto; -webkit-hyphens:auto; overflow-wrap:break-word}
+  .texto p{margin:0 0 1em}
+  .texto h2,.texto h3,.texto h4,.texto h5,.texto h6{text-align:center; hyphens:manual; -webkit-hyphens:manual; line-height:1.35; margin:2em 0 1em; font-size:22px}
+  .texto h3,.texto h4,.texto h5,.texto h6{font-size:19px}
+  .texto blockquote{font-style:normal; border-left-color:var(--line)}
+  .texto pre{white-space:pre-wrap; font:inherit}
+  .texto hr{border:0; text-align:center; margin:2em 0} .texto hr::after{content:"⁂"; color:var(--muted)}
+  .texto figure{margin:1.5em 0; text-align:center} .texto figure img{max-width:100%; height:auto; border-radius:6px}
+  .texto figcaption{margin-top:6px; font:italic 15px/1.5 var(--letra); font-size-adjust:.46; color:var(--muted)}
+  /* Los dibujos con fondo transparente (El principito) son negros: en modo oscuro van sobre papel claro. */
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .texto figure img{background:#faf6ef; padding:8px}}
+  :root[data-theme="dark"] .texto figure img{background:#faf6ef; padding:8px}
+  .fin{margin-top:40px; padding:20px; border:1px solid var(--line); border-radius:12px; background:var(--card)}
+  .fin p{margin:0; font:16px/1.5 var(--letra); font-size-adjust:.46}
+</style>
+</head>
+<body>
+<header><div class="wrap barra"><a class="marca" href="../../../"><img src="../../../img/favicon.svg" alt="" width="28" height="28">Proyecto Fénix</a><button class="pildora" id="btnTema" type="button" aria-label="Cambiar a modo claro u oscuro" title="Cambiar a modo claro u oscuro">◐</button></div></header>
+<main class="wrap"><article class="lectura">
+  <a class="volver" id="volver" href="../">← Volver a la ficha del libro</a>
+  <h1>Ratón Pérez<span class="sub">Primeras páginas</span></h1>
+  <p class="meta">Luis Coloma · 1902</p>
+  <div class="texto">
+<h2>Ratón Pérez</h2>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-raton.webp" alt="" width="285" height="62" loading="lazy" decoding="async"></figure>
+<p>CUENTO INFANTIL</p>
+<p>Por el P. LUIS COLOMA. S. J..<br> de la Real Academia Española.</p>
+<p>Dibujos de M. Pedrero.</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-colofon.webp" alt="" width="74" height="81" loading="lazy" decoding="async"></figure>
+<p>MADRID<br> Administración de RAZÓN Y FE<br> <small>Plaza de Santo Domingo, 14, bajo.</small><br> —<br> 1911</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-004.webp" alt="" width="89" height="94" loading="lazy" decoding="async"></figure>
+<p><small>MADRID.—Est. Tip. «Sucesores de Rivadeneyra».</small></p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-005.webp" alt="1891 1911" width="233" height="95" loading="lazy" decoding="async"></figure>
+<p>Á SU ALTEZA REAL EL SERENISIMO<br> SEÑOR PRÍNCIPE DE ASTURIAS,<br> DON ALFONSO DE BORBÓN Y BATTENBERG.</p>
+<p>Señor:</p>
+<p><i>Hace cerca de veinte años que escribí estas páginas para S. M. el Rey D. Alfonso XIII, vuestro augusto padre. Permitidme, Señor, que, al reimprimirlas hoy, las dedique á V. A., deseoso de que arraigue en vuestra alma, tan honda y fructuosamente como arraigó en vuestro padre, la sencilla y sublime idea de la verdadera fraternidad humana.</i></p>
+<p><i>Que Dios bendiga á V. A. como de todo corazón lo pide diariamente, su affmo. en Cristo</i>,</p>
+<p><i>Luis Coloma, S. J.</i></p>
+<hr>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-007a.webp" alt="" width="79" height="104" loading="lazy" decoding="async"></figure>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-007b.webp" alt="" width="148" height="283" loading="lazy" decoding="async"></figure>
+<p>Sembrad en los niños la idea, aunque no la entiendan: los años se encargarán de descifrarla en su entendimiento y hacerla florecer en su corazón.</p>
+<p><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-007c.webp" alt="E" width="120" height="314" loading="lazy" decoding="async">ntre la muerte del rey que rabió y el advenimiento al trono de la reina Mari-Castaña existe un largo y obscuro período en las crónicas, de que quedan pocas memorias. Consta, sin embargo, que floreció en aquella época un rey Buby I, grande amigo de los niños pobres y protector decidido de los ratones.</p>
+<p>Fundó una fábrica de muñecos y caballos de cartón para los primeros, y sábese de cierto, que de esta fábrica procedían los tres caballitos cuatralbos, que regaló el rey D. Bermudo <i>el Diácono</i> á los niños de Hissén I, después de la batalla de Bureva.</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-008.webp" alt="" width="115" height="221" loading="lazy" decoding="async"></figure>
+<p>Consta también que el rey Buby prohibió severamente el uso de ratoneras y dictó muy discretas leyes para encerrar en los límites de la defensa propia los instintos cazadores de los gatos: lo cual resulta probado, por los graves disturbios que hubo entre la reina doña Goto ó Gotona, viuda de D. Sancho Ordóñez, rey de Galicia, y la Merindad de Ribas de Sil, á causa de haberse querido aplicar en ésta las leyes del rey Buby al gato del Monasterio de Pombeyro, donde aquella Reina vivía retirada.</p>
+<p>El caso fué grave y sus memorias muy duraderas, por más que unos autores digan que el gato en cuestión se llamaba Russaf Mateo, y otros le llamen simplemente Minini. De todos modos el hecho resulta probado, aunque nada diga sobre ello Vaseo, ni tampoco lo mencione el Cronicón Iriense, y el bueno de D. Lucas de Tuy haga como que se olvida del caso, quizá, quizá, por razones de conveniencia.</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-009.webp" alt="" width="146" height="122" loading="lazy" decoding="async"></figure>
+<p>Consta también que el rey Buby comenzó á reinar á los seis años bajo la tutela de su madre, señora muy prudente y cristiana, que guiaba sus pasos y velaba á su lado, como hace con todos los niños buenos el ángel de su guarda.</p>
+<p>Era entonces el rey Buby un verdadero encanto, y cuando en los días de gala le ponían su corona de oro y su real manto bordado, no era el oro de su corona más brillante que el de sus cabellos, ni más suaves los armiños de su manto que la piel de sus mejillas y sus manos. Parecía un muñequito de Sévres, que en vez de colocarlo sobre la chimenea, lo hubieran puesto sentadito en el trono.</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-010.webp" alt="" width="282" height="509" loading="lazy" decoding="async"></figure>
+<p>Pues sucedió, que comiendo un día el Rey unas sopitas, se le comenzó á menear un diente. Alarmóse la corte entera, y llegaron, uno en pos de otro, los médicos de Cámara. El caso era grave, pues todo indicaba que había llegado para S. M. la hora de mudar los dientes.</p>
+<p>Reunióse en consulta toda la Facultad; telegrafióse á Charcot, por si venía complicación nerviosa, y decretóse al cabo sacar á S. M. el diente. Los médicos quisieron cloroformizarle, y el Presidente del Consejo sostuvo porfiadamente esta opinión, por ser él tan impresionable, que nunca dejaba de hacerlo cada vez que se cortaba el pelo.</p>
+<p>Pero el rey Buby era animoso y valiente, y empeñóse en arrostrar el peligro cara á cara. Quiso, sin embargo, confesarse antes, porque faena hecha no ocupa lugar, y después de todo, lo mismo puede escaparse el alma por la herida de una lanza, que por la mella de un diente.</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-012.webp" alt="" width="181" height="127" loading="lazy" decoding="async"></figure>
+<p>Atáronle, pues, al suyo una hebra de seda encarnada, y el médico más anciano comenzó á tirar con tanto pulso y acierto, que á la mitad del empuje hizo el Rey un pucherito, y saltó el diente tan blanco, tan limpio y tan precioso como una perlita sin engaste.</p>
+<p>Recogiólo en un azafate de oro el gentilhombre Grande de guardia, y fué á presentarlo á S. M. la Reina. Convocó ésta al punto el Consejo de Ministros, y dividiéronse las opiniones.</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-013.webp" alt="" width="286" height="343" loading="lazy" decoding="async"></figure>
+<p>Querían unos engarzar en oro el dientecito y guardarlo en el tesoro de la Corona; y proponían otros colocarlo en el centro de una rica joya, y regalarlo á la imagen de la Virgen, patrona del Reino. Pareceres ambos en que descubrían aquellos ministros cortesanos, más bien el deseo de halagar á la madre, que el de servir á la Reina.</p>
+<p>Mas esta Señora, que como mujer lista no fiaba de aduladores y era muy prudente y amiga de la tradición, resolvió que el rey Buby escribiese á Ratón Pérez una atenta carta, y pusiese aquella misma noche el diente debajo de su almohada, como ha sido y es uso común y constante de todos los niños, desde que el mundo es mundo, sin que haya memoria de que nunca dejase Ratón Pérez de venir á recoger el diente y á dejar en cambio un espléndido regalo.</p>
+<p>Así lo hizo ya el justo Abel en su tiempo, y hasta el grandísimo pícaro de Caín puso su primer diente, amarillo y apestoso como uno de ajo, escondido entre la piel de perro negro que le servía de cabecera. De Adán y Eva no se sabe nada: lo cual á nadie extraña, porque como nacieron grandecitos, claro está que no mudaron los dientes.</p>
+<p>Apuradillo se vió el rey Buby para escribir la carta; pero consiguiólo al cabo, y no sin grande suerte, pues tan sólo llegó á mancharse de tinta los cinco dedos de cada mano, la punta de la nariz, la oreja izquierda, un poco del borceguí derecho y todo el babero de encajes desde arriba hasta abajo.</p>
+<p>*<br> * *</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-015.webp" alt="" width="330" height="281" loading="lazy" decoding="async"></figure>
+<p>Acostóse aquella noche más temprano que de costumbre, y mandó que dejasen encendidos en la alcoba todos los candelabros y arañas. Puso con mucho primor debajo de la almohada la carta con el diente dentro, y sentóse encima dispuesto á esperar á Ratón Pérez, aunque fuese necesario velar hasta el alba.</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-016.webp" alt="" width="114" height="79" loading="lazy" decoding="async"></figure>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-017.webp" alt="" width="285" height="88" loading="lazy" decoding="async"></figure>
+<p>Ratón Pérez tardaba, y el Reyecito se entretuvo en pensar el discurso que había de pronunciarle. Á poco abría Buby mucho los ojitos, luchando contra el sueño que se los cerraba: cerróselos al fin del todo, y el cuerpecillo resbaló buscando el calor de las mantas, y la cabecita quedó sobre la almohada, escondida tras un brazo, como esconden los pajaritos la suya debajo del ala.</p>
+<p>De pronto, sintió una cosa suave que le rozaba la frente. Incorporóse de un brinco, sobresaltado, y vió delante de sí, de pie sobre la almohada, un ratón muy pequeño, con sombrero de paja, lentes de oro, zapatos de lienzo crudo y una cartera roja, terciada á la espalda.</p>
+<p>Miróle el rey Buby muy espantado, y Ratón Pérez, al verle despierto, quitóse el sombrero hasta los pies, inclinó la cabeza según el ceremonial de corte, y en esta actitud reverente esperó á que Su Majestad hablase.</p>
+<p>Pero S. M. no dijo nada, porque el discurso se le olvidó de pronto, y después de pensarlo mucho, tan sólo acertó á decir algún tanto azorado:</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-018.webp" alt="" width="313" height="243" loading="lazy" decoding="async"></figure>
+<p>—Buenas noches...</p>
+<p>Á lo cual respondió Ratón Pérez profundamente conmovido:</p>
+<p>—Dios se las dé á V. M. muy buenas.</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-019.webp" alt="" width="191" height="147" loading="lazy" decoding="async"></figure>
+<p>Y con estas corteses razones, quedaron Buby y Ratón Pérez los mejores amigos del mundo. Conocíase á la legua que era éste un ratón muy de mundo, acostumbrado á pisar alfombras y al trato social de personas distinguidas.</p>
+<p>Su conversación era variada é instructiva y su erudición pasmosa. Había viajado por todas las cañerías y sótanos de la corte, y anidado en todos los archivos y bibliotecas: sólo en la Real Academia Española se comió en menos de una semana tres manuscritos inéditos que había depositado allí cierto autor ilustre.</p>
+<p>Habló también de su familia, que no era muy numerosa: dos hijas, ya casaderas, Adelaida y Elvira, y un hijo adolescente, Adolfo, que seguía la carrera diplomática, en el cajón mismo en que el Ministro de Estado guardaba sus notas secretas. De su mujer habló poco y como de paso, por lo cual sospechó el Reyecito que habría allí alguna <i>messa allianza</i>, ó quizá disensiones matrimoniales.</p>
+<p>Oíale todo esto el rey Buby embobado, extendiendo de cuándo en cuándo maquinalmente la manita, para cogerle por el rabo. Mas Ratón Pérez, con una oscilación rápida y ceremoniosa, ponía el rabo de la otra parte, burlando así el intento del niño, sin faltar en nada al respeto debido al Monarca.</p>
+<p>Era ya tarde, y como el rey Buby no pensaba en despedirle, Ratón Pérez insinuó hábilmente, sin faltar á la etiqueta, que le era forzoso acudir aquella misma noche á la calle de Jacometrezo, número 64, para recoger el diente de otro niño muy pobre, que se llamaba Gilito. Era el camino áspero y hasta cierto punto peligroso, porque había en la vecindad un gato muy mal intencionado, que llamaban D. Gaiferos.</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-021.webp" alt="" width="88" height="169" loading="lazy" decoding="async"></figure>
+<p>Antojósele al rey Buby acompañarle en aquella expedición, y así se lo pidió á Ratón Pérez con el mayor ahinco. Quedóse éste pensativo, atusándose el bigote: la responsabilidad era muy grande, y érale forzoso además detenerse en su propia casa para recoger el regalo que había de llevar á Gilito en cambio de su diente.</p>
+<p>Á esto respondió el rey Buby que él se tendría por muy honrado con descansar un momento en casa tan respetable.</p>
+<p>La vanidad venció á Ratón Pérez, y apresuróse á ofrecer al rey Buby una taza de té, á trueque de conquistar el derecho de poner cadenas en la puerta de su casa, como se hacía en aquellos tiempos en todas las que conseguían el honor de hospedar á un monarca.</p>
+<p>Vivía Ratón Pérez en la calle del Arenal, núm. 8, en los sótanos de Carlos Prats[A], frente por frente de una gran pila de quesos de Gruyère, que ofrecían á la familia de Pérez, próxima y abastada despensa.</p>
+<p>Fuera de sí de contento, tiróse el rey Buby de la cama, y comenzó á ponerse su blusita. Mas Ratón Pérez saltó de repente sobre su hombro, y le metió por la nariz la punta del rabo: estornudó estrepitosamente el Reyecito, y por un prodigio maravilloso, que nadie hasta el día de hoy ha podido explicarse, quedó convertido, por el mismo esfuerzo del estornudo, en el ratón más lindo y primoroso que imaginaciones de hadas pudieran soñar.</p>
+<p>Era todo él brillante como el oro, y suave como la seda, y tenía los ojitos verdes y relucientes como dos esmeraldas <i>cabochon</i>.</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-023.webp" alt="" width="240" height="147" loading="lazy" decoding="async"></figure>
+<p>Tomóle de la mano Ratón Pérez, sin usar ya tantas ceremonias, y entróse con él, disparado como una bala, por un agujero que debajo de la cama y oculto por la alfombra había.</p>
+<p>Era su carrera desatinada, obscuro el camino, húmedo y hasta pegajoso, y cruzábanse á cada paso con bandadas de diminutas alimañas, que á tientas les pinchaban y mordían.</p>
+<p>Á veces deteníase Ratón Pérez en alguna encrucijada, y exploraba el terreno antes de seguir adelante: todo lo cual puso al rey Buby un poco nervioso y de mal humor, porque llegó á sentir desde el hociquito hasta la punta del rabo ciertos ligeros escalofríos que le parecieron señales de miedo. Acordóse, sin embargo, de que</p>
+<p>y se venció y fué valiente por razón, que es en lo que el verdadero valor consiste.</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-024.webp" alt="" width="300" height="253" loading="lazy" decoding="async"></figure>
+<p>Tan sólo una vez, al sentir un estrépito espantoso sobre su cabeza, que no parecía sino que pasaban por encima diez docenas de Ripers-Oliva[B], preguntó muy bajito á Ratón Pérez si era allí donde vivía D. Gaiferos. Contestóle Ratón Pérez haciendo con el rabo un ademán negativo, y siguieron adelante.</p>
+<p>Á poco entraron en una suave explanada, que venía á desembocar en un sótano ancho y muy bien embaldosado, donde se respiraba una atmósfera tibia, perfumada de queso. Doblaron una enorme pila de éstos, y encontráronse frente á frente de una gran caja de galletas de Huntley.</p>
+<p>Allí era donde vivía la familia de Ratón Pérez, bajo el pabellón de Carlos Prats, tan á sus anchas y con tanta holgura, como pudo vivir la rata legendaria de la fábula, en el queso de Holanda.</p>
+<p>Ratón Pérez presentó el rey Buby á su familia como un <i>touriste</i> extranjero que visitaba la corte, y las ratonas le acogieron con esa elegante <i>aisance</i> de las damas acostumbradas á mucho trato. Las señoritas hacían labor con su aya Miss Old-Cheese, ratona inglesa muy ilustrada, y la señora de Pérez bordaba para su marido un precioso gorro griego al calor de una chimenea en que ardía alegre fuego de rabitos de pasas.</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-026.webp" alt="" width="201" height="292" loading="lazy" decoding="async"></figure>
+<p>Agradó mucho al rey Buby aquel plácido interior de familia burguesa, que revelaba en todos sus detalles esa <i>aurea mediocritas</i> (dorada medianía) de que habla el poeta como del estado más apto para hallar paz y felicidad en esta vida.</p>
+<p>Sirvieron el té Adelaida y Elvira en primorosas tazas de cáscaras de alubias, y luego <i>se hizo</i> un poco de música. Adelaida cantó al arpa el aria de Desdémona, <i>assisa al pie d'un salice</i>, con un gusto y afinación que encantaron al rey Buby.</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-027.webp" alt="" width="304" height="328" loading="lazy" decoding="async"></figure>
+<p>No era Adelaida bonita, pero tenía modales muy distinguidos, y hacía oscilar su rabo con cierta melancólica coquetería, que revelaba, sin duda, alguna pena secreta.</p>
+<p>Elvira, por el contrario, era vivaracha y hasta un poco ordinaria; pero la energía de su alma le rebosaba por los ojos, y el rey Buby creyó ver delante de sí una espartana repitiendo el himno de las Termópilas, cuando cantó al piano con trágica entonación y enérgicos rencores de raza:</p>
+<p>Entró en esto Adolfo, que venía del Jockey-Club, donde con harto sentimiento de sus padres perdía tiempo y dinero jugando al <i>Pocker</i> con los ratones agregados á la Embajada alemana.</p>
+<p>El roce continuo con estos diplomáticos le había engreído y extranjerizado, y no tenía otros tópicos de conversación que el <i>Polo</i> y el <i>Lawn-Tennis</i>.</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-029.webp" alt="" width="151" height="156" loading="lazy" decoding="async"></figure>
+<p>Con gusto hubiera prolongado el rey Buby la velada, pero Ratón Pérez, que se había ausentado un momento, volvió con su cartera terciada á la espalda, y al parecer bien repleta, y le manifestó respetuosamente que ya era hora de partir.</p>
+<p>Hizo, pues, el rey Buby, con mucha gracia, sus corteses ofrecimientos de despedida, y la Ratona Pérez, en un arranque de cordialidad un poco burguesa, plantóle en cada mejilla un sonoro beso. Adelaida le tendió una pata con cierto aire sentimental, que parecía decir:</p>
+<p>—¡Hasta el cielo!</p>
+<p>Elvira le dió un apretón de manos á la inglesa, y Miss Old-Cheese le hizo una ceremoniosa cortesía á lo reina Ana Stuard, y le enfiló su <i>lorgnon</i> de concha hasta que le perdió de vista.</p>
+<p>Adolfo estuvo también muy expresivo: acompañóles hasta la entrada de la cañería, y allí reiteró á Buby su ofrecimiento de presentarlo en el Polo-Club, y le recomendó por tercera vez el uso de las raquetas J. Tate del núm. 12, ó á lo más del 12½. Las del 13 resultaban ya, para manos ratoniles, algo pesadas.</p>
+<p>Agradecióselo mucho el Reyecito, y se despidió pensando que Adolfo podría ser en verdad muy elegante, pero que sin duda tenía los sesos de picatoste.</p>
+<p>Comenzaron de nuevo su desatinada carrera Buby y Ratón Pérez, con un lujo de precauciones que sobresaltaron al Reyecito.</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-031.webp" alt="" width="305" height="135" loading="lazy" decoding="async"></figure>
+<p>Caminaba delante un grueso pelotón de fornidos ratones, gente toda de guerra, cuyas aceradas bayonetas de finas agujas relumbraban á veces en la obscuridad. Detrás venía otro pelotón no menos numeroso, armados también hasta los dientes.</p>
+<p>Confesó entonces Ratón Pérez que no se había determinado á emprender aquella expedición, sin garantir suficientemente con aquella aguerrida escolta de Cazadores ligeros la persona del joven monarca que con tanta nobleza se le confiaba.</p>
+<p>De repente vió el rey Buby que desaparecía la vanguardia entera por un estrecho agujero, que dejaba escapar reflejos de tenue luz.</p>
+<p>Había llegado el momento del peligro, y Ratón Pérez, despacito, haciendo vibrar suavemente la punta del rabo, asomó poquito á poco el hocico por aquel temeroso boquete: observó un segundo, retrocedió dos pasos, tornó á avanzar lentamente, y de improviso, agarrando al rey Buby por la mano, lanzóse con la rapidez de una flecha por el agujero, atravesó como una exhalación una extensa cocina, y desapareció por otro agujero que frente por frente había, detrás del fogón.</p>
+<p>Con la rapidez con que se ven en el día de hoy desfilar los palos del telégrafo por las ventanillas de un tren, así vió pasar el rey Buby ante sus ojos, en su veloz carrera, el pavoroso cuadro de aquella cocina... Al calorcito de la lumbre oculta bajo el rescoldo dormía el temido D. Gaiferos, gatazo enorme, cartujano, cuyos erizados bigotes subían y bajaban al compás de su pausada respiración...</p>
+<p>La guardia ratonil, inmóvil, silenciosa, preparada, mordiendo ya casi el cartucho, protegía el paso del rey Buby, formando desde el dormido D. Gaiferos hasta los dos agujeros de entrada y de salida el formidable triángulo romano de la batalla de Ecnoma...</p>
+<p>Era aquello imponente y aterrador...</p>
+<p>Una vieja feísima dormía en una silla, con la calceta á medio hacer caída sobre las faldas.</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-033.webp" alt="" width="199" height="141" loading="lazy" decoding="async"></figure>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-034.webp" alt="Ama á tu prójimo" width="328" height="321" loading="lazy" decoding="async"></figure>
+<p>Cesó el peligro una vez franqueado el agujero de salida, y faltaba ya tan sólo subir á la última buhardilla de aquella misma casa, que era donde Gilito vivía. Todo era entrada en aquella miserable habitación abierta á todos los vientos, y los ratones la invadieron por rendijas, grietas y agujeros, como se invade una ciudad ya desmantelada.</p>
+<p>Encaramóse el rey Buby en el palo de una silla sin asiento, única que había, y desde allí pudo abarcar todo aquel cuadro de horrible miseria, que nunca hubiera podido ni aun siquiera imaginar.</p>
+<p>Era aquello un cuchitril infecto, en que el techo y el suelo se unían por un lado, y no se separaban lo bastante por el otro para dejar cabida á la estatura de un hombre. Entraba por las innumerables rendijas el viento helado del alba, que ya clareaba, y veíanse por debajo de la tejavana del techo grandes cuajarones de hielo.</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-035.webp" alt="" width="121" height="133" loading="lazy" decoding="async"></figure>
+<p>No había allí más muebles que la silla que servía de observatorio al rey Buby, un cesto de pan vacío, colgado del techo á la altura de la mano, y en el rincón menos expuesto á la intemperie, una cama de pajas y de trapos, en que dormían abrazados Gilito y su madre.</p>
+<p>Acercóse Ratón Pérez, llevando al rey Buby de la mano, y al ver éste de cerca al pobre Gilito, asomando las yertas manecitas por los trapos miserables que le cubrían, y pegada la preciosa carita al seno de su madre, para buscar allí un poco de calor, angustiósele el corazón de pena y de asombro, y rompió á llorar amargamente.</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-036.webp" alt="" width="322" height="361" loading="lazy" decoding="async"></figure>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-037a.webp" alt="" width="213" height="228" loading="lazy" decoding="async"></figure>
+<p>¡Pero si él nunca había visto eso!... ¿Cómo era posible que no hubiese él sabido hasta entonces que había niños pobres que tenían hambre y frío y se morían de miseria y de tristeza en un horrible camaranchón?... ¡Ni mantas quería él ya tener en su cama, mientras hubiese en su reino un solo niño que no tuviera por lo menos tres calzones de bayeta y un vestidito de bombasí!...</p>
+<p>Conmovido también Ratón Pérez, se enjugó á hurtadillas una lágrima con la pata, y procuró calmar el dolor del rey Buby, enseñándole la brillante monedita de oro que iba á poner bajo la almohada de Gilito, en cambio de su primer diente.</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-037b.webp" alt="" width="171" height="151" loading="lazy" decoding="async"></figure>
+<p>Despertó en esto la madre de Gilito, é incorporóse en el lecho, contemplando al niño dormido. Amanecía ya, y érale forzoso levantarse para ganar un mísero jornal, lavando en el río. Cogió á Gilito en sus brazos, y le puso de rodillas, medio dormido, delante de una estampita del Niño Jesús de Praga que había pegada en la pared, sobre la misma cama.</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-038.webp" alt="" width="272" height="305" loading="lazy" decoding="async"></figure>
+<p>El rey Buby y Ratón Pérez se pusieron de rodillas con el mayor respeto, y hasta los cazadores ligeros se arrodillaron también, dentro del canasto vacío en que merodeaban silenciosos.</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-039a.webp" alt="" width="128" height="236" loading="lazy" decoding="async"></figure>
+<p>El niño comenzó á rezar:</p>
+<p>—<i>¡Padre nuestro, que estás en los cielos!...</i></p>
+<p>Hizo el rey Buby un gesto de inmensa sorpresa al oirle, y se quedó mirando á Ratón Pérez con la boca abierta.</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-039b.webp" alt="" width="103" height="187" loading="lazy" decoding="async"></figure>
+<p>Comprendió éste su estupor y fijó en el Reyecito sus penetrantes ojos; mas no dijo una sola palabra, esperando sin duda que otro las dijese.</p>
+<p>Emprendieron el viaje de vuelta silenciosos y preocupados, y media hora después entraba el rey Buby en su alcoba con Ratón Pérez.</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-040.webp" alt="" width="258" height="155" loading="lazy" decoding="async"></figure>
+<p>Tornó allí éste á meter en la nariz del Rey la punta de su rabo; estornudó de nuevo Buby estrepitosamente, y encontróse acostadito en su cama, en los brazos de la Reina, que le despertaba, como todos los días, con un cariñoso beso de madre.</p>
+<p>Creyó, por el pronto, que todo había sido sueño; mas levantó prontamente la almohada, buscando la carta para Ratón Pérez que había puesto allí la noche antes, y la carta había desaparecido.</p>
+<p>En su lugar había un precioso estuche con la insignia del Toisón de Oro, toda cuajada de brillantes, regalo magnífico que le hacía el generoso Ratón Pérez, en cambio de su primer diente.</p>
+<p>Dejólo caer, sin embargo, el Reyecito sobre la rica colcha, sin mirarlo casi, y quedóse largo tiempo pensativo, con el codo apoyado en la almohada. De pronto dijo, con esa expresión seria y meditabunda que toman á veces los niños, cuando reflexionan ó sufren:</p>
+<p>—Mamá... ¿Por qué los niños pobres rezan lo mismo que yo, <i>Padre nuestro, que estás en los cielos</i>?...</p>
+<p>La Reina le respondió:</p>
+<p>—Porque Dios es padre de ellos, lo mismo que lo es tuyo.</p>
+<p>—Entonces—replicó Buby aun más pensativo—seremos hermanos...</p>
+<p>—Sí, hijo mío; son tus hermanos.</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-042a.webp" alt="" width="281" height="493" loading="lazy" decoding="async"></figure>
+<p>Los ojitos de Buby rebosaron entonces admiración profunda, y con la voz empañada por las lágrimas y trémulo el pechito por el temblor de un sollozo, preguntó:</p>
+<p>—¿Y por qué soy yo Rey, y tengo de todo, y ellos son pobres y no tienen de nada?</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-042b.webp" alt="" width="86" height="90" loading="lazy" decoding="async"></figure>
+<p>Apretóle la Reina contra su corazón con amor inmenso, y besándole en la frente, le dijo:</p>
+<p>—Porque tú eres el <i>hermano mayor</i>, que eso es ser Rey... ¿Lo entiendes, Buby?... Y Dios te ha dado de todo, para que cuides en lo posible de que tus <i>hermanos menores</i> no carezcan de nada.</p>
+<p>—Yo no sabía eso—dijo Buby, meneando con pena la cabecita.</p>
+<p>Y sin acordarse más del Toisón de Oro, púsose á rezar, como todos los días, sus oraciones de la mañana. Y á medida que rezaba, parecíale que todos los Gilitos pobres y desvalidos del reino se agrupaban en torno suyo, alzando también á Dios sus manitas, y que él decía, llevando, como hermano mayor, la voz de todos:</p>
+<p>—<i>¡Padre nuestro, que estás en los cielos!...</i></p>
+<p>Y cuando el rey Buby fué ya un hombre y un gran guerrero, y tuvo que pedir á Dios auxilio en los trabajos, y darle gracias en las alegrías, siempre dijo, llevando la voz de todos sus súbditos, pobres y ricos, buenos y malos:</p>
+<p>—<i>¡Padre nuestro, que estás en los cielos!...</i></p>
+<p>Y cuando murió el rey Buby, ya muy ancianito, y llegó su buena alma á las puertas del cielo, allí se arrodilló y dijo como siempre:</p>
+<p>—<i>¡Padre nuestro, que estás en los cielos!...</i></p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-044.webp" alt="" width="311" height="374" loading="lazy" decoding="async"></figure>
+<p>Y en cuanto esto dijo, le abrieron las puertas de par en par miles y miles de pobres Gilitos, de que había sido Rey, es decir, <i>hermano mayor</i>, acá en la tierra...</p>
+<figure><img src="../../../muestras/img/coloma-raton-perez/27600553766251199-illpg-045.webp" alt="" width="168" height="91" loading="lazy" decoding="async"></figure>
+<hr>
+<p>Biblioteca de RAZÓN Y FE<br> <small>MADRID</small></p>
+<p><small><small><small>/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\</small></small></small></p>
+<p>EL MARQUÉS DE MORA<br> <br> <small><small><small>POR EL</small></small></small></p>
+<p>P. LUIS COLOMA, <small><small>S. J.</small></small></p>
+<p>La gran revolución social y religiosa, saliendo de los aristocráticos salones de Versailles, para volcar los tronos y ensangrentar y envenenar la Europa con el virus de la Enciclopedia: he aquí el argumento de esta novelesca historia por demás instructiva é interesante. Las dotes literarias de su autor, tan consumado en la pintura de caracteres, en la descripción de la vida aristocrática, y dueño de todos los primores del estilo, le añaden el encanto que se halla en todas las obras del autor de <b>Pequeñeces</b>.</p>
+  </div>
+  <div class="fin">
+    <p>Hasta aquí las primeras páginas. Para seguir leyendo, descarga el libro completo, gratis:</p>
+    <div class="botones"><a class="btn prim" href="https://fenix-libros.pages.dev/d/coloma-raton-perez/coloma-raton-perez-87e82e.epub" data-archivo download="coloma-raton-perez-87e82e.epub">Descargar EPUB</a><a class="btn prim" href="https://fenix-libros.pages.dev/libros/coloma-raton-perez.pdf" data-archivo target="_blank" rel="noopener">Descargar PDF</a></div>
+    <p class="ayuda">¿Cuál elegir? El PDF se abre directo en el navegador, en cualquier celular o computador. El EPUB queda en Descargas y se lee con una aplicación de lectura (Google Play Libros en Android, Libros en iPhone, Kindle o Kobo), que deja agrandar la letra.</p>
+  </div>
+</article></main>
+<footer>
+  <div class="wrap pie-cols">
+    <div class="pie-marca"><a class="pie-logo" href="../../../"><img src="../../../img/favicon.svg" alt="" width="34" height="34">Proyecto Fénix</a><p>Biblioteca gratuita de grandes libros de todas las épocas, sin publicidad ni registro.</p><a class="pie-red" href="https://www.instagram.com/proyectofenixcl/" target="_blank" rel="noopener" aria-label="Proyecto Fénix en Instagram"><svg width="18" height="18"viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg>@proyectofenixcl</a></div>
+    <nav class="pie-col" aria-label="Biblioteca"><p class="pie-tit">Biblioteca</p><ul><li><a href="../../../categoria/lectura/">Lectura espiritual</a></li><li><a href="../../../categoria/novela/">Novelas</a></li><li><a href="../../../categoria/teatro/">Teatro</a></li><li><a href="../../../categoria/poesia/">Poesía</a></li><li><a href="../../../categoria/ensayo/">Ensayo e historia</a></li></ul></nav>
+    <nav class="pie-col" aria-label="Proyecto"><p class="pie-tit">Proyecto</p><ul><li><a href="../../../descargar/">App para leer</a></li><li><a href="../../../#contacto">Contacto</a></li><li><a href="../../../#error">Avisar un error</a></li><li><a href="../../../dona/">Donar</a></li></ul></nav>
+  </div>
+  <div class="wrap pie-base"><p>Solo publicamos obras de dominio público o con permiso de difusión; las demás se enlazan a donde se pueden leer en línea o comprar.</p><p>Con el auspicio de <a class="auspicio" href="https://verumdata.cl/" target="_blank" rel="noopener"><img src="../../../img/verum-data.svg" alt="" width="18" height="18">Verum Data</a></p></div>
+</footer>
+<script>
+(function(){var r=document.documentElement,k="fenix:tema";try{var g=JSON.parse(localStorage.getItem(k));if(g)r.dataset.theme=g}catch(e){}
+var b=document.querySelector("details.buscar"),n=document.getElementById("menu"),m=document.getElementById("btnMenu"),s=document.getElementById("menuMas");
+function cm(){if(n){n.classList.remove("abierto");m.setAttribute("aria-expanded","false")}}
+if(m)m.addEventListener("click",function(){if(b)b.open=false;m.setAttribute("aria-expanded",n.classList.toggle("abierto"))});
+if(b){b.addEventListener("toggle",function(){if(b.open){cm();setTimeout(function(){b.querySelector("input[name=q]").focus()},0)}})}
+document.addEventListener("click",function(e){if(b&&b.open&&!b.contains(e.target))b.open=false;if(s&&s.open&&!s.contains(e.target))s.open=false;if(n&&n.classList.contains("abierto")&&!n.contains(e.target)&&!m.contains(e.target))cm()});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){if(b)b.open=false;cm()}});
+document.getElementById("btnTema").onclick=function(){var o=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;r.dataset.theme=o?"light":"dark";try{localStorage.setItem(k,JSON.stringify(r.dataset.theme))}catch(e){}};})();
+</script>
+<script>
+// Si se llegó desde la ficha del sitio, Volver regresa ahí (con la biblioteca detrás) en vez de abrir la página suelta.
+document.getElementById("volver").onclick=function(e){try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){e.preventDefault();history.back()}}catch(err){}};
+</script>
+<!-- AVISO_EPUB:inicio - En el celular el EPUB queda en Descargas sin abrirse: este aviso dice con qué aplicación leerlo. El mismo bloque lo pone herramientas/gen_estaticos.js en cada ficha. -->
+<style>
+/* Arriba: abajo lo tapa el mensaje «Descarga completa · Abrir» de Chrome, que es justo el que hay que tocar. */
+.aviso-epub{position:fixed; left:16px; right:16px; top:16px; z-index:1000; max-width:520px; margin:0 auto; display:flex; gap:10px; align-items:flex-start; padding:14px 8px 14px 16px; border:1px solid var(--line); border-left:4px solid var(--acento); border-radius:12px; background:var(--card); color:var(--ink); box-shadow:0 8px 28px rgba(0,0,0,.3); font:15px/1.5 var(--letra); font-size-adjust:.46}
+.aviso-epub p{margin:0; flex:1}
+.aviso-epub a{color:var(--vino); font-weight:600}
+.aviso-epub button{flex:none; width:40px; height:40px; border:0; background:none; color:var(--muted); font-size:24px; line-height:1; cursor:pointer}
+</style>
+<script>
+document.addEventListener("click", function(e){
+  var a = e.target.closest && e.target.closest('a[download][href$=".epub"]');
+  if (!a) return;
+  var ua = navigator.userAgent, android = /Android/.test(ua), ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  if (!android && !ios) return;
+  var en = /^en/.test(document.documentElement.lang), play = "https://play.google.com/store/apps/details?id=com.google.android.apps.books";
+  var html = android
+    ? (en ? 'It does not open by itself: when it finishes, tap <b>Open</b> in the message at the bottom and choose <b>Play Books</b> or your reading app. Missed it? It is in <b>Files › Downloads</b>. No app? <a href="' + play + '" target="_blank" rel="noopener">Install Play Books for free</a>.'
+          : 'No se abre solo: cuando termine de bajar, toca <b>Abrir</b> en el mensaje de abajo y elige <b>Play Libros</b> o tu app de lectura. ¿Se te pasó? Está en <b>Archivos › Descargas</b>. ¿Sin app? <a href="' + play + '" target="_blank" rel="noopener">Instala Play Libros gratis</a>.')
+    : (en ? 'Tap <b>Download</b>. Then open it from Safari\'s downloads (the ↓ arrow), tap Share and choose <b>Books</b>. The PDF, instead, opens straight away.'
+          : 'Toca <b>Descargar</b>. Después ábrelo desde las descargas de Safari (la flecha ↓), toca Compartir y elige <b>Libros</b>. El PDF, en cambio, se abre directo.');
+  var v = document.querySelector(".aviso-epub");
+  if (v) v.remove();
+  v = document.createElement("div");
+  v.className = "aviso-epub"; v.setAttribute("role", "status");
+  v.innerHTML = "<p>" + html + '</p><button type="button" aria-label="' + (en ? "Close" : "Cerrar") + '">×</button>';
+  v.querySelector("button").onclick = function(){ v.remove(); };
+  // Dentro del diálogo abierto (la ficha es modal y tapa todo lo demás).
+  (a.closest("dialog") || document.body).appendChild(v);
+});
+</script>
+<!-- AVISO_EPUB:fin -->
+<!-- MEDICION:inicio - GoatCounter: cuenta visitas y clics de descarga sin cookies ni datos personales. El mismo bloque lo pone herramientas/gen_estaticos.js en cada ficha. -->
+<script>
+window.goatcounter = {path: function(p){ return p + location.hash; }};
+document.addEventListener("click", function(e){
+  var a = e.target.closest && e.target.closest("a.btn[href]");
+  if (!a || !window.goatcounter.count) return;
+  var externo = a.host && a.host !== location.host;
+  if (!a.hasAttribute("download") && !a.hasAttribute("data-archivo") && !externo) return;
+  var libro = (location.hash.match(/libro\/([^/?&]+)/) || location.pathname.match(/libro\/([^/]+)/) || [0, "sin-libro"])[1];
+  goatcounter.count({path: "clic/" + libro + "/" + a.textContent.trim().replace(/\s+/g, " "), title: a.href, event: true});
+});
+</script>
+<script data-goatcounter="https://proyectofenix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<!-- MEDICION:fin -->
+</body>
+</html>

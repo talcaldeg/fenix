@@ -1,0 +1,3 @@
+Esta «Revista del Teatro» salió sin firma en *El Araucano* n.º 145, el 21 de junio de 1833. Miguel Luis Amunátegui atribuye el artículo a Andrés Bello y cita su apertura al estudiar su crítica dramática. El título de esta edición añade los nombres de las dos obras principales para distinguirla de otras revistas teatrales.
+
+La transcripción, preparada con ayuda de inteligencia artificial, se cotejó con el primer impreso. Se reunieron renglones y columnas y se ajustaron algunas tildes antiguas. Se conserva el cierre sobre la actuación en otras dos obras: la nota abarca más que la primera reseña. El original de 1833 pertenece al patrimonio cultural común. Esta edición digital de Proyecto Fénix se puede copiar y difundir libremente.

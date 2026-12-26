@@ -1,0 +1,3 @@
+Este texto es la reseña de Andrés Bello publicada en *El Araucano*, no el diccionario que comenta. Sigue el primer impreso (n.º 762, 28 de marzo de 1845, p. 3), cuyo uso de «qe», «abla», «Umanidades» y otras grafías es parte de la discusión.
+
+La transcripción, preparada con ayuda de inteligencia artificial, se cotejó con el periódico. Se unieron renglones y columnas y se ajustó una raya a la pauta editorial. Los *Opúsculos literarios i críticos* (1850) sirvieron para comprobar la atribución y los límites, no para sustituir la ortografía del original. El original de 1845 pertenece al patrimonio cultural común. Esta edición digital de Proyecto Fénix se puede copiar y difundir libremente.

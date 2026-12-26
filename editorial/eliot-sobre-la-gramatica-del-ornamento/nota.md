@@ -1,0 +1,3 @@
+Esta edición ofrece la reseña que George Eliot dedicó a *The Grammar of Ornament*, de Owen Jones. No incluye el tratado ni sus láminas. Seguimos el texto recogido por Nathan Sheppard en *The Essays of “George Eliot”* (Nueva York, Funk & Wagnalls, 1883, pp. 272-274), conservando sus cuatro párrafos y la nota bibliográfica.
+
+La traducción se preparó con ayuda de inteligencia artificial y se revisó contra el impreso. El pasaje inicial remite al libro I, capítulo V, de *Sartor Resartus*, de Thomas Carlyle. El original inglés es de dominio público. Traducción de Proyecto Fénix, con licencia CC BY-NC-SA 4.0.

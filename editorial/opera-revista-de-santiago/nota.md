@@ -1,0 +1,5 @@
+Publicado en *Revista de Santiago*, segunda época, tomo IV, 1850, pp. 283–285. Este texto reproduce el artículo completo del [facsímil de la Biblioteca Nacional de Chile](https://www.memoriachilena.gob.cl/602/w3-article-84699.html). No figura firma al pie en el ejemplar consultado, de modo que se mantiene el artículo como anónimo. Las afirmaciones sobre el carácter nacional de distintos compositores son parte de la crítica musical de la época. El «beneficio» de Pantanelli era una función dada en su favor, no el nombre de una ópera.
+
+Se conserva la ortografía histórica, incluida la conjunción «i». Se unen los cortes de línea y se ajustan algunos acentos y signos de lectura. Se mantienen «Sanelli», «Bastogi» y «Atila» como figuran en el testigo, sin imponer grafías actuales en el cuerpo. Las dos rayas tipográficas que separan frases se resolvieron con punto o signo de interrogación y espacio. La imagen reproduce el comienzo del artículo.
+
+Edición digital preparada con ayuda de inteligencia artificial y cotejada con el impreso. Original de dominio público; aportes editoriales de Proyecto Fénix, 2026, bajo CC BY-NC-SA 4.0.

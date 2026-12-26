@@ -1,0 +1,3 @@
+Camilo Henríquez presenta en este prospecto de 1812 la *Aurora de Chile*, periódico ministerial y político de Santiago. Celebra la llegada de la imprenta y expone el programa editorial y las condiciones de suscripción.
+
+La transcripción, preparada con ayuda de inteligencia artificial, se cotejó con las tres páginas del ejemplar MC0005001. Se conservan el lema, la firma, la nota sobre el precio y el colofón. El precio del cuerpo y el de la nota al pie son distintos; se dejan ambos como en el impreso. El original de 1812 pertenece al patrimonio cultural común. Esta edición digital de Proyecto Fénix se puede copiar y difundir libremente.

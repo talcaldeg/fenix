@@ -1,0 +1,3 @@
+Este artículo de Andrés Bello apareció en Santiago en *El Araucano* n.º 68, el 31 de diciembre de 1831. Propone ampliar la alfabetización de adultos y niños que trabajan durante la semana, a partir de la experiencia británica.
+
+La transcripción, preparada con ayuda de inteligencia artificial, se cotejó con el primer impreso. Se unieron renglones y columnas y se ajustaron dos rayas y algunas tildes antiguas. Se conservaron la ortografía histórica, las cursivas y las cifras del periódico. El original de 1831 pertenece al patrimonio cultural común. Esta edición digital de Proyecto Fénix se puede copiar y difundir libremente.

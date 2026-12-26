@@ -1,0 +1,5 @@
+«Roads» apareció en *The Portfolio* en diciembre de 1873. Se traduce aquí el ensayo completo, incluidas las citas tal como Stevenson las incorporó y su nota sobre William Blake. Se tomó como base *Essays of Travel* (Londres, Chatto & Windus, 1905, pp. 227–236; [Proyecto Gutenberg](https://www.gutenberg.org/ebooks/627)), con contraste de la [reedición del ejemplar de Toronto](https://commons.wikimedia.org/wiki/File:Robert_Louis_Stevenson_-_Essays_of_Travel.pdf), pp. 212–220. El texto inglés de *Werther* citado por Stevenson se tradujo para esta edición.
+
+Stevenson empieza discutiendo contra el exceso de vistas admirables: para aprender a mirar, propone un camino cualquiera por el campo inglés. Las vueltas del camino y las esperas entre una vista y la siguiente acaban siendo tan importantes como lo que se divisa. La imagen de esta edición reproduce la primera página del ensayo en el ejemplar de Toronto.
+
+Traducción preparada con ayuda de inteligencia artificial y cotejada con el original. El texto de Robert Louis Stevenson (1850–1894) es de dominio público. Traducción y materiales editoriales de Proyecto Fénix, 2026, bajo CC BY-NC-SA 4.0.

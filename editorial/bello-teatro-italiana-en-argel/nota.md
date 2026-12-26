@@ -1,0 +1,3 @@
+«Teatro» apareció sin firma en *El Araucano* n.º 14, el 18 de diciembre de 1830, y está recogido entre las obras de Andrés Bello (tomo IX, p. 699). La nota comenta una representación de la ópera de Rossini, escrita «Italiana en Arjel» en el periódico. «La italiana en Argel» se añade al título de catálogo para distinguir la pieza de otras notas teatrales.
+
+La transcripción, preparada con ayuda de inteligencia artificial, se cotejó con el primer impreso. Se unieron renglones y columnas y se ajustaron algunas tildes antiguas a la pauta editorial. El aviso de otra ópera que aparece en la misma página no pertenece al artículo. El original de 1830 pertenece al patrimonio cultural común. Esta edición digital de Proyecto Fénix se puede copiar y difundir libremente.

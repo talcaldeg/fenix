@@ -1,0 +1,3 @@
+Andrés Bello publicó esta reseña de los *Romances históricos* de Ángel de Saavedra, duque de Rivas, en *El Araucano* n.º 595, el 14 de enero de 1842. Se edita el artículo de Bello, no el poemario.
+
+La transcripción, preparada con ayuda de inteligencia artificial, se cotejó con el facsímil. Se usó la reedición de 1850 para restituir letras ocultas por el pliegue del margen izquierdo de la primera columna. Se conserva la grafía del primer impreso donde es legible, incluso su uso de «y» en lugar de la «i» que presenta la reedición. Se unieron renglones y columnas y se ajustaron algunas tildes antiguas a la pauta editorial. El original de 1842 pertenece al patrimonio cultural común. Esta edición digital de Proyecto Fénix se puede copiar y difundir libremente.

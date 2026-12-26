@@ -1,0 +1,3 @@
+Este ensayo apareció al comienzo del primer número de la *Aurora de Chile*, el jueves 13 de febrero de 1812. Se reproduce el artículo original de Camilo Henríquez, separado de las noticias que siguen en el mismo periódico.
+
+La transcripción, preparada con ayuda de inteligencia artificial, se cotejó con las páginas 1 a 3 del ejemplar MC0005002. Se conservan las dos notas originales y la notación algebraica de Henríquez; se modernizan algunas grafías, tildes y signos. El original castellano de Camilo Henríquez pertenece al patrimonio cultural común. Esta edición digital de Proyecto Fénix se puede copiar y difundir libremente.

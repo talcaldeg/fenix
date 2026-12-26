@@ -1,0 +1,3 @@
+Este artículo de Andrés Bello apareció en Santiago en *El Araucano* n.º 94, el 30 de junio de 1832. Explica cómo los astrónomos clasificaban las estrellas por brillo, estimaban su distancia y estudiaban sus cambios de luz. Sus cifras y conjeturas corresponden a la astronomía de 1832.
+
+La transcripción, preparada con ayuda de inteligencia artificial, se cotejó con el primer impreso. Se unieron renglones y columnas y se ajustaron algunas tildes antiguas. Se conservó la grafía histórica del periódico. El original de 1832 pertenece al patrimonio cultural común. Esta edición digital de Proyecto Fénix se puede copiar y difundir libremente.
