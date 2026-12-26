@@ -77,6 +77,8 @@ Detente y avísale a tu usuario en cuanto falle uno de estos filtros:
    - enseñe algo contrario a la doctrina católica: salvación final de todos, modernismo,
      mística sin Iglesia o mezclada con otras religiones, tesis condenadas (un libro que estuvo
      en el Índice cuenta así);
+   - sea de un autor protestante y enseñe la fe de un modo contrario a la Iglesia católica
+     (tratados, devocionarios, sermones), aunque lleve un aviso;
    - cuente la historia de la Iglesia o de los santos desde una mirada que la desacredita.
    Una sátira, una novela de época o un ensayo político sirven si nada de lo anterior es su
    tono o su tesis. Si con eso dudas entre 4 y 5, no lo hagas: díselo a tu usuario en dos
