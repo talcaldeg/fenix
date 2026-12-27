@@ -21992,6 +21992,16 @@
    "portada": "img/portadas/raabe-vogelsang.jpg"
   },
   {
+   "id": "raabe-hoexter",
+   "idioma": "es",
+   "titulo": "Höxter y Corvey",
+   "autor": "Wilhelm Raabe",
+   "epub": "libros/raabe-hoexter.epub",
+   "bytes": 537330,
+   "sha": "8c40bb362c2be75cd72f831093ffe8d4e23192c8820a574398e9f9a733b5caf4",
+   "portada": "img/portadas/raabe-hoexter.jpg"
+  },
+  {
    "id": "raabe-schudderump",
    "idioma": "es",
    "titulo": "El Schüdderump",
