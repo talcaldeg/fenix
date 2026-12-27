@@ -6447,6 +6447,26 @@ window.FENIX = {
       parecidos: ["one-with-jesus", "marmion-vida-del-alma", "bernardo-amar-a-dios"]
     },
     {
+      id: "tanquerey-dogmas-piedad",
+      titulo: "Los dogmas generadores de la piedad",
+      autor: "Adolphe Tanquerey",
+      anio: "1926",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Adolphe Tanquerey, sacerdote francés y profesor de teología, explica cómo las verdades de la fe alimentan la oración y la vida de cada día. La Primera serie trata del Verbo encarnado, de la incorporación del cristiano a Cristo, de la gracia y de María; la Segunda, del sacerdocio de Jesús, de la participación de los sacerdotes y de los fieles, y del santo sacrificio de la Misa. Cada capítulo expone la doctrina y termina con sus consecuencias prácticas.", "en": "Adolphe Tanquerey, a French priest and professor of theology, explains how the truths of faith nourish prayer and daily life. The First Series deals with the Incarnate Word, the Christian's incorporation into Christ, grace and Mary; the Second, with the priesthood of Jesus, the share that priests and faithful have in it, and the holy sacrifice of the Mass. Each chapter sets out the doctrine and ends with its practical consequences."},
+      porque: {"es": "Para quien quiere rezar con más fundamento y entender qué significa ser miembro de Cristo. Paul de Jaegher lo cita, y desarrolla con orden de profesor la misma idea de «La vida de identificación con Cristo Jesús». Si buscas algo para hoy, empieza por el capítulo sobre la Misa.", "en": "For anyone who wants to pray on firmer ground and to understand what it means to be a member of Christ. Paul de Jaegher quotes it, and it develops with a teacher's order the same idea as “One with Jesus”. If you want something for today, start with the chapter on the Mass."},
+      imagen: {"src": "img/portadas/tanquerey-dogmas-piedad.jpg", "credito": {"es": "Juan de Juanes, «El Salvador con la Eucaristía», hacia 1545-1550 (Museo del Prado)", "en": "Juan de Juanes, «The Saviour with the Eucharist», about 1545-1550 (Museo del Prado)"}, "url": "https://commons.wikimedia.org/wiki/File:El_Salvador_con_la_Eucarist%C3%ADa_entre_Melquisedec_y_Aar%C3%B3n_(Museo_del_Prado).jpg"},
+      citas: [
+        "Siendo Jesús la cabeza de un Cuerpo Místico del que somos miembros, cuando Él ofrece el santo sacrificio por medio de sus sacerdotes, todos los cristianos lo ofrecen con Él.",
+        "Si no podemos romper de un solo golpe todas nuestras ataduras, intentemos al menos cada día romper una de ellas: Jesús nos ayudará a ello por la virtud de su sacrificio."
+      ],
+      archivos: {"epub": "libros/tanquerey-dogmas-piedad.epub", "pdf": "libros/tanquerey-dogmas-piedad.pdf"},
+      delibris: null,
+      editorial: {"es": "Traducción nueva de Proyecto Fénix, hecha directamente del francés de Les dogmes générateurs de la piété (4.ª edición, 1931), completa en sus dos series; cotejada con el original, con las citas bíblicas según la Biblia de Navarra y notas del editor; preparada con ayuda de inteligencia artificial, con nota de la edición. Edición al cuidado de Tomás Alcalde.", "en": "New Proyecto Fénix translation, made directly from the French of Les dogmes générateurs de la piété (4th edition, 1931), complete in its two series; checked against the original, with biblical quotations following the Navarre Bible and editor's notes; prepared with the help of artificial intelligence, with an edition note. Edited by Tomás Alcalde."},
+      parecidos: ["one-with-jesus", "eudes-vida-y-reino-de-jesus", "marmion-vida-del-alma"]
+    },
+    {
       id: "teresa-exclamaciones-del-alma-a-dios",
       titulo: "Exclamaciones del alma a Dios",
       autor: "Santa Teresa de Jesús",
