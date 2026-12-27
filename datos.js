@@ -59720,6 +59720,29 @@ window.FENIX = {
       parecidos: ["storm-immensee", "chamisso-la-maravillosa-historia-de-peter-schlemihl", "stifter-el-solteron"]
     },
     {
+      id: "raabe-hoexter",
+      titulo: "Höxter y Corvey",
+      autor: "Wilhelm Raabe",
+      anio: "1875",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Diciembre de 1673. Los franceses acaban de irse de Höxter, a orillas del Weser, y dejan una ciudad en ruinas, con hambre y con rabia. Esa misma noche los católicos apedrean la casa del pastor luterano, los luteranos la de los frailes, y después todos juntos caen sobre los judíos. Frente al tumulto quedan un monje benedictino que en su juventud fue soldado y un estudiante expulsado de la universidad que recita a Horacio. En la casa de una anciana judía, un viejo guante bordado les devuelve a ella y al monje el recuerdo de un mismo muchacho muerto en la guerra.", "en": "December 1673. The French have just left Höxter, on the river Weser, and leave behind a town in ruins, hungry and enraged. That same night the Catholics stone the Lutheran pastor’s house, the Lutherans stone the friars’, and then all of them together fall upon the Jews. Against the riot stand a Benedictine monk who was a soldier in his youth and a student expelled from the university who recites Horace. In the house of an old Jewish woman, a worn embroidered glove brings back to her and to the monk the memory of the same young man, killed in the war."},
+      porque: {"es": "Es una novela breve que en una sola noche pasa de la comedia a la emoción más honda, y no hemos hallado otra traducción al español. Muestra cómo el odio busca siempre al más débil, y cómo bastan dos personas decentes para hacerle frente. Te vas a reír con el estudiante y con el cillerero de la abadía, y no vas a olvidar la pregunta que la anciana le hace al monje: si encontró la paz. Ten en cuenta que muestra con crudeza la violencia contra los judíos, que el autor condena.", "en": "It is a short novel that in a single night moves from comedy to the deepest feeling, and we have found no other Spanish translation. It shows how hatred always looks for the weakest, and how two decent people are enough to stand up to it. You will laugh with the student and with the abbey’s cellarer, and you will not forget the question the old woman asks the monk: whether he has found peace. Bear in mind that it shows violence against the Jews in harsh terms, which the author condemns."},
+      imagen: {"src": "img/portadas/raabe-hoexter.jpg", "credito": {"es": "Egbert van der Poel, «Un incendio de noche», siglo XVII (detalle)", "en": "Egbert van der Poel, “A Fire at Night”, 17th century (detail)"}, "url": "https://commons.wikimedia.org/wiki/File:A_Fire_at_Night_(Egbert_van_der_Poel).jpg"},
+      citas: [
+        "Todos en este mundo malvado somos como niños a quienes se enseña a escribir y a quienes el maestro lleva la mano.",
+        "Son tiempos en que el hombre acepta lo peor como lo más corriente.",
+        "Señor, Señor, Dios mío, ¿cuándo vendrá la paz a tu pobre mundo?",
+        "Cuando las riadas se han retirado, el lodo queda todavía mucho tiempo colgando de los arbustos y cubriendo prados y campos, y hace falta más de una lluvia clara y de un sol sereno para librar de nuevo a la tierra de la desolación."
+      ],
+      archivos: {"epub": "libros/raabe-hoexter.epub", "pdf": "libros/raabe-hoexter.pdf"},
+      fuente: {"texto": "Texto alemán de Höxter und Corvey, según Project Gutenberg (dominio público)", "url": "https://www.gutenberg.org/ebooks/50444"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/hoxter-und-corvey"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original alemán, íntegra, con notas que señalan las citas y alusiones. Preparada con ayuda de inteligencia artificial y cotejada con el texto alemán.", "en": "A Proyecto Fénix translation made directly from the German original, complete, with notes identifying quotations and allusions. Prepared with the help of artificial intelligence and checked against the German text."},
+      parecidos: ["raabe-schudderump", "raabe-vogelsang", "manzoni-los-novios"]
+    },
+    {
       id: "raabe-schudderump",
       titulo: "El Schüdderump",
       autor: "Wilhelm Raabe",

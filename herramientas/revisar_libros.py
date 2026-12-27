@@ -115,6 +115,8 @@ def mal_formado(t: str) -> str:
 # el «Yo» como concepto, latín en redonda, un apellido. Van literales y por libro para que la regla
 # general no se afloje; lo que no está aquí se sigue rechazando.
 MAYUSCULA_VISTA = {
+    # Raabe, 27-dic-2026: tratamientos del obispo y el duque, y su plural mayestático.
+    "raabe-hoexter": ("Su Gracia", "Su Dilección", "Su Nobilísima Señoría", "cuanto Nos", "somos Nos"),
     # Lote del correo, 26-dic-2026: «Su Gracia» es tratamiento (duque), como «Su Majestad», y «How He
     # Undid Me» es un título en inglés.
     "chesterton-magia": ("Su Gracia",),

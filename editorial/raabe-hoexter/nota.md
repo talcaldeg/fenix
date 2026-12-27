@@ -1,0 +1,5 @@
+Esta traducción de Proyecto Fénix parte del texto alemán de *Höxter und Corvey*, de Wilhelm Raabe, según la edición digital de Project Gutenberg, cotejada con la de Projekt Gutenberg-DE. El propio narrador fecha el comienzo de su relato el 23 de noviembre de 1873, doscientos años después de los hechos. No hemos hallado ninguna traducción anterior al español.
+
+El texto se traduce íntegro. El estudiante Lambert Tewes recita a Horacio en versiones burlescas y rimadas, que Raabe hace malas a propósito; las de esta edición buscan el mismo efecto y no son traducciones fieles del poeta latino. Los pasajes en latín y en francés se dejan como están, con su traducción en nota cuando el relato no la da. Las rayas sueltas que el autor pone al final de algunos párrafos, como pausa, se omiten, porque el castellano no las usa. Las notas que empiezan con «N. del E.» son de esta edición.
+
+La traducción se preparó con asistencia de inteligencia artificial y se cotejó con el original alemán. El texto de Wilhelm Raabe es de dominio público. La traducción de Proyecto Fénix se publica con licencia CC BY-NC-SA 4.0.
