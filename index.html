@@ -742,8 +742,8 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
             <a class="ir" id="heroApp" href="#app" data-i18n="hero.app">Descargar la app</a>
           </div>
           <div class="cifras">
-            <div><b id="cLibros">3445</b><span data-i18n="hero.cLibros">libros en el catálogo</span></div>
-            <div><b id="cCitas">10659</b><span data-i18n="hero.cCitas">citas escogidas</span></div>
+            <div><b id="cLibros">3.445</b><span data-i18n="hero.cLibros">libros en el catálogo</span></div>
+            <div><b id="cCitas">10.659</b><span data-i18n="hero.cCitas">citas escogidas</span></div>
             <div><b aria-hidden="true">✓</b><span data-i18n="hero.cPublicidad">Sin publicidad ni registro</span></div>
           </div>
         </div>
@@ -1336,6 +1336,8 @@ function iniciar(){
   $$("[data-i18n]").forEach(el => originales[el.dataset.i18n] = el.textContent);
   $$("[data-i18n-ph]").forEach(el => originales[el.dataset.i18nPh] = el.placeholder);
   const t = k => (T[lang] && T[lang][k]) || T.es[k] || originales[k] || k;
+  // Miles con punto en español y coma en inglés, también con 4 cifras (toLocaleString en español no separa 3292).
+  const miles = n => String(n).replace(/\B(?=(\d{3})+$)/g, lang === "en" ? "," : ".");
 
   function aplicarIdioma(){
     document.documentElement.lang = lang;
@@ -1624,7 +1626,7 @@ function iniciar(){
     const cab = cuadros ? "" : cabecera();
     cat.classList.toggle("cuadros", cuadros);
     cat.innerHTML = !total ? "" : (con.length ? cab + bloque(con) : "")
-      + (sin.length ? `<details class="sin-epub-grupo"${abierto ? " open" : ""}><summary>${esc(t("x.sinEpub").replace("{n}", sin.length))}</summary>${con.length ? "" : cab}<div role="list">${abierto ? bloque(sin) : ""}</div></details>` : "");
+      + (sin.length ? `<details class="sin-epub-grupo"${abierto ? " open" : ""}><summary>${esc(t("x.sinEpub").replace("{n}", miles(sin.length)))}</summary>${con.length ? "" : cab}<div role="list">${abierto ? bloque(sin) : ""}</div></details>` : "");
     const grupo = $("#catalogo > .sin-epub-grupo");
     if (con.length > PRIMERO) seguir(con, cat, grupo);
     if (grupo){
@@ -1638,7 +1640,7 @@ function iniciar(){
     }
     cat.hidden = !total;
     $("#sinResultados").hidden = total > 0;
-    $("#fCuenta").textContent = !total ? "" : total === 1 ? t("bib.cuenta1") : t("bib.cuenta").replace("{n}", total);
+    $("#fCuenta").textContent = !total ? "" : total === 1 ? t("bib.cuenta1") : t("bib.cuenta").replace("{n}", miles(total));
   }
   function pintarRecomendados(){
     // En el inicio solo va lo que tiene EPUB; lo demás sigue en la biblioteca.
@@ -1710,8 +1712,8 @@ function iniciar(){
   function pintarInicio(){
     const ls = libros();
     $(".hero .fondo").setAttribute("aria-label", lang === "es" ? "Ave fénix que renace de sus cenizas" : t("hero.imagen"));
-    $("#cLibros").textContent = ls.length;
-    $("#cCitas").textContent = ls.filter(l => l.idioma === lang).reduce((n, l) => n + (l.nCitas || 0), 0);  // las de todas las fichas (nCitas: datos-lista.js)
+    $("#cLibros").textContent = miles(ls.length);
+    $("#cCitas").textContent = miles(ls.filter(l => l.idioma === lang).reduce((n, l) => n + (l.nCitas || 0), 0));  // las de todas las fichas (nCitas: datos-lista.js)
     // Cada acceso con un cuadro distinto: no se repite una imagen ya usada en otro.
     const usadas = new Set();
     const fondo = l => { if (!l || !l.imagen) return ""; usadas.add(l.imagen.src); return ` data-fondo="${esc(webp(cuadro(l.imagen.src), "medio"))}"`; };
@@ -1719,7 +1721,7 @@ function iniciar(){
     const cats = ["lectura","novela","teatro","poesia","ensayo"].map(c => {
       const xs = ls.filter(l => l.categoria === c);
       if (!xs.length) return "";
-      return `<a class="acceso ${c}" href="#biblioteca" data-cat="${c}"${fondo(conImagen(xs))}><b>${esc(categoria(c))}</b><span>${xs.length} ${esc(t(xs.length === 1 ? "x.libro" : "x.libros"))}</span></a>`;
+      return `<a class="acceso ${c}" href="#biblioteca" data-cat="${c}"${fondo(conImagen(xs))}><b>${esc(categoria(c))}</b><span>${miles(xs.length)} ${esc(t(xs.length === 1 ? "x.libro" : "x.libros"))}</span></a>`;
     });
     const propias = ls.filter(l => l.editorial);
     // Con las 5 categorías, Citas completa la grilla (de 3 y de 2 columnas sin hueco).
@@ -2123,7 +2125,7 @@ function iniciar(){
       if (!x.texto) x.texto = sinTildes(x.c + " " + x.l.titulo + " " + x.l.autor);
       return x.texto.includes(q);
     }));
-    $("#cCuenta").textContent = cs.length === 1 ? t("cit.cuenta1") : t("cit.cuenta").replace("{n}", cs.length);
+    $("#cCuenta").textContent = cs.length === 1 ? t("cit.cuenta1") : t("cit.cuenta").replace("{n}", miles(cs.length));
     // Por tramos (12-dic-2026): las primeras al tiro y el resto en cuadros siguientes, para que miles de
     // citas no congelen el celular; escribir en el buscador corta los tramos de la búsqueda anterior.
     const html = ({ c, l }) => `<a class="cita" role="listitem" href="${esc(rutaLibro(l))}">${miniatura(l)}

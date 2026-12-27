@@ -1380,9 +1380,10 @@ if (!reBanda.test(conJsonld)) throw new Error("index.html no tiene la banda #cam
 // La portada en español ya muestra sus cifras mientras llega el catálogo interactivo.
 const inicioEs = D.libros.map(l => vista(l, "es")).filter(l => visibleEn(l, "es"));
 const citasEs = inicioEs.reduce((n, l) => n + (l.idioma === "es" ? (l.citas || []).length : 0), 0);
+const miles = n => String(n).replace(/\B(?=(\d{3})+$)/g, ".");  // igual que miles() de index.html
 const indexNuevo = conJsonld.replace(reBanda, `$1 data-hasta="${CAMPANA_HASTA}" data-libros="${CAMPANA_LIBROS.join(",")}">$2${CAMPANA_URL}$3`)
-  .replace(/<b id="cLibros">\d*<\/b>/, `<b id="cLibros">${inicioEs.length}</b>`)
-  .replace(/<b id="cCitas">\d*<\/b>/, `<b id="cCitas">${citasEs}</b>`);
+  .replace(/<b id="cLibros">[\d.]*<\/b>/, `<b id="cLibros">${miles(inicioEs.length)}</b>`)
+  .replace(/<b id="cCitas">[\d.]*<\/b>/, `<b id="cCitas">${miles(citasEs)}</b>`);
 if (escribirSiCambia("index.html", indexNuevo)) cambiadas.add(SITIO);
 
 // Los comentarios ya no se imprimen ni se copian a comentarios/<id>.json (viven en la Google Sheet): se borra lo viejo.

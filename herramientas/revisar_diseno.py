@@ -597,6 +597,8 @@ def revisar(raiz, capturas=None, parte=None):
                                   f"(terminan en {round(r['cifras'])}px, la ventana mide {h}px)")
                 if not all(r["numeros"]):
                     fallas.append(f"{donde}: cifras del hero vacías {r['numeros']}")
+                if any(re.search(r"\d{4}", x) for x in r["numeros"]):
+                    fallas.append(f"{donde}: cifras del hero sin separador de miles {r['numeros']}")
                 if w > 760 and r["barra"] > ALTO_BARRA:
                     fallas.append(f"{donde}: la barra de arriba mide {round(r['barra'])}px (el menú no cabe en una línea)")
                 if capturas:
