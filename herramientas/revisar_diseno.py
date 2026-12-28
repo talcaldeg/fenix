@@ -991,9 +991,8 @@ def revisar(raiz, capturas=None, parte=None):
             grandes = pg2.evaluate("() => [...document.querySelectorAll('.libro .etq')].filter(e => e.offsetHeight > 30 || e.offsetWidth > 220).map(e => e.textContent.trim()).slice(0, 3)")
             if grandes:
                 fallas.append(f"etiquetas ({esquema}): etiqueta de tarjeta desproporcionada: {grandes}")
-            # Auditoría de color, 20-nov-2026: el hero era un negro frío (#0f0d10) en una paleta cálida, y de noche
-            # EPUB y «Recomendado» iban los dos en dorado. Hero cálido (rojo > azul) y cada
-            # etiqueta de su color.
+            # Auditoría de color, 20-nov-2026: el hero era un negro frío (#0f0d10) en una paleta cálida,.
+            # Hero cálido (rojo > azul).
             if not pg2.evaluate("() => { const m = getComputedStyle(document.querySelector('.hero')).backgroundColor.match(/\\d+/g).map(Number); return m[0] > m[2]; }"):
                 fallas.append(f"hero ({esquema}): el fondo del hero es frío; va en negro cálido como el resto de la paleta")
             # Él, 2-dic-2026: «Novedades» como en Netflix. Fila de 4 en el inicio con las fechas de git
@@ -1007,16 +1006,15 @@ def revisar(raiz, capturas=None, parte=None):
                 return malas.length ? 'cinta «Nuevo» desproporcionada o fuera de su portada' : ''; }""")
             if nov:
                 fallas.append(f"novedades ({esquema}): {nov}")
-            pg2.goto(base + "#biblioteca")  # las filas de la biblioteca traen las dos etiquetas
+            pg2.goto(base + "#biblioteca")  # las filas de la biblioteca traen sus etiquetas
             esperar_red(pg2)
             pg2.wait_for_timeout(300)
-            colores = pg2.evaluate("""() => { const c = s => { const e = document.querySelector(s); return e ? getComputedStyle(e) : null; };
-                const ep = c('.etq.epub'), se = c('.etq.sello');
-                return ep && se ? [ep.backgroundColor, se.color] : null; }""")
-            if not colores:
-                fallas.append(f"etiquetas ({esquema}): la biblioteca no muestra EPUB y «Recomendado»")
-            elif len(set(colores)) < 2:
-                fallas.append(f"etiquetas ({esquema}): EPUB y «Recomendado» comparten color: {colores}")
+            # Él, 28-dic-2026: casi todos los libros tienen EPUB, así que la etiqueta «EPUB» sobraba.
+            etqs = pg2.evaluate("() => [...document.querySelectorAll('.libro .etq, .fila .etq')].map(e => e.textContent.trim())")
+            if any("EPUB" in e.upper() for e in etqs):
+                fallas.append(f"etiquetas ({esquema}): volvió la etiqueta «EPUB» a los libros")
+            if not any("Recomendado" in e for e in etqs):
+                fallas.append(f"etiquetas ({esquema}): la biblioteca no muestra «Recomendado»")
             pg2.goto(base + "?l=en")
             esperar_red(pg2)
             pg2.wait_for_timeout(300)

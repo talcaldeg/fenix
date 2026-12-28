@@ -63,9 +63,8 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
     color-scheme: light dark;
     --bg:#f6f0e1; --bg2:#ede4cf; --card:#fbf7ec; --line:#dccfb3; --ink:#1e2230; --muted:#5a4c3e;
     --vino:#7a1f2b; --oro:#7a5a14; --acento:#7a1f2b; --acento-ink:#fbf3e2; --chip:#ebe0c8;
-    /* Etiquetas de tarjeta: EPUB lleno y «Recomendado» con filete de --oro, cada una de su
-       color, de día y de noche (de noche el EPUB va en pergamino: todo en dorado no dejaba ver cuál era cuál). */
-    --epub:var(--acento); --epub-ink:var(--acento-ink);
+    /* Etiquetas de tarjeta: «Recomendado» con filete de --oro, cada una de su
+       color, de día y de noche. */
     --ok:#2f6b3a; --sombra:0 1px 2px rgba(60,40,20,.12), 0 10px 24px -12px rgba(60,40,20,.35);
     --c-lectura:#6b1d24; --c-oracion:#2c4a6e; --c-novela:#3f5a2e;
     --c-teatro:#5a3a6b; --c-poesia:#7a4a1f; --c-ensayo:#3d4a52;
@@ -96,7 +95,6 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
     :root:not([data-theme="light"]){
       --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
       --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
-    --epub:#d8c6a0; --epub-ink:#1b1206;
       --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
       --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
       --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
@@ -109,7 +107,6 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
   :root[data-theme="dark"]{
     --bg:#1b1410; --bg2:#211913; --card:#241a14; --line:#3d2f24; --ink:#ece2cc; --muted:#b8a98a;
     --vino:#d4875a; --oro:#d9a441; --acento:#d9a441; --acento-ink:#1b1206; --chip:#30241b;
-    --epub:#d8c6a0; --epub-ink:#1b1206;
     --ok:#7cc48a; --sombra:0 8px 24px -10px rgba(0,0,0,.6);
     --c-lectura:#8a2a33; --c-oracion:#33557f; --c-novela:#4b6b37;
     --c-teatro:#704a85; --c-poesia:#946027; --c-ensayo:#4d5d67;
@@ -471,11 +468,10 @@ new MutationObserver(function(){var bg=r.dataset.theme&&getComputedStyle(r).getP
   .exclusivo .acciones{display:flex; gap:8px; flex-wrap:wrap}
   .exclusivo .datos{margin:20px 0 0; font-size:14px; color:var(--muted)}
   @media (max-width:600px){.exclusivo{padding:18px} .exclusivo h2{font-size:25px} .exclusivo .tomos{grid-template-columns:1fr} .exclusivo .tomo{grid-template-columns:96px 1fr} .exclusivo .portada{width:96px}}
-  /* EPUB primero: su etiqueta resalta y lo que no lo tiene queda atenuado y plegado al final del catálogo. */
-  .etq.epub{background:var(--epub); color:var(--epub-ink); font-weight:700; letter-spacing:.03em}
+  /* EPUB primero: lo que no lo tiene queda atenuado y plegado al final del catálogo. */
   /* Siglas (EPUB, PDF) en versalitas, como se componen en un libro: en Garamond las mayúsculas plenas ensanchaban
      la etiqueta y partían la fila en dos líneas. */
-  .etq.epub, .etq.fmt{font-variant-caps:all-small-caps; letter-spacing:.06em}
+  .etq.fmt{font-variant-caps:all-small-caps; letter-spacing:.06em}
   .etq.sello{background:transparent; border:1.5px solid var(--oro); color:var(--oro); font-weight:700; padding:1px 8px; font-size:12.5px; white-space:nowrap}
   .libro.fenix{border:2px solid var(--oro)}
   /* Se atenúa la imagen, no el texto: así el texto conserva un contraste de 4,5:1 o más. */
@@ -1294,7 +1290,7 @@ function iniciar(){
       "oh.rezar":"Pray the prayer →","oh.verLibro":"See the book →","oh.verLibro2":"See the book →","oh.verLibro3":"See the book →","oh.verLibro4":"See the book →","oh.verOracion":"Read the prayer →",
       "bib.titulo":"Library","bib.buscar":"Search title or author","bib.todas":"All categories","bib.idiomas":"All languages","bib.formatos":"Any format","bib.soloComprar":"Purchase only","bib.enLinea":"Read online",
       "bib.noLeidos":"Not read","bib.limpiar":"Clear filters","pie2":"Catalogue updated on","pie.auspicio":"Sponsored by","pie.instalar":"Install as an app","pie.iphone":"On iPhone, install Fénix with Share › Add to Home Screen","bib.favoritos":"Favourites","bib.vacio":"No books match those filters.","bib.leyendaMoral":"Moral rating taken from","bib.leyendaMoral2":" (a review site; not an official judgement of the Church): from 1 to 6 circles; 6 means «No drawbacks» and the fewer the circles, the more caution the reading calls for. Each book's level is explained on its page.",
-      "l.libro":"Book","l.datos":"Category · format","l.moral":"Moral rating (Delibris)","x.moral":"Moral rating","x.sinDelibris":"Not rated by Delibris","x.de":"of","x.portada":"Cover","x.dominioPublico":"public domain, Wikimedia Commons","bib.nota":"Read marks and favourites are stored only in this browser.",
+      "l.libro":"Book","l.datos":"Category","l.moral":"Moral rating (Delibris)","x.moral":"Moral rating","x.sinDelibris":"Not rated by Delibris","x.de":"of","x.portada":"Cover","x.dominioPublico":"public domain, Wikimedia Commons","bib.nota":"Read marks and favourites are stored only in this browser.",
       "cat.lectura":"Spiritual reading","cat.oracion":"Prayer","cat.novela":"Novels","cat.teatro":"Drama","cat.poesia":"Poetry","cat.ensayo":"Essays and history","idioma.es":"Spanish","idioma.en":"English","idioma.otro":"Other",
       "or.titulo":"Prayers",
       "sal.titulo":"Which book would you like to save?","sal.lede":"Fénix exists so that good books are not lost. Tell us which one you would like to see here: we will look for it, check its rights and, if possible, publish it.",
@@ -1321,7 +1317,7 @@ function iniciar(){
       "x.edFenix":"Edición Fénix","x.preparado":"Preparado por","x.paginaLibro":"Página de este libro (para compartir)","x.preventa":"Este libro está en preventa impresa","x.preventaTexto":"Forma parte de la Colección Fénix en papel. Resérvalo en Catapultame hasta el {d}; el despacho está incluido y es solo dentro de Chile.","x.preventaBoton":"Reservar en Catapultame",
       "x.ayuda":"¿Cuál elegir? El PDF se abre directo en el navegador, en cualquier celular o computador. El EPUB queda en Descargas y se lee con una aplicación de lectura (Google Play Libros en Android, Libros en iPhone, Kindle o Kobo), que deja agrandar la letra.",
       "acc.citas":"Frases de nuestras ediciones","x.libros":"libros","x.libro":"libro",
-      "l.libro":"Libro","l.datos":"Categoría · formato","l.moral":"Valoración moral (Delibris)","x.moral":"Valoración moral","x.sinDelibris":"Sin valoración en Delibris","x.de":"de","x.portada":"Portada","x.dominioPublico":"dominio público, Wikimedia Commons",
+      "l.libro":"Libro","l.datos":"Categoría","l.moral":"Valoración moral (Delibris)","x.moral":"Valoración moral","x.sinDelibris":"Sin valoración en Delibris","x.de":"de","x.portada":"Portada","x.dominioPublico":"dominio público, Wikimedia Commons",
       "x.comentarios":"Comentarios","x.sinComentarios":"Todavía no hay comentarios. Sé el primero en contar qué te dejó este libro.","x.tuNombre":"Tu nombre (opcional)","x.tuNombrePh":"Si lo dejas en blanco, dice Anónimo","x.tuComentario":"Tu comentario","x.publicarCom":"Enviar comentario","x.comentarioOk":"¡Gracias! Tu comentario ya está publicado.","x.cargandoCom":"Cargando comentarios…","x.anonimo":"Anónimo","x.comentarioNota":"No necesitas iniciar sesión. Tu comentario se publica de inmediato; quitamos los que ofendan.",
       "x.fuente":"Fuente","x.enviando":"Enviando…","x.enviado":"¡Gracias! Recibimos tu mensaje.","x.fallo":"No se pudo enviar. Inténtalo de nuevo en un momento.","enc.pesado":"El .zip pesa más de 6 MB: mándalo por correo a talcaldeg@gmail.com o pega un enlace de Drive.","enc.faltaZip":"Adjunta el .zip o pega el enlace.","x.verIn":"Ver en",
       "enc.prompt":"Quiero preparar un libro para Proyecto Fénix, una biblioteca gratuita de buenos libros (https://talcaldeg.github.io/fenix/). Lee entero y sigue al pie de la letra https://raw.githubusercontent.com/talcaldeg/fenix/main/editorial/ENCUADERNAR.md (si no puedes abrir enlaces, clona https://github.com/talcaldeg/fenix y lee editorial/ENCUADERNAR.md).",
@@ -1433,7 +1429,7 @@ function iniciar(){
   const descargable = l => Object.keys(archivosEn(l)).length > 0 || externosEn(l).length > 0;
   const formatos = l => [...Object.keys(archivosEn(l)), ...externosEn(l).map(e => e.formato)];
   const etqFormato = f => f === "web" ? t("x.web") : f.toUpperCase();
-  // EPUB manda: su etiqueta va aparte y resaltada; el orden pone primero los libros de la
+  // EPUB manda: el orden pone primero los libros de la
   // editorial Fénix (`editorial` en datos.js; entre ellos, los del sello en su orden), luego el
   // sello Fénix (recomendadosFenix, en su orden), después lo que tiene EPUB y al final el resto.
   const tieneEpub = l => formatos(l).includes("epub");
@@ -1443,13 +1439,12 @@ function iniciar(){
   const editorialPrimero = xs => [...xs.filter(l => l.editorial), ...xs.filter(l => !l.editorial)];
   const ordenar = xs => xs.map(l => ({ l, p: prioridad(l) })).sort((a, b) => a.p - b.p).map(x => x.l);
   const claseLibro = l => (esFenix(l) ? " fenix" : "") + (!tieneEpub(l) && !esFenix(l) ? " sin-epub" : "");
-  // `uno`: la tarjeta lleva una sola etiqueta de formato (EPUB si lo tiene; si no, los demás juntos).
-  function etqsFormato(l, uno){
+  // Casi todo el catálogo tiene EPUB: decirlo en cada libro no informa (28-dic-2026). La etiqueta de
+  // formato queda solo para la excepción, el libro sin EPUB (en línea, PDF o para comprar).
+  function etqsFormato(l){
     const fm = [...new Set(formatos(l))];
     if (!fm.length) return `<span class="etq">${esc(t("x.comprar"))}</span>`;
-    const otros = fm.filter(f => f !== "epub").map(etqFormato);
-    if (uno && fm.includes("epub")) return `<span class="etq epub">EPUB</span>`;
-    return (fm.includes("epub") ? `<span class="etq epub">EPUB</span>` : "") + (otros.length ? `<span class="etq fmt">${otros.join(" · ")}</span>` : "");
+    return fm.includes("epub") ? "" : `<span class="etq fmt">${fm.map(etqFormato).join(" · ")}</span>`;
   }
   // En tarjetas y filas va la versión corta, que cabe a 390 px; la ficha lleva el sello entero.
   const sello = (l, entero) => esFenix(l) ? `<span class="etq sello" title="${esc(t("x.sello"))}">✦ ${esc(t(entero ? "x.sello" : "x.selloCorto"))}</span>` : "";
@@ -1510,7 +1505,7 @@ function iniciar(){
     + (favoritos[id] ? '<span class="fav" title="' + esc(t("x.fav")) + '">★</span>' : "");
   function tarjeta(l){
     return `<article class="libro${claseLibro(l)}" data-id="${esc(l.id)}" tabindex="0">${portada(l).replace(/<\/div>$/, cintaNuevo(l) + "</div>")}
-      <div class="pie"><div class="tl"><span class="tt">${esc(l.titulo)}</span><span class="au">${esc(l.autor)}</span></div>${etqExclusivo(l)}${sello(l)}${etqsFormato(l, true)}<span class="etq">${esc(categoria(l.categoria))}</span>
+      <div class="pie"><div class="tl"><span class="tt">${esc(l.titulo)}</span><span class="au">${esc(l.autor)}</span></div>${etqExclusivo(l)}${sello(l)}${etqsFormato(l)}<span class="etq">${esc(categoria(l.categoria))}</span>
       ${marcas(l.id)}</div></article>`;
   }
 
