@@ -1822,6 +1822,16 @@
    "portada": "img/portadas/eudes-vida-y-reino-de-jesus.jpg"
   },
   {
+   "id": "tanquerey-dogmas-piedad",
+   "idioma": "es",
+   "titulo": "Los dogmas generadores de la piedad",
+   "autor": "Adolphe Tanquerey",
+   "epub": "libros/tanquerey-dogmas-piedad.epub",
+   "bytes": 532591,
+   "sha": "1d914e03a824af24ceba127ef8f7920e3a72d1beada7a5835514da3c520ac2d4",
+   "portada": "img/portadas/tanquerey-dogmas-piedad.jpg"
+  },
+  {
    "id": "teresa-exclamaciones-del-alma-a-dios",
    "idioma": "es",
    "titulo": "Exclamaciones del alma a Dios",
