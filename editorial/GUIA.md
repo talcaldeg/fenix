@@ -257,6 +257,15 @@ uno.
     de un nombre dice de dónde viene; un personaje lleva un solo nombre en el libro («Abrahán», salvo
     dentro de una cita bíblica); una norma de la Iglesia lleva nota con el canon.
 
+43. **Hilo que exagera, insinúa o atribuye mal** (*Otro Cristo*, caps. 3 a 5; reporte del 28-dic-2026).
+    Un superlativo sobre un santo («quien más lo vivió», dicho de san Pablo) es falso: el primero es
+    Cristo, y no se comparan los santos entre sí. Quien habla se nombra («San Pablo lo reconoce de sí
+    mismo»), no se insinúa. La vida cristiana no se cuenta desde el esfuerzo, sino desde la gracia que
+    alcanza primero y la respuesta que ella sostiene (CEC 2001-2002). Fuera la frase cortante que no se
+    entiende sola («Nada nuevo en la Iglesia», «Lo que cuesta no vale por sí solo»). Una expresión
+    tomada de un autor («humanidad de añadidura») lleva comillas y nota también en el hilo, y somos
+    miembros del Cuerpo, no «de la Cabeza».
+
 ## Glosario
 
 Historia de un alma: le bon Dieu → el buen Dios; Jésus → Jesús; ma Mère → Madre mía; la petite

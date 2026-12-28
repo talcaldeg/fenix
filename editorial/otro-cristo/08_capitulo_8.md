@@ -10,7 +10,7 @@ Es un don que se recibe: «a cuantos le recibieron les dio la potestad de ser hi
 
 Esto lo obra el Espíritu, y a nosotros nos toca dejarnos guiar. «Porque los que son guiados por el Espíritu de Dios, éstos son hijos de Dios. Porque no recibieron un espíritu de esclavitud para estar de nuevo bajo el temor, sino que recibieron un Espíritu de hijos de adopción, en el que clamamos: “¡Abbá, Padre!” Pues el Espíritu mismo da testimonio junto con nuestro espíritu de que somos hijos de Dios»[^c8-6]. Y lo primero que hace ese Espíritu es lo que dijimos: «La primera obra en nosotros de ese Espíritu creador y santificador es transformarnos a semejanza del Hijo de Dios y hacernos vivir una vida conforme a nuestra filiación divina»[^c8-7].
 
-La herencia llega con el Hijo, y por el mismo camino que Él: «Y si somos hijos, también herederos: herederos de Dios, coherederos de Cristo; con tal de que padezcamos con Él, para ser con Él también glorificados»[^c8-8]. Por eso la filiación no nos deja quietos.
+La herencia llega con el Hijo, y por el mismo camino que Él: «Y si somos hijos, también herederos: herederos de Dios, coherederos de Cristo; con tal de que padezcamos con Él, para ser con Él también glorificados»[^c8-8]. Por eso la filiación pide también seguir a Cristo en su cruz.
 
 ### El Padre nos mira
 

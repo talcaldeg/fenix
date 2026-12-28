@@ -1,6 +1,6 @@
 ## Práctica
 
-Nada de lo anterior empieza en nosotros: la gracia va primero, y lo que sigue no la reemplaza, la acoge. Por eso los propósitos son pocos, y caben en uno: «estos propósitos, en su aparente multiplicidad, se funden en una vida muy unida, muy sencilla. Todos, desde puntos de vista diversos, encierran una misma idea, un mismo sentimiento: el deseo ardiente de hacer vivir y reinar a Jesús en nosotros en todas las circunstancias de nuestra vida»[^c9-1]. Lo hacemos con Él, y no sin nosotros.
+Nada de lo anterior empieza en nosotros: la iniciativa es siempre de la gracia, y lo que sigue no la reemplaza, la acoge. Por eso los propósitos son pocos, y caben en uno: «estos propósitos, en su aparente multiplicidad, se funden en una vida muy unida, muy sencilla. Todos, desde puntos de vista diversos, encierran una misma idea, un mismo sentimiento: el deseo ardiente de hacer vivir y reinar a Jesús en nosotros en todas las circunstancias de nuestra vida»[^c9-1]. Lo hacemos con Él, y no sin nosotros.
 
 ### Al comenzar el día
 

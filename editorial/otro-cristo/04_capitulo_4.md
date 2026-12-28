@@ -1,10 +1,10 @@
 ## Capítulo 4. Ya no vivo yo
 
-Para quien lo vivió, todo se reducía a una sola cosa: «Porque para mí, el vivir es Cristo, y el morir una ganancia»[^c4-1]. Y lo que se dijo de uno se pide a todos: «Tengan entre ustedes los mismos sentimientos que tuvo Cristo Jesús»[^c4-2]. No es imitarlo de lejos. Dios lo quiso así desde siempre: «a los que de antemano eligió también predestinó para que lleguen a ser conformes con la imagen de su Hijo, a fin de que Él sea primogénito entre muchos hermanos»[^c4-3].
+San Pablo lo resume en pocas palabras: «Porque para mí, el vivir es Cristo, y el morir una ganancia»[^c4-1]. Y lo que dice de sí mismo lo pide a todos: «Tengan entre ustedes los mismos sentimientos que tuvo Cristo Jesús»[^c4-2]. No es imitarlo de lejos. Dios lo quiso así desde siempre: «a los que de antemano eligió también predestinó para que lleguen a ser conformes con la imagen de su Hijo, a fin de que Él sea primogénito entre muchos hermanos»[^c4-3].
 
 ### Es Cristo quien vive
 
-¿Qué quiere decir que ya no vivimos nosotros, sino Cristo en nosotros? No que el yo desaparezca. «“Vivo”, es decir, ejerzo mi actividad humana y personal; “o más bien no, es Cristo quien vive en mí”: es Cristo quien vive, porque el principio en que se funda toda mi actividad propia, toda mi vida personal, es la gracia de Cristo»[^c4-4]. Seguimos obrando, y libres; lo que cambia es de dónde nos viene la vida. Eso es lo que Él busca: «Cristo, al darse al alma, quiere ser en ella, por su gracia y la acción de su Espíritu, el principio de toda su actividad interior»[^c4-5]. Y quien la gobierna por dentro no es una idea, sino una Persona: «Así como dirigió al hombre en Jesús, desde el primer hasta el último día de su vida mortal, e inspiró su pensamiento y su amor, el Espíritu Santo se hace nuestro gobernador y preside en nosotros nuestra transformación sobrenatural»[^c4-6]. Es una obra que no termina en un día: «Todos nosotros, que con el rostro descubierto reflejamos como en un espejo la gloria del Señor, vamos siendo transformados en su misma imagen, cada vez más gloriosos, conforme obra en nosotros el Espíritu del Señor»[^c4-7].
+¿Qué quiere decir que ya no vivimos nosotros, sino Cristo en nosotros? No que el yo desaparezca. «“Vivo”, es decir, ejerzo mi actividad humana y personal; “o más bien no, es Cristo quien vive en mí”: es Cristo quien vive, porque el principio en que se funda toda mi actividad propia, toda mi vida personal, es la gracia de Cristo»[^c4-4]. La gracia no anula nuestra libertad: por ella, el Espíritu Santo hace de nosotros «colaboradores libres de su obra en la Iglesia y en el mundo»[^c4-lib]. Y así quiere vivir Cristo en nosotros: «Cristo, al darse al alma, quiere ser en ella, por su gracia y la acción de su Espíritu, el principio de toda su actividad interior»[^c4-5]. Y quien la gobierna por dentro no es una idea, sino una Persona: «Así como dirigió al hombre en Jesús, desde el primer hasta el último día de su vida mortal, e inspiró su pensamiento y su amor, el Espíritu Santo se hace nuestro gobernador y preside en nosotros nuestra transformación sobrenatural»[^c4-6]. Es una obra que no termina en un día: «Todos nosotros, que con el rostro descubierto reflejamos como en un espejo la gloria del Señor, vamos siendo transformados en su misma imagen, cada vez más gloriosos, conforme obra en nosotros el Espíritu del Señor»[^c4-7].
 
 ### Poner a Jesús en lugar del yo
 
@@ -12,12 +12,13 @@ Eso cambia hasta el modo de mirar. No basta con pedirle a Cristo que nos ayude a
 
 ### Un camino de toda la vida
 
-Nada de esto se logra de una vez, ni sin esfuerzo. Lo sabía quien más lo vivió: «No es que ya lo haya conseguido, o que ya sea perfecto, sino que continúo esforzándome por ver si lo alcanzo, puesto que yo mismo he sido alcanzado por Cristo Jesús»[^c4-13]. Primero fuimos alcanzados; el esfuerzo viene después, y también lo sostiene Él. Y no es solo nuestro: hay quien lo sufre por los demás, como una madre: «hijos míos, por quienes padezco otra vez dolores de parto, hasta que Cristo esté formado en ustedes»[^c4-14]. Habrá recaídas en nosotros mismos, y también eso se sabe de antemano: «Las dos vidas se entrecruzarán, se mezclarán muchas veces; pero si el alma es fiel en levantarse cada vez, si no cesa de poner a su Jesús en lugar de sí misma, llegará un día a la meta deseada»[^c4-15]. Para eso no estamos solos: «Todo lo puedo en Aquel que me conforta»[^c4-16].
+Esta transformación no se cumple de una vez, sino a lo largo de toda la vida. San Pablo lo reconoce de sí mismo: «No es que ya lo haya conseguido, o que ya sea perfecto, sino que continúo esforzándome por ver si lo alcanzo, puesto que yo mismo he sido alcanzado por Cristo Jesús»[^c4-13]. La iniciativa es de Cristo, que nos alcanzó primero; a nosotros nos toca corresponder, y es su misma gracia la que suscita y sostiene nuestra respuesta[^c4-gr]. El Apóstol desea esta misma vida para los suyos, y sufre por ellos como una madre: «hijos míos, por quienes padezco otra vez dolores de parto, hasta que Cristo esté formado en ustedes»[^c4-14]. Habrá también recaídas, y no deben desanimarnos: «Las dos vidas se entrecruzarán, se mezclarán muchas veces; pero si el alma es fiel en levantarse cada vez, si no cesa de poner a Jesús en lugar de sí misma, llegará un día a la meta deseada»[^c4-15]. Para eso no estamos solos: «Todo lo puedo en Aquel que me conforta»[^c4-16].
 
 [^c4-1]: Flp 1, 21.
 [^c4-2]: Flp 2, 5.
 [^c4-3]: Rm 8, 29.
 [^c4-4]: Marmion, *Jesucristo, vida del alma*, segunda parte, cap. V.
+[^c4-lib]: *Catecismo de la Iglesia Católica*, n. 1742.
 [^c4-5]: Marmion, *Jesucristo, vida del alma*, segunda parte, cap. VIII.
 [^c4-6]: Bernadot, *De la Eucaristía a la Trinidad*, cap. IV, «La Comunión y nuestra vocación sobrenatural».
 [^c4-7]: 2 Co 3, 18.
@@ -27,6 +28,7 @@ Nada de esto se logra de una vez, ni sin esfuerzo. Lo sabía quien más lo vivi�
 [^c4-11]: Bernadot, *De la Eucaristía a la Trinidad*, cap. IV, «La Comunión y nuestra vocación sobrenatural».
 [^c4-12]: De Jaegher, *La vida de identificación con Cristo Jesús*, cap. II.
 [^c4-13]: Flp 3, 12.
+[^c4-gr]: Cf. *Catecismo de la Iglesia Católica*, nn. 2001-2002.
 [^c4-14]: Ga 4, 19.
 [^c4-15]: De Jaegher, *La vida de identificación con Cristo Jesús*, cap. II.
 [^c4-16]: Flp 4, 13.

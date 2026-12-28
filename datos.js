@@ -435,7 +435,7 @@ window.FENIX = {
         "Cristo vivió ya su vida entera, y con todo quiere seguir viviéndola en cada uno de los suyos.",
         "Dios es Dios, y eso ya es nuestra alegría.",
         "La distancia nunca la pone Él. Por eso la vida interior no consiste en ir a buscarlo lejos, sino en volver a casa.",
-        "Primero fuimos alcanzados; el esfuerzo viene después, y también lo sostiene Él.",
+        "La iniciativa es de Cristo, que nos alcanzó primero; a nosotros nos toca corresponder, y es su misma gracia la que suscita y sostiene nuestra respuesta.",
         "Todo viene del Padre, por Cristo, en el Espíritu Santo, y todo vuelve a Él."
       ],
       archivos: { epub: "libros/otro-cristo.epub", pdf: "libros/otro-cristo.pdf" },
