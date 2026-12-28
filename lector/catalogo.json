@@ -30742,6 +30742,16 @@
    "portada": "img/portadas/francis-de-sales-treatise-on-the-love-of-god.jpg"
   },
   {
+   "id": "francis-de-sales-treatise-on-the-love-of-god",
+   "idioma": "es",
+   "titulo": "Tratado del amor de Dios",
+   "autor": "San Francisco de Sales",
+   "epub": "libros/francis-de-sales-treatise-on-the-love-of-god-es.epub",
+   "bytes": 1033700,
+   "sha": "773a8fc379008370251a9b89cbe75e2e7667a80bc6e3575830ee3ea5967fe601",
+   "portada": "img/portadas/francis-de-sales-treatise-on-the-love-of-god-es.jpg"
+  },
+  {
    "id": "gaskell-lois-the-witch",
    "idioma": "en",
    "titulo": "Lois the Witch",
