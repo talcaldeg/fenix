@@ -65,11 +65,11 @@ header.barra{position:sticky; top:0; z-index:20; height:calc(var(--barra) + var(
 /* ---------- biblioteca ---------- */
 main.biblio{max-width:1100px; margin:0 auto; padding:18px 16px 60px}
 .pie-version{margin:40px 0 0; padding-top:14px; border-top:1px solid var(--line); color:var(--muted); font-size:15px; display:flex; flex-wrap:wrap; align-items:center; gap:10px}
-.pie-version .btn,#avisoApp .btn,#dlgApp .dlg-pie .btn{min-height:44px}
+.pie-version .btn,#avisoApp .btn,.cola-envio .btn,#dlgApp .dlg-pie .btn{min-height:44px}
 #dlgApp .dlg-cuerpo{font-size:16px;line-height:1.4}
-.pie-version span,#avisoApp div{flex:1 1 230px}
-#avisoApp{display:flex; align-items:center; flex-wrap:wrap; gap:10px 18px}
-#avisoApp b{display:block; font-size:18px}
+.pie-version span,#avisoApp div,.cola-envio div{flex:1 1 200px}
+#avisoApp,.cola-envio{display:flex; align-items:center; flex-wrap:wrap; gap:10px 18px}
+#avisoApp b,.cola-envio b{display:block; font-size:18px}
 .aviso{border:1px solid var(--line); background:var(--card); border-radius:12px; padding:10px 14px; margin:0 0 14px; font-size:16px; color:var(--muted)}
 .aviso b{color:var(--ink)}
 .presentacion{display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:end; gap:16px;
@@ -355,6 +355,7 @@ h2{break-after:avoid; page-break-after:avoid}
   </header>
   <main class="biblio">
     <p class="aviso" id="avisoRed" hidden></p>
+    <div class="aviso cola-envio" hidden><div role="status"><b></b><span></span></div><button class="btn prim" type="button">Enviar ahora</button></div>
     <p class="aviso" id="avisoGuardar" hidden><b>Instala el lector para que el teléfono no borre tus libros.</b> Toca «Instalar» o, en el menú del navegador, «Agregar a la pantalla de inicio». <button class="btn" type="button" id="btnInstalar" hidden>Instalar</button> <button class="btn" type="button" id="btnEntendido">Entendido</button></p>
     <div class="aviso" id="avisoApp" hidden>
       <div><b id="avisoAppVer"></b><span id="avisoAppPasos">Esta versión requiere instalar la app desde el navegador. Conservas tus libros, tu página y tus notas.</span></div>
@@ -444,7 +445,7 @@ h2{break-after:avoid; page-break-after:avoid}
 
 <dialog id="dlgIndice" class="panel" aria-labelledby="dlgIndiceTitulo"><div class="dlg-cab"><div class="indice-cab"><h2 id="dlgIndiceTitulo">Índice</h2><p id="indiceCuenta"></p></div><button class="icono" type="button" data-cerrar aria-label="Cerrar">✕</button></div><div class="dlg-cuerpo indice" id="indice"></div></dialog>
 <dialog id="dlgBuscar" class="panel" aria-labelledby="dlgBuscarTitulo"><div class="dlg-cab"><h2 id="dlgBuscarTitulo">Buscar en el libro</h2><button class="icono" type="button" data-cerrar aria-label="Cerrar">✕</button></div><div class="dlg-cuerpo"><form id="formBuscar"><input class="buscar" id="buscarTexto" type="search" placeholder="Palabra o frase" aria-label="Palabra o frase" enterkeyhint="search" autocomplete="off"></form><p class="etq" id="buscarEstado" aria-live="polite"></p><ol class="resultados" id="buscarLista"></ol></div></dialog>
-<dialog id="dlgNotas" class="panel" aria-labelledby="dlgNotasTitulo"><div class="dlg-cab"><h2 id="dlgNotasTitulo">Marcadores y notas</h2><button class="icono" type="button" data-cerrar aria-label="Cerrar">✕</button></div><div class="dlg-cuerpo" id="listaNotas"></div></dialog>
+<dialog id="dlgNotas" class="panel" aria-labelledby="dlgNotasTitulo"><div class="dlg-cab"><h2 id="dlgNotasTitulo">Marcadores y notas</h2><button class="icono" type="button" data-cerrar aria-label="Cerrar">✕</button></div><div class="dlg-cuerpo"><div class="aviso cola-envio" hidden><div role="status"><b></b><span></span></div><button class="btn prim" type="button">Enviar ahora</button></div><div id="listaNotas"></div></div></dialog>
 <dialog id="dlgAjustes" class="panel" aria-labelledby="dlgAjustesTitulo"><div class="dlg-cab"><h2 id="dlgAjustesTitulo">Letra y colores</h2><button class="icono" type="button" data-cerrar aria-label="Cerrar">✕</button></div><div class="dlg-cuerpo" id="ajustes"></div></dialog>
 <dialog id="dlgEscribir" aria-labelledby="escribirTitulo">
   <form method="dialog" id="formEscribir">

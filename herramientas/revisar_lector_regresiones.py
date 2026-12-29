@@ -525,6 +525,87 @@ def verificar_llamadas_juntas(nav, base, captura=None):
         ctx.close()
 
 
+def verificar_cola(nav, base, captura=None):
+    """Correcciones que no salen: el lector dice cuántas quedan y por qué, y las manda al insistir (29-dic-2026)."""
+    with nav.new_context(viewport={"width": 360, "height": 740}, reduced_motion="reduce", service_workers="block") as ctx:
+        modo, enviadas, errores = {"v": "caido"}, [], []
+
+        def formulario(route):
+            if modo["v"] == "caido":
+                route.abort()
+            elif modo["v"] == "mudo":
+                pass  # nunca contesta: lo corta el plazo del lector
+            elif modo["v"] == "rechaza" and "uno" in route.request.post_data:
+                route.fulfill(status=422, json={"success": "false"}, headers={"Access-Control-Allow-Origin": "*"})
+            else:
+                enviadas.append(route.request.post_data_json["correccion"])
+                route.fulfill(json={"success": "true"}, headers={"Access-Control-Allow-Origin": "*"})
+
+        ctx.route("**/*", lambda r: r.continue_() if r.request.url.startswith(base) else r.abort())
+        ctx.route("https://formsubmit.co/**", formulario)
+        pg = ctx.new_page()
+        pg.on("pageerror", lambda e: errores.append(str(e)))
+        pg.add_init_script("const p = AbortSignal.timeout.bind(AbortSignal); AbortSignal.timeout = ms => p(ms === 30000 ? 300 : ms);")
+        pg.goto(base + "lector/")
+        pg.locator("#archivoEpub").set_input_files(epub())
+        pg.locator(".abrir-tarjeta").wait_for()
+        assert pg.locator("main .cola-envio").is_hidden(), "Sin correcciones no debe haber aviso."
+        encolar = """textos => new Promise((ok, mal) => {
+          const r = indexedDB.open('fenix-lector', 1);
+          r.onsuccess = () => {
+            const t = r.result.transaction(['cola', 'estado', 'libros'], 'readwrite');
+            t.objectStore('libros').getAll().onsuccess = e => {
+              const id = e.target.result[0].id;
+              const notas = textos.map((x, i) => ({id: 'n' + i, tipo: 'corr', texto: x, exacto: 'Otra línea', prefijo: '', sufijo: '', href: 'OPS/cap.xhtml', creado: i + 1, modificado: 1}));
+              t.objectStore('estado').put({id, pos: null, marcadores: [], notas, modificado: 1});
+              notas.forEach((n, i) => t.objectStore('cola').put({id: n.id, libro: id, creado: i + 1, datos: {correccion: n.texto}}));
+            };
+            t.oncomplete = () => { r.result.close(); ok(); }; t.onerror = () => mal(t.error);
+          };
+        })"""
+        volver = "document.dispatchEvent(new Event('visibilitychange'))"
+        pg.evaluate(encolar, ["uno", "dos", "tres"])
+        aviso, boton = pg.locator("main .cola-envio"), pg.locator("main .cola-envio button")
+        listo = lambda: pg.wait_for_function("document.querySelector('main .cola-envio button').textContent === 'Enviar ahora'")
+        pg.evaluate(volver)
+        aviso.wait_for(); listo()
+        assert "3 correcciones por enviar" in aviso.inner_text() and "No se pudo conectar" in aviso.inner_text(), aviso.inner_text()
+        modo["v"] = "mudo"
+        boton.click(); pg.wait_for_function("document.querySelector('main .cola-envio span').textContent.includes('a tiempo')"); listo()
+        assert "no respondió a tiempo" in aviso.inner_text(), aviso.inner_text()
+        assert pg.evaluate("document.documentElement.scrollWidth <= innerWidth"), "El aviso se sale del ancho."
+        if captura:
+            pg.screenshot(path=captura)
+        # Una rechazada no detiene a las demás, y el panel de notas muestra lo mismo.
+        modo["v"] = "rechaza"
+        pg.locator(".abrir-tarjeta").press("Space")
+        pg.wait_for_function("lectorEstado()?.ancla && document.querySelector('#carga').hidden")
+        pg.evaluate("document.querySelector('#btnNotas').click()")
+        panel = pg.locator("#dlgNotas .cola-envio")
+        panel.locator("button").click()
+        pg.wait_for_function("document.querySelector('#dlgNotas .cola-envio b').textContent === '1 corrección por enviar'"); listo()
+        assert enviadas == ["dos", "tres"] and "rechazó el envío (422)" in panel.inner_text(), (enviadas, panel.inner_text())
+        assert pg.locator("#listaNotas").inner_text().lower().count("enviada a fénix el") == 2
+        if captura:
+            pg.screenshot(path=captura.replace(".png", "_notas.png"))
+        modo["v"] = "bien"
+        pg.evaluate(volver)  # volver a la app basta
+        panel.wait_for(state="hidden")
+        assert enviadas == ["dos", "tres", "uno"], enviadas
+        # Crear una corrección no dice «enviada» si no salió.
+        pg.evaluate("document.querySelector('#dlgNotas').close()")
+        modo["v"] = "caido"
+        pg.evaluate("""() => {
+          const n = document.createTreeWalker([...document.querySelectorAll('#texto p')].find(p => p.textContent === 'Otra línea.'), 4).nextNode();
+          getSelection().setBaseAndExtent(n, 0, n, 4);
+        }""")
+        pg.locator('#seleccion [data-accion="corr"]').click()
+        pg.fill("#escribirTexto", "cuatro")
+        pg.locator('#dlgEscribir button[value="si"]').click()
+        pg.wait_for_function("document.querySelector('#avisoTitulo').textContent === 'Corrección guardada, pero aún no enviada'")
+        assert not errores, errores
+
+
 def main():
     from playwright.sync_api import sync_playwright
     raiz = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else Path(__file__).resolve().parents[1]
@@ -542,6 +623,8 @@ def main():
             print("Lector: cada llamada con su nota en su página OK", flush=True)
             verificar_llamadas_juntas(nav, base)
             print("Lector: llamadas de nota seguidas separadas por coma OK", flush=True)
+            verificar_cola(nav, base)
+            print("Lector: correcciones por enviar, motivo y reintento OK", flush=True)
             verificar_descarga(nav, base)
             verificar_catalogo_local(nav, base)
             print("Lector: descarga, reintento y catálogo local OK", flush=True)

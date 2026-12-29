@@ -773,7 +773,7 @@
     a.innerHTML = "<b>Sin conexión.</b> Tus libros, marcadores y notas funcionan igual; las correcciones y la nube esperan a que vuelva la señal.";
   }
   window.addEventListener("online", () => { pintarRed(); enviarCola(); buscarActualizaciones(); Nube.sincronizar(false); });
-  window.addEventListener("offline", pintarRed);
+  window.addEventListener("offline", () => { pintarRed(); pintarCola(); });
 
   // ---------- ajustes de lectura ----------
   const AJ_DEF = { tam: 20, interlineado: 1.6, ancho: 36, letra: "garamond", tema: "auto", bilingue: "auto", pantalla: "si" };
@@ -2282,7 +2282,12 @@
     await guardarEstado(L.estado);
     if (nota.tipo === "corr") {
       await encolarCorreccion(nota);
-      aviso(enLinea() ? "Corrección enviada a Fénix. ¡Gracias!" : "Corrección guardada: se enviará a Fénix cuando vuelva la conexión.");
+      if (!enLinea()) return aviso("Corrección guardada: se enviará a Fénix cuando vuelva la conexión.");
+      aviso("Corrección guardada. Enviándola a Fénix…");
+      enviarCola().then(() => {
+        if (nota.enviada) aviso("Corrección enviada a Fénix. ¡Gracias!", 4200, { tipo: "exito" });
+        else if (!nota.borrado) aviso("Corrección guardada, pero aún no enviada", 6500, { detalle: motivoCola + " Se reintenta solo." });
+      });
     }
   }
   // Título del capítulo i según el índice del libro, sin abrirlo.
@@ -2511,7 +2516,7 @@
   async function borrarNota(n){
     n.borrado = true; n.modificado = Date.now();
     if (lectura) quitarMarca(n.id);
-    if (n.tipo === "corr" && !n.enviada) await DB.borrar("cola", n.id).catch(() => {});
+    if (n.tipo === "corr" && !n.enviada) { await DB.borrar("cola", n.id).catch(() => {}); pintarCola(); }
     await guardarEstado(lectura.estado);
     if ($("#dlgNotas").open) pintarNotas();
   }
@@ -2575,28 +2580,69 @@
     await DB.poner("cola", { id: n.id, libro: l.id, datos, creado: Date.now() });
     enviarCola();
   }
-  let enviando = false;
-  async function enviarCola(){
-    if (enviando || !enLinea()) return;
-    enviando = true;
+  // FormSubmit a ratos no contesta (28-dic-2026: siete correcciones quedaron «por enviar» sin explicación).
+  // Cada envío tiene plazo, se prueba dos veces y, si no sale, el lector dice cuántas quedan y por qué.
+  const PLAZO_ENVIO = 30e3;
+  let envio = null, motivoCola = "";
+  const enviarCola = () => envio || (envio = vaciarCola().catch(e => { console.warn(e); motivoCola = "No se pudo leer la lista de este dispositivo."; })
+    .finally(() => { envio = null; return pintarCola(); }));
+  async function mandar(datos){
     try {
-      const cola = await DB.todos("cola").catch(() => []);
-      for (const c of cola.sort((a, b) => a.creado - b.creado)) {
-        let ok = false;
-        try {
-          const r = await fetch(FORMULARIO, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(c.datos) });
-          const j = await r.json().catch(() => ({}));
-          ok = r.ok && String(j.success) !== "false";
-        } catch { ok = false; }
-        if (!ok) break; // sin red o FormSubmit caído: se reintenta después, en orden
-        await DB.borrar("cola", c.id);
-        const e = await estadoDe(c.libro);
-        const n = e.notas.find(x => x.id === c.id);
-        if (n) { n.enviada = Date.now(); n.modificado = Date.now(); await guardarEstado(e); }
-        if (lectura && lectura.libro.id === c.libro) { const m = lectura.estado.notas.find(x => x.id === c.id); if (m) m.enviada = n ? n.enviada : Date.now(); }
-      }
-    } finally { enviando = false; }
+      const r = await fetch(FORMULARIO, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(datos), signal: plazo(PLAZO_ENVIO) });
+      const j = await r.json().catch(() => ({}));
+      if (r.ok && String(j.success) !== "false") return null;
+      return { motivo: `El servicio que las recibe rechazó el envío (${r.status}).` };
+    } catch (e) {
+      return { red: true, motivo: !enLinea() ? "Sin conexión a internet." : /Timeout|Abort/.test(e.name) ? "El servicio que las recibe no respondió a tiempo." : "No se pudo conectar con el servicio que las recibe." };
+    }
   }
+  async function vaciarCola(){
+    motivoCola = "";
+    const rechazadas = new Set();
+    let seguidas = 0;
+    for (;;) {
+      const c = (await DB.todos("cola")).filter(x => !rechazadas.has(x.id)).sort((a, b) => a.creado - b.creado)[0];
+      if (!c) return;
+      if (!enLinea()) { motivoCola = "Sin conexión a internet."; return; }
+      await pintarCola();
+      const falla = await mandar(c.datos);
+      if (falla) {
+        motivoCola = falla.motivo;
+        if (!falla.red) rechazadas.add(c.id); // una rechazada no detiene a las demás
+        else if (++seguidas >= 2) return;     // sin servicio: se reintenta después, en orden
+        continue;
+      }
+      seguidas = 0;
+      if (!rechazadas.size) motivoCola = "";
+      const ahora = await DB.get("cola", c.id);
+      if (ahora && ahora.creado !== c.creado) continue; // se editó mientras viajaba: va de nuevo
+      await DB.borrar("cola", c.id);
+      const e = lectura && lectura.libro.id === c.libro ? lectura.estado : await estadoDe(c.libro);
+      const n = e.notas.find(x => x.id === c.id);
+      if (n) { n.enviada = Date.now(); n.modificado = Date.now(); await guardarEstado(e); }
+      if (lectura && lectura.libro.id === c.libro && $("#dlgNotas").open) pintarNotas();
+    }
+  }
+  async function pintarCola(){
+    const n = (await DB.todos("cola").catch(() => [])).length;
+    $$(".cola-envio").forEach(a => {
+      a.hidden = !n;
+      $("b", a).textContent = n === 1 ? "1 corrección por enviar" : `${n} correcciones por enviar`;
+      $("span", a).textContent = envio ? "Enviando a Fénix…" : (motivoCola ? motivoCola + " " : "") + "Están guardadas aquí y se reintenta solo.";
+      const b = $("button", a);
+      b.textContent = envio ? "Enviando…" : "Enviar ahora";
+      b.setAttribute("aria-disabled", String(!!envio));
+    });
+    return n;
+  }
+  $$(".cola-envio button").forEach(b => b.onclick = async () => {
+    if (envio) return;
+    const quedan = await enviarCola().then(pintarCola);
+    // Si falla, el motivo ya queda escrito junto al botón: un aviso flotante lo taparía.
+    if (!quedan) aviso("Correcciones enviadas a Fénix. ¡Gracias!", 4200, { tipo: "exito" });
+  });
+  // Al volver a la app se reintenta enseguida: en segundo plano Android detiene los relojes.
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) enviarCola(); });
 
   // ---------- nube (Google Drive) ----------
   const Nube = (() => {
@@ -2951,7 +2997,7 @@
     if (Date.now() - ultima > 60e3) buscarActualizaciones(null, revisionInicial === bibliotecaN ? locales : null);
     else if (APP && enLinea()) traerCatalogo(true).then(pintarCatalogo);
     setInterval(() => { buscarActualizaciones(); enviarCola(); }, CADA_ACTUALIZAR);
-    setInterval(enviarCola, 5 * 60e3);
+    setInterval(enviarCola, 60e3);
     Nube.sincronizar(false);
   }
   iniciar().catch(e => {
