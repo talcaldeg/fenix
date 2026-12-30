@@ -5,6 +5,7 @@ y puede quedarse en cola (30-dic-2026: más de 25 minutos sin computador asignad
 ese o uno anterior a ese. Lo usa sesion.py al terminar `publicar` y en `estado`.
 """
 import json
+import ssl
 import subprocess
 import time
 import urllib.request
@@ -14,11 +15,21 @@ REPO = "talcaldeg/fenix"
 MAXIMO = 20 * 60  # segundos; lo normal son unos 9 minutos
 
 
+def certificados():
+    """Verificación con las raíces de certifi: el almacén de Windows no completa la cadena nueva de Let's Encrypt
+    de github.io y daba «todavía no se ve» con el sitio ya al día (30-dic-2026). Nunca se desactiva."""
+    try:
+        import certifi
+    except ImportError:
+        return ssl.create_default_context()
+    return ssl.create_default_context(cafile=certifi.where())
+
+
 def version_en_linea():
     """El commit que muestra el sitio, o None si no se pudo leer."""
     try:
         pedido = urllib.request.Request(f"{SITIO}version.txt?t={int(time.time())}", headers={"Cache-Control": "no-cache"})
-        with urllib.request.urlopen(pedido, timeout=20) as r:
+        with urllib.request.urlopen(pedido, timeout=20, context=certificados()) as r:
             texto = r.read(200).decode("ascii", "replace").strip()
     except OSError:
         return None
