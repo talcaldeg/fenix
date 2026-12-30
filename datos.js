@@ -43094,6 +43094,29 @@ window.FENIX = {
       parecidos: ["arnold-tirsis", "james-daisy-miller", "wordsworth-the-prelude"]
     },
     {
+      id: "peguy-tapiz-santa-genoveva",
+      titulo: "El tapiz de santa Genoveva y de Juana de Arco",
+      autor: "Charles Péguy",
+      anio: "1912",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "Una novena en verso a santa Genoveva, la pastora de Nanterre que terminó cuidando a París entero. Durante nueve días de enero, Péguy la mira velar sobre la ciudad y sobre siglos de guerras y ruinas, hasta que ve llegar a otra pastora: Juana de Arco. El octavo día es una letanía de casi mil versos que enumera las armas de Jesús y las armas de Satán, con oficios, herramientas, plantas y escenas del Evangelio.", "en": "A novena in verse to Saint Genevieve, the shepherdess of Nanterre who came to watch over the whole of Paris. Through nine days in January, Péguy sees her keep vigil over the city and over centuries of war and ruin, until she sees another shepherdess arrive: Joan of Arc. The eighth day is a litany of almost a thousand lines listing the weapons of Jesus and the weapons of Satan, with trades, tools, plants and scenes from the Gospel."},
+      porque: {"es": "Péguy repite y repite, como quien reza el rosario o teje, y de pronto un verso cambia una sola palabra y da vuelta todo lo anterior. Muchas veces las armas de Jesús y las de Satán son las mismas cosas: la vida y la muerte, la guerra y la paz, la cruz de Lorena; lo que cambia es para qué sirven. Conviene leerlo en voz alta y de a poco, un día de la novena cada vez. Ten en cuenta que el octavo día es muy largo: se puede leer por partes sin perder nada.", "en": "Péguy repeats and repeats, like someone praying the rosary or weaving, and suddenly a line changes a single word and turns round everything that came before. Often the weapons of Jesus and those of Satan are the same things: life and death, war and peace, the cross of Lorraine; what changes is the use they are put to. It is best read aloud and slowly, one day of the novena at a time. Bear in mind that the eighth day is very long: it can be read in parts without losing anything."},
+      imagen: {"src": "img/portadas/peguy-tapiz-santa-genoveva.jpg", "credito": {"es": "Pierre Puvis de Chavannes, estudio para «Santa Genoveva velando sobre París», 1898. Fotografía de Christelle Molinié, CC BY-SA 4.0", "en": "Pierre Puvis de Chavannes, study for “Saint Genevieve Watching over Paris”, 1898. Photograph by Christelle Molinié, CC BY-SA 4.0"}, "url": "https://commons.wikimedia.org/wiki/File:Sainte-Genevi%C3%A8ve-Puvis-de-Chavanne-esquisse.jpeg"},
+      citas: [
+        "Y cuando venga la tarde que ha de cerrar el día, / es ella, la caduca y la antigua pastora, / quien, recogiendo a París y toda su comarca, / conducirá con paso firme y con mano ligera / por última vez en el último patio / el rebaño más vasto a la derecha del Padre.",
+        "Otro leñador había cortado este madero, / otro carpintero había labrado la cruz, / pero Él mismo, y ningún otro, había llevado este peso.",
+        "Las armas de Jesús son los niños juiciosos / sentados junto al fuego, son las bellas imágenes / que se ven en los vitrales y son los tres reyes magos.",
+        "La letra es lo que mata y el espíritu vivifica, / y la letra es la muerte y el espíritu es la vida, / y la letra es el orgullo y la letra es la envidia."
+      ],
+      archivos: {"epub": "libros/peguy-tapiz-santa-genoveva.epub", "pdf": "libros/peguy-tapiz-santa-genoveva.pdf"},
+      fuente: {"texto": "Texto francés de La Tapisserie de sainte Geneviève et de Jeanne d’Arc, Œuvres complètes, tomo VI, Nouvelle Revue Française, 1919, según Wikisource (dominio público)", "url": "https://fr.wikisource.org/wiki/Livre:Peguy_oeuvres_completes_06.djvu"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/la-tapisserie-de-sainte-genevieve-et-de-jeanne-darc"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original francés, íntegra, en verso libre y línea por línea, con notas sobre las dos santas, los lugares de París y las alusiones bíblicas. Preparada con ayuda de inteligencia artificial y cotejada con el texto francés.", "en": "Proyecto Fénix’s own Spanish translation from the French original, unabridged, in free verse and line by line, with notes on the two saints, the places in Paris and the biblical allusions. Prepared with the help of artificial intelligence and checked against the French text."},
+      parecidos: ["chesterton-the-ballad-of-the-white-horse", "wyzewa-una-biografia-inglesa-de-juana-de-arco", "thompson-poemas-nuevos"]
+    },
+    {
       id: "arnold-tirsis",
       titulo: "Tirsis",
       autor: "Matthew Arnold",
