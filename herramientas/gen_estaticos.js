@@ -896,9 +896,9 @@ const avisoPreventa = (l, lang) => {
 const DONA_TX = {
   es: {
     titulo: "Donar", og: "Dona a Proyecto Fénix", lede: "Fénix es gratuito y sin publicidad. Tu aporte ayuda a digitalizar, corregir y traducir libros que de otro modo se perderían.",
-    usoTitulo: "En qué usaremos tu aporte",
-    usos: ["En un dominio propio, para que Fénix tenga una dirección fácil de recordar y de compartir.",
-      "En conseguir libros originales. Algunas obras que queremos traducir no están digitalizadas en ninguna parte, y para trabajar sobre el texto del autor a veces hay que comprar un ejemplar impreso. Con «La vida de identificación con Cristo Jesús», al comienzo solo pudimos traducir desde la versión inglesa, porque el original francés no está en internet. Después, Loyola Paris nos envió fotografías de su ejemplar y pudimos hacer una traducción nueva desde el francés."],
+    meta: { titulo: "Nuestra primera meta: 20 años de dominio propio", texto: m => `Reunir ${m} para que Fénix tenga una dirección propia, fácil de recordar y de compartir, durante los próximos 20 años. Son $9.990 por año, la tarifa actual de los dominios .cl.`, van: (r, m) => `Llevamos ${r} de ${m}.` },
+    usoTitulo: "En qué más usaremos tu aporte",
+    usos: ["En conseguir libros originales. Algunas obras que queremos traducir no están digitalizadas en ninguna parte, y para trabajar sobre el texto del autor a veces hay que comprar un ejemplar impreso. Con «La vida de identificación con Cristo Jesús», al comienzo solo pudimos traducir desde la versión inglesa, porque el original francés no está en internet. Después, Loyola Paris nos envió fotografías de su ejemplar y pudimos hacer una traducción nueva desde el francés."],
     campana: { titulo: "Colección Fénix en papel", texto: "Hasta el 14 de diciembre, la mejor forma de apoyar a Fénix es reservar la Colección Fénix impresa en Catapultame: Confesiones, Historia de un alma, El principito y la Apología de Sócrates, con despacho incluido a todo Chile.", boton: "Reservar en Catapultame" },
     montos: "Tú eliges el monto. En Chile puedes aportar en pesos: $3.000, $5.000, $10.000 o lo que quieras.",
     boton: "Donar desde otro país (Ko-fi)", botonChile: "Donar en pesos (Mercado Pago)", pendiente: "Los medios de donación están en preparación. Mientras tanto, la mejor ayuda es compartirlo.",
@@ -906,9 +906,9 @@ const DONA_TX = {
   },
   en: {
     titulo: "Donate", og: "Donate to Proyecto Fénix", lede: "Fénix is free and ad-free. Your gift helps us digitise, proofread and translate books that would otherwise be lost.",
-    usoTitulo: "How we will use your gift",
-    usos: ["To buy our own domain, so that Fénix has an address that is easy to remember and share.",
-      "To obtain original books. Some works we want to translate are not digitised anywhere, and working from the author's own text sometimes means buying a printed copy. With De Jaegher's book, at first we could only translate from the English version, because the French original is not online. Later, Loyola Paris sent us photographs of its copy, and we were able to make a new translation from the French."],
+    meta: { titulo: "Our first goal: 20 years of our own domain", texto: m => `To raise ${m} (Chilean pesos) so that Fénix has its own address, easy to remember and share, for the next 20 years. That is 9,990 pesos a year, the current price of a .cl domain.`, van: (r, m) => `So far: ${r} of ${m}.` },
+    usoTitulo: "What else we will use your gift for",
+    usos: ["To obtain original books. Some works we want to translate are not digitised anywhere, and working from the author's own text sometimes means buying a printed copy. With De Jaegher's book, at first we could only translate from the English version, because the French original is not online. Later, Loyola Paris sent us photographs of its copy, and we were able to make a new translation from the French."],
     campana: { titulo: "The Fénix Collection in print", texto: "Until 14 December, the best way to support Fénix is to pre-order the printed Fénix Collection on Catapultame: Confessions, Story of a Soul, The Little Prince and Plato's Apology, with free shipping anywhere in Chile.", boton: "Pre-order on Catapultame" },
     montos: "You choose the amount. In Chile you can give in pesos through Mercado Pago; from anywhere else, use Ko-fi.",
     boton: "Donate with Ko-fi", botonChile: "Donate from Chile (Mercado Pago)", pendiente: "Donation options are being set up. Meanwhile, the best help is to pray for this project and share it.",
@@ -926,6 +926,8 @@ function paginaDona(lang){
   // El primero va destacado: en español, el pago en pesos; en inglés, Ko-fi.
   const medios = [[donarChile, t.botonChile], [donar, t.boton]].filter(m => m[0]);
   if (lang === "en") medios.reverse();
+  const meta = (D.contacto || {}).metaDonacion;
+  const pesos = n => "$" + String(n).replace(/\B(?=(\d{3})+$)/g, lang === "en" ? "," : ".");
   return `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -961,6 +963,7 @@ ${FUENTES}
   .dona ul{padding-left:22px} .dona li{margin:8px 0}
   .dona .campana{margin:22px 0; padding:18px 20px; border:1px solid var(--line); border-left:4px solid var(--oro); border-radius:12px; background:var(--card)}
   .dona .campana h2{margin-top:0} .dona .campana p{margin:0 0 10px}
+  .dona progress{width:100%; height:12px; accent-color:var(--oro)}
 </style>
 </head>
 <body>
@@ -974,6 +977,12 @@ ${FUENTES}
     <div class="botones"><a class="btn prim" href="${CAMPANA_URL}" target="_blank" rel="noopener">${esc(t.campana.boton)}</a></div>
   </div>
   <script>(function(){var c=document.getElementById("campana");if(c&&Date.now()>Date.parse(c.dataset.hasta))c.remove();})();</script>` : ""}
+  ${meta ? `<div class="campana" id="meta">
+    <h2>${esc(t.meta.titulo)}</h2>
+    <p>${esc(t.meta.texto(pesos(meta.monto)))}</p>${meta.reunido > 0 ? `
+    <p><strong>${esc(t.meta.van(pesos(meta.reunido), pesos(meta.monto)))}</strong></p>
+    <progress max="${meta.monto}" value="${Math.min(meta.reunido, meta.monto)}" aria-label="${esc(t.meta.titulo)}"></progress>` : ""}
+  </div>` : ""}
   <h2>${esc(t.usoTitulo)}</h2>
   <ul>${t.usos.map(u => `\n    <li>${esc(u)}</li>`).join("")}
   </ul>

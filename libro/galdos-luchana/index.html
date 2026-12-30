@@ -1948,6 +1948,30 @@ document.addEventListener("click", function(e){
 });
 </script>
 <!-- AVISO_EPUB:fin -->
+<!-- APORTE:inicio - Al bajar un libro aparece, bajo los botones, una línea que invita a donar: va en el texto, no tapa nada y no hay que cerrarla (él, 30-dic-2026). No sale en los libros publicados con permiso de su titular (SIN_APORTE) mientras no lo autoricen. El mismo bloque lo pone herramientas/gen_estaticos.js en cada ficha. -->
+<style>
+.aporte-descarga{flex-basis:100%; margin:10px 0 0; color:var(--muted); font:15px/1.5 var(--letra); font-size-adjust:.46}
+.aporte-descarga a{color:var(--vino); font-weight:600}
+</style>
+<script>
+document.addEventListener("click", function(e){
+  var a = e.target.closest && e.target.closest("a[data-archivo]");
+  if (!a) return;
+  // De De Jaegher (jesuitas de Flandes) y del P. Sada; un tomo nuevo del P. Sada queda fuera solo.
+  var SIN_APORTE = /^(one-with-jesus|otro-cristo|sada-(?!noticia-|discurso-).*)$/;
+  var id = (location.hash.match(/libro\/([^/?&]+)/) || location.pathname.match(/libro\/([^/]+)/) || [])[1];
+  var caja = a.closest(".descargas, .botones");
+  if (!id || !caja || SIN_APORTE.test(decodeURIComponent(id)) || document.querySelector(".aporte-descarga")) return;
+  var en = /^en/.test(document.documentElement.lang);
+  var dona = location.pathname.replace(/libro\/.*$/, "").replace(/[^/]*$/, "") + (en ? "dona/en/" : "dona/");
+  var p = document.createElement("p");
+  p.className = "aporte-descarga"; p.setAttribute("role", "status");
+  p.innerHTML = en ? 'This book is free. If it helps you, you can <a href="' + dona + '">help publish the next one</a>.'
+                   : 'Este libro es gratis. Si te sirve, puedes <a href="' + dona + '">ayudar a publicar el próximo</a>.';
+  caja.insertAdjacentElement("afterend", p);
+});
+</script>
+<!-- APORTE:fin -->
 <!-- MEDICION:inicio - GoatCounter: cuenta visitas y clics de descarga sin cookies ni datos personales. El mismo bloque lo pone herramientas/gen_estaticos.js en cada ficha. -->
 <script>
 window.goatcounter = {path: function(p){ return p + location.hash; }};

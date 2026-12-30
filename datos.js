@@ -39,7 +39,10 @@ window.FENIX = {
     // Enlaces de donación: donarChile en pesos (Mercado Pago, monto abierto) y donar para el resto del mundo
     // (Ko-fi). Sin ninguno, la página Donar muestra "en preparación".
     donarChile: "https://link.mercadopago.cl/proyectofenix",
-    donar: "https://ko-fi.com/proyectofenix"
+    donar: "https://ko-fi.com/proyectofenix",
+    // Meta de la página Donar (él, 30-dic-2026): 20 años de dominio .cl, a $9.990 por año (tarifa de NIC Chile
+    // leída ese día). reunido se pone a mano; en 0 la página no muestra cuánto se lleva.
+    metaDonacion: { monto: 199800, reunido: 0 }
   },
   // Exclusivas de Fénix: los tomos de meditaciones del P. Sada, que medita.cc publica solo en audio. Van todos
   // en el bloque bajo el hero, en este orden (primero el del tiempo litúrgico), y con la etiqueta «Solo en Fénix».
