@@ -14452,6 +14452,16 @@
    "portada": "img/portadas/clough-amores-de-viaje.jpg"
   },
   {
+   "id": "peguy-tapiz-santa-genoveva",
+   "idioma": "es",
+   "titulo": "El tapiz de santa Genoveva y de Juana de Arco",
+   "autor": "Charles Péguy",
+   "epub": "libros/peguy-tapiz-santa-genoveva.epub",
+   "bytes": 426766,
+   "sha": "45d706afad2001a2ce9a7fc52bdad6126e89ff3171d15fcd581ae582ff7ceaa5",
+   "portada": "img/portadas/peguy-tapiz-santa-genoveva.jpg"
+  },
+  {
    "id": "arnold-tirsis",
    "idioma": "es",
    "titulo": "Tirsis",
