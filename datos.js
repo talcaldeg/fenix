@@ -17137,6 +17137,29 @@ window.FENIX = {
       parecidos: ["newman-loss-and-gain", "benson-lord-of-the-world", "chesterton-the-ball-and-the-cross"]
     },
     {
+      id: "jammes-luto-de-las-primulas",
+      titulo: "El luto de las prímulas",
+      autor: "Francis Jammes",
+      anio: "1901",
+      idioma: "es",
+      categoria: "poesia",
+      recomendado: false,
+      resumen: {"es": "Un poeta de treinta años, en su pueblo al pie de los Pirineos, le escribe a un amigo muerto, a un amor perdido y a muchachas de otros siglos. Son diecisiete elegías, dos piezas breves dialogadas, seis poesías sueltas y catorce oraciones, entre ellas la más conocida de Jammes: la que pide ir al paraíso con los burros.", "en": "A thirty-year-old poet, in his village at the foot of the Pyrenees, writes to a dead friend, to a lost love and to girls from other centuries. There are seventeen elegies, two short pieces in dialogue, six separate poems and fourteen prayers, among them Jammes's best known: the one that asks to go to paradise with the donkeys."},
+      porque: {"es": "Jammes escribe con palabras de niño: perros, lluvia, una pipa, la mesa de la cocina. Con eso habla de la muerte y del amor sin levantar la voz, y en las oraciones le discute a Dios, le pide una estrella y termina dándole las gracias. Conviene empezar por ellas y seguir con la elegía a su amigo Samain. Ten en cuenta que varias elegías recuerdan un amor con sensualidad, y que el poeta reza aquí con una fe todavía insegura.", "en": "Jammes writes in a child's words: dogs, rain, a pipe, the kitchen table. With them he speaks of death and love without raising his voice, and in the prayers he argues with God, asks him for a star and ends up thanking him. It is best to begin there and go on to the elegy for his friend Samain. Bear in mind that several elegies recall a love affair with sensuality, and that the poet prays here with a faith still unsure of itself."},
+      imagen: {"src": "img/portadas/jammes-luto-de-las-primulas.jpg", "credito": {"es": "Alberto Durero, «Mata de prímulas», 1526. National Gallery of Art, Washington", "en": "Albrecht Dürer, “Tuft of Cowslips”, 1526. National Gallery of Art, Washington"}, "url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_Tuft_of_Cowslips,_1526,_NGA_74162.jpg"},
+      citas: [
+        "Dios mío, haz que con estos burros yo llegue a Ti.",
+        "Como la voz del viento que mece las lilas / no muere, sino que vuelve después de muchos años / en las mismas lilas que creíamos marchitas, / tus cantos, mi querido Samain, volverán para mecer / a los niños que nuestros pensamientos ya maduran.",
+        "¡Oh! Hazme parecido a las ovejas monótonas / que pasan, humildemente, de las tristezas de otoño / a las fiestas de la primavera que verdean los setos.",
+        "Dios mío, quítame el orgullo que me envenena."
+      ],
+      archivos: {"epub": "libros/jammes-luto-de-las-primulas.epub", "pdf": "libros/jammes-luto-de-las-primulas.pdf"},
+      fuente: {"texto": "Texto francés de Le Deuil des primevères, París, Mercure de France, 1920, 13.ª edición, según Wikisource (dominio público)", "url": "https://fr.wikisource.org/wiki/Le_Deuil_des_primev%C3%A8res"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/le-deuil-des-primaveres"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original francés, íntegra, en verso libre y línea por línea, con el prefacio, las dedicatorias y notas breves. Incluye, revisada, la traducción de «El poeta y el pájaro» al cuidado de Benjamín Alcalde G. Preparada con ayuda de inteligencia artificial y cotejada con el texto francés.", "en": "Proyecto Fénix’s own Spanish translation from the French original, unabridged, in free verse and line by line, with the preface, the dedications and brief notes. It includes, revised, the translation of “The Poet and the Bird” edited by Benjamín Alcalde G. Prepared with the help of artificial intelligence and checked against the French text."},
+      parecidos: ["jammes-el-poeta-y-el-pajaro", "jammes-la-navidad-de-mis-hijos", "jammes-una-virgen"]
+    },
+    {
       id: "jammes-el-poeta-y-el-pajaro",
       titulo: "El poeta y el pájaro",
       autor: "Francis Jammes",
