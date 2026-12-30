@@ -1832,6 +1832,16 @@
    "portada": "img/portadas/tanquerey-dogmas-piedad.jpg"
   },
   {
+   "id": "tanquerey-compendio-ascetica-mistica",
+   "idioma": "es",
+   "titulo": "Compendio de teología ascética y mística",
+   "autor": "Adolphe Tanquerey",
+   "epub": "libros/tanquerey-compendio-ascetica-mistica.epub",
+   "bytes": 1231867,
+   "sha": "8e20a3464641eedc4b9028d9684f55df58f044eedcfef2d2e93596b991887f21",
+   "portada": "img/portadas/tanquerey-compendio-ascetica-mistica.jpg"
+  },
+  {
    "id": "teresa-exclamaciones-del-alma-a-dios",
    "idioma": "es",
    "titulo": "Exclamaciones del alma a Dios",
