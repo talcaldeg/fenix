@@ -115,6 +115,14 @@ def mal_formado(t: str) -> str:
 # el «Yo» como concepto, latín en redonda, un apellido. Van literales y por libro para que la regla
 # general no se afloje; lo que no está aquí se sigue rechazando.
 MAYUSCULA_VISTA = {
+    # Tanquerey, 30-dic-2026: títulos franceses en las notas, que van sin cursiva.
+    "tanquerey-compendio-ascetica-mistica": (
+        "Le disciple", "Le divin", "Le gouv", "Le gouvernement", "Le prix", "Le problème",
+        "Le progrès", "Le prêtre à", "Le péché", "Le saint", "Le saint Prêtre", "Le saint abandon",
+        "Le véritable disciple", "Les degrés", "Les divines paroles", "Les dons", "Les démoniaques",
+        "Les maladies", "Les secrets", "Les vertus", "Les vertus religieuses", "Les voies",
+        "Les Âmes généreuses", "Les âmes généreuses", "Les écrits", "Les éléments",
+    ),
     # Raabe, 27-dic-2026: tratamientos del obispo y el duque, y su plural mayestático.
     "raabe-hoexter": ("Su Gracia", "Su Dilección", "Su Nobilísima Señoría", "cuanto Nos", "somos Nos"),
     # Lote del correo, 26-dic-2026: «Su Gracia» es tratamiento (duque), como «Su Majestad», y «How He

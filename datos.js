@@ -6473,6 +6473,27 @@ window.FENIX = {
       parecidos: ["one-with-jesus", "eudes-vida-y-reino-de-jesus", "marmion-vida-del-alma"]
     },
     {
+      id: "tanquerey-compendio-ascetica-mistica",
+      titulo: "Compendio de teología ascética y mística",
+      autor: "Adolphe Tanquerey",
+      anio: "1923",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: false,
+      resumen: {"es": "Adolphe Tanquerey, sacerdote francés y profesor de teología, reúne en un solo libro lo que los maestros de la vida espiritual enseñan sobre el camino hacia Dios. La primera parte expone los principios: la vida de la gracia, la perfección cristiana, la obligación de tender a ella y los medios para alcanzarla. La segunda recorre las tres vías, purgativa, iluminativa y unitiva: la oración, la penitencia, la lucha contra los defectos, las virtudes, los dones del Espíritu Santo y la contemplación. Trae casi 1.600 párrafos numerados, que permiten consultarlo por temas.", "en": "Adolphe Tanquerey, a French priest and professor of theology, gathers into one book what the masters of the spiritual life teach about the way to God. The first part sets out the principles: the life of grace, Christian perfection, the obligation to strive for it and the means of reaching it. The second follows the three ways, purgative, illuminative and unitive: prayer, penance, the struggle against one's faults, the virtues, the gifts of the Holy Spirit and contemplation. Its almost 1,600 numbered paragraphs make it easy to consult by topic."},
+      porque: {"es": "Para quien busca un manual completo y ordenado de la vida interior, y para quien acompaña a otros en ella. No hace falta leerlo de corrido: puedes entrar por el índice al tema que necesitas. Si recién empiezas, parte por los medios generales de perfección (primera parte, capítulo V) y por la oración de los principiantes (segunda parte, libro I). Ten en cuenta que es anterior al Concilio Vaticano II; las notas del editor avisan donde la disciplina cambió.", "en": "For anyone looking for a complete and orderly manual of the interior life, and for those who accompany others in it. There is no need to read it straight through: you can go from the table of contents to the topic you need. If you are just starting, begin with the general means of perfection (first part, chapter V) and the prayer of beginners (second part, book I). Bear in mind that it predates the Second Vatican Council; the editor's notes point out where discipline has changed."},
+      imagen: {"src": "img/portadas/tanquerey-compendio-ascetica-mistica.jpg", "credito": {"es": "Bartolomé Esteban Murillo, «El sueño de Jacob», hacia 1660-1665 (Museo del Ermitage)", "en": "Bartolomé Esteban Murillo, «Jacob's Dream», about 1660-1665 (State Hermitage Museum)"}, "url": "https://commons.wikimedia.org/wiki/File:Bartolome_murillo-sue%C3%B1o_jacob.jpg"},
+      citas: [
+        "Puesto que la esencia de la perfección consiste en el amor de Dios, resulta de ello que el atajo para llegar a ella es amar mucho, amar con generosidad e intensidad, y sobre todo con un amor puro y desinteresado.",
+        "Así, pues, cada una de nuestras acciones, por vulgar que sea en sí misma, puede transformarse en un acto de amor y hacernos avanzar hacia la perfección.",
+        "Toda vida debe perfeccionarse, pero sobre todo la vida cristiana, que, por su naturaleza, es esencialmente progresiva y no alcanzará su término sino en el Cielo."
+      ],
+      archivos: {"epub": "libros/tanquerey-compendio-ascetica-mistica.epub", "pdf": "libros/tanquerey-compendio-ascetica-mistica.pdf"},
+      delibris: { valor: 6, genero: "Pensamiento", url: "https://www.delibris.org/es/compendio-de-teologia-ascetica-y-mistica" },
+      editorial: {"es": "Traducción nueva de Proyecto Fénix, hecha directamente del francés del Précis de théologie ascétique et mystique (9.ª edición, 1928), completa, con la numeración de párrafos del autor; cotejada con el original, con las citas bíblicas según la Biblia de Navarra y notas del editor; preparada con ayuda de inteligencia artificial, con nota de la edición. Edición al cuidado de Tomás Alcalde.", "en": "New Proyecto Fénix translation, made directly from the French of the Précis de théologie ascétique et mystique (9th edition, 1928), complete, with the author's paragraph numbering; checked against the original, with biblical quotations following the Navarre Bible and editor's notes; prepared with the help of artificial intelligence, with an edition note. Edited by Tomás Alcalde."},
+      parecidos: ["tanquerey-dogmas-piedad", "combate-espiritual", "introduccion-a-la-vida-devota"]
+    },
+    {
       id: "teresa-exclamaciones-del-alma-a-dios",
       titulo: "Exclamaciones del alma a Dios",
       autor: "Santa Teresa de Jesús",
