@@ -1075,6 +1075,11 @@ def revisar(raiz, capturas=None, parte=None):
                 fallas.append(f"donar ({destino}): og:image es {r['og'] or 'ausente'} y no img/{img}")
             if not r["boton"] or not pg.evaluate("window.__compartido || ''").endswith("/" + destino):
                 fallas.append(f"donar ({destino}): Compartir no entregó el enlace de la página")
+            # Los dos medios de pago, con el que corresponde al idioma primero y destacado.
+            medios = pg.evaluate("[...document.querySelectorAll('#medios a')].map(a => a.hostname + (a.classList.contains('prim') ? '*' : ''))")
+            espera = ["ko-fi.com*", "link.mercadopago.cl"] if "en/" in destino else ["link.mercadopago.cl*", "ko-fi.com"]
+            if medios != espera:
+                fallas.append(f"donar ({destino}): los medios de pago son {medios} y no {espera}")
         pg.close()
         # Encuadernar: Compartir entrega la puerta encuadernar/ (con su imagen), y la puerta lleva a la sección.
         pg = nav.new_page(viewport={"width": 390, "height": 844})

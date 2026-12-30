@@ -899,7 +899,8 @@ const DONA_TX = {
     usos: ["En un dominio propio, para que Fénix tenga una dirección fácil de recordar y de compartir.",
       "En conseguir libros originales. Algunas obras que queremos traducir no están digitalizadas en ninguna parte, y para trabajar sobre el texto del autor a veces hay que comprar un ejemplar impreso. Con «La vida de identificación con Cristo Jesús», al comienzo solo pudimos traducir desde la versión inglesa, porque el original francés no está en internet. Después, Loyola Paris nos envió fotografías de su ejemplar y pudimos hacer una traducción nueva desde el francés."],
     campana: { titulo: "Colección Fénix en papel", texto: "Hasta el 14 de diciembre, la mejor forma de apoyar a Fénix es reservar la Colección Fénix impresa en Catapultame: Confesiones, Historia de un alma, El principito y la Apología de Sócrates, con despacho incluido a todo Chile.", boton: "Reservar en Catapultame" },
-    boton: "Donar", pendiente: "Los medios de donación están en preparación. Mientras tanto, la mejor ayuda es compartirlo.",
+    montos: "Tú eliges el monto. En Chile puedes aportar en pesos: $3.000, $5.000, $10.000 o lo que quieras.",
+    boton: "Donar desde otro país (Ko-fi)", botonChile: "Donar en pesos (Mercado Pago)", pendiente: "Los medios de donación están en preparación. Mientras tanto, la mejor ayuda es compartirlo.",
     alt: "Un fénix que renace del fuego, junto a la invitación a donar a Proyecto Fénix"
   },
   en: {
@@ -908,7 +909,8 @@ const DONA_TX = {
     usos: ["To buy our own domain, so that Fénix has an address that is easy to remember and share.",
       "To obtain original books. Some works we want to translate are not digitised anywhere, and working from the author's own text sometimes means buying a printed copy. With De Jaegher's book, at first we could only translate from the English version, because the French original is not online. Later, Loyola Paris sent us photographs of its copy, and we were able to make a new translation from the French."],
     campana: { titulo: "The Fénix Collection in print", texto: "Until 14 December, the best way to support Fénix is to pre-order the printed Fénix Collection on Catapultame: Confessions, Story of a Soul, The Little Prince and Plato's Apology, with free shipping anywhere in Chile.", boton: "Pre-order on Catapultame" },
-    boton: "Donate", pendiente: "Donation options are being set up. Meanwhile, the best help is to pray for this project and share it.",
+    montos: "You choose the amount. In Chile you can give in pesos through Mercado Pago; from anywhere else, use Ko-fi.",
+    boton: "Donate with Ko-fi", botonChile: "Donate from Chile (Mercado Pago)", pendiente: "Donation options are being set up. Meanwhile, the best help is to pray for this project and share it.",
     alt: "A phoenix rising from the fire, next to the invitation to donate to Proyecto Fénix"
   }
 };
@@ -919,7 +921,10 @@ function paginaDona(lang){
   const url = SITIO + urlDona(lang, "");
   const otraUrl = urlDona(lang === "en" ? "es" : "en", B);
   const imagen = SITIO + (lang === "en" ? "img/compartir-dona-en.jpg" : "img/compartir-dona.jpg");
-  const donar = (D.contacto || {}).donar;
+  const { donar, donarChile } = D.contacto || {};
+  // El primero va destacado: en español, el pago en pesos; en inglés, Ko-fi.
+  const medios = [[donarChile, t.botonChile], [donar, t.boton]].filter(m => m[0]);
+  if (lang === "en") medios.reverse();
   return `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -971,9 +976,10 @@ ${FUENTES}
   <h2>${esc(t.usoTitulo)}</h2>
   <ul>${t.usos.map(u => `\n    <li>${esc(u)}</li>`).join("")}
   </ul>
-  <div class="botones">${donar ? `<a class="btn prim" href="${esc(donar)}" target="_blank" rel="noopener">${esc(t.boton)}</a>` : ""}<button class="btn" type="button" id="btnCompartir" data-titulo="${esc(t.og)}" data-texto="${esc(t.og + ": " + t.lede)}" data-url="${url}" data-copiado="${esc(x.copiado)}" data-copia="${esc(x.copiaEnlace)}">↗ ${esc(x.compartir)}</button></div>
+  ${medios.length ? `<p id="montos">${esc(t.montos)}</p>` : ""}
+  <div class="botones" id="medios">${medios.map(([u, b], i) => `<a class="btn${i ? "" : " prim"}" href="${esc(u)}" target="_blank" rel="noopener">${esc(b)}</a>`).join("")}<button class="btn" type="button" id="btnCompartir" data-titulo="${esc(t.og)}" data-texto="${esc(t.og + ": " + t.lede)}" data-url="${url}" data-copiado="${esc(x.copiado)}" data-copia="${esc(x.copiaEnlace)}">↗ ${esc(x.compartir)}</button></div>
   <p class="aviso" id="avisoCompartir" role="status"></p>
-  ${donar ? "" : `<p class="meta">${esc(t.pendiente)}</p>`}
+  ${medios.length ? "" : `<p class="meta">${esc(t.pendiente)}</p>`}
   <div class="botones"><a class="btn" href="${inicio}#biblioteca">${esc(x.verTodo)}</a></div>
 </div></main>
 ${pieDePagina(lang, B)}

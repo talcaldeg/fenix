@@ -36,7 +36,9 @@ window.FENIX = {
     formularios: "https://formsubmit.co/ajax/talcaldeg@gmail.com",
     // Comentarios de lectores: Apps Script (herramientas/comentarios_gs/; la URL la da desplegar.py en config.json).
     comentarios: "https://script.google.com/macros/s/AKfycbzsthnO_lR1DHjpt__Ri3wVb61zcMVIfG5sKV75ND81nYWrf2H7-_TKC4sSIGYB4wi9Ag/exec",
-    // Enlace de donación (Mercado Pago, PayPal, etc.). Vacío = la sección muestra "en preparación".
+    // Enlaces de donación: donarChile en pesos (Mercado Pago, monto abierto) y donar para el resto del mundo
+    // (Ko-fi). Sin ninguno, la página Donar muestra "en preparación".
+    donarChile: "https://link.mercadopago.cl/proyectofenix",
     donar: "https://ko-fi.com/proyectofenix"
   },
   // Exclusivas de Fénix: los tomos de meditaciones del P. Sada, que medita.cc publica solo en audio. Van todos
