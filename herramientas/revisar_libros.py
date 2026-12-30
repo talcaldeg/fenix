@@ -363,6 +363,11 @@ def revisar_epub(ruta: Path, creditos: dict) -> list:
                 E.append(f"{pag}: ids repetidos {', '.join(rep[:5])}")
             refs = set(re.findall(r'epub:type="noteref"[^>]*href="#([^"]+)"', t)
                        + re.findall(r'href="#([^"]+)"[^>]*epub:type="noteref"', t))
+            # Llamadas en orden: una nota llamada dos veces dejaba un 3 después del 4 y sin su nota al
+            # pie (él, Ir con Jesús, 30-dic-2026).
+            nums = [int(x) for x in re.findall(r'<a class="ref"[^>]*href="#n(\d+)"', t)]
+            if (sal := next(((a, b) for a, b in zip(nums, nums[1:]) if b <= a), None)):
+                E.append(f"{pag}: la llamada {sal[1]} aparece después de la {sal[0]} (rearmar con md_a_epub.py)")
             notas_id = set(re.findall(r'<[^>]*\bid="(n\d+)"', t))
             if refs and (sueltas := sorted(notas_id - refs, key=lambda x: int(x[1:]))):
                 E.append(f"{pag}: notas sin llamada {', '.join(sueltas[:5])}")
