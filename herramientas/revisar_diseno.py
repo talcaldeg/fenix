@@ -1081,6 +1081,24 @@ def revisar(raiz, capturas=None, parte=None):
             if medios != espera:
                 fallas.append(f"donar ({destino}): los medios de pago son {medios} y no {espera}")
         pg.close()
+        # Aporte: al bajar un libro aparece una línea bajo los botones (en el flujo, sin tapar ni pedir cierre) que
+        # lleva a Donar; en los libros con permiso de su titular no aparece.
+        pg = nav.new_page(viewport={"width": 390, "height": 844})
+        for ruta, sale in (("libro/confesiones/", "/dona/"), ("libro/confesiones/en/", "/dona/en/"), ("#libro/confesiones", "/dona/"),
+                           ("libro/sada-hacer-sitio-a-jesus/", ""), ("libro/one-with-jesus/", ""), ("#libro/otro-cristo", "")):
+            if "#" not in ruta and not os.path.isfile(os.path.join(raiz, ruta.replace("/", os.sep), "index.html")):
+                continue
+            pg.goto("about:blank")
+            pg.goto(base + ruta)
+            esperar_red(pg)
+            r = pg.evaluate("""() => { const a = document.querySelector('a[data-archivo]'); if (!a) return null;
+                a.addEventListener('click', e => e.preventDefault()); a.click(); a.click();
+                const p = [...document.querySelectorAll('.aporte-descarga')];
+                return p.map(x => new URL(x.querySelector('a').href).pathname + '|' + getComputedStyle(x).position + '|' + x.querySelectorAll('button').length); }""")
+            bien = r == [] if not sale else bool(r) and len(r) == 1 and r[0].endswith(sale + "|static|0")
+            if not bien:
+                fallas.append(f"aporte ({ruta}): tras la descarga se obtuvo {r} y se esperaba {sale or 'nada'}")
+        pg.close()
         # Encuadernar: Compartir entrega la puerta encuadernar/ (con su imagen), y la puerta lleva a la sección.
         pg = nav.new_page(viewport={"width": 390, "height": 844})
         pg.add_init_script("navigator.share = async d => { window.__compartido = d.url; };")

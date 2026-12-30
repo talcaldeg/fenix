@@ -450,7 +450,8 @@ catch(x){s.className="estado err";s.textContent=f.dataset.fallo}finally{b.disabl
 // La medición (GoatCounter) se copia tal cual del bloque MEDICION de index.html, para que haya una sola versión.
 const MEDICION = (leer("index.html").match(/<!-- MEDICION:inicio[\s\S]*?<!-- MEDICION:fin -->/) || [""])[0];
 // Igual el aviso de qué aplicación abre el EPUB en el celular (bloque AVISO_EPUB de index.html).
-const AVISO_EPUB = (leer("index.html").match(/<!-- AVISO_EPUB:inicio[\s\S]*?<!-- AVISO_EPUB:fin -->/) || [""])[0];
+// Y, tras él, la línea que invita a donar después de bajar un libro (bloque APORTE).
+const AVISO_EPUB = (leer("index.html").match(/<!-- AVISO_EPUB:inicio[\s\S]*?<!-- APORTE:fin -->/) || [""])[0];
 // Igual lo que deja instalar el sitio como app (bloque PWA de index.html), con sus rutas puestas sobre la base de la ficha.
 const PWA = (leer("index.html").match(/<!-- PWA:inicio[\s\S]*?<!-- PWA:fin -->/) || [""])[0];
 const pwaEn = B => PWA.replace(/href="(?![a-z]+:|\/)/g, `href="${B}`);
