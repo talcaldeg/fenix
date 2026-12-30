@@ -349,7 +349,7 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`, por `.gi
   enlace a la página estática del libro (`libro/<id>/` o `libro/<id>/<idioma>/`, con vista previa);
   «Solicitar una corrección» abre el formulario de errores con ese libro ya elegido.
 - Formularios (salvar un libro, error, contacto): FormSubmit, destino en
-  `FENIX.contacto.formularios`. Los enlaces de donación van en `FENIX.contacto.donarChile` (Mercado Pago) y `FENIX.contacto.donar` (Ko-fi).
+  `FENIX.contacto.formularios`. Los enlaces de donación van en `FENIX.contacto.donarChile` (Mercado Pago), `donarMensual` (plan mensual de Mercado Pago) y `FENIX.contacto.donar` (Ko-fi).
 - Comentarios de lectores (28-nov-2026): se publican al tiro y la revisión de ofensivos es posterior. La
   ficha (index.html) y la página del libro traen un formulario sin inicio de sesión (nombre opcional; vacío
   dice «Anónimo») que envía al Apps Script de `herramientas/comentarios_gs/` (URL en

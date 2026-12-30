@@ -39,6 +39,7 @@ window.FENIX = {
     // Enlaces de donación: donarChile en pesos (Mercado Pago, monto abierto) y donar para el resto del mundo
     // (Ko-fi). Sin ninguno, la página Donar muestra "en preparación".
     donarChile: "https://link.mercadopago.cl/proyectofenix",
+    donarMensual: "https://mpago.la/1nD2YKL", // plan de suscripción de Mercado Pago, monto abierto, sin término
     donar: "https://ko-fi.com/proyectofenix",
     // Meta de la página Donar (él, 30-dic-2026): 20 años de dominio .cl, a $9.990 por año (tarifa de NIC Chile
     // leída ese día). reunido se pone a mano; en 0 la página no muestra cuánto se lleva.

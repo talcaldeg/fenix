@@ -1077,7 +1077,7 @@ def revisar(raiz, capturas=None, parte=None):
                 fallas.append(f"donar ({destino}): Compartir no entregó el enlace de la página")
             # Los dos medios de pago, con el que corresponde al idioma primero y destacado.
             medios = pg.evaluate("[...document.querySelectorAll('#medios a')].map(a => a.hostname + (a.classList.contains('prim') ? '*' : ''))")
-            espera = ["ko-fi.com*", "link.mercadopago.cl"] if "en/" in destino else ["link.mercadopago.cl*", "ko-fi.com"]
+            espera = ["ko-fi.com*", "link.mercadopago.cl", "mpago.la"] if "en/" in destino else ["link.mercadopago.cl*", "mpago.la", "ko-fi.com"]
             if medios != espera:
                 fallas.append(f"donar ({destino}): los medios de pago son {medios} y no {espera}")
         pg.close()
