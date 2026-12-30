@@ -1035,3 +1035,8 @@ hecho, `BITACORA.md` en la misma carpeta. Lo que hay que saber para corregirlo:
   secciones en la Cuarta parte y el primero de la Quinta son de esta edición (lo dice `nota.md`).
 - Citas bíblicas con Navarra y salmos con la numeración actual; si el autor razona sobre una palabra
   de la Vulgata, queda su versión y la nota da la de Navarra.
+44. **Dibujo que no se distingue en el celular** (Nagai, *Dejar a esta niña*, la Virgen del Rosario; él,
+    30-dic-2026). Un escaneo chico (menos de ~600 px de ancho), gris o con trama se mira a 390 px en modo
+    oscuro antes de publicar. Si la figura no se reconoce: primero un escaneo mejor; si no hay, se limpia el
+    papel, se amplía y va a `{width=94%}`, sin redibujar nada. El texto en otro idioma dentro del dibujo se
+    traduce en el pie, y `nota.md` dice que la imagen se limpió.
