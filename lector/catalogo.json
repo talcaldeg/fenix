@@ -4902,6 +4902,16 @@
    "portada": "img/portadas/benson-la-criba.jpg"
   },
   {
+   "id": "jammes-luto-de-las-primulas",
+   "idioma": "es",
+   "titulo": "El luto de las prímulas",
+   "autor": "Francis Jammes",
+   "epub": "libros/jammes-luto-de-las-primulas.epub",
+   "bytes": 497944,
+   "sha": "29dcb877f8768c30f800becf64441c199a622286095b5f5fe0f7627fe08cca8e",
+   "portada": "img/portadas/jammes-luto-de-las-primulas.jpg"
+  },
+  {
    "id": "jammes-el-poeta-y-el-pajaro",
    "idioma": "es",
    "titulo": "El poeta y el pájaro",
