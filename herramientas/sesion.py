@@ -9,7 +9,8 @@ Uso (desde cualquier carpeta):
   python herramientas/sesion.py nueva <tema>       crea .sesiones/<tema> desde origin/main e imprime la ruta
   python herramientas/sesion.py publicar <tema> -m "mensaje"
                                                    commitea lo pendiente, revisa los libros que cambiaron
-                                                   (revisar_libros.py), lo deja en la cola y espera el resultado
+                                                   (revisar_libros.py), lo deja en la cola y espera hasta que se vea
+                                                   en internet (en_linea.py)
   python herramientas/sesion.py estado             cómo va la cola; si quedó algo a medias, lo retoma
   python herramientas/sesion.py cerrar <tema>      borra la copia y su rama (solo si ya se publicó)
   python herramientas/sesion.py lista              copias abiertas y si tienen algo sin publicar
@@ -40,6 +41,7 @@ import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import atomico  # noqa: E402
+import en_linea  # noqa: E402
 import nube  # noqa: E402
 import pdfs  # noqa: E402
 
@@ -348,8 +350,9 @@ def publicar(tema, mensaje):
     otros = [x["tema"] for x in en_espera() if x["id"] != item["id"]]
     print("En la cola" + (f", junto con: {', '.join(otros)}" if otros else "") + ". Si este comando se corta, la publicación "
           f"sigue sola: `sesion.py estado` dice cómo va.", flush=True)
-    esperar(item["id"])
+    sha = esperar(item["id"])
     adelantar(tema)
+    en_linea.esperar(RAIZ, sha)
 
 
 def esperar(clave, pausa=3):
@@ -360,8 +363,8 @@ def esperar(clave, pausa=3):
         if not item:
             sys.exit("Salió de la cola: otra llamada a `publicar` de este mismo tema la reemplazó.")
         if item["estado"] == "publicado":
-            print(item["resultado"])
-            return
+            print(item["resultado"], flush=True)
+            return item.get("commit") or git("rev-parse", "origin/main", cwd=RAIZ).stdout.strip()
         if item["estado"] == "fallido":
             sys.exit(f"No se publicó: {item['motivo']}")
         if item.get("detenido"):
@@ -492,11 +495,11 @@ def publicar_lote(items):
                 print(f"main cambió mientras tanto; se reintenta ({intento + 1}/3)", flush=True)
                 items = dentro
                 continue
-        texto = (f"Publicado en main: {git('log', '--oneline', '-1', cwd=ruta).stdout.strip()}. Lote de {len(dentro)}: "
+        texto = (f"Guardado en GitHub, falta que se vea en internet: {git('log', '--oneline', '-1', cwd=ruta).stdout.strip()}. Lote de {len(dentro)}: "
                  f"{', '.join(x['tema'] for x in dentro)}. PDF a fenix-pdf: {len(subidos)}; archivos a Cloudflare: {len(en_nube)}.")
         print(texto, flush=True)
         for x in dentro:
-            guardar(x, estado="publicado", resultado=texto)
+            guardar(x, estado="publicado", resultado=texto, commit=git("rev-parse", "HEAD", cwd=ruta).stdout.strip())
             quitar_pdfs(x)
         return
     sys.exit("No se pudo publicar tras 3 intentos: main cambió cada vez.")
@@ -533,6 +536,10 @@ def estado():
     for x in cola[-15:]:
         nota = {"publicado": x.get("resultado"), "fallido": x.get("motivo")}.get(x["estado"]) or x.get("motivo") or ""
         print(f"{x['tema']}: {'detenido' if x.get('detenido') else x['estado']}. {nota}".strip())
+    commits = [x["commit"] for x in cola if x.get("commit")]
+    if commits:
+        print("Lo último publicado ya se ve en internet." if en_linea.en_linea(RAIZ, commits[-1])
+              else f"Lo último publicado TODAVÍA NO se ve en internet: {en_linea.en_github()}.")
     espera = en_espera()
     if not espera:
         print("La cola está vacía.")

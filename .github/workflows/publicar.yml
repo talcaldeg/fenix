@@ -42,6 +42,8 @@ jobs:
           test -z "$(find img/cuadros -maxdepth 1 -name '*.jpg' -print -quit)"
           test -z "$(find muestras -maxdepth 1 -name '*.json' -print -quit)"
           echo "Sitio: $(du -sm --exclude=.git . | cut -f1) MiB" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Dejar en el sitio qué commit es (lo lee herramientas/en_linea.py)
+        run: echo "$GITHUB_SHA" > version.txt
       - uses: actions/upload-pages-artifact@v5
         with:
           path: .

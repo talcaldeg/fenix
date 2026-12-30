@@ -75,6 +75,7 @@ def subir(copia):
     for p in lista: shutil.copy2(p, NUBE / "pdf" / p.name)
     return lista
 """,
+    "en_linea.py": "def en_linea(raiz, sha): return True\ndef esperar(raiz, sha): print('EN LÍNEA', len(sha))\n",
     "revisar_libros.py": "print('Libros listos')\n",
     "gen_estaticos.js": """const fs = require("fs");
 fs.appendFileSync(__dirname + "/../../../vueltas.txt", "x");
@@ -259,10 +260,13 @@ class Cola(unittest.TestCase):
         self.poner(self.raiz, ".git/sin_red", "")
         codigo, salida = self.fin(self.orden("publicar", "solo", "-m", "solo"))
         self.assertEqual((codigo, "ajeno al libro" in salida), (1, True), salida)
+        self.assertNotIn("EN LÍNEA", salida)
         self.assertEqual(self.item("solo")[0]["estado"], "pendiente")
         os.remove(marca)
         codigo, salida = self.fin(self.orden("publicar", "solo"))
         self.assertEqual(codigo, 0, salida)
+        self.assertIn("EN LÍNEA 40", salida)
+        self.assertIn("ya se ve en internet", self.fin(self.orden("estado"))[1])
 
 
 if __name__ == "__main__":

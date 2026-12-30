@@ -14,7 +14,7 @@ desde ahí, así no se pisa con las demás.
 
 ```bash
 python herramientas/sesion.py nueva <tema>                 # crea .sesiones/<tema> e imprime la ruta
-python herramientas/sesion.py publicar <tema> -m "mensaje" # commit, revisa sus libros, entra a la cola y espera
+python herramientas/sesion.py publicar <tema> -m "mensaje" # commit, revisa sus libros, entra a la cola y espera a verlo en internet
 python herramientas/sesion.py estado                       # cómo va la cola; si quedó a medias, la retoma
 python herramientas/sesion.py cerrar <tema>                # al terminar
 ```
@@ -23,6 +23,8 @@ python herramientas/sesion.py cerrar <tema>                # al terminar
 - Un solo publicador junta todo lo que haya en la cola y lo sube de una vez (páginas, guardia,
   Cloudflare y `main`). Corre aparte de la sesión y termina solo; trabaja en `.sesiones/_publicador`,
   que no se toca ni se edita. Registro: `.git/fenix_cola/publicador.log`.
+- Solo está publicado cuando dice «EN LÍNEA». «Guardado en GitHub» no basta: GitHub puede tardar en subirlo
+  (30-dic-2026), y a él no se le avisa que salió hasta entonces.
 - `publicar` va en segundo plano. Si se corta (falta de memoria), el libro sigue en la cola y sale igual:
   no se relanza, se mira `estado`.
 - Lo que choca o falla queda fuera con su motivo y lo demás sale. Las páginas generadas nunca chocan;
