@@ -109,13 +109,30 @@ def no_publicado():
 
 
 # Los libros se entregan desde Cloudflare (nube.py). La revisión corre antes de subirlos: el lector que se prueba
-# los pide a la copia, así un libro nuevo o rearmado se abre con su contenido nuevo.
+# los pide a la copia, así un libro nuevo o rearmado se abre con su contenido nuevo. Lo mismo las portadas grandes
+# de las páginas de libros. Van por otro puerto: como en internet, son de otro sitio.
 NUBE = "https://fenix-libros.pages.dev/"
+NUBE_IMG = "https://fenix-img.pages.dev/"
 NO_PUBLICADAS = set()  # rutas que pidió alguna página y que el sitio publicado no trae
+
+
+def servir_nube(raiz):
+    """Hace de Cloudflare: entrega libros/ y las portadas de la copia."""
+    class N(http.server.SimpleHTTPRequestHandler):
+        def log_message(self, *a):
+            pass
+
+        def end_headers(self):
+            self.send_header("Access-Control-Allow-Origin", "*")
+            super().end_headers()
+    srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(N, directory=raiz))
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    return f"http://127.0.0.1:{srv.server_port}/"
 
 
 def servir(raiz):
     fuera = no_publicado()
+    nube = servir_nube(raiz)
 
     class H(http.server.SimpleHTTPRequestHandler):
         def log_message(self, *a):
@@ -127,14 +144,19 @@ def servir(raiz):
                 NO_PUBLICADAS.add(ruta)
                 self.send_error(404)
                 return None
-            if ruta == "lector/lector.js":
-                with open(os.path.join(raiz, ruta), encoding="utf-8") as f:
+            pagina = ruta + "index.html" if ruta.startswith("libro/") and ruta.endswith("/") else ruta
+            if ruta == "lector/lector.js" or ruta == "sw.js" or (pagina.startswith("libro/") and pagina.endswith(".html")
+                                                                 and os.path.isfile(os.path.join(raiz, pagina))):
+                with open(os.path.join(raiz, pagina), encoding="utf-8") as f:
                     codigo = f.read()
-                if codigo.count(f'"{NUBE}"') != 1:
-                    sys.exit("lector.js no pide los libros a Cloudflare (constante LIBROS; herramientas/nube.py).")
-                cuerpo = codigo.replace(NUBE, f"http://127.0.0.1:{self.server.server_port}/").encode("utf-8")
+                if ruta == "lector/lector.js":
+                    if codigo.count(f'"{NUBE}"') != 1:
+                        sys.exit("lector.js no pide los libros a Cloudflare (constante LIBROS; herramientas/nube.py).")
+                    codigo = codigo.replace(NUBE, nube)
+                # En sw.js el origen va sin la barra final.
+                cuerpo = codigo.replace(NUBE_IMG.rstrip("/"), nube.rstrip("/")).encode("utf-8")
                 self.send_response(200)
-                self.send_header("Content-Type", "text/javascript; charset=utf-8")
+                self.send_header("Content-Type", ("text/javascript" if ruta.endswith(".js") else "text/html") + "; charset=utf-8")
                 self.send_header("Content-Length", str(len(cuerpo)))
                 self.end_headers()
                 return io.BytesIO(cuerpo)
@@ -873,6 +895,9 @@ def revisar(raiz, capturas=None, parte=None):
                 fallas.append(f"otra edición ({donde}): Imitación de Cristo debe mostrar solo EPUB y PDF de Fénix arriba y la otra edición plegada (descargas fuera: {n}, Granada fuera: {granada}, plegada: {hay and not abierta})")
         pg.goto(f"{base}libro/imitacion-de-cristo/")
         esperar_red(pg)
+        if not pg.evaluate("""async () => { const i = document.querySelector('.lado img'); if (!i) return false;
+            await i.decode().catch(() => {}); return i.naturalWidth >= 400; }"""):
+            fallas.append("página del libro: la portada grande no carga (Cloudflare, nube.py)")
         if mal := pg.evaluate(nube_sel, NUBE):
             fallas.append(f"descargas (página del libro): no salen de Cloudflare con su nombre: {mal[:3]}")
         n, granada, hay, abierta = pg.evaluate(otra_sel)

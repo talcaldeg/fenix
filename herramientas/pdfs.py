@@ -7,7 +7,7 @@ obligada y el PDF dejaba de abrirse en el visor del navegador. Un segundo sitio 
 
 Cómo queda:
 - Desde el 25-dic-2026 el sitio enlaza los libros en Cloudflare (nube.py); este repo es el original y el
-  respaldo de los PDF, y su sitio de Pages mantiene vivos los enlaces anteriores.
+  respaldo de los PDF; su sitio de Pages publica solo los de más de 25 MiB y redirige los enlaces anteriores.
 - En `fenix`, `libros/*.pdf` está en .gitignore: las herramientas siguen escribiendo el PDF en
   `libros/` de la copia, y `sesion.py publicar` copia los nuevos o cambiados a la carpeta local
   de `fenix-pdf` (hermana de `fenix`), los sube y recién después sube el sitio.

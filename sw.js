@@ -8,7 +8,7 @@
 // - Lo de otros sitios (GoatCounter, Delibris) pasa directo.
 // VERSION la reescribe herramientas/gen_estaticos.js cuando cambian index.html, datos.js, img/ o lector/: el
 // navegador ve un sw.js distinto, instala el nuevo y este borra las cachés viejas.
-const VERSION = "fenix-1f0f91e093";
+const VERSION = "fenix-088888829d";
 // El lector (lector/) entra entero al instalarse: tiene que abrir sin señal aunque nunca se haya visitado.
 const BASICO = ["./", "datos-lista.js?v=2", "fichas/_citas.json", "manifest.webmanifest", "img/favicon.svg", "img/icono-192.png",
   "lector/", "lector/lector.js", "lector/epub-worker.js", "lector/manifest.webmanifest", "lector/vendor/fflate.js", "lector/catalogo.json",
@@ -75,6 +75,11 @@ self.addEventListener("fetch", e => {
   if (req.method !== "GET" || req.headers.has("range")) return;
   const url = new URL(req.url);
   const raiz = new URL("./", self.registration.scope);
+  // Las portadas grandes vienen de Cloudflare (herramientas/nube.py): la de una ficha ya abierta se guarda.
+  if (url.origin === "https://fenix-img.pages.dev" && req.mode === "cors") {
+    e.respondWith(caches.open(VERSION).then(c => guardadoPrimero(req, c)));
+    return;
+  }
   if (url.origin !== raiz.origin || !url.pathname.startsWith(raiz.pathname)) return;
   const ruta = url.pathname.slice(raiz.pathname.length);
   if (ruta.startsWith("libros/") || ruta === "sw.js") return;

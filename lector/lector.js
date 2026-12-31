@@ -22,6 +22,7 @@
   const SITIO = APP ? "https://talcaldeg.github.io/fenix/" : "../";
   // Los EPUB se entregan desde Cloudflare Pages, no desde el sitio (herramientas/nube.py).
   const LIBROS = "https://fenix-libros.pages.dev/";
+  const PORTADAS = "https://fenix-img.pages.dev/";
   const CATALOGO = APP ? SITIO + "lector/catalogo.json" : "catalogo.json";
   const APK = "https://github.com/talcaldeg/fenix/releases/latest/download/lector-fenix.apk";
   const nativo = (metodo, datos = {}) => APP ? window.Capacitor.nativePromise("LectorFenix", metodo, datos) : Promise.resolve(null);
@@ -420,6 +421,25 @@
     return { libro, ep, reemplazo: !!previo && previo.sha !== sha, igual: !!previo && previo.sha === sha };
   }
 
+  // Cloudflare a veces deja sin respuesta el primer pedido de un libro poco leído y el segundo sale al
+  // instante (30-dic-2026): si en 15 s no empieza a llegar, se pide otra vez solo.
+  async function pedirLibro(u){
+    for (let intento = 0; ; intento++) {
+      const corte = new AbortController();
+      let reloj = setTimeout(() => corte.abort(), intento ? 45000 : 15000), llega = false;
+      try {
+        const r = await fetch(u, { cache: "no-cache", signal: corte.signal });
+        clearTimeout(reloj);
+        llega = true;
+        if (!r.ok) throw new Error(`Fénix respondió ${r.status}; prueba de nuevo más tarde.`);
+        reloj = setTimeout(() => corte.abort(), 120000);
+        return await r.blob();
+      } catch (e) {
+        if (llega || intento || !enLinea()) throw e.name === "AbortError" ? new Error("El libro tardó demasiado en llegar; prueba de nuevo.") : e;
+      } finally { clearTimeout(reloj); }
+    }
+  }
+
   const bajadas = new Map();
   function bajarDeFenix(c){
     const key = idFenix(c);
@@ -427,9 +447,7 @@
     const trabajo = (async () => {
       const u = new URL(LIBROS + c.epub);
       u.searchParams.set("v", c.sha || "");
-      const r = await fetch(u, { cache: "no-cache", signal: plazo(60000) });
-      if (!r.ok) throw new Error(`Fénix respondió ${r.status}; prueba de nuevo más tarde.`);
-      const archivo = await r.blob();
+      const archivo = await pedirLibro(u);
       const sha = await sha256(await archivo.arrayBuffer());
       if (sha && c.sha && sha !== c.sha) throw new Error("El catálogo y el archivo aún no coinciden. Tu copia no cambió; prueba de nuevo más tarde.");
       return guardarEpub(archivo, { fenix: { id: c.id, idioma: c.idioma }, sha, shaFenix: c.sha });
@@ -710,7 +728,7 @@
         <button class="btn" type="button"></button>`;
       const img = f.querySelector("img");
       if (img) img.onerror = () => {
-        const original = SITIO + c.portada;
+        const original = PORTADAS + c.portada;
         if (img.getAttribute("src") !== original) img.src = original;
         else img.replaceWith(Object.assign(document.createElement("div"), { className: "mini" }));
       };

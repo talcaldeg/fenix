@@ -1,6 +1,6 @@
 # Publica el sitio en GitHub Pages en cada cambio de main (desde el 25-dic-2026; antes Pages subía la rama entera).
-# Lo que empieza con «!» es material de trabajo que ninguna página pide: sigue en el repo, pero no se sube al
-# sitio. herramientas/revisar_diseno.py lee esta misma lista y responde 404 a esas rutas, así la guardia falla
+# Lo que empieza con «!» sigue en el repo, pero no se sube al sitio: material de trabajo que ninguna página
+# pide, y los EPUB y portadas grandes, que se entregan desde Cloudflare (herramientas/nube.py). herramientas/revisar_diseno.py lee esta misma lista y responde 404 a esas rutas, así la guardia falla
 # si una página empieza a necesitarlas.
 name: Publicar el sitio
 
@@ -33,15 +33,24 @@ jobs:
             !/editorial/
             !/img/cuadros/*.jpg
             !/muestras/*.json
+            !/libros/
+            !/img/portadas/*.jpg
+            !/img/portadas/og/
       - name: Revisar que esté lo que usa el lector y solo eso
         run: |
           set -e
           for f in index.html 404.html sw.js datos.js datos-lista.js sitemap.xml lector/index.html lector/catalogo.json; do test -s "$f"; done
-          for d in libros libro fichas muestras/img img/portadas img/portadas/og img/portadas/medio img/cuadros/medio img/cuadros/mini; do test -n "$(ls "$d" | head -1)"; done
+          for d in libro fichas muestras/img img/portadas/medio img/cuadros/medio img/cuadros/mini; do test -n "$(ls "$d" | head -1)"; done
           test ! -e editorial
+          test ! -e libros
+          test ! -e img/portadas/og
+          test -z "$(find img/portadas -maxdepth 1 -name '*.jpg' -print -quit)"
           test -z "$(find img/cuadros -maxdepth 1 -name '*.jpg' -print -quit)"
           test -z "$(find muestras -maxdepth 1 -name '*.json' -print -quit)"
-          echo "Sitio: $(du -sm --exclude=.git . | cut -f1) MiB" | tee -a "$GITHUB_STEP_SUMMARY"
+          # GitHub Pages admite 1 GB por sitio: se avisa antes de llegar.
+          MB=$(du -sm --apparent-size --exclude=.git . | cut -f1)
+          echo "Sitio: $MB MiB de 1000" | tee -a "$GITHUB_STEP_SUMMARY"
+          if [ "$MB" -gt 900 ]; then echo "::warning::El sitio pesa $MB MiB y GitHub Pages admite 1000: mover más imágenes a Cloudflare (nube.py)."; fi
       - name: Dejar en el sitio qué commit es (lo lee herramientas/en_linea.py)
         run: echo "$GITHUB_SHA" > version.txt
       - uses: actions/upload-pages-artifact@v5

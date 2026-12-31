@@ -14,6 +14,10 @@
      porque la página se sirve desde cualquier carpeta. -->
 <script>
 (function(){
+  // Los libros y las portadas grandes se fueron a Cloudflare (30-dic-2026, herramientas/nube.py): su
+  // dirección antigua lleva a la nueva. Este tramo va solo en la copia de Fénix.
+  var viejo = location.pathname.match(/^\/fenix\/(libros\/[^\/]+\.(?:epub|pdf)|img\/portadas\/(?:og\/)?[^\/]+\.jpg)$/i);
+  if (viejo) { location.replace("https://" + (viejo[1].indexOf("libros/") === 0 ? "fenix-libros" : "fenix-img") + ".pages.dev/" + viejo[1]); return; }
   var r = document.documentElement;
   if (location.pathname.indexOf("/fenix/") !== 0) return;
   r.classList.add("fenix");

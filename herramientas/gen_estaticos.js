@@ -213,7 +213,9 @@ const TX = {
 };
 
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const abs = src => /^https?:/.test(src) ? src : SITIO + src;
+// Las portadas de 600x900 y las de compartir se entregan desde Cloudflare (herramientas/nube.py).
+const NUBE_IMG = "https://fenix-img.pages.dev/";
+const abs = src => /^https?:/.test(src) ? src : (/^img\/portadas\/(og\/)?[^/]+\.jpg$/.test(src) ? NUBE_IMG : SITIO) + src;
 const porId = id => D.libros.find(l => l.id === id);
 const primeraOracion = r => (String(r || "").match(/^.+?\.(?=\s|$)/) || [r || ""])[0];
 const recortar = (s, n) => s.length <= n ? s : s.slice(0, s.lastIndexOf(" ", n - 1)) + "…";
@@ -546,7 +548,7 @@ function paginaLibro(l){
   const img = l.imagen ? abs(l.imagen.src) : SITIO + "img/compartir.jpg";
   // Al compartir, la versión 1200x630 de miniaturas.py: con la portada vertical la tarjeta de WhatsApp sale angosta.
   const og = l.imagen && l.imagen.src.replace(/^img\/portadas\//, "img/portadas/og/");
-  const imgOg = !l.imagen ? img : og !== l.imagen.src && fs.existsSync(path.join(RAIZ, og)) ? SITIO + og : null;
+  const imgOg = !l.imagen ? img : og !== l.imagen.src && fs.existsSync(path.join(RAIZ, og)) ? abs(og) : null;
   const B = l._base || "../../";
   const inicio = B + (lang === "en" ? "?l=en" : "");
   // La misma obra en el otro idioma (versiones de datos.js): se enlaza en la ficha y desde el botón de idioma.
@@ -646,7 +648,7 @@ ${JSON.stringify(ld, null, 2)}
 ${cabecera(lang, B, otraUrl)}
 <main class="wrap">
   <div class="ficha">
-    <div class="lado">${l.imagen ? `<img src="${esc(l.imagen.src.startsWith("http") ? l.imagen.src : B + l.imagen.src)}" alt="${esc(l.imagen.credito[lang] || l.imagen.credito.es)}" width="400" height="600">` : ""}
+    <div class="lado">${l.imagen ? `<img src="${esc(abs(l.imagen.src))}" crossorigin="anonymous" alt="${esc(l.imagen.credito[lang] || l.imagen.credito.es)}" width="400" height="600">` : ""}
       <div class="botones">${botones.join("\n        ")}<button class="btn" type="button" id="btnCompartir" data-titulo="${esc(l.titulo)}" data-texto="${esc(l.titulo + " - " + l.autor)}" data-url="${urlLibro(l)}" data-copiado="${esc(x.copiado)}" data-copia="${esc(x.copiaEnlace)}">↗ ${esc(x.compartir)}</button></div>
       <p class="aviso" id="avisoCompartir" role="status"></p>
       ${tieneArchivos && l.idioma === lang ? `<p class="ayuda">${esc(x.ayuda)}</p>` : ""}
@@ -709,7 +711,7 @@ function paginaMuestra(l, m){
   const titulo = `${l.titulo} - ${x.primeras} | Proyecto Fénix`;
   const descripcion = x.dMuestra(l.titulo, autorCorto(l.autor));
   const og = l.imagen && l.imagen.src.replace(/^img\/portadas\//, "img/portadas/og/");
-  const imagen = !l.imagen ? SITIO + "img/compartir.jpg" : og !== l.imagen.src && fs.existsSync(path.join(RAIZ, og)) ? SITIO + og : abs(l.imagen.src);
+  const imagen = !l.imagen ? SITIO + "img/compartir.jpg" : og !== l.imagen.src && fs.existsSync(path.join(RAIZ, og)) ? abs(og) : abs(l.imagen.src);
   const descargas = Object.entries(l.archivos || {}).map(([f, u]) => `<a class="btn prim" href="${esc(urlArchivo(u))}" data-archivo ${attrArchivo(f, u)}>${esc(x.descargar)} ${f.toUpperCase()}</a>`);
   return `<!doctype html>
 <html lang="${lang}">

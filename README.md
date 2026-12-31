@@ -105,15 +105,17 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`, por `.gi
   «Hojear» `muestras/*.json`), que ninguna página pide y pesaba 1,4 GB. Sigue en el repo y se usa igual;
   las guías para encuadernadores se enlazan por raw.githubusercontent.com. Para dejar fuera otra cosa, una
   línea «!» en ese archivo: `revisar_diseno.py` responde 404 a esas rutas y falla si una página las pide.
-  Lo publicado sigue sobre el límite de 1 GB de Pages (3,9 GB ese día).
+  Desde el 30-dic-2026 tampoco se publican `libros/` ni las portadas grandes: van por Cloudflare (punto
+  siguiente). La publicación avisa al pasar de 900 MiB (Pages admite 1 GB).
 - **Los libros se entregan desde Cloudflare Pages** (desde el 25-dic-2026): `fenix-libros.pages.dev`, gratis,
   hasta 20.000 archivos de 25 MiB cada uno. En `datos.js` la ruta sigue siendo `libros/<archivo>`; la vuelven
   URL `urlArchivo` (`index.html` y `gen_estaticos.js`) y `LIBROS` (`lector/lector.js`). El botón del EPUB pasa
   por `/d/<libro>/<nombre con huella>.epub`, porque entre dos sitios se ignora el atributo `download`. Los que
-  pasan de 25 MiB se quedan en GitHub y Cloudflare desvía su dirección. `sesion.py publicar` los sube solo
+  pasan de 25 MiB se quedan en GitHub y Cloudflare desvía su dirección. Las portadas de 600x900 y las de
+  compartir van igual a `fenix-img.pages.dev`. Las direcciones antiguas las redirige el `404.html`. `sesion.py publicar` los sube solo
   (`herramientas/nube.py`, con los porqués) antes que el sitio; si vence el permiso, `nube.py conectar`.
 - **Los PDF no van en este repo** (desde el 4-dic-2026): viven en el repo `talcaldeg/fenix-pdf`, que es su
-  original y respaldo; su sitio de Pages mantiene vivos los enlaces anteriores. Las Releases se descartaron:
+  original y respaldo; su sitio de Pages publica solo los de más de 25 MiB y redirige los demás. Las Releases se descartaron:
   fuerzan la descarga y el PDF dejaba de abrirse en el navegador. Las
   herramientas siguen escribiendo el PDF en `libros/` de la copia, ignorado por git: `sesion.py
   publicar` sube los nuevos o cambiados a la carpeta hermana `fenix-pdf` (`herramientas/pdfs.py`)
