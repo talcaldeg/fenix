@@ -232,6 +232,16 @@
    "portada": "img/portadas/sada-hacer-sitio-a-jesus.jpg"
   },
   {
+   "id": "nuevo-testamento-straubinger",
+   "idioma": "es",
+   "titulo": "Nuevo Testamento",
+   "autor": "Mons. Juan Straubinger (traducción y notas)",
+   "epub": "libros/straubinger-nuevo-testamento.epub",
+   "bytes": 1699957,
+   "sha": "5d690f99e3263e743ed798747e4365ebff998a0a89d3e6d5bf852bb4a07d986f",
+   "portada": "img/portadas/nuevo-testamento-straubinger.jpg"
+  },
+  {
    "id": "apologia-de-socrates",
    "idioma": "es",
    "titulo": "Apología de Sócrates",

@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://talcaldeg.github.io/fenix/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://talcaldeg.github.io/fenix/dona/</loc>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://talcaldeg.github.io/fenix/categoria/lectura/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://talcaldeg.github.io/fenix/categoria/lectura/en/</loc>
@@ -298,6 +298,10 @@
   </url>
   <url>
     <loc>https://talcaldeg.github.io/fenix/libro/50-preguntas-sobre-jesus/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://talcaldeg.github.io/fenix/libro/nuevo-testamento-straubinger/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
