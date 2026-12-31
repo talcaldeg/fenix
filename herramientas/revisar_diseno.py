@@ -975,6 +975,42 @@ def revisar(raiz, capturas=None, parte=None):
             except Exception:
                 fallas.append(f"comentarios ({donde}): enviar no muestra el aviso de publicado")
         pg.unroute(api)
+        # Formularios (31-dic-2026, murió FormSubmit): salen al Apps Script sin preflight, el .zip va adentro y
+        # «Recibimos tu mensaje» aparece solo si el servicio lo confirma.
+        recibidos, confirma = [], {"v": True}
+
+        def falso_formulario(r):
+            recibidos.append((r.request.headers.get("content-type", ""), json.loads(r.request.post_data or "{}")))
+            r.fulfill(status=200, content_type="application/json" if confirma["v"] else "text/html",
+                      body='{"ok": true}' if confirma["v"] else "<html>Error</html>", headers={"Access-Control-Allow-Origin": "*"})
+
+        pg.route(api, falso_formulario)
+        pg.goto(base)
+        esperar_red(pg)
+        mandar = """([asunto, campos, zip]) => { const f = document.querySelector(`form.formulario[data-asunto="${asunto}"]`);
+          Object.entries(campos).forEach(([k, v]) => { f.elements[k].value = v; });
+          if (zip) { const d = new DataTransfer(); d.items.add(new File(['PKprueba'], 'a.zip')); f.elements.attachment.files = d.files; }
+          f.dispatchEvent(new Event('submit', {cancelable: true})); }"""
+        estado = "a => document.querySelector(`form.formulario[data-asunto=\"${a}\"] .estado`).className"
+        for asunto, campos, con_zip in (("Fénix - contacto", {"nombre": "Ana", "email": "a@b.cl", "mensaje": "Hola"}, False),
+                                        ("Fénix - error reportado", {"libro": "Manalive"}, False),
+                                        ("Fénix - libro para salvar", {"titulo": "X"}, False),
+                                        ("Fénix - nuevo editor", {"nombre": "Ana", "email": "a@b.cl"}, False),
+                                        ("Fénix - encuadernador", {"email": "a@b.cl"}, True)):
+            for ok in (False, True):
+                confirma["v"] = ok
+                recibidos.clear()
+                pg.evaluate(mandar, [asunto, campos, con_zip])
+                try:
+                    pg.wait_for_function(f"a => /\\b(ok|err)\\b/.test(({estado})(a))", arg=asunto, timeout=5000)
+                except Exception:
+                    pass
+                clase = pg.evaluate(estado, asunto)
+                tipo, d = recibidos[0] if recibidos else ("", {})
+                if clase != ("estado ok" if ok else "estado err") or not tipo.startswith("text/plain") or d.get("_subject") != asunto \
+                        or any(d.get(k) != v for k, v in campos.items()) or con_zip != (d.get("_archivo") == {"nombre": "a.zip", "base64": "UEtwcnVlYmE="}):
+                    fallas.append(f"formulario «{asunto}» (confirma={ok}): quedó «{clase}», tipo «{tipo}», envió {list(d)}")
+        pg.unroute(api)
         # Exclusiva de Fénix (17-nov-2026): bajo el hero en español, con botón que abre la ficha; oculta en inglés.
         for esquema in ("light", "dark"):
             pg2 = nav.new_page(viewport={"width": 360, "height": 740}, color_scheme=esquema)

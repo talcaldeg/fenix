@@ -32,8 +32,8 @@
 window.FENIX = {
   actualizado: "26-dic-2026", // poner la fecha al cambiar el catálogo
   contacto: {
-    // Destino de los formularios (FormSubmit). Cambiarlo aquí si se usa otra casilla.
-    formularios: "https://formsubmit.co/ajax/talcaldeg@gmail.com",
+    // Formularios: Apps Script propio que los manda por correo (herramientas/formularios_gs/; la URL, en su config.json).
+    formularios: "https://script.google.com/macros/s/AKfycbz1QVKE08ZU4AMkaloJgKlVk-JqwWBFPMxCIBqUBRCeDe2CcnsW9XOyJ6Ed-TuQECyZ/exec",
     // Comentarios de lectores: Apps Script (herramientas/comentarios_gs/; la URL la da desplegar.py en config.json).
     comentarios: "https://script.google.com/macros/s/AKfycbzsthnO_lR1DHjpt__Ri3wVb61zcMVIfG5sKV75ND81nYWrf2H7-_TKC4sSIGYB4wi9Ag/exec",
     // Enlaces de donación: donarChile en pesos (Mercado Pago, monto abierto) y donar para el resto del mundo

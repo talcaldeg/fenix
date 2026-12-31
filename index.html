@@ -2222,12 +2222,9 @@ function iniciar(){
     const datos = Object.fromEntries(new FormData(f));
     delete datos._honey;
     datos._subject = f.dataset.asunto;
-    datos._template = "table";
-    datos._captcha = "false";
     datos.idioma_pagina = lang;
-    // El .zip de un encuadernador va adjunto: FormSubmit solo acepta archivos en su endpoint sin
-    // /ajax/, que no responde JSON ni CORS, así que se envía no-cors y se da por recibido si no
-    // falla la red. Pasado el límite (6 MB, ver herramientas/entregar.py) se pide correo o enlace.
+    // El .zip de un encuadernador va adjunto, en base64 dentro del mismo JSON. Pasado el límite (6 MB,
+    // ver herramientas/entregar.py) se pide correo o enlace.
     const zip = datos.attachment;
     delete datos.attachment;
     // El formulario de encuadernadores es solo para entregar: sin .zip ni enlace no hay nada que enviar.
@@ -2236,16 +2233,17 @@ function iniciar(){
     estado.className = "estado"; estado.textContent = t("x.enviando"); boton.disabled = true;
     try{
       if (zip && zip.size){
-        const fd = new FormData();
-        Object.entries(datos).forEach(([k, v]) => fd.append(k, v));
-        fd.append("attachment", zip, zip.name);
-        await fetch(D.contacto.formularios.replace("/ajax/", "/"), { method:"POST", mode:"no-cors", body: fd });
-        estado.className = "estado ok"; estado.textContent = t("x.enviado"); f.reset();
-        return;
+        const base64 = await new Promise((ok, mal) => {
+          const l = new FileReader();
+          l.onload = () => ok(String(l.result).split(",")[1] || ""); l.onerror = () => mal(l.error);
+          l.readAsDataURL(zip);
+        });
+        datos._archivo = { nombre: zip.name, base64 };
       }
-      const r = await fetch(D.contacto.formularios, { method:"POST", headers:{ "Content-Type":"application/json", "Accept":"application/json" }, body: JSON.stringify(datos) });
+      // Sin cabeceras (text/plain): Apps Script (herramientas/formularios_gs/) no atiende el preflight CORS.
+      const r = await fetch(D.contacto.formularios, { method:"POST", body: JSON.stringify(datos) });
       const j = await r.json().catch(() => ({}));
-      if (!r.ok || j.success === "false" || j.success === false) throw new Error(j.message || r.status);
+      if (!r.ok || j.ok !== true) throw new Error(j.error || r.status);  // solo vale si el servicio lo confirma
       estado.className = "estado ok"; estado.textContent = t("x.enviado"); f.reset();
     }catch(err){
       estado.className = "estado err"; estado.textContent = t("x.fallo");

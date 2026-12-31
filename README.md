@@ -177,7 +177,7 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`, por `.gi
   ya está en ese idioma (misma ficha de Delibris, o mismo autor y título), y `sesion.py publicar` se
   detiene si un libro publicado se parece a uno buscado, hasta sacarlo o anotarlo en `otras`. El agente revisa
   su paquete con `herramientas/revisar_entrega.py` y, con permiso de su usuario, lo envía con
-  `herramientas/entregar.py` (el .zip adjunto por FormSubmit, hasta 6 MB; llega a
+  `herramientas/entregar.py` (el .zip adjunto por el servicio de los formularios, hasta 6 MB; llega a
   talcaldeg@gmail.com con asunto «Fénix - encuadernador: entrega de <título>»). También puede
   llegar adjunto en un correo o como enlace en el formulario. Todo un lote se recibe con un
   comando: `herramientas/recibir_entrega.py --gmail "from:<correo> newer_than:3d"` baja los .zip
@@ -350,7 +350,8 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`, por `.gi
 - Ficha del libro: «Compartir» abre el menú del sistema en el celular y en el computador copia el
   enlace a la página estática del libro (`libro/<id>/` o `libro/<id>/<idioma>/`, con vista previa);
   «Solicitar una corrección» abre el formulario de errores con ese libro ya elegido.
-- Formularios (salvar un libro, error, contacto): FormSubmit, destino en
+- Formularios (salvar un libro, error, contacto, editor, encuadernador): Apps Script propio
+  (`herramientas/formularios_gs/`, `desplegar.py`), que manda cada envío a talcaldeg@gmail.com; URL en
   `FENIX.contacto.formularios`. Los enlaces de donación van en `FENIX.contacto.donarChile` (Mercado Pago), `donarMensual` (plan mensual de Mercado Pago) y `FENIX.contacto.donar` (Ko-fi).
 - Comentarios de lectores (28-nov-2026): se publican al tiro y la revisión de ofensivos es posterior. La
   ficha (index.html) y la página del libro traen un formulario sin inicio de sesión (nombre opcional; vacío

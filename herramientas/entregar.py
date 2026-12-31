@@ -7,20 +7,20 @@ El libro, el crédito y el agente van en ficha.json e INFORME.md; el correo es o
 sirve para avisar cuando el libro esté publicado.
 
 Manda el .zip adjunto, con los datos del formulario de #encuadernadores, por el mismo servicio de
-formularios del sitio (FormSubmit, destino en `contacto.formularios` de datos.js). Llega como
+formularios del sitio (Apps Script propio, URL en `contacto.formularios` de datos.js). Llega como
 correo a Tomás. Solo biblioteca estándar.
 
 Antes de enviar deja ACEPTACION.txt dentro del .zip. Si el .zip pasa del límite del servicio o el
-envío falla (hay agentes con la red cerrada a formsubmit.co), abre un correo ya dirigido y la
+envío falla (hay agentes con la red cerrada a script.google.com), abre un correo ya dirigido y la
 carpeta del .zip, e imprime el único paso que le queda al usuario: adjuntarlo y enviarlo.
 """
 import argparse
+import base64
 import json
 import re
 import subprocess
 import sys
 import urllib.request
-import uuid
 import webbrowser
 import zipfile
 from datetime import date
@@ -30,18 +30,18 @@ from urllib.parse import quote
 RAIZ = Path(__file__).resolve().parent.parent
 CORREO = "talcaldeg@gmail.com"
 SITIO = "https://talcaldeg.github.io/fenix/"
-LIMITE_MB = 6  # FormSubmit rechaza adjuntos más grandes (probado el 24-oct-2026: 6,5 MB llega, 8 MB da error 500)
+LIMITE_MB = 6  # el servicio acepta hasta 7 MB (MAX_ZIP en formularios_gs/Codigo.gs)
 
 
 def destino() -> str:
-    """El endpoint de los formularios del sitio, en su forma que acepta adjuntos (sin /ajax/)."""
+    """La URL de los formularios del sitio; vacía si no se encuentra (y entonces va el plan B)."""
     try:
         m = re.search(r'formularios:\s*"([^"]+)"', (RAIZ / "datos.js").read_text(encoding="utf-8"))
         if m:
-            return m.group(1).replace("/ajax/", "/")
+            return m.group(1)
     except OSError:
         pass
-    return f"https://formsubmit.co/{CORREO}"
+    return ""
 
 
 def leer_ficha(zip_: Path) -> dict:
@@ -50,17 +50,6 @@ def leer_ficha(zip_: Path) -> dict:
         if not fichas:
             sys.exit("El .zip no trae ficha.json: arma el paquete como dice ENCUADERNAR.md (paso 6).")
         return json.loads(z.read(fichas[0]).decode("utf-8"))
-
-
-def multipart(campos: dict, archivo: Path):
-    borde = uuid.uuid4().hex
-    partes = []
-    for k, v in campos.items():
-        partes.append(f'--{borde}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode("utf-8"))
-    partes.append((f'--{borde}\r\nContent-Disposition: form-data; name="attachment"; filename="{archivo.name}"\r\n'
-                   "Content-Type: application/zip\r\n\r\n").encode("utf-8") + archivo.read_bytes() + b"\r\n")
-    partes.append(f"--{borde}--\r\n".encode("utf-8"))
-    return b"".join(partes), f"multipart/form-data; boundary={borde}"
 
 
 def anotar_aceptacion(zip_: Path, correo: str):
@@ -121,8 +110,6 @@ def main():
     libro = f"{f.get('titulo', '')} - {f.get('autor', '')}"
     campos = {
         "_subject": asunto,
-        "_captcha": "false",
-        "_template": "table",
         "email": a.correo,
         "via": "enviado por su agente",
         "libro": libro,
@@ -130,16 +117,16 @@ def main():
         "credito": f.get("credito") or "sin nombre en el libro",
         "comentario": a.comentario,
         "licencia": "acepto",
+        "_archivo": {"nombre": a.zip.name, "base64": base64.b64encode(a.zip.read_bytes()).decode("ascii")},
     }
-    cuerpo, tipo = multipart(campos, a.zip)
-    req = urllib.request.Request(destino(), data=cuerpo, method="POST",
-                                 headers={"Content-Type": tipo, "Referer": SITIO, "User-Agent": "Proyecto Fenix"})
     try:
+        req = urllib.request.Request(destino(), data=json.dumps(campos).encode("utf-8"), method="POST",
+                                     headers={"Content-Type": "text/plain;charset=utf-8", "User-Agent": "Proyecto Fenix"})
         with urllib.request.urlopen(req, timeout=180) as r:
-            html = r.read().decode("utf-8", "replace")
+            resp = json.loads(r.read().decode("utf-8", "replace"))
     except Exception as e:  # noqa: BLE001 - cualquier falla de red o del servicio lleva al plan B
         plan_b(f"El servicio de envío respondió con un error ({e}).", a.zip, asunto)
-    if "submitted successfully" not in html:
+    if not isinstance(resp, dict) or resp.get("ok") is not True:
         plan_b("El servicio de envío no confirmó la recepción.", a.zip, asunto)
     aviso = f"Tomás avisará a {a.correo} cuando esté publicado." if a.correo else "Sin correo, no habrá aviso: el libro aparecerá en el sitio."
     print(f"Enviado: {libro} ({mb:.1f} MB) a Proyecto Fénix. {aviso}")

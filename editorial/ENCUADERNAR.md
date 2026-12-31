@@ -42,7 +42,7 @@ desde https://codeload.github.com/talcaldeg/fenix/zip/refs/heads/main y descompr
 encuentras Python, usa el paquete «embeddable» de python.org en la carpeta de trabajo. No gastes
 turnos buscando otra salida.
 
-Prueba una vez la red: `curl -sI https://commons.wikimedia.org https://formsubmit.co`. Si no
+Prueba una vez la red: `curl -sI https://commons.wikimedia.org https://script.google.com`. Si no
 responden (Claude Code en la web, con el acceso a red «Trusted» de fábrica, solo deja GitHub y
 los repositorios de paquetes), no se lo pidas a tu usuario a medio camino: sigue, deja el cuadro
 pendiente (paso 5) y, al final, usa el plan B del envío (paso 7). En ese caso agrega al mensaje
@@ -280,7 +280,7 @@ python herramientas/entregar.py entrega/<id>.zip --acepto-licencia [--correo "..
 Manda el `.zip` adjunto por el formulario del sitio y llega como correo a Fénix. Cuando diga
 «Enviado», díselo a tu usuario y termina. Si el `.zip` pesa más de 6 MB (casi siempre por
 `cuadro.jpg`: bájalo a 1.600 px y vuelve a comprimir) o el envío falla (algunos entornos cierran
-la red a `formsubmit.co`; no busques otra vía), el script deja la licencia aceptada dentro del
+la red a `script.google.com`; no busques otra vía), el script deja la licencia aceptada dentro del
 `.zip`, intenta abrirle un correo ya dirigido y la carpeta, e imprime el único paso que le queda.
 Dáselo en un mensaje de tres líneas como máximo: la ruta del `.zip`, «adjúntalo en un correo a
 talcaldeg@gmail.com con asunto «Fénix - encuadernador» y envíalo, sin escribir nada más» y
