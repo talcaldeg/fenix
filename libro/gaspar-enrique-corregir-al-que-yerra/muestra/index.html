@@ -679,9 +679,9 @@ document.addEventListener("click", function(e){
 });
 </script>
 <!-- AVISO_EPUB:fin -->
-<!-- APORTE:inicio - Al bajar un libro aparece, bajo los botones, una línea que invita a donar: va en el texto, no tapa nada y no hay que cerrarla (él, 30-dic-2026). No sale en los libros publicados con permiso de su titular (SIN_APORTE) mientras no lo autoricen. El mismo bloque lo pone herramientas/gen_estaticos.js en cada ficha. -->
+<!-- APORTE:inicio - Al bajar un libro aparece, justo bajo el botón apretado, una línea que invita a donar (bajo todos los botones quedaba fuera de la pantalla en un computador): va en el texto, no tapa nada y no hay que cerrarla (él, 30-dic-2026). No sale en los libros publicados con permiso de su titular (SIN_APORTE) mientras no lo autoricen. El mismo bloque lo pone herramientas/gen_estaticos.js en cada ficha. -->
 <style>
-.aporte-descarga{flex-basis:100%; margin:10px 0 0; color:var(--muted); font:15px/1.5 var(--letra); font-size-adjust:.46}
+.aporte-descarga{flex:none; width:100%; margin:0; color:var(--muted); font:15px/1.5 var(--letra); font-size-adjust:.46}
 .aporte-descarga a{color:var(--vino); font-weight:600}
 </style>
 <script>
@@ -699,7 +699,11 @@ document.addEventListener("click", function(e){
   p.className = "aporte-descarga"; p.setAttribute("role", "status");
   p.innerHTML = en ? 'This book is free. If it helps you, you can <a href="' + dona + '">help publish the next one</a>.'
                    : 'Este libro es gratis. Si te sirve, puedes <a href="' + dona + '">ayudar a publicar el próximo</a>.';
-  caja.insertAdjacentElement("afterend", p);
+  // Tras el último botón de archivo de la misma fila: apilados, queda bajo el apretado; en fila, no los separa.
+  var fila = [].filter.call(caja.querySelectorAll("a[data-archivo]"), function(b){ return b.offsetTop === a.offsetTop; });
+  (fila[fila.length - 1] || a).insertAdjacentElement("afterend", p);
+  // Si ahí no cabe, encima: la columna es fija y desplazar la página no la mostraría.
+  if (p.getBoundingClientRect().bottom > innerHeight) (fila[0] || a).insertAdjacentElement("beforebegin", p);
 });
 </script>
 <!-- APORTE:fin -->
