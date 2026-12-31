@@ -1124,6 +1124,24 @@ def revisar(raiz, capturas=None, parte=None):
             if not bien:
                 fallas.append(f"aporte ({ruta}): tras la descarga se obtuvo {r} y se esperaba {sale or 'nada'}")
         pg.close()
+        # Y se ve sin bajar: en un computador quedaba bajo todos los botones, fuera de la pantalla (él, 30-dic-2026).
+        for ancho, alto in ((390, 844), (1366, 768), (1366, 650)):
+            pg = nav.new_page(viewport={"width": ancho, "height": alto})
+            for ruta in ("libro/confesiones/", "libro/confesiones/en/"):
+                for n in (0, 1):
+                    pg.goto("about:blank")
+                    pg.goto(base + ruta)
+                    esperar_red(pg)
+                    boton = pg.locator("a[data-archivo]").nth(n)
+                    if not boton.count():
+                        continue
+                    boton.scroll_into_view_if_needed()
+                    ve = boton.evaluate("""a => { a.addEventListener('click', e => e.preventDefault()); a.click();
+                        const r = document.querySelector('.aporte-descarga')?.getBoundingClientRect();
+                        return !!r && r.height > 0 && r.top >= 0 && r.bottom <= innerHeight; }""")
+                    if not ve:
+                        fallas.append(f"aporte ({ruta}, {ancho}x{alto}, botón {n + 1}): la línea para donar queda fuera de la pantalla")
+            pg.close()
         # Encuadernar: Compartir entrega la puerta encuadernar/ (con su imagen), y la puerta lleva a la sección.
         pg = nav.new_page(viewport={"width": 390, "height": 844})
         pg.add_init_script("navigator.share = async d => { window.__compartido = d.url; };")
