@@ -6,7 +6,7 @@ Al comenzar la oración decimos al Señor que creemos firmemente que está aquí
 
 Pero estamos invitados también a extrañar lo que no está: los sagrarios están vacíos. Y a pensar en nuestra ilusión por la próxima institución de la Eucaristía.
 
-Una señora contaba que, cuando era joven, estuvo interna en un colegio de monjas en Roma. Un día las monjas propusieron ir a Santa María la Mayor a visitar unas reliquias muy valiosas, las tablas del pesebre de Belén. Y esta joven dijo: la verdad es que yo no voy, por dos razones. La primera, porque vayan ustedes a saber si realmente son las tablas del portal de Belén: seguramente María y José no se las llevaron, y a lo mejor ni siquiera había tablas. Pero esa no es la razón más importante. La segunda razón por la que no voy es porque aquí, en la casa, está la Eucaristía. Aquí tengo a Jesús. No tengo las tablas donde a lo mejor nació: lo tengo a Él, en su presencia real, personal, sustancial, vivo. El mismo Cristo, el único Cristo.
+Una señora contaba que, cuando era joven, estuvo interna en un colegio de monjas en Roma. Un día las monjas propusieron ir a Santa María la Mayor a visitar unas reliquias muy valiosas, las tablas del pesebre de Belén. Y esta joven dijo: la verdad es que yo no voy, por dos razones. La primera, porque vayan ustedes a saber si realmente son las tablas del portal de Belén: seguramente María y José no se las llevaron, y a lo mejor ni siquiera había tablas. Pero esa no es la razón más importante. La segunda es que aquí, en la casa, está la Eucaristía. Aquí tengo a Jesús. No tengo las tablas donde a lo mejor nació: lo tengo a Él, en su presencia real, personal, sustancial, vivo. El mismo Cristo, el único Cristo.
 
 ### Una locura de amor
 

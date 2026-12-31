@@ -28,7 +28,7 @@ Es también la invitación de Cristo: «¡Ay de ti, Corazín, ay de ti, Betsaida
 
 ### Una amnistía de pecadores
 
-Esta Cuaresma es una oportunidad para rezar por los que están muy alejados de Dios. Es lo que le pasaba al santo cura de Ars, a quien le daba una grandísima alegría cuando se le acercaba un gran pecador: se ponía muy contento, muy feliz. Quizá hay personas que conocemos, que tratamos, y que llevan muchísimo tiempo lejos de Dios. Este es el tiempo oportuno, el tiempo de la conversión. Podemos decirles, por ejemplo, que en estos días hay además obligación de confesarse, porque se tiene obligación de hacerlo por lo menos una vez al año, y quien no lo hace comete otro pecado, porque desprecia el perdón de Dios.[^8] Que nos ilusione que haya como una gran amnistía de pecadores, y que yo colabore con mi propia penitencia.
+Esta Cuaresma es una oportunidad para rezar por los que están muy alejados de Dios. Es lo que le pasaba al santo cura de Ars, a quien le daba una grandísima alegría cuando se le acercaba un gran pecador: se ponía muy contento, muy feliz. Quizá hay personas que conocemos, que tratamos, y que llevan muchísimo tiempo lejos de Dios. Este es el tiempo oportuno, el tiempo de la conversión. Podemos decirles, por ejemplo, que en estos días hay además obligación de confesarse, porque la Iglesia manda hacerlo por lo menos una vez al año, y quien no lo hace comete otro pecado, porque desprecia el perdón de Dios.[^8] Que nos ilusione que haya como una gran amnistía de pecadores, y que yo colabore con mi propia penitencia.
 
 Si tengo un familiar muy lejos de Dios, que rechaza la Iglesia o los sacramentos, que paulatinamente se ha ido endureciendo y se ha metido más en los pecados, puedo decir: Señor, Tú tienes la fuerza y el poder de hacer que esa alma se convierta y vuelva a Ti; ayúdame con mi propia penitencia. Y pedirle: sé generoso en lo que me pidas, no tengas miedo de que sufra o de que me entregue. Aquello que quizá hasta ahora no me has dado, y que me puedas dar: penitencias exteriores e interiores, hacia las demás personas o con respecto a mí mismo.
 
@@ -36,7 +36,7 @@ Así, este signo de la ceniza me recuerda la caducidad de la vida, y me recuerda
 
 ### Una puerta al desierto
 
-El Miércoles de Ceniza es un inicio, una puerta. Son como las palabras clave de este tiempo: Cuaresma, ceniza, puerta. Me abre a un tiempo nuevo. Cuántas cosas cambian en la liturgia: veníamos celebrando con el color verde del tiempo ordinario y ahora empezamos con el color morado, porque estamos en un tiempo penitencial. Antes rezábamos en la Misa el aleluya y ahora se suprime; se suprime también el gloria. Es un paso de cambio, y conviene ubicarse: estoy cambiando de tiempo.
+El Miércoles de Ceniza es un inicio, una puerta. Son como las palabras clave de este tiempo: Cuaresma, ceniza, puerta. Me abre a un tiempo nuevo. Cuántas cosas cambian en la liturgia: veníamos celebrando con el color verde del tiempo ordinario y ahora empezamos con el morado, porque estamos en un tiempo penitencial. Antes rezábamos en la Misa el aleluya y ahora se suprime; se suprime también el gloria. Es un paso de cambio, y conviene ubicarse: estoy cambiando de tiempo.
 
 Es como en las ciudades que tienen un arco a la entrada que dice: aquí empieza la ciudad. Vienes de fuera y entras a otro ámbito. Vienes del bullicio y ahora entras al desierto. Le dices a Jesús que quieres estar cuarenta días con Él, especialmente a solas, y quedas invitado a vivir más profundamente tu vida de oración.
 

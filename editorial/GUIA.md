@@ -274,7 +274,10 @@ uno.
 45. **Lo que el lector tiene que adivinar** (P. Sada, *Ir con Jesús*, caps. 2 y 3; reporte del 31-dic-2026): un
     número anunciado sin decir cuáles («estos tres grandes pilares») los nombra ahí mismo; la misma palabra
     dos veces en un párrafo («en serio») se dice de otro modo, salvo anáfora buscada (lo exige `md_a_epub.py` con
-    `palabras_repetidas.py`); una oración del autor que suena a Biblia («Tú eres mi
+    `palabras_repetidas.py`). Repetir no es una falta en español: se deja la anáfora, el paralelismo, la palabra que es
+    el tema del párrafo, el diálogo y el término exacto. Se arregla solo la que está cerca y no aporta nada, y con
+    pronombre, elipsis o quitando lo que sobra; un sinónimo, solo si dice exactamente lo mismo: el forzado es peor que
+    la repetición (él, 31-dic-2026: «algunas repeticiones sí pueden ir»). Una oración del autor que suena a Biblia («Tú eres mi
     riqueza») lleva nota que diga que no es cita y de dónde tiene eco; una palabra de otra lengua con peso histórico
     (*Shoah*), «N. del E.:». «No hemos hallado el punto» no vale para *Camino*: se busca la frase en escriva.org.
 
