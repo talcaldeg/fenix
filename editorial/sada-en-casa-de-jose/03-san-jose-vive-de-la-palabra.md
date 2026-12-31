@@ -10,7 +10,7 @@ El Evangelio habla de él como de un hombre fiel y, por eso, le da el calificati
 
 ### Era un justo
 
-Benedicto XVI, con su gran sabiduría teológica, explica qué significa eso de justo, para que nosotros lo aprovechemos en nuestra vida. Decía que san José, su patrono personal (él se llamaba José) y patrono de la santa Iglesia, es un santo humilde, un trabajador humilde, que fue considerado digno de ser custodio del Redentor. Y explicaba:
+Benedicto XVI, con su gran sabiduría teológica, explica qué significa eso de justo, para que nosotros lo aprovechemos en nuestra vida. Decía que san José, su patrono personal (él se llamaba José) y el de la santa Iglesia, es un santo humilde, un trabajador humilde, que fue considerado digno de ser custodio del Redentor. Y explicaba:
 
 > San Mateo define a san José con una palabra: «Era un justo», «díkaios», que deriva de «dike», y en la visión del Antiguo Testamento, como la encontramos por ejemplo en el Salmo 1, «justo» es el hombre que está inmerso en la Palabra de Dios, que vive en la Palabra de Dios, que vive la Ley no como un «yugo» sino como «alegría», vive —podríamos decir— la Ley como «Evangelio». San José era justo, estaba inmerso en la Palabra de Dios, escrita, transmitida en la sabiduría de su pueblo, y precisamente de esta manera estaba preparado y llamado a conocer al Verbo encarnado —al Verbo que vino a nosotros como hombre— y predestinado a custodiar, a proteger a este Verbo encarnado.[^3]
 
@@ -24,7 +24,7 @@ A veces podemos decir, por ejemplo: una persona está abusando de mi confianza, 
 
 ### Sin quejas
 
-Cada vez que me quejo, en el fondo estoy rechazando una voluntad de Dios. Puedo decir que algo me cuesta, que me supone una gran dificultad, que quisiera que cambiara. Pero la queja es otra cosa: es una actitud negativa de rechazo del querer de Dios. Cuando me quejo, eso que me está pasando, lo que sea, deja de ser para mí evangelio. Tengo mucho trabajo, el tráfico está muy pesado, hace mucho calor: me quejo del calor, del trabajo, del tráfico. No te quejes: estás perdiendo una gran oportunidad. Ama ahí y míralo como evangelio, como una oportunidad de estar alegre.
+Cada vez que me quejo, en el fondo estoy rechazando una voluntad de Dios. Puedo decir que algo me cuesta, que me supone una gran dificultad, que quisiera que cambiara. Pero la queja es otra cosa: es una actitud negativa de rechazo del querer de Dios. Cuando me quejo, eso que me está pasando, lo que sea, deja de ser para mí evangelio. Tengo mucho trabajo, el tráfico está muy pesado, hace mucho calor: me quejo del calor, del trabajo, del tráfico. No te quejes: estás perdiendo una gran oportunidad. Ama ahí y míralo como evangelio, como una ocasión de estar alegre.
 
 Esa es la explicación que da Benedicto XVI de por qué san José es justo: es el hombre que vive inmerso en la Palabra de Dios, y así estaba preparado para conocer al Verbo encarnado y convivir con Él. Así recibió lo que Dios le fue pidiendo, como la huida a Egipto: tener que irse de noche, dejándolo todo, pensando quizá en lo que diría la gente.
 
@@ -38,7 +38,7 @@ Y Dios te da su palabra en las mociones interiores; por eso es tan importante qu
 
 ### Un custodio en tu casa
 
-Vamos a acudir a san José, a tenerle devoción: «Quiero encargarte las cosas, quiero nombrarte mi custodio. Yo soy muy débil y tengo enemigos poderosos, necesito quien me cuide». Cuántas veces sucede que en un hogar no está presente el padre, porque ha muerto, porque se fue o simplemente porque nunca está. Qué importante es entonces que la mujer, la esposa, la madre, tome conciencia de que hay un custodio, de que hay un padre, porque cada hogar cristiano es un reflejo del hogar de Nazaret. Siéntete protegido por José, deja que él te ampare.
+Vamos a acudir a san José, a tenerle devoción: «Quiero encargarte las cosas, quiero nombrarte mi custodio. Yo soy muy débil y tengo enemigos poderosos, necesito quien me cuide». Cuántas veces sucede que en un hogar no está presente el padre, porque ha muerto, porque se fue o simplemente porque nunca está. Qué importante es entonces que la mujer, la esposa, la madre, tome conciencia de que hay un custodio, de que hay un padre, porque cada hogar cristiano es un reflejo del de Nazaret. Siéntete protegido por José, deja que él te ampare.
 
 A lo mejor hay algo que hace mucho nos pesa: no tengo claridad sobre esto, no se resuelve este problema familiar. Dile: «San José, encárgate tú, que yo no puedo; resuélvelo». Es el patrono de la Iglesia, y por eso nos alegra aquella insistencia del Papa Francisco: custodio, custodio, custodio. No te sientas solo: tienes un custodio, un custodio poderosísimo, un intercesor que siempre es escuchado.
 
@@ -46,7 +46,7 @@ Santa Teresa propagó mucho su devoción. Que él ayude a todos los padres y esp
 
 El Papa Francisco quiso poner en su escudo la estrella de la Virgen María y la flor de nardo, con la que la tradición representa a san José.[^6] El nardo, esa flor de olor tan bonito, que huele más cuanto más se la aplasta y se la corta, habla de la pureza de José. ¿Y por qué las dos cosas en el escudo? Porque no quiso separar a María de José.[^7] Tampoco nosotros separemos a la familia.
 
-Estás invitado a tratar a Jesús y a María con la confianza de san José, con su intimidad, con su continuidad, con su permanencia. Jesús fue creciendo como cualquier niño, como un niño perfecto, de acuerdo a su edad, y san José es el jefe de la familia de Dios. Danos, Señor, esta devoción. San Josemaría decía que la devoción a san José, que siempre había tenido, en los últimos años de su vida había crecido impetuosamente, que el Señor le había dado muchísima devoción a él, y quiso que también el Opus Dei lo tuviera por patrono. Lo llamaba «nuestro Padre y Señor». Que san José te enseñe la vida interior.
+Estás invitado a tratar a Jesús y a María con la confianza de san José, con su intimidad, con su continuidad, con su permanencia. Jesús fue creciendo como cualquier niño, como un niño perfecto, de acuerdo a su edad, y san José es el jefe de la familia de Dios. Danos, Señor, esta devoción. San Josemaría decía que la devoción a san José, que siempre había tenido, en los últimos años de su vida había crecido impetuosamente, que el Señor le había dado muchísima, y quiso que también el Opus Dei lo tuviera por patrono. Lo llamaba «nuestro Padre y Señor». Que san José te enseñe la vida interior.
 
 Vamos a descubrir esta figura, que a veces no tenemos muy en cuenta, y entonces separamos a la familia. Piensa, pues, por qué es santo san José: porque vive inmerso en la Palabra de Dios y la ve como una alegría, como un evangelio. Le encanta, y todo lo que hace no es por ocurrencia suya, sino porque lo mueve esa palabra de la que vive, que ha hecho suya y que, por eso mismo, no le pesa, sino que lo lleva a un amor y a una alegría mayores.
 

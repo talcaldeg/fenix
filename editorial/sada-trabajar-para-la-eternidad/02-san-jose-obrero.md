@@ -2,7 +2,7 @@
 
 ### Un hombre discreto y fidelísimo
 
-El mes de mayo, paradójicamente, no empieza con una fiesta de la Virgen, sino con una fiesta de san José. Y no es casualidad, porque todo está previsto en el plan de Dios. Es como si nos dijera: no separes a la familia; atiende a este hombre discreto pero fidelísimo. Fíjate en él: es el padre de la casa del Hijo de Dios encarnado y el patrono de la Iglesia universal; es nuestro padre y señor, como le decimos al comenzar cada rato de oración[^padreysenor]. Y en la oración a san José le decimos que Dios lo hizo señor de su casa, de toda su casa[^gn458]. Podemos mirar su figura, aprender muchas cosas, crecer en nuestra devoción a él y sentirnos siempre de su familia.
+El mes de mayo, paradójicamente, no empieza con una fiesta de la Virgen, sino con una de san José. Y no es casualidad, porque todo está previsto en el plan de Dios. Es como si nos dijera: no separes a la familia; atiende a este hombre discreto pero fidelísimo. Fíjate en él: es el padre de la casa del Hijo de Dios encarnado y el patrono de la Iglesia universal; es nuestro padre y señor, como le decimos al comenzar cada rato de oración[^padreysenor]. Y en la oración a san José le decimos que Dios lo hizo señor de su casa, de toda su casa[^gn458]. Podemos mirar su figura, aprender muchas cosas, crecer en nuestra devoción a él y sentirnos siempre de su familia.
 
 ### El hombre fiel
 

@@ -6,7 +6,7 @@ Tenemos que agradecer al beato Pío IX que haya nombrado a san José patrono de 
 
 Y, sin embargo, es un santo que pasa oculto, como fue su vida humilde. No se le asocia con una gran basílica como las de san Pedro y san Pablo,[^3] y se me ocurre pensar, no sé por qué razón, que no ha habido ningún Papa que se llame José.
 
-Para que cumpliera bien un encargo tan sublime, Dios lo colmó de favores singulares. ¡Qué favor tan grande haberle dado convivir muchos años, bajo el mismo techo, de forma estrecha y continuada, con María y con Jesús! Por eso es justo que la Iglesia, ahora que José está en la gloria, lo rodee de culto y lo venere con una íntima y afectuosa devoción. Eso pretendemos al aumentar nuestra devoción a él, por ejemplo con los siete domingos con que nos preparamos para su solemnidad. Y esa devoción no hará sino imitar la que le tenían y le tienen Jesús y María, que son sus primeros devotos.
+Para que cumpliera bien un encargo tan sublime, Dios lo colmó de favores singulares. ¡Qué favor tan grande haberle dado convivir muchos años, bajo el mismo techo, de forma estrecha y continuada, con María y con Jesús! Por eso es justo que la Iglesia, ahora que José está en la gloria, lo rodee de culto y lo venere con una íntima y afectuosa devoción. Eso pretendemos al aumentar la nuestra, por ejemplo con los siete domingos con que nos preparamos para su solemnidad. Y esa devoción no hará sino imitar la que le tenían y le tienen Jesús y María, que son sus primeros devotos.
 
 ### La primera devota
 
@@ -22,7 +22,7 @@ Si tienes fe, puedes hacerte un mundo de comunicación. Si no lo consigues, es p
 
 ### La santa que más la difundió
 
-Aprendemos de los santos, de los grandes devotos de José. La devoción a él empezó tarde en la Iglesia. Algunos santos, como san Bernardino de Siena, comenzaron a difundirla; después vino santa Teresa de Jesús, a quien quizá más se le reconoce haberla extendido e impulsado, sobre todo en los conventos de sus monjas. Y consiguió maravillas: que fueran de verdad casas de mujeres contemplativas, que no andaban con pleitecillos ni infelicidades, sino felices, contemplativas y enamoradas. En eso mucho habrá tenido que ver san José.
+Aprendemos de los santos, de los grandes devotos de José. La devoción a él empezó tarde en la Iglesia. Algunos santos, como san Bernardino de Siena, comenzaron a difundirla; después vino santa Teresa de Jesús, a quien quizá más se le reconoce haberla extendido e impulsado, sobre todo en los conventos de sus monjas. Y consiguió maravillas: que fueran de verdad casas de mujeres contemplativas, que no andaban con pleitecillos ni infelicidades, sino felices y enamoradas. En eso mucho habrá tenido que ver san José.
 
 ### La visión de la Asunción
 

@@ -16,7 +16,7 @@ José es el mejor maestro de oración, y vamos a tomar lecciones de él. No se t
 
 ### La primera lección: disfrutar
 
-Eso es la oración: estar con personas. Y José trataba a las personas más santas, más maravillosas, con un trato felicísimo. Por eso, en cierto sentido, le tenemos envidia, porque nosotros no tratamos con personas perfectas. Todas las personas tienen cosas maravillosas, pero también muchos defectos, y cuanto más convivimos con alguien, más salen a relucir. A los novios les puede parecer que su novia o su novio no tiene ninguno, pero es cosa de esperar unos meses, seis por ejemplo, y ya irán apareciendo todos, sobre todo cuando se hayan casado. O nos vamos de viaje con alguien y acabamos un poco hartos, porque tiene limitaciones, defectos y pecados.
+Eso es la oración: estar con personas. Y José trataba a las personas más santas, más maravillosas, con un trato felicísimo. Por eso, en cierto sentido, le tenemos envidia, porque nosotros no tratamos con personas perfectas. Todas las personas tienen cosas maravillosas, pero también muchos defectos, y cuanto más convivimos con alguien, más salen a relucir. A los novios les puede parecer que el otro no tiene ninguno, pero es cosa de esperar unos meses, seis por ejemplo, y ya irán apareciendo todos, sobre todo cuando se hayan casado. O nos vamos de viaje con alguien y acabamos un poco hartos, porque tiene limitaciones, defectos y pecados.
 
 José nos enseña lo que es convivir con alguien sin defectos. De ahí sale la primera lección, no en orden de importancia, pero sí la primera que me viene a la cabeza: me enseña a disfrutar mi vida de oración, a gozarla, porque estoy con personas maravillosas, sin defectos, que me quieren muchísimo, que me entienden perfectamente, que me dan exactamente lo que necesito: los consuelos, las inspiraciones. Ojalá podamos decir: es un trato muy distinto, muy confiado, muy contento.
 
@@ -70,7 +70,7 @@ No estamos en el mundo para otra cosa que para recibir a la familia de Dios y es
 
 San José estará muy contento de que queramos aprovechar lo suyo, su intercesión por supuesto. Acudimos a ti, José, y te pedimos que cuides nuestra casa y la casa de la Iglesia; pero, en tu calidad de maestro, enséñanos a orar, enséñanos esa perfección del amor, de la comunicación, de la acogida y de la ternura que tú tuviste en la tierra por voluntad de Dios. Ese fue el designio del Padre para ti y para nosotros, para que te tengamos muy en cuenta.
 
-Precisamente por haber cuidado del Niño y ser el esposo de la Santísima Virgen, por esa cercanía, tuviste un trato tan especial con ellos: casero, doméstico, confiado, continuo y muy alegre. Habrás estado muy feliz, y muy preocupado cuando se te perdió el Niño. Y habrás tenido un corazón profundamente agradecido por la tarea que Dios te dio, aunque no fuera una tarea en la que tú hicieras tu propio proyecto, porque te llenaba profundamente.
+Precisamente por haber cuidado del Niño y ser el esposo de la Santísima Virgen, por esa cercanía, tuviste un trato tan especial con ellos: casero, doméstico, confiado, continuo y muy alegre. Habrás estado muy feliz, y muy preocupado cuando se te perdió el Niño. Y habrás tenido un corazón profundamente agradecido por la tarea que Dios te dio, aunque en ella no hicieras tu propio proyecto, porque te llenaba profundamente.
 
 Así debe llenarnos a nosotros este don que Dios nos ha hecho a todos: poder comunicarnos con Él, el don de la oración. Y nos ha dado también, en san José, un maestro para aprenderlo.
 

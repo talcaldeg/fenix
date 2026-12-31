@@ -62,7 +62,7 @@ También cuando oyes las noticias, o ves en la calle cosas que ofenden a Dios, p
 
 Que tus ocupaciones habituales no sean un obstáculo: simplemente ama en ellas. El secreto para dar relieve a lo más humilde, incluso a lo más humillante, es amar. No porque seas perfeccionista y quieras hacerlo todo maravillosamente bien, sino porque sabes que Dios ve tu interior.
 
-San Josemaría decía: «Sabedlo bien: hay *un algo* santo, divino, escondido en las situaciones más comunes, que toca a cada uno de vosotros descubrir»[^4]. Es el *quid divinum*, el toque divino: tener esa visión de fe que sabe trascender la visión puramente terrena o puramente humana.
+San Josemaría decía: «Sabedlo bien: hay *un algo* santo, divino, escondido en las situaciones más comunes, que toca a cada uno de vosotros descubrir»[^4]. Es el *quid divinum*, el toque divino: tener esa visión de fe que sabe trascender la puramente terrena o humana.
 
 ### Hasta la eternidad
 

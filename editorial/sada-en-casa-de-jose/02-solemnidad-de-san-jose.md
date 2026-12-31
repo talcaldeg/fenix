@@ -4,7 +4,7 @@
 
 Para la solemnidad de san José, el 19 de marzo, la Iglesia propone dos posibles evangelios; ni siquiera llega a tres, como sucede en otras solemnidades. Uno es el del Niño perdido y hallado en el templo; el otro, el de la perplejidad de José ante el embarazo de María.[^1] Son dos momentos duros, dos de los llamados dolores de san José, y quizá el segundo es mucho más grande.
 
-San José pasó por lo que los escritores espirituales llaman la noche oscura del alma: una conciencia perpleja, con el alma llena de ansiedad, que no sabe qué hacer. Y es curioso que solo lo relate san Mateo. ¿Cómo lo supo? Es muy posible que a través de la Santísima Virgen, como es posible también que san Lucas haya conocido las cosas que narra por medio de Ella, o de san Juan, que convivió muchos años con Ella. Esto es lo que cuenta san Mateo:
+San José pasó por lo que los escritores espirituales llaman la noche oscura del alma: una conciencia perpleja, con el alma llena de ansiedad, que no sabe qué hacer. Y es curioso que solo lo relate san Mateo. ¿Cómo lo supo? Es muy posible que a través de la Santísima Virgen, como también san Lucas pudo conocer por medio de Ella las cosas que narra, o de san Juan, que convivió muchos años con Ella. Esto es lo que cuenta san Mateo:
 
 > La generación de Jesucristo fue así: María, su madre, estaba desposada con José, y antes de que conviviesen se encontró con que había concebido en su seno por obra del Espíritu Santo. José, su esposo, como era justo y no quería exponerla a infamia, pensó repudiarla en secreto.[^2]
 

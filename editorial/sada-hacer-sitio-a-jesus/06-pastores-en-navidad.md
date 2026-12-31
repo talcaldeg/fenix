@@ -48,7 +48,7 @@ También puedo ejercitarme en la humildad por propia iniciativa. Empieza por hab
 
 Hay quien lleva siempre la contraria. Antes de que el otro haya acabado, se le ocurre una objeción y la defiende con vehemencia. También me puedo sorprender hablando sin dejar sitio para que alguien diga lo que piensa. Pregúntate si tu conversación hace más agradable estar contigo. Y, si encuentras algo que corregir, empieza por un acto preciso. Escucha hasta el final. Renuncia a enterarte de una cosa que solo alimentaría la curiosidad. Permite que otra persona señale el rumbo de una conversación.
 
-A veces tendrás la oportunidad de obedecer en una cosa pequeña que tampoco entiendes del todo. En otras ocasiones podrás prescindir de un capricho o de la última palabra. La convivencia ofrece ocasiones de sobra. Procura hacerlo por amor a Jesús y con cariño al otro. El ejercicio de la humildad gana hondura cuando lo haces desde la comunión con Él y le dejas vivir en ti.[^vida]
+A veces tendrás la oportunidad de obedecer en una cosa pequeña que tampoco entiendes del todo. Otras veces podrás prescindir de un capricho o de la última palabra. La convivencia ofrece ocasiones de sobra. Procura hacerlo por amor a Jesús y con cariño al otro. El ejercicio de la humildad gana hondura cuando lo haces desde la comunión con Él y le dejas vivir en ti.[^vida]
 
 Quizá me toca cumplir con puntualidad algo establecido para todos. Parece muy poco. Si espero una gran ocasión, puedo pasar el día sin ejercitarme en nada. En cambio, renunciar a mi manera de hacer las cosas, por una vez, deja sitio a quienes tienen que hacerlas conmigo. Puede ser una forma discreta de caridad. Tú lo ves, Señor. Que me baste que lo veas y que pueda hacerlo junto a Ti.
 

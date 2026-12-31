@@ -24,7 +24,7 @@ San Josemaría decía que los cristianos «tenían que saber materializar la vid
 
 Otro ejemplo nos puede ayudar. Thomas Alva Edison inventó muchas cosas, entre ellas algo que hoy tenemos en todas partes: el foco eléctrico. En su funeral el predicador dijo una idea muy bonita: si alguien hubiera visto el mundo cuando nació Edison y lo viera ahora, lo encontraría más iluminado. Su vida sirvió para que el mundo tuviera más luz.
 
-Cuando vemos de noche una ciudad a lo lejos, resplandece, y mientras más grande es, más resplandece. Los astronautas, desde el espacio, verán la tierra salpicada de puntos de luz. Antes de Edison no se veía así.
+Cuando vemos de noche una ciudad a lo lejos, resplandece, y tanto más cuanto más grande es. Los astronautas, desde el espacio, verán la tierra salpicada de puntos de luz. Antes de Edison no se veía así.
 
 Qué bonito sería pensar que los ángeles, y Dios mismo, ven que ahí donde estás tú empiezan a encenderse puntos de luz, porque haces tu trabajo como decimos en la Misa: por Cristo, con Él y en Él. Lo haces por Él: te cansas por Él. Lo haces con Él: está contigo, te acompaña codo a codo y no te abandona ni un solo instante. Y todavía más, lo haces en Él, y Él en ti. «Permaneced en mí y yo en vosotros», decía Jesús[^5]. No se vayan, no se pierdan, no anden en otra cosa: hagan su tarea de esta manera, y entonces la santifican.
 
@@ -46,7 +46,7 @@ Pongamos un último ejemplo, tomado de la mitología griega. Más que un ejemplo
 
 Un poeta de la antigüedad describe el castigo que los dioses impusieron a Sísifo en la otra vida por los pecados de esta. Tenía que subir empujando una roca hasta la cumbre de un peñasco muy alto. Nunca llegaba arriba: en el momento crítico la piedra volvía a rodar cuesta abajo. Una y otra vez repetía Sísifo, con redoblado afán, su esfuerzo, sin lograr nunca su empresa. Todo era inútil, porque no contaba con el favor del cielo. Y ese era su tormento para siempre: empujar la piedra por toda la eternidad para volver a empezar.
 
-Si miramos los campos de la actividad humana, veremos que hoy hay innumerables Sísifos. Hombres que emprenden grandes proyectos, se afanan por realizarlos, se desgastan, y nunca logran coronarlos, porque no suman a su actividad humana la actividad divina: buscan su propia gloria. ¿Por qué se agita tanto la gente, por qué se desgasta tanto en su trabajo? Para que la piedra se le vuelva a caer.
+Si miramos los campos de la actividad humana, veremos que hoy hay innumerables Sísifos. Hombres que emprenden grandes proyectos, se afanan por realizarlos, se desgastan, y nunca logran coronarlos, porque no suman a su actividad humana la divina: buscan su propia gloria. ¿Por qué se agita tanto la gente, por qué se desgasta tanto en su trabajo? Para que la piedra se le vuelva a caer.
 
 Mucha gente se decepciona. Trabajé veinte o treinta años en una empresa, o quince, o cinco, y un día me dijeron: «Muchas gracias, aquí está su liquidación, hasta luego». Yo di mi vida a esa empresa día tras día, y así pagan los hombres. Eso es Sísifo: no te sirvió, porque no lo hiciste con lo que realmente se va a la eternidad. No lo hiciste amando a Dios ahí, por Cristo, con Cristo y en Cristo, colaborando con tu trabajo para que toda la realidad creada sea elevada hasta Dios.
 

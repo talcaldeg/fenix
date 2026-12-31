@@ -22,7 +22,7 @@ Juan Pablo II compara el efecto de un gesto así con el aire fresco que entra de
 
 ### Una rosa
 
-Se cuenta de Rainer Maria Rilke que, al pasar con una acompañante por el mismo lugar, encontraba siempre a una mujer que pedía limosna. Le dejaban a veces una moneda. La mujer seguía con la cabeza baja, casi sin reparar en quién se la había dado. Un día el poeta le puso en las manos una rosa. La mujer se levantó y se llenó de alegría. Según el relato, durante varios días dejaron de verla en aquel sitio.[^rilke]
+Se cuenta de Rainer Maria Rilke que, al pasar con una acompañante por el mismo lugar, encontraba siempre a una mujer que pedía limosna. Le dejaban a veces una moneda. Ella seguía con la cabeza baja, casi sin reparar en quién se la había dado. Un día el poeta le puso en las manos una rosa. La mujer se levantó y se llenó de alegría. Según el relato, durante varios días dejaron de verla en aquel sitio.[^rilke]
 
 Una moneda podía aliviar una necesidad real. Con la rosa, alguien se había acercado a ella de una manera que le permitió sentirse vista. Hay personas a quienes damos algo para tranquilizar nuestra conciencia. Podríamos darles también un poco de nosotros mismos. Piensa qué podrías hacer para aliviar el desaliento de quien vive contigo. Si de veras lo miras, es posible que adviertas algo que se te habría escapado.
 

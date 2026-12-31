@@ -16,7 +16,7 @@ Guarda en tu corazón lo que guarda María. Hay noticias que me inquietan y prob
 
 Piensa en un río caudaloso. De él salen brazos que llevan el agua a otros lugares. Cuida el cauce principal, porque lo que lleve se comunicará a los otros. Si en tu corazón corre el amor de Dios, de ahí saldrá lo que piensas, lo que dices y el modo en que te acercas a las personas. Puedes ocuparte de ese cauce ahora mismo, en tu oración, aun cuando otras cosas tengan que esperar.
 
-María entiende que hay un designio de Dios aun en acontecimientos que ella no habría escogido. Los acontecimientos cambian y ella sigue prestando atención a lo que el Señor hace. San Ambrosio pide que esté en cada uno de nosotros el alma de María para alabar a Dios.[^ambrosio] Es una petición audaz. Me gustaría que mi corazón se pareciera al suyo también cuando algo de lo que tenía previsto se vuelve difícil.
+María entiende que hay un designio de Dios aun en lo que ella no habría escogido. Los acontecimientos cambian y ella sigue prestando atención a lo que el Señor hace. San Ambrosio pide que esté en cada uno de nosotros el alma de María para alabar a Dios.[^ambrosio] Es una petición audaz. Me gustaría que mi corazón se pareciera al suyo también cuando algo de lo que tenía previsto se vuelve difícil.
 
 Cuánto habría podido inquietarse por decisiones que venían de muy lejos y que alteraban la vida de su casa. Si contemplo pocas veces la vida interior de María, me fijo solo en lo que tuvo que hacer a consecuencia de ellas. Detente también en lo que pudo entregar entonces a Dios. Hay cosas que no están a mi alcance y puedo pasar muchas horas discutiéndolas por dentro. La Virgen me ayuda a reconocer el punto preciso en que sí puedo responder al Señor. Ahí vale la pena poner mi atención.
 

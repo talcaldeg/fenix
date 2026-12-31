@@ -10,7 +10,7 @@ El tema de esta meditación es el trabajo, su santificación, trabajar por amor.
 
 Se ha dicho que el primero y más grande obrero es Dios mismo, que hizo la obra grande y maravillosa de la creación del cielo y de la tierra. ¿Qué es entonces el hombre? Un colaborador en ese inmenso trabajo. Es un honor y un privilegio: Dios me invita a completar la obra comenzada por el artista supremo. La creación no es un evento cerrado; basta ver los ciclos de la naturaleza, las cosechas, las ciudades.
 
-Cuando el maestro de un taller deja que su discípulo termine el cuadro, lo normal es que el discípulo haga lo grueso y el maestro dé las últimas pinceladas. Con Dios es al revés. Dios nos dice: «Aquí está esta gran pintura; ahora ve tú y dale unos toques. Yo te acompañaré, guiaré tu mano, trabajarás bajo mi guía, la de Cristo. Pero respeta mi proyecto original». Por eso la primera regla de este trabajo es tener en cuenta la voluntad de Dios: ¿qué quiere de mí aquí o allá?
+Cuando el maestro de un taller deja que su discípulo termine el cuadro, lo normal es que este haga lo grueso y el maestro dé las últimas pinceladas. Con Dios es al revés. Dios nos dice: «Aquí está esta gran pintura; ahora ve tú y dale unos toques. Yo te acompañaré, guiaré tu mano, trabajarás bajo mi guía, la de Cristo. Pero respeta mi proyecto original». Por eso la primera regla de este trabajo es tener en cuenta la voluntad de Dios: ¿qué quiere de mí aquí o allá?
 
 El Génesis cuenta que Dios puso al hombre en el paraíso para que lo cultivara y lo guardara.[^2] El trabajo no era una carga: era el modo de perfeccionarse. Podemos imaginar a Adán trabajando casi como quien juega. A mí me gusta jugar fútbol, básquetbol o el juego que sea; pues así quisiera que fuera mi trabajo: que me agrade, que me encante y me perfeccione, pasando de una tarea a otra con alegría. El trabajo es el plan de Dios para que yo crezca; casi podría decirse que el hombre es su trabajo, que va a más gracias a él.
 
@@ -20,7 +20,7 @@ Para el cristiano que busca santificarse en medio del mundo, el trabajo es el qu
 
 No siempre fue así de claro. Se cuenta que en la España del siglo XVIII el rey Carlos III tuvo que decretar la dignidad de todos los oficios, porque había trabajos tenidos por deshonrosos y se prefería mendigar a trabajar con las manos. Era un problema serio: frenaba la economía y daba mala fama al país entre los visitantes extranjeros. El decreto no cambió de golpe la mentalidad. Hoy el peligro suele ser el contrario, el de trabajar sin medida. Pero también existe, para cada uno, el riesgo de decir: «No me gusta mucho el trabajo, prefiero hacer otras cosas». Entonces desaprovechas el camino de tu santificación.
 
-Pregúntate si amas la laboriosidad. En ella está la posibilidad de hacer las cosas por amor a Dios y de ejercitar muchas virtudes: la fortaleza, el orden, la responsabilidad, también la responsabilidad económica, la puntualidad.
+Pregúntate si amas la laboriosidad. En ella está la posibilidad de hacer las cosas por amor a Dios y de ejercitar muchas virtudes: la fortaleza, el orden, la responsabilidad, también la económica, la puntualidad.
 
 ### El tiempo no se pierde
 

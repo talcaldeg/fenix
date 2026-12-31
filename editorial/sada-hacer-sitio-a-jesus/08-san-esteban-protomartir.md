@@ -36,13 +36,13 @@ La memoria me lleva por caminos que conozco muy bien. Si vuelvo siempre a lo que
 
 En el oratorio donde san Josemaría solía celebrar la Misa en Roma había cardos y rosas. Le gustaba el lema *per aspera ad astra*, por las dificultades, a las estrellas. Decía que le servía de despertador.[^cardos] A mí también puede despertarme. Querría llegar muy alto y con frecuencia me descubro esquivando la primera espina. Si la llevo contigo, Jesús, puede ser la ocasión que me faltaba para salir de mí mismo y dejarte hacer.
 
-Otra expresión dice *per crucem ad lucem*, por la Cruz a la luz. Alguna vez habré comprobado que una contrariedad que acepté de veras me hizo entender algo que antes no podía ver. Si estoy vigilante, advertiré mejor qué me pides. Quizá se trate de superar una diferencia en el trato o de atender aunque tenga ganas de irme. Ese sacrificio puede hacer que haya un poco más de paz alrededor de mí.
+Otra expresión dice *per crucem ad lucem*, por la Cruz a la luz. Alguna vez habré comprobado que una contrariedad que acepté de veras me hizo entender algo que antes no podía ver. Si estoy vigilante, advertiré mejor qué me pides. Quizá sea superar una diferencia en el trato o atender aunque tenga ganas de irme. Ese sacrificio puede hacer que haya un poco más de paz alrededor de mí.
 
 Nos ocurre como a los toros que buscan volver a su querencia. En cuanto pueden, se encaminan al sitio que conocen. A nuestra comodidad también le conocemos el camino de memoria. Qué bien nos haría advertir por dónde empezamos a retroceder y decidir quedarnos donde el Señor nos espera. Eso vale para una corrección que nos cuesta recibir y para una tarea que quisiéramos dejar a otro. Cuando uno acepta con generosidad lo que Dios le pide, se le afina el alma. Empieza a darse cuenta de cosas que antes le pasaban inadvertidas.
 
 ### El latido del corazón
 
-La mortificación de cada día puede llegar a ser tan natural como el latido del corazón. Habrá un detalle pequeño ahora y otro después. Lo decisivo es que permanezcas en conversación con el Señor. Así sabrás qué puedes ofrecer en ese momento y de dónde sacarás la fuerza para hacerlo. Puedes acudir a María, a José y al ángel de tu guarda. San Josemaría unía al esfuerzo de cada instante esa conversación amorosa con Jesús.[^clavos2]
+La mortificación de cada día puede llegar a ser tan natural como el latido del corazón. Habrá un detalle pequeño ahora y otro después. Lo decisivo es que permanezcas en conversación con el Señor. Así sabrás qué puedes ofrecer en ese momento y de dónde sacarás la fuerza para hacerlo. Acude a María, a José y al ángel de tu guarda. San Josemaría unía al esfuerzo de cada instante esa conversación amorosa con Jesús.[^clavos2]
 
 Un muchacho le preguntó una vez a otro si no le resultaba incómodo estar tan cómodo. No es mala pregunta para hacérsela de cuando en cuando. Si hace mucho que no me cuesta nada servir, quizá sea porque voy dejando a otros lo que podría hacer. No necesito inventarme cosas raras. La siguiente ocasión suele llegar sola. Y, si la recibo con alegría, puedo ofrecerla por alguien que necesita ayuda y que acaso ni siquiera sepa que me he acordado de él.
 

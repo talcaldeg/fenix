@@ -14,7 +14,7 @@ Y crecía en gracia. Su alma humana, movida por el Espíritu Santo, en perfecta 
 
 ### La maravilla de la Encarnación
 
-Jesús no era pescador, ni agricultor, ni pastor. ¿Qué sentido tiene que haya sido artesano? Quizá este: trabajaba con sus manos, transformaba la realidad con sus manos, transformaba los elementos de la tierra, y con eso los iba santificando. Esta es la maravilla de la Encarnación, y es también el fundamento de la santificación del trabajo: lo terrenal, lo material y lo humano quedaron entreverados con lo divino, con lo trascendente y con lo eterno por el Verbo encarnado.
+Jesús no era pescador, ni agricultor, ni pastor. ¿Qué sentido tiene que haya sido artesano? Quizá este: trabajaba con sus manos, transformaba con ellas la realidad, los elementos de la tierra, y con eso los iba santificando. Esta es la maravilla de la Encarnación, y es también el fundamento de la santificación del trabajo: lo terrenal, lo material y lo humano quedaron entreverados con lo divino, con lo trascendente y con lo eterno por el Verbo encarnado.
 
 Es como cuando vemos con qué cuidado los fieles guardan un objeto que perteneció a un santo, el escritorio de santa Teresa o el calzado del cura de Ars: comprendemos que un objeto de uso cotidiano lleve el sello de quien lo usó.
 
