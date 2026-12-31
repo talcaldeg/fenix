@@ -37,6 +37,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import indice  # noqa: E402
+import palabras_repetidas  # noqa: E402
 
 CSS = """@charset "utf-8";
 body { font-family: Georgia, serif; line-height: 1.5; margin: 0 4%; }
@@ -485,5 +486,6 @@ if __name__ == "__main__":
     if o.sin_traduccion and "Traducción de Proyecto Fénix" in o.subtitulo:
         a.error("--sin-traduccion exige --subtitulo con el traductor real, p. ej. "
                 "\"Traducción de <nombre>, <editorial>, <año>\" (el del content.opf viejo)")
+    palabras_repetidas.exigir(o.carpeta)
     armar(o.carpeta, o.salida, o.titulo, o.autor, o.subtitulo, o.original, o.idioma, o.editor,
           not o.sin_traduccion, o.derechos, o.serie, o.tomo)
