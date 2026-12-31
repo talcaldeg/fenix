@@ -20,6 +20,8 @@
 - `![pie](dibujos/x.png)` en su propio párrafo: imagen centrada (ruta relativa a la carpeta), con
   el pie debajo si lo trae (los dibujos de El principito). `{width=N%}` pegado detrás fija su ancho
   como % de la caja de texto, para que guarde la proporción con el texto que tiene en el original.
+- `{v12}` delante de una palabra: número de versículo (Nuevo Testamento de Straubinger, 31-dic-2026), en
+  negrita chica, para que no se confunda con la llamada de una nota, que va en volado.
 - dedicatoria.png (si existe): dedicatoria manuscrita en página propia, después de la portadilla y
   fuera del índice. Tinta sobre fondo transparente (De la Eucaristía a la Trinidad: la del abuelo).
 - Después: herramientas/portadas.py <id> ... --epub para la portada, herramientas/exlibris.py y
@@ -67,6 +69,7 @@ blockquote.cita p { text-indent: 0; margin: 0 0 0.4em; }
 blockquote.cita + p { text-indent: 0; }
 sup { font-size: 0.7em; line-height: 0; }
 a.ref { text-decoration: none; }
+b.vers { font-size: 0.72em; margin-right: 0.18em; }
 aside.notas { margin-top: 2.5em; border-top: 1px solid #999; padding-top: 0.6em; font-size: 0.85em; }
 aside.notas p { text-indent: 0; margin: 0 0 0.4em; }
 .portadilla { text-align: center; margin-top: 18%; }
@@ -112,6 +115,7 @@ def enlinea(t):
     t = re.sub(r"\*\*\*(?!\s)(.+?)(?<!\s)\*\*\*", r"<strong><em>\1</em></strong>", t)
     t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
     t = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<em>\1</em>", t)
+    t = re.sub(r"\{v(\d+)\}\s*", r'<b class="vers">\1</b>', t)
     return t
 
 

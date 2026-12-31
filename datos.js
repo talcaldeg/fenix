@@ -1833,6 +1833,36 @@ window.FENIX = {
       parecidos: ["tardif-jesus-esta-vivo", "escriva-es-cristo-que-pasa"]
     },
     {
+      id: "nuevo-testamento-straubinger",
+      titulo: "Nuevo Testamento",
+      autor: "Mons. Juan Straubinger (traducción y notas)",
+      anio: "1948",
+      idioma: "es",
+      categoria: "lectura",
+      recomendado: true,
+      resumen: {
+        es: "El Nuevo Testamento completo, traducido del original griego por Mons. Juan Straubinger (1883-1956), sacerdote y profesor de Sagrada Escritura en La Plata; por eso su Biblia se conoce como Biblia Platense. Trae los cuatro Evangelios, los Hechos, las cartas y el Apocalipsis, con una introducción a cada libro y más de tres mil notas, que explican la Escritura con la misma Escritura, los Padres de la Iglesia y la liturgia, pensadas para rezar antes que para discutir.",
+        en: "The complete New Testament in Spanish, translated from the Greek by Msgr. Juan Straubinger (1883-1956), a priest and professor of Sacred Scripture in La Plata, Argentina, which is why his Bible is known as the Biblia Platense. It contains the four Gospels, Acts, the letters and Revelation, with an introduction to the books and more than three thousand notes that explain Scripture through Scripture itself, the Church Fathers and the liturgy, written for prayer rather than debate."
+      },
+      porque: {"es":"Para quien quiere leer el Nuevo Testamento entero y tener al lado a alguien que lo explique. Cada capítulo lleva sus notas al final, y un toque sobre el número abre la que corresponde. Sirve para seguir un libro de corrido o para detenerse en un solo versículo. Si es la primera vez, conviene empezar por san Lucas o san Juan y dejar el Apocalipsis para el final.","en":"For anyone who wants to read the whole New Testament in Spanish with someone at hand to explain it. The notes come at the end of each chapter, and a tap on the number opens the right one. It works for reading a book straight through or for staying with a single verse. First-time readers may start with Luke or John and leave Revelation for the end."},
+      imagen: { src: "img/portadas/nuevo-testamento-straubinger.jpg", credito: { es: "Carl Bloch, «El sermón de la montaña», 1877", en: "Carl Bloch, «The Sermon on the Mount», 1877" }, url: "https://commons.wikimedia.org/wiki/File:Carl_Bloch_-_The_Sermon_on_the_Mount.jpg" },
+      citas: [
+        "Porque así amó Dios al mundo: hasta dar su Hijo único, para que todo aquel que cree en Él no se pierda, sino que tenga vida eterna. (Juan 3, 16)",
+        "Venid a Mí todos los agobiados y los cargados, y Yo os haré descansar. (Mateo 11, 28)",
+        "Nadie puede tener amor más grande que dar la vida por sus amigos. (Juan 15, 13)",
+        "Y entonces la paz de Dios, que sobrepuja todo entendimiento, custodiará vuestros corazones y vuestros pensamientos en Cristo Jesús. (Filipenses 4, 7)",
+        "Dios es amor; y el que permanece en el amor, en Dios permanece y Dios permanece en él. (1 Juan 4, 16)"
+      ],
+      archivos: { epub: "libros/straubinger-nuevo-testamento.epub", pdf: "libros/straubinger-nuevo-testamento.pdf" },
+      editorial: {
+        es: "Texto íntegro de la primera edición (Buenos Aires, 1948), cotejado con el impreso, con todas las introducciones y notas del autor; notas del editor, siempre señaladas, remiten al Catecismo en los pasajes que hoy piden una aclaración.",
+        en: "The unabridged text of the first edition (Buenos Aires, 1948), checked against the printed book, with all the author's introductions and notes; editor's notes, always marked, refer to the Catechism where a passage needs clarifying today."
+      },
+      fuente: { texto: "Nuevo Testamento, traducción directa del original griego, Desclée de Brouwer, Buenos Aires, 1948 (dominio público en Chile desde el 1 de enero de 2027)", url: "https://archive.org/details/NTStraubingerPDFReconocido" },
+      delibris: null,
+      parecidos: ["santos-evangelios-navarra", "a-la-luz-del-evangelio", "imitacion-de-cristo"]
+    },
+    {
       id: "santos-evangelios-navarra",
       titulo: "Santos Evangelios",
       autor: "Facultad de Teología de la Universidad de Navarra",
@@ -1862,7 +1892,7 @@ window.FENIX = {
       comprar: [{ texto: "Biblia completa de Navarra, edición latinoamericana (Google Play Libros)", url: "https://play.google.com/store/books/details?id=oqgkDQAAQBAJ" }],
       fuente: { texto: "Edición digital gratuita de la Facultad de Teología y EUNSA, Universidad de Navarra (obra protegida por derechos de autor)", url: "https://opusdei.org/es/article/edicion-digital-gratuita-de-los-evangelios-universidad-de-navarra/" },
       delibris: null,
-      parecidos: ["a-la-luz-del-evangelio", "imitacion-de-cristo", "para-mi-vivir-es-cristo"]
+      parecidos: ["nuevo-testamento-straubinger", "a-la-luz-del-evangelio", "imitacion-de-cristo"]
     },
     {
       id: "the-lord-is-my-joy",
