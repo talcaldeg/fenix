@@ -271,6 +271,11 @@ uno.
     oscuro antes de publicar. Si la figura no se reconoce: primero un escaneo mejor; si no hay, se limpia el
     papel, se amplía y va a `{width=94%}`, sin redibujar nada. El texto en otro idioma dentro del dibujo se
     traduce en el pie, y `nota.md` dice que la imagen se limpió.
+45. **Lo que el lector tiene que adivinar** (P. Sada, *Ir con Jesús*, caps. 2 y 3; reporte del 31-dic-2026): un
+    número anunciado sin decir cuáles («estos tres grandes pilares») los nombra ahí mismo; la misma muletilla dos
+    veces en una oración («en serio») se dice de otro modo; una oración del autor que suena a Biblia («Tú eres mi
+    riqueza») lleva nota que diga que no es cita y de dónde tiene eco; una palabra de otra lengua con peso histórico
+    (*Shoah*), «N. del E.:». «No hemos hallado el punto» no vale para *Camino*: se busca la frase en escriva.org.
 
 ## Glosario
 
