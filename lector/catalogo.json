@@ -197,8 +197,8 @@
    "titulo": "Trabajar para la eternidad",
    "autor": "Ricardo Sada Fernández",
    "epub": "libros/sada-trabajar-para-la-eternidad.epub",
-   "bytes": 472431,
-   "sha": "7b9ea5e75042fb6874cf6ee2d1644ace4f2dccafd81fba2ec1346855d7033e57",
+   "bytes": 472416,
+   "sha": "a72b60d9cb9486b7aed9dc027127bf7050ce3b9a4ccfafc71a7fe2e44123ea13",
    "portada": "img/portadas/sada-trabajar-para-la-eternidad.jpg"
   },
   {
@@ -207,8 +207,8 @@
    "titulo": "En casa de José",
    "autor": "Ricardo Sada Fernández",
    "epub": "libros/sada-en-casa-de-jose.epub",
-   "bytes": 401451,
-   "sha": "882fc09ef0f4e7ea8a5bf569f57b656cb39ca615da28a12a0e424fb820e292c5",
+   "bytes": 401393,
+   "sha": "cc94957503f56d84e4d48786dc8cd5374d5aa613108bc9cfd100b367f4ac6087",
    "portada": "img/portadas/sada-en-casa-de-jose.jpg"
   },
   {
@@ -227,8 +227,8 @@
    "titulo": "Hacer sitio a Jesús",
    "autor": "Ricardo Sada Fernández",
    "epub": "libros/sada-hacer-sitio-a-jesus.epub",
-   "bytes": 435152,
-   "sha": "ee2248f0b6401bda9e04c23078e9cb71a7fa8a553d1f95aca190feec3546dc9b",
+   "bytes": 435149,
+   "sha": "459b17e5d9256fc1d304f8189be969aa909c3fec392871c65fa7002cb5c4ab4b",
    "portada": "img/portadas/sada-hacer-sitio-a-jesus.jpg"
   },
   {
