@@ -74,7 +74,7 @@ Se cuenta de santo Tomás Moro que una vez estaba en Misa cuando fueron a avisar
 [^6]: Cf. Jn 20, 28.
 [^7]: Cf. 1 Co 11, 26; aclamación del pueblo después de la consagración en la Misa.
 [^8]: Ga 3, 13; cf. Dt 21, 23.
-[^9]: N. del E.: en el audio, el padre atribuye también esta frase a la encíclica *Deus caritas est*; no la hemos hallado allí.
+[^9]: Cf. Benedicto XVI, *Deus caritas est*, n. 35.
 [^10]: Cf. Gn 2, 21-23; *Catecismo de la Iglesia Católica*, 766.
 [^11]: Cf. *Catecismo de la Iglesia Católica*, 1362-1367. N. del E.: en la Misa se hace presente el único sacrificio de la Cruz, en el que Cristo se inmola de modo incruento (*Catecismo*, 1367); bajo las especies está Cristo entero, vivo y resucitado, que ya no muere más (*Catecismo*, 1374 y 1377; cf. Rm 6, 9).
 [^12]: Cf. *Catecismo de la Iglesia Católica*, 1362-1366. El padre dice en latín «O memoriale mortis Domini», palabras del himno eucarístico *Adoro te devote*.

@@ -32,7 +32,7 @@ San Ignacio ponía al principio del examen de conciencia la acción de gracias p
 
 Da gracias por una de esas cosas ahora mismo. Basta que la puedas nombrar. Si pude rezar, quizá fue porque en aquel momento el Señor me atrajo a la oración. Si pude hablar con alguien, pude también hacerle un bien que me habría costado mucho prever. El examen se vuelve así una conversación. Vas recorriendo las horas con Aquel que las vivió contigo. Y de tanto hacerlo aprenderás a reconocer sus dones cuando aún los tengas delante.
 
-Si el papa te hubiera regalado un rosario, probablemente lo guardarías con cariño. Te importaría de qué manos vino. También los pequeños bienes de tu vida vienen de unas manos que te quieren. Míralos así. Cuando digas gracias, podrás pensar en quien te ha dado aquello que tienes. A san Josemaría le agradecían a veces una visita o una conversación. Él devolvía enseguida aquella gratitud a Dios. Nos recordaba de dónde había venido de veras el bien.[^gratitud]
+Si el papa te hubiera regalado un rosario, probablemente lo guardarías con cariño. Te importaría de qué manos vino. También los pequeños bienes de tu vida vienen de unas manos que te quieren. Míralos así. Cuando digas gracias, podrás pensar en quien te ha dado aquello que tienes.
 
 San Pablo da gracias a Dios por un don que no acertamos a expresar, y en otra carta pide que demos gracias en toda ocasión.[^pablogracias] Qué buena lección para quien cree que solo ciertas cosas son dignas de agradecimiento. Puede haber en el día muchas ocasiones pequeñas. Se hacen grandes si, al reconocerlas, vuelvo a encontrar a quien me las da.
 
@@ -56,7 +56,6 @@ Santa Margarita María pedía al final de su vida que la ayudaran a pedir perdó
 [^eucaristia]: Cf. *Catecismo de la Iglesia Católica*, nn. 1328 y 1359-1361.
 [^prefacio]: Cf. *Misal Romano*, diálogo inicial del prefacio.
 [^ignacio]: Cf. san Ignacio de Loyola, *Ejercicios espirituales*, n. 43.
-[^gratitud]: N. del E.: no hemos hallado la fuente de este rasgo de san Josemaría.
 [^pablogracias]: Cf. 2 Co 9, 15 y 1 Ts 5, 18.
-[^margarita]: N. del E.: no hemos hallado la fuente de estas palabras de santa Margarita María Alacoque.
+[^margarita]: Cf. *Vie de sainte Marguerite-Marie Alacoque*, por una religiosa de la Visitación de Paray-le-Monial, París, 1923, cap. VII.
 [^mariamadre]: Cf. *Salve Regina* y *Catecismo de la Iglesia Católica*, nn. 969-970.

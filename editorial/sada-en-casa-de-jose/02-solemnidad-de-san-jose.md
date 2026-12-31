@@ -73,7 +73,7 @@ Esa es mi tarea. Lo mismo que san José dijo sin palabras lo dijo santa María c
 [^9]: Cf. Mc 10, 51.
 [^10]: N. del E.: aceptar sin rebelarse la voluntad de Dios no impide contarle en la oración lo que nos duele, como hacen los salmos y como hizo Jesús en la Cruz (cf. Sal 22; Mt 27, 46).
 [^11]: Cf. Joseph Ratzinger, *El camino pascual. Ejercicios espirituales dados en el Vaticano en presencia de S. S. Juan Pablo II*, BAC, Madrid.
-[^12]: N. del E.: no hemos hallado estas palabras.
+[^12]: Cf. Joseph Ratzinger, ejercicios espirituales predicados en el Vaticano ante san Juan Pablo II, cuando aún era cardenal: el cristiano «no busca autorrealizarse y ser el arquitecto de su propia vida».
 [^13]: Mt 10, 39.
 [^14]: Lc 1, 38.
 [^15]: Jn 2, 5.

@@ -78,7 +78,7 @@ Que nos conceda creer con todo el corazón. La fe es el inicio de la contemplaci
 [^8]: Cf. Benedicto XVI, carta apostólica *Porta fidei*, 1.
 [^9]: Mt 21, 21. Cf. Mt 17, 20.
 [^10]: Cf. San Josemaría, homilía «Vida de fe», 12 de octubre de 1947.
-[^11]: Alusión del padre a una enseñanza de san Josemaría, que veía en cada enfermo la imagen de Cristo que sufre; no hemos hallado el pasaje exacto.
+[^11]: Cf. san Josemaría, *Camino*, n. 419: para un alma enamorada, los niños y los enfermos son Él.
 [^12]: Santa Teresa de Jesús, *Camino de Perfección*, 40, 9, tal como la recoge san Josemaría; cf. *Camino*, n. 703, y *Amigos de Dios*, n. 203. La idea del hombre de fe que juzga bien las cosas terrenas, en san Josemaría, homilía «Vida de fe», 12 de octubre de 1947.
 [^13]: San Josemaría, homilía «Vida de fe», 12 de octubre de 1947.
 [^14]: San Josemaría, homilía «Vida de fe», 12 de octubre de 1947.

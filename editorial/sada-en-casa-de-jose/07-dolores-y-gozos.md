@@ -69,7 +69,7 @@ Así dispuso Dios las cosas cuando escogió a uno entre millones, al más fiel: 
 [^9]: Is 19, 1.
 [^10]: Cf. Mt 2, 19-23. N. del E.: el autor habla de unos ocho o diez años; los Evangelios no dicen cuánto duró la ausencia, y como Herodes murió poco después del nacimiento de Jesús, debieron de ser bastantes menos.
 [^11]: Cf. Lc 2, 41-50.
-[^12]: N. del E.: no hemos hallado estas palabras en sus escritos; en *Camino*, n. 758, enseña que la aceptación rendida de la Voluntad de Dios trae el gozo y la paz. Se trata de la paz de la voluntad que acepta, no de la del sentimiento: la pena y la angustia no son en sí mismas pecado (cf. *Catecismo de la Iglesia Católica*, 1767), y el mismo Jesús «comenzó a entristecerse y a sentir angustia» en Getsemaní, mientras se ponía en manos del Padre (Mt 26, 37-39).
+[^12]: Cf. san Josemaría, *Camino*, n. 620: «Si la obediencia no te da paz, es que eres soberbio»; y n. 758, donde enseña que la aceptación rendida de la Voluntad de Dios trae el gozo y la paz. N. del E.: se trata de la paz de la voluntad que acepta, no de la del sentimiento: la pena y la angustia no son en sí mismas pecado (cf. *Catecismo de la Iglesia Católica*, 1767), y el mismo Jesús «comenzó a entristecerse y a sentir angustia» en Getsemaní, mientras se ponía en manos del Padre (Mt 26, 37-39).
 [^13]: San Josemaría, *Camino*, n. 691.
 [^14]: Pr 17, 3.
 [^15]: San Juan de la Cruz, *Llama de amor viva* B, canción 2, 27, donde se pregunta por qué son tan pocos los que llegan a ese alto estado de unión con Dios.

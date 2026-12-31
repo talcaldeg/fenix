@@ -70,8 +70,8 @@ Vamos a pedirle que nos acompañe esta semana, y también en esta procesión de 
 [^10]: N. del E.: el padre lee este pasaje sin indicar su autor, y no hemos hallado su fuente. Cf. san Josemaría, *Santo Rosario*, segundo misterio doloroso, que describe la misma escena.
 [^11]: Mt 16, 24.
 [^12]: Cf. la oración inicial del libro («Por la señal de la Santa Cruz...»).
-[^13]: N. del E.: no hemos hallado el lugar exacto de esta fórmula en los escritos de san Josemaría.
+[^13]: Cf. Jaime Cárdenas, «El perdón y san Josemaría Escrivá», en *Romana*, que recoge como programa de vida del santo: «Perdonar, callar, rezar, trabajar, sonreír».
 [^14]: Cf. Código de Derecho Canónico, c. 1251.
 [^15]: San Josemaría, *Camino*, n. 181.
 [^16]: N. del E.: en el audio, «en 1938, después de la guerra»; la guerra civil española terminó en 1939.
-[^17]: N. del E.: no hemos hallado esta lista en las fuentes consultadas; se recoge tal como la cuenta el padre.
+[^17]: Son propósitos de su retiro de Segovia, en octubre de 1932. Cf. John F. Coverdale, *La fundación del Opus Dei*, de donde hemos podido cotejar los dulces, el agua y las preguntas de curiosidad; lo demás se recoge como lo cuenta el padre.

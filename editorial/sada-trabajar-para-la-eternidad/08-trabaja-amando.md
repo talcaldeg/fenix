@@ -55,6 +55,6 @@ Pensemos, por último, por qué quiso el Padre que su Hijo fuera conocido por su
 [^1]: Cf. Mt 13, 54-58; cf. Mc 6, 3.
 [^2]: San Josemaría, *Conversaciones*, n. 116.
 [^3]: Cf. Lc 10, 38-42.
-[^4]: Respuesta de san Josemaría que recoge el autor; no la hemos hallado en sus obras publicadas.
+[^4]: San Josemaría lo respondió en una reunión filmada: el trabajo más valioso es «aquel que se hace con más amor de Dios» (vídeo *Trabajar por amor*, Opus Dei).
 [^5]: San Josemaría, *Camino*, n. 429.
 [^6]: San Josemaría, *Camino*, n. 967.

@@ -80,9 +80,9 @@ Así debe llenarnos a nosotros este don que Dios nos ha hecho a todos: poder com
 [^4]: Cf. Francisco, carta apostólica *Patris corde*, nn. 1, 2 y 4.
 [^5]: Mt 26, 39.
 [^6]: N. del E.: se trata de la queja confiada, la de quien le cuenta a Dios su dolor y sigue poniéndose en sus manos, como hacen tantos salmos y Jesús mismo en la Cruz; no de la rebelión contra Él (cf. *Catecismo de la Iglesia Católica*, 2584 y 2588; Sal 22; Mt 27, 46).
-[^7]: Cf. san Josemaría; no hemos hallado el lugar de este ejemplo.
+[^7]: Cf. san Josemaría, *Camino*, n. 887, donde el niño rompe un objeto muy estimado por su padre.
 [^8]: Santa Teresa de Jesús, *Libro de la Vida*, cap. 8, citado en el *Catecismo de la Iglesia Católica*, 2709.
-[^9]: N. del E.: en el audio, cuarenta años; el padre de Benedicto XVI se casó a los cuarenta y tres. No hemos hallado el lugar de este recuerdo.
+[^9]: N. del E.: en el audio, cuarenta años; el padre de Benedicto XVI se casó a los cuarenta y tres. De los paseos de la familia por el bosque habló el Papa en Milán, en la fiesta de los testimonios, el 2 de junio de 2012; que su padre fuera su mejor amigo no lo hemos hallado con esas palabras.
 [^10]: Jn 15, 15.
 [^11]: Cf. santa Teresa del Niño Jesús, *Historia de un alma*, Manuscrito B.
 [^12]: Lema cardenalicio de san John Henry Newman.

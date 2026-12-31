@@ -83,10 +83,10 @@ Yo también tengo el Cielo en mi casa. Que José nos ayude a saber vivir así y 
 [^3]: San Juan Pablo II, exhortación apostólica *Redemptoris custos*, n. 27.
 [^4]: Cf. san Juan Pablo II, *Redemptoris custos*, n. 27.
 [^5]: *Catecismo de la Iglesia Católica*, 2558.
-[^6]: N. del E.: esta frase y las demás que en esta meditación se ponen en labios de Dios, como si hablara al alma, no son de la Escritura; el autor no nombra de dónde las toma, y no hemos podido identificar su fuente. Si procedieran de una revelación privada, conviene recordar que estas no pertenecen al depósito de la fe (cf. *Catecismo*, 67).
+[^6]: Gabrielle Bossis, *Él y yo*, 1936, n. 23; lo que sigue sobre la oración sin fatiga, como una charla de familia, es de 1937, n. 195. N. del E.: el autor no la nombra, pero de ese diario vienen también otras frases de esta meditación: la historia encantadora y la sonrisa interior (1940, n. 857), y la confianza que desencadena el amor de Dios (1940, n. 963). La numeración es la de la traducción de Antonio Brambila. Es una revelación privada, que no pertenece al depósito de la fe (cf. *Catecismo*, 67).
 [^7]: Mt 15, 8.
 [^8]: N. del E.: la Iglesia enseña que en el Cielo unos ven a Dios más perfectamente que otros, según la diversidad de sus méritos (Concilio de Florencia, bula *Laetentur caeli*), y que la fuente de todos nuestros méritos es la caridad de Cristo en nosotros (cf. *Catecismo de la Iglesia Católica*, 2011). La confianza en el trato con Dios es una manifestación de ese amor.
 [^9]: Cf. san Josemaría, *Camino*, n. 322.
 [^10]: Cf. san Josemaría, *Es Cristo que pasa*, n. 50.
-[^11]: N. del E.: no hemos hallado el texto literal de estas palabras. En su última meditación, el 27 de marzo de 1975, san Josemaría decía que trataba de llegar a la Trinidad del Cielo por la trinidad de la tierra: Jesús, María y José.
+[^11]: Palabras de san Josemaría que recoge Pilar Urbano, *El hombre de Villa Tevere*, cap. X.
 [^12]: Cf. Gn 30, 24.

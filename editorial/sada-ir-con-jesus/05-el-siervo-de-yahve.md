@@ -56,7 +56,7 @@ Ve meditando estas profecías y que te ayuden a sintonizar. Todo lo que dice el 
 
 ¿Cómo puedo tener el espíritu del Siervo de Yahvé? Acostúmbrate a cambiar tu espíritu: un espíritu de comodidad, un espíritu mundano, de sensualidad, de avaricia, de envidia. Aprende a ir por este camino. Acuérdate de que no es un camino que inauguras tú, es un camino ya inaugurado: el camino del cristiano.
 
-La madre Teresa tenía una hija que a veces ponía mala cara cuando iba a buscar a los leprosos. Le preguntó: ¿y tú caminas delante de Cristo o detrás de Cristo? Detrás, respondió. Entonces, ¿por qué llevas esa cara, si estás siguiendo las huellas de alguien que fue antes que tú a buscar leprosos, o que fue antes que tú cargando con una cruz? Por eso tengo que tener alegría ante la cruz, alegría ante la penitencia, alegría ante las contrariedades, porque no hay alegría sin cruz.[^14] Y entonces tengo que decir: aquí está la prueba de que estoy siguiendo al Crucificado.
+La madre Teresa tenía una hija que a veces ponía mala cara cuando iba a buscar a los leprosos. Le preguntó: ¿y tú caminas delante de Cristo o detrás de Cristo? Detrás, respondió. Entonces, ¿por qué llevas esa cara, si estás siguiendo las huellas de alguien que fue antes que tú a buscar leprosos, o que fue antes que tú cargando con una cruz? Por eso tengo que tener alegría ante la cruz, alegría ante la penitencia, alegría ante las contrariedades: *in laetitia, nulla dies sine cruce*.[^14] Y entonces tengo que decir: aquí está la prueba de que estoy siguiendo al Crucificado.
 
 Jesús sufre por cumplir la Voluntad del Padre; y tú, que quieres también cumplir la santísima Voluntad de Dios siguiendo los pasos del Maestro, ¿podrás quejarte si encuentras por compañero de camino al sufrimiento?[^15] Jesús sufre, y yo no puedo pensar que no voy a sufrir, porque hay muchas cosas que me hacen sufrir o que me harán sufrir; por eso voy a tratar de encontrar la alegría.
 
@@ -83,7 +83,7 @@ María conocería estas profecías, como buena conocedora de la Escritura, y seg
 [^11]: Is 53, 6-7.
 [^12]: Is 53, 8.
 [^13]: Is 53, 10-12.
-[^14]: N. del E.: en el audio el padre dice aquí una frase en latín, que la transcripción recoge deformada y cuya fórmula exacta no hemos podido establecer; se recoge su sentido, que enlaza con lo que sigue.
+[^14]: «Con alegría, ningún día sin Cruz»: san Josemaría, *Es Cristo que pasa*, n. 176.
 [^15]: Cf. san Josemaría, *Via Crucis*, I estación, n. 1. N. del E.: en el audio el padre lo atribuye a *Camino*; el pasaje es del *Via Crucis*, donde está en primera persona.
 [^16]: Cf. Francisco, exhortación apostólica *Amoris laetitia* (19 de marzo de 2016).
 [^17]: Lc 2, 35.

@@ -85,6 +85,6 @@ Acudamos también a él como patrono de la buena muerte: quisiera morir como tú
 [^15]: San Josemaría, *Forja*, n. 551.
 [^16]: San Josemaría, *Forja*, n. 554.
 [^17]: Misal Romano, preparación para la Misa, oración a san José.
-[^18]: Cf. san Josemaría; no hemos hallado el lugar de este recuerdo.
+[^18]: Cf. san Josemaría, meditación «San José, nuestro Padre y Señor», 19 de marzo de 1968, en *En diálogo con el Señor*: «cojo en mis brazos una imagen de Jesús Niño, y lo beso y le bailo». Lo de los misterios de dolor lo contó en Río de Janeiro, en mayo de 1974 (cf. Ana Sastre, *Tiempo de caminar*).
 [^19]: Santa Teresa del Niño Jesús, carta 197, citada en Francisco, exhortación apostólica *C'est la confiance*, n. 1.
 [^20]: Jaculatorias tradicionales para pedir una buena muerte.

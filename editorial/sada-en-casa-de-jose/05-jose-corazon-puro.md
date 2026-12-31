@@ -76,7 +76,7 @@ Quizá recordamos el gozo que tuvo san Josemaría en Ecuador cuando le mostraron
 [^8]: Jc 11, 37. N. del E.: en el audio, tres meses en el desierto; el texto habla de dos meses en los montes. El voto no obligaba a Jefté: Dios aborrece los sacrificios humanos (cf. Dt 12, 31), y santo Tomás recoge el juicio de san Jerónimo, según el cual fue necio al prometer e impío al cumplir (cf. *Suma Teológica*, II-II, q. 88, a. 2, ad 2).
 [^9]: Cf. san Ambrosio, *Sobre las vírgenes*; san Agustín, *Sobre la santa virginidad*.
 [^10]: Cf. san Josemaría, *Es Cristo que pasa*, n. 166.
-[^11]: N. del E.: la frase se atribuye a su *Vida de Cristo*; no la hemos podido cotejar en el libro.
+[^11]: Cf. Fulton J. Sheen, *The Divine Romance*, charla del 30 de marzo de 1930: el hombre no ha amado nunca, ni amará, nada que no pueda rodear con los brazos; por eso Dios se hizo Niño.
 [^12]: N. del E.: también de los esposos dice el Señor que «ya no son dos, sino una sola carne» (Mt 19, 6), y san Pablo ve en su unión el misterio de Cristo y de la Iglesia (cf. Ef 5, 31-32; *Catecismo de la Iglesia Católica*, 1616). El autor quiere destacar que Dios habita en lo más íntimo del alma, adonde no llega ninguna compañía humana.
 [^13]: Benedicto XVI, audiencia general, 2 de junio de 2010.
-[^14]: N. del E.: san Josemaría estuvo en Ecuador en agosto de 1974. No hemos hallado el texto literal de este recuerdo.
+[^14]: Cf. Ana Sastre, *Tiempo de caminar*, sobre la estancia de san Josemaría en Ecuador, en agosto de 1974.
