@@ -7,15 +7,16 @@
 //   acotado a #texto. Sin epub.js: así la posición, los subrayados y la edición bilingüe son nuestros.
 // - Posición, marcadores y notas se anclan por texto (la cita y lo que la rodea), no por CFI: cuando
 //   llega una versión nueva del libro (corregida, rearmada) siguen cayendo en su lugar.
-// - Las correcciones viajan a Fénix por FormSubmit (como el formulario de errores del sitio); sin
-//   conexión quedan en cola. herramientas/lector.py las lee del correo para corregir el libro.
+// - Las correcciones viajan al Apps Script de Fénix (herramientas/comentarios_gs/), que las guarda en una
+//   Google Sheet; sin conexión quedan en cola. herramientas/lector.py las lee para corregir el libro.
 // - Nube opcional en Google Drive (carpeta «Fénix - Lector», permiso drive.file): se activa con
 //   GOOGLE_CLIENTE. herramientas/lector.py nube lee lo mismo desde el PC.
 "use strict";
 (() => {
   // ID de cliente OAuth web de Google Cloud (origen https://talcaldeg.github.io). Vacío = sin nube.
   const GOOGLE_CLIENTE = "";
-  const FORMULARIO = "https://formsubmit.co/ajax/talcaldeg@gmail.com";
+  // La misma URL de FENIX.contacto.comentarios (datos.js); lo exige revisar_lector_regresiones.py.
+  const CORRECCIONES = "https://script.google.com/macros/s/AKfycbzsthnO_lR1DHjpt__Ri3wVb61zcMVIfG5sKV75ND81nYWrf2H7-_TKC4sSIGYB4wi9Ag/exec";
   // Dentro del APK de Android (app/, Capacitor) el lector viene en la propia app: catálogo y libros se
   // piden al sitio, y lo que la web no tiene (abrir con, volumen, pantalla completa) lo hace LectorFenix.java.
   const APP = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
@@ -2587,8 +2588,6 @@
   async function encolarCorreccion(n){
     const L = lectura, l = L.libro;
     const datos = {
-      _subject: `Fénix - corrección desde el lector: ${l.titulo}`,
-      _template: "table", _captcha: "false",
       libro: l.titulo, autor: l.autor, id_fenix: l.fenix ? `${l.fenix.id} (${l.fenix.idioma})` : "(EPUB agregado a mano)",
       identificador_epub: l.ident || "", version_sha: (l.sha || "").slice(0, 16),
       capitulo: n.capitulo || "", archivo_xhtml: n.href,
@@ -2598,7 +2597,7 @@
     await DB.poner("cola", { id: n.id, libro: l.id, datos, creado: Date.now() });
     enviarCola();
   }
-  // FormSubmit a ratos no contesta (28-dic-2026: siete correcciones quedaron «por enviar» sin explicación).
+  // Antes iban por FormSubmit, que dejó de existir (31-dic-2026): por eso el destino es propio.
   // Cada envío tiene plazo, se prueba dos veces y, si no sale, el lector dice cuántas quedan y por qué.
   const PLAZO_ENVIO = 30e3;
   let envio = null, motivoCola = "";
@@ -2606,10 +2605,12 @@
     .finally(() => { envio = null; return pintarCola(); }));
   async function mandar(datos){
     try {
-      const r = await fetch(FORMULARIO, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(datos), signal: plazo(PLAZO_ENVIO) });
+      // Sin cabeceras: va como text/plain y no gatilla el preflight CORS, que Apps Script no atiende.
+      const r = await fetch(CORRECCIONES, { method: "POST", body: JSON.stringify({ ...datos, tipo: "correccion" }), signal: plazo(PLAZO_ENVIO) });
       const j = await r.json().catch(() => ({}));
-      if (r.ok && String(j.success) !== "false") return null;
-      return { motivo: `El servicio que las recibe rechazó el envío (${r.status}).` };
+      // Solo cuenta como enviada si el servicio lo confirma: Google responde 200 también con una página de error.
+      if (r.ok && j.ok === true) return null;
+      return { motivo: `El servicio que las recibe rechazó el envío (${j.error || r.status}).` };
     } catch (e) {
       return { red: true, motivo: !enLinea() ? "Sin conexión a internet." : /Timeout|Abort/.test(e.name) ? "El servicio que las recibe no respondió a tiempo." : "No se pudo conectar con el servicio que las recibe." };
     }

@@ -290,8 +290,8 @@ Página: https://talcaldeg.github.io/fenix/ (GitHub Pages desde `main`, por `.gi
   lector baja la versión nueva solo, sin duplicar el libro; un EPUB agregado a mano con el mismo
   `dc:identifier` (o título y autor) también reemplaza al anterior. Las ediciones bilingües
   (`p.orig`, de `bilingue.py`) se ven lado a lado en pantalla ancha e intercaladas en el celular.
-  Las correcciones que marca el lector llegan por FormSubmit con asunto «Fénix - corrección desde el
-  lector: <título>» (sin conexión quedan en cola) y se leen con `python herramientas/lector.py
+  Las correcciones que marca el lector llegan al Apps Script de `herramientas/comentarios_gs/`, que las
+  guarda en la pestaña «correcciones» de la hoja «Fénix - comentarios» (sin conexión quedan en cola), y se leen con `python herramientas/lector.py
   correcciones`, que ubica el texto en el EPUB y en `editorial/<id>/`. Nube opcional en Google
   Drive (carpeta «Fénix - Lector», permiso `drive.file`): se activa con `GOOGLE_CLIENTE` al comienzo
   de `lector/lector.js` y se lee con `python herramientas/lector.py nube`. `revisar_diseno.py`

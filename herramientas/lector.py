@@ -3,8 +3,9 @@
     python herramientas/lector.py correcciones [--dias 30]   correcciones enviadas desde el lector
     python herramientas/lector.py nube                       libros, avance, marcadores y notas en Drive
 
-correcciones: el lector manda cada corrección por FormSubmit a talcaldeg@gmail.com con el asunto
-«Fénix - corrección desde el lector: <título>», y trae el id de la ficha, el XHTML del capítulo, el texto
+correcciones: el lector manda cada corrección al Apps Script de herramientas/comentarios_gs/, que la guarda en
+la pestaña «correcciones» de la Google Sheet «Fénix - comentarios». Hasta el 31-dic-2026 llegaban por correo
+(FormSubmit, que dejó de existir): también se leen, y ninguna se repite. Cada una trae el id de la ficha, el XHTML del capítulo, el texto
 marcado con su contexto y la corrección propuesta. Este comando las lista y ubica el texto marcado en
 el EPUB publicado (libros/) y, si es edición propia, en el Markdown de editorial/<id>/, que es donde se
 corrige (después se rearma el libro: skill fenix, sección 2.3). Cuando el lector baje la versión
@@ -21,6 +22,7 @@ import re
 import subprocess
 import sys
 import zipfile
+from datetime import datetime, timedelta, timezone
 
 sys.stdout.reconfigure(encoding="utf-8")
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -139,18 +141,48 @@ def _ubicar(datos):
     return lugares
 
 
-def correcciones(dias):
+def _de_la_hoja(dias):
+    """[(fecha local, campos)] de la pestaña «correcciones»; de una editada y reenviada queda la última."""
+    sys.path.insert(0, os.path.join(CLAUDE, "Drive"))
+    from drive_cuentas import abrir
+    with open(os.path.join(RAIZ, "herramientas", "comentarios_gs", "config.json"), encoding="utf-8") as f:
+        hid = json.load(f)["hoja"]
+    hojas = abrir("personal").api("sheets", "v4").spreadsheets()
+    pestanas = hojas.get(spreadsheetId=hid, fields="sheets(properties(title))").execute()["sheets"]
+    if not any(p["properties"]["title"] == "correcciones" for p in pestanas):
+        return []
+    vals = hojas.values().get(spreadsheetId=hid, range="correcciones!A:Z").execute().get("values", [])
+    desde = datetime.now(timezone.utc) - timedelta(days=dias)
+    porid = {}
+    for fila in vals[1:]:
+        d = dict(zip(vals[0], fila))
+        if not d.get("fecha"):
+            continue
+        fecha = datetime.fromisoformat(d["fecha"].replace("Z", "+00:00"))
+        if fecha >= desde:
+            porid[d.get("nota_id")] = (fecha.astimezone().replace(tzinfo=None), {k: _norm(v) for k, v in d.items()})
+    return list(porid.values())
+
+
+def _del_correo(dias):
     sys.path.insert(0, os.path.join(CLAUDE, "Gmail"))
     from gmail_cuentas import abrir
     g = abrir("personal")
     df = g.buscar(f'subject:"{ASUNTO}" newer_than:{dias}d', maximo=100)
-    if df.empty:
-        print(f"Sin correcciones del lector en {dias} días (asunto «{ASUNTO}»).")
+    return [(fila["fecha"].to_pydatetime().replace(tzinfo=None), {"libro": fila["asunto"], **_campos(g.leer(fila["id"]))})
+            for _, fila in df.iterrows()]
+
+
+def correcciones(dias):
+    hoja = _de_la_hoja(dias)
+    ids = {d.get("nota_id") for _, d in hoja}
+    lista = hoja + [(f, d) for f, d in _del_correo(dias) if not d.get("nota_id") or d["nota_id"] not in ids]
+    if not lista:
+        print(f"Sin correcciones del lector en {dias} días (ni en la hoja ni en el correo).")
         return
-    print(f"{len(df)} correcciones del lector en {dias} días, la más nueva primero:\n")
-    for _, fila in df.iterrows():
-        d = _campos(g.leer(fila["id"]))
-        print(f"- {fila['fecha']:%d-%m-%Y %H:%M} · {d.get('libro', fila['asunto'])} · {d.get('capitulo', '')}")
+    print(f"{len(lista)} correcciones del lector en {dias} días, la más nueva primero:\n")
+    for fecha, d in sorted(lista, key=lambda x: x[0], reverse=True):
+        print(f"- {fecha:%d-%m-%Y %H:%M} · {d.get('libro', '')} · {d.get('capitulo', '')}")
         print(f"  ficha: {d.get('id_fenix', '?')} · versión {d.get('version_sha', '?')} · {d.get('archivo_xhtml', '')}")
         print(f"  marcado: «{d.get('texto_marcado', '')}»")
         print(f"  contexto: {d.get('contexto', '')[:300]}")

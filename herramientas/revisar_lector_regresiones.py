@@ -7,6 +7,7 @@ from io import BytesIO
 from hashlib import sha256
 from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED
+import json
 import sys
 
 from revisar_diseno import ANCLA_VISIBLE, LLAMADAS_SIN_NOTA_JS, servir
@@ -529,6 +530,9 @@ def verificar_cola(nav, base, captura=None):
     """Correcciones que no salen: el lector dice cuántas quedan y por qué, y las manda al insistir (29-dic-2026)."""
     with nav.new_context(viewport={"width": 360, "height": 740}, reduced_motion="reduce", service_workers="block") as ctx:
         modo, enviadas, errores = {"v": "caido"}, [], []
+        raiz = Path(__file__).resolve().parents[1]
+        destino = json.loads((raiz / "herramientas/comentarios_gs/config.json").read_text(encoding="utf-8"))["url"]
+        assert f'"{destino}"' in (raiz / "lector/lector.js").read_text(encoding="utf-8"), "lector.js no apunta al Apps Script desplegado."
 
         def formulario(route):
             if modo["v"] == "caido":
@@ -536,13 +540,19 @@ def verificar_cola(nav, base, captura=None):
             elif modo["v"] == "mudo":
                 pass  # nunca contesta: lo corta el plazo del lector
             elif modo["v"] == "rechaza" and "uno" in route.request.post_data:
-                route.fulfill(status=422, json={"success": "false"}, headers={"Access-Control-Allow-Origin": "*"})
+                route.fulfill(json={"ok": False, "error": "tope"}, headers={"Access-Control-Allow-Origin": "*"})
+            elif modo["v"] == "pagina":  # Google contesta 200 con una página de error: no es un envío
+                route.fulfill(body="<html>Error</html>", content_type="text/html", headers={"Access-Control-Allow-Origin": "*"})
             else:
-                enviadas.append(route.request.post_data_json["correccion"])
-                route.fulfill(json={"success": "true"}, headers={"Access-Control-Allow-Origin": "*"})
+                # text/plain o el navegador hace un preflight que Apps Script no atiende.
+                assert route.request.headers.get("content-type", "").startswith("text/plain"), route.request.headers
+                cuerpo = json.loads(route.request.post_data)
+                assert cuerpo["tipo"] == "correccion", cuerpo
+                enviadas.append(cuerpo["correccion"])
+                route.fulfill(json={"ok": True}, headers={"Access-Control-Allow-Origin": "*"})
 
         ctx.route("**/*", lambda r: r.continue_() if r.request.url.startswith(base) else r.abort())
-        ctx.route("https://formsubmit.co/**", formulario)
+        ctx.route(destino, formulario)
         pg = ctx.new_page()
         pg.on("pageerror", lambda e: errores.append(str(e)))
         pg.add_init_script("const p = AbortSignal.timeout.bind(AbortSignal); AbortSignal.timeout = ms => p(ms === 30000 ? 300 : ms);")
@@ -576,6 +586,9 @@ def verificar_cola(nav, base, captura=None):
         assert pg.evaluate("document.documentElement.scrollWidth <= innerWidth"), "El aviso se sale del ancho."
         if captura:
             pg.screenshot(path=captura)
+        modo["v"] = "pagina"
+        boton.click(); pg.wait_for_function("document.querySelector('main .cola-envio span').textContent.includes('rechazó')"); listo()
+        assert "3 correcciones por enviar" in aviso.inner_text(), "Dio por enviada una que el servicio no confirmó."
         # Una rechazada no detiene a las demás, y el panel de notas muestra lo mismo.
         modo["v"] = "rechaza"
         pg.locator(".abrir-tarjeta").press("Space")
@@ -584,7 +597,7 @@ def verificar_cola(nav, base, captura=None):
         panel = pg.locator("#dlgNotas .cola-envio")
         panel.locator("button").click()
         pg.wait_for_function("document.querySelector('#dlgNotas .cola-envio b').textContent === '1 corrección por enviar'"); listo()
-        assert enviadas == ["dos", "tres"] and "rechazó el envío (422)" in panel.inner_text(), (enviadas, panel.inner_text())
+        assert enviadas == ["dos", "tres"] and "rechazó el envío (tope)" in panel.inner_text(), (enviadas, panel.inner_text())
         assert pg.locator("#listaNotas").inner_text().lower().count("enviada a fénix el") == 2
         if captura:
             pg.screenshot(path=captura.replace(".png", "_notas.png"))
