@@ -1858,7 +1858,7 @@ window.FENIX = {
         es: "Texto íntegro de la primera edición (Buenos Aires, 1948), cotejado con el impreso, con todas las introducciones y notas del autor; notas del editor, siempre señaladas, remiten al Catecismo en los pasajes que hoy piden una aclaración.",
         en: "The unabridged text of the first edition (Buenos Aires, 1948), checked against the printed book, with all the author's introductions and notes; editor's notes, always marked, refer to the Catechism where a passage needs clarifying today."
       },
-      fuente: { texto: "Nuevo Testamento, traducción directa del original griego, Desclée de Brouwer, Buenos Aires, 1948 (dominio público en Chile desde el 1 de enero de 2027)", url: "https://archive.org/details/NTStraubingerPDFReconocido" },
+      fuente: { texto: "Nuevo Testamento, traducción directa del original griego, Desclée de Brouwer, Buenos Aires, 1948 (dominio público en Chile)", url: "https://archive.org/details/NTStraubingerPDFReconocido" },
       delibris: null,
       parecidos: ["santos-evangelios-navarra", "a-la-luz-del-evangelio", "imitacion-de-cristo"]
     },
