@@ -1136,11 +1136,13 @@ def revisar(raiz, capturas=None, parte=None):
                     if not boton.count():
                         continue
                     boton.scroll_into_view_if_needed()
-                    ve = boton.evaluate("""a => { a.addEventListener('click', e => e.preventDefault()); a.click();
+                    ve = boton.evaluate("""async a => { a.addEventListener('click', e => e.preventDefault()); a.click();
+                        await new Promise(s => setTimeout(s, 600));
                         const r = document.querySelector('.aporte-descarga')?.getBoundingClientRect();
-                        return !!r && r.height > 0 && r.top >= 0 && r.bottom <= innerHeight; }""")
+                        const b = document.querySelector('.aporte-descarga a');
+                        return !!r && r.height > 0 && r.top >= 0 && r.bottom <= innerHeight && getComputedStyle(b).backgroundColor !== 'rgba(0, 0, 0, 0)'; }""")
                     if not ve:
-                        fallas.append(f"aporte ({ruta}, {ancho}x{alto}, botón {n + 1}): la línea para donar queda fuera de la pantalla")
+                        fallas.append(f"aporte ({ruta}, {ancho}x{alto}, botón {n + 1}): el recuadro para donar queda fuera de la pantalla o sin su botón")
             pg.close()
         # Encuadernar: Compartir entrega la puerta encuadernar/ (con su imagen), y la puerta lleva a la sección.
         pg = nav.new_page(viewport={"width": 390, "height": 844})
