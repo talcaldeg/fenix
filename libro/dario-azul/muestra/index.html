@@ -335,10 +335,12 @@ document.addEventListener("click", function(e){
 });
 </script>
 <!-- AVISO_EPUB:fin -->
-<!-- APORTE:inicio - Al bajar un libro aparece, justo bajo el botón apretado, una línea que invita a donar (bajo todos los botones quedaba fuera de la pantalla en un computador): va en el texto, no tapa nada y no hay que cerrarla (él, 30-dic-2026). No sale en los libros publicados con permiso de su titular (SIN_APORTE) mientras no lo autoricen. El mismo bloque lo pone herramientas/gen_estaticos.js en cada ficha. -->
+<!-- APORTE:inicio - Al bajar un libro aparece, justo bajo el botón apretado, un recuadro dorado que invita a donar, con su botón (como línea gris pasaba inadvertido; bajo todos los botones quedaba fuera de la pantalla en un computador): va en el texto, no tapa nada y no hay que cerrarla (él, 30-dic-2026). No sale en los libros publicados con permiso de su titular (SIN_APORTE) mientras no lo autoricen. El mismo bloque lo pone herramientas/gen_estaticos.js en cada ficha. -->
 <style>
-.aporte-descarga{flex:none; width:100%; margin:0; color:var(--muted); font:15px/1.5 var(--letra); font-size-adjust:.46}
-.aporte-descarga a{color:var(--vino); font-weight:600}
+.aporte-descarga{box-sizing:border-box; flex:none; width:100%; margin:0; padding:12px 14px; display:flex; flex-wrap:wrap; align-items:center; gap:10px 14px; border:2px solid var(--oro); border-radius:8px; background:color-mix(in srgb, var(--oro) 16%, var(--card)); color:var(--ink); font:600 17px/1.35 var(--letra); font-size-adjust:.46}
+.aporte-descarga span{flex:1 1 180px}
+.aporte-descarga a{flex:0 0 auto; padding:9px 18px; border-radius:6px; background:var(--oro); color:var(--card); text-decoration:none}
+@media (prefers-reduced-motion:no-preference){.aporte-descarga{animation:aporte .35s ease-out} @keyframes aporte{from{opacity:0; transform:translateY(-6px)}}}
 </style>
 <script>
 document.addEventListener("click", function(e){
@@ -353,13 +355,17 @@ document.addEventListener("click", function(e){
   var dona = location.pathname.replace(/libro\/.*$/, "").replace(/[^/]*$/, "") + (en ? "dona/en/" : "dona/");
   var p = document.createElement("p");
   p.className = "aporte-descarga"; p.setAttribute("role", "status");
-  p.innerHTML = en ? 'This book is free. If it helps you, you can <a href="' + dona + '">help publish the next one</a>.'
-                   : 'Este libro es gratis. Si te sirve, puedes <a href="' + dona + '">ayudar a publicar el próximo</a>.';
+  p.innerHTML = en ? '<span>This book is free. Will you help us publish the next one?</span><a href="' + dona + '">Donate</a>'
+                   : '<span>Este libro es gratis. ¿Nos ayudas a publicar el próximo?</span><a href="' + dona + '">Donar</a>';
   // Tras el último botón de archivo de la misma fila: apilados, queda bajo el apretado; en fila, no los separa.
   var fila = [].filter.call(caja.querySelectorAll("a[data-archivo]"), function(b){ return b.offsetTop === a.offsetTop; });
   (fila[fila.length - 1] || a).insertAdjacentElement("afterend", p);
-  // Si ahí no cabe, encima: la columna es fija y desplazar la página no la mostraría.
-  if (p.getBoundingClientRect().bottom > innerHeight) (fila[0] || a).insertAdjacentElement("beforebegin", p);
+  // Si no cabe en la ventana, se sube la columna: es fija, y desplazar la página sola no la mostraría.
+  var lado = a.closest(".lado"), falta = p.getBoundingClientRect().bottom + 12 - innerHeight;
+  if (falta <= 0) return;
+  if (lado && getComputedStyle(lado).position === "sticky") lado.style.top = Math.min(20, lado.getBoundingClientRect().top) - falta + "px";
+  p.style.scrollMargin = "12px";
+  p.scrollIntoView({block: "nearest"});
 });
 </script>
 <!-- APORTE:fin -->
