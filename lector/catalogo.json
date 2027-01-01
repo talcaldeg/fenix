@@ -1722,6 +1722,16 @@
    "portada": "img/portadas/pereda-escenas-montanesas.jpg"
   },
   {
+   "id": "coelho-os-meus-amores",
+   "idioma": "es",
+   "titulo": "Mis amores",
+   "autor": "Trindade Coelho",
+   "epub": "libros/coelho-os-meus-amores.epub",
+   "bytes": 606675,
+   "sha": "eac49a3dd47945f8f1d8567bb0b96125232b0158cdaf753c7d05283d408ec41a",
+   "portada": "img/portadas/coelho-os-meus-amores.jpg"
+  },
+  {
    "id": "pereda-los-hombres-de-pro",
    "idioma": "es",
    "titulo": "Los hombres de pro",
