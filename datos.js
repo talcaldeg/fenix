@@ -5970,6 +5970,29 @@ window.FENIX = {
       parecidos: ["pereda-pedro-sanchez", "fernan-caballero-la-gaviota", "galdos-marianela"]
     },
     {
+      id: "coelho-os-meus-amores",
+      titulo: "Mis amores",
+      autor: "Trindade Coelho",
+      anio: "1891",
+      idioma: "es",
+      categoria: "novela",
+      recomendado: false,
+      resumen: {"es": "Veintitrés cuentos de aldea del norte de Portugal. Dos pastores niños que se encuentran en el río, un labrador que pierde a su burro, una gallina que cuida a sus pollitos hasta el final, una familia reunida de noche junto al fuego, unos soldados que oyen cantar en la siega. Los últimos son cuentos de la tradición oral. Es el libro más querido de Trindade Coelho, conocido por su título portugués, «Os meus amores».", "en": "Twenty-three village tales from northern Portugal. Two child shepherds who meet by the river, a farmer who loses his donkey, a hen who cares for her chicks to the very end, a family gathered at night by the fire, soldiers who hear singing at harvest time. The last ones come from oral tradition. It is Trindade Coelho’s best-loved book, known by its Portuguese title, “Os meus amores”."},
+      porque: {"es": "Mira de cerca a gente que casi nunca sale en los libros, y la cuenta con ternura y humor. Cada cuento se lee de una sentada: puedes empezar por «Idilio rústico» o «La Clueca». Ten en cuenta que algunos son muy tristes, con muertes de niños y crímenes de aldea, y que hay personajes que hablan con los prejuicios de su época.", "en": "It looks closely at people who hardly ever appear in books, and tells their story with tenderness and humour. Each tale can be read in one sitting: you can start with “Idilio rústico” or “La Clueca”. Bear in mind that some are very sad, with deaths of children and village crimes, and that some characters speak with the prejudices of their time."},
+      imagen: {"src": "img/portadas/coelho-os-meus-amores.jpg", "credito": {"es": "António da Silva Porto, «Conducción del rebaño», 1893 (detalle). Museu Nacional de Soares dos Reis, Oporto. Foto: Joseolgon", "en": "António da Silva Porto, “Driving the Flock”, 1893 (detail). Museu Nacional de Soares dos Reis, Porto. Photo: Joseolgon"}, "aviso": {"es": "CC BY-SA 4.0, Wikimedia Commons", "en": "CC BY-SA 4.0, Wikimedia Commons"}, "url": "https://commons.wikimedia.org/wiki/File:Silva_Porto_-_Condu%C3%A7%C3%A3o_do_rebanho_1893_(cropped).JPG"},
+      citas: [
+        "Pero, pasadas las últimas casas, el silencio se condensaba por todas partes, en una gran paz de templo dormido.",
+        "Y allá en lo alto del cielo, justo sobre la cabaña, la estrella de la tarde no era ni más pura ni más luminosa que el alma simple y buena de aquellos dos niños.",
+        "Ahora lo comprendo todo: vivías de nuestra alegría, ya que tu alma era triste.",
+        "Pues bien, acuérdense de esto y de lo que les voy a decir: mientras todos ustedes estén unidos, como hermanos que son, nadie se burlará de ustedes, ni les hará mal, ni los vencerá."
+      ],
+      archivos: {"epub": "libros/coelho-os-meus-amores.epub", "pdf": "libros/coelho-os-meus-amores.pdf"},
+      fuente: {"texto": "Trindade Coelho, Os meus amores, 3.ª edición aumentada, París y Lisboa, Aillaud, 1901 (dominio público)", "url": "https://archive.org/details/osmeusamorescon00coelgoog"},
+      delibris: {"valor": 6, "genero": "Literatura", "url": "https://www.delibris.org/es/os-meus-amores"},
+      editorial: {"es": "Traducción propia de Proyecto Fénix desde el original portugués: los veintitrés cuentos de la tercera edición, la última que preparó el autor. Preparada con ayuda de inteligencia artificial y cotejada con el texto portugués.", "en": "Proyecto Fénix’s own Spanish translation from the Portuguese original: the twenty-three tales of the third edition, the last one prepared by the author. Prepared with the help of artificial intelligence and checked against the Portuguese text."},
+      parecidos: ["pereda-escenas-montanesas", "eca-jose-matias", "daudet-el-subprefecto-en-el-campo"]
+    },
+    {
       id: "pereda-los-hombres-de-pro",
       titulo: "Los hombres de pro",
       autor: "José María de Pereda",

@@ -1,0 +1,7 @@
+Esta traducción de Proyecto Fénix parte de la tercera edición portuguesa de *Os meus amores* (París y Lisboa, Aillaud, 1901), la última que preparó Trindade Coelho. El libro había aparecido en 1891; en 1901 el autor lo amplió hasta veintitrés cuentos, ordenados en tres partes, y dejó fuera tres piezas de la edición de 1894: «Tragédia rústica», «Arrulhos» y «Batalhas domésticas». Aquí se sigue ese orden y esa selección. No se incluyen los juicios de la crítica que el editor puso al final del volumen.
+
+José Francisco Trindade Coelho nació en Mogadouro, en Trás-os-Montes, en 1861, y casi todos los cuentos ocurren en aldeas como la suya. Los nombres de las personas y de los lugares se dejan en portugués, con la ortografía de hoy; solo se traducen los de algunos animales, porque dicen algo de ellos: Sultán, la Rucia, Caracol, la Clueca. El habla popular se da en un castellano llano, sin imitar faltas de pronunciación. «Tío» y «tía» delante de un nombre son un trato de aldea y no señalan parentesco. Las notas, que empiezan con «N. del E.», son todas de esta edición.
+
+Algunos personajes hablan de los judíos con el prejuicio corriente en su época. La Iglesia deplora el antisemitismo «de cualquier tiempo y persona» (concilio Vaticano II, *Nostra aetate*, 4).
+
+La traducción se preparó con asistencia de inteligencia artificial y se cotejó con el original portugués. El texto de Trindade Coelho es de dominio público. La traducción de Proyecto Fénix se publica con licencia CC BY-NC-SA 4.0.
